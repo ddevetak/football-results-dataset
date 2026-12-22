@@ -1,0 +1,777 @@
+league,league_name,country,season,match_date,time,kickoff_utc,home_team,away_team,ht_result,ft_result,home_goals,away_goals,total_goals,result,first_goal_time,all_goal_times
+serbia1,Serbia,Serbia,2023-2024,2023-07-29,19:00,2023-07-29T19:00:00Z,Vozdovac,Javor,0:0,0:0,0,0,0,D,,
+serbia1,Serbia,Serbia,2023-2024,2023-07-29,16:55,2023-07-29T16:55:00Z,Sp. Subotica,IMT Novi Beograd,1:1,2:1,2,1,3,H,15,"15,43,63"
+serbia1,Serbia,Serbia,2023-2024,2023-07-29,16:55,2023-07-29T16:55:00Z,Cukaricki,Radnicki Nis,0:0,2:0,2,0,2,H,52,"52,91"
+serbia1,Serbia,Serbia,2023-2024,2023-07-29,19:00,2023-07-29T19:00:00Z,TSC,Partizan,2:2,3:3,3,3,6,D,12,"12,40,43,50,79,96"
+serbia1,Serbia,Serbia,2023-2024,2023-07-30,16:55,2023-07-30T16:55:00Z,Novi Pazar,Radnicki 1923,0:0,2:0,2,0,2,H,67,"67,94"
+serbia1,Serbia,Serbia,2023-2024,2023-07-30,18:00,2023-07-30T18:00:00Z,Napredak,Zeleznicar Pancevo,0:1,0:1,0,1,1,A,28,28
+serbia1,Serbia,Serbia,2023-2024,2023-07-30,18:00,2023-07-30T18:00:00Z,Crvena zvezda,Vojvodina,2:0,5:0,5,0,5,H,13,"13,45,51,70,80"
+serbia1,Serbia,Serbia,2023-2024,2023-07-31,17:00,2023-07-31T17:00:00Z,Mladost,Radnik,0:0,0:0,0,0,0,D,,
+serbia1,Serbia,Serbia,2023-2024,2023-08-03,15:55,2023-08-03T15:55:00Z,Radnicki Nis,TSC,0:0,0:3,0,3,3,A,63,"63,83,90"
+serbia1,Serbia,Serbia,2023-2024,2023-08-05,18:30,2023-08-05T18:30:00Z,Zeleznicar Pancevo,Mladost,0:2,0:2,0,2,2,A,14,"14,37"
+serbia1,Serbia,Serbia,2023-2024,2023-08-05,16:00,2023-08-05T16:00:00Z,Javor,Novi Pazar,1:0,3:1,3,1,4,H,13,"13,47,50,56"
+serbia1,Serbia,Serbia,2023-2024,2023-08-06,14:55,2023-08-06T14:55:00Z,Crvena zvezda,Napredak,3:0,4:0,4,0,4,H,5,"5,35,37,72"
+serbia1,Serbia,Serbia,2023-2024,2023-08-06,17:00,2023-08-06T17:00:00Z,Vojvodina,Partizan,0:0,0:2,0,2,2,A,47,"47,74"
+serbia1,Serbia,Serbia,2023-2024,2023-08-06,15:00,2023-08-06T15:00:00Z,Radnicki 1923,Cukaricki,0:0,1:2,1,2,3,A,57,"57,63,67"
+serbia1,Serbia,Serbia,2023-2024,2023-08-06,19:05,2023-08-06T19:05:00Z,IMT Novi Beograd,Vozdovac,0:0,2:2,2,2,4,D,49,"49,53,75,77"
+serbia1,Serbia,Serbia,2023-2024,2023-08-07,16:00,2023-08-07T16:00:00Z,Radnik,Sp. Subotica,1:0,2:0,2,0,2,H,4,"4,58"
+serbia1,Serbia,Serbia,2023-2024,2023-08-11,16:55,2023-08-11T16:55:00Z,Mladost,Crvena zvezda,1:2,1:4,1,4,5,A,4,"4,13,35,62,87"
+serbia1,Serbia,Serbia,2023-2024,2023-08-12,16:55,2023-08-12T16:55:00Z,TSC,Radnicki 1923,0:0,1:0,1,0,1,H,85,85
+serbia1,Serbia,Serbia,2023-2024,2023-08-12,16:55,2023-08-12T16:55:00Z,Vozdovac,Radnik,0:1,1:1,1,1,2,D,4,"4,75"
+serbia1,Serbia,Serbia,2023-2024,2023-08-12,19:00,2023-08-12T19:00:00Z,Cukaricki,Javor,1:1,2:2,2,2,4,D,15,"15,18,70,81"
+serbia1,Serbia,Serbia,2023-2024,2023-08-13,16:55,2023-08-13T16:55:00Z,Napredak,Vojvodina,0:0,0:0,0,0,0,D,,
+serbia1,Serbia,Serbia,2023-2024,2023-08-13,17:30,2023-08-13T17:30:00Z,Partizan,Radnicki Nis,0:1,2:1,2,1,3,H,12,"12,79,87"
+serbia1,Serbia,Serbia,2023-2024,2023-08-13,19:00,2023-08-13T19:00:00Z,Sp. Subotica,Zeleznicar Pancevo,1:0,3:0,3,0,3,H,24,"24,84,86"
+serbia1,Serbia,Serbia,2023-2024,2023-08-14,16:00,2023-08-14T16:00:00Z,Novi Pazar,IMT Novi Beograd,2:1,3:4,3,4,7,A,3,"3,10,34,81,85,92,94"
+serbia1,Serbia,Serbia,2023-2024,2023-08-18,16:00,2023-08-18T16:00:00Z,IMT Novi Beograd,Cukaricki,1:0,3:0,3,0,3,H,34,"34,77,92"
+serbia1,Serbia,Serbia,2023-2024,2023-08-19,19:00,2023-08-19T19:00:00Z,Zeleznicar Pancevo,Vozdovac,0:1,0:1,0,1,1,A,21,21
+serbia1,Serbia,Serbia,2023-2024,2023-08-19,18:30,2023-08-19T18:30:00Z,Crvena zvezda,Sp. Subotica,3:0,3:0,3,0,3,H,20,"20,25,45"
+serbia1,Serbia,Serbia,2023-2024,2023-08-19,17:00,2023-08-19T17:00:00Z,Vojvodina,Radnicki Nis,2:1,3:2,3,2,5,H,15,"15,40,44,59,73"
+serbia1,Serbia,Serbia,2023-2024,2023-08-20,17:30,2023-08-20T17:30:00Z,Napredak,Mladost,0:0,0:1,0,1,1,A,90,90
+serbia1,Serbia,Serbia,2023-2024,2023-08-20,17:30,2023-08-20T17:30:00Z,Javor,TSC,0:3,0:3,0,3,3,A,20,"20,37,45"
+serbia1,Serbia,Serbia,2023-2024,2023-08-20,15:15,2023-08-20T15:15:00Z,Radnik,Novi Pazar,0:0,0:0,0,0,0,D,,
+serbia1,Serbia,Serbia,2023-2024,2023-08-25,16:30,2023-08-25T16:30:00Z,Radnicki Nis,Radnicki 1923,2:0,4:1,4,1,5,H,14,"14,21,49,54,95"
+serbia1,Serbia,Serbia,2023-2024,2023-08-26,17:00,2023-08-26T17:00:00Z,Vozdovac,Crvena zvezda,2:0,3:2,3,2,5,H,5,"5,43,61,74,91"
+serbia1,Serbia,Serbia,2023-2024,2023-08-26,18:30,2023-08-26T18:30:00Z,Mladost,Vojvodina,2:2,2:2,2,2,4,D,8,"8,10,37,42"
+serbia1,Serbia,Serbia,2023-2024,2023-08-26,16:00,2023-08-26T16:00:00Z,TSC,IMT Novi Beograd,0:0,1:0,1,0,1,H,86,86
+serbia1,Serbia,Serbia,2023-2024,2023-08-27,15:30,2023-08-27T15:30:00Z,Novi Pazar,Zeleznicar Pancevo,1:0,1:0,1,0,1,H,46,46
+serbia1,Serbia,Serbia,2023-2024,2023-08-27,17:30,2023-08-27T17:30:00Z,Cukaricki,Radnik,0:0,0:0,0,0,0,D,,
+serbia1,Serbia,Serbia,2023-2024,2023-08-27,17:30,2023-08-27T17:30:00Z,Sp. Subotica,Napredak,0:2,1:3,1,3,4,A,19,"19,40,66,89"
+serbia1,Serbia,Serbia,2023-2024,2023-08-27,17:35,2023-08-27T17:35:00Z,Partizan,Javor,1:0,3:1,3,1,4,H,22,"22,49,57,69"
+serbia1,Serbia,Serbia,2023-2024,2023-09-01,17:00,2023-09-01T17:00:00Z,Radnik,TSC,0:1,0:1,0,1,1,A,46,46
+serbia1,Serbia,Serbia,2023-2024,2023-09-02,19:00,2023-09-02T19:00:00Z,Vojvodina,Radnicki 1923,0:1,2:1,2,1,3,H,7,"7,51,82"
+serbia1,Serbia,Serbia,2023-2024,2023-09-02,16:00,2023-09-02T16:00:00Z,Napredak,Vozdovac,2:0,2:1,2,1,3,H,14,"14,23,65"
+serbia1,Serbia,Serbia,2023-2024,2023-09-02,18:00,2023-09-02T18:00:00Z,Javor,Radnicki Nis,1:0,1:0,1,0,1,H,25,25
+serbia1,Serbia,Serbia,2023-2024,2023-09-02,18:00,2023-09-02T18:00:00Z,Crvena zvezda,Novi Pazar,1:0,2:1,2,1,3,H,8,"8,80,81"
+serbia1,Serbia,Serbia,2023-2024,2023-09-03,17:30,2023-09-03T17:30:00Z,Mladost,Sp. Subotica,1:0,2:1,2,1,3,H,39,"39,66,90"
+serbia1,Serbia,Serbia,2023-2024,2023-09-03,18:00,2023-09-03T18:00:00Z,IMT Novi Beograd,Partizan,1:0,2:3,2,3,5,A,5,"5,56,70,91,95"
+serbia1,Serbia,Serbia,2023-2024,2023-09-04,17:00,2023-09-04T17:00:00Z,Zeleznicar Pancevo,Cukaricki,2:0,2:2,2,2,4,D,30,"30,35,48,82"
+serbia1,Serbia,Serbia,2023-2024,2023-09-16,17:00,2023-09-16T17:00:00Z,TSC,Zeleznicar Pancevo,3:0,6:3,6,3,9,H,3,"3,10,37,55,67,77,80,90,93"
+serbia1,Serbia,Serbia,2023-2024,2023-09-16,17:00,2023-09-16T17:00:00Z,Vozdovac,Mladost,1:1,3:1,3,1,4,H,16,"16,41,48,90"
+serbia1,Serbia,Serbia,2023-2024,2023-09-16,18:15,2023-09-16T18:15:00Z,Sp. Subotica,Vojvodina,1:0,2:0,2,0,2,H,14,"14,56"
+serbia1,Serbia,Serbia,2023-2024,2023-09-16,16:05,2023-09-16T16:05:00Z,Cukaricki,Crvena zvezda,1:0,2:1,2,1,3,H,24,"24,48,75"
+serbia1,Serbia,Serbia,2023-2024,2023-09-17,14:00,2023-09-17T14:00:00Z,Radnicki 1923,Javor,1:0,2:0,2,0,2,H,46,"46,81"
+serbia1,Serbia,Serbia,2023-2024,2023-09-17,17:35,2023-09-17T17:35:00Z,Partizan,Radnik,0:2,3:2,3,2,5,H,6,"6,28,61,81,98"
+serbia1,Serbia,Serbia,2023-2024,2023-09-17,15:00,2023-09-17T15:00:00Z,Novi Pazar,Napredak,1:0,2:1,2,1,3,H,11,"11,57,67"
+serbia1,Serbia,Serbia,2023-2024,2023-09-17,17:30,2023-09-17T17:30:00Z,Radnicki Nis,IMT Novi Beograd,1:0,1:0,1,0,1,H,33,33
+serbia1,Serbia,Serbia,2023-2024,2023-09-21,14:30,2023-09-21T14:30:00Z,IMT Novi Beograd,Radnicki 1923,1:0,1:0,1,0,1,H,20,20
+serbia1,Serbia,Serbia,2023-2024,2023-09-22,18:00,2023-09-22T18:00:00Z,Zeleznicar Pancevo,Partizan,1:1,1:2,1,2,3,A,27,"27,32,81"
+serbia1,Serbia,Serbia,2023-2024,2023-09-22,14:00,2023-09-22T14:00:00Z,Radnik,Radnicki Nis,0:0,0:0,0,0,0,D,,
+serbia1,Serbia,Serbia,2023-2024,2023-09-22,16:00,2023-09-22T16:00:00Z,Sp. Subotica,Vozdovac,0:0,1:0,1,0,1,H,92,92
+serbia1,Serbia,Serbia,2023-2024,2023-09-23,17:00,2023-09-23T17:00:00Z,Vojvodina,Javor,0:1,2:1,2,1,3,H,30,"30,94,99"
+serbia1,Serbia,Serbia,2023-2024,2023-09-23,17:00,2023-09-23T17:00:00Z,Mladost,Novi Pazar,2:0,2:0,2,0,2,H,14,"14,39"
+serbia1,Serbia,Serbia,2023-2024,2023-09-29,16:30,2023-09-29T16:30:00Z,Vojvodina,IMT Novi Beograd,1:1,2:1,2,1,3,H,12,"12,41,73"
+serbia1,Serbia,Serbia,2023-2024,2023-09-30,15:00,2023-09-30T15:00:00Z,Sp. Subotica,Cukaricki,0:2,0:3,0,3,3,A,13,"13,24,77"
+serbia1,Serbia,Serbia,2023-2024,2023-09-30,16:05,2023-09-30T16:05:00Z,Crvena zvezda,Radnicki Nis,1:0,1:0,1,0,1,H,13,13
+serbia1,Serbia,Serbia,2023-2024,2023-09-30,17:00,2023-09-30T17:00:00Z,Mladost,TSC,0:1,1:1,1,1,2,D,28,"28,91"
+serbia1,Serbia,Serbia,2023-2024,2023-10-01,15:00,2023-10-01T15:00:00Z,Napredak,Partizan,0:1,0:2,0,2,2,A,47,"47,75"
+serbia1,Serbia,Serbia,2023-2024,2023-10-01,16:00,2023-10-01T16:00:00Z,Zeleznicar Pancevo,Radnicki 1923,0:1,0:2,0,2,2,A,7,"7,82"
+serbia1,Serbia,Serbia,2023-2024,2023-10-01,14:00,2023-10-01T14:00:00Z,Radnik,Javor,0:0,0:1,0,1,1,A,76,76
+serbia1,Serbia,Serbia,2023-2024,2023-10-02,17:00,2023-10-02T17:00:00Z,Vozdovac,Novi Pazar,0:0,1:0,1,0,1,H,74,74
+serbia1,Serbia,Serbia,2023-2024,2023-10-06,16:00,2023-10-06T16:00:00Z,Radnicki Nis,Napredak,1:0,1:1,1,1,2,D,27,"27,95"
+serbia1,Serbia,Serbia,2023-2024,2023-10-06,14:30,2023-10-06T14:30:00Z,IMT Novi Beograd,Radnik,1:0,1:1,1,1,2,D,24,"24,81"
+serbia1,Serbia,Serbia,2023-2024,2023-10-07,16:00,2023-10-07T16:00:00Z,Javor,Zeleznicar Pancevo,1:0,2:1,2,1,3,H,36,"36,56,58"
+serbia1,Serbia,Serbia,2023-2024,2023-10-07,16:30,2023-10-07T16:30:00Z,Partizan,Mladost,0:0,2:0,2,0,2,H,57,"57,69"
+serbia1,Serbia,Serbia,2023-2024,2023-10-07,14:00,2023-10-07T14:00:00Z,Novi Pazar,Vojvodina,0:0,3:1,3,1,4,H,56,"56,76,82,85"
+serbia1,Serbia,Serbia,2023-2024,2023-10-08,15:30,2023-10-08T15:30:00Z,Cukaricki,Vozdovac,0:1,1:1,1,1,2,D,35,"35,52"
+serbia1,Serbia,Serbia,2023-2024,2023-10-08,13:00,2023-10-08T13:00:00Z,Radnicki 1923,Crvena zvezda,,0:3,0,3,3,A,,
+serbia1,Serbia,Serbia,2023-2024,2023-10-08,15:30,2023-10-08T15:30:00Z,TSC,Sp. Subotica,0:0,0:2,0,2,2,A,52,"52,66"
+serbia1,Serbia,Serbia,2023-2024,2023-10-20,18:00,2023-10-20T18:00:00Z,Sp. Subotica,Partizan,0:0,0:3,0,3,3,A,70,"70,77,81"
+serbia1,Serbia,Serbia,2023-2024,2023-10-20,17:00,2023-10-20T17:00:00Z,Napredak,Radnicki 1923,0:0,1:3,1,3,4,A,54,"54,67,73,97"
+serbia1,Serbia,Serbia,2023-2024,2023-10-20,15:00,2023-10-20T15:00:00Z,Novi Pazar,Cukaricki,0:0,1:0,1,0,1,H,81,81
+serbia1,Serbia,Serbia,2023-2024,2023-10-21,17:00,2023-10-21T17:00:00Z,Vozdovac,TSC,0:0,1:1,1,1,2,D,65,"65,92"
+serbia1,Serbia,Serbia,2023-2024,2023-10-21,16:30,2023-10-21T16:30:00Z,Crvena zvezda,Javor,1:0,3:2,3,2,5,H,16,"16,53,56,65,79"
+serbia1,Serbia,Serbia,2023-2024,2023-10-22,16:00,2023-10-22T16:00:00Z,Mladost,Radnicki Nis,1:0,1:2,1,2,3,A,35,"35,70,81"
+serbia1,Serbia,Serbia,2023-2024,2023-10-22,16:00,2023-10-22T16:00:00Z,Vojvodina,Radnik,3:0,3:0,3,0,3,H,8,"8,11,47"
+serbia1,Serbia,Serbia,2023-2024,2023-10-23,16:00,2023-10-23T16:00:00Z,Zeleznicar Pancevo,IMT Novi Beograd,1:1,3:1,3,1,4,H,8,"8,28,73,86"
+serbia1,Serbia,Serbia,2023-2024,2023-10-25,12:00,2023-10-25T12:00:00Z,Radnicki 1923,Partizan,0:1,0:4,0,4,4,A,34,"34,63,81,87"
+serbia1,Serbia,Serbia,2023-2024,2023-10-27,16:00,2023-10-27T16:00:00Z,Javor,Napredak,0:2,0:2,0,2,2,A,11,"11,19"
+serbia1,Serbia,Serbia,2023-2024,2023-10-28,13:00,2023-10-28T13:00:00Z,Radnik,Zeleznicar Pancevo,0:0,0:1,0,1,1,A,49,49
+serbia1,Serbia,Serbia,2023-2024,2023-10-28,16:30,2023-10-28T16:30:00Z,IMT Novi Beograd,Crvena zvezda,0:2,1:2,1,2,3,A,22,"22,26,72"
+serbia1,Serbia,Serbia,2023-2024,2023-10-28,16:30,2023-10-28T16:30:00Z,Radnicki Nis,Sp. Subotica,0:1,1:1,1,1,2,D,7,"7,67"
+serbia1,Serbia,Serbia,2023-2024,2023-10-29,17:30,2023-10-29T17:30:00Z,Partizan,Vozdovac,0:0,3:0,3,0,3,H,54,"54,56,84"
+serbia1,Serbia,Serbia,2023-2024,2023-10-29,12:00,2023-10-29T12:00:00Z,Radnicki 1923,Mladost,1:0,4:1,4,1,5,H,5,"5,48,80,92,94"
+serbia1,Serbia,Serbia,2023-2024,2023-10-29,15:30,2023-10-29T15:30:00Z,Cukaricki,Vojvodina,1:2,2:2,2,2,4,D,13,"13,16,36,85"
+serbia1,Serbia,Serbia,2023-2024,2023-10-29,18:00,2023-10-29T18:00:00Z,TSC,Novi Pazar,0:0,1:1,1,1,2,D,55,"55,83"
+serbia1,Serbia,Serbia,2023-2024,2023-11-01,18:00,2023-11-01T18:00:00Z,Crvena zvezda,TSC,0:0,1:1,1,1,2,D,84,"84,91"
+serbia1,Serbia,Serbia,2023-2024,2023-11-04,17:00,2023-11-04T17:00:00Z,Crvena zvezda,Radnik,1:0,3:1,3,1,4,H,19,"19,54,70,90"
+serbia1,Serbia,Serbia,2023-2024,2023-11-05,14:30,2023-11-05T14:30:00Z,Cukaricki,TSC,0:1,0:2,0,2,2,A,23,"23,83"
+serbia1,Serbia,Serbia,2023-2024,2023-11-05,14:00,2023-11-05T14:00:00Z,Vojvodina,Zeleznicar Pancevo,2:0,2:2,2,2,4,D,12,"12,14,63,76"
+serbia1,Serbia,Serbia,2023-2024,2023-11-05,18:30,2023-11-05T18:30:00Z,Vozdovac,Radnicki Nis,1:1,1:1,1,1,2,D,32,"32,43"
+serbia1,Serbia,Serbia,2023-2024,2023-11-06,14:00,2023-11-06T14:00:00Z,Novi Pazar,Partizan,0:1,0:1,0,1,1,A,2,2
+serbia1,Serbia,Serbia,2023-2024,2023-11-06,18:00,2023-11-06T18:00:00Z,Mladost,Javor,1:0,1:0,1,0,1,H,28,28
+serbia1,Serbia,Serbia,2023-2024,2023-11-06,17:30,2023-11-06T17:30:00Z,Napredak,IMT Novi Beograd,0:2,0:4,0,4,4,A,5,"5,31,70,73"
+serbia1,Serbia,Serbia,2023-2024,2023-11-06,16:00,2023-11-06T16:00:00Z,Sp. Subotica,Radnicki 1923,0:0,1:3,1,3,4,A,65,"65,80,84,87"
+serbia1,Serbia,Serbia,2023-2024,2023-11-10,16:00,2023-11-10T16:00:00Z,Radnicki Nis,Novi Pazar,0:0,0:1,0,1,1,A,69,69
+serbia1,Serbia,Serbia,2023-2024,2023-11-11,12:00,2023-11-11T12:00:00Z,Radnicki 1923,Vozdovac,2:0,3:0,3,0,3,H,3,"3,19,73"
+serbia1,Serbia,Serbia,2023-2024,2023-11-11,17:00,2023-11-11T17:00:00Z,Zeleznicar Pancevo,Crvena zvezda,1:0,1:2,1,2,3,A,16,"16,61,76"
+serbia1,Serbia,Serbia,2023-2024,2023-11-11,15:00,2023-11-11T15:00:00Z,Radnik,Napredak,0:1,1:2,1,2,3,A,30,"30,54,67"
+serbia1,Serbia,Serbia,2023-2024,2023-11-11,17:30,2023-11-11T17:30:00Z,IMT Novi Beograd,Mladost,0:1,0:1,0,1,1,A,22,22
+serbia1,Serbia,Serbia,2023-2024,2023-11-12,15:30,2023-11-12T15:30:00Z,Javor,Sp. Subotica,1:0,2:0,2,0,2,H,32,"32,58"
+serbia1,Serbia,Serbia,2023-2024,2023-11-12,18:30,2023-11-12T18:30:00Z,TSC,Vojvodina,1:2,1:2,1,2,3,A,1,"1,19,29"
+serbia1,Serbia,Serbia,2023-2024,2023-11-12,18:00,2023-11-12T18:00:00Z,Partizan,Cukaricki,1:0,2:1,2,1,3,H,21,"21,83,96"
+serbia1,Serbia,Serbia,2023-2024,2023-11-22,15:00,2023-11-22T15:00:00Z,Napredak,Cukaricki,1:0,1:0,1,0,1,H,38,38
+serbia1,Serbia,Serbia,2023-2024,2023-11-24,16:00,2023-11-24T16:00:00Z,IMT Novi Beograd,Sp. Subotica,0:0,0:1,0,1,1,A,79,79
+serbia1,Serbia,Serbia,2023-2024,2023-11-25,13:00,2023-11-25T13:00:00Z,Radnik,Mladost,0:1,1:1,1,1,2,D,19,"19,59"
+serbia1,Serbia,Serbia,2023-2024,2023-11-25,17:30,2023-11-25T17:30:00Z,Partizan,TSC,0:3,0:4,0,4,4,A,3,"3,11,32,49"
+serbia1,Serbia,Serbia,2023-2024,2023-11-25,15:00,2023-11-25T15:00:00Z,Vojvodina,Crvena zvezda,1:2,1:2,1,2,3,A,3,"3,13,27"
+serbia1,Serbia,Serbia,2023-2024,2023-11-26,12:00,2023-11-26T12:00:00Z,Radnicki 1923,Novi Pazar,0:2,0:4,0,4,4,A,14,"14,17,61,82"
+serbia1,Serbia,Serbia,2023-2024,2023-11-26,17:30,2023-11-26T17:30:00Z,Zeleznicar Pancevo,Napredak,0:1,2:1,2,1,3,H,12,"12,61,63"
+serbia1,Serbia,Serbia,2023-2024,2023-11-26,14:00,2023-11-26T14:00:00Z,Radnicki Nis,Cukaricki,0:0,0:2,0,2,2,A,47,"47,76"
+serbia1,Serbia,Serbia,2023-2024,2023-11-27,15:00,2023-11-27T15:00:00Z,Javor,Vozdovac,1:0,4:0,4,0,4,H,43,"43,48,52,78"
+serbia1,Serbia,Serbia,2023-2024,2023-12-01,15:30,2023-12-01T15:30:00Z,Novi Pazar,Javor,0:0,2:0,2,0,2,H,47,"47,94"
+serbia1,Serbia,Serbia,2023-2024,2023-12-01,17:30,2023-12-01T17:30:00Z,Sp. Subotica,Radnik,1:0,1:0,1,0,1,H,13,13
+serbia1,Serbia,Serbia,2023-2024,2023-12-02,14:30,2023-12-02T14:30:00Z,Mladost,Zeleznicar Pancevo,0:0,1:0,1,0,1,H,46,46
+serbia1,Serbia,Serbia,2023-2024,2023-12-02,18:00,2023-12-02T18:00:00Z,Vozdovac,IMT Novi Beograd,2:0,4:0,4,0,4,H,9,"9,11,76,89"
+serbia1,Serbia,Serbia,2023-2024,2023-12-02,14:30,2023-12-02T14:30:00Z,Partizan,Vojvodina,0:0,3:1,3,1,4,H,56,"56,67,88,97"
+serbia1,Serbia,Serbia,2023-2024,2023-12-03,16:00,2023-12-03T16:00:00Z,TSC,Radnicki Nis,0:0,1:0,1,0,1,H,76,76
+serbia1,Serbia,Serbia,2023-2024,2023-12-03,14:00,2023-12-03T14:00:00Z,Napredak,Crvena zvezda,0:1,0:1,0,1,1,A,7,7
+serbia1,Serbia,Serbia,2023-2024,2023-12-03,12:00,2023-12-03T12:00:00Z,Cukaricki,Radnicki 1923,4:0,4:1,4,1,5,H,8,"8,35,42,43,86"
+serbia1,Serbia,Serbia,2023-2024,2023-12-09,17:30,2023-12-09T17:30:00Z,Zeleznicar Pancevo,Sp. Subotica,2:1,2:1,2,1,3,H,10,"10,12,30"
+serbia1,Serbia,Serbia,2023-2024,2023-12-09,12:00,2023-12-09T12:00:00Z,Radnicki 1923,TSC,0:0,0:0,0,0,0,D,,
+serbia1,Serbia,Serbia,2023-2024,2023-12-09,15:00,2023-12-09T15:00:00Z,Crvena zvezda,Mladost,1:1,3:1,3,1,4,H,8,"8,10,68,89"
+serbia1,Serbia,Serbia,2023-2024,2023-12-10,16:00,2023-12-10T16:00:00Z,IMT Novi Beograd,Novi Pazar,0:0,1:0,1,0,1,H,46,46
+serbia1,Serbia,Serbia,2023-2024,2023-12-10,14:00,2023-12-10T14:00:00Z,Javor,Cukaricki,0:1,1:2,1,2,3,A,8,"8,55,88"
+serbia1,Serbia,Serbia,2023-2024,2023-12-10,12:00,2023-12-10T12:00:00Z,Radnik,Vozdovac,0:1,1:1,1,1,2,D,14,"14,81"
+serbia1,Serbia,Serbia,2023-2024,2023-12-11,17:30,2023-12-11T17:30:00Z,Vojvodina,Napredak,2:0,2:0,2,0,2,H,34,"34,46"
+serbia1,Serbia,Serbia,2023-2024,2023-12-11,15:00,2023-12-11T15:00:00Z,Radnicki Nis,Partizan,0:0,2:1,2,1,3,H,53,"53,66,73"
+serbia1,Serbia,Serbia,2023-2024,2023-12-15,15:00,2023-12-15T15:00:00Z,Novi Pazar,Radnik,2:0,2:1,2,1,3,H,9,"9,39,84"
+serbia1,Serbia,Serbia,2023-2024,2023-12-15,17:00,2023-12-15T17:00:00Z,Vozdovac,Zeleznicar Pancevo,2:0,5:1,5,1,6,H,9,"9,21,50,55,59,65"
+serbia1,Serbia,Serbia,2023-2024,2023-12-16,13:00,2023-12-16T13:00:00Z,Mladost,Napredak,0:1,1:2,1,2,3,A,22,"22,90,98"
+serbia1,Serbia,Serbia,2023-2024,2023-12-16,17:30,2023-12-16T17:30:00Z,Partizan,Radnicki 1923,2:2,3:3,3,3,6,D,7,"7,16,39,45,73,87"
+serbia1,Serbia,Serbia,2023-2024,2023-12-16,15:00,2023-12-16T15:00:00Z,Sp. Subotica,Crvena zvezda,0:1,1:4,1,4,5,A,26,"26,53,55,57,93"
+serbia1,Serbia,Serbia,2023-2024,2023-12-16,13:00,2023-12-16T13:00:00Z,Radnicki Nis,Vojvodina,0:0,0:1,0,1,1,A,49,49
+serbia1,Serbia,Serbia,2023-2024,2023-12-18,15:00,2023-12-18T15:00:00Z,TSC,Javor,2:0,3:0,3,0,3,H,28,"28,47,81"
+serbia1,Serbia,Serbia,2023-2024,2023-12-18,17:00,2023-12-18T17:00:00Z,Cukaricki,IMT Novi Beograd,0:1,0:1,0,1,1,A,40,40
+serbia1,Serbia,Serbia,2023-2024,2023-12-20,17:00,2023-12-20T17:00:00Z,Partizan,Crvena zvezda,1:0,2:1,2,1,3,H,41,"41,66,71"
+serbia1,Serbia,Serbia,2023-2024,2023-12-20,12:00,2023-12-20T12:00:00Z,Radnicki 1923,Radnik,1:0,1:0,1,0,1,H,22,22
+serbia1,Serbia,Serbia,2023-2024,2023-12-21,18:00,2023-12-21T18:00:00Z,Vozdovac,Vojvodina,2:1,3:2,3,2,5,H,18,"18,27,43,75,91"
+serbia1,Serbia,Serbia,2023-2024,2023-12-21,14:00,2023-12-21T14:00:00Z,Novi Pazar,Sp. Subotica,0:0,0:1,0,1,1,A,86,86
+serbia1,Serbia,Serbia,2023-2024,2023-12-21,16:00,2023-12-21T16:00:00Z,Radnicki Nis,Zeleznicar Pancevo,0:0,1:1,1,1,2,D,54,"54,93"
+serbia1,Serbia,Serbia,2023-2024,2023-12-22,15:00,2023-12-22T15:00:00Z,Javor,IMT Novi Beograd,0:1,1:1,1,1,2,D,34,"34,60"
+serbia1,Serbia,Serbia,2023-2024,2023-12-22,16:00,2023-12-22T16:00:00Z,TSC,Napredak,1:0,1:1,1,1,2,D,9,"9,61"
+serbia1,Serbia,Serbia,2023-2024,2023-12-22,13:00,2023-12-22T13:00:00Z,Cukaricki,Mladost,2:0,3:0,3,0,3,H,7,"7,43,70"
+serbia1,Serbia,Serbia,2023-2024,2024-02-09,14:30,2024-02-09T14:30:00Z,Radnik,Cukaricki,0:2,0:3,0,3,3,A,1,"1,18,73"
+serbia1,Serbia,Serbia,2023-2024,2024-02-10,13:00,2024-02-10T13:00:00Z,Javor,Partizan,0:0,0:1,0,1,1,A,62,62
+serbia1,Serbia,Serbia,2023-2024,2024-02-10,15:30,2024-02-10T15:30:00Z,Crvena zvezda,Vozdovac,2:0,2:1,2,1,3,H,9,"9,16,86"
+serbia1,Serbia,Serbia,2023-2024,2024-02-10,14:00,2024-02-10T14:00:00Z,Vojvodina,Mladost,0:0,1:1,1,1,2,D,83,"83,96"
+serbia1,Serbia,Serbia,2023-2024,2024-02-10,12:00,2024-02-10T12:00:00Z,Zeleznicar Pancevo,Novi Pazar,2:1,2:2,2,2,4,D,8,"8,33,45,94"
+serbia1,Serbia,Serbia,2023-2024,2024-02-11,12:00,2024-02-11T12:00:00Z,Radnicki 1923,Radnicki Nis,1:0,3:2,3,2,5,H,7,"7,47,59,73,85"
+serbia1,Serbia,Serbia,2023-2024,2024-02-11,14:00,2024-02-11T14:00:00Z,IMT Novi Beograd,TSC,0:0,0:2,0,2,2,A,71,"71,83"
+serbia1,Serbia,Serbia,2023-2024,2024-02-12,15:00,2024-02-12T15:00:00Z,Napredak,Sp. Subotica,1:1,1:1,1,1,2,D,18,"18,39"
+serbia1,Serbia,Serbia,2023-2024,2024-02-17,17:30,2024-02-17T17:30:00Z,Cukaricki,Zeleznicar Pancevo,0:1,2:1,2,1,3,H,45,"45,74,88"
+serbia1,Serbia,Serbia,2023-2024,2024-02-17,15:15,2024-02-17T15:15:00Z,Partizan,IMT Novi Beograd,2:0,5:2,5,2,7,H,24,"24,46,48,67,81,86,90"
+serbia1,Serbia,Serbia,2023-2024,2024-02-17,13:00,2024-02-17T13:00:00Z,Novi Pazar,Crvena zvezda,0:2,0:3,0,3,3,A,9,"9,40,81"
+serbia1,Serbia,Serbia,2023-2024,2024-02-18,14:00,2024-02-18T14:00:00Z,Sp. Subotica,Mladost,0:0,0:1,0,1,1,A,67,67
+serbia1,Serbia,Serbia,2023-2024,2024-02-18,16:00,2024-02-18T16:00:00Z,TSC,Radnik,0:0,1:0,1,0,1,H,69,69
+serbia1,Serbia,Serbia,2023-2024,2024-02-18,16:00,2024-02-18T16:00:00Z,Radnicki Nis,Javor,1:0,1:0,1,0,1,H,25,25
+serbia1,Serbia,Serbia,2023-2024,2024-02-18,12:00,2024-02-18T12:00:00Z,Radnicki 1923,Vojvodina,1:0,2:1,2,1,3,H,19,"19,64,85"
+serbia1,Serbia,Serbia,2023-2024,2024-02-19,16:00,2024-02-19T16:00:00Z,Vozdovac,Napredak,1:1,1:2,1,2,3,A,8,"8,26,77"
+serbia1,Serbia,Serbia,2023-2024,2024-02-23,16:00,2024-02-23T16:00:00Z,IMT Novi Beograd,Radnicki Nis,0:1,0:3,0,3,3,A,44,"44,46,72"
+serbia1,Serbia,Serbia,2023-2024,2024-02-24,15:00,2024-02-24T15:00:00Z,Crvena zvezda,Cukaricki,2:0,3:0,3,0,3,H,9,"9,36,75"
+serbia1,Serbia,Serbia,2023-2024,2024-02-24,17:30,2024-02-24T17:30:00Z,Zeleznicar Pancevo,TSC,0:2,2:3,2,3,5,A,4,"4,19,59,61,89"
+serbia1,Serbia,Serbia,2023-2024,2024-02-24,12:45,2024-02-24T12:45:00Z,Radnik,Partizan,0:0,1:2,1,2,3,A,69,"69,92,95"
+serbia1,Serbia,Serbia,2023-2024,2024-02-25,15:30,2024-02-25T15:30:00Z,Napredak,Novi Pazar,3:1,3:1,3,1,4,H,18,"18,35,40,50"
+serbia1,Serbia,Serbia,2023-2024,2024-02-25,17:30,2024-02-25T17:30:00Z,Vojvodina,Sp. Subotica,0:0,0:0,0,0,0,D,,
+serbia1,Serbia,Serbia,2023-2024,2024-02-25,13:00,2024-02-25T13:00:00Z,Javor,Radnicki 1923,0:3,0:3,0,3,3,A,36,"36,46,48"
+serbia1,Serbia,Serbia,2023-2024,2024-02-26,15:30,2024-02-26T15:30:00Z,Mladost,Vozdovac,0:0,2:0,2,0,2,H,66,"66,82"
+serbia1,Serbia,Serbia,2023-2024,2024-03-01,13:00,2024-03-01T13:00:00Z,Radnicki 1923,IMT Novi Beograd,1:0,1:0,1,0,1,H,15,15
+serbia1,Serbia,Serbia,2023-2024,2024-03-01,17:30,2024-03-01T17:30:00Z,Cukaricki,Napredak,0:1,2:1,2,1,3,H,48,"48,48,89"
+serbia1,Serbia,Serbia,2023-2024,2024-03-02,17:30,2024-03-02T17:30:00Z,Partizan,Zeleznicar Pancevo,3:1,3:1,3,1,4,H,8,"8,21,30,35"
+serbia1,Serbia,Serbia,2023-2024,2024-03-02,13:00,2024-03-02T13:00:00Z,Javor,Vojvodina,0:1,2:2,2,2,4,D,33,"33,56,66,73"
+serbia1,Serbia,Serbia,2023-2024,2024-03-02,15:00,2024-03-02T15:00:00Z,TSC,Crvena zvezda,0:1,1:3,1,3,4,A,36,"36,62,64,85"
+serbia1,Serbia,Serbia,2023-2024,2024-03-03,15:30,2024-03-03T15:30:00Z,Vozdovac,Sp. Subotica,0:0,0:2,0,2,2,A,68,"68,90"
+serbia1,Serbia,Serbia,2023-2024,2024-03-03,13:30,2024-03-03T13:30:00Z,Novi Pazar,Mladost,0:0,0:0,0,0,0,D,,
+serbia1,Serbia,Serbia,2023-2024,2024-03-03,12:00,2024-03-03T12:00:00Z,Radnicki Nis,Radnik,0:0,0:3,0,3,3,A,56,"56,62,71"
+serbia1,Serbia,Serbia,2023-2024,2024-03-07,13:00,2024-03-07T13:00:00Z,IMT Novi Beograd,Javor,1:0,2:1,2,1,3,H,40,"40,60,80"
+serbia1,Serbia,Serbia,2023-2024,2024-03-07,15:00,2024-03-07T15:00:00Z,Napredak,TSC,0:0,0:0,0,0,0,D,,
+serbia1,Serbia,Serbia,2023-2024,2024-03-08,17:30,2024-03-08T17:30:00Z,Vojvodina,Vozdovac,0:1,2:1,2,1,3,H,22,"22,83,96"
+serbia1,Serbia,Serbia,2023-2024,2024-03-08,15:30,2024-03-08T15:30:00Z,Sp. Subotica,Novi Pazar,0:0,0:1,0,1,1,A,78,78
+serbia1,Serbia,Serbia,2023-2024,2024-03-08,17:30,2024-03-08T17:30:00Z,Mladost,Cukaricki,1:0,1:0,1,0,1,H,1,1
+serbia1,Serbia,Serbia,2023-2024,2024-03-08,15:30,2024-03-08T15:30:00Z,Radnik,Radnicki 1923,0:0,0:1,0,1,1,A,92,92
+serbia1,Serbia,Serbia,2023-2024,2024-03-09,16:00,2024-03-09T16:00:00Z,Crvena zvezda,Partizan,1:1,2:2,2,2,4,D,45,"45,46,51,69"
+serbia1,Serbia,Serbia,2023-2024,2024-03-09,18:00,2024-03-09T18:00:00Z,Zeleznicar Pancevo,Radnicki Nis,1:2,3:2,3,2,5,H,31,"31,37,41,76,91"
+serbia1,Serbia,Serbia,2023-2024,2024-03-12,15:00,2024-03-12T15:00:00Z,Novi Pazar,Vozdovac,1:1,2:2,2,2,4,D,13,"13,22,55,94"
+serbia1,Serbia,Serbia,2023-2024,2024-03-12,19:00,2024-03-12T19:00:00Z,IMT Novi Beograd,Vojvodina,0:1,1:3,1,3,4,A,10,"10,60,83,92"
+serbia1,Serbia,Serbia,2023-2024,2024-03-12,15:00,2024-03-12T15:00:00Z,Cukaricki,Sp. Subotica,1:0,2:2,2,2,4,D,29,"29,51,55,81"
+serbia1,Serbia,Serbia,2023-2024,2024-03-12,13:00,2024-03-12T13:00:00Z,TSC,Mladost,1:0,4:1,4,1,5,H,2,"2,58,68,71,75"
+serbia1,Serbia,Serbia,2023-2024,2024-03-12,17:00,2024-03-12T17:00:00Z,Javor,Radnik,2:0,2:1,2,1,3,H,4,"4,33,83"
+serbia1,Serbia,Serbia,2023-2024,2024-03-13,18:00,2024-03-13T18:00:00Z,Radnicki Nis,Crvena zvezda,0:1,0:2,0,2,2,A,34,"34,87"
+serbia1,Serbia,Serbia,2023-2024,2024-03-13,13:00,2024-03-13T13:00:00Z,Radnicki 1923,Zeleznicar Pancevo,0:0,3:0,3,0,3,H,68,"68,78,90"
+serbia1,Serbia,Serbia,2023-2024,2024-03-13,15:55,2024-03-13T15:55:00Z,Partizan,Napredak,0:1,0:1,0,1,1,A,33,33
+serbia1,Serbia,Serbia,2023-2024,2024-03-16,13:00,2024-03-16T13:00:00Z,Radnik,IMT Novi Beograd,0:0,0:1,0,1,1,A,71,71
+serbia1,Serbia,Serbia,2023-2024,2024-03-16,17:00,2024-03-16T17:00:00Z,Sp. Subotica,TSC,0:2,2:4,2,4,6,A,18,"18,29,55,58,65,74"
+serbia1,Serbia,Serbia,2023-2024,2024-03-16,15:00,2024-03-16T15:00:00Z,Vozdovac,Cukaricki,0:1,1:1,1,1,2,D,45,"45,70"
+serbia1,Serbia,Serbia,2023-2024,2024-03-16,19:00,2024-03-16T19:00:00Z,Vojvodina,Novi Pazar,0:0,1:0,1,0,1,H,85,85
+serbia1,Serbia,Serbia,2023-2024,2024-03-17,19:00,2024-03-17T19:00:00Z,Napredak,Radnicki Nis,0:0,1:0,1,0,1,H,47,47
+serbia1,Serbia,Serbia,2023-2024,2024-03-17,17:00,2024-03-17T17:00:00Z,Zeleznicar Pancevo,Javor,0:0,0:1,0,1,1,A,60,60
+serbia1,Serbia,Serbia,2023-2024,2024-03-17,15:00,2024-03-17T15:00:00Z,Crvena zvezda,Radnicki 1923,2:0,5:0,5,0,5,H,10,"10,20,50,68,76"
+serbia1,Serbia,Serbia,2023-2024,2024-03-17,12:30,2024-03-17T12:30:00Z,Mladost,Partizan,1:0,1:1,1,1,2,D,44,"44,85"
+serbia1,Serbia,Serbia,2023-2024,2024-03-29,13:00,2024-03-29T13:00:00Z,Cukaricki,Novi Pazar,0:0,2:0,2,0,2,H,69,"69,71"
+serbia1,Serbia,Serbia,2023-2024,2024-03-29,15:00,2024-03-29T15:00:00Z,Radnik,Vojvodina,0:3,0:4,0,4,4,A,6,"6,30,39,61"
+serbia1,Serbia,Serbia,2023-2024,2024-03-29,17:00,2024-03-29T17:00:00Z,IMT Novi Beograd,Zeleznicar Pancevo,0:0,1:1,1,1,2,D,82,"82,88"
+serbia1,Serbia,Serbia,2023-2024,2024-03-29,17:00,2024-03-29T17:00:00Z,TSC,Vozdovac,2:0,2:0,2,0,2,H,42,"42,44"
+serbia1,Serbia,Serbia,2023-2024,2024-03-30,13:00,2024-03-30T13:00:00Z,Radnicki Nis,Mladost,1:0,3:0,3,0,3,H,19,"19,77,78"
+serbia1,Serbia,Serbia,2023-2024,2024-03-30,15:00,2024-03-30T15:00:00Z,Javor,Crvena zvezda,0:2,0:3,0,3,3,A,39,"39,44,82"
+serbia1,Serbia,Serbia,2023-2024,2024-03-30,17:30,2024-03-30T17:30:00Z,Partizan,Sp. Subotica,1:0,1:0,1,0,1,H,22,22
+serbia1,Serbia,Serbia,2023-2024,2024-03-30,13:00,2024-03-30T13:00:00Z,Radnicki 1923,Napredak,2:0,3:1,3,1,4,H,28,"28,36,73,95"
+serbia1,Serbia,Serbia,2023-2024,2024-04-02,16:30,2024-04-02T16:30:00Z,Vojvodina,Cukaricki,1:1,1:1,1,1,2,D,16,"16,25"
+serbia1,Serbia,Serbia,2023-2024,2024-04-02,17:00,2024-04-02T17:00:00Z,Zeleznicar Pancevo,Radnik,3:1,3:1,3,1,4,H,4,"4,33,35,41"
+serbia1,Serbia,Serbia,2023-2024,2024-04-02,14:30,2024-04-02T14:30:00Z,Novi Pazar,TSC,2:2,3:4,3,4,7,A,9,"9,11,15,24,51,55,94"
+serbia1,Serbia,Serbia,2023-2024,2024-04-03,14:55,2024-04-03T14:55:00Z,Vozdovac,Partizan,0:1,2:3,2,3,5,A,40,"40,57,75,81,92"
+serbia1,Serbia,Serbia,2023-2024,2024-04-03,17:00,2024-04-03T17:00:00Z,Crvena zvezda,IMT Novi Beograd,1:0,2:0,2,0,2,H,4,"4,48"
+serbia1,Serbia,Serbia,2023-2024,2024-04-03,14:30,2024-04-03T14:30:00Z,Mladost,Radnicki 1923,1:0,2:0,2,0,2,H,12,"12,50"
+serbia1,Serbia,Serbia,2023-2024,2024-04-03,16:30,2024-04-03T16:30:00Z,Sp. Subotica,Radnicki Nis,0:1,1:2,1,2,3,A,18,"18,67,84"
+serbia1,Serbia,Serbia,2023-2024,2024-04-04,15:30,2024-04-04T15:30:00Z,Napredak,Javor,0:0,3:0,3,0,3,H,49,"49,68,90"
+serbia1,Serbia,Serbia,2023-2024,2024-04-06,16:00,2024-04-06T16:00:00Z,Zeleznicar Pancevo,Vojvodina,0:2,0:3,0,3,3,A,10,"10,23,60"
+serbia1,Serbia,Serbia,2023-2024,2024-04-06,18:00,2024-04-06T18:00:00Z,TSC,Cukaricki,0:0,0:0,0,0,0,D,,
+serbia1,Serbia,Serbia,2023-2024,2024-04-07,18:00,2024-04-07T18:00:00Z,Partizan,Novi Pazar,1:0,2:0,2,0,2,H,35,"35,56"
+serbia1,Serbia,Serbia,2023-2024,2024-04-07,12:30,2024-04-07T12:30:00Z,Radnicki 1923,Sp. Subotica,1:1,3:1,3,1,4,H,31,"31,37,50,53"
+serbia1,Serbia,Serbia,2023-2024,2024-04-07,14:30,2024-04-07T14:30:00Z,Radnicki Nis,Vozdovac,1:1,2:1,2,1,3,H,24,"24,28,47"
+serbia1,Serbia,Serbia,2023-2024,2024-04-07,14:00,2024-04-07T14:00:00Z,Radnik,Crvena zvezda,0:0,0:2,0,2,2,A,75,"75,88"
+serbia1,Serbia,Serbia,2023-2024,2024-04-08,14:00,2024-04-08T14:00:00Z,IMT Novi Beograd,Napredak,0:1,1:1,1,1,2,D,34,"34,62"
+serbia1,Serbia,Serbia,2023-2024,2024-04-08,16:30,2024-04-08T16:30:00Z,Javor,Mladost,0:0,1:0,1,0,1,H,66,66
+serbia1,Serbia,Serbia,2023-2024,2024-04-14,17:15,2024-04-14T17:15:00Z,Cukaricki,Partizan,1:0,3:2,3,2,5,H,29,"29,51,90,92,93"
+serbia1,Serbia,Serbia,2023-2024,2024-04-14,14:30,2024-04-14T14:30:00Z,Vojvodina,TSC,2:0,3:2,3,2,5,H,9,"9,44,49,79,95"
+serbia1,Serbia,Serbia,2023-2024,2024-04-14,14:30,2024-04-14T14:30:00Z,Napredak,Radnik,0:1,0:2,0,2,2,A,12,"12,88"
+serbia1,Serbia,Serbia,2023-2024,2024-04-14,15:00,2024-04-14T15:00:00Z,Crvena zvezda,Zeleznicar Pancevo,1:0,3:0,3,0,3,H,45,"45,72,86"
+serbia1,Serbia,Serbia,2023-2024,2024-04-15,16:00,2024-04-15T16:00:00Z,Mladost,IMT Novi Beograd,1:0,1:2,1,2,3,A,45,"45,54,57"
+serbia1,Serbia,Serbia,2023-2024,2024-04-15,16:00,2024-04-15T16:00:00Z,Sp. Subotica,Javor,0:0,1:0,1,0,1,H,91,91
+serbia1,Serbia,Serbia,2023-2024,2024-04-15,14:00,2024-04-15T14:00:00Z,Novi Pazar,Radnicki Nis,1:1,2:2,2,2,4,D,9,"9,32,50,86"
+serbia1,Serbia,Serbia,2023-2024,2024-04-15,18:00,2024-04-15T18:00:00Z,Vozdovac,Radnicki 1923,1:1,1:2,1,2,3,A,11,"11,18,71"
+serbia1,Serbia,Serbia,2024-2025,2024-07-19,17:00,2024-07-19T17:00:00Z,Radnicki 1923,Zeleznicar Pancevo,1:3,2:3,2,3,5,A,3,"3,15,29,48,53"
+serbia1,Serbia,Serbia,2024-2025,2024-07-19,19:00,2024-07-19T19:00:00Z,Napredak,Partizan,0:0,0:1,0,1,1,A,93,93
+serbia1,Serbia,Serbia,2024-2025,2024-07-20,18:00,2024-07-20T18:00:00Z,Crvena zvezda,Jedinstvo U.,2:0,4:0,4,0,4,H,18,"18,23,53,69"
+serbia1,Serbia,Serbia,2024-2025,2024-07-20,18:00,2024-07-20T18:00:00Z,Cukaricki,Radnicki Nis,2:0,2:0,2,0,2,H,32,"32,45"
+serbia1,Serbia,Serbia,2024-2025,2024-07-20,18:00,2024-07-20T18:00:00Z,Mladost,OFK Beograd Mozzart Bet,0:0,1:2,1,2,3,A,59,"59,86,93"
+serbia1,Serbia,Serbia,2024-2025,2024-07-21,17:30,2024-07-21T17:30:00Z,Tekstilac Odzaci,Vojvodina,0:1,1:3,1,3,4,A,28,"28,51,88,90"
+serbia1,Serbia,Serbia,2024-2025,2024-07-21,17:30,2024-07-21T17:30:00Z,TSC,IMT Novi Beograd,0:0,1:0,1,0,1,H,70,70
+serbia1,Serbia,Serbia,2024-2025,2024-07-21,15:30,2024-07-21T15:30:00Z,Novi Pazar,Sp. Subotica,2:0,3:2,3,2,5,H,23,"23,31,78,83,92"
+serbia1,Serbia,Serbia,2024-2025,2024-07-27,18:00,2024-07-27T18:00:00Z,Jedinstvo U.,Partizan,0:2,0:4,0,4,4,A,2,"2,27,52,65"
+serbia1,Serbia,Serbia,2024-2025,2024-07-27,18:00,2024-07-27T18:00:00Z,Zeleznicar Pancevo,Napredak,1:0,1:1,1,1,2,D,36,"36,71"
+serbia1,Serbia,Serbia,2024-2025,2024-07-27,18:00,2024-07-27T18:00:00Z,Crvena zvezda,Mladost,0:2,2:2,2,2,4,D,19,"19,37,85,91"
+serbia1,Serbia,Serbia,2024-2025,2024-07-28,19:00,2024-07-28T19:00:00Z,Radnicki Nis,TSC,0:0,1:0,1,0,1,H,52,52
+serbia1,Serbia,Serbia,2024-2025,2024-07-28,19:00,2024-07-28T19:00:00Z,Sp. Subotica,Cukaricki,0:1,1:1,1,1,2,D,26,"26,81"
+serbia1,Serbia,Serbia,2024-2025,2024-07-29,18:00,2024-07-29T18:00:00Z,OFK Beograd Mozzart Bet,Tekstilac Odzaci,1:0,1:0,1,0,1,H,5,5
+serbia1,Serbia,Serbia,2024-2025,2024-08-02,18:00,2024-08-02T18:00:00Z,Napredak,IMT Novi Beograd,0:0,1:1,1,1,2,D,65,"65,90"
+serbia1,Serbia,Serbia,2024-2025,2024-08-03,15:30,2024-08-03T15:30:00Z,Novi Pazar,OFK Beograd Mozzart Bet,0:0,0:0,0,0,0,D,,
+serbia1,Serbia,Serbia,2024-2025,2024-08-03,18:00,2024-08-03T18:00:00Z,Tekstilac Odzaci,Crvena zvezda,0:0,0:4,0,4,4,A,53,"53,63,68,83"
+serbia1,Serbia,Serbia,2024-2025,2024-08-03,18:00,2024-08-03T18:00:00Z,Mladost,Jedinstvo U.,0:1,2:1,2,1,3,H,39,"39,52,71"
+serbia1,Serbia,Serbia,2024-2025,2024-08-04,18:00,2024-08-04T18:00:00Z,Cukaricki,Vojvodina,3:1,3:1,3,1,4,H,19,"19,30,37,38"
+serbia1,Serbia,Serbia,2024-2025,2024-08-04,19:00,2024-08-04T19:00:00Z,Radnicki 1923,Radnicki Nis,2:0,4:0,4,0,4,H,33,"33,58,83,85"
+serbia1,Serbia,Serbia,2024-2025,2024-08-04,15:30,2024-08-04T15:30:00Z,TSC,Sp. Subotica,0:0,0:0,0,0,0,D,,
+serbia1,Serbia,Serbia,2024-2025,2024-08-04,18:00,2024-08-04T18:00:00Z,Partizan,Zeleznicar Pancevo,2:0,2:0,2,0,2,H,13,"13,39"
+serbia1,Serbia,Serbia,2024-2025,2024-08-09,18:00,2024-08-09T18:00:00Z,Radnicki Nis,Napredak,2:1,3:1,3,1,4,H,7,"7,27,45,67"
+serbia1,Serbia,Serbia,2024-2025,2024-08-09,16:00,2024-08-09T16:00:00Z,OFK Beograd Mozzart Bet,Cukaricki,0:1,1:2,1,2,3,A,11,"11,55,96"
+serbia1,Serbia,Serbia,2024-2025,2024-08-10,18:00,2024-08-10T18:00:00Z,Crvena zvezda,Novi Pazar,1:0,4:1,4,1,5,H,9,"9,51,60,80,86"
+serbia1,Serbia,Serbia,2024-2025,2024-08-10,18:00,2024-08-10T18:00:00Z,Sp. Subotica,Radnicki 1923,1:0,1:0,1,0,1,H,3,3
+serbia1,Serbia,Serbia,2024-2025,2024-08-10,18:00,2024-08-10T18:00:00Z,Mladost,Tekstilac Odzaci,0:1,1:2,1,2,3,A,4,"4,55,84"
+serbia1,Serbia,Serbia,2024-2025,2024-08-11,18:00,2024-08-11T18:00:00Z,Vojvodina,TSC,0:2,1:3,1,3,4,A,36,"36,45,57,96"
+serbia1,Serbia,Serbia,2024-2025,2024-08-11,16:00,2024-08-11T16:00:00Z,Jedinstvo U.,Zeleznicar Pancevo,0:1,0:1,0,1,1,A,37,37
+serbia1,Serbia,Serbia,2024-2025,2024-08-11,18:00,2024-08-11T18:00:00Z,IMT Novi Beograd,Partizan,0:0,0:0,0,0,0,D,,
+serbia1,Serbia,Serbia,2024-2025,2024-08-15,18:00,2024-08-15T18:00:00Z,Cukaricki,Crvena zvezda,0:2,1:4,1,4,5,A,15,"15,17,69,77,89"
+serbia1,Serbia,Serbia,2024-2025,2024-08-16,16:55,2024-08-16T16:55:00Z,TSC,OFK Beograd Mozzart Bet,0:1,0:1,0,1,1,A,16,16
+serbia1,Serbia,Serbia,2024-2025,2024-08-17,17:30,2024-08-17T17:30:00Z,Napredak,Sp. Subotica,1:0,2:0,2,0,2,H,35,"35,85"
+serbia1,Serbia,Serbia,2024-2025,2024-08-17,15:30,2024-08-17T15:30:00Z,Novi Pazar,Mladost,0:1,0:1,0,1,1,A,29,29
+serbia1,Serbia,Serbia,2024-2025,2024-08-17,17:30,2024-08-17T17:30:00Z,Tekstilac Odzaci,Jedinstvo U.,1:0,1:1,1,1,2,D,3,"3,94"
+serbia1,Serbia,Serbia,2024-2025,2024-08-18,17:30,2024-08-18T17:30:00Z,Zeleznicar Pancevo,IMT Novi Beograd,1:1,2:1,2,1,3,H,12,"12,41,71"
+serbia1,Serbia,Serbia,2024-2025,2024-08-19,17:00,2024-08-19T17:00:00Z,Radnicki 1923,Vojvodina,1:2,2:2,2,2,4,D,4,"4,23,40,84"
+serbia1,Serbia,Serbia,2024-2025,2024-08-23,19:00,2024-08-23T19:00:00Z,Mladost,Cukaricki,2:0,3:1,3,1,4,H,25,"25,35,75,91"
+serbia1,Serbia,Serbia,2024-2025,2024-08-24,17:00,2024-08-24T17:00:00Z,Tekstilac Odzaci,Novi Pazar,1:0,2:1,2,1,3,H,10,"10,54,85"
+serbia1,Serbia,Serbia,2024-2025,2024-08-24,19:00,2024-08-24T19:00:00Z,Jedinstvo U.,IMT Novi Beograd,1:3,2:3,2,3,5,A,8,"8,17,27,38,58"
+serbia1,Serbia,Serbia,2024-2025,2024-08-24,17:00,2024-08-24T17:00:00Z,Radnicki Nis,Zeleznicar Pancevo,1:1,2:1,2,1,3,H,10,"10,34,83"
+serbia1,Serbia,Serbia,2024-2025,2024-08-25,17:00,2024-08-25T17:00:00Z,OFK Beograd Mozzart Bet,Radnicki 1923,2:3,3:5,3,5,8,A,7,"7,10,28,31,44,55,61,71"
+serbia1,Serbia,Serbia,2024-2025,2024-08-25,17:30,2024-08-25T17:30:00Z,Vojvodina,Napredak,0:0,1:2,1,2,3,A,59,"59,61,96"
+serbia1,Serbia,Serbia,2024-2025,2024-08-30,16:30,2024-08-30T16:30:00Z,IMT Novi Beograd,Radnicki Nis,1:0,3:1,3,1,4,H,31,"31,53,61,66"
+serbia1,Serbia,Serbia,2024-2025,2024-08-30,18:30,2024-08-30T18:30:00Z,Cukaricki,Tekstilac Odzaci,2:0,3:0,3,0,3,H,6,"6,31,93"
+serbia1,Serbia,Serbia,2024-2025,2024-08-31,18:30,2024-08-31T18:30:00Z,Napredak,OFK Beograd Mozzart Bet,1:0,1:3,1,3,4,A,41,"41,61,90,99"
+serbia1,Serbia,Serbia,2024-2025,2024-08-31,15:00,2024-08-31T15:00:00Z,Novi Pazar,Jedinstvo U.,1:1,3:1,3,1,4,H,3,"3,26,48,80"
+serbia1,Serbia,Serbia,2024-2025,2024-08-31,18:30,2024-08-31T18:30:00Z,Zeleznicar Pancevo,Sp. Subotica,1:0,2:0,2,0,2,H,19,"19,65"
+serbia1,Serbia,Serbia,2024-2025,2024-09-01,17:00,2024-09-01T17:00:00Z,Radnicki 1923,Crvena zvezda,0:0,0:1,0,1,1,A,85,85
+serbia1,Serbia,Serbia,2024-2025,2024-09-01,17:00,2024-09-01T17:00:00Z,TSC,Mladost,1:2,1:2,1,2,3,A,7,"7,29,41"
+serbia1,Serbia,Serbia,2024-2025,2024-09-01,19:05,2024-09-01T19:05:00Z,Partizan,Vojvodina,0:0,0:0,0,0,0,D,,
+serbia1,Serbia,Serbia,2024-2025,2024-09-13,17:00,2024-09-13T17:00:00Z,Sp. Subotica,IMT Novi Beograd,1:0,2:0,2,0,2,H,15,"15,57"
+serbia1,Serbia,Serbia,2024-2025,2024-09-14,16:00,2024-09-14T16:00:00Z,Vojvodina,Zeleznicar Pancevo,2:0,2:0,2,0,2,H,9,"9,43"
+serbia1,Serbia,Serbia,2024-2025,2024-09-14,18:00,2024-09-14T18:00:00Z,Mladost,Radnicki 1923,0:1,2:1,2,1,3,H,11,"11,48,55"
+serbia1,Serbia,Serbia,2024-2025,2024-09-14,18:00,2024-09-14T18:00:00Z,Crvena zvezda,Napredak,1:0,2:0,2,0,2,H,29,"29,47"
+serbia1,Serbia,Serbia,2024-2025,2024-09-15,17:00,2024-09-15T17:00:00Z,OFK Beograd Mozzart Bet,Partizan,1:2,3:2,3,2,5,H,15,"15,18,40,86,96"
+serbia1,Serbia,Serbia,2024-2025,2024-09-15,17:00,2024-09-15T17:00:00Z,Tekstilac Odzaci,TSC,0:0,2:1,2,1,3,H,48,"48,54,64"
+serbia1,Serbia,Serbia,2024-2025,2024-09-15,15:00,2024-09-15T15:00:00Z,Novi Pazar,Cukaricki,2:1,2:2,2,2,4,D,16,"16,19,40,68"
+serbia1,Serbia,Serbia,2024-2025,2024-09-16,18:00,2024-09-16T18:00:00Z,Jedinstvo U.,Radnicki Nis,0:0,0:2,0,2,2,A,50,"50,62"
+serbia1,Serbia,Serbia,2024-2025,2024-09-18,16:00,2024-09-18T16:00:00Z,IMT Novi Beograd,Radnicki 1923,0:2,0:4,0,4,4,A,13,"13,18,53,59"
+serbia1,Serbia,Serbia,2024-2025,2024-09-21,18:00,2024-09-21T18:00:00Z,Napredak,Mladost,1:2,1:2,1,2,3,A,7,"7,24,39"
+serbia1,Serbia,Serbia,2024-2025,2024-09-21,16:00,2024-09-21T16:00:00Z,Cukaricki,Jedinstvo U.,0:1,2:1,2,1,3,H,18,"18,51,55"
+serbia1,Serbia,Serbia,2024-2025,2024-09-21,16:00,2024-09-21T16:00:00Z,TSC,Novi Pazar,0:0,5:2,5,2,7,H,48,"48,52,63,65,67,68,83"
+serbia1,Serbia,Serbia,2024-2025,2024-09-22,18:00,2024-09-22T18:00:00Z,Zeleznicar Pancevo,OFK Beograd Mozzart Bet,0:1,0:1,0,1,1,A,33,33
+serbia1,Serbia,Serbia,2024-2025,2024-09-22,17:00,2024-09-22T17:00:00Z,Radnicki Nis,Sp. Subotica,2:0,3:2,3,2,5,H,7,"7,11,57,82,86"
+serbia1,Serbia,Serbia,2024-2025,2024-09-22,17:00,2024-09-22T17:00:00Z,IMT Novi Beograd,Vojvodina,0:0,0:3,0,3,3,A,52,"52,65,69"
+serbia1,Serbia,Serbia,2024-2025,2024-09-23,17:00,2024-09-23T17:00:00Z,Partizan,Crvena zvezda,0:2,0:4,0,4,4,A,24,"24,48,55,65"
+serbia1,Serbia,Serbia,2024-2025,2024-09-23,15:00,2024-09-23T15:00:00Z,Radnicki 1923,Tekstilac Odzaci,1:0,1:0,1,0,1,H,8,8
+serbia1,Serbia,Serbia,2024-2025,2024-09-27,17:00,2024-09-27T17:00:00Z,Crvena zvezda,Zeleznicar Pancevo,1:0,2:1,2,1,3,H,33,"33,60,70"
+serbia1,Serbia,Serbia,2024-2025,2024-09-28,15:00,2024-09-28T15:00:00Z,OFK Beograd Mozzart Bet,IMT Novi Beograd,2:1,4:3,4,3,7,H,16,"16,37,48,58,69,73,76"
+serbia1,Serbia,Serbia,2024-2025,2024-09-28,18:00,2024-09-28T18:00:00Z,Vojvodina,Radnicki Nis,0:0,3:3,3,3,6,D,52,"52,57,61,87,90,95"
+serbia1,Serbia,Serbia,2024-2025,2024-09-28,16:00,2024-09-28T16:00:00Z,Cukaricki,TSC,1:1,1:2,1,2,3,A,5,"5,37,56"
+serbia1,Serbia,Serbia,2024-2025,2024-09-28,16:00,2024-09-28T16:00:00Z,Novi Pazar,Radnicki 1923,1:0,2:0,2,0,2,H,29,"29,97"
+serbia1,Serbia,Serbia,2024-2025,2024-09-29,15:00,2024-09-29T15:00:00Z,Mladost,Partizan,1:2,1:3,1,3,4,A,12,"12,26,47,57"
+serbia1,Serbia,Serbia,2024-2025,2024-09-29,17:00,2024-09-29T17:00:00Z,Jedinstvo U.,Sp. Subotica,0:0,2:0,2,0,2,H,63,"63,92"
+serbia1,Serbia,Serbia,2024-2025,2024-09-29,13:00,2024-09-29T13:00:00Z,Tekstilac Odzaci,Napredak,0:0,0:0,0,0,0,D,,
+serbia1,Serbia,Serbia,2024-2025,2024-10-02,17:00,2024-10-02T17:00:00Z,Vojvodina,Novi Pazar,0:1,0:1,0,1,1,A,1,1
+serbia1,Serbia,Serbia,2024-2025,2024-10-04,15:30,2024-10-04T15:30:00Z,Radnicki Nis,OFK Beograd Mozzart Bet,1:0,1:1,1,1,2,D,23,"23,53"
+serbia1,Serbia,Serbia,2024-2025,2024-10-05,16:30,2024-10-05T16:30:00Z,Partizan,Tekstilac Odzaci,1:1,4:1,4,1,5,H,39,"39,46,52,61,89"
+serbia1,Serbia,Serbia,2024-2025,2024-10-05,12:00,2024-10-05T12:00:00Z,Radnicki 1923,Cukaricki,1:0,1:1,1,1,2,D,7,"7,84"
+serbia1,Serbia,Serbia,2024-2025,2024-10-05,14:00,2024-10-05T14:00:00Z,Zeleznicar Pancevo,Mladost,1:1,1:2,1,2,3,A,2,"2,39,58"
+serbia1,Serbia,Serbia,2024-2025,2024-10-06,19:00,2024-10-06T19:00:00Z,TSC,Jedinstvo U.,0:0,2:0,2,0,2,H,69,"69,74"
+serbia1,Serbia,Serbia,2024-2025,2024-10-06,17:00,2024-10-06T17:00:00Z,IMT Novi Beograd,Crvena zvezda,0:1,1:3,1,3,4,A,35,"35,56,65,92"
+serbia1,Serbia,Serbia,2024-2025,2024-10-06,12:00,2024-10-06T12:00:00Z,Napredak,Novi Pazar,0:1,2:1,2,1,3,H,45,"45,49,92"
+serbia1,Serbia,Serbia,2024-2025,2024-10-06,17:00,2024-10-06T17:00:00Z,Sp. Subotica,Vojvodina,0:2,0:4,0,4,4,A,6,"6,39,59,73"
+serbia1,Serbia,Serbia,2024-2025,2024-10-18,16:00,2024-10-18T16:00:00Z,Cukaricki,Napredak,0:0,0:0,0,0,0,D,,
+serbia1,Serbia,Serbia,2024-2025,2024-10-18,14:00,2024-10-18T14:00:00Z,Crvena zvezda,Radnicki Nis,3:0,5:1,5,1,6,H,4,"4,33,43,58,60,89"
+serbia1,Serbia,Serbia,2024-2025,2024-10-18,17:00,2024-10-18T17:00:00Z,TSC,Radnicki 1923,0:1,0:2,0,2,2,A,2,"2,84"
+serbia1,Serbia,Serbia,2024-2025,2024-10-19,16:00,2024-10-19T16:00:00Z,Jedinstvo U.,Vojvodina,1:0,1:1,1,1,2,D,28,"28,84"
+serbia1,Serbia,Serbia,2024-2025,2024-10-19,14:00,2024-10-19T14:00:00Z,Tekstilac Odzaci,Zeleznicar Pancevo,0:0,0:2,0,2,2,A,52,"52,94"
+serbia1,Serbia,Serbia,2024-2025,2024-10-19,12:00,2024-10-19T12:00:00Z,OFK Beograd Mozzart Bet,Sp. Subotica,1:0,1:1,1,1,2,D,9,"9,94"
+serbia1,Serbia,Serbia,2024-2025,2024-10-20,15:00,2024-10-20T15:00:00Z,Mladost,IMT Novi Beograd,1:0,1:0,1,0,1,H,33,33
+serbia1,Serbia,Serbia,2024-2025,2024-10-21,14:00,2024-10-21T14:00:00Z,Novi Pazar,Partizan,2:2,3:4,3,4,7,A,16,"16,21,38,41,74,84,93"
+serbia1,Serbia,Serbia,2024-2025,2024-10-25,14:30,2024-10-25T14:30:00Z,IMT Novi Beograd,Tekstilac Odzaci,1:0,3:0,3,0,3,H,32,"32,61,87"
+serbia1,Serbia,Serbia,2024-2025,2024-10-25,16:30,2024-10-25T16:30:00Z,Radnicki 1923,Jedinstvo U.,3:0,4:0,4,0,4,H,6,"6,15,33,53"
+serbia1,Serbia,Serbia,2024-2025,2024-10-26,18:00,2024-10-26T18:00:00Z,Vojvodina,OFK Beograd Mozzart Bet,1:1,2:1,2,1,3,H,1,"1,19,87"
+serbia1,Serbia,Serbia,2024-2025,2024-10-26,16:00,2024-10-26T16:00:00Z,Sp. Subotica,Crvena zvezda,0:2,1:5,1,5,6,A,18,"18,41,51,58,62,72"
+serbia1,Serbia,Serbia,2024-2025,2024-10-26,16:00,2024-10-26T16:00:00Z,Zeleznicar Pancevo,Novi Pazar,0:1,0:1,0,1,1,A,16,16
+serbia1,Serbia,Serbia,2024-2025,2024-10-26,13:55,2024-10-26T13:55:00Z,Partizan,Cukaricki,0:1,3:1,3,1,4,H,24,"24,54,65,89"
+serbia1,Serbia,Serbia,2024-2025,2024-10-27,18:00,2024-10-27T18:00:00Z,Napredak,TSC,0:2,0:3,0,3,3,A,20,"20,26,46"
+serbia1,Serbia,Serbia,2024-2025,2024-10-27,19:00,2024-10-27T19:00:00Z,Radnicki Nis,Mladost,1:0,1:1,1,1,2,D,24,"24,66"
+serbia1,Serbia,Serbia,2024-2025,2024-11-03,16:00,2024-11-03T16:00:00Z,Radnicki 1923,Napredak,0:0,1:0,1,0,1,H,87,87
+serbia1,Serbia,Serbia,2024-2025,2024-11-03,12:00,2024-11-03T12:00:00Z,Tekstilac Odzaci,Radnicki Nis,0:2,1:3,1,3,4,A,8,"8,35,58,91"
+serbia1,Serbia,Serbia,2024-2025,2024-11-03,12:00,2024-11-03T12:00:00Z,Novi Pazar,IMT Novi Beograd,3:1,3:1,3,1,4,H,25,"25,34,38,45"
+serbia1,Serbia,Serbia,2024-2025,2024-11-03,16:00,2024-11-03T16:00:00Z,Crvena zvezda,Vojvodina,3:0,3:0,3,0,3,H,20,"20,33,46"
+serbia1,Serbia,Serbia,2024-2025,2024-11-03,18:30,2024-11-03T18:30:00Z,TSC,Partizan,0:2,1:2,1,2,3,A,7,"7,18,74"
+serbia1,Serbia,Serbia,2024-2025,2024-11-04,15:30,2024-11-04T15:30:00Z,Mladost,Sp. Subotica,0:0,0:0,0,0,0,D,,
+serbia1,Serbia,Serbia,2024-2025,2024-11-04,17:30,2024-11-04T17:30:00Z,Jedinstvo U.,OFK Beograd Mozzart Bet,0:0,0:1,0,1,1,A,92,92
+serbia1,Serbia,Serbia,2024-2025,2024-11-04,17:30,2024-11-04T17:30:00Z,Cukaricki,Zeleznicar Pancevo,2:0,2:0,2,0,2,H,1,"1,32"
+serbia1,Serbia,Serbia,2024-2025,2024-11-09,15:00,2024-11-09T15:00:00Z,Sp. Subotica,Tekstilac Odzaci,0:0,1:0,1,0,1,H,59,59
+serbia1,Serbia,Serbia,2024-2025,2024-11-09,12:00,2024-11-09T12:00:00Z,Radnicki Nis,Novi Pazar,0:1,2:1,2,1,3,H,19,"19,85,88"
+serbia1,Serbia,Serbia,2024-2025,2024-11-09,14:00,2024-11-09T14:00:00Z,IMT Novi Beograd,Cukaricki,0:1,1:1,1,1,2,D,10,"10,93"
+serbia1,Serbia,Serbia,2024-2025,2024-11-09,17:30,2024-11-09T17:30:00Z,Vojvodina,Mladost,0:0,0:0,0,0,0,D,,
+serbia1,Serbia,Serbia,2024-2025,2024-11-10,12:00,2024-11-10T12:00:00Z,Napredak,Jedinstvo U.,1:1,2:1,2,1,3,H,32,"32,41,77"
+serbia1,Serbia,Serbia,2024-2025,2024-11-10,16:00,2024-11-10T16:00:00Z,OFK Beograd Mozzart Bet,Crvena zvezda,0:0,0:1,0,1,1,A,66,66
+serbia1,Serbia,Serbia,2024-2025,2024-11-10,14:00,2024-11-10T14:00:00Z,Partizan,Radnicki 1923,2:1,2:2,2,2,4,D,25,"25,33,38,83"
+serbia1,Serbia,Serbia,2024-2025,2024-11-10,14:00,2024-11-10T14:00:00Z,Zeleznicar Pancevo,TSC,0:3,3:3,3,3,6,D,11,"11,25,45,53,59,66"
+serbia1,Serbia,Serbia,2024-2025,2024-11-23,13:00,2024-11-23T13:00:00Z,Radnicki Nis,Cukaricki,2:1,2:2,2,2,4,D,32,"32,44,47,83"
+serbia1,Serbia,Serbia,2024-2025,2024-11-23,18:00,2024-11-23T18:00:00Z,Vojvodina,Tekstilac Odzaci,0:0,0:0,0,0,0,D,,
+serbia1,Serbia,Serbia,2024-2025,2024-11-23,14:00,2024-11-23T14:00:00Z,Sp. Subotica,Novi Pazar,0:1,1:1,1,1,2,D,45,"45,47"
+serbia1,Serbia,Serbia,2024-2025,2024-11-24,17:00,2024-11-24T17:00:00Z,Zeleznicar Pancevo,Radnicki 1923,0:0,1:1,1,1,2,D,75,"75,79"
+serbia1,Serbia,Serbia,2024-2025,2024-11-24,15:00,2024-11-24T15:00:00Z,Partizan,Napredak,0:0,0:0,0,0,0,D,,
+serbia1,Serbia,Serbia,2024-2025,2024-11-24,13:00,2024-11-24T13:00:00Z,OFK Beograd Mozzart Bet,Mladost,0:0,0:0,0,0,0,D,,
+serbia1,Serbia,Serbia,2024-2025,2024-11-29,15:30,2024-11-29T15:30:00Z,Cukaricki,Sp. Subotica,1:1,1:2,1,2,3,A,3,"3,15,59"
+serbia1,Serbia,Serbia,2024-2025,2024-11-29,13:30,2024-11-29T13:30:00Z,Novi Pazar,Vojvodina,0:1,0:4,0,4,4,A,19,"19,66,75,78"
+serbia1,Serbia,Serbia,2024-2025,2024-11-29,17:30,2024-11-29T17:30:00Z,Tekstilac Odzaci,OFK Beograd Mozzart Bet,1:0,2:0,2,0,2,H,26,"26,68"
+serbia1,Serbia,Serbia,2024-2025,2024-11-30,16:00,2024-11-30T16:00:00Z,Mladost,Crvena zvezda,0:1,0:2,0,2,2,A,14,"14,47"
+serbia1,Serbia,Serbia,2024-2025,2024-11-30,13:55,2024-11-30T13:55:00Z,Partizan,Jedinstvo U.,0:0,3:0,3,0,3,H,46,"46,49,53"
+serbia1,Serbia,Serbia,2024-2025,2024-11-30,13:00,2024-11-30T13:00:00Z,Radnicki 1923,IMT Novi Beograd,1:2,1:3,1,3,4,A,19,"19,21,38,64"
+serbia1,Serbia,Serbia,2024-2025,2024-11-30,13:00,2024-11-30T13:00:00Z,Napredak,Zeleznicar Pancevo,0:1,1:2,1,2,3,A,4,"4,55,61"
+serbia1,Serbia,Serbia,2024-2025,2024-12-01,16:00,2024-12-01T16:00:00Z,TSC,Radnicki Nis,1:1,4:1,4,1,5,H,9,"9,16,71,74,80"
+serbia1,Serbia,Serbia,2024-2025,2024-12-04,15:30,2024-12-04T15:30:00Z,Partizan,Radnicki Nis,2:1,3:1,3,1,4,H,3,"3,35,39,67"
+serbia1,Serbia,Serbia,2024-2025,2024-12-04,17:30,2024-12-04T17:30:00Z,Crvena zvezda,TSC,2:0,3:1,3,1,4,H,17,"17,38,62,80"
+serbia1,Serbia,Serbia,2024-2025,2024-12-07,16:00,2024-12-07T16:00:00Z,Crvena zvezda,Tekstilac Odzaci,3:0,6:0,6,0,6,H,10,"10,14,17,62,67,90"
+serbia1,Serbia,Serbia,2024-2025,2024-12-08,18:00,2024-12-08T18:00:00Z,Zeleznicar Pancevo,Partizan,0:0,0:1,0,1,1,A,66,66
+serbia1,Serbia,Serbia,2024-2025,2024-12-08,16:00,2024-12-08T16:00:00Z,Sp. Subotica,TSC,0:0,0:0,0,0,0,D,,
+serbia1,Serbia,Serbia,2024-2025,2024-12-08,12:00,2024-12-08T12:00:00Z,Jedinstvo U.,Mladost,1:1,1:2,1,2,3,A,24,"24,38,67"
+serbia1,Serbia,Serbia,2024-2025,2024-12-08,14:00,2024-12-08T14:00:00Z,Vojvodina,Cukaricki,0:0,0:1,0,1,1,A,56,56
+serbia1,Serbia,Serbia,2024-2025,2024-12-09,17:00,2024-12-09T17:00:00Z,Radnicki Nis,Radnicki 1923,0:1,1:2,1,2,3,A,22,"22,56,73"
+serbia1,Serbia,Serbia,2024-2025,2024-12-09,13:00,2024-12-09T13:00:00Z,OFK Beograd Mozzart Bet,Novi Pazar,0:0,1:1,1,1,2,D,60,"60,65"
+serbia1,Serbia,Serbia,2024-2025,2024-12-09,15:00,2024-12-09T15:00:00Z,IMT Novi Beograd,Napredak,1:2,3:2,3,2,5,H,27,"27,39,43,93,94"
+serbia1,Serbia,Serbia,2024-2025,2024-12-12,15:30,2024-12-12T15:30:00Z,Sp. Subotica,Partizan,1:1,2:1,2,1,3,H,17,"17,24,55"
+serbia1,Serbia,Serbia,2024-2025,2024-12-14,12:00,2024-12-14T12:00:00Z,Tekstilac Odzaci,Mladost,1:0,1:0,1,0,1,H,16,16
+serbia1,Serbia,Serbia,2024-2025,2024-12-14,15:00,2024-12-14T15:00:00Z,Zeleznicar Pancevo,Jedinstvo U.,2:0,6:0,6,0,6,H,26,"26,39,56,58,80,82"
+serbia1,Serbia,Serbia,2024-2025,2024-12-15,14:00,2024-12-15T14:00:00Z,Novi Pazar,Crvena zvezda,1:4,1:7,1,7,8,A,6,"6,11,15,18,34,48,71,90"
+serbia1,Serbia,Serbia,2024-2025,2024-12-15,12:00,2024-12-15T12:00:00Z,Napredak,Radnicki Nis,0:0,2:1,2,1,3,H,58,"58,63,78"
+serbia1,Serbia,Serbia,2024-2025,2024-12-15,15:30,2024-12-15T15:30:00Z,TSC,Vojvodina,0:2,1:3,1,3,4,A,22,"22,36,49,86"
+serbia1,Serbia,Serbia,2024-2025,2024-12-15,13:00,2024-12-15T13:00:00Z,Cukaricki,OFK Beograd Mozzart Bet,0:0,0:1,0,1,1,A,79,79
+serbia1,Serbia,Serbia,2024-2025,2024-12-16,18:00,2024-12-16T18:00:00Z,Partizan,IMT Novi Beograd,1:0,1:1,1,1,2,D,26,"26,67"
+serbia1,Serbia,Serbia,2024-2025,2024-12-16,16:00,2024-12-16T16:00:00Z,Radnicki 1923,Sp. Subotica,1:0,2:0,2,0,2,H,35,"35,93"
+serbia1,Serbia,Serbia,2024-2025,2024-12-18,15:00,2024-12-18T15:00:00Z,Jedinstvo U.,Crvena zvezda,0:1,0:4,0,4,4,A,39,"39,65,73,80"
+serbia1,Serbia,Serbia,2024-2025,2024-12-20,16:00,2024-12-20T16:00:00Z,Mladost,Novi Pazar,0:2,1:3,1,3,4,A,4,"4,34,52,90"
+serbia1,Serbia,Serbia,2024-2025,2024-12-21,13:00,2024-12-21T13:00:00Z,Vojvodina,Radnicki 1923,2:0,3:2,3,2,5,H,34,"34,45,54,67,80"
+serbia1,Serbia,Serbia,2024-2025,2024-12-21,15:00,2024-12-21T15:00:00Z,Radnicki Nis,Partizan,0:1,0:1,0,1,1,A,5,5
+serbia1,Serbia,Serbia,2024-2025,2024-12-21,12:00,2024-12-21T12:00:00Z,IMT Novi Beograd,Zeleznicar Pancevo,1:1,1:1,1,1,2,D,9,"9,35"
+serbia1,Serbia,Serbia,2024-2025,2024-12-22,12:00,2024-12-22T12:00:00Z,Jedinstvo U.,Tekstilac Odzaci,0:0,1:0,1,0,1,H,94,94
+serbia1,Serbia,Serbia,2024-2025,2024-12-22,16:00,2024-12-22T16:00:00Z,Sp. Subotica,Napredak,0:0,0:2,0,2,2,A,59,"59,71"
+serbia1,Serbia,Serbia,2024-2025,2024-12-22,14:00,2024-12-22T14:00:00Z,Crvena zvezda,Cukaricki,1:1,5:2,5,2,7,H,32,"32,46,57,62,69,79,84"
+serbia1,Serbia,Serbia,2024-2025,2024-12-23,13:30,2024-12-23T13:30:00Z,OFK Beograd Mozzart Bet,TSC,1:1,2:2,2,2,4,D,7,"7,34,56,87"
+serbia1,Serbia,Serbia,2024-2025,2024-12-26,12:00,2024-12-26T12:00:00Z,IMT Novi Beograd,TSC,0:2,0:2,0,2,2,A,18,"18,42"
+serbia1,Serbia,Serbia,2024-2025,2025-01-31,16:00,2025-01-31T16:00:00Z,Napredak,Vojvodina,1:0,1:1,1,1,2,D,43,"43,74"
+serbia1,Serbia,Serbia,2024-2025,2025-02-01,17:30,2025-02-01T17:30:00Z,Partizan,Sp. Subotica,0:2,2:2,2,2,4,D,28,"28,38,74,88"
+serbia1,Serbia,Serbia,2024-2025,2025-02-01,13:00,2025-02-01T13:00:00Z,Cukaricki,Mladost,0:0,0:0,0,0,0,D,,
+serbia1,Serbia,Serbia,2024-2025,2025-02-01,15:00,2025-02-01T15:00:00Z,Novi Pazar,Tekstilac Odzaci,1:2,2:3,2,3,5,A,8,"8,21,43,49,53"
+serbia1,Serbia,Serbia,2024-2025,2025-02-02,13:00,2025-02-02T13:00:00Z,IMT Novi Beograd,Jedinstvo U.,1:0,2:0,2,0,2,H,39,"39,67"
+serbia1,Serbia,Serbia,2024-2025,2025-02-02,15:00,2025-02-02T15:00:00Z,TSC,Crvena zvezda,0:1,1:2,1,2,3,A,29,"29,81,98"
+serbia1,Serbia,Serbia,2024-2025,2025-02-02,16:00,2025-02-02T16:00:00Z,Zeleznicar Pancevo,Radnicki Nis,0:0,0:0,0,0,0,D,,
+serbia1,Serbia,Serbia,2024-2025,2025-02-03,16:00,2025-02-03T16:00:00Z,Radnicki 1923,OFK Beograd Mozzart Bet,0:0,2:0,2,0,2,H,73,"73,77"
+serbia1,Serbia,Serbia,2024-2025,2025-02-07,14:00,2025-02-07T14:00:00Z,Tekstilac Odzaci,Cukaricki,0:1,0:1,0,1,1,A,13,13
+serbia1,Serbia,Serbia,2024-2025,2025-02-08,17:30,2025-02-08T17:30:00Z,Vojvodina,Partizan,0:0,0:0,0,0,0,D,,
+serbia1,Serbia,Serbia,2024-2025,2025-02-08,13:00,2025-02-08T13:00:00Z,Mladost,TSC,1:0,4:1,4,1,5,H,32,"32,50,58,70,78"
+serbia1,Serbia,Serbia,2024-2025,2025-02-08,15:00,2025-02-08T15:00:00Z,Crvena zvezda,Radnicki 1923,2:0,6:0,6,0,6,H,32,"32,40,48,56,62,65"
+serbia1,Serbia,Serbia,2024-2025,2025-02-09,17:30,2025-02-09T17:30:00Z,Sp. Subotica,Zeleznicar Pancevo,0:0,0:0,0,0,0,D,,
+serbia1,Serbia,Serbia,2024-2025,2025-02-09,17:00,2025-02-09T17:00:00Z,Radnicki Nis,IMT Novi Beograd,0:0,3:0,3,0,3,H,66,"66,83,96"
+serbia1,Serbia,Serbia,2024-2025,2025-02-09,15:00,2025-02-09T15:00:00Z,OFK Beograd Mozzart Bet,Napredak,0:0,0:2,0,2,2,A,76,"76,80"
+serbia1,Serbia,Serbia,2024-2025,2025-02-09,13:00,2025-02-09T13:00:00Z,Jedinstvo U.,Novi Pazar,0:1,0:1,0,1,1,A,40,40
+serbia1,Serbia,Serbia,2024-2025,2025-02-15,12:00,2025-02-15T12:00:00Z,IMT Novi Beograd,Sp. Subotica,1:0,1:2,1,2,3,A,18,"18,75,94"
+serbia1,Serbia,Serbia,2024-2025,2025-02-15,13:00,2025-02-15T13:00:00Z,Partizan,OFK Beograd Mozzart Bet,3:0,4:1,4,1,5,H,3,"3,16,36,52,76"
+serbia1,Serbia,Serbia,2024-2025,2025-02-15,14:00,2025-02-15T14:00:00Z,Napredak,Crvena zvezda,0:2,0:4,0,4,4,A,11,"11,31,60,65"
+serbia1,Serbia,Serbia,2024-2025,2025-02-16,12:00,2025-02-16T12:00:00Z,Radnicki 1923,Mladost,0:0,1:0,1,0,1,H,74,74
+serbia1,Serbia,Serbia,2024-2025,2025-02-16,16:00,2025-02-16T16:00:00Z,TSC,Tekstilac Odzaci,0:0,1:2,1,2,3,A,56,"56,74,84"
+serbia1,Serbia,Serbia,2024-2025,2025-02-16,12:55,2025-02-16T12:55:00Z,Radnicki Nis,Jedinstvo U.,0:2,1:4,1,4,5,A,6,"6,43,51,59,76"
+serbia1,Serbia,Serbia,2024-2025,2025-02-17,14:00,2025-02-17T14:00:00Z,Cukaricki,Novi Pazar,1:0,1:1,1,1,2,D,34,"34,89"
+serbia1,Serbia,Serbia,2024-2025,2025-02-17,16:00,2025-02-17T16:00:00Z,Zeleznicar Pancevo,Vojvodina,0:1,1:1,1,1,2,D,30,"30,94"
+serbia1,Serbia,Serbia,2024-2025,2025-02-21,15:00,2025-02-21T15:00:00Z,Tekstilac Odzaci,Radnicki 1923,0:0,0:1,0,1,1,A,82,82
+serbia1,Serbia,Serbia,2024-2025,2025-02-21,14:00,2025-02-21T14:00:00Z,Sp. Subotica,Radnicki Nis,1:0,1:1,1,1,2,D,30,"30,68"
+serbia1,Serbia,Serbia,2024-2025,2025-02-22,15:00,2025-02-22T15:00:00Z,Crvena zvezda,Partizan,0:1,3:3,3,3,6,D,8,"8,46,51,59,62,95"
+serbia1,Serbia,Serbia,2024-2025,2025-02-22,12:00,2025-02-22T12:00:00Z,Vojvodina,IMT Novi Beograd,0:0,0:1,0,1,1,A,95,95
+serbia1,Serbia,Serbia,2024-2025,2025-02-23,19:00,2025-02-23T19:00:00Z,Jedinstvo U.,Cukaricki,0:1,0:1,0,1,1,A,43,43
+serbia1,Serbia,Serbia,2024-2025,2025-02-23,16:00,2025-02-23T16:00:00Z,Mladost,Napredak,0:0,1:0,1,0,1,H,52,52
+serbia1,Serbia,Serbia,2024-2025,2025-02-24,15:30,2025-02-24T15:30:00Z,Novi Pazar,TSC,0:0,2:1,2,1,3,H,51,"51,75,77"
+serbia1,Serbia,Serbia,2024-2025,2025-02-26,17:05,2025-02-26T17:05:00Z,Partizan,Mladost,1:0,2:0,2,0,2,H,36,"36,76"
+serbia1,Serbia,Serbia,2024-2025,2025-02-26,18:30,2025-02-26T18:30:00Z,IMT Novi Beograd,OFK Beograd Mozzart Bet,0:0,1:1,1,1,2,D,47,"47,83"
+serbia1,Serbia,Serbia,2024-2025,2025-02-26,17:30,2025-02-26T17:30:00Z,Radnicki Nis,Vojvodina,1:1,1:4,1,4,5,A,20,"20,47,61,88,90"
+serbia1,Serbia,Serbia,2024-2025,2025-02-26,15:00,2025-02-26T15:00:00Z,Zeleznicar Pancevo,Crvena zvezda,1:2,1:3,1,3,4,A,12,"12,18,48,97"
+serbia1,Serbia,Serbia,2024-2025,2025-02-26,12:00,2025-02-26T12:00:00Z,Sp. Subotica,Jedinstvo U.,0:0,1:0,1,0,1,H,78,78
+serbia1,Serbia,Serbia,2024-2025,2025-02-27,17:30,2025-02-27T17:30:00Z,Radnicki 1923,Novi Pazar,0:0,2:0,2,0,2,H,56,"56,80"
+serbia1,Serbia,Serbia,2024-2025,2025-02-27,18:00,2025-02-27T18:00:00Z,TSC,Cukaricki,1:0,2:1,2,1,3,H,31,"31,54,61"
+serbia1,Serbia,Serbia,2024-2025,2025-02-27,16:00,2025-02-27T16:00:00Z,Napredak,Tekstilac Odzaci,1:1,1:1,1,1,2,D,26,"26,41"
+serbia1,Serbia,Serbia,2024-2025,2025-03-02,13:00,2025-03-02T13:00:00Z,Tekstilac Odzaci,Partizan,0:2,1:4,1,4,5,A,32,"32,36,61,64,82"
+serbia1,Serbia,Serbia,2024-2025,2025-03-02,16:00,2025-03-02T16:00:00Z,Vojvodina,Sp. Subotica,0:1,1:3,1,3,4,A,37,"37,48,57,80"
+serbia1,Serbia,Serbia,2024-2025,2025-03-02,12:00,2025-03-02T12:00:00Z,OFK Beograd Mozzart Bet,Radnicki Nis,1:0,2:0,2,0,2,H,28,"28,79"
+serbia1,Serbia,Serbia,2024-2025,2025-03-02,15:00,2025-03-02T15:00:00Z,Crvena zvezda,IMT Novi Beograd,1:0,4:0,4,0,4,H,20,"20,46,70,81"
+serbia1,Serbia,Serbia,2024-2025,2025-03-03,15:30,2025-03-03T15:30:00Z,Novi Pazar,Napredak,2:0,2:0,2,0,2,H,23,"23,45"
+serbia1,Serbia,Serbia,2024-2025,2025-03-03,17:30,2025-03-03T17:30:00Z,Mladost,Zeleznicar Pancevo,1:1,1:1,1,1,2,D,27,"27,28"
+serbia1,Serbia,Serbia,2024-2025,2025-03-03,13:00,2025-03-03T13:00:00Z,Jedinstvo U.,TSC,2:0,4:1,4,1,5,H,7,"7,44,68,75,85"
+serbia1,Serbia,Serbia,2024-2025,2025-03-03,19:00,2025-03-03T19:00:00Z,Cukaricki,Radnicki 1923,0:0,1:1,1,1,2,D,65,"65,94"
+serbia1,Serbia,Serbia,2024-2025,2025-03-07,19:00,2025-03-07T19:00:00Z,Zeleznicar Pancevo,Tekstilac Odzaci,1:0,3:0,3,0,3,H,21,"21,54,90"
+serbia1,Serbia,Serbia,2024-2025,2025-03-07,17:00,2025-03-07T17:00:00Z,Sp. Subotica,OFK Beograd Mozzart Bet,0:1,0:1,0,1,1,A,21,21
+serbia1,Serbia,Serbia,2024-2025,2025-03-08,18:00,2025-03-08T18:00:00Z,Radnicki 1923,TSC,0:1,1:3,1,3,4,A,9,"9,50,55,73"
+serbia1,Serbia,Serbia,2024-2025,2025-03-08,12:00,2025-03-08T12:00:00Z,Napredak,Cukaricki,2:0,2:1,2,1,3,H,5,"5,29,60"
+serbia1,Serbia,Serbia,2024-2025,2025-03-08,15:00,2025-03-08T15:00:00Z,Radnicki Nis,Crvena zvezda,0:2,0:3,0,3,3,A,10,"10,23,71"
+serbia1,Serbia,Serbia,2024-2025,2025-03-08,17:05,2025-03-08T17:05:00Z,Partizan,Novi Pazar,2:0,3:2,3,2,5,H,5,"5,30,68,71,83"
+serbia1,Serbia,Serbia,2024-2025,2025-03-09,16:00,2025-03-09T16:00:00Z,Vojvodina,Jedinstvo U.,0:0,1:0,1,0,1,H,73,73
+serbia1,Serbia,Serbia,2024-2025,2025-03-09,14:00,2025-03-09T14:00:00Z,IMT Novi Beograd,Mladost,2:0,3:0,3,0,3,H,12,"12,42,77"
+serbia1,Serbia,Serbia,2024-2025,2025-03-12,13:00,2025-03-12T13:00:00Z,OFK Beograd Mozzart Bet,Zeleznicar Pancevo,1:1,1:2,1,2,3,A,15,"15,34,53"
+serbia1,Serbia,Serbia,2024-2025,2025-03-14,18:00,2025-03-14T18:00:00Z,Jedinstvo U.,Radnicki 1923,2:1,2:2,2,2,4,D,16,"16,38,45,57"
+serbia1,Serbia,Serbia,2024-2025,2025-03-15,13:00,2025-03-15T13:00:00Z,Tekstilac Odzaci,IMT Novi Beograd,0:0,1:2,1,2,3,A,51,"51,60,94"
+serbia1,Serbia,Serbia,2024-2025,2025-03-16,17:05,2025-03-16T17:05:00Z,Cukaricki,Partizan,0:1,0:1,0,1,1,A,45,45
+serbia1,Serbia,Serbia,2024-2025,2025-03-16,19:00,2025-03-16T19:00:00Z,Mladost,Radnicki Nis,1:0,1:1,1,1,2,D,21,"21,81"
+serbia1,Serbia,Serbia,2024-2025,2025-03-16,15:00,2025-03-16T15:00:00Z,Crvena zvezda,Sp. Subotica,0:0,2:1,2,1,3,H,60,"60,73,107"
+serbia1,Serbia,Serbia,2024-2025,2025-03-16,12:00,2025-03-16T12:00:00Z,TSC,Napredak,2:2,4:2,4,2,6,H,15,"15,20,36,40,56,60"
+serbia1,Serbia,Serbia,2024-2025,2025-03-16,15:30,2025-03-16T15:30:00Z,OFK Beograd Mozzart Bet,Vojvodina,2:1,3:1,3,1,4,H,4,"4,34,45,48"
+serbia1,Serbia,Serbia,2024-2025,2025-03-17,18:00,2025-03-17T18:00:00Z,Novi Pazar,Zeleznicar Pancevo,1:0,3:1,3,1,4,H,39,"39,68,76,88"
+serbia1,Serbia,Serbia,2024-2025,2025-03-28,17:00,2025-03-28T17:00:00Z,IMT Novi Beograd,Novi Pazar,0:0,0:0,0,0,0,D,,
+serbia1,Serbia,Serbia,2024-2025,2025-03-29,14:30,2025-03-29T14:30:00Z,Radnicki Nis,Tekstilac Odzaci,1:2,1:2,1,2,3,A,7,"7,17,42"
+serbia1,Serbia,Serbia,2024-2025,2025-03-29,19:00,2025-03-29T19:00:00Z,Napredak,Radnicki 1923,0:0,1:0,1,0,1,H,60,60
+serbia1,Serbia,Serbia,2024-2025,2025-03-29,18:00,2025-03-29T18:00:00Z,Vojvodina,Crvena zvezda,2:1,3:5,3,5,8,A,20,"20,37,40,49,51,69,77,81"
+serbia1,Serbia,Serbia,2024-2025,2025-03-29,15:30,2025-03-29T15:30:00Z,Partizan,TSC,0:0,0:0,0,0,0,D,,
+serbia1,Serbia,Serbia,2024-2025,2025-03-30,13:00,2025-03-30T13:00:00Z,OFK Beograd Mozzart Bet,Jedinstvo U.,0:0,3:0,3,0,3,H,62,"62,65,90"
+serbia1,Serbia,Serbia,2024-2025,2025-03-30,17:30,2025-03-30T17:30:00Z,Zeleznicar Pancevo,Cukaricki,1:1,1:2,1,2,3,A,8,"8,38,93"
+serbia1,Serbia,Serbia,2024-2025,2025-03-30,14:30,2025-03-30T14:30:00Z,Sp. Subotica,Mladost,0:0,0:0,0,0,0,D,,
+serbia1,Serbia,Serbia,2024-2025,2025-04-05,15:30,2025-04-05T15:30:00Z,Tekstilac Odzaci,Sp. Subotica,1:0,2:0,2,0,2,H,39,"39,92"
+serbia1,Serbia,Serbia,2024-2025,2025-04-06,15:00,2025-04-06T15:00:00Z,Crvena zvezda,OFK Beograd Mozzart Bet,3:0,3:1,3,1,4,H,2,"2,9,11,88"
+serbia1,Serbia,Serbia,2024-2025,2025-04-06,13:00,2025-04-06T13:00:00Z,Radnicki 1923,Partizan,0:0,0:2,0,2,2,A,67,"67,74"
+serbia1,Serbia,Serbia,2024-2025,2025-04-06,18:00,2025-04-06T18:00:00Z,Jedinstvo U.,Napredak,0:0,0:0,0,0,0,D,,
+serbia1,Serbia,Serbia,2024-2025,2025-04-07,16:00,2025-04-07T16:00:00Z,Cukaricki,IMT Novi Beograd,0:1,0:2,0,2,2,A,39,"39,76"
+serbia1,Serbia,Serbia,2024-2025,2025-04-07,16:00,2025-04-07T16:00:00Z,TSC,Zeleznicar Pancevo,1:0,1:0,1,0,1,H,32,32
+serbia1,Serbia,Serbia,2024-2025,2025-04-07,16:00,2025-04-07T16:00:00Z,Novi Pazar,Radnicki Nis,1:1,3:3,3,3,6,D,14,"14,52,60,68,73,94"
+serbia1,Serbia,Serbia,2024-2025,2025-04-07,16:00,2025-04-07T16:00:00Z,Mladost,Vojvodina,0:2,1:3,1,3,4,A,21,"21,33,50,92"
+serbia1,Serbia,Serbia,2025-2026,2025-07-19,18:00,2025-07-19T18:00:00Z,Cukaricki,Napredak,0:0,1:0,1,0,1,H,75,75
+serbia1,Serbia,Serbia,2025-2026,2025-07-19,18:00,2025-07-19T18:00:00Z,Crvena zvezda,Javor,2:0,4:0,4,0,4,H,6,"6,40,57,77"
+serbia1,Serbia,Serbia,2025-2026,2025-07-20,18:00,2025-07-20T18:00:00Z,Mladost,IMT Novi Beograd,1:1,1:1,1,1,2,D,15,"15,42"
+serbia1,Serbia,Serbia,2025-2026,2025-07-20,18:00,2025-07-20T18:00:00Z,Vojvodina,Radnik,1:0,2:0,2,0,2,H,5,"5,57"
+serbia1,Serbia,Serbia,2025-2026,2025-07-20,18:00,2025-07-20T18:00:00Z,TSC,Radnicki Nis,1:1,2:1,2,1,3,H,15,"15,48,49"
+serbia1,Serbia,Serbia,2025-2026,2025-07-20,18:00,2025-07-20T18:00:00Z,Zeleznicar Pancevo,Partizan,0:0,0:1,0,1,1,A,97,97
+serbia1,Serbia,Serbia,2025-2026,2025-07-21,18:00,2025-07-21T18:00:00Z,OFK Beograd Mozzart Bet,Sp. Subotica,1:1,1:3,1,3,4,A,45,"45,49,69,76"
+serbia1,Serbia,Serbia,2025-2026,2025-07-26,18:00,2025-07-26T18:00:00Z,Radnik,TSC,0:0,0:0,0,0,0,D,,
+serbia1,Serbia,Serbia,2025-2026,2025-07-26,18:00,2025-07-26T18:00:00Z,Radnicki Nis,Mladost,1:0,3:1,3,1,4,H,48,"48,53,58,72"
+serbia1,Serbia,Serbia,2025-2026,2025-07-26,18:00,2025-07-26T18:00:00Z,Crvena zvezda,OFK Beograd Mozzart Bet,2:0,7:1,7,1,8,H,23,"23,43,48,53,56,65,70,89"
+serbia1,Serbia,Serbia,2025-2026,2025-07-27,17:00,2025-07-27T17:00:00Z,Napredak,Novi Pazar,1:0,2:2,2,2,4,D,26,"26,50,53,58"
+serbia1,Serbia,Serbia,2025-2026,2025-07-27,18:00,2025-07-27T18:00:00Z,Radnicki 1923,Zeleznicar Pancevo,1:0,1:1,1,1,2,D,8,"8,85"
+serbia1,Serbia,Serbia,2025-2026,2025-07-27,19:00,2025-07-27T19:00:00Z,Sp. Subotica,Vojvodina,0:1,1:3,1,3,4,A,45,"45,59,89,93"
+serbia1,Serbia,Serbia,2025-2026,2025-07-27,18:00,2025-07-27T18:00:00Z,IMT Novi Beograd,Cukaricki,1:3,1:3,1,3,4,A,21,"21,41,44,47"
+serbia1,Serbia,Serbia,2025-2026,2025-08-02,18:00,2025-08-02T18:00:00Z,OFK Beograd Mozzart Bet,Javor,0:0,1:0,1,0,1,H,97,97
+serbia1,Serbia,Serbia,2025-2026,2025-08-02,18:00,2025-08-02T18:00:00Z,TSC,Sp. Subotica,0:0,2:0,2,0,2,H,62,"62,96"
+serbia1,Serbia,Serbia,2025-2026,2025-08-02,18:00,2025-08-02T18:00:00Z,Mladost,Radnik,1:0,1:0,1,0,1,H,6,6
+serbia1,Serbia,Serbia,2025-2026,2025-08-03,17:00,2025-08-03T17:00:00Z,Cukaricki,Radnicki Nis,1:0,1:1,1,1,2,D,39,"39,95"
+serbia1,Serbia,Serbia,2025-2026,2025-08-03,19:00,2025-08-03T19:00:00Z,Partizan,Radnicki 1923,0:1,2:1,2,1,3,H,48,"48,53,93"
+serbia1,Serbia,Serbia,2025-2026,2025-08-04,17:00,2025-08-04T17:00:00Z,Zeleznicar Pancevo,Napredak,0:0,0:0,0,0,0,D,,
+serbia1,Serbia,Serbia,2025-2026,2025-08-04,17:00,2025-08-04T17:00:00Z,Novi Pazar,IMT Novi Beograd,0:1,1:2,1,2,3,A,35,"35,88,94"
+serbia1,Serbia,Serbia,2025-2026,2025-08-09,19:00,2025-08-09T19:00:00Z,OFK Beograd Mozzart Bet,Vojvodina,1:1,1:2,1,2,3,A,28,"28,35,52"
+serbia1,Serbia,Serbia,2025-2026,2025-08-09,18:00,2025-08-09T18:00:00Z,Sp. Subotica,Mladost,1:0,1:1,1,1,2,D,18,"18,51"
+serbia1,Serbia,Serbia,2025-2026,2025-08-09,17:00,2025-08-09T17:00:00Z,Radnik,Cukaricki,2:0,3:1,3,1,4,H,36,"36,38,88,92"
+serbia1,Serbia,Serbia,2025-2026,2025-08-09,18:00,2025-08-09T18:00:00Z,Crvena zvezda,TSC,1:0,1:0,1,0,1,H,32,32
+serbia1,Serbia,Serbia,2025-2026,2025-08-10,18:00,2025-08-10T18:00:00Z,Radnicki Nis,Novi Pazar,2:1,2:3,2,3,5,A,10,"10,40,47,90,92"
+serbia1,Serbia,Serbia,2025-2026,2025-08-10,18:30,2025-08-10T18:30:00Z,Napredak,Partizan,0:3,2:7,2,7,9,A,31,"31,38,40,53,54,57,60,85,90"
+serbia1,Serbia,Serbia,2025-2026,2025-08-11,17:00,2025-08-11T17:00:00Z,Javor,Radnicki 1923,2:0,2:2,2,2,4,D,17,"17,27,48,58"
+serbia1,Serbia,Serbia,2025-2026,2025-08-11,17:00,2025-08-11T17:00:00Z,IMT Novi Beograd,Zeleznicar Pancevo,0:3,1:4,1,4,5,A,16,"16,27,35,72,74"
+serbia1,Serbia,Serbia,2025-2026,2025-08-15,18:00,2025-08-15T18:00:00Z,Cukaricki,Sp. Subotica,1:0,2:1,2,1,3,H,35,"35,73,76"
+serbia1,Serbia,Serbia,2025-2026,2025-08-15,18:00,2025-08-15T18:00:00Z,Mladost,Crvena zvezda,0:1,1:4,1,4,5,A,48,"48,67,78,83,87"
+serbia1,Serbia,Serbia,2025-2026,2025-08-16,18:00,2025-08-16T18:00:00Z,Vojvodina,Javor,0:0,2:2,2,2,4,D,72,"72,78,84,89"
+serbia1,Serbia,Serbia,2025-2026,2025-08-16,17:00,2025-08-16T17:00:00Z,Novi Pazar,Radnik,1:0,2:0,2,0,2,H,23,"23,56"
+serbia1,Serbia,Serbia,2025-2026,2025-08-17,17:00,2025-08-17T17:00:00Z,TSC,OFK Beograd Mozzart Bet,1:0,1:3,1,3,4,A,36,"36,47,69,88"
+serbia1,Serbia,Serbia,2025-2026,2025-08-17,17:00,2025-08-17T17:00:00Z,Radnicki 1923,Napredak,0:0,0:0,0,0,0,D,,
+serbia1,Serbia,Serbia,2025-2026,2025-08-17,17:30,2025-08-17T17:30:00Z,Zeleznicar Pancevo,Radnicki Nis,2:0,3:0,3,0,3,H,37,"37,40,50"
+serbia1,Serbia,Serbia,2025-2026,2025-08-18,17:00,2025-08-18T17:00:00Z,Partizan,IMT Novi Beograd,3:0,5:1,5,1,6,H,21,"21,28,40,51,75,83"
+serbia1,Serbia,Serbia,2025-2026,2025-08-22,17:00,2025-08-22T17:00:00Z,Javor,Napredak,0:0,0:0,0,0,0,D,,
+serbia1,Serbia,Serbia,2025-2026,2025-08-23,17:00,2025-08-23T17:00:00Z,OFK Beograd Mozzart Bet,Mladost,1:1,1:1,1,1,2,D,18,"18,38"
+serbia1,Serbia,Serbia,2025-2026,2025-08-23,19:00,2025-08-23T19:00:00Z,Vojvodina,TSC,2:0,2:0,2,0,2,H,1,"1,21"
+serbia1,Serbia,Serbia,2025-2026,2025-08-24,17:15,2025-08-24T17:15:00Z,IMT Novi Beograd,Radnicki 1923,1:0,2:0,2,0,2,H,32,"32,72"
+serbia1,Serbia,Serbia,2025-2026,2025-08-24,18:00,2025-08-24T18:00:00Z,Sp. Subotica,Novi Pazar,0:1,1:1,1,1,2,D,23,"23,95"
+serbia1,Serbia,Serbia,2025-2026,2025-08-24,17:30,2025-08-24T17:30:00Z,Radnicki Nis,Partizan,1:1,2:2,2,2,4,D,17,"17,37,73,76"
+serbia1,Serbia,Serbia,2025-2026,2025-08-24,17:00,2025-08-24T17:00:00Z,Radnik,Zeleznicar Pancevo,0:0,1:2,1,2,3,A,48,"48,72,88"
+serbia1,Serbia,Serbia,2025-2026,2025-08-29,19:00,2025-08-29T19:00:00Z,Cukaricki,OFK Beograd Mozzart Bet,0:2,1:3,1,3,4,A,18,"18,43,51,53"
+serbia1,Serbia,Serbia,2025-2026,2025-08-30,19:00,2025-08-30T19:00:00Z,Mladost,Vojvodina,0:0,0:0,0,0,0,D,,
+serbia1,Serbia,Serbia,2025-2026,2025-08-30,17:30,2025-08-30T17:30:00Z,Partizan,Radnik,0:0,2:0,2,0,2,H,71,"71,91"
+serbia1,Serbia,Serbia,2025-2026,2025-08-30,17:00,2025-08-30T17:00:00Z,TSC,Javor,1:0,2:2,2,2,4,D,40,"40,52,72,95"
+serbia1,Serbia,Serbia,2025-2026,2025-08-31,19:00,2025-08-31T19:00:00Z,Zeleznicar Pancevo,Sp. Subotica,0:0,1:1,1,1,2,D,78,"78,96"
+serbia1,Serbia,Serbia,2025-2026,2025-08-31,19:00,2025-08-31T19:00:00Z,Napredak,IMT Novi Beograd,1:0,3:1,3,1,4,H,43,"43,53,66,70"
+serbia1,Serbia,Serbia,2025-2026,2025-08-31,19:00,2025-08-31T19:00:00Z,Radnicki 1923,Radnicki Nis,0:0,1:0,1,0,1,H,53,53
+serbia1,Serbia,Serbia,2025-2026,2025-08-31,17:30,2025-08-31T17:30:00Z,Novi Pazar,Crvena zvezda,0:2,1:5,1,5,6,A,2,"2,18,52,62,85,87"
+serbia1,Serbia,Serbia,2025-2026,2025-09-13,17:30,2025-09-13T17:30:00Z,OFK Beograd Mozzart Bet,Novi Pazar,0:0,0:2,0,2,2,A,52,"52,91"
+serbia1,Serbia,Serbia,2025-2026,2025-09-13,16:00,2025-09-13T16:00:00Z,Radnik,Radnicki 1923,2:0,2:3,2,3,5,A,26,"26,33,62,65,96"
+serbia1,Serbia,Serbia,2025-2026,2025-09-13,16:00,2025-09-13T16:00:00Z,Javor,IMT Novi Beograd,0:0,2:0,2,0,2,H,67,"67,85"
+serbia1,Serbia,Serbia,2025-2026,2025-09-13,18:00,2025-09-13T18:00:00Z,Vojvodina,Cukaricki,0:0,3:1,3,1,4,H,54,"54,70,71,86"
+serbia1,Serbia,Serbia,2025-2026,2025-09-14,13:00,2025-09-14T13:00:00Z,Radnicki Nis,Napredak,2:0,3:0,3,0,3,H,19,"19,22,60"
+serbia1,Serbia,Serbia,2025-2026,2025-09-14,15:00,2025-09-14T15:00:00Z,Crvena zvezda,Zeleznicar Pancevo,4:0,7:1,7,1,8,H,3,"3,19,40,43,63,71,82,87"
+serbia1,Serbia,Serbia,2025-2026,2025-09-14,15:00,2025-09-14T15:00:00Z,TSC,Mladost,0:0,1:0,1,0,1,H,85,85
+serbia1,Serbia,Serbia,2025-2026,2025-09-14,17:30,2025-09-14T17:30:00Z,Sp. Subotica,Partizan,0:2,2:5,2,5,7,A,21,"21,37,64,68,71,78,89"
+serbia1,Serbia,Serbia,2025-2026,2025-09-19,17:00,2025-09-19T17:00:00Z,Napredak,Radnik,1:3,1:3,1,3,4,A,3,"3,13,39,49"
+serbia1,Serbia,Serbia,2025-2026,2025-09-20,15:30,2025-09-20T15:30:00Z,Novi Pazar,Vojvodina,1:0,1:0,1,0,1,H,3,3
+serbia1,Serbia,Serbia,2025-2026,2025-09-20,13:00,2025-09-20T13:00:00Z,Radnicki 1923,Sp. Subotica,1:0,2:0,2,0,2,H,18,"18,82"
+serbia1,Serbia,Serbia,2025-2026,2025-09-20,17:30,2025-09-20T17:30:00Z,Zeleznicar Pancevo,OFK Beograd Mozzart Bet,1:1,1:3,1,3,4,A,17,"17,31,51,97"
+serbia1,Serbia,Serbia,2025-2026,2025-09-20,17:00,2025-09-20T17:00:00Z,Partizan,Crvena zvezda,0:1,1:2,1,2,3,A,28,"28,60,74"
+serbia1,Serbia,Serbia,2025-2026,2025-09-21,15:00,2025-09-21T15:00:00Z,IMT Novi Beograd,Radnicki Nis,0:0,1:0,1,0,1,H,57,57
+serbia1,Serbia,Serbia,2025-2026,2025-09-21,16:00,2025-09-21T16:00:00Z,Cukaricki,TSC,2:1,4:2,4,2,6,H,14,"14,23,29,55,76,93"
+serbia1,Serbia,Serbia,2025-2026,2025-09-21,16:45,2025-09-21T16:45:00Z,Mladost,Javor,1:1,2:1,2,1,3,H,10,"10,31,81"
+serbia1,Serbia,Serbia,2025-2026,2025-09-24,16:00,2025-09-24T16:00:00Z,Novi Pazar,Radnicki 1923,0:1,1:1,1,1,2,D,42,"42,82"
+serbia1,Serbia,Serbia,2025-2026,2025-09-26,16:00,2025-09-26T16:00:00Z,Radnik,IMT Novi Beograd,2:0,2:0,2,0,2,H,4,"4,27"
+serbia1,Serbia,Serbia,2025-2026,2025-09-27,17:30,2025-09-27T17:30:00Z,Vojvodina,Zeleznicar Pancevo,0:1,1:1,1,1,2,D,27,"27,63"
+serbia1,Serbia,Serbia,2025-2026,2025-09-27,15:30,2025-09-27T15:30:00Z,Javor,Radnicki Nis,1:0,2:1,2,1,3,H,28,"28,67,86"
+serbia1,Serbia,Serbia,2025-2026,2025-09-27,16:30,2025-09-27T16:30:00Z,OFK Beograd Mozzart Bet,Partizan,0:1,0:2,0,2,2,A,43,"43,77"
+serbia1,Serbia,Serbia,2025-2026,2025-09-28,15:00,2025-09-28T15:00:00Z,Sp. Subotica,Napredak,1:0,2:1,2,1,3,H,3,"3,66,84"
+serbia1,Serbia,Serbia,2025-2026,2025-09-28,14:00,2025-09-28T14:00:00Z,TSC,Novi Pazar,0:0,1:0,1,0,1,H,58,58
+serbia1,Serbia,Serbia,2025-2026,2025-09-28,17:00,2025-09-28T17:00:00Z,Crvena zvezda,Radnicki 1923,0:1,2:1,2,1,3,H,21,"21,90,96"
+serbia1,Serbia,Serbia,2025-2026,2025-09-28,15:00,2025-09-28T15:00:00Z,Mladost,Cukaricki,1:0,1:1,1,1,2,D,37,"37,93"
+serbia1,Serbia,Serbia,2025-2026,2025-10-04,15:00,2025-10-04T15:00:00Z,Radnicki Nis,Radnik,3:1,4:2,4,2,6,H,19,"19,27,33,42,48,69"
+serbia1,Serbia,Serbia,2025-2026,2025-10-04,16:30,2025-10-04T16:30:00Z,Zeleznicar Pancevo,TSC,1:0,1:0,1,0,1,H,36,36
+serbia1,Serbia,Serbia,2025-2026,2025-10-04,14:30,2025-10-04T14:30:00Z,Novi Pazar,Mladost,1:0,1:0,1,0,1,H,44,44
+serbia1,Serbia,Serbia,2025-2026,2025-10-04,15:30,2025-10-04T15:30:00Z,Radnicki 1923,OFK Beograd Mozzart Bet,0:1,0:2,0,2,2,A,5,"5,76"
+serbia1,Serbia,Serbia,2025-2026,2025-10-04,18:30,2025-10-04T18:30:00Z,Partizan,Vojvodina,1:0,1:0,1,0,1,H,18,18
+serbia1,Serbia,Serbia,2025-2026,2025-10-05,17:00,2025-10-05T17:00:00Z,Napredak,Crvena zvezda,0:1,0:3,0,3,3,A,49,"49,82,91"
+serbia1,Serbia,Serbia,2025-2026,2025-10-05,15:00,2025-10-05T15:00:00Z,IMT Novi Beograd,Sp. Subotica,0:0,1:0,1,0,1,H,96,96
+serbia1,Serbia,Serbia,2025-2026,2025-10-05,13:30,2025-10-05T13:30:00Z,Cukaricki,Javor,1:0,1:0,1,0,1,H,38,38
+serbia1,Serbia,Serbia,2025-2026,2025-10-18,15:00,2025-10-18T15:00:00Z,Javor,Radnik,1:2,3:2,3,2,5,H,17,"17,28,45,47,58"
+serbia1,Serbia,Serbia,2025-2026,2025-10-18,12:00,2025-10-18T12:00:00Z,OFK Beograd Mozzart Bet,Napredak,2:0,4:0,4,0,4,H,17,"17,39,50,71"
+serbia1,Serbia,Serbia,2025-2026,2025-10-18,16:00,2025-10-18T16:00:00Z,Vojvodina,Radnicki 1923,1:1,4:1,4,1,5,H,37,"37,43,63,76,93"
+serbia1,Serbia,Serbia,2025-2026,2025-10-18,16:30,2025-10-18T16:30:00Z,TSC,Partizan,0:1,0:1,0,1,1,A,42,42
+serbia1,Serbia,Serbia,2025-2026,2025-10-19,17:30,2025-10-19T17:30:00Z,Sp. Subotica,Radnicki Nis,2:0,2:0,2,0,2,H,13,"13,15"
+serbia1,Serbia,Serbia,2025-2026,2025-10-19,13:30,2025-10-19T13:30:00Z,Cukaricki,Novi Pazar,1:0,1:1,1,1,2,D,30,"30,58"
+serbia1,Serbia,Serbia,2025-2026,2025-10-19,17:30,2025-10-19T17:30:00Z,Crvena zvezda,IMT Novi Beograd,3:0,6:1,6,1,7,H,15,"15,23,44,53,71,79,84"
+serbia1,Serbia,Serbia,2025-2026,2025-10-19,15:00,2025-10-19T15:00:00Z,Mladost,Zeleznicar Pancevo,2:0,2:1,2,1,3,H,34,"34,43,74"
+serbia1,Serbia,Serbia,2025-2026,2025-10-24,15:30,2025-10-24T15:30:00Z,Partizan,Mladost,1:0,3:0,3,0,3,H,32,"32,59,84"
+serbia1,Serbia,Serbia,2025-2026,2025-10-24,14:00,2025-10-24T14:00:00Z,Napredak,Vojvodina,0:4,1:4,1,4,5,A,10,"10,14,19,42,53"
+serbia1,Serbia,Serbia,2025-2026,2025-10-24,15:30,2025-10-24T15:30:00Z,Novi Pazar,Javor,1:2,1:2,1,2,3,A,21,"21,36,44"
+serbia1,Serbia,Serbia,2025-2026,2025-10-25,16:00,2025-10-25T16:00:00Z,Zeleznicar Pancevo,Cukaricki,1:0,1:0,1,0,1,H,14,14
+serbia1,Serbia,Serbia,2025-2026,2025-10-25,13:00,2025-10-25T13:00:00Z,IMT Novi Beograd,OFK Beograd Mozzart Bet,1:1,1:1,1,1,2,D,2,"2,11"
+serbia1,Serbia,Serbia,2025-2026,2025-10-25,13:00,2025-10-25T13:00:00Z,Radnicki 1923,TSC,1:0,2:1,2,1,3,H,27,"27,78,82"
+serbia1,Serbia,Serbia,2025-2026,2025-10-25,15:00,2025-10-25T15:00:00Z,Radnik,Sp. Subotica,2:0,2:0,2,0,2,H,22,"22,37"
+serbia1,Serbia,Serbia,2025-2026,2025-10-26,16:00,2025-10-26T16:00:00Z,Radnicki Nis,Crvena zvezda,0:0,0:0,0,0,0,D,,
+serbia1,Serbia,Serbia,2025-2026,2025-10-30,17:00,2025-10-30T17:00:00Z,Vojvodina,Crvena zvezda,0:2,3:2,3,2,5,H,42,"42,48,52,77,92"
+serbia1,Serbia,Serbia,2025-2026,2025-11-01,17:00,2025-11-01T17:00:00Z,Cukaricki,Partizan,2:0,4:1,4,1,5,H,7,"7,29,56,89,95"
+serbia1,Serbia,Serbia,2025-2026,2025-11-01,15:00,2025-11-01T15:00:00Z,Javor,Sp. Subotica,0:0,1:1,1,1,2,D,53,"53,78"
+serbia1,Serbia,Serbia,2025-2026,2025-11-02,15:00,2025-11-02T15:00:00Z,TSC,Napredak,1:0,1:1,1,1,2,D,27,"27,49"
+serbia1,Serbia,Serbia,2025-2026,2025-11-02,15:00,2025-11-02T15:00:00Z,Novi Pazar,Zeleznicar Pancevo,0:0,1:0,1,0,1,H,80,80
+serbia1,Serbia,Serbia,2025-2026,2025-11-02,16:00,2025-11-02T16:00:00Z,Vojvodina,IMT Novi Beograd,0:1,1:3,1,3,4,A,18,"18,78,80,86"
+serbia1,Serbia,Serbia,2025-2026,2025-11-02,16:00,2025-11-02T16:00:00Z,Crvena zvezda,Radnik,0:0,1:1,1,1,2,D,51,"51,64"
+serbia1,Serbia,Serbia,2025-2026,2025-11-03,16:00,2025-11-03T16:00:00Z,OFK Beograd Mozzart Bet,Radnicki Nis,0:1,0:1,0,1,1,A,31,31
+serbia1,Serbia,Serbia,2025-2026,2025-11-05,16:00,2025-11-05T16:00:00Z,Javor,Partizan,2:1,2:3,2,3,5,A,21,"21,25,34,58,69"
+serbia1,Serbia,Serbia,2025-2026,2025-11-08,17:00,2025-11-08T17:00:00Z,Napredak,Mladost,0:1,0:1,0,1,1,A,6,6
+serbia1,Serbia,Serbia,2025-2026,2025-11-08,18:00,2025-11-08T18:00:00Z,Radnicki Nis,Vojvodina,0:0,0:1,0,1,1,A,75,75
+serbia1,Serbia,Serbia,2025-2026,2025-11-08,13:00,2025-11-08T13:00:00Z,Radnik,OFK Beograd Mozzart Bet,0:0,1:0,1,0,1,H,66,66
+serbia1,Serbia,Serbia,2025-2026,2025-11-09,17:30,2025-11-09T17:30:00Z,Partizan,Novi Pazar,1:0,2:0,2,0,2,H,33,"33,76"
+serbia1,Serbia,Serbia,2025-2026,2025-11-09,15:00,2025-11-09T15:00:00Z,Sp. Subotica,Crvena zvezda,0:1,2:3,2,3,5,A,31,"31,61,64,69,70"
+serbia1,Serbia,Serbia,2025-2026,2025-11-09,13:00,2025-11-09T13:00:00Z,Zeleznicar Pancevo,Javor,2:0,2:0,2,0,2,H,13,"13,27"
+serbia1,Serbia,Serbia,2025-2026,2025-11-09,16:00,2025-11-09T16:00:00Z,IMT Novi Beograd,TSC,0:0,1:1,1,1,2,D,59,"59,73"
+serbia1,Serbia,Serbia,2025-2026,2025-11-21,14:00,2025-11-21T14:00:00Z,Radnik,Vojvodina,3:0,3:1,3,1,4,H,5,"5,20,35,51"
+serbia1,Serbia,Serbia,2025-2026,2025-11-22,17:30,2025-11-22T17:30:00Z,Partizan,Zeleznicar Pancevo,1:2,1:3,1,3,4,A,7,"7,19,33,66"
+serbia1,Serbia,Serbia,2025-2026,2025-11-22,18:30,2025-11-22T18:30:00Z,Sp. Subotica,OFK Beograd Mozzart Bet,0:0,2:2,2,2,4,D,59,"59,66,84,91"
+serbia1,Serbia,Serbia,2025-2026,2025-11-22,16:00,2025-11-22T16:00:00Z,Napredak,Cukaricki,0:1,1:1,1,1,2,D,25,"25,51"
+serbia1,Serbia,Serbia,2025-2026,2025-11-23,13:00,2025-11-23T13:00:00Z,Radnicki Nis,TSC,0:0,1:1,1,1,2,D,50,"50,72"
+serbia1,Serbia,Serbia,2025-2026,2025-11-23,15:00,2025-11-23T15:00:00Z,Javor,Crvena zvezda,0:0,1:0,1,0,1,H,84,84
+serbia1,Serbia,Serbia,2025-2026,2025-11-23,12:00,2025-11-23T12:00:00Z,IMT Novi Beograd,Mladost,0:0,1:3,1,3,4,A,56,"56,68,77,87"
+serbia1,Serbia,Serbia,2025-2026,2025-11-23,15:30,2025-11-23T15:30:00Z,Radnicki 1923,Novi Pazar,0:0,0:0,0,0,0,D,,
+serbia1,Serbia,Serbia,2025-2026,2025-11-28,16:00,2025-11-28T16:00:00Z,Cukaricki,IMT Novi Beograd,1:0,1:1,1,1,2,D,19,"19,84"
+serbia1,Serbia,Serbia,2025-2026,2025-11-29,13:00,2025-11-29T13:00:00Z,Mladost,Radnicki Nis,1:0,2:1,2,1,3,H,17,"17,48,58"
+serbia1,Serbia,Serbia,2025-2026,2025-11-29,17:30,2025-11-29T17:30:00Z,Partizan,Javor,1:0,4:0,4,0,4,H,13,"13,75,86,89"
+serbia1,Serbia,Serbia,2025-2026,2025-11-29,16:00,2025-11-29T16:00:00Z,Novi Pazar,Napredak,2:0,2:1,2,1,3,H,32,"32,34,77"
+serbia1,Serbia,Serbia,2025-2026,2025-11-29,12:00,2025-11-29T12:00:00Z,Zeleznicar Pancevo,Radnicki 1923,0:0,1:0,1,0,1,H,69,69
+serbia1,Serbia,Serbia,2025-2026,2025-11-29,15:30,2025-11-29T15:30:00Z,Vojvodina,Sp. Subotica,0:0,2:0,2,0,2,H,54,"54,94"
+serbia1,Serbia,Serbia,2025-2026,2025-11-30,15:00,2025-11-30T15:00:00Z,TSC,Radnik,0:1,0:2,0,2,2,A,24,"24,61"
+serbia1,Serbia,Serbia,2025-2026,2025-11-30,17:30,2025-11-30T17:30:00Z,OFK Beograd Mozzart Bet,Crvena zvezda,2:2,3:4,3,4,7,A,11,"11,18,19,24,65,79,88"
+serbia1,Serbia,Serbia,2025-2026,2025-12-03,16:30,2025-12-03T16:30:00Z,Mladost,Radnicki 1923,0:2,0:2,0,2,2,A,2,"2,9"
+serbia1,Serbia,Serbia,2025-2026,2025-12-04,18:00,2025-12-04T18:00:00Z,Crvena zvezda,Cukaricki,1:0,3:0,3,0,3,H,13,"13,54,60"
+serbia1,Serbia,Serbia,2025-2026,2025-12-06,16:00,2025-12-06T16:00:00Z,Javor,OFK Beograd Mozzart Bet,0:0,0:1,0,1,1,A,49,49
+serbia1,Serbia,Serbia,2025-2026,2025-12-07,14:00,2025-12-07T14:00:00Z,IMT Novi Beograd,Novi Pazar,0:2,2:3,2,3,5,A,24,"24,40,49,51,62"
+serbia1,Serbia,Serbia,2025-2026,2025-12-07,14:00,2025-12-07T14:00:00Z,Radnicki 1923,Partizan,1:2,2:4,2,4,6,A,20,"20,22,39,61,71,81"
+serbia1,Serbia,Serbia,2025-2026,2025-12-07,12:00,2025-12-07T12:00:00Z,Napredak,Zeleznicar Pancevo,1:0,2:1,2,1,3,H,32,"32,66,72"
+serbia1,Serbia,Serbia,2025-2026,2025-12-07,16:00,2025-12-07T16:00:00Z,Crvena zvezda,Vojvodina,0:0,0:1,0,1,1,A,54,54
+serbia1,Serbia,Serbia,2025-2026,2025-12-08,18:00,2025-12-08T18:00:00Z,Sp. Subotica,TSC,1:0,1:2,1,2,3,A,28,"28,60,79"
+serbia1,Serbia,Serbia,2025-2026,2025-12-08,14:00,2025-12-08T14:00:00Z,Radnik,Mladost,0:0,0:0,0,0,0,D,,
+serbia1,Serbia,Serbia,2025-2026,2025-12-08,16:00,2025-12-08T16:00:00Z,Radnicki Nis,Cukaricki,1:1,1:2,1,2,3,A,5,"5,8,72"
+serbia1,Serbia,Serbia,2025-2026,2025-12-13,13:00,2025-12-13T13:00:00Z,Radnicki 1923,Javor,1:0,1:1,1,1,2,D,30,"30,71"
+serbia1,Serbia,Serbia,2025-2026,2025-12-13,15:30,2025-12-13T15:30:00Z,Vojvodina,OFK Beograd Mozzart Bet,0:0,0:0,0,0,0,D,,
+serbia1,Serbia,Serbia,2025-2026,2025-12-13,17:00,2025-12-13T17:00:00Z,Zeleznicar Pancevo,IMT Novi Beograd,1:0,1:0,1,0,1,H,43,43
+serbia1,Serbia,Serbia,2025-2026,2025-12-13,12:00,2025-12-13T12:00:00Z,Cukaricki,Radnik,1:0,1:1,1,1,2,D,23,"23,80"
+serbia1,Serbia,Serbia,2025-2026,2025-12-13,17:30,2025-12-13T17:30:00Z,Partizan,Napredak,2:0,3:2,3,2,5,H,36,"36,40,54,57,68"
+serbia1,Serbia,Serbia,2025-2026,2025-12-14,16:00,2025-12-14T16:00:00Z,Novi Pazar,Radnicki Nis,0:0,1:0,1,0,1,H,57,57
+serbia1,Serbia,Serbia,2025-2026,2025-12-14,12:00,2025-12-14T12:00:00Z,Mladost,Sp. Subotica,0:0,0:0,0,0,0,D,,
+serbia1,Serbia,Serbia,2025-2026,2025-12-15,18:30,2025-12-15T18:30:00Z,TSC,Crvena zvezda,0:0,0:0,0,0,0,D,,
+serbia1,Serbia,Serbia,2025-2026,2025-12-17,15:30,2025-12-17T15:30:00Z,Radnicki 1923,Cukaricki,2:1,3:2,3,2,5,H,1,"1,40,48,74,94"
+serbia1,Serbia,Serbia,2025-2026,2025-12-20,14:30,2025-12-20T14:30:00Z,Crvena zvezda,Mladost,1:0,4:0,4,0,4,H,34,"34,57,89,96"
+serbia1,Serbia,Serbia,2025-2026,2025-12-20,12:00,2025-12-20T12:00:00Z,Radnicki Nis,Zeleznicar Pancevo,0:0,1:0,1,0,1,H,63,63
+serbia1,Serbia,Serbia,2025-2026,2025-12-20,17:00,2025-12-20T17:00:00Z,IMT Novi Beograd,Partizan,0:0,1:0,1,0,1,H,55,55
+serbia1,Serbia,Serbia,2025-2026,2025-12-20,13:00,2025-12-20T13:00:00Z,Javor,Vojvodina,1:0,1:2,1,2,3,A,37,"37,47,67"
+serbia1,Serbia,Serbia,2025-2026,2025-12-21,16:00,2025-12-21T16:00:00Z,Radnik,Novi Pazar,0:0,1:0,1,0,1,H,91,91
+serbia1,Serbia,Serbia,2025-2026,2025-12-21,12:00,2025-12-21T12:00:00Z,OFK Beograd Mozzart Bet,TSC,0:1,0:1,0,1,1,A,34,34
+serbia1,Serbia,Serbia,2025-2026,2025-12-21,14:00,2025-12-21T14:00:00Z,Sp. Subotica,Cukaricki,1:3,1:3,1,3,4,A,18,"18,35,41,43"
+serbia1,Serbia,Serbia,2025-2026,2025-12-22,18:00,2025-12-22T18:00:00Z,Napredak,Radnicki 1923,0:1,0:1,0,1,1,A,37,37
+serbia1,Serbia,Serbia,2025-2026,2026-01-31,14:00,2026-01-31T14:00:00Z,Partizan,Radnicki Nis,0:0,0:0,0,0,0,D,,
+serbia1,Serbia,Serbia,2025-2026,2026-01-31,12:00,2026-01-31T12:00:00Z,Napredak,Javor,1:2,1:2,1,2,3,A,1,"1,17,39"
+serbia1,Serbia,Serbia,2025-2026,2026-01-31,16:00,2026-01-31T16:00:00Z,Zeleznicar Pancevo,Radnik,0:0,1:0,1,0,1,H,70,70
+serbia1,Serbia,Serbia,2025-2026,2026-01-31,12:00,2026-01-31T12:00:00Z,Radnicki 1923,IMT Novi Beograd,2:1,3:1,3,1,4,H,2,"2,12,47,64"
+serbia1,Serbia,Serbia,2025-2026,2026-02-01,14:00,2026-02-01T14:00:00Z,Cukaricki,Crvena zvezda,1:2,1:3,1,3,4,A,11,"11,32,48,80"
+serbia1,Serbia,Serbia,2025-2026,2026-02-01,12:00,2026-02-01T12:00:00Z,Mladost,OFK Beograd Mozzart Bet,0:0,0:0,0,0,0,D,,
+serbia1,Serbia,Serbia,2025-2026,2026-02-01,14:00,2026-02-01T14:00:00Z,TSC,Vojvodina,0:1,0:2,0,2,2,A,41,"41,67"
+serbia1,Serbia,Serbia,2025-2026,2026-02-01,13:30,2026-02-01T13:30:00Z,Novi Pazar,Sp. Subotica,2:2,2:2,2,2,4,D,7,"7,22,32,38"
+serbia1,Serbia,Serbia,2025-2026,2026-02-07,13:00,2026-02-07T13:00:00Z,Javor,TSC,0:0,0:0,0,0,0,D,,
+serbia1,Serbia,Serbia,2025-2026,2026-02-07,15:00,2026-02-07T15:00:00Z,Crvena zvezda,Novi Pazar,1:0,5:0,5,0,5,H,25,"25,54,58,72,83"
+serbia1,Serbia,Serbia,2025-2026,2026-02-07,13:00,2026-02-07T13:00:00Z,Radnik,Partizan,1:3,2:3,2,3,5,A,5,"5,8,24,38,91"
+serbia1,Serbia,Serbia,2025-2026,2026-02-08,12:00,2026-02-08T12:00:00Z,Radnicki Nis,Radnicki 1923,1:1,2:1,2,1,3,H,10,"10,11,53"
+serbia1,Serbia,Serbia,2025-2026,2026-02-08,14:30,2026-02-08T14:30:00Z,Vojvodina,Mladost,3:0,5:0,5,0,5,H,31,"31,41,44,50,77"
+serbia1,Serbia,Serbia,2025-2026,2026-02-08,14:00,2026-02-08T14:00:00Z,Sp. Subotica,Zeleznicar Pancevo,0:2,0:3,0,3,3,A,6,"6,19,81"
+serbia1,Serbia,Serbia,2025-2026,2026-02-08,13:00,2026-02-08T13:00:00Z,IMT Novi Beograd,Napredak,0:0,2:0,2,0,2,H,72,"72,89"
+serbia1,Serbia,Serbia,2025-2026,2026-02-09,12:00,2026-02-09T12:00:00Z,OFK Beograd Mozzart Bet,Cukaricki,1:0,2:0,2,0,2,H,32,"32,92"
+serbia1,Serbia,Serbia,2025-2026,2026-02-14,12:00,2026-02-14T12:00:00Z,Napredak,Radnicki Nis,1:2,2:4,2,4,6,A,20,"20,22,32,70,83,88"
+serbia1,Serbia,Serbia,2025-2026,2026-02-14,16:00,2026-02-14T16:00:00Z,Cukaricki,Vojvodina,0:0,2:3,2,3,5,A,47,"47,52,56,70,81"
+serbia1,Serbia,Serbia,2025-2026,2026-02-14,16:00,2026-02-14T16:00:00Z,Zeleznicar Pancevo,Crvena zvezda,0:1,0:3,0,3,3,A,29,"29,59,74"
+serbia1,Serbia,Serbia,2025-2026,2026-02-14,14:00,2026-02-14T14:00:00Z,Partizan,Sp. Subotica,2:0,2:1,2,1,3,H,24,"24,48,77"
+serbia1,Serbia,Serbia,2025-2026,2026-02-15,13:00,2026-02-15T13:00:00Z,Novi Pazar,OFK Beograd Mozzart Bet,1:1,2:1,2,1,3,H,9,"9,19,59"
+serbia1,Serbia,Serbia,2025-2026,2026-02-15,16:00,2026-02-15T16:00:00Z,Mladost,TSC,0:0,1:3,1,3,4,A,55,"55,61,69,71"
+serbia1,Serbia,Serbia,2025-2026,2026-02-15,13:00,2026-02-15T13:00:00Z,Radnicki 1923,Radnik,0:0,0:0,0,0,0,D,,
+serbia1,Serbia,Serbia,2025-2026,2026-02-16,16:00,2026-02-16T16:00:00Z,IMT Novi Beograd,Javor,0:0,1:0,1,0,1,H,63,63
+serbia1,Serbia,Serbia,2025-2026,2026-02-21,15:00,2026-02-21T15:00:00Z,Vojvodina,Novi Pazar,0:2,0:3,0,3,3,A,10,"10,48,77"
+serbia1,Serbia,Serbia,2025-2026,2026-02-21,13:00,2026-02-21T13:00:00Z,Radnik,Napredak,0:1,2:1,2,1,3,H,3,"3,78,83"
+serbia1,Serbia,Serbia,2025-2026,2026-02-21,13:00,2026-02-21T13:00:00Z,OFK Beograd Mozzart Bet,Zeleznicar Pancevo,0:0,0:0,0,0,0,D,,
+serbia1,Serbia,Serbia,2025-2026,2026-02-22,12:00,2026-02-22T12:00:00Z,Radnicki Nis,IMT Novi Beograd,1:0,2:1,2,1,3,H,45,"45,52,94"
+serbia1,Serbia,Serbia,2025-2026,2026-02-22,15:00,2026-02-22T15:00:00Z,Sp. Subotica,Radnicki 1923,2:1,3:3,3,3,6,D,5,"5,8,45,61,65,69"
+serbia1,Serbia,Serbia,2025-2026,2026-02-22,18:00,2026-02-22T18:00:00Z,TSC,Cukaricki,1:0,1:1,1,1,2,D,45,"45,87"
+serbia1,Serbia,Serbia,2025-2026,2026-02-22,16:00,2026-02-22T16:00:00Z,Crvena zvezda,Partizan,1:0,3:0,3,0,3,H,50,"50,56,77"
+serbia1,Serbia,Serbia,2025-2026,2026-02-23,15:00,2026-02-23T15:00:00Z,Javor,Mladost,0:0,0:0,0,0,0,D,,
+serbia1,Serbia,Serbia,2025-2026,2026-02-28,17:30,2026-02-28T17:30:00Z,Partizan,OFK Beograd Mozzart Bet,1:1,1:2,1,2,3,A,20,"20,44,95"
+serbia1,Serbia,Serbia,2025-2026,2026-02-28,15:00,2026-02-28T15:00:00Z,Zeleznicar Pancevo,Vojvodina,2:0,2:0,2,0,2,H,26,"26,28"
+serbia1,Serbia,Serbia,2025-2026,2026-02-28,13:00,2026-02-28T13:00:00Z,Cukaricki,Mladost,1:1,3:1,3,1,4,H,12,"12,16,48,59"
+serbia1,Serbia,Serbia,2025-2026,2026-02-28,12:00,2026-02-28T12:00:00Z,Novi Pazar,TSC,1:0,2:0,2,0,2,H,13,"13,75"
+serbia1,Serbia,Serbia,2025-2026,2026-03-01,16:00,2026-03-01T16:00:00Z,Radnicki 1923,Crvena zvezda,0:1,0:2,0,2,2,A,3,"3,78"
+serbia1,Serbia,Serbia,2025-2026,2026-03-01,12:00,2026-03-01T12:00:00Z,Radnicki Nis,Javor,0:0,1:0,1,0,1,H,73,73
+serbia1,Serbia,Serbia,2025-2026,2026-03-01,14:30,2026-03-01T14:30:00Z,Napredak,Sp. Subotica,0:0,1:1,1,1,2,D,55,"55,93"
+serbia1,Serbia,Serbia,2025-2026,2026-03-02,16:00,2026-03-02T16:00:00Z,IMT Novi Beograd,Radnik,0:0,0:0,0,0,0,D,,
+serbia1,Serbia,Serbia,2025-2026,2026-03-07,14:00,2026-03-07T14:00:00Z,Javor,Cukaricki,1:0,1:0,1,0,1,H,47,47
+serbia1,Serbia,Serbia,2025-2026,2026-03-07,12:00,2026-03-07T12:00:00Z,TSC,Zeleznicar Pancevo,0:0,0:0,0,0,0,D,,
+serbia1,Serbia,Serbia,2025-2026,2026-03-08,15:00,2026-03-08T15:00:00Z,Sp. Subotica,IMT Novi Beograd,0:0,0:1,0,1,1,A,93,93
+serbia1,Serbia,Serbia,2025-2026,2026-03-08,17:00,2026-03-08T17:00:00Z,Vojvodina,Partizan,1:0,3:0,3,0,3,H,43,"43,95,98"
+serbia1,Serbia,Serbia,2025-2026,2026-03-08,13:00,2026-03-08T13:00:00Z,Radnik,Radnicki Nis,0:1,2:2,2,2,4,D,39,"39,50,71,81"
+serbia1,Serbia,Serbia,2025-2026,2026-03-08,15:00,2026-03-08T15:00:00Z,Crvena zvezda,Napredak,4:0,4:0,4,0,4,H,3,"3,17,21,29"
+serbia1,Serbia,Serbia,2025-2026,2026-03-09,17:00,2026-03-09T17:00:00Z,OFK Beograd Mozzart Bet,Radnicki 1923,0:0,0:0,0,0,0,D,,
+serbia1,Serbia,Serbia,2025-2026,2026-03-09,17:00,2026-03-09T17:00:00Z,Mladost,Novi Pazar,0:1,0:2,0,2,2,A,31,"31,83"
+serbia1,Serbia,Serbia,2025-2026,2026-03-14,13:00,2026-03-14T13:00:00Z,Radnicki Nis,Sp. Subotica,0:1,0:2,0,2,2,A,16,"16,89"
+serbia1,Serbia,Serbia,2025-2026,2026-03-14,12:00,2026-03-14T12:00:00Z,Radnik,Javor,0:1,1:1,1,1,2,D,12,"12,62"
+serbia1,Serbia,Serbia,2025-2026,2026-03-14,15:00,2026-03-14T15:00:00Z,Partizan,TSC,2:1,2:1,2,1,3,H,6,"6,35,40"
+serbia1,Serbia,Serbia,2025-2026,2026-03-15,18:30,2026-03-15T18:30:00Z,Radnicki 1923,Vojvodina,0:0,0:1,0,1,1,A,88,88
+serbia1,Serbia,Serbia,2025-2026,2026-03-15,12:00,2026-03-15T12:00:00Z,Novi Pazar,Cukaricki,1:1,1:1,1,1,2,D,18,"18,30"
+serbia1,Serbia,Serbia,2025-2026,2026-03-15,15:00,2026-03-15T15:00:00Z,Zeleznicar Pancevo,Mladost,1:0,5:0,5,0,5,H,48,"48,57,62,71,86"
+serbia1,Serbia,Serbia,2025-2026,2026-03-15,16:00,2026-03-15T16:00:00Z,IMT Novi Beograd,Crvena zvezda,1:2,1:2,1,2,3,A,13,"13,40,47"
+serbia1,Serbia,Serbia,2025-2026,2026-03-16,16:00,2026-03-16T16:00:00Z,Napredak,OFK Beograd Mozzart Bet,0:2,2:2,2,2,4,D,20,"20,26,56,79"
+serbia1,Serbia,Serbia,2025-2026,2026-03-20,16:00,2026-03-20T16:00:00Z,Sp. Subotica,Radnik,0:1,1:3,1,3,4,A,11,"11,53,57,73"
+serbia1,Serbia,Serbia,2025-2026,2026-03-21,15:00,2026-03-21T15:00:00Z,Crvena zvezda,Radnicki Nis,1:0,2:0,2,0,2,H,48,"48,64"
+serbia1,Serbia,Serbia,2025-2026,2026-03-21,16:00,2026-03-21T16:00:00Z,Vojvodina,Napredak,2:0,4:1,4,1,5,H,27,"27,30,63,79,81"
+serbia1,Serbia,Serbia,2025-2026,2026-03-21,17:30,2026-03-21T17:30:00Z,Mladost,Partizan,1:0,1:1,1,1,2,D,6,"6,89"
+serbia1,Serbia,Serbia,2025-2026,2026-03-21,13:00,2026-03-21T13:00:00Z,Javor,Novi Pazar,0:0,0:0,0,0,0,D,,
+serbia1,Serbia,Serbia,2025-2026,2026-03-22,15:00,2026-03-22T15:00:00Z,Cukaricki,Zeleznicar Pancevo,1:0,3:2,3,2,5,H,17,"17,70,78,82,96"
+serbia1,Serbia,Serbia,2025-2026,2026-03-22,14:00,2026-03-22T14:00:00Z,TSC,Radnicki 1923,0:0,0:0,0,0,0,D,,
+serbia1,Serbia,Serbia,2025-2026,2026-03-22,13:00,2026-03-22T13:00:00Z,OFK Beograd Mozzart Bet,IMT Novi Beograd,1:0,3:3,3,3,6,D,15,"15,52,62,78,81,94"
+serbia1,Serbia,Serbia,2025-2026,2026-04-03,16:00,2026-04-03T16:00:00Z,Napredak,TSC,0:2,1:2,1,2,3,A,9,"9,23,68"
+serbia1,Serbia,Serbia,2025-2026,2026-04-03,14:00,2026-04-03T14:00:00Z,Radnicki Nis,OFK Beograd Mozzart Bet,0:1,1:2,1,2,3,A,26,"26,61,79"
+serbia1,Serbia,Serbia,2025-2026,2026-04-04,16:00,2026-04-04T16:00:00Z,Sp. Subotica,Javor,0:0,1:2,1,2,3,A,47,"47,62,94"
+serbia1,Serbia,Serbia,2025-2026,2026-04-04,18:00,2026-04-04T18:00:00Z,IMT Novi Beograd,Vojvodina,0:0,0:0,0,0,0,D,,
+serbia1,Serbia,Serbia,2025-2026,2026-04-04,14:00,2026-04-04T14:00:00Z,Zeleznicar Pancevo,Novi Pazar,1:0,2:0,2,0,2,H,32,"32,71"
+serbia1,Serbia,Serbia,2025-2026,2026-04-04,16:00,2026-04-04T16:00:00Z,Radnicki 1923,Mladost,0:0,1:1,1,1,2,D,75,"75,90"
+serbia1,Serbia,Serbia,2025-2026,2026-04-05,17:00,2026-04-05T17:00:00Z,Partizan,Cukaricki,0:0,0:0,0,0,0,D,,
+serbia1,Serbia,Serbia,2025-2026,2026-04-05,15:00,2026-04-05T15:00:00Z,Radnik,Crvena zvezda,1:2,1:2,1,2,3,A,23,"23,36,44"
+serbia1,Serbia,Serbia,2025-2026,2026-04-08,16:00,2026-04-08T16:00:00Z,Vojvodina,Radnicki Nis,1:0,3:2,3,2,5,H,21,"21,56,58,63,82"
+serbia1,Serbia,Serbia,2025-2026,2026-04-08,17:00,2026-04-08T17:00:00Z,Mladost,Napredak,1:0,2:0,2,0,2,H,6,"6,49"
+serbia1,Serbia,Serbia,2025-2026,2026-04-08,15:00,2026-04-08T15:00:00Z,Javor,Zeleznicar Pancevo,0:0,1:2,1,2,3,A,51,"51,76,92"
+serbia1,Serbia,Serbia,2025-2026,2026-04-08,15:00,2026-04-08T15:00:00Z,TSC,IMT Novi Beograd,0:0,1:3,1,3,4,A,52,"52,57,77,80"
+serbia1,Serbia,Serbia,2025-2026,2026-04-09,17:00,2026-04-09T17:00:00Z,Cukaricki,Radnicki 1923,0:0,0:0,0,0,0,D,,
+serbia1,Serbia,Serbia,2025-2026,2026-04-09,17:00,2026-04-09T17:00:00Z,Crvena zvezda,Sp. Subotica,2:1,3:2,3,2,5,H,23,"23,24,44,54,73"
+serbia1,Serbia,Serbia,2025-2026,2026-04-09,17:00,2026-04-09T17:00:00Z,OFK Beograd Mozzart Bet,Radnik,0:0,0:0,0,0,0,D,,
+serbia1,Serbia,Serbia,2025-2026,2026-04-09,15:00,2026-04-09T15:00:00Z,Novi Pazar,Partizan,1:1,2:3,2,3,5,A,3,"3,46,50,52,56"
+serbia1,Serbia,Serbia,2025-2026,2026-04-18,16:30,2026-04-18T16:30:00Z,Partizan,Zeleznicar Pancevo,1:1,2:1,2,1,3,H,22,"22,30,50"
+serbia1,Serbia,Serbia,2025-2026,2026-04-18,15:00,2026-04-18T15:00:00Z,Crvena zvezda,Vojvodina,2:0,4:1,4,1,5,H,42,"42,47,66,69,79"
+serbia1,Serbia,Serbia,2025-2026,2026-04-18,15:00,2026-04-18T15:00:00Z,Novi Pazar,OFK Beograd Mozzart Bet,1:1,1:5,1,5,6,A,23,"23,38,51,68,85,87"
+serbia1,Serbia,Serbia,2025-2026,2026-04-18,13:00,2026-04-18T13:00:00Z,Cukaricki,Radnik,0:1,2:2,2,2,4,D,26,"26,70,88,92"
+serbia1,Serbia,Serbia,2025-2026,2026-04-19,16:00,2026-04-19T16:00:00Z,Radnicki 1923,Radnicki Nis,1:0,1:1,1,1,2,D,11,"11,48"
+serbia1,Serbia,Serbia,2025-2026,2026-04-19,15:30,2026-04-19T15:30:00Z,Javor,Sp. Subotica,1:0,1:0,1,0,1,H,19,19
+serbia1,Serbia,Serbia,2025-2026,2026-04-19,14:00,2026-04-19T14:00:00Z,TSC,Napredak,2:1,4:1,4,1,5,H,2,"2,15,42,78,85"
+serbia1,Serbia,Serbia,2025-2026,2026-04-19,18:00,2026-04-19T18:00:00Z,IMT Novi Beograd,Mladost,0:1,1:1,1,1,2,D,21,"21,79"
+serbia1,Serbia,Serbia,2025-2026,2026-04-22,15:00,2026-04-22T15:00:00Z,Vojvodina,Partizan,0:0,0:0,0,0,0,D,,
+serbia1,Serbia,Serbia,2025-2026,2026-04-22,17:00,2026-04-22T17:00:00Z,Zeleznicar Pancevo,Crvena zvezda,2:1,2:2,2,2,4,D,18,"18,20,35,60"
+serbia1,Serbia,Serbia,2025-2026,2026-04-22,15:00,2026-04-22T15:00:00Z,Radnik,Novi Pazar,0:0,2:0,2,0,2,H,63,"63,71"
+serbia1,Serbia,Serbia,2025-2026,2026-04-22,16:30,2026-04-22T16:30:00Z,OFK Beograd Mozzart Bet,Cukaricki,0:0,0:0,0,0,0,D,,
+serbia1,Serbia,Serbia,2025-2026,2026-04-23,16:00,2026-04-23T16:00:00Z,Napredak,IMT Novi Beograd,0:0,0:1,0,1,1,A,85,85
+serbia1,Serbia,Serbia,2025-2026,2026-04-23,18:00,2026-04-23T18:00:00Z,Sp. Subotica,TSC,1:1,1:4,1,4,5,A,4,"4,17,64,75,93"
+serbia1,Serbia,Serbia,2025-2026,2026-04-23,18:00,2026-04-23T18:00:00Z,Mladost,Radnicki 1923,0:0,0:0,0,0,0,D,,
+serbia1,Serbia,Serbia,2025-2026,2026-04-23,14:00,2026-04-23T14:00:00Z,Radnicki Nis,Javor,2:0,3:2,3,2,5,H,40,"40,43,49,56,60"
+serbia1,Serbia,Serbia,2025-2026,2026-04-26,18:00,2026-04-26T18:00:00Z,Vojvodina,Zeleznicar Pancevo,0:0,0:0,0,0,0,D,,
+serbia1,Serbia,Serbia,2025-2026,2026-04-26,13:00,2026-04-26T13:00:00Z,OFK Beograd Mozzart Bet,Radnik,1:1,1:1,1,1,2,D,19,"19,39"
+serbia1,Serbia,Serbia,2025-2026,2026-04-26,14:30,2026-04-26T14:30:00Z,Novi Pazar,Cukaricki,1:1,2:2,2,2,4,D,27,"27,30,82,87"
+serbia1,Serbia,Serbia,2025-2026,2026-04-26,16:00,2026-04-26T16:00:00Z,Crvena zvezda,Partizan,1:0,3:0,3,0,3,H,18,"18,68,87"
+serbia1,Serbia,Serbia,2025-2026,2026-04-27,16:00,2026-04-27T16:00:00Z,Javor,Napredak,3:0,4:0,4,0,4,H,9,"9,20,46,84"
+serbia1,Serbia,Serbia,2025-2026,2026-04-27,15:00,2026-04-27T15:00:00Z,IMT Novi Beograd,Radnicki Nis,1:0,2:0,2,0,2,H,36,"36,61"
+serbia1,Serbia,Serbia,2025-2026,2026-04-27,17:00,2026-04-27T17:00:00Z,TSC,Mladost,1:1,1:2,1,2,3,A,21,"21,46,64"
+serbia1,Serbia,Serbia,2025-2026,2026-04-27,16:00,2026-04-27T16:00:00Z,Radnicki 1923,Sp. Subotica,2:0,4:0,4,0,4,H,16,"16,18,47,56"
+serbia1,Serbia,Serbia,2025-2026,2026-05-02,16:30,2026-05-02T16:30:00Z,Zeleznicar Pancevo,OFK Beograd Mozzart Bet,1:0,2:0,2,0,2,H,37,"37,49"
+serbia1,Serbia,Serbia,2025-2026,2026-05-02,16:30,2026-05-02T16:30:00Z,Partizan,Novi Pazar,2:0,2:1,2,1,3,H,23,"23,45,78"
+serbia1,Serbia,Serbia,2025-2026,2026-05-03,17:30,2026-05-03T17:30:00Z,Javor,IMT Novi Beograd,0:0,0:0,0,0,0,D,,
+serbia1,Serbia,Serbia,2025-2026,2026-05-03,17:30,2026-05-03T17:30:00Z,Radnicki 1923,TSC,1:0,2:2,2,2,4,D,7,"7,48,52,64"
+serbia1,Serbia,Serbia,2025-2026,2026-05-03,17:30,2026-05-03T17:30:00Z,Mladost,Sp. Subotica,2:1,2:1,2,1,3,H,32,"32,34,36"
+serbia1,Serbia,Serbia,2025-2026,2026-05-03,17:30,2026-05-03T17:30:00Z,Napredak,Radnicki Nis,0:0,0:1,0,1,1,A,65,65
+serbia1,Serbia,Serbia,2025-2026,2026-05-04,17:00,2026-05-04T17:00:00Z,Cukaricki,Crvena zvezda,1:2,1:2,1,2,3,A,27,"27,32,37"
+serbia1,Serbia,Serbia,2025-2026,2026-05-04,15:00,2026-05-04T15:00:00Z,Radnik,Vojvodina,0:1,1:4,1,4,5,A,31,"31,50,61,68,92"
+serbia1,Serbia,Serbia,2025-2026,2026-05-08,16:00,2026-05-08T16:00:00Z,Vojvodina,Cukaricki,1:0,1:0,1,0,1,H,27,27
+serbia1,Serbia,Serbia,2025-2026,2026-05-09,16:00,2026-05-09T16:00:00Z,Crvena zvezda,Novi Pazar,0:0,1:2,1,2,3,A,53,"53,75,91"
+serbia1,Serbia,Serbia,2025-2026,2026-05-09,17:30,2026-05-09T17:30:00Z,Partizan,OFK Beograd Mozzart Bet,1:1,1:1,1,1,2,D,7,"7,25"
+serbia1,Serbia,Serbia,2025-2026,2026-05-09,15:30,2026-05-09T15:30:00Z,Zeleznicar Pancevo,Radnik,0:1,1:1,1,1,2,D,4,"4,78"
+serbia1,Serbia,Serbia,2025-2026,2026-05-10,16:30,2026-05-10T16:30:00Z,TSC,Javor,4:1,6:1,6,1,7,H,8,"8,14,26,42,46,46,82"
+serbia1,Serbia,Serbia,2025-2026,2026-05-10,16:30,2026-05-10T16:30:00Z,Sp. Subotica,Napredak,0:1,0:3,0,3,3,A,14,"14,59,86"
+serbia1,Serbia,Serbia,2025-2026,2026-05-10,16:30,2026-05-10T16:30:00Z,Radnicki Nis,Mladost,0:0,1:0,1,0,1,H,91,91
+serbia1,Serbia,Serbia,2025-2026,2026-05-10,16:30,2026-05-10T16:30:00Z,IMT Novi Beograd,Radnicki 1923,0:0,0:0,0,0,0,D,,
+serbia1,Serbia,Serbia,2025-2026,2026-05-16,18:00,2026-05-16T18:00:00Z,Javor,Mladost,1:0,2:4,2,4,6,A,19,"19,49,53,58,78,85"
+serbia1,Serbia,Serbia,2025-2026,2026-05-16,18:00,2026-05-16T18:00:00Z,TSC,Radnicki Nis,1:0,1:2,1,2,3,A,41,"41,61,76"
+serbia1,Serbia,Serbia,2025-2026,2026-05-16,18:00,2026-05-16T18:00:00Z,Sp. Subotica,IMT Novi Beograd,0:1,0:1,0,1,1,A,7,7
+serbia1,Serbia,Serbia,2025-2026,2026-05-16,18:00,2026-05-16T18:00:00Z,Napredak,Radnicki 1923,0:0,0:0,0,0,0,D,,
+serbia1,Serbia,Serbia,2025-2026,2026-05-17,15:00,2026-05-17T15:00:00Z,Novi Pazar,Zeleznicar Pancevo,1:0,2:2,2,2,4,D,9,"9,58,76,95"
+serbia1,Serbia,Serbia,2025-2026,2026-05-17,16:30,2026-05-17T16:30:00Z,Radnik,Crvena zvezda,0:0,0:0,0,0,0,D,,
+serbia1,Serbia,Serbia,2025-2026,2026-05-17,18:00,2026-05-17T18:00:00Z,OFK Beograd Mozzart Bet,Vojvodina,0:1,1:2,1,2,3,A,16,"16,62,71"
+serbia1,Serbia,Serbia,2025-2026,2026-05-17,14:00,2026-05-17T14:00:00Z,Cukaricki,Partizan,0:0,0:0,0,0,0,D,,
+serbia1,Serbia,Serbia,2025-2026,2026-05-22,18:00,2026-05-22T18:00:00Z,Crvena zvezda,OFK Beograd Mozzart Bet,0:1,1:2,1,2,3,A,31,"31,59,92"
+serbia1,Serbia,Serbia,2025-2026,2026-05-22,15:00,2026-05-22T15:00:00Z,Zeleznicar Pancevo,Cukaricki,0:0,0:0,0,0,0,D,,
+serbia1,Serbia,Serbia,2025-2026,2026-05-23,13:00,2026-05-23T13:00:00Z,Partizan,Radnik,2:0,5:0,5,0,5,H,23,"23,44,49,75,89"
+serbia1,Serbia,Serbia,2025-2026,2026-05-23,16:00,2026-05-23T16:00:00Z,Vojvodina,Novi Pazar,2:0,3:0,3,0,3,H,8,"8,28,83"
+serbia1,Serbia,Serbia,2025-2026,2026-05-24,17:30,2026-05-24T17:30:00Z,Radnicki 1923,Javor,1:1,2:2,2,2,4,D,23,"23,46,50,67"
+serbia1,Serbia,Serbia,2025-2026,2026-05-24,17:30,2026-05-24T17:30:00Z,Mladost,Napredak,1:0,1:0,1,0,1,H,14,14
+serbia1,Serbia,Serbia,2025-2026,2026-05-24,17:30,2026-05-24T17:30:00Z,IMT Novi Beograd,TSC,1:0,1:1,1,1,2,D,13,"13,54"
+serbia1,Serbia,Serbia,2025-2026,2026-05-24,17:30,2026-05-24T17:30:00Z,Radnicki Nis,Sp. Subotica,0:0,2:1,2,1,3,H,64,"64,74,81"

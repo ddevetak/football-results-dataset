@@ -1,0 +1,595 @@
+league,league_name,country,season,match_date,time,kickoff_utc,home_team,away_team,ht_result,ft_result,home_goals,away_goals,total_goals,result,first_goal_time,all_goal_times
+korea1,K League 1,South Korea,2023,2023-02-25,07:30,2023-02-25T07:30:00Z,Seoul,Incheon,1:0,2:1,2,1,3,H,30,"30,71,88"
+korea1,K League 1,South Korea,2023,2023-02-25,05:00,2023-02-25T05:00:00Z,Ulsan HD,Jeonbuk,1:1,2:1,2,1,3,H,11,"11,44,65"
+korea1,K League 1,South Korea,2023,2023-02-25,07:30,2023-02-25T07:30:00Z,Suwon Bluewings,Gwangju FC,0:0,0:1,0,1,1,A,89,89
+korea1,K League 1,South Korea,2023,2023-02-26,07:30,2023-02-26T07:30:00Z,Daejeon,Gangwon,2:0,2:0,2,0,2,H,11,"11,23"
+korea1,K League 1,South Korea,2023,2023-02-26,05:00,2023-02-26T05:00:00Z,Pohang,Daegu,1:1,3:2,3,2,5,H,30,"30,46,65,85,91"
+korea1,K League 1,South Korea,2023,2023-02-26,05:00,2023-02-26T05:00:00Z,Jeju SK,Suwon FC,0:0,0:0,0,0,0,D,,
+korea1,K League 1,South Korea,2023,2023-03-04,05:00,2023-03-04T05:00:00Z,Suwon FC,Pohang,0:2,1:2,1,2,3,A,20,"20,33,48"
+korea1,K League 1,South Korea,2023,2023-03-04,07:30,2023-03-04T07:30:00Z,Daegu,Jeju SK,0:1,1:1,1,1,2,D,33,"33,69"
+korea1,K League 1,South Korea,2023,2023-03-04,05:00,2023-03-04T05:00:00Z,Incheon,Daejeon,1:1,3:3,3,3,6,D,8,"8,20,67,77,81,89"
+korea1,K League 1,South Korea,2023,2023-03-05,07:30,2023-03-05T07:30:00Z,Gwangju FC,Seoul,0:0,0:2,0,2,2,A,59,"59,91"
+korea1,K League 1,South Korea,2023,2023-03-05,05:00,2023-03-05T05:00:00Z,Jeonbuk,Suwon Bluewings,1:0,1:1,1,1,2,D,10,"10,60"
+korea1,K League 1,South Korea,2023,2023-03-05,05:00,2023-03-05T05:00:00Z,Gangwon,Ulsan HD,0:0,0:1,0,1,1,A,50,50
+korea1,K League 1,South Korea,2023,2023-03-11,05:00,2023-03-11T05:00:00Z,Daejeon,Pohang,0:0,0:0,0,0,0,D,,
+korea1,K League 1,South Korea,2023,2023-03-11,07:30,2023-03-11T07:30:00Z,Gangwon,Daegu,1:1,1:1,1,1,2,D,11,"11,25"
+korea1,K League 1,South Korea,2023,2023-03-11,05:00,2023-03-11T05:00:00Z,Suwon FC,Suwon Bluewings,1:0,2:1,2,1,3,H,41,"41,53,69"
+korea1,K League 1,South Korea,2023,2023-03-12,05:00,2023-03-12T05:00:00Z,Seoul,Ulsan HD,0:0,1:2,1,2,3,A,53,"53,55,88"
+korea1,K League 1,South Korea,2023,2023-03-12,07:30,2023-03-12T07:30:00Z,Jeonbuk,Gwangju FC,0:0,2:0,2,0,2,H,74,"74,76"
+korea1,K League 1,South Korea,2023,2023-03-12,07:30,2023-03-12T07:30:00Z,Incheon,Jeju SK,1:0,1:0,1,0,1,H,21,21
+korea1,K League 1,South Korea,2023,2023-03-18,05:00,2023-03-18T05:00:00Z,Pohang,Gangwon,0:1,1:1,1,1,2,D,19,"19,91"
+korea1,K League 1,South Korea,2023,2023-03-18,07:30,2023-03-18T07:30:00Z,Jeju SK,Seoul,0:0,1:2,1,2,3,A,67,"67,93,96"
+korea1,K League 1,South Korea,2023,2023-03-18,05:00,2023-03-18T05:00:00Z,Gwangju FC,Incheon,2:0,5:0,5,0,5,H,9,"9,20,50,69,72"
+korea1,K League 1,South Korea,2023,2023-03-19,05:00,2023-03-19T05:00:00Z,Daegu,Jeonbuk,1:0,2:0,2,0,2,H,11,"11,95"
+korea1,K League 1,South Korea,2023,2023-03-19,07:30,2023-03-19T07:30:00Z,Ulsan HD,Suwon FC,1:0,3:0,3,0,3,H,25,"25,53,82"
+korea1,K League 1,South Korea,2023,2023-03-19,05:00,2023-03-19T05:00:00Z,Suwon Bluewings,Daejeon,0:0,1:3,1,3,4,A,62,"62,68,90,93"
+korea1,K League 1,South Korea,2023,2023-04-01,05:00,2023-04-01T05:00:00Z,Jeonbuk,Pohang,1:0,1:2,1,2,3,A,17,"17,58,99"
+korea1,K League 1,South Korea,2023,2023-04-01,07:30,2023-04-01T07:30:00Z,Incheon,Daegu,0:0,0:0,0,0,0,D,,
+korea1,K League 1,South Korea,2023,2023-04-01,10:00,2023-04-01T10:00:00Z,Daejeon,Seoul,2:1,3:2,3,2,5,H,15,"15,21,25,51,89"
+korea1,K League 1,South Korea,2023,2023-04-01,07:30,2023-04-01T07:30:00Z,Gwangju FC,Suwon FC,2:0,2:0,2,0,2,H,5,"5,37"
+korea1,K League 1,South Korea,2023,2023-04-02,07:30,2023-04-02T07:30:00Z,Suwon Bluewings,Gangwon,1:0,1:1,1,1,2,D,48,"48,74"
+korea1,K League 1,South Korea,2023,2023-04-02,05:00,2023-04-02T05:00:00Z,Jeju SK,Ulsan HD,1:3,1:3,1,3,4,A,7,"7,18,29,47"
+korea1,K League 1,South Korea,2023,2023-04-08,10:00,2023-04-08T10:00:00Z,Pohang,Gwangju FC,0:0,2:0,2,0,2,H,48,"48,58"
+korea1,K League 1,South Korea,2023,2023-04-08,07:30,2023-04-08T07:30:00Z,Seoul,Daegu,3:0,3:0,3,0,3,H,12,"12,33,41"
+korea1,K League 1,South Korea,2023,2023-04-08,05:00,2023-04-08T05:00:00Z,Ulsan HD,Suwon Bluewings,2:0,2:1,2,1,3,H,32,"32,34,80"
+korea1,K League 1,South Korea,2023,2023-04-09,06:00,2023-04-09T06:00:00Z,Suwon FC,Daejeon,0:2,5:3,5,3,8,H,5,"5,39,57,61,65,70,81,88"
+korea1,K League 1,South Korea,2023,2023-04-09,10:00,2023-04-09T10:00:00Z,Gangwon,Jeju SK,0:0,0:1,0,1,1,A,76,76
+korea1,K League 1,South Korea,2023,2023-04-09,07:30,2023-04-09T07:30:00Z,Jeonbuk,Incheon,0:0,2:0,2,0,2,H,58,"58,89"
+korea1,K League 1,South Korea,2023,2023-04-15,07:30,2023-04-15T07:30:00Z,Pohang,Seoul,1:1,1:1,1,1,2,D,3,"3,42"
+korea1,K League 1,South Korea,2023,2023-04-15,05:00,2023-04-15T05:00:00Z,Suwon Bluewings,Jeju SK,1:1,2:3,2,3,5,A,8,"8,22,49,63,80"
+korea1,K League 1,South Korea,2023,2023-04-15,10:00,2023-04-15T10:00:00Z,Suwon FC,Jeonbuk,1:0,1:0,1,0,1,H,27,27
+korea1,K League 1,South Korea,2023,2023-04-16,05:00,2023-04-16T05:00:00Z,Gangwon,Incheon,0:1,0:2,0,2,2,A,22,"22,85"
+korea1,K League 1,South Korea,2023,2023-04-16,07:30,2023-04-16T07:30:00Z,Daejeon,Ulsan HD,2:1,2:1,2,1,3,H,10,"10,19,47"
+korea1,K League 1,South Korea,2023,2023-04-16,10:00,2023-04-16T10:00:00Z,Daegu,Gwangju FC,0:2,3:4,3,4,7,A,19,"19,44,60,64,79,82,88"
+korea1,K League 1,South Korea,2023,2023-04-22,07:30,2023-04-22T07:30:00Z,Ulsan HD,Pohang,0:1,2:2,2,2,4,D,14,"14,55,61,90"
+korea1,K League 1,South Korea,2023,2023-04-22,05:00,2023-04-22T05:00:00Z,Seoul,Suwon Bluewings,1:0,3:1,3,1,4,H,38,"38,53,82,89"
+korea1,K League 1,South Korea,2023,2023-04-22,10:00,2023-04-22T10:00:00Z,Incheon,Suwon FC,1:0,2:2,2,2,4,D,19,"19,57,60,86"
+korea1,K League 1,South Korea,2023,2023-04-22,07:30,2023-04-22T07:30:00Z,Daegu,Daejeon,1:0,1:0,1,0,1,H,19,19
+korea1,K League 1,South Korea,2023,2023-04-23,05:00,2023-04-23T05:00:00Z,Gwangju FC,Gangwon,0:0,0:0,0,0,0,D,,
+korea1,K League 1,South Korea,2023,2023-04-23,07:30,2023-04-23T07:30:00Z,Jeju SK,Jeonbuk,0:1,0:2,0,2,2,A,41,"41,90"
+korea1,K League 1,South Korea,2023,2023-04-25,10:30,2023-04-25T10:30:00Z,Incheon,Ulsan HD,0:1,0:1,0,1,1,A,10,10
+korea1,K League 1,South Korea,2023,2023-04-25,10:30,2023-04-25T10:30:00Z,Pohang,Suwon Bluewings,1:0,1:0,1,0,1,H,5,5
+korea1,K League 1,South Korea,2023,2023-04-26,10:00,2023-04-26T10:00:00Z,Gangwon,Seoul,1:0,3:2,3,2,5,H,25,"25,46,53,69,91"
+korea1,K League 1,South Korea,2023,2023-04-26,10:00,2023-04-26T10:00:00Z,Gwangju FC,Jeju SK,0:0,0:1,0,1,1,A,77,77
+korea1,K League 1,South Korea,2023,2023-04-26,10:30,2023-04-26T10:30:00Z,Suwon FC,Daegu,0:0,1:1,1,1,2,D,51,"51,76"
+korea1,K League 1,South Korea,2023,2023-04-26,10:30,2023-04-26T10:30:00Z,Jeonbuk,Daejeon,0:0,1:2,1,2,3,A,51,"51,74,86"
+korea1,K League 1,South Korea,2023,2023-04-29,07:30,2023-04-29T07:30:00Z,Jeonbuk,Gangwon,0:0,0:1,0,1,1,A,96,96
+korea1,K League 1,South Korea,2023,2023-04-29,05:00,2023-04-29T05:00:00Z,Suwon FC,Seoul,0:1,0:3,0,3,3,A,22,"22,51,73"
+korea1,K League 1,South Korea,2023,2023-04-30,06:00,2023-04-30T06:00:00Z,Pohang,Incheon,0:0,0:2,0,2,2,A,56,"56,66"
+korea1,K League 1,South Korea,2023,2023-04-30,07:30,2023-04-30T07:30:00Z,Suwon Bluewings,Daegu,0:0,0:1,0,1,1,A,54,54
+korea1,K League 1,South Korea,2023,2023-04-30,10:00,2023-04-30T10:00:00Z,Ulsan HD,Gwangju FC,0:0,2:1,2,1,3,H,82,"82,87,91"
+korea1,K League 1,South Korea,2023,2023-04-30,05:00,2023-04-30T05:00:00Z,Daejeon,Jeju SK,0:2,0:3,0,3,3,A,22,"22,33,79"
+korea1,K League 1,South Korea,2023,2023-05-05,05:00,2023-05-05T05:00:00Z,Seoul,Jeonbuk,0:1,1:1,1,1,2,D,1,"1,78"
+korea1,K League 1,South Korea,2023,2023-05-05,05:00,2023-05-05T05:00:00Z,Daegu,Ulsan HD,0:3,0:3,0,3,3,A,12,"12,39,41"
+korea1,K League 1,South Korea,2023,2023-05-05,07:30,2023-05-05T07:30:00Z,Incheon,Suwon Bluewings,0:1,0:1,0,1,1,A,30,30
+korea1,K League 1,South Korea,2023,2023-05-06,10:00,2023-05-06T10:00:00Z,Gwangju FC,Daejeon,0:0,0:0,0,0,0,D,,
+korea1,K League 1,South Korea,2023,2023-05-06,07:30,2023-05-06T07:30:00Z,Suwon FC,Gangwon,1:0,2:0,2,0,2,H,5,"5,89"
+korea1,K League 1,South Korea,2023,2023-05-06,05:00,2023-05-06T05:00:00Z,Jeju SK,Pohang,0:1,2:1,2,1,3,H,24,"24,49,56"
+korea1,K League 1,South Korea,2023,2023-05-09,10:00,2023-05-09T10:00:00Z,Ulsan HD,Gangwon,0:0,1:0,1,0,1,H,52,52
+korea1,K League 1,South Korea,2023,2023-05-09,10:30,2023-05-09T10:30:00Z,Seoul,Gwangju FC,1:0,3:1,3,1,4,H,10,"10,51,66,87"
+korea1,K League 1,South Korea,2023,2023-05-09,10:30,2023-05-09T10:30:00Z,Daegu,Pohang,1:1,1:1,1,1,2,D,21,"21,38"
+korea1,K League 1,South Korea,2023,2023-05-10,10:30,2023-05-10T10:30:00Z,Jeju SK,Incheon,1:0,2:0,2,0,2,H,18,"18,90"
+korea1,K League 1,South Korea,2023,2023-05-10,10:30,2023-05-10T10:30:00Z,Daejeon,Suwon FC,1:0,2:1,2,1,3,H,16,"16,57,61"
+korea1,K League 1,South Korea,2023,2023-05-10,10:30,2023-05-10T10:30:00Z,Suwon Bluewings,Jeonbuk,0:2,0:3,0,3,3,A,1,"1,41,66"
+korea1,K League 1,South Korea,2023,2023-05-13,10:00,2023-05-13T10:00:00Z,Gangwon,Suwon Bluewings,0:1,0:2,0,2,2,A,34,"34,59"
+korea1,K League 1,South Korea,2023,2023-05-13,05:00,2023-05-13T05:00:00Z,Pohang,Daejeon,0:0,3:2,3,2,5,H,52,"52,54,67,77,92"
+korea1,K League 1,South Korea,2023,2023-05-13,07:30,2023-05-13T07:30:00Z,Gwangju FC,Daegu,0:0,0:2,0,2,2,A,64,"64,77"
+korea1,K League 1,South Korea,2023,2023-05-14,10:00,2023-05-14T10:00:00Z,Suwon FC,Jeju SK,0:1,0:5,0,5,5,A,43,"43,69,78,84,91"
+korea1,K League 1,South Korea,2023,2023-05-14,05:30,2023-05-14T05:30:00Z,Ulsan HD,Seoul,1:0,3:2,3,2,5,H,15,"15,46,49,68,92"
+korea1,K League 1,South Korea,2023,2023-05-14,07:30,2023-05-14T07:30:00Z,Incheon,Jeonbuk,0:0,0:0,0,0,0,D,,
+korea1,K League 1,South Korea,2023,2023-05-20,07:30,2023-05-20T07:30:00Z,Incheon,Gwangju FC,0:1,1:1,1,1,2,D,9,"9,81"
+korea1,K League 1,South Korea,2023,2023-05-20,09:00,2023-05-20T09:00:00Z,Seoul,Jeju SK,0:0,1:1,1,1,2,D,79,"79,84"
+korea1,K League 1,South Korea,2023,2023-05-20,10:00,2023-05-20T10:00:00Z,Daejeon,Daegu,0:1,0:1,0,1,1,A,48,48
+korea1,K League 1,South Korea,2023,2023-05-21,09:00,2023-05-21T09:00:00Z,Suwon Bluewings,Ulsan HD,1:2,2:3,2,3,5,A,6,"6,9,41,62,86"
+korea1,K League 1,South Korea,2023,2023-05-21,10:00,2023-05-21T10:00:00Z,Jeonbuk,Suwon FC,1:1,3:1,3,1,4,H,8,"8,14,54,84"
+korea1,K League 1,South Korea,2023,2023-05-21,07:30,2023-05-21T07:30:00Z,Gangwon,Pohang,0:0,0:0,0,0,0,D,,
+korea1,K League 1,South Korea,2023,2023-05-27,07:30,2023-05-27T07:30:00Z,Jeju SK,Suwon Bluewings,1:1,2:1,2,1,3,H,17,"17,22,84"
+korea1,K League 1,South Korea,2023,2023-05-27,10:00,2023-05-27T10:00:00Z,Daegu,Incheon,0:1,2:2,2,2,4,D,31,"31,51,57,92"
+korea1,K League 1,South Korea,2023,2023-05-28,10:00,2023-05-28T10:00:00Z,Ulsan HD,Daejeon,1:3,3:3,3,3,6,D,21,"21,25,33,43,78,89"
+korea1,K League 1,South Korea,2023,2023-05-28,07:30,2023-05-28T07:30:00Z,Seoul,Gangwon,1:0,1:0,1,0,1,H,28,28
+korea1,K League 1,South Korea,2023,2023-05-28,09:00,2023-05-28T09:00:00Z,Suwon FC,Gwangju FC,0:0,0:2,0,2,2,A,76,"76,84"
+korea1,K League 1,South Korea,2023,2023-05-29,07:30,2023-05-29T07:30:00Z,Pohang,Jeonbuk,0:0,1:0,1,0,1,H,67,67
+korea1,K League 1,South Korea,2023,2023-06-03,10:30,2023-06-03T10:30:00Z,Gwangju FC,Pohang,1:1,4:2,4,2,6,H,11,"11,26,56,65,75,82"
+korea1,K League 1,South Korea,2023,2023-06-03,10:00,2023-06-03T10:00:00Z,Jeju SK,Gangwon,0:1,2:2,2,2,4,D,39,"39,46,52,80"
+korea1,K League 1,South Korea,2023,2023-06-03,07:30,2023-06-03T07:30:00Z,Jeonbuk,Ulsan HD,0:0,2:0,2,0,2,H,84,"84,94"
+korea1,K League 1,South Korea,2023,2023-06-03,09:00,2023-06-03T09:00:00Z,Suwon Bluewings,Suwon FC,0:1,1:2,1,2,3,A,44,"44,68,82"
+korea1,K League 1,South Korea,2023,2023-06-04,10:00,2023-06-04T10:00:00Z,Daegu,Seoul,1:0,1:0,1,0,1,H,15,15
+korea1,K League 1,South Korea,2023,2023-06-04,07:30,2023-06-04T07:30:00Z,Daejeon,Incheon,0:1,1:3,1,3,4,A,41,"41,49,60,78"
+korea1,K League 1,South Korea,2023,2023-06-06,07:30,2023-06-06T07:30:00Z,Suwon FC,Ulsan HD,1:0,1:3,1,3,4,A,17,"17,70,88,93"
+korea1,K League 1,South Korea,2023,2023-06-06,09:00,2023-06-06T09:00:00Z,Pohang,Jeju SK,1:0,2:1,2,1,3,H,20,"20,81,93"
+korea1,K League 1,South Korea,2023,2023-06-07,10:00,2023-06-07T10:00:00Z,Jeonbuk,Daegu,0:0,1:0,1,0,1,H,58,58
+korea1,K League 1,South Korea,2023,2023-06-07,10:00,2023-06-07T10:00:00Z,Gwangju FC,Suwon Bluewings,0:1,2:1,2,1,3,H,41,"41,69,91"
+korea1,K League 1,South Korea,2023,2023-06-07,10:30,2023-06-07T10:30:00Z,Gangwon,Daejeon,0:1,1:2,1,2,3,A,27,"27,49,60"
+korea1,K League 1,South Korea,2023,2023-06-07,10:30,2023-06-07T10:30:00Z,Incheon,Seoul,1:0,1:1,1,1,2,D,20,"20,53"
+korea1,K League 1,South Korea,2023,2023-06-10,11:00,2023-06-10T11:00:00Z,Daejeon,Gwangju FC,0:1,1:1,1,1,2,D,41,"41,94"
+korea1,K League 1,South Korea,2023,2023-06-10,07:30,2023-06-10T07:30:00Z,Daegu,Suwon FC,0:0,3:1,3,1,4,H,50,"50,77,90,100"
+korea1,K League 1,South Korea,2023,2023-06-10,09:00,2023-06-10T09:00:00Z,Ulsan HD,Jeju SK,1:0,5:1,5,1,6,H,32,"32,53,54,71,79,94"
+korea1,K League 1,South Korea,2023,2023-06-11,10:00,2023-06-11T10:00:00Z,Suwon Bluewings,Incheon,0:0,0:0,0,0,0,D,,
+korea1,K League 1,South Korea,2023,2023-06-11,09:00,2023-06-11T09:00:00Z,Seoul,Pohang,1:0,1:1,1,1,2,D,38,"38,95"
+korea1,K League 1,South Korea,2023,2023-06-11,07:30,2023-06-11T07:30:00Z,Gangwon,Jeonbuk,0:0,1:2,1,2,3,A,47,"47,59,78"
+korea1,K League 1,South Korea,2023,2023-06-24,10:30,2023-06-24T10:30:00Z,Ulsan HD,Daegu,1:0,3:1,3,1,4,H,3,"3,66,88,94"
+korea1,K League 1,South Korea,2023,2023-06-24,10:00,2023-06-24T10:00:00Z,Gwangju FC,Jeonbuk,1:0,2:0,2,0,2,H,20,"20,92"
+korea1,K League 1,South Korea,2023,2023-06-24,09:00,2023-06-24T09:00:00Z,Jeju SK,Daejeon,0:0,1:1,1,1,2,D,76,"76,87"
+korea1,K League 1,South Korea,2023,2023-06-24,07:30,2023-06-24T07:30:00Z,Suwon Bluewings,Seoul,0:0,0:1,0,1,1,A,87,87
+korea1,K League 1,South Korea,2023,2023-06-25,10:00,2023-06-25T10:00:00Z,Suwon FC,Gangwon,0:1,1:1,1,1,2,D,26,"26,67"
+korea1,K League 1,South Korea,2023,2023-06-25,07:30,2023-06-25T07:30:00Z,Incheon,Pohang,0:1,0:1,0,1,1,A,13,13
+korea1,K League 1,South Korea,2023,2023-07-01,10:30,2023-07-01T10:30:00Z,Seoul,Daejeon,0:0,0:0,0,0,0,D,,
+korea1,K League 1,South Korea,2023,2023-07-01,09:00,2023-07-01T09:00:00Z,Jeonbuk,Jeju SK,1:0,2:0,2,0,2,H,10,"10,84"
+korea1,K League 1,South Korea,2023,2023-07-01,10:00,2023-07-01T10:00:00Z,Daegu,Suwon Bluewings,0:0,1:1,1,1,2,D,55,"55,90"
+korea1,K League 1,South Korea,2023,2023-07-02,10:00,2023-07-02T10:00:00Z,Pohang,Suwon FC,1:0,3:1,3,1,4,H,42,"42,59,87,92"
+korea1,K League 1,South Korea,2023,2023-07-02,11:00,2023-07-02T11:00:00Z,Incheon,Gangwon,1:0,1:0,1,0,1,H,5,5
+korea1,K League 1,South Korea,2023,2023-07-02,09:00,2023-07-02T09:00:00Z,Gwangju FC,Ulsan HD,0:0,0:1,0,1,1,A,60,60
+korea1,K League 1,South Korea,2023,2023-07-07,10:30,2023-07-07T10:30:00Z,Jeju SK,Daegu,1:1,1:2,1,2,3,A,6,"6,14,90"
+korea1,K League 1,South Korea,2023,2023-07-07,10:30,2023-07-07T10:30:00Z,Gangwon,Gwangju FC,0:0,1:1,1,1,2,D,92,"92,98"
+korea1,K League 1,South Korea,2023,2023-07-08,10:30,2023-07-08T10:30:00Z,Jeonbuk,Seoul,0:0,2:1,2,1,3,H,67,"67,76,98"
+korea1,K League 1,South Korea,2023,2023-07-08,10:00,2023-07-08T10:00:00Z,Suwon FC,Incheon,2:1,2:2,2,2,4,D,9,"9,33,42,47"
+korea1,K League 1,South Korea,2023,2023-07-08,09:00,2023-07-08T09:00:00Z,Pohang,Ulsan HD,0:1,0:1,0,1,1,A,24,24
+korea1,K League 1,South Korea,2023,2023-07-09,10:00,2023-07-09T10:00:00Z,Daejeon,Suwon Bluewings,2:1,2:2,2,2,4,D,18,"18,28,31,58"
+korea1,K League 1,South Korea,2023,2023-07-11,10:30,2023-07-11T10:30:00Z,Jeju SK,Gwangju FC,0:0,0:0,0,0,0,D,,
+korea1,K League 1,South Korea,2023,2023-07-11,10:00,2023-07-11T10:00:00Z,Daegu,Gangwon,0:0,0:0,0,0,0,D,,
+korea1,K League 1,South Korea,2023,2023-07-12,10:00,2023-07-12T10:00:00Z,Ulsan HD,Incheon,0:0,1:2,1,2,3,A,56,"56,91,95"
+korea1,K League 1,South Korea,2023,2023-07-12,10:30,2023-07-12T10:30:00Z,Suwon Bluewings,Pohang,0:0,1:1,1,1,2,D,62,"62,79"
+korea1,K League 1,South Korea,2023,2023-07-12,10:30,2023-07-12T10:30:00Z,Seoul,Suwon FC,3:0,7:2,7,2,9,H,9,"9,15,48,49,51,54,56,64,69"
+korea1,K League 1,South Korea,2023,2023-07-12,10:30,2023-07-12T10:30:00Z,Daejeon,Jeonbuk,0:1,2:2,2,2,4,D,19,"19,76,92,94"
+korea1,K League 1,South Korea,2023,2023-07-15,10:30,2023-07-15T10:30:00Z,Gangwon,Seoul,1:0,1:1,1,1,2,D,31,"31,68"
+korea1,K League 1,South Korea,2023,2023-07-15,10:00,2023-07-15T10:00:00Z,Suwon Bluewings,Ulsan HD,1:0,3:1,3,1,4,H,40,"40,74,91,95"
+korea1,K League 1,South Korea,2023,2023-07-15,11:00,2023-07-15T11:00:00Z,Gwangju FC,Daegu,1:1,1:1,1,1,2,D,16,"16,23"
+korea1,K League 1,South Korea,2023,2023-07-16,10:00,2023-07-16T10:00:00Z,Jeonbuk,Suwon FC,1:0,1:0,1,0,1,H,13,13
+korea1,K League 1,South Korea,2023,2023-07-16,11:00,2023-07-16T11:00:00Z,Incheon,Daejeon,0:0,2:0,2,0,2,H,84,"84,93"
+korea1,K League 1,South Korea,2023,2023-07-16,10:30,2023-07-16T10:30:00Z,Pohang,Jeju SK,1:0,4:2,4,2,6,H,16,"16,55,71,73,74,98"
+korea1,K League 1,South Korea,2023,2023-07-21,10:30,2023-07-21T10:30:00Z,Pohang,Jeonbuk,1:0,2:1,2,1,3,H,35,"35,47,89"
+korea1,K League 1,South Korea,2023,2023-07-21,10:30,2023-07-21T10:30:00Z,Ulsan HD,Jeju SK,2:0,2:1,2,1,3,H,30,"30,35,55"
+korea1,K League 1,South Korea,2023,2023-07-22,10:30,2023-07-22T10:30:00Z,Gangwon,Suwon Bluewings,1:1,1:2,1,2,3,A,23,"23,41,60"
+korea1,K League 1,South Korea,2023,2023-07-22,11:00,2023-07-22T11:00:00Z,Daejeon,Daegu,0:0,1:0,1,0,1,H,63,63
+korea1,K League 1,South Korea,2023,2023-07-22,10:00,2023-07-22T10:00:00Z,Suwon FC,Gwangju FC,0:1,0:1,0,1,1,A,44,44
+korea1,K League 1,South Korea,2023,2023-07-22,10:30,2023-07-22T10:30:00Z,Seoul,Incheon,0:1,0:1,0,1,1,A,45,45
+korea1,K League 1,South Korea,2023,2023-08-04,10:30,2023-08-04T10:30:00Z,Seoul,Pohang,0:0,2:2,2,2,4,D,54,"54,64,68,94"
+korea1,K League 1,South Korea,2023,2023-08-04,10:30,2023-08-04T10:30:00Z,Gwangju FC,Daejeon,2:0,3:0,3,0,3,H,8,"8,14,63"
+korea1,K League 1,South Korea,2023,2023-08-05,10:00,2023-08-05T10:00:00Z,Suwon Bluewings,Suwon FC,0:2,0:2,0,2,2,A,27,"27,49"
+korea1,K League 1,South Korea,2023,2023-08-05,10:30,2023-08-05T10:30:00Z,Daegu,Ulsan HD,0:0,0:0,0,0,0,D,,
+korea1,K League 1,South Korea,2023,2023-08-06,10:30,2023-08-06T10:30:00Z,Jeju SK,Gangwon,0:0,1:1,1,1,2,D,83,"83,96"
+korea1,K League 1,South Korea,2023,2023-08-06,10:00,2023-08-06T10:00:00Z,Jeonbuk,Incheon,2:0,2:0,2,0,2,H,15,"15,45"
+korea1,K League 1,South Korea,2023,2023-08-12,11:00,2023-08-12T11:00:00Z,Jeju SK,Suwon FC,2:0,3:0,3,0,3,H,35,"35,48,63"
+korea1,K League 1,South Korea,2023,2023-08-12,10:30,2023-08-12T10:30:00Z,Gangwon,Ulsan HD,1:0,2:0,2,0,2,H,38,"38,97"
+korea1,K League 1,South Korea,2023,2023-08-12,10:00,2023-08-12T10:00:00Z,Jeonbuk,Suwon Bluewings,0:1,1:1,1,1,2,D,31,"31,66"
+korea1,K League 1,South Korea,2023,2023-08-13,11:00,2023-08-13T11:00:00Z,Pohang,Gwangju FC,1:0,1:1,1,1,2,D,21,"21,68"
+korea1,K League 1,South Korea,2023,2023-08-13,10:00,2023-08-13T10:00:00Z,Daejeon,Seoul,2:1,4:3,4,3,7,H,32,"32,42,45,87,89,91,94"
+korea1,K League 1,South Korea,2023,2023-08-13,10:30,2023-08-13T10:30:00Z,Incheon,Daegu,3:0,3:1,3,1,4,H,23,"23,32,46,84"
+korea1,K League 1,South Korea,2023,2023-08-18,10:30,2023-08-18T10:30:00Z,Suwon Bluewings,Jeju SK,0:0,1:0,1,0,1,H,86,86
+korea1,K League 1,South Korea,2023,2023-08-18,10:30,2023-08-18T10:30:00Z,Incheon,Gwangju FC,0:0,2:2,2,2,4,D,50,"50,60,79,93"
+korea1,K League 1,South Korea,2023,2023-08-19,10:00,2023-08-19T10:00:00Z,Gangwon,Suwon FC,1:0,1:2,1,2,3,A,21,"21,49,95"
+korea1,K League 1,South Korea,2023,2023-08-19,10:30,2023-08-19T10:30:00Z,Seoul,Daegu,2:1,2:2,2,2,4,D,9,"9,25,42,82"
+korea1,K League 1,South Korea,2023,2023-08-19,10:00,2023-08-19T10:00:00Z,Ulsan HD,Jeonbuk,0:0,1:0,1,0,1,H,72,72
+korea1,K League 1,South Korea,2023,2023-08-20,10:00,2023-08-20T10:00:00Z,Pohang,Daejeon,1:0,4:3,4,3,7,H,42,"42,52,77,81,84,97,99"
+korea1,K League 1,South Korea,2023,2023-08-25,10:00,2023-08-25T10:00:00Z,Suwon FC,Incheon,0:1,1:2,1,2,3,A,46,"46,49,97"
+korea1,K League 1,South Korea,2023,2023-08-25,10:30,2023-08-25T10:30:00Z,Jeonbuk,Daejeon,1:1,1:1,1,1,2,D,34,"34,38"
+korea1,K League 1,South Korea,2023,2023-08-26,10:30,2023-08-26T10:30:00Z,Gangwon,Pohang,1:1,1:1,1,1,2,D,17,"17,34"
+korea1,K League 1,South Korea,2023,2023-08-26,10:00,2023-08-26T10:00:00Z,Daegu,Jeju SK,0:0,1:0,1,0,1,H,62,62
+korea1,K League 1,South Korea,2023,2023-08-27,10:30,2023-08-27T10:30:00Z,Gwangju FC,Suwon Bluewings,2:0,4:0,4,0,4,H,18,"18,38,47,52"
+korea1,K League 1,South Korea,2023,2023-08-27,10:00,2023-08-27T10:00:00Z,Seoul,Ulsan HD,1:0,2:2,2,2,4,D,10,"10,65,69,96"
+korea1,K League 1,South Korea,2023,2023-09-01,10:00,2023-09-01T10:00:00Z,Daejeon,Suwon FC,0:1,0:1,0,1,1,A,33,33
+korea1,K League 1,South Korea,2023,2023-09-01,10:30,2023-09-01T10:30:00Z,Daegu,Gangwon,1:0,1:0,1,0,1,H,14,14
+korea1,K League 1,South Korea,2023,2023-09-02,10:00,2023-09-02T10:00:00Z,Incheon,Pohang,0:0,0:2,0,2,2,A,64,"64,87"
+korea1,K League 1,South Korea,2023,2023-09-02,07:30,2023-09-02T07:30:00Z,Suwon Bluewings,Seoul,0:1,0:1,0,1,1,A,2,2
+korea1,K League 1,South Korea,2023,2023-09-03,07:30,2023-09-03T07:30:00Z,Ulsan HD,Gwangju FC,0:1,0:2,0,2,2,A,18,"18,55"
+korea1,K League 1,South Korea,2023,2023-09-03,10:00,2023-09-03T10:00:00Z,Jeju SK,Jeonbuk,0:0,0:0,0,0,0,D,,
+korea1,K League 1,South Korea,2023,2023-09-16,05:00,2023-09-16T05:00:00Z,Jeonbuk,Gangwon,1:2,1:3,1,3,4,A,6,"6,46,48,76"
+korea1,K League 1,South Korea,2023,2023-09-16,10:00,2023-09-16T10:00:00Z,Ulsan HD,Daejeon,1:1,1:1,1,1,2,D,2,"2,30"
+korea1,K League 1,South Korea,2023,2023-09-16,07:30,2023-09-16T07:30:00Z,Pohang,Suwon FC,2:0,2:0,2,0,2,H,29,"29,45"
+korea1,K League 1,South Korea,2023,2023-09-16,05:00,2023-09-16T05:00:00Z,Incheon,Jeju SK,1:0,2:1,2,1,3,H,30,"30,68,93"
+korea1,K League 1,South Korea,2023,2023-09-17,07:30,2023-09-17T07:30:00Z,Suwon Bluewings,Daegu,0:0,0:1,0,1,1,A,97,97
+korea1,K League 1,South Korea,2023,2023-09-17,05:00,2023-09-17T05:00:00Z,Seoul,Gwangju FC,0:1,0:1,0,1,1,A,5,5
+korea1,K League 1,South Korea,2023,2023-09-23,07:30,2023-09-23T07:30:00Z,Jeju SK,Seoul,0:1,1:3,1,3,4,A,40,"40,50,66,73"
+korea1,K League 1,South Korea,2023,2023-09-23,05:00,2023-09-23T05:00:00Z,Daejeon,Suwon Bluewings,2:0,3:1,3,1,4,H,15,"15,37,58,100"
+korea1,K League 1,South Korea,2023,2023-09-24,05:00,2023-09-24T05:00:00Z,Gwangju FC,Jeonbuk,0:0,0:1,0,1,1,A,73,73
+korea1,K League 1,South Korea,2023,2023-09-24,10:00,2023-09-24T10:00:00Z,Daegu,Pohang,0:0,0:0,0,0,0,D,,
+korea1,K League 1,South Korea,2023,2023-09-24,05:00,2023-09-24T05:00:00Z,Suwon FC,Ulsan HD,0:1,2:3,2,3,5,A,25,"25,55,68,78,81"
+korea1,K League 1,South Korea,2023,2023-09-24,07:30,2023-09-24T07:30:00Z,Gangwon,Incheon,1:1,1:1,1,1,2,D,6,"6,12"
+korea1,K League 1,South Korea,2023,2023-09-30,07:30,2023-09-30T07:30:00Z,Jeonbuk,Daegu,1:2,1:3,1,3,4,A,1,"1,7,25,58"
+korea1,K League 1,South Korea,2023,2023-09-30,05:00,2023-09-30T05:00:00Z,Suwon FC,Seoul,0:0,1:1,1,1,2,D,74,"74,81"
+korea1,K League 1,South Korea,2023,2023-09-30,05:00,2023-09-30T05:00:00Z,Pohang,Ulsan HD,0:0,0:0,0,0,0,D,,
+korea1,K League 1,South Korea,2023,2023-09-30,10:00,2023-09-30T10:00:00Z,Incheon,Suwon Bluewings,1:0,2:0,2,0,2,H,21,"21,83"
+korea1,K League 1,South Korea,2023,2023-10-01,07:30,2023-10-01T07:30:00Z,Jeju SK,Gwangju FC,0:0,1:2,1,2,3,A,65,"65,81,94"
+korea1,K League 1,South Korea,2023,2023-10-01,05:00,2023-10-01T05:00:00Z,Gangwon,Daejeon,1:1,1:1,1,1,2,D,19,"19,21"
+korea1,K League 1,South Korea,2023,2023-10-08,06:00,2023-10-08T06:00:00Z,Daejeon,Jeju SK,1:0,1:0,1,0,1,H,41,41
+korea1,K League 1,South Korea,2023,2023-10-08,06:00,2023-10-08T06:00:00Z,Gwangju FC,Gangwon,0:0,1:0,1,0,1,H,50,50
+korea1,K League 1,South Korea,2023,2023-10-08,06:00,2023-10-08T06:00:00Z,Daegu,Suwon FC,1:1,2:2,2,2,4,D,31,"31,46,67,70"
+korea1,K League 1,South Korea,2023,2023-10-08,06:00,2023-10-08T06:00:00Z,Ulsan HD,Incheon,0:0,0:0,0,0,0,D,,
+korea1,K League 1,South Korea,2023,2023-10-08,06:00,2023-10-08T06:00:00Z,Suwon Bluewings,Pohang,1:0,1:0,1,0,1,H,23,23
+korea1,K League 1,South Korea,2023,2023-10-08,06:00,2023-10-08T06:00:00Z,Seoul,Jeonbuk,0:0,0:2,0,2,2,A,60,"60,75"
+korea1,K League 1,South Korea,2024,2024-03-01,07:30,2024-03-01T07:30:00Z,Jeonbuk,Daejeon,0:1,1:1,1,1,2,D,11,"11,86"
+korea1,K League 1,South Korea,2024,2024-03-01,05:00,2024-03-01T05:00:00Z,Ulsan HD,Pohang,0:0,1:0,1,0,1,H,52,52
+korea1,K League 1,South Korea,2024,2024-03-02,05:00,2024-03-02T05:00:00Z,Gwangju FC,Seoul,1:0,2:0,2,0,2,H,21,"21,97"
+korea1,K League 1,South Korea,2024,2024-03-02,07:30,2024-03-02T07:30:00Z,Incheon,Suwon FC,0:0,0:1,0,1,1,A,100,100
+korea1,K League 1,South Korea,2024,2024-03-02,07:30,2024-03-02T07:30:00Z,Gangwon,Jeju SK,1:1,1:1,1,1,2,D,1,"1,44"
+korea1,K League 1,South Korea,2024,2024-03-03,05:00,2024-03-03T05:00:00Z,Daegu,Gimcheon Sangmu,0:0,0:1,0,1,1,A,78,78
+korea1,K League 1,South Korea,2024,2024-03-09,07:30,2024-03-09T07:30:00Z,Pohang,Daegu,0:1,3:1,3,1,4,H,46,"46,49,53,73"
+korea1,K League 1,South Korea,2024,2024-03-09,05:00,2024-03-09T05:00:00Z,Suwon FC,Jeonbuk,0:0,1:1,1,1,2,D,47,"47,54"
+korea1,K League 1,South Korea,2024,2024-03-09,07:30,2024-03-09T07:30:00Z,Gimcheon Sangmu,Ulsan HD,0:3,2:3,2,3,5,A,17,"17,26,29,58,61"
+korea1,K League 1,South Korea,2024,2024-03-10,07:30,2024-03-10T07:30:00Z,Gwangju FC,Gangwon,0:1,4:2,4,2,6,H,2,"2,49,62,67,74,98"
+korea1,K League 1,South Korea,2024,2024-03-10,05:00,2024-03-10T05:00:00Z,Jeju SK,Daejeon,2:0,3:1,3,1,4,H,39,"39,51,65,88"
+korea1,K League 1,South Korea,2024,2024-03-10,07:00,2024-03-10T07:00:00Z,Seoul,Incheon,0:0,0:0,0,0,0,D,,
+korea1,K League 1,South Korea,2024,2024-03-16,07:30,2024-03-16T07:30:00Z,Daegu,Suwon FC,1:0,1:1,1,1,2,D,25,"25,95"
+korea1,K League 1,South Korea,2024,2024-03-16,05:00,2024-03-16T05:00:00Z,Daejeon,Gangwon,0:0,1:1,1,1,2,D,62,"62,88"
+korea1,K League 1,South Korea,2024,2024-03-16,07:30,2024-03-16T07:30:00Z,Seoul,Jeju SK,2:0,2:0,2,0,2,H,20,"20,24"
+korea1,K League 1,South Korea,2024,2024-03-17,07:30,2024-03-17T07:30:00Z,Ulsan HD,Incheon,1:1,3:3,3,3,6,D,33,"33,39,49,54,63,75"
+korea1,K League 1,South Korea,2024,2024-03-17,05:00,2024-03-17T05:00:00Z,Gimcheon Sangmu,Jeonbuk,1:0,1:0,1,0,1,H,25,25
+korea1,K League 1,South Korea,2024,2024-03-17,05:00,2024-03-17T05:00:00Z,Pohang,Gwangju FC,0:0,1:0,1,0,1,H,94,94
+korea1,K League 1,South Korea,2024,2024-03-30,05:00,2024-03-30T05:00:00Z,Incheon,Daejeon,1:0,2:0,2,0,2,H,37,"37,46"
+korea1,K League 1,South Korea,2024,2024-03-30,07:30,2024-03-30T07:30:00Z,Jeju SK,Pohang,0:0,0:2,0,2,2,A,92,"92,96"
+korea1,K League 1,South Korea,2024,2024-03-30,07:30,2024-03-30T07:30:00Z,Suwon FC,Gimcheon Sangmu,0:3,1:4,1,4,5,A,7,"7,22,31,88,93"
+korea1,K League 1,South Korea,2024,2024-03-30,05:00,2024-03-30T05:00:00Z,Jeonbuk,Ulsan HD,1:2,2:2,2,2,4,D,21,"21,39,46,69"
+korea1,K League 1,South Korea,2024,2024-03-31,05:00,2024-03-31T05:00:00Z,Gangwon,Seoul,0:0,1:1,1,1,2,D,72,"72,86"
+korea1,K League 1,South Korea,2024,2024-03-31,07:30,2024-03-31T07:30:00Z,Gwangju FC,Daegu,1:1,1:2,1,2,3,A,25,"25,50,77"
+korea1,K League 1,South Korea,2024,2024-04-02,10:30,2024-04-02T10:30:00Z,Daejeon,Ulsan HD,0:0,2:0,2,0,2,H,49,"49,61"
+korea1,K League 1,South Korea,2024,2024-04-02,10:30,2024-04-02T10:30:00Z,Pohang,Suwon FC,1:0,1:1,1,1,2,D,45,"45,53"
+korea1,K League 1,South Korea,2024,2024-04-03,10:30,2024-04-03T10:30:00Z,Gangwon,Daegu,1:0,3:0,3,0,3,H,14,"14,65,91"
+korea1,K League 1,South Korea,2024,2024-04-03,10:30,2024-04-03T10:30:00Z,Gwangju FC,Incheon,0:1,2:3,2,3,5,A,33,"33,50,67,78,97"
+korea1,K League 1,South Korea,2024,2024-04-03,10:30,2024-04-03T10:30:00Z,Jeju SK,Jeonbuk,1:0,2:0,2,0,2,H,29,"29,98"
+korea1,K League 1,South Korea,2024,2024-04-03,10:30,2024-04-03T10:30:00Z,Seoul,Gimcheon Sangmu,4:0,5:1,5,1,6,H,16,"16,34,39,47,53,80"
+korea1,K League 1,South Korea,2024,2024-04-06,07:30,2024-04-06T07:30:00Z,Gimcheon Sangmu,Gwangju FC,1:1,2:1,2,1,3,H,7,"7,48,59"
+korea1,K League 1,South Korea,2024,2024-04-06,07:30,2024-04-06T07:30:00Z,Incheon,Jeju SK,0:0,0:1,0,1,1,A,70,70
+korea1,K League 1,South Korea,2024,2024-04-06,05:00,2024-04-06T05:00:00Z,Ulsan HD,Suwon FC,1:0,3:0,3,0,3,H,17,"17,64,96"
+korea1,K League 1,South Korea,2024,2024-04-07,05:00,2024-04-07T05:00:00Z,Daegu,Seoul,0:0,0:0,0,0,0,D,,
+korea1,K League 1,South Korea,2024,2024-04-07,07:30,2024-04-07T07:30:00Z,Daejeon,Pohang,0:0,1:2,1,2,3,A,46,"46,82,93"
+korea1,K League 1,South Korea,2024,2024-04-07,05:00,2024-04-07T05:00:00Z,Jeonbuk,Gangwon,1:1,2:3,2,3,5,A,42,"42,52,70,74,98"
+korea1,K League 1,South Korea,2024,2024-04-13,05:00,2024-04-13T05:00:00Z,Jeonbuk,Gwangju FC,1:0,2:1,2,1,3,H,18,"18,83,91"
+korea1,K League 1,South Korea,2024,2024-04-13,05:00,2024-04-13T05:00:00Z,Seoul,Pohang,1:1,2:4,2,4,6,A,15,"15,47,65,73,77,94"
+korea1,K League 1,South Korea,2024,2024-04-13,07:30,2024-04-13T07:30:00Z,Jeju SK,Gimcheon Sangmu,0:2,0:2,0,2,2,A,35,"35,49"
+korea1,K League 1,South Korea,2024,2024-04-13,07:30,2024-04-13T07:30:00Z,Ulsan HD,Gangwon,2:0,4:0,4,0,4,H,9,"9,43,55,61"
+korea1,K League 1,South Korea,2024,2024-04-14,05:00,2024-04-14T05:00:00Z,Suwon FC,Daejeon,0:0,1:0,1,0,1,H,51,51
+korea1,K League 1,South Korea,2024,2024-04-14,07:30,2024-04-14T07:30:00Z,Incheon,Daegu,1:0,1:1,1,1,2,D,22,"22,54"
+korea1,K League 1,South Korea,2024,2024-04-20,07:30,2024-04-20T07:30:00Z,Seoul,Jeonbuk,2:2,2:3,2,3,5,A,7,"7,11,31,39,50"
+korea1,K League 1,South Korea,2024,2024-04-20,05:00,2024-04-20T05:00:00Z,Suwon FC,Jeju SK,0:1,2:1,2,1,3,H,12,"12,63,95"
+korea1,K League 1,South Korea,2024,2024-04-20,07:30,2024-04-20T07:30:00Z,Pohang,Gimcheon Sangmu,0:0,0:0,0,0,0,D,,
+korea1,K League 1,South Korea,2024,2024-04-21,05:00,2024-04-21T05:00:00Z,Gangwon,Incheon,3:0,4:1,4,1,5,H,20,"20,47,49,54,80"
+korea1,K League 1,South Korea,2024,2024-04-21,07:30,2024-04-21T07:30:00Z,Daegu,Daejeon,0:0,0:0,0,0,0,D,,
+korea1,K League 1,South Korea,2024,2024-04-27,07:30,2024-04-27T07:30:00Z,Gimcheon Sangmu,Gangwon,0:0,1:0,1,0,1,H,90,90
+korea1,K League 1,South Korea,2024,2024-04-27,07:30,2024-04-27T07:30:00Z,Gwangju FC,Suwon FC,1:1,1:2,1,2,3,A,45,"45,47,96"
+korea1,K League 1,South Korea,2024,2024-04-27,05:00,2024-04-27T05:00:00Z,Daejeon,Seoul,2:0,3:1,3,1,4,H,13,"13,35,47,58"
+korea1,K League 1,South Korea,2024,2024-04-28,07:30,2024-04-28T07:30:00Z,Ulsan HD,Jeju SK,0:0,3:1,3,1,4,H,56,"56,57,64,80"
+korea1,K League 1,South Korea,2024,2024-04-28,05:00,2024-04-28T05:00:00Z,Pohang,Incheon,0:0,0:0,0,0,0,D,,
+korea1,K League 1,South Korea,2024,2024-04-28,05:00,2024-04-28T05:00:00Z,Jeonbuk,Daegu,1:0,2:2,2,2,4,D,10,"10,85,94,96"
+korea1,K League 1,South Korea,2024,2024-04-30,10:30,2024-04-30T10:30:00Z,Suwon FC,Seoul,0:1,0:2,0,2,2,A,44,"44,66"
+korea1,K League 1,South Korea,2024,2024-04-30,10:30,2024-04-30T10:30:00Z,Daejeon,Gimcheon Sangmu,0:0,0:0,0,0,0,D,,
+korea1,K League 1,South Korea,2024,2024-05-01,10:00,2024-05-01T10:00:00Z,Daegu,Ulsan HD,1:1,1:2,1,2,3,A,35,"35,44,83"
+korea1,K League 1,South Korea,2024,2024-05-01,10:00,2024-05-01T10:00:00Z,Incheon,Jeonbuk,0:0,3:0,3,0,3,H,68,"68,91,97"
+korea1,K League 1,South Korea,2024,2024-05-01,10:00,2024-05-01T10:00:00Z,Gangwon,Pohang,0:1,2:4,2,4,6,A,34,"34,53,63,76,84,91"
+korea1,K League 1,South Korea,2024,2024-05-01,10:00,2024-05-01T10:00:00Z,Jeju SK,Gwangju FC,0:1,1:3,1,3,4,A,51,"51,52,70,72"
+korea1,K League 1,South Korea,2024,2024-05-04,07:30,2024-05-04T07:30:00Z,Pohang,Jeonbuk,0:0,1:0,1,0,1,H,95,95
+korea1,K League 1,South Korea,2024,2024-05-04,05:30,2024-05-04T05:30:00Z,Seoul,Ulsan HD,0:0,0:1,0,1,1,A,92,92
+korea1,K League 1,South Korea,2024,2024-05-05,07:30,2024-05-05T07:30:00Z,Gimcheon Sangmu,Incheon,1:0,2:2,2,2,4,D,6,"6,57,78,86"
+korea1,K League 1,South Korea,2024,2024-05-05,05:00,2024-05-05T05:00:00Z,Suwon FC,Gangwon,0:0,1:2,1,2,3,A,76,"76,82,91"
+korea1,K League 1,South Korea,2024,2024-05-06,05:00,2024-05-06T05:00:00Z,Jeju SK,Daegu,0:0,1:0,1,0,1,H,77,77
+korea1,K League 1,South Korea,2024,2024-05-06,07:30,2024-05-06T07:30:00Z,Gwangju FC,Daejeon,0:1,2:1,2,1,3,H,15,"15,52,87"
+korea1,K League 1,South Korea,2024,2024-05-11,10:00,2024-05-11T10:00:00Z,Gangwon,Daejeon,1:2,3:3,3,3,6,D,2,"2,22,41,63,72,103"
+korea1,K League 1,South Korea,2024,2024-05-11,07:30,2024-05-11T07:30:00Z,Incheon,Seoul,1:0,1:2,1,2,3,A,37,"37,49,63"
+korea1,K League 1,South Korea,2024,2024-05-11,10:00,2024-05-11T10:00:00Z,Daegu,Gwangju FC,2:2,3:2,3,2,5,H,5,"5,6,9,25,87"
+korea1,K League 1,South Korea,2024,2024-05-12,07:30,2024-05-12T07:30:00Z,Pohang,Jeju SK,1:0,1:1,1,1,2,D,13,"13,91"
+korea1,K League 1,South Korea,2024,2024-05-12,05:00,2024-05-12T05:00:00Z,Jeonbuk,Suwon FC,2:0,2:3,2,3,5,A,25,"25,35,57,81,85"
+korea1,K League 1,South Korea,2024,2024-05-12,07:30,2024-05-12T07:30:00Z,Ulsan HD,Gimcheon Sangmu,1:1,2:2,2,2,4,D,3,"3,30,52,95"
+korea1,K League 1,South Korea,2024,2024-05-15,07:30,2024-05-15T07:30:00Z,Gwangju FC,Ulsan HD,0:0,2:1,2,1,3,H,59,"59,82,85"
+korea1,K League 1,South Korea,2024,2024-05-18,07:30,2024-05-18T07:30:00Z,Daejeon,Incheon,0:0,0:1,0,1,1,A,50,50
+korea1,K League 1,South Korea,2024,2024-05-18,10:00,2024-05-18T10:00:00Z,Gimcheon Sangmu,Jeju SK,0:0,1:0,1,0,1,H,47,47
+korea1,K League 1,South Korea,2024,2024-05-19,10:00,2024-05-19T10:00:00Z,Suwon FC,Pohang,0:0,1:0,1,0,1,H,46,46
+korea1,K League 1,South Korea,2024,2024-05-19,07:30,2024-05-19T07:30:00Z,Seoul,Daegu,0:0,1:2,1,2,3,A,57,"57,70,94"
+korea1,K League 1,South Korea,2024,2024-05-19,07:30,2024-05-19T07:30:00Z,Gangwon,Ulsan HD,0:0,1:0,1,0,1,H,67,67
+korea1,K League 1,South Korea,2024,2024-05-19,07:30,2024-05-19T07:30:00Z,Gwangju FC,Jeonbuk,0:2,0:3,0,3,3,A,28,"28,32,47"
+korea1,K League 1,South Korea,2024,2024-05-25,07:30,2024-05-25T07:30:00Z,Ulsan HD,Daejeon,1:0,4:1,4,1,5,H,36,"36,65,70,76,93"
+korea1,K League 1,South Korea,2024,2024-05-25,10:00,2024-05-25T10:00:00Z,Incheon,Gwangju FC,0:0,1:1,1,1,2,D,47,"47,99"
+korea1,K League 1,South Korea,2024,2024-05-25,10:00,2024-05-25T10:00:00Z,Pohang,Seoul,1:1,2:2,2,2,4,D,5,"5,42,85,88"
+korea1,K League 1,South Korea,2024,2024-05-25,05:00,2024-05-25T05:00:00Z,Jeonbuk,Gimcheon Sangmu,0:0,0:0,0,0,0,D,,
+korea1,K League 1,South Korea,2024,2024-05-26,07:30,2024-05-26T07:30:00Z,Daegu,Gangwon,0:0,1:2,1,2,3,A,53,"53,76,92"
+korea1,K League 1,South Korea,2024,2024-05-26,10:00,2024-05-26T10:00:00Z,Jeju SK,Suwon FC,1:0,1:0,1,0,1,H,12,12
+korea1,K League 1,South Korea,2024,2024-05-28,10:30,2024-05-28T10:30:00Z,Gimcheon Sangmu,Seoul,0:0,0:0,0,0,0,D,,
+korea1,K League 1,South Korea,2024,2024-05-28,10:30,2024-05-28T10:30:00Z,Gwangju FC,Pohang,0:1,0:1,0,1,1,A,6,6
+korea1,K League 1,South Korea,2024,2024-05-29,10:30,2024-05-29T10:30:00Z,Incheon,Ulsan HD,0:0,1:1,1,1,2,D,49,"49,82"
+korea1,K League 1,South Korea,2024,2024-05-29,10:30,2024-05-29T10:30:00Z,Suwon FC,Daegu,0:0,2:0,2,0,2,H,60,"60,84"
+korea1,K League 1,South Korea,2024,2024-05-29,10:30,2024-05-29T10:30:00Z,Daejeon,Jeju SK,0:1,0:1,0,1,1,A,47,47
+korea1,K League 1,South Korea,2024,2024-05-29,10:30,2024-05-29T10:30:00Z,Gangwon,Jeonbuk,1:1,2:1,2,1,3,H,4,"4,24,78"
+korea1,K League 1,South Korea,2024,2024-06-01,10:00,2024-06-01T10:00:00Z,Suwon FC,Incheon,2:0,3:1,3,1,4,H,27,"27,49,66,97"
+korea1,K League 1,South Korea,2024,2024-06-01,07:30,2024-06-01T07:30:00Z,Ulsan HD,Jeonbuk,0:0,1:0,1,0,1,H,94,94
+korea1,K League 1,South Korea,2024,2024-06-01,10:00,2024-06-01T10:00:00Z,Gimcheon Sangmu,Pohang,0:0,3:1,3,1,4,H,71,"71,90,98,100"
+korea1,K League 1,South Korea,2024,2024-06-02,10:00,2024-06-02T10:00:00Z,Seoul,Gwangju FC,1:1,1:2,1,2,3,A,23,"23,46,77"
+korea1,K League 1,South Korea,2024,2024-06-02,07:30,2024-06-02T07:30:00Z,Daejeon,Daegu,0:0,1:0,1,0,1,H,85,85
+korea1,K League 1,South Korea,2024,2024-06-02,07:30,2024-06-02T07:30:00Z,Jeju SK,Gangwon,0:2,1:2,1,2,3,A,5,"5,43,74"
+korea1,K League 1,South Korea,2024,2024-06-15,10:00,2024-06-15T10:00:00Z,Gwangju FC,Gimcheon Sangmu,0:0,2:0,2,0,2,H,76,"76,89"
+korea1,K League 1,South Korea,2024,2024-06-15,11:00,2024-06-15T11:00:00Z,Gangwon,Suwon FC,1:0,3:1,3,1,4,H,13,"13,55,56,66"
+korea1,K League 1,South Korea,2024,2024-06-15,09:00,2024-06-15T09:00:00Z,Pohang,Daejeon,1:1,1:1,1,1,2,D,15,"15,25"
+korea1,K League 1,South Korea,2024,2024-06-16,09:00,2024-06-16T09:00:00Z,Ulsan HD,Seoul,2:0,2:2,2,2,4,D,2,"2,43,52,77"
+korea1,K League 1,South Korea,2024,2024-06-16,09:00,2024-06-16T09:00:00Z,Jeonbuk,Incheon,1:0,2:2,2,2,4,D,9,"9,71,77,91"
+korea1,K League 1,South Korea,2024,2024-06-16,10:00,2024-06-16T10:00:00Z,Daegu,Jeju SK,1:0,1:0,1,0,1,H,24,24
+korea1,K League 1,South Korea,2024,2024-06-22,11:00,2024-06-22T11:00:00Z,Seoul,Suwon FC,1:0,3:0,3,0,3,H,22,"22,87,96"
+korea1,K League 1,South Korea,2024,2024-06-22,10:00,2024-06-22T10:00:00Z,Gangwon,Gimcheon Sangmu,2:3,2:3,2,3,5,A,2,"2,24,36,40,49"
+korea1,K League 1,South Korea,2024,2024-06-22,10:00,2024-06-22T10:00:00Z,Daejeon,Gwangju FC,0:1,2:1,2,1,3,H,6,"6,69,95"
+korea1,K League 1,South Korea,2024,2024-06-22,09:00,2024-06-22T09:00:00Z,Daegu,Jeonbuk,1:0,3:0,3,0,3,H,40,"40,61,82"
+korea1,K League 1,South Korea,2024,2024-06-23,09:00,2024-06-23T09:00:00Z,Jeju SK,Ulsan HD,1:1,2:3,2,3,5,A,23,"23,49,64,78,85"
+korea1,K League 1,South Korea,2024,2024-06-23,09:00,2024-06-23T09:00:00Z,Incheon,Pohang,0:1,1:3,1,3,4,A,27,"27,51,72,79"
+korea1,K League 1,South Korea,2024,2024-06-25,10:30,2024-06-25T10:30:00Z,Gimcheon Sangmu,Daejeon,0:0,2:0,2,0,2,H,77,"77,95"
+korea1,K League 1,South Korea,2024,2024-06-25,10:30,2024-06-25T10:30:00Z,Suwon FC,Gwangju FC,0:0,1:0,1,0,1,H,76,76
+korea1,K League 1,South Korea,2024,2024-06-26,10:30,2024-06-26T10:30:00Z,Seoul,Gangwon,0:0,2:0,2,0,2,H,55,"55,74"
+korea1,K League 1,South Korea,2024,2024-06-26,10:30,2024-06-26T10:30:00Z,Jeju SK,Incheon,0:0,1:0,1,0,1,H,73,73
+korea1,K League 1,South Korea,2024,2024-06-26,10:30,2024-06-26T10:30:00Z,Jeonbuk,Pohang,1:1,1:1,1,1,2,D,16,"16,20"
+korea1,K League 1,South Korea,2024,2024-06-26,10:30,2024-06-26T10:30:00Z,Ulsan HD,Daegu,1:0,1:0,1,0,1,H,38,38
+korea1,K League 1,South Korea,2024,2024-06-29,09:00,2024-06-29T09:00:00Z,Gimcheon Sangmu,Daegu,0:0,2:0,2,0,2,H,79,"79,81"
+korea1,K League 1,South Korea,2024,2024-06-29,11:00,2024-06-29T11:00:00Z,Daejeon,Suwon FC,0:1,0:2,0,2,2,A,16,"16,82"
+korea1,K League 1,South Korea,2024,2024-06-29,10:00,2024-06-29T10:00:00Z,Jeonbuk,Seoul,0:2,1:5,1,5,6,A,24,"24,47,61,67,89,98"
+korea1,K League 1,South Korea,2024,2024-06-30,10:00,2024-06-30T10:00:00Z,Gwangju FC,Jeju SK,1:1,2:1,2,1,3,H,8,"8,23,90"
+korea1,K League 1,South Korea,2024,2024-06-30,10:00,2024-06-30T10:00:00Z,Incheon,Gangwon,0:0,0:1,0,1,1,A,71,71
+korea1,K League 1,South Korea,2024,2024-06-30,09:00,2024-06-30T09:00:00Z,Pohang,Ulsan HD,2:1,2:1,2,1,3,H,2,"2,19,25"
+korea1,K League 1,South Korea,2024,2024-07-05,10:30,2024-07-05T10:30:00Z,Incheon,Gimcheon Sangmu,0:1,1:1,1,1,2,D,40,"40,89"
+korea1,K League 1,South Korea,2024,2024-07-05,10:30,2024-07-05T10:30:00Z,Suwon FC,Ulsan HD,0:0,1:1,1,1,2,D,61,"61,73"
+korea1,K League 1,South Korea,2024,2024-07-06,10:30,2024-07-06T10:30:00Z,Daegu,Pohang,1:1,3:3,3,3,6,D,29,"29,51,55,62,68,87"
+korea1,K League 1,South Korea,2024,2024-07-06,10:00,2024-07-06T10:00:00Z,Jeju SK,Seoul,2:0,3:2,3,2,5,H,8,"8,24,53,72,89"
+korea1,K League 1,South Korea,2024,2024-07-07,10:00,2024-07-07T10:00:00Z,Gangwon,Gwangju FC,1:0,2:0,2,0,2,H,34,"34,82"
+korea1,K League 1,South Korea,2024,2024-07-07,10:00,2024-07-07T10:00:00Z,Daejeon,Jeonbuk,0:1,2:2,2,2,4,D,21,"21,54,68,90"
+korea1,K League 1,South Korea,2024,2024-07-09,10:30,2024-07-09T10:30:00Z,Daegu,Incheon,0:0,0:0,0,0,0,D,,
+korea1,K League 1,South Korea,2024,2024-07-09,10:30,2024-07-09T10:30:00Z,Gimcheon Sangmu,Suwon FC,0:2,2:3,2,3,5,A,10,"10,45,54,75,78"
+korea1,K League 1,South Korea,2024,2024-07-10,10:30,2024-07-10T10:30:00Z,Jeonbuk,Jeju SK,1:1,2:1,2,1,3,H,1,"1,3,70"
+korea1,K League 1,South Korea,2024,2024-07-10,10:30,2024-07-10T10:30:00Z,Seoul,Daejeon,0:1,2:1,2,1,3,H,7,"7,61,66"
+korea1,K League 1,South Korea,2024,2024-07-10,10:30,2024-07-10T10:30:00Z,Ulsan HD,Gwangju FC,0:0,0:1,0,1,1,A,67,67
+korea1,K League 1,South Korea,2024,2024-07-10,10:30,2024-07-10T10:30:00Z,Pohang,Gangwon,0:0,2:0,2,0,2,H,51,"51,76"
+korea1,K League 1,South Korea,2024,2024-07-13,10:30,2024-07-13T10:30:00Z,Daejeon,Gangwon,1:0,1:1,1,1,2,D,28,"28,78"
+korea1,K League 1,South Korea,2024,2024-07-13,10:00,2024-07-13T10:00:00Z,Ulsan HD,Seoul,0:0,1:0,1,0,1,H,94,94
+korea1,K League 1,South Korea,2024,2024-07-13,10:30,2024-07-13T10:30:00Z,Jeju SK,Pohang,0:0,2:1,2,1,3,H,60,"60,63,102"
+korea1,K League 1,South Korea,2024,2024-07-14,10:00,2024-07-14T10:00:00Z,Gwangju FC,Incheon,0:1,0:2,0,2,2,A,44,"44,83"
+korea1,K League 1,South Korea,2024,2024-07-14,10:00,2024-07-14T10:00:00Z,Suwon FC,Daegu,1:0,2:2,2,2,4,D,43,"43,54,66,90"
+korea1,K League 1,South Korea,2024,2024-07-14,10:00,2024-07-14T10:00:00Z,Gimcheon Sangmu,Jeonbuk,1:0,4:0,4,0,4,H,31,"31,69,93,96"
+korea1,K League 1,South Korea,2024,2024-07-20,10:30,2024-07-20T10:30:00Z,Gangwon,Jeju SK,3:0,4:0,4,0,4,H,14,"14,24,28,66"
+korea1,K League 1,South Korea,2024,2024-07-20,10:00,2024-07-20T10:00:00Z,Jeonbuk,Ulsan HD,0:0,2:0,2,0,2,H,79,"79,98"
+korea1,K League 1,South Korea,2024,2024-07-21,10:00,2024-07-21T10:00:00Z,Seoul,Gimcheon Sangmu,0:0,1:0,1,0,1,H,52,52
+korea1,K League 1,South Korea,2024,2024-07-21,10:00,2024-07-21T10:00:00Z,Daejeon,Pohang,1:0,1:2,1,2,3,A,2,"2,47,49"
+korea1,K League 1,South Korea,2024,2024-07-21,10:00,2024-07-21T10:00:00Z,Daegu,Gwangju FC,0:1,0:1,0,1,1,A,34,34
+korea1,K League 1,South Korea,2024,2024-07-21,10:00,2024-07-21T10:00:00Z,Incheon,Suwon FC,0:2,1:4,1,4,5,A,16,"16,28,50,79,93"
+korea1,K League 1,South Korea,2024,2024-07-26,10:30,2024-07-26T10:30:00Z,Jeju SK,Ulsan HD,0:0,1:0,1,0,1,H,92,92
+korea1,K League 1,South Korea,2024,2024-07-26,10:30,2024-07-26T10:30:00Z,Gangwon,Jeonbuk,1:0,4:2,4,2,6,H,33,"33,55,62,64,71,86"
+korea1,K League 1,South Korea,2024,2024-07-27,10:30,2024-07-27T10:30:00Z,Incheon,Seoul,0:0,0:1,0,1,1,A,47,47
+korea1,K League 1,South Korea,2024,2024-07-27,10:00,2024-07-27T10:00:00Z,Gwangju FC,Suwon FC,1:0,1:0,1,0,1,H,6,6
+korea1,K League 1,South Korea,2024,2024-07-27,10:30,2024-07-27T10:30:00Z,Daegu,Daejeon,1:1,1:1,1,1,2,D,16,"16,45"
+korea1,K League 1,South Korea,2024,2024-07-28,10:00,2024-07-28T10:00:00Z,Pohang,Gimcheon Sangmu,0:1,1:2,1,2,3,A,22,"22,55,86"
+korea1,K League 1,South Korea,2024,2024-08-09,10:30,2024-08-09T10:30:00Z,Jeonbuk,Gwangju FC,0:0,0:1,0,1,1,A,70,70
+korea1,K League 1,South Korea,2024,2024-08-09,10:30,2024-08-09T10:30:00Z,Gimcheon Sangmu,Gangwon,1:1,1:2,1,2,3,A,36,"36,47,65"
+korea1,K League 1,South Korea,2024,2024-08-10,10:30,2024-08-10T10:30:00Z,Suwon FC,Daejeon,1:1,1:2,1,2,3,A,12,"12,44,52"
+korea1,K League 1,South Korea,2024,2024-08-10,10:30,2024-08-10T10:30:00Z,Jeju SK,Incheon,0:0,0:1,0,1,1,A,93,93
+korea1,K League 1,South Korea,2024,2024-08-10,10:00,2024-08-10T10:00:00Z,Ulsan HD,Daegu,1:0,1:0,1,0,1,H,31,31
+korea1,K League 1,South Korea,2024,2024-08-11,10:00,2024-08-11T10:00:00Z,Pohang,Seoul,0:1,1:2,1,2,3,A,4,"4,51,62"
+korea1,K League 1,South Korea,2024,2024-08-16,10:30,2024-08-16T10:30:00Z,Daegu,Gimcheon Sangmu,0:0,3:0,3,0,3,H,58,"58,61,85"
+korea1,K League 1,South Korea,2024,2024-08-16,10:30,2024-08-16T10:30:00Z,Seoul,Jeju SK,1:0,1:0,1,0,1,H,23,23
+korea1,K League 1,South Korea,2024,2024-08-17,10:00,2024-08-17T10:00:00Z,Jeonbuk,Pohang,1:0,2:1,2,1,3,H,44,"44,72,100"
+korea1,K League 1,South Korea,2024,2024-08-17,10:30,2024-08-17T10:30:00Z,Daejeon,Incheon,1:0,2:1,2,1,3,H,36,"36,61,96"
+korea1,K League 1,South Korea,2024,2024-08-18,10:00,2024-08-18T10:00:00Z,Gangwon,Gwangju FC,1:2,3:2,3,2,5,H,15,"15,22,49,51,75"
+korea1,K League 1,South Korea,2024,2024-08-18,10:00,2024-08-18T10:00:00Z,Ulsan HD,Suwon FC,0:1,1:2,1,2,3,A,43,"43,55,72"
+korea1,K League 1,South Korea,2024,2024-08-24,10:30,2024-08-24T10:30:00Z,Seoul,Gangwon,2:0,2:0,2,0,2,H,32,"32,41"
+korea1,K League 1,South Korea,2024,2024-08-24,10:30,2024-08-24T10:30:00Z,Incheon,Jeonbuk,0:1,0:1,0,1,1,A,8,8
+korea1,K League 1,South Korea,2024,2024-08-24,10:00,2024-08-24T10:00:00Z,Pohang,Daegu,0:1,1:2,1,2,3,A,50,"50,51,72"
+korea1,K League 1,South Korea,2024,2024-08-25,10:00,2024-08-25T10:00:00Z,Gimcheon Sangmu,Daejeon,1:0,2:2,2,2,4,D,43,"43,47,71,91"
+korea1,K League 1,South Korea,2024,2024-08-25,10:00,2024-08-25T10:00:00Z,Suwon FC,Jeju SK,2:0,5:0,5,0,5,H,7,"7,49,61,88,92"
+korea1,K League 1,South Korea,2024,2024-08-25,10:00,2024-08-25T10:00:00Z,Gwangju FC,Ulsan HD,0:0,0:1,0,1,1,A,87,87
+korea1,K League 1,South Korea,2024,2024-08-31,10:00,2024-08-31T10:00:00Z,Ulsan HD,Pohang,2:1,5:4,5,4,9,H,6,"6,10,36,58,79,84,88,90,93"
+korea1,K League 1,South Korea,2024,2024-08-31,10:30,2024-08-31T10:30:00Z,Daegu,Incheon,1:0,1:2,1,2,3,A,18,"18,50,64"
+korea1,K League 1,South Korea,2024,2024-09-01,10:00,2024-09-01T10:00:00Z,Daejeon,Gwangju FC,1:0,2:0,2,0,2,H,1,"1,80"
+korea1,K League 1,South Korea,2024,2024-09-01,09:00,2024-09-01T09:00:00Z,Jeju SK,Gimcheon Sangmu,0:0,1:0,1,0,1,H,60,60
+korea1,K League 1,South Korea,2024,2024-09-01,10:00,2024-09-01T10:00:00Z,Gangwon,Suwon FC,1:1,2:2,2,2,4,D,4,"4,22,48,95"
+korea1,K League 1,South Korea,2024,2024-09-01,10:00,2024-09-01T10:00:00Z,Jeonbuk,Seoul,0:0,0:0,0,0,0,D,,
+korea1,K League 1,South Korea,2024,2024-09-13,10:30,2024-09-13T10:30:00Z,Gwangju FC,Pohang,0:0,2:1,2,1,3,H,49,"49,72,90"
+korea1,K League 1,South Korea,2024,2024-09-13,10:30,2024-09-13T10:30:00Z,Ulsan HD,Gangwon,1:0,2:0,2,0,2,H,15,"15,80"
+korea1,K League 1,South Korea,2024,2024-09-14,07:30,2024-09-14T07:30:00Z,Seoul,Daejeon,1:2,2:3,2,3,5,A,4,"4,6,9,49,83"
+korea1,K League 1,South Korea,2024,2024-09-14,10:00,2024-09-14T10:00:00Z,Jeju SK,Daegu,0:0,0:4,0,4,4,A,55,"55,63,82,93"
+korea1,K League 1,South Korea,2024,2024-09-14,10:00,2024-09-14T10:00:00Z,Suwon FC,Jeonbuk,0:1,0:6,0,6,6,A,18,"18,53,70,88,92,95"
+korea1,K League 1,South Korea,2024,2024-09-15,07:30,2024-09-15T07:30:00Z,Gimcheon Sangmu,Incheon,0:0,2:0,2,0,2,H,61,"61,98"
+korea1,K League 1,South Korea,2024,2024-09-21,07:30,2024-09-21T07:30:00Z,Suwon FC,Gimcheon Sangmu,1:2,2:4,2,4,6,A,27,"27,38,48,51,72,89"
+korea1,K League 1,South Korea,2024,2024-09-21,10:00,2024-09-21T10:00:00Z,Daegu,Seoul,0:0,1:1,1,1,2,D,81,"81,98"
+korea1,K League 1,South Korea,2024,2024-09-22,07:30,2024-09-22T07:30:00Z,Pohang,Gangwon,1:0,2:1,2,1,3,H,6,"6,94,96"
+korea1,K League 1,South Korea,2024,2024-09-22,07:30,2024-09-22T07:30:00Z,Gwangju FC,Jeju SK,0:0,0:2,0,2,2,A,67,"67,92"
+korea1,K League 1,South Korea,2024,2024-09-22,10:00,2024-09-22T10:00:00Z,Incheon,Ulsan HD,0:0,0:0,0,0,0,D,,
+korea1,K League 1,South Korea,2024,2024-09-22,10:00,2024-09-22T10:00:00Z,Daejeon,Jeonbuk,0:0,0:0,0,0,0,D,,
+korea1,K League 1,South Korea,2024,2024-09-27,10:30,2024-09-27T10:30:00Z,Pohang,Incheon,0:0,1:0,1,0,1,H,82,82
+korea1,K League 1,South Korea,2024,2024-09-27,10:30,2024-09-27T10:30:00Z,Daejeon,Ulsan HD,0:1,0:1,0,1,1,A,18,18
+korea1,K League 1,South Korea,2024,2024-09-28,10:00,2024-09-28T10:00:00Z,Jeonbuk,Jeju SK,0:0,2:1,2,1,3,H,60,"60,86,96"
+korea1,K League 1,South Korea,2024,2024-09-28,10:00,2024-09-28T10:00:00Z,Gimcheon Sangmu,Gwangju FC,0:0,2:0,2,0,2,H,48,"48,74"
+korea1,K League 1,South Korea,2024,2024-09-28,07:30,2024-09-28T07:30:00Z,Gangwon,Daegu,0:0,1:1,1,1,2,D,70,"70,75"
+korea1,K League 1,South Korea,2024,2024-09-29,07:30,2024-09-29T07:30:00Z,Seoul,Suwon FC,0:0,1:0,1,0,1,H,67,67
+korea1,K League 1,South Korea,2024,2024-10-06,06:00,2024-10-06T06:00:00Z,Daegu,Jeonbuk,2:0,4:3,4,3,7,H,7,"7,36,58,80,88,93,97"
+korea1,K League 1,South Korea,2024,2024-10-06,06:00,2024-10-06T06:00:00Z,Ulsan HD,Gimcheon Sangmu,0:1,2:1,2,1,3,H,22,"22,76,81"
+korea1,K League 1,South Korea,2024,2024-10-06,06:00,2024-10-06T06:00:00Z,Pohang,Suwon FC,1:0,1:1,1,1,2,D,44,"44,92"
+korea1,K League 1,South Korea,2024,2024-10-06,06:00,2024-10-06T06:00:00Z,Jeju SK,Daejeon,1:1,2:1,2,1,3,H,35,"35,46,92"
+korea1,K League 1,South Korea,2024,2024-10-06,06:00,2024-10-06T06:00:00Z,Incheon,Gangwon,0:1,1:3,1,3,4,A,34,"34,73,86,92"
+korea1,K League 1,South Korea,2024,2024-10-06,06:00,2024-10-06T06:00:00Z,Gwangju FC,Seoul,0:0,3:1,3,1,4,H,74,"74,80,85,98"
+korea1,K League 1,South Korea,2025,2025-02-15,03:00,2025-02-15T03:00:00Z,Pohang,Daejeon,0:1,0:3,0,3,3,A,32,"32,87,90"
+korea1,K League 1,South Korea,2025,2025-02-15,05:30,2025-02-15T05:30:00Z,Jeju SK,Seoul,1:0,2:0,2,0,2,H,15,"15,57"
+korea1,K League 1,South Korea,2025,2025-02-15,06:30,2025-02-15T06:30:00Z,Gwangju FC,Suwon FC,0:0,0:0,0,0,0,D,,
+korea1,K League 1,South Korea,2025,2025-02-16,06:30,2025-02-16T06:30:00Z,Daegu,Gangwon,0:1,2:1,2,1,3,H,44,"44,56,94"
+korea1,K League 1,South Korea,2025,2025-02-16,04:00,2025-02-16T04:00:00Z,Ulsan HD,Anyang,0:0,0:1,0,1,1,A,92,92
+korea1,K League 1,South Korea,2025,2025-02-16,06:30,2025-02-16T06:30:00Z,Jeonbuk,Gimcheon Sangmu,1:1,2:1,2,1,3,H,14,"14,51,81"
+korea1,K League 1,South Korea,2025,2025-02-22,06:30,2025-02-22T06:30:00Z,Seoul,Anyang,0:0,2:1,2,1,3,H,48,"48,79,93"
+korea1,K League 1,South Korea,2025,2025-02-22,06:30,2025-02-22T06:30:00Z,Daegu,Suwon FC,1:0,3:1,3,1,4,H,19,"19,53,70,94"
+korea1,K League 1,South Korea,2025,2025-02-22,04:00,2025-02-22T04:00:00Z,Jeju SK,Gimcheon Sangmu,1:0,2:3,2,3,5,A,30,"30,50,58,63,90"
+korea1,K League 1,South Korea,2025,2025-02-23,04:00,2025-02-23T04:00:00Z,Daejeon,Ulsan HD,0:1,0:2,0,2,2,A,8,"8,59"
+korea1,K League 1,South Korea,2025,2025-02-23,06:30,2025-02-23T06:30:00Z,Jeonbuk,Gwangju FC,1:1,2:2,2,2,4,D,14,"14,21,63,66"
+korea1,K League 1,South Korea,2025,2025-02-23,06:30,2025-02-23T06:30:00Z,Gangwon,Pohang,0:1,2:1,2,1,3,H,44,"44,82,93"
+korea1,K League 1,South Korea,2025,2025-03-01,04:00,2025-03-01T04:00:00Z,Ulsan HD,Jeonbuk,0:0,1:0,1,0,1,H,66,66
+korea1,K League 1,South Korea,2025,2025-03-01,06:30,2025-03-01T06:30:00Z,Pohang,Daegu,0:0,0:0,0,0,0,D,,
+korea1,K League 1,South Korea,2025,2025-03-01,06:30,2025-03-01T06:30:00Z,Gwangju FC,Anyang,0:1,2:1,2,1,3,H,16,"16,57,89"
+korea1,K League 1,South Korea,2025,2025-03-02,04:00,2025-03-02T04:00:00Z,Daejeon,Suwon FC,0:0,1:0,1,0,1,H,89,89
+korea1,K League 1,South Korea,2025,2025-03-02,06:30,2025-03-02T06:30:00Z,Gangwon,Jeju SK,0:0,0:0,0,0,0,D,,
+korea1,K League 1,South Korea,2025,2025-03-03,04:00,2025-03-03T04:00:00Z,Seoul,Gimcheon Sangmu,0:0,0:0,0,0,0,D,,
+korea1,K League 1,South Korea,2025,2025-03-08,04:00,2025-03-08T04:00:00Z,Suwon FC,Seoul,0:0,0:0,0,0,0,D,,
+korea1,K League 1,South Korea,2025,2025-03-08,06:30,2025-03-08T06:30:00Z,Daegu,Daejeon,0:2,1:2,1,2,3,A,7,"7,10,70"
+korea1,K League 1,South Korea,2025,2025-03-08,06:30,2025-03-08T06:30:00Z,Anyang,Gimcheon Sangmu,1:3,1:3,1,3,4,A,18,"18,21,37,39"
+korea1,K League 1,South Korea,2025,2025-03-09,06:30,2025-03-09T06:30:00Z,Jeonbuk,Gangwon,0:0,0:1,0,1,1,A,90,90
+korea1,K League 1,South Korea,2025,2025-03-09,04:00,2025-03-09T04:00:00Z,Ulsan HD,Jeju SK,1:0,2:0,2,0,2,H,33,"33,71"
+korea1,K League 1,South Korea,2025,2025-03-15,04:00,2025-03-15T04:00:00Z,Jeju SK,Daejeon,0:0,1:3,1,3,4,A,51,"51,56,91,94"
+korea1,K League 1,South Korea,2025,2025-03-15,06:30,2025-03-15T06:30:00Z,Gangwon,Seoul,0:1,0:1,0,1,1,A,19,19
+korea1,K League 1,South Korea,2025,2025-03-15,06:30,2025-03-15T06:30:00Z,Daegu,Anyang,0:1,0:1,0,1,1,A,20,20
+korea1,K League 1,South Korea,2025,2025-03-16,06:30,2025-03-16T06:30:00Z,Gimcheon Sangmu,Gwangju FC,0:0,0:0,0,0,0,D,,
+korea1,K League 1,South Korea,2025,2025-03-16,04:00,2025-03-16T04:00:00Z,Suwon FC,Ulsan HD,1:0,1:1,1,1,2,D,13,"13,73"
+korea1,K League 1,South Korea,2025,2025-03-16,06:30,2025-03-16T06:30:00Z,Jeonbuk,Pohang,2:0,2:2,2,2,4,D,25,"25,30,51,84"
+korea1,K League 1,South Korea,2025,2025-03-22,06:30,2025-03-22T06:30:00Z,Gwangju FC,Pohang,1:1,2:3,2,3,5,A,7,"7,22,68,92,101"
+korea1,K League 1,South Korea,2025,2025-03-29,04:00,2025-03-29T04:00:00Z,Seoul,Daegu,1:0,3:2,3,2,5,H,50,"50,58,80,91,94"
+korea1,K League 1,South Korea,2025,2025-03-29,06:30,2025-03-29T06:30:00Z,Daejeon,Gwangju FC,0:1,1:1,1,1,2,D,34,"34,62"
+korea1,K League 1,South Korea,2025,2025-03-29,06:30,2025-03-29T06:30:00Z,Pohang,Ulsan HD,0:0,1:0,1,0,1,H,80,80
+korea1,K League 1,South Korea,2025,2025-03-30,03:00,2025-03-30T03:00:00Z,Jeju SK,Suwon FC,1:0,1:0,1,0,1,H,23,23
+korea1,K League 1,South Korea,2025,2025-03-30,05:30,2025-03-30T05:30:00Z,Anyang,Jeonbuk,0:0,0:1,0,1,1,A,53,53
+korea1,K League 1,South Korea,2025,2025-03-30,05:30,2025-03-30T05:30:00Z,Gimcheon Sangmu,Gangwon,0:0,1:0,1,0,1,H,76,76
+korea1,K League 1,South Korea,2025,2025-04-01,08:30,2025-04-01T08:30:00Z,Ulsan HD,Daejeon,2:2,2:3,2,3,5,A,4,"4,13,42,49,64"
+korea1,K League 1,South Korea,2025,2025-04-05,08:00,2025-04-05T08:00:00Z,Suwon FC,Pohang,1:0,1:1,1,1,2,D,13,"13,50"
+korea1,K League 1,South Korea,2025,2025-04-05,05:30,2025-04-05T05:30:00Z,Daejeon,Jeonbuk,0:0,0:2,0,2,2,A,46,"46,90"
+korea1,K League 1,South Korea,2025,2025-04-05,05:30,2025-04-05T05:30:00Z,Gimcheon Sangmu,Daegu,2:0,2:0,2,0,2,H,33,"33,45"
+korea1,K League 1,South Korea,2025,2025-04-05,03:00,2025-04-05T03:00:00Z,Ulsan HD,Seoul,0:0,0:0,0,0,0,D,,
+korea1,K League 1,South Korea,2025,2025-04-06,05:30,2025-04-06T05:30:00Z,Gwangju FC,Jeju SK,0:0,1:0,1,0,1,H,90,90
+korea1,K League 1,South Korea,2025,2025-04-06,05:30,2025-04-06T05:30:00Z,Anyang,Gangwon,0:0,2:0,2,0,2,H,84,"84,93"
+korea1,K League 1,South Korea,2025,2025-04-09,08:30,2025-04-09T08:30:00Z,Gwangju FC,Daegu,2:0,2:1,2,1,3,H,12,"12,47,88"
+korea1,K League 1,South Korea,2025,2025-04-12,05:30,2025-04-12T05:30:00Z,Seoul,Daejeon,0:2,2:2,2,2,4,D,43,"43,47,58,67"
+korea1,K League 1,South Korea,2025,2025-04-12,05:30,2025-04-12T05:30:00Z,Pohang,Anyang,0:1,2:1,2,1,3,H,18,"18,60,74"
+korea1,K League 1,South Korea,2025,2025-04-12,03:00,2025-04-12T03:00:00Z,Suwon FC,Gimcheon Sangmu,1:1,3:2,3,2,5,H,38,"38,45,68,77,98"
+korea1,K League 1,South Korea,2025,2025-04-13,05:30,2025-04-13T05:30:00Z,Daegu,Ulsan HD,0:0,0:1,0,1,1,A,67,67
+korea1,K League 1,South Korea,2025,2025-04-13,03:00,2025-04-13T03:00:00Z,Gangwon,Gwangju FC,1:0,1:0,1,0,1,H,17,17
+korea1,K League 1,South Korea,2025,2025-04-13,05:30,2025-04-13T05:30:00Z,Jeonbuk,Jeju SK,0:1,1:1,1,1,2,D,42,"42,87"
+korea1,K League 1,South Korea,2025,2025-04-19,08:00,2025-04-19T08:00:00Z,Seoul,Gwangju FC,0:1,1:2,1,2,3,A,43,"43,64,79"
+korea1,K League 1,South Korea,2025,2025-04-19,03:00,2025-04-19T03:00:00Z,Ulsan HD,Gangwon,1:1,1:2,1,2,3,A,17,"17,48,48"
+korea1,K League 1,South Korea,2025,2025-04-19,05:30,2025-04-19T05:30:00Z,Anyang,Suwon FC,1:1,3:1,3,1,4,H,23,"23,39,49,83"
+korea1,K League 1,South Korea,2025,2025-04-19,05:30,2025-04-19T05:30:00Z,Gimcheon Sangmu,Daejeon,0:1,0:2,0,2,2,A,32,"32,55"
+korea1,K League 1,South Korea,2025,2025-04-20,05:30,2025-04-20T05:30:00Z,Jeju SK,Pohang,1:0,2:0,2,0,2,H,3,"3,79"
+korea1,K League 1,South Korea,2025,2025-04-20,05:30,2025-04-20T05:30:00Z,Jeonbuk,Daegu,3:0,3:1,3,1,4,H,5,"5,18,39,81"
+korea1,K League 1,South Korea,2025,2025-04-23,08:30,2025-04-23T08:30:00Z,Anyang,Ulsan HD,0:0,0:1,0,1,1,A,51,51
+korea1,K League 1,South Korea,2025,2025-04-26,05:30,2025-04-26T05:30:00Z,Anyang,Jeju SK,1:0,2:1,2,1,3,H,13,"13,50,62"
+korea1,K League 1,South Korea,2025,2025-04-26,03:00,2025-04-26T03:00:00Z,Suwon FC,Jeonbuk,0:0,1:2,1,2,3,A,65,"65,91,96"
+korea1,K League 1,South Korea,2025,2025-04-27,05:30,2025-04-27T05:30:00Z,Daejeon,Gangwon,0:0,1:0,1,0,1,H,74,74
+korea1,K League 1,South Korea,2025,2025-04-27,05:30,2025-04-27T05:30:00Z,Gimcheon Sangmu,Ulsan HD,1:0,2:0,2,0,2,H,30,"30,90"
+korea1,K League 1,South Korea,2025,2025-04-27,03:00,2025-04-27T03:00:00Z,Pohang,Seoul,1:0,1:0,1,0,1,H,7,7
+korea1,K League 1,South Korea,2025,2025-05-02,08:30,2025-05-02T08:30:00Z,Ulsan HD,Gwangju FC,1:0,3:0,3,0,3,H,18,"18,77,94"
+korea1,K League 1,South Korea,2025,2025-05-02,08:30,2025-05-02T08:30:00Z,Pohang,Gimcheon Sangmu,0:0,1:2,1,2,3,A,73,"73,76,96"
+korea1,K League 1,South Korea,2025,2025-05-03,05:30,2025-05-03T05:30:00Z,Daejeon,Anyang,1:0,2:1,2,1,3,H,37,"37,80,92"
+korea1,K League 1,South Korea,2025,2025-05-03,05:30,2025-05-03T05:30:00Z,Daegu,Jeju SK,2:0,3:1,3,1,4,H,2,"2,46,67,100"
+korea1,K League 1,South Korea,2025,2025-05-03,08:00,2025-05-03T08:00:00Z,Gangwon,Suwon FC,0:0,0:0,0,0,0,D,,
+korea1,K League 1,South Korea,2025,2025-05-03,08:00,2025-05-03T08:00:00Z,Seoul,Jeonbuk,0:1,0:1,0,1,1,A,24,24
+korea1,K League 1,South Korea,2025,2025-05-05,05:30,2025-05-05T05:30:00Z,Gwangju FC,Gimcheon Sangmu,1:0,1:0,1,0,1,H,16,16
+korea1,K League 1,South Korea,2025,2025-05-05,05:30,2025-05-05T05:30:00Z,Ulsan HD,Pohang,1:1,1:1,1,1,2,D,8,"8,48"
+korea1,K League 1,South Korea,2025,2025-05-06,08:00,2025-05-06T08:00:00Z,Suwon FC,Daegu,1:0,2:1,2,1,3,H,11,"11,77,82"
+korea1,K League 1,South Korea,2025,2025-05-06,08:00,2025-05-06T08:00:00Z,Anyang,Seoul,0:0,1:1,1,1,2,D,52,"52,81"
+korea1,K League 1,South Korea,2025,2025-05-06,05:30,2025-05-06T05:30:00Z,Jeju SK,Gangwon,0:1,0:3,0,3,3,A,7,"7,46,78"
+korea1,K League 1,South Korea,2025,2025-05-06,03:00,2025-05-06T03:00:00Z,Jeonbuk,Daejeon,0:0,1:1,1,1,2,D,88,"88,93"
+korea1,K League 1,South Korea,2025,2025-05-10,05:30,2025-05-10T05:30:00Z,Pohang,Suwon FC,1:0,2:0,2,0,2,H,41,"41,46"
+korea1,K League 1,South Korea,2025,2025-05-10,08:00,2025-05-10T08:00:00Z,Anyang,Daegu,0:1,2:2,2,2,4,D,6,"6,61,87,92"
+korea1,K League 1,South Korea,2025,2025-05-10,08:00,2025-05-10T08:00:00Z,Daejeon,Seoul,0:0,0:0,0,0,0,D,,
+korea1,K League 1,South Korea,2025,2025-05-11,08:00,2025-05-11T08:00:00Z,Gwangju FC,Jeonbuk,0:1,0:1,0,1,1,A,40,40
+korea1,K League 1,South Korea,2025,2025-05-11,08:00,2025-05-11T08:00:00Z,Gangwon,Gimcheon Sangmu,0:2,0:4,0,4,4,A,6,"6,37,56,87"
+korea1,K League 1,South Korea,2025,2025-05-11,05:30,2025-05-11T05:30:00Z,Jeju SK,Ulsan HD,0:1,1:2,1,2,3,A,5,"5,53,65"
+korea1,K League 1,South Korea,2025,2025-05-17,08:00,2025-05-17T08:00:00Z,Gimcheon Sangmu,Jeju SK,0:0,1:1,1,1,2,D,59,"59,89"
+korea1,K League 1,South Korea,2025,2025-05-17,05:30,2025-05-17T05:30:00Z,Jeonbuk,Anyang,2:0,2:0,2,0,2,H,12,"12,36"
+korea1,K League 1,South Korea,2025,2025-05-17,08:00,2025-05-17T08:00:00Z,Gangwon,Ulsan HD,0:0,1:1,1,1,2,D,65,"65,93"
+korea1,K League 1,South Korea,2025,2025-05-18,08:00,2025-05-18T08:00:00Z,Suwon FC,Daejeon,0:0,3:0,3,0,3,H,83,"83,90,94"
+korea1,K League 1,South Korea,2025,2025-05-18,05:30,2025-05-18T05:30:00Z,Daegu,Seoul,0:0,0:1,0,1,1,A,48,48
+korea1,K League 1,South Korea,2025,2025-05-18,05:30,2025-05-18T05:30:00Z,Pohang,Gwangju FC,0:0,0:1,0,1,1,A,90,90
+korea1,K League 1,South Korea,2025,2025-05-23,08:30,2025-05-23T08:30:00Z,Jeju SK,Jeonbuk,0:0,0:0,0,0,0,D,,
+korea1,K League 1,South Korea,2025,2025-05-23,08:30,2025-05-23T08:30:00Z,Anyang,Pohang,0:0,0:2,0,2,2,A,53,"53,61"
+korea1,K League 1,South Korea,2025,2025-05-24,08:00,2025-05-24T08:00:00Z,Daejeon,Daegu,1:0,2:1,2,1,3,H,23,"23,57,71"
+korea1,K League 1,South Korea,2025,2025-05-24,05:30,2025-05-24T05:30:00Z,Seoul,Suwon FC,1:0,1:1,1,1,2,D,43,"43,55"
+korea1,K League 1,South Korea,2025,2025-05-24,08:00,2025-05-24T08:00:00Z,Ulsan HD,Gimcheon Sangmu,0:1,3:2,3,2,5,H,31,"31,59,73,88,90"
+korea1,K League 1,South Korea,2025,2025-05-25,05:30,2025-05-25T05:30:00Z,Gwangju FC,Gangwon,0:0,0:1,0,1,1,A,97,97
+korea1,K League 1,South Korea,2025,2025-05-27,08:30,2025-05-27T08:30:00Z,Daegu,Jeonbuk,0:2,0:4,0,4,4,A,17,"17,51,66,71"
+korea1,K League 1,South Korea,2025,2025-05-27,08:30,2025-05-27T08:30:00Z,Suwon FC,Jeju SK,0:1,0:1,0,1,1,A,35,35
+korea1,K League 1,South Korea,2025,2025-05-27,08:30,2025-05-27T08:30:00Z,Daejeon,Pohang,1:2,1:3,1,3,4,A,14,"14,33,37,72"
+korea1,K League 1,South Korea,2025,2025-05-28,08:30,2025-05-28T08:30:00Z,Gangwon,Anyang,0:2,1:3,1,3,4,A,21,"21,26,74,89"
+korea1,K League 1,South Korea,2025,2025-05-28,08:30,2025-05-28T08:30:00Z,Gimcheon Sangmu,Seoul,0:0,0:1,0,1,1,A,81,81
+korea1,K League 1,South Korea,2025,2025-05-28,08:30,2025-05-28T08:30:00Z,Gwangju FC,Ulsan HD,1:0,1:1,1,1,2,D,31,"31,48"
+korea1,K League 1,South Korea,2025,2025-05-31,08:00,2025-05-31T08:00:00Z,Seoul,Jeju SK,0:1,1:3,1,3,4,A,24,"24,50,68,71"
+korea1,K League 1,South Korea,2025,2025-05-31,08:00,2025-05-31T08:00:00Z,Jeonbuk,Ulsan HD,1:1,3:1,3,1,4,H,11,"11,26,87,98"
+korea1,K League 1,South Korea,2025,2025-05-31,08:00,2025-05-31T08:00:00Z,Anyang,Daejeon,0:1,1:1,1,1,2,D,2,"2,53"
+korea1,K League 1,South Korea,2025,2025-06-01,08:00,2025-06-01T08:00:00Z,Pohang,Gangwon,1:1,2:1,2,1,3,H,12,"12,47,69"
+korea1,K League 1,South Korea,2025,2025-06-01,08:00,2025-06-01T08:00:00Z,Gimcheon Sangmu,Suwon FC,0:0,1:1,1,1,2,D,77,"77,89"
+korea1,K League 1,South Korea,2025,2025-06-01,08:00,2025-06-01T08:00:00Z,Daegu,Gwangju FC,0:1,1:1,1,1,2,D,44,"44,67"
+korea1,K League 1,South Korea,2025,2025-06-13,08:30,2025-06-13T08:30:00Z,Gwangju FC,Seoul,0:1,1:3,1,3,4,A,11,"11,55,69,95"
+korea1,K League 1,South Korea,2025,2025-06-13,08:30,2025-06-13T08:30:00Z,Gangwon,Jeonbuk,0:2,0:3,0,3,3,A,6,"6,32,79"
+korea1,K League 1,South Korea,2025,2025-06-14,08:00,2025-06-14T08:00:00Z,Gimcheon Sangmu,Pohang,1:0,1:0,1,0,1,H,29,29
+korea1,K League 1,South Korea,2025,2025-06-14,08:00,2025-06-14T08:00:00Z,Suwon FC,Anyang,1:0,1:2,1,2,3,A,42,"42,65,75"
+korea1,K League 1,South Korea,2025,2025-06-14,08:00,2025-06-14T08:00:00Z,Jeju SK,Daegu,0:1,2:1,2,1,3,H,41,"41,67,81"
+korea1,K League 1,South Korea,2025,2025-06-17,08:30,2025-06-17T08:30:00Z,Jeonbuk,Suwon FC,0:2,3:2,3,2,5,H,5,"5,31,52,72,89"
+korea1,K League 1,South Korea,2025,2025-06-17,08:30,2025-06-17T08:30:00Z,Seoul,Gangwon,0:1,1:1,1,1,2,D,25,"25,72"
+korea1,K League 1,South Korea,2025,2025-06-17,08:30,2025-06-17T08:30:00Z,Daegu,Pohang,0:1,1:1,1,1,2,D,32,"32,83"
+korea1,K League 1,South Korea,2025,2025-06-18,08:30,2025-06-18T08:30:00Z,Daejeon,Gimcheon Sangmu,0:0,0:0,0,0,0,D,,
+korea1,K League 1,South Korea,2025,2025-06-18,08:30,2025-06-18T08:30:00Z,Jeju SK,Gwangju FC,0:0,0:1,0,1,1,A,46,46
+korea1,K League 1,South Korea,2025,2025-06-21,08:00,2025-06-21T08:00:00Z,Jeonbuk,Seoul,1:1,1:1,1,1,2,D,25,"25,47"
+korea1,K League 1,South Korea,2025,2025-06-21,08:00,2025-06-21T08:00:00Z,Pohang,Jeju SK,0:0,2:1,2,1,3,H,63,"63,92,98"
+korea1,K League 1,South Korea,2025,2025-06-21,08:00,2025-06-21T08:00:00Z,Gangwon,Daegu,1:0,3:0,3,0,3,H,45,"45,74,78"
+korea1,K League 1,South Korea,2025,2025-06-22,08:00,2025-06-22T08:00:00Z,Gwangju FC,Daejeon,0:0,2:2,2,2,4,D,56,"56,69,72,79"
+korea1,K League 1,South Korea,2025,2025-06-22,08:00,2025-06-22T08:00:00Z,Gimcheon Sangmu,Anyang,0:0,1:0,1,0,1,H,84,84
+korea1,K League 1,South Korea,2025,2025-06-27,08:30,2025-06-27T08:30:00Z,Gimcheon Sangmu,Jeonbuk,0:1,1:2,1,2,3,A,37,"37,54,80"
+korea1,K League 1,South Korea,2025,2025-06-27,08:30,2025-06-27T08:30:00Z,Daejeon,Jeju SK,0:0,1:1,1,1,2,D,79,"79,96"
+korea1,K League 1,South Korea,2025,2025-06-28,08:00,2025-06-28T08:00:00Z,Anyang,Gwangju FC,1:2,1:2,1,2,3,A,12,"12,38,42"
+korea1,K League 1,South Korea,2025,2025-06-28,08:00,2025-06-28T08:00:00Z,Suwon FC,Gangwon,0:1,1:2,1,2,3,A,38,"38,46,91"
+korea1,K League 1,South Korea,2025,2025-06-29,08:00,2025-06-29T08:00:00Z,Seoul,Pohang,3:0,4:1,4,1,5,H,17,"17,33,49,75,85"
+korea1,K League 1,South Korea,2025,2025-07-12,08:00,2025-07-12T08:00:00Z,Ulsan HD,Daegu,0:1,2:2,2,2,4,D,33,"33,64,79,87"
+korea1,K League 1,South Korea,2025,2025-07-18,08:30,2025-07-18T08:30:00Z,Suwon FC,Gwangju FC,0:0,2:1,2,1,3,H,78,"78,85,90"
+korea1,K League 1,South Korea,2025,2025-07-18,08:30,2025-07-18T08:30:00Z,Daegu,Gimcheon Sangmu,2:1,2:3,2,3,5,A,19,"19,22,36,54,92"
+korea1,K League 1,South Korea,2025,2025-07-19,08:00,2025-07-19T08:00:00Z,Jeju SK,Anyang,0:0,2:0,2,0,2,H,69,"69,79"
+korea1,K League 1,South Korea,2025,2025-07-19,08:00,2025-07-19T08:00:00Z,Pohang,Jeonbuk,2:0,2:3,2,3,5,A,32,"32,44,65,80,94"
+korea1,K League 1,South Korea,2025,2025-07-19,08:00,2025-07-19T08:00:00Z,Gangwon,Daejeon,0:0,2:2,2,2,4,D,51,"51,60,95,96"
+korea1,K League 1,South Korea,2025,2025-07-20,08:00,2025-07-20T08:00:00Z,Seoul,Ulsan HD,1:0,1:0,1,0,1,H,42,42
+korea1,K League 1,South Korea,2025,2025-07-22,08:30,2025-07-22T08:30:00Z,Pohang,Suwon FC,1:2,1:5,1,5,6,A,19,"19,38,41,65,78,83"
+korea1,K League 1,South Korea,2025,2025-07-22,08:30,2025-07-22T08:30:00Z,Gwangju FC,Gimcheon Sangmu,1:0,1:1,1,1,2,D,37,"37,73"
+korea1,K League 1,South Korea,2025,2025-07-22,08:30,2025-07-22T08:30:00Z,Anyang,Daegu,2:0,4:0,4,0,4,H,30,"30,49,83,93"
+korea1,K League 1,South Korea,2025,2025-07-23,08:30,2025-07-23T08:30:00Z,Ulsan HD,Daejeon,1:1,1:2,1,2,3,A,43,"43,45,94"
+korea1,K League 1,South Korea,2025,2025-07-23,08:30,2025-07-23T08:30:00Z,Jeonbuk,Gangwon,2:0,2:0,2,0,2,H,39,"39,43"
+korea1,K League 1,South Korea,2025,2025-07-23,08:30,2025-07-23T08:30:00Z,Jeju SK,Seoul,1:1,3:2,3,2,5,H,38,"38,46,59,64,94"
+korea1,K League 1,South Korea,2025,2025-07-26,08:00,2025-07-26T08:00:00Z,Gwangju FC,Jeonbuk,0:1,1:2,1,2,3,A,14,"14,76,94"
+korea1,K League 1,South Korea,2025,2025-07-26,08:00,2025-07-26T08:00:00Z,Suwon FC,Anyang,2:1,2:1,2,1,3,H,8,"8,16,23"
+korea1,K League 1,South Korea,2025,2025-07-26,08:00,2025-07-26T08:00:00Z,Gimcheon Sangmu,Jeju SK,0:0,3:1,3,1,4,H,46,"46,62,66,77"
+korea1,K League 1,South Korea,2025,2025-07-27,08:00,2025-07-27T08:00:00Z,Daegu,Pohang,0:0,0:1,0,1,1,A,68,68
+korea1,K League 1,South Korea,2025,2025-07-27,08:00,2025-07-27T08:00:00Z,Gangwon,Ulsan HD,0:1,2:2,2,2,4,D,30,"30,51,83,97"
+korea1,K League 1,South Korea,2025,2025-07-27,08:00,2025-07-27T08:00:00Z,Daejeon,Seoul,0:0,0:1,0,1,1,A,56,56
+korea1,K League 1,South Korea,2025,2025-08-02,08:00,2025-08-02T08:00:00Z,Ulsan HD,Suwon FC,0:0,2:3,2,3,5,A,50,"50,60,63,67,70"
+korea1,K League 1,South Korea,2025,2025-08-08,08:30,2025-08-08T08:30:00Z,Seoul,Daegu,2:1,2:2,2,2,4,D,14,"14,35,41,64"
+korea1,K League 1,South Korea,2025,2025-08-08,08:30,2025-08-08T08:30:00Z,Jeonbuk,Anyang,1:0,2:1,2,1,3,H,22,"22,75,89"
+korea1,K League 1,South Korea,2025,2025-08-09,08:30,2025-08-09T08:30:00Z,Gangwon,Gimcheon Sangmu,0:0,0:0,0,0,0,D,,
+korea1,K League 1,South Korea,2025,2025-08-09,08:30,2025-08-09T08:30:00Z,Ulsan HD,Jeju SK,0:0,1:0,1,0,1,H,73,73
+korea1,K League 1,South Korea,2025,2025-08-10,08:00,2025-08-10T08:00:00Z,Pohang,Gwangju FC,1:0,1:0,1,0,1,H,49,49
+korea1,K League 1,South Korea,2025,2025-08-10,08:00,2025-08-10T08:00:00Z,Daejeon,Suwon FC,1:2,3:2,3,2,5,H,1,"1,47,49,76,83"
+korea1,K League 1,South Korea,2025,2025-08-15,08:00,2025-08-15T08:00:00Z,Anyang,Pohang,0:1,0:1,0,1,1,A,6,6
+korea1,K League 1,South Korea,2025,2025-08-15,08:00,2025-08-15T08:00:00Z,Jeju SK,Gangwon,0:0,0:0,0,0,0,D,,
+korea1,K League 1,South Korea,2025,2025-08-16,08:00,2025-08-16T08:00:00Z,Jeonbuk,Daegu,1:0,3:0,3,0,3,H,27,"27,55,83"
+korea1,K League 1,South Korea,2025,2025-08-16,09:00,2025-08-16T09:00:00Z,Suwon FC,Ulsan HD,1:1,4:2,4,2,6,H,2,"2,6,61,75,92,98"
+korea1,K League 1,South Korea,2025,2025-08-17,08:00,2025-08-17T08:00:00Z,Gwangju FC,Daejeon,1:0,2:0,2,0,2,H,26,"26,65"
+korea1,K League 1,South Korea,2025,2025-08-17,08:00,2025-08-17T08:00:00Z,Gimcheon Sangmu,Seoul,3:2,6:2,6,2,8,H,10,"10,18,27,40,49,52,91,104"
+korea1,K League 1,South Korea,2025,2025-08-23,08:00,2025-08-23T08:00:00Z,Daegu,Jeju SK,0:0,2:2,2,2,4,D,48,"48,51,54,56"
+korea1,K League 1,South Korea,2025,2025-08-23,08:30,2025-08-23T08:30:00Z,Gwangju FC,Gangwon,0:1,0:1,0,1,1,A,21,21
+korea1,K League 1,South Korea,2025,2025-08-23,08:00,2025-08-23T08:00:00Z,Gimcheon Sangmu,Suwon FC,2:1,3:2,3,2,5,H,9,"9,26,47,64,92"
+korea1,K League 1,South Korea,2025,2025-08-24,08:00,2025-08-24T08:00:00Z,Seoul,Ulsan HD,3:1,3:2,3,2,5,H,7,"7,23,31,39,94"
+korea1,K League 1,South Korea,2025,2025-08-24,08:00,2025-08-24T08:00:00Z,Pohang,Jeonbuk,3:1,3:1,3,1,4,H,1,"1,16,24,45"
+korea1,K League 1,South Korea,2025,2025-08-24,08:00,2025-08-24T08:00:00Z,Anyang,Daejeon,1:1,3:2,3,2,5,H,1,"1,48,59,75,92"
+korea1,K League 1,South Korea,2025,2025-08-30,08:00,2025-08-30T08:00:00Z,Jeju SK,Gwangju FC,0:0,0:1,0,1,1,A,92,92
+korea1,K League 1,South Korea,2025,2025-08-30,08:00,2025-08-30T08:00:00Z,Daegu,Suwon FC,0:1,3:1,3,1,4,H,22,"22,80,94,98"
+korea1,K League 1,South Korea,2025,2025-08-30,08:00,2025-08-30T08:00:00Z,Ulsan HD,Jeonbuk,0:0,0:2,0,2,2,A,54,"54,59"
+korea1,K League 1,South Korea,2025,2025-08-31,08:00,2025-08-31T08:00:00Z,Seoul,Anyang,0:1,1:2,1,2,3,A,4,"4,48,79"
+korea1,K League 1,South Korea,2025,2025-08-31,08:00,2025-08-31T08:00:00Z,Gangwon,Pohang,1:0,1:0,1,0,1,H,40,40
+korea1,K League 1,South Korea,2025,2025-08-31,08:00,2025-08-31T08:00:00Z,Daejeon,Gimcheon Sangmu,0:0,2:1,2,1,3,H,58,"58,63,98"
+korea1,K League 1,South Korea,2025,2025-09-13,08:00,2025-09-13T08:00:00Z,Gangwon,Seoul,1:0,3:2,3,2,5,H,40,"40,52,55,66,75"
+korea1,K League 1,South Korea,2025,2025-09-13,08:00,2025-09-13T08:00:00Z,Jeonbuk,Daejeon,0:0,1:0,1,0,1,H,65,65
+korea1,K League 1,South Korea,2025,2025-09-13,08:00,2025-09-13T08:00:00Z,Pohang,Ulsan HD,1:1,1:1,1,1,2,D,40,"40,44"
+korea1,K League 1,South Korea,2025,2025-09-14,08:00,2025-09-14T08:00:00Z,Gimcheon Sangmu,Daegu,0:0,1:2,1,2,3,A,66,"66,87,94"
+korea1,K League 1,South Korea,2025,2025-09-14,08:00,2025-09-14T08:00:00Z,Anyang,Jeju SK,1:1,2:1,2,1,3,H,14,"14,36,81"
+korea1,K League 1,South Korea,2025,2025-09-14,08:00,2025-09-14T08:00:00Z,Suwon FC,Gwangju FC,2:2,2:4,2,4,6,A,9,"9,24,36,41,83,96"
+korea1,K League 1,South Korea,2025,2025-09-20,08:00,2025-09-20T08:00:00Z,Daejeon,Daegu,2:0,3:2,3,2,5,H,25,"25,31,57,72,97"
+korea1,K League 1,South Korea,2025,2025-09-20,05:30,2025-09-20T05:30:00Z,Jeonbuk,Gimcheon Sangmu,0:2,1:2,1,2,3,A,39,"39,48,63"
+korea1,K League 1,South Korea,2025,2025-09-21,08:00,2025-09-21T08:00:00Z,Seoul,Gwangju FC,0:0,3:0,3,0,3,H,68,"68,80,84"
+korea1,K League 1,South Korea,2025,2025-09-21,05:30,2025-09-21T05:30:00Z,Suwon FC,Gangwon,0:0,1:0,1,0,1,H,47,47
+korea1,K League 1,South Korea,2025,2025-09-21,05:30,2025-09-21T05:30:00Z,Ulsan HD,Anyang,0:0,0:0,0,0,0,D,,
+korea1,K League 1,South Korea,2025,2025-09-21,08:00,2025-09-21T08:00:00Z,Pohang,Jeju SK,0:0,1:0,1,0,1,H,56,56
+korea1,K League 1,South Korea,2025,2025-09-27,03:00,2025-09-27T03:00:00Z,Gangwon,Daejeon,0:0,0:0,0,0,0,D,,
+korea1,K League 1,South Korea,2025,2025-09-27,05:30,2025-09-27T05:30:00Z,Daegu,Ulsan HD,1:0,1:1,1,1,2,D,40,"40,59"
+korea1,K League 1,South Korea,2025,2025-09-27,05:30,2025-09-27T05:30:00Z,Gimcheon Sangmu,Pohang,0:0,2:0,2,0,2,H,62,"62,86"
+korea1,K League 1,South Korea,2025,2025-09-27,08:00,2025-09-27T08:00:00Z,Seoul,Jeonbuk,0:0,1:1,1,1,2,D,84,"84,96"
+korea1,K League 1,South Korea,2025,2025-09-28,05:30,2025-09-28T05:30:00Z,Jeju SK,Suwon FC,2:2,3:4,3,4,7,A,3,"3,15,38,50,52,82,93"
+korea1,K League 1,South Korea,2025,2025-09-28,05:30,2025-09-28T05:30:00Z,Anyang,Gwangju FC,0:0,0:0,0,0,0,D,,
+korea1,K League 1,South Korea,2025,2025-10-03,03:00,2025-10-03T03:00:00Z,Jeju SK,Jeonbuk,0:1,1:1,1,1,2,D,28,"28,97"
+korea1,K League 1,South Korea,2025,2025-10-04,03:00,2025-10-04T03:00:00Z,Gwangju FC,Daegu,1:2,2:3,2,3,5,A,5,"5,37,41,51,96"
+korea1,K League 1,South Korea,2025,2025-10-05,03:00,2025-10-05T03:00:00Z,Pohang,Daejeon,1:1,1:3,1,3,4,A,3,"3,35,52,60"
+korea1,K League 1,South Korea,2025,2025-10-05,03:00,2025-10-05T03:00:00Z,Gimcheon Sangmu,Ulsan HD,1:0,3:0,3,0,3,H,29,"29,79,81"
+korea1,K League 1,South Korea,2025,2025-10-05,05:30,2025-10-05T05:30:00Z,Suwon FC,Seoul,1:1,1:1,1,1,2,D,18,"18,27"
+korea1,K League 1,South Korea,2025,2025-10-05,05:30,2025-10-05T05:30:00Z,Gangwon,Anyang,0:0,1:1,1,1,2,D,74,"74,87"
+korea1,K League 1,South Korea,2025,2025-10-18,03:00,2025-10-18T03:00:00Z,Anyang,Gimcheon Sangmu,2:0,4:1,4,1,5,H,1,"1,39,57,70,90"
+korea1,K League 1,South Korea,2025,2025-10-18,03:00,2025-10-18T03:00:00Z,Seoul,Pohang,0:1,1:2,1,2,3,A,29,"29,67,85"
+korea1,K League 1,South Korea,2025,2025-10-18,03:00,2025-10-18T03:00:00Z,Daejeon,Jeju SK,2:0,3:1,3,1,4,H,32,"32,47,51,82"
+korea1,K League 1,South Korea,2025,2025-10-18,03:00,2025-10-18T03:00:00Z,Ulsan HD,Gwangju FC,1:0,2:0,2,0,2,H,21,"21,103"
+korea1,K League 1,South Korea,2025,2025-10-18,03:00,2025-10-18T03:00:00Z,Daegu,Gangwon,0:2,2:2,2,2,4,D,5,"5,16,80,96"
+korea1,K League 1,South Korea,2025,2025-10-18,03:00,2025-10-18T03:00:00Z,Jeonbuk,Suwon FC,1:0,2:0,2,0,2,H,2,"2,62"

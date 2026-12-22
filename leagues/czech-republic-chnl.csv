@@ -1,0 +1,721 @@
+league,league_name,country,season,match_date,time,kickoff_utc,home_team,away_team,ht_result,ft_result,home_goals,away_goals,total_goals,result,first_goal_time,all_goal_times
+czech2,ChNL,Czech Republic,2023-2024,2023-07-21,16:00,2023-07-21T16:00:00Z,Jihlava,Opava,0:0,2:1,2,1,3,H,68,"68,82,95"
+czech2,ChNL,Czech Republic,2023-2024,2023-07-22,08:15,2023-07-22T08:15:00Z,Chrudim,Artis Brno,0:0,0:0,0,0,0,D,,
+czech2,ChNL,Czech Republic,2023-2024,2023-07-22,08:15,2023-07-22T08:15:00Z,Vyskov,Pribram,1:0,2:1,2,1,3,H,27,"27,52,92"
+czech2,ChNL,Czech Republic,2023-2024,2023-07-22,15:00,2023-07-22T15:00:00Z,Taborsko,Kromeriz,1:0,1:0,1,0,1,H,8,8
+czech2,ChNL,Czech Republic,2023-2024,2023-07-22,08:30,2023-07-22T08:30:00Z,Prostejov,Zizkov,1:1,2:1,2,1,3,H,13,"13,37,88"
+czech2,ChNL,Czech Republic,2023-2024,2023-07-23,08:30,2023-07-23T08:30:00Z,Sparta Prague B,Dukla Prague,0:2,1:4,1,4,5,A,4,"4,32,60,70,85"
+czech2,ChNL,Czech Republic,2023-2024,2023-07-23,15:00,2023-07-23T15:00:00Z,Varnsdorf,Sigma Olomouc B,1:1,1:1,1,1,2,D,20,"20,40"
+czech2,ChNL,Czech Republic,2023-2024,2023-07-24,15:30,2023-07-24T15:30:00Z,Brno,Vlasim,0:0,1:1,1,1,2,D,60,"60,79"
+czech2,ChNL,Czech Republic,2023-2024,2023-07-28,15:15,2023-07-28T15:15:00Z,Dukla Prague,Vyskov,1:2,2:4,2,4,6,A,3,"3,20,44,52,65,91"
+czech2,ChNL,Czech Republic,2023-2024,2023-07-28,16:00,2023-07-28T16:00:00Z,Taborsko,Sparta Prague B,1:0,1:0,1,0,1,H,34,34
+czech2,ChNL,Czech Republic,2023-2024,2023-07-28,16:00,2023-07-28T16:00:00Z,Opava,Varnsdorf,0:0,1:0,1,0,1,H,58,58
+czech2,ChNL,Czech Republic,2023-2024,2023-07-29,15:00,2023-07-29T15:00:00Z,Kromeriz,Prostejov,0:0,3:0,3,0,3,H,47,"47,75,85"
+czech2,ChNL,Czech Republic,2023-2024,2023-07-29,15:00,2023-07-29T15:00:00Z,Vlasim,Chrudim,1:0,1:1,1,1,2,D,13,"13,75"
+czech2,ChNL,Czech Republic,2023-2024,2023-07-29,15:00,2023-07-29T15:00:00Z,Artis Brno,Jihlava,1:1,1:2,1,2,3,A,14,"14,44,58"
+czech2,ChNL,Czech Republic,2023-2024,2023-07-30,15:00,2023-07-30T15:00:00Z,Sigma Olomouc B,Brno,1:1,1:2,1,2,3,A,7,"7,30,66"
+czech2,ChNL,Czech Republic,2023-2024,2023-07-30,08:15,2023-07-30T08:15:00Z,Zizkov,Pribram,2:2,2:3,2,3,5,A,7,"7,32,33,40,88"
+czech2,ChNL,Czech Republic,2023-2024,2023-08-02,16:00,2023-08-02T16:00:00Z,Zizkov,Artis Brno,0:1,3:1,3,1,4,H,21,"21,50,56,91"
+czech2,ChNL,Czech Republic,2023-2024,2023-08-02,16:00,2023-08-02T16:00:00Z,Varnsdorf,Vlasim,2:1,3:3,3,3,6,D,4,"4,33,38,60,77,87"
+czech2,ChNL,Czech Republic,2023-2024,2023-08-02,15:00,2023-08-02T15:00:00Z,Prostejov,Sparta Prague B,1:2,3:3,3,3,6,D,3,"3,12,39,81,82,88"
+czech2,ChNL,Czech Republic,2023-2024,2023-08-02,16:00,2023-08-02T16:00:00Z,Pribram,Opava,0:0,1:0,1,0,1,H,74,74
+czech2,ChNL,Czech Republic,2023-2024,2023-08-02,16:00,2023-08-02T16:00:00Z,Vyskov,Kromeriz,2:0,5:1,5,1,6,H,2,"2,9,71,82,84,87"
+czech2,ChNL,Czech Republic,2023-2024,2023-08-02,16:00,2023-08-02T16:00:00Z,Jihlava,Sigma Olomouc B,3:2,6:3,6,3,9,H,2,"2,18,40,44,45,60,68,89,93"
+czech2,ChNL,Czech Republic,2023-2024,2023-08-02,16:00,2023-08-02T16:00:00Z,Chrudim,Taborsko,0:1,0:3,0,3,3,A,20,"20,50,86"
+czech2,ChNL,Czech Republic,2023-2024,2023-08-02,16:00,2023-08-02T16:00:00Z,Brno,Dukla Prague,0:1,0:2,0,2,2,A,34,"34,70"
+czech2,ChNL,Czech Republic,2023-2024,2023-08-05,15:00,2023-08-05T15:00:00Z,Kromeriz,Jihlava,0:1,1:1,1,1,2,D,33,"33,46"
+czech2,ChNL,Czech Republic,2023-2024,2023-08-05,15:00,2023-08-05T15:00:00Z,Taborsko,Brno,1:0,2:1,2,1,3,H,3,"3,74,79"
+czech2,ChNL,Czech Republic,2023-2024,2023-08-05,16:00,2023-08-05T16:00:00Z,Opava,Zizkov,2:0,3:3,3,3,6,D,10,"10,46,58,63,75,88"
+czech2,ChNL,Czech Republic,2023-2024,2023-08-05,15:00,2023-08-05T15:00:00Z,Artis Brno,Pribram,1:0,2:0,2,0,2,H,13,"13,73"
+czech2,ChNL,Czech Republic,2023-2024,2023-08-05,15:00,2023-08-05T15:00:00Z,Vlasim,Vyskov,1:0,1:1,1,1,2,D,3,"3,94"
+czech2,ChNL,Czech Republic,2023-2024,2023-08-06,08:15,2023-08-06T08:15:00Z,Sigma Olomouc B,Prostejov,0:1,1:1,1,1,2,D,29,"29,75"
+czech2,ChNL,Czech Republic,2023-2024,2023-08-06,08:30,2023-08-06T08:30:00Z,Sparta Prague B,Chrudim,1:0,2:0,2,0,2,H,39,"39,67"
+czech2,ChNL,Czech Republic,2023-2024,2023-08-06,15:00,2023-08-06T15:00:00Z,Dukla Prague,Varnsdorf,4:1,4:3,4,3,7,H,1,"1,12,25,31,40,61,92"
+czech2,ChNL,Czech Republic,2023-2024,2023-08-11,15:30,2023-08-11T15:30:00Z,Opava,Artis Brno,1:0,2:0,2,0,2,H,8,"8,66"
+czech2,ChNL,Czech Republic,2023-2024,2023-08-12,15:00,2023-08-12T15:00:00Z,Pribram,Kromeriz,0:1,1:3,1,3,4,A,18,"18,71,76,93"
+czech2,ChNL,Czech Republic,2023-2024,2023-08-12,15:00,2023-08-12T15:00:00Z,Brno,Chrudim,2:0,4:1,4,1,5,H,6,"6,33,77,83,85"
+czech2,ChNL,Czech Republic,2023-2024,2023-08-12,08:30,2023-08-12T08:30:00Z,Prostejov,Vlasim,0:1,0:1,0,1,1,A,15,15
+czech2,ChNL,Czech Republic,2023-2024,2023-08-13,15:00,2023-08-13T15:00:00Z,Jihlava,Taborsko,2:0,3:0,3,0,3,H,28,"28,42,49"
+czech2,ChNL,Czech Republic,2023-2024,2023-08-13,15:00,2023-08-13T15:00:00Z,Varnsdorf,Sparta Prague B,0:2,2:2,2,2,4,D,12,"12,40,74,76"
+czech2,ChNL,Czech Republic,2023-2024,2023-08-14,15:30,2023-08-14T15:30:00Z,Vyskov,Sigma Olomouc B,1:0,1:0,1,0,1,H,44,44
+czech2,ChNL,Czech Republic,2023-2024,2023-08-14,15:30,2023-08-14T15:30:00Z,Zizkov,Dukla Prague,1:2,1:5,1,5,6,A,6,"6,23,47,59,67,73"
+czech2,ChNL,Czech Republic,2023-2024,2023-08-18,15:45,2023-08-18T15:45:00Z,Sparta Prague B,Brno,1:0,1:2,1,2,3,A,25,"25,82,88"
+czech2,ChNL,Czech Republic,2023-2024,2023-08-19,15:00,2023-08-19T15:00:00Z,Kromeriz,Opava,0:1,0:1,0,1,1,A,31,31
+czech2,ChNL,Czech Republic,2023-2024,2023-08-19,08:15,2023-08-19T08:15:00Z,Chrudim,Prostejov,2:1,6:2,6,2,8,H,7,"7,12,21,48,68,77,83,89"
+czech2,ChNL,Czech Republic,2023-2024,2023-08-19,15:00,2023-08-19T15:00:00Z,Artis Brno,Varnsdorf,0:1,2:1,2,1,3,H,18,"18,64,76"
+czech2,ChNL,Czech Republic,2023-2024,2023-08-19,15:00,2023-08-19T15:00:00Z,Vlasim,Pribram,1:1,3:1,3,1,4,H,9,"9,30,52,61"
+czech2,ChNL,Czech Republic,2023-2024,2023-08-19,15:00,2023-08-19T15:00:00Z,Taborsko,Vyskov,0:0,1:1,1,1,2,D,49,"49,57"
+czech2,ChNL,Czech Republic,2023-2024,2023-08-19,08:15,2023-08-19T08:15:00Z,Sigma Olomouc B,Zizkov,0:1,0:2,0,2,2,A,37,"37,53"
+czech2,ChNL,Czech Republic,2023-2024,2023-08-19,15:00,2023-08-19T15:00:00Z,Dukla Prague,Jihlava,1:0,1:0,1,0,1,H,30,30
+czech2,ChNL,Czech Republic,2023-2024,2023-08-25,16:00,2023-08-25T16:00:00Z,Pribram,Dukla Prague,0:0,0:0,0,0,0,D,,
+czech2,ChNL,Czech Republic,2023-2024,2023-08-25,16:00,2023-08-25T16:00:00Z,Jihlava,Chrudim,2:2,3:3,3,3,6,D,21,"21,29,40,43,60,77"
+czech2,ChNL,Czech Republic,2023-2024,2023-08-25,15:30,2023-08-25T15:30:00Z,Opava,Sigma Olomouc B,0:1,1:2,1,2,3,A,7,"7,52,81"
+czech2,ChNL,Czech Republic,2023-2024,2023-08-26,08:30,2023-08-26T08:30:00Z,Prostejov,Brno,0:0,0:1,0,1,1,A,61,61
+czech2,ChNL,Czech Republic,2023-2024,2023-08-26,15:00,2023-08-26T15:00:00Z,Artis Brno,Kromeriz,1:0,1:0,1,0,1,H,40,40
+czech2,ChNL,Czech Republic,2023-2024,2023-08-26,08:15,2023-08-26T08:15:00Z,Vyskov,Sparta Prague B,0:1,3:1,3,1,4,H,28,"28,57,70,92"
+czech2,ChNL,Czech Republic,2023-2024,2023-08-27,08:15,2023-08-27T08:15:00Z,Zizkov,Vlasim,0:0,0:1,0,1,1,A,66,66
+czech2,ChNL,Czech Republic,2023-2024,2023-08-27,15:00,2023-08-27T15:00:00Z,Varnsdorf,Taborsko,0:1,0:2,0,2,2,A,32,"32,82"
+czech2,ChNL,Czech Republic,2023-2024,2023-09-02,15:00,2023-09-02T15:00:00Z,Brno,Varnsdorf,0:0,1:0,1,0,1,H,67,67
+czech2,ChNL,Czech Republic,2023-2024,2023-09-02,12:00,2023-09-02T12:00:00Z,Dukla Prague,Artis Brno,0:0,0:0,0,0,0,D,,
+czech2,ChNL,Czech Republic,2023-2024,2023-09-02,08:15,2023-09-02T08:15:00Z,Chrudim,Vyskov,0:1,2:1,2,1,3,H,42,"42,50,54"
+czech2,ChNL,Czech Republic,2023-2024,2023-09-02,15:00,2023-09-02T15:00:00Z,Vlasim,Jihlava,1:0,1:0,1,0,1,H,46,46
+czech2,ChNL,Czech Republic,2023-2024,2023-09-02,15:00,2023-09-02T15:00:00Z,Taborsko,Prostejov,0:0,0:0,0,0,0,D,,
+czech2,ChNL,Czech Republic,2023-2024,2023-09-02,15:00,2023-09-02T15:00:00Z,Kromeriz,Zizkov,0:0,1:0,1,0,1,H,50,50
+czech2,ChNL,Czech Republic,2023-2024,2023-09-03,08:15,2023-09-03T08:15:00Z,Sigma Olomouc B,Pribram,1:0,2:1,2,1,3,H,25,"25,67,89"
+czech2,ChNL,Czech Republic,2023-2024,2023-09-03,08:15,2023-09-03T08:15:00Z,Sparta Prague B,Opava,0:0,0:0,0,0,0,D,,
+czech2,ChNL,Czech Republic,2023-2024,2023-09-15,15:30,2023-09-15T15:30:00Z,Opava,Dukla Prague,0:0,1:0,1,0,1,H,48,48
+czech2,ChNL,Czech Republic,2023-2024,2023-09-15,16:00,2023-09-15T16:00:00Z,Pribram,Sparta Prague B,1:0,2:1,2,1,3,H,12,"12,66,92"
+czech2,ChNL,Czech Republic,2023-2024,2023-09-15,15:00,2023-09-15T15:00:00Z,Jihlava,Brno,0:0,0:1,0,1,1,A,80,80
+czech2,ChNL,Czech Republic,2023-2024,2023-09-16,14:30,2023-09-16T14:30:00Z,Artis Brno,Vlasim,1:1,2:2,2,2,4,D,28,"28,44,76,88"
+czech2,ChNL,Czech Republic,2023-2024,2023-09-16,08:15,2023-09-16T08:15:00Z,Vyskov,Prostejov,2:2,4:3,4,3,7,H,1,"1,14,26,36,57,67,86"
+czech2,ChNL,Czech Republic,2023-2024,2023-09-16,14:30,2023-09-16T14:30:00Z,Kromeriz,Sigma Olomouc B,0:1,1:2,1,2,3,A,3,"3,49,72"
+czech2,ChNL,Czech Republic,2023-2024,2023-09-17,14:30,2023-09-17T14:30:00Z,Varnsdorf,Chrudim,1:1,3:3,3,3,6,D,4,"4,44,49,67,74,81"
+czech2,ChNL,Czech Republic,2023-2024,2023-09-17,08:15,2023-09-17T08:15:00Z,Zizkov,Taborsko,1:1,4:1,4,1,5,H,8,"8,21,61,69,84"
+czech2,ChNL,Czech Republic,2023-2024,2023-09-22,14:30,2023-09-22T14:30:00Z,Taborsko,Pribram,0:0,0:1,0,1,1,A,91,91
+czech2,ChNL,Czech Republic,2023-2024,2023-09-23,12:00,2023-09-23T12:00:00Z,Dukla Prague,Kromeriz,2:0,3:1,3,1,4,H,13,"13,22,71,82"
+czech2,ChNL,Czech Republic,2023-2024,2023-09-23,15:00,2023-09-23T15:00:00Z,Brno,Vyskov,0:1,0:1,0,1,1,A,18,18
+czech2,ChNL,Czech Republic,2023-2024,2023-09-23,08:15,2023-09-23T08:15:00Z,Chrudim,Zizkov,1:1,2:2,2,2,4,D,6,"6,17,51,84"
+czech2,ChNL,Czech Republic,2023-2024,2023-09-23,14:30,2023-09-23T14:30:00Z,Vlasim,Opava,0:1,1:1,1,1,2,D,16,"16,68"
+czech2,ChNL,Czech Republic,2023-2024,2023-09-23,08:30,2023-09-23T08:30:00Z,Prostejov,Varnsdorf,1:0,1:0,1,0,1,H,35,35
+czech2,ChNL,Czech Republic,2023-2024,2023-09-24,08:15,2023-09-24T08:15:00Z,Sigma Olomouc B,Artis Brno,0:0,0:1,0,1,1,A,74,74
+czech2,ChNL,Czech Republic,2023-2024,2023-09-24,08:30,2023-09-24T08:30:00Z,Sparta Prague B,Jihlava,0:1,2:1,2,1,3,H,11,"11,67,75"
+czech2,ChNL,Czech Republic,2023-2024,2023-09-29,16:00,2023-09-29T16:00:00Z,Pribram,Chrudim,1:1,2:1,2,1,3,H,29,"29,38,79"
+czech2,ChNL,Czech Republic,2023-2024,2023-09-30,14:00,2023-09-30T14:00:00Z,Opava,Brno,1:1,2:1,2,1,3,H,3,"3,19,60"
+czech2,ChNL,Czech Republic,2023-2024,2023-09-30,14:00,2023-09-30T14:00:00Z,Kromeriz,Vlasim,1:1,2:1,2,1,3,H,5,"5,38,93"
+czech2,ChNL,Czech Republic,2023-2024,2023-09-30,14:00,2023-09-30T14:00:00Z,Artis Brno,Taborsko,0:0,0:0,0,0,0,D,,
+czech2,ChNL,Czech Republic,2023-2024,2023-10-01,14:00,2023-10-01T14:00:00Z,Varnsdorf,Vyskov,0:0,1:1,1,1,2,D,66,"66,72"
+czech2,ChNL,Czech Republic,2023-2024,2023-10-01,08:15,2023-10-01T08:15:00Z,Zizkov,Sparta Prague B,1:1,1:1,1,1,2,D,10,"10,34"
+czech2,ChNL,Czech Republic,2023-2024,2023-10-01,15:00,2023-10-01T15:00:00Z,Jihlava,Prostejov,0:1,2:1,2,1,3,H,44,"44,53,66"
+czech2,ChNL,Czech Republic,2023-2024,2023-10-02,15:30,2023-10-02T15:30:00Z,Sigma Olomouc B,Dukla Prague,0:0,0:1,0,1,1,A,52,52
+czech2,ChNL,Czech Republic,2023-2024,2023-10-06,15:30,2023-10-06T15:30:00Z,Brno,Pribram,0:1,0:1,0,1,1,A,21,21
+czech2,ChNL,Czech Republic,2023-2024,2023-10-07,08:15,2023-10-07T08:15:00Z,Chrudim,Opava,1:0,1:0,1,0,1,H,2,2
+czech2,ChNL,Czech Republic,2023-2024,2023-10-07,08:15,2023-10-07T08:15:00Z,Vyskov,Zizkov,0:0,2:0,2,0,2,H,74,"74,92"
+czech2,ChNL,Czech Republic,2023-2024,2023-10-07,08:30,2023-10-07T08:30:00Z,Prostejov,Artis Brno,1:2,4:2,4,2,6,H,18,"18,36,42,70,84,88"
+czech2,ChNL,Czech Republic,2023-2024,2023-10-07,14:00,2023-10-07T14:00:00Z,Taborsko,Sigma Olomouc B,4:0,6:2,6,2,8,H,12,"12,30,37,47,72,80,84,91"
+czech2,ChNL,Czech Republic,2023-2024,2023-10-07,14:00,2023-10-07T14:00:00Z,Vlasim,Dukla Prague,2:0,3:2,3,2,5,H,11,"11,30,56,62,68"
+czech2,ChNL,Czech Republic,2023-2024,2023-10-08,08:30,2023-10-08T08:30:00Z,Sparta Prague B,Kromeriz,0:0,1:1,1,1,2,D,51,"51,71"
+czech2,ChNL,Czech Republic,2023-2024,2023-10-08,14:00,2023-10-08T14:00:00Z,Varnsdorf,Jihlava,1:2,3:3,3,3,6,D,5,"5,15,18,54,63,90"
+czech2,ChNL,Czech Republic,2023-2024,2023-10-20,15:00,2023-10-20T15:00:00Z,Jihlava,Vyskov,0:0,0:1,0,1,1,A,75,75
+czech2,ChNL,Czech Republic,2023-2024,2023-10-20,16:00,2023-10-20T16:00:00Z,Pribram,Prostejov,0:0,1:0,1,0,1,H,90,90
+czech2,ChNL,Czech Republic,2023-2024,2023-10-21,12:00,2023-10-21T12:00:00Z,Dukla Prague,Chrudim,0:0,1:0,1,0,1,H,77,77
+czech2,ChNL,Czech Republic,2023-2024,2023-10-21,13:00,2023-10-21T13:00:00Z,Opava,Taborsko,0:0,0:1,0,1,1,A,93,93
+czech2,ChNL,Czech Republic,2023-2024,2023-10-21,13:30,2023-10-21T13:30:00Z,Kromeriz,Varnsdorf,0:0,1:2,1,2,3,A,48,"48,64,78"
+czech2,ChNL,Czech Republic,2023-2024,2023-10-21,13:30,2023-10-21T13:30:00Z,Artis Brno,Sparta Prague B,3:0,4:2,4,2,6,H,10,"10,22,29,60,62,95"
+czech2,ChNL,Czech Republic,2023-2024,2023-10-22,08:15,2023-10-22T08:15:00Z,Zizkov,Brno,3:0,4:2,4,2,6,H,9,"9,18,29,49,70,83"
+czech2,ChNL,Czech Republic,2023-2024,2023-10-22,08:15,2023-10-22T08:15:00Z,Sigma Olomouc B,Vlasim,1:0,1:0,1,0,1,H,40,40
+czech2,ChNL,Czech Republic,2023-2024,2023-10-27,16:00,2023-10-27T16:00:00Z,Jihlava,Pribram,1:0,2:1,2,1,3,H,44,"44,53,91"
+czech2,ChNL,Czech Republic,2023-2024,2023-10-27,15:00,2023-10-27T15:00:00Z,Brno,Artis Brno,1:0,3:0,3,0,3,H,29,"29,83,88"
+czech2,ChNL,Czech Republic,2023-2024,2023-10-28,08:30,2023-10-28T08:30:00Z,Prostejov,Dukla Prague,0:1,1:2,1,2,3,A,47,"47,65,69"
+czech2,ChNL,Czech Republic,2023-2024,2023-10-28,12:30,2023-10-28T12:30:00Z,Taborsko,Vlasim,1:0,1:1,1,1,2,D,9,"9,67"
+czech2,ChNL,Czech Republic,2023-2024,2023-10-28,08:15,2023-10-28T08:15:00Z,Vyskov,Opava,1:2,1:3,1,3,4,A,6,"6,10,12,68"
+czech2,ChNL,Czech Republic,2023-2024,2023-10-28,08:15,2023-10-28T08:15:00Z,Chrudim,Kromeriz,3:0,3:1,3,1,4,H,8,"8,11,36,85"
+czech2,ChNL,Czech Republic,2023-2024,2023-10-29,09:30,2023-10-29T09:30:00Z,Sparta Prague B,Sigma Olomouc B,0:0,0:2,0,2,2,A,63,"63,72"
+czech2,ChNL,Czech Republic,2023-2024,2023-10-29,13:30,2023-10-29T13:30:00Z,Varnsdorf,Zizkov,1:1,4:2,4,2,6,H,22,"22,28,55,61,67,84"
+czech2,ChNL,Czech Republic,2023-2024,2023-11-03,16:00,2023-11-03T16:00:00Z,Pribram,Varnsdorf,1:1,2:2,2,2,4,D,10,"10,27,67,87"
+czech2,ChNL,Czech Republic,2023-2024,2023-11-04,13:00,2023-11-04T13:00:00Z,Vlasim,Sparta Prague B,0:0,0:1,0,1,1,A,57,57
+czech2,ChNL,Czech Republic,2023-2024,2023-11-04,13:00,2023-11-04T13:00:00Z,Opava,Prostejov,0:0,1:2,1,2,3,A,60,"60,65,82"
+czech2,ChNL,Czech Republic,2023-2024,2023-11-04,13:00,2023-11-04T13:00:00Z,Kromeriz,Brno,0:2,0:3,0,3,3,A,5,"5,32,58"
+czech2,ChNL,Czech Republic,2023-2024,2023-11-04,13:00,2023-11-04T13:00:00Z,Artis Brno,Vyskov,0:0,0:0,0,0,0,D,,
+czech2,ChNL,Czech Republic,2023-2024,2023-11-05,09:15,2023-11-05T09:15:00Z,Zizkov,Jihlava,0:1,0:2,0,2,2,A,40,"40,94"
+czech2,ChNL,Czech Republic,2023-2024,2023-11-05,09:15,2023-11-05T09:15:00Z,Sigma Olomouc B,Chrudim,1:1,2:4,2,4,6,A,20,"20,44,51,56,79,85"
+czech2,ChNL,Czech Republic,2023-2024,2023-11-05,13:00,2023-11-05T13:00:00Z,Dukla Prague,Taborsko,0:0,0:0,0,0,0,D,,
+czech2,ChNL,Czech Republic,2023-2024,2023-11-10,17:00,2023-11-10T17:00:00Z,Pribram,Zizkov,0:0,1:0,1,0,1,H,80,80
+czech2,ChNL,Czech Republic,2023-2024,2023-11-10,16:00,2023-11-10T16:00:00Z,Jihlava,Artis Brno,0:0,1:1,1,1,2,D,49,"49,65"
+czech2,ChNL,Czech Republic,2023-2024,2023-11-11,09:15,2023-11-11T09:15:00Z,Vyskov,Dukla Prague,2:0,2:0,2,0,2,H,25,"25,39"
+czech2,ChNL,Czech Republic,2023-2024,2023-11-11,14:00,2023-11-11T14:00:00Z,Brno,Sigma Olomouc B,0:0,0:1,0,1,1,A,82,82
+czech2,ChNL,Czech Republic,2023-2024,2023-11-11,09:15,2023-11-11T09:15:00Z,Chrudim,Vlasim,1:0,1:0,1,0,1,H,24,24
+czech2,ChNL,Czech Republic,2023-2024,2023-11-11,09:30,2023-11-11T09:30:00Z,Prostejov,Kromeriz,0:1,0:1,0,1,1,A,9,9
+czech2,ChNL,Czech Republic,2023-2024,2023-11-12,13:00,2023-11-12T13:00:00Z,Varnsdorf,Opava,1:1,2:1,2,1,3,H,18,"18,46,56"
+czech2,ChNL,Czech Republic,2023-2024,2023-11-12,09:30,2023-11-12T09:30:00Z,Sparta Prague B,Taborsko,1:0,2:1,2,1,3,H,21,"21,94,99"
+czech2,ChNL,Czech Republic,2023-2024,2024-03-01,17:00,2024-03-01T17:00:00Z,Opava,Pribram,1:0,1:0,1,0,1,H,37,37
+czech2,ChNL,Czech Republic,2023-2024,2024-03-02,13:30,2024-03-02T13:30:00Z,Taborsko,Chrudim,0:0,0:0,0,0,0,D,,
+czech2,ChNL,Czech Republic,2023-2024,2024-03-02,13:30,2024-03-02T13:30:00Z,Kromeriz,Vyskov,0:0,1:0,1,0,1,H,47,47
+czech2,ChNL,Czech Republic,2023-2024,2024-03-02,13:00,2024-03-02T13:00:00Z,Dukla Prague,Brno,1:2,3:3,3,3,6,D,15,"15,20,27,53,62,79"
+czech2,ChNL,Czech Republic,2023-2024,2024-03-02,13:30,2024-03-02T13:30:00Z,Artis Brno,Zizkov,0:0,0:1,0,1,1,A,94,94
+czech2,ChNL,Czech Republic,2023-2024,2024-03-02,16:00,2024-03-02T16:00:00Z,Vlasim,Varnsdorf,0:0,0:0,0,0,0,D,,
+czech2,ChNL,Czech Republic,2023-2024,2024-03-03,09:30,2024-03-03T09:30:00Z,Sparta Prague B,Prostejov,2:0,4:0,4,0,4,H,7,"7,15,85,87"
+czech2,ChNL,Czech Republic,2023-2024,2024-03-04,15:00,2024-03-04T15:00:00Z,Sigma Olomouc B,Jihlava,1:0,3:0,3,0,3,H,19,"19,49,68"
+czech2,ChNL,Czech Republic,2023-2024,2024-03-08,17:00,2024-03-08T17:00:00Z,Pribram,Artis Brno,0:1,0:1,0,1,1,A,49,49
+czech2,ChNL,Czech Republic,2023-2024,2024-03-09,17:00,2024-03-09T17:00:00Z,Brno,Taborsko,0:0,0:0,0,0,0,D,,
+czech2,ChNL,Czech Republic,2023-2024,2024-03-09,09:15,2024-03-09T09:15:00Z,Vyskov,Vlasim,0:1,2:2,2,2,4,D,23,"23,69,90,93"
+czech2,ChNL,Czech Republic,2023-2024,2024-03-09,09:30,2024-03-09T09:30:00Z,Prostejov,Sigma Olomouc B,2:0,2:0,2,0,2,H,27,"27,30"
+czech2,ChNL,Czech Republic,2023-2024,2024-03-09,09:15,2024-03-09T09:15:00Z,Chrudim,Sparta Prague B,0:1,0:2,0,2,2,A,47,"47,89"
+czech2,ChNL,Czech Republic,2023-2024,2024-03-10,14:30,2024-03-10T14:30:00Z,Jihlava,Kromeriz,0:0,0:0,0,0,0,D,,
+czech2,ChNL,Czech Republic,2023-2024,2024-03-10,09:15,2024-03-10T09:15:00Z,Zizkov,Opava,1:0,1:1,1,1,2,D,13,"13,71"
+czech2,ChNL,Czech Republic,2023-2024,2024-03-10,13:30,2024-03-10T13:30:00Z,Varnsdorf,Dukla Prague,0:0,0:1,0,1,1,A,90,90
+czech2,ChNL,Czech Republic,2023-2024,2024-03-15,16:00,2024-03-15T16:00:00Z,Sigma Olomouc B,Vyskov,0:0,1:0,1,0,1,H,76,76
+czech2,ChNL,Czech Republic,2023-2024,2024-03-15,17:00,2024-03-15T17:00:00Z,Vlasim,Prostejov,0:0,2:1,2,1,3,H,47,"47,52,73"
+czech2,ChNL,Czech Republic,2023-2024,2024-03-16,09:15,2024-03-16T09:15:00Z,Chrudim,Brno,1:0,3:1,3,1,4,H,15,"15,48,53,79"
+czech2,ChNL,Czech Republic,2023-2024,2024-03-16,14:00,2024-03-16T14:00:00Z,Artis Brno,Opava,0:0,3:0,3,0,3,H,63,"63,81,87"
+czech2,ChNL,Czech Republic,2023-2024,2024-03-16,14:00,2024-03-16T14:00:00Z,Kromeriz,Pribram,0:0,0:2,0,2,2,A,64,"64,95"
+czech2,ChNL,Czech Republic,2023-2024,2024-03-16,13:00,2024-03-16T13:00:00Z,Dukla Prague,Zizkov,0:0,1:0,1,0,1,H,81,81
+czech2,ChNL,Czech Republic,2023-2024,2024-03-16,14:00,2024-03-16T14:00:00Z,Taborsko,Jihlava,0:1,2:1,2,1,3,H,42,"42,73,79"
+czech2,ChNL,Czech Republic,2023-2024,2024-03-17,09:30,2024-03-17T09:30:00Z,Sparta Prague B,Varnsdorf,0:2,1:2,1,2,3,A,26,"26,38,57"
+czech2,ChNL,Czech Republic,2023-2024,2024-03-27,14:00,2024-03-27T14:00:00Z,Varnsdorf,Artis Brno,0:1,1:1,1,1,2,D,33,"33,47"
+czech2,ChNL,Czech Republic,2023-2024,2024-03-29,17:00,2024-03-29T17:00:00Z,Opava,Kromeriz,0:0,1:1,1,1,2,D,58,"58,89"
+czech2,ChNL,Czech Republic,2023-2024,2024-03-29,17:00,2024-03-29T17:00:00Z,Jihlava,Dukla Prague,1:1,1:2,1,2,3,A,9,"9,14,64"
+czech2,ChNL,Czech Republic,2023-2024,2024-03-29,17:00,2024-03-29T17:00:00Z,Brno,Sparta Prague B,1:2,2:3,2,3,5,A,15,"15,36,43,77,95"
+czech2,ChNL,Czech Republic,2023-2024,2024-03-29,17:00,2024-03-29T17:00:00Z,Pribram,Vlasim,0:1,0:1,0,1,1,A,42,42
+czech2,ChNL,Czech Republic,2023-2024,2024-03-30,09:15,2024-03-30T09:15:00Z,Vyskov,Taborsko,0:0,2:2,2,2,4,D,58,"58,61,74,76"
+czech2,ChNL,Czech Republic,2023-2024,2024-03-30,09:30,2024-03-30T09:30:00Z,Prostejov,Chrudim,0:2,2:4,2,4,6,A,42,"42,47,48,59,77,83"
+czech2,ChNL,Czech Republic,2023-2024,2024-03-31,08:15,2024-03-31T08:15:00Z,Zizkov,Sigma Olomouc B,2:0,2:2,2,2,4,D,19,"19,29,57,69"
+czech2,ChNL,Czech Republic,2023-2024,2024-04-05,16:00,2024-04-05T16:00:00Z,Vlasim,Zizkov,0:1,0:1,0,1,1,A,8,8
+czech2,ChNL,Czech Republic,2023-2024,2024-04-06,12:00,2024-04-06T12:00:00Z,Dukla Prague,Pribram,0:0,1:2,1,2,3,A,49,"49,52,78"
+czech2,ChNL,Czech Republic,2023-2024,2024-04-06,16:00,2024-04-06T16:00:00Z,Brno,Prostejov,0:1,1:2,1,2,3,A,42,"42,56,93"
+czech2,ChNL,Czech Republic,2023-2024,2024-04-06,14:30,2024-04-06T14:30:00Z,Taborsko,Varnsdorf,2:0,4:1,4,1,5,H,24,"24,25,59,84,89"
+czech2,ChNL,Czech Republic,2023-2024,2024-04-06,08:15,2024-04-06T08:15:00Z,Chrudim,Jihlava,0:1,2:1,2,1,3,H,38,"38,51,66"
+czech2,ChNL,Czech Republic,2023-2024,2024-04-06,14:30,2024-04-06T14:30:00Z,Kromeriz,Artis Brno,0:1,1:1,1,1,2,D,7,"7,71"
+czech2,ChNL,Czech Republic,2023-2024,2024-04-07,08:15,2024-04-07T08:15:00Z,Sigma Olomouc B,Opava,0:0,1:0,1,0,1,H,51,51
+czech2,ChNL,Czech Republic,2023-2024,2024-04-07,08:30,2024-04-07T08:30:00Z,Sparta Prague B,Vyskov,3:0,5:3,5,3,8,H,5,"5,39,42,52,53,65,80,94"
+czech2,ChNL,Czech Republic,2023-2024,2024-04-12,16:00,2024-04-12T16:00:00Z,Opava,Sparta Prague B,2:0,3:2,3,2,5,H,17,"17,37,58,68,70"
+czech2,ChNL,Czech Republic,2023-2024,2024-04-12,16:00,2024-04-12T16:00:00Z,Pribram,Sigma Olomouc B,0:0,0:1,0,1,1,A,93,93
+czech2,ChNL,Czech Republic,2023-2024,2024-04-12,16:00,2024-04-12T16:00:00Z,Jihlava,Vlasim,0:1,1:1,1,1,2,D,46,"46,63"
+czech2,ChNL,Czech Republic,2023-2024,2024-04-13,08:15,2024-04-13T08:15:00Z,Vyskov,Chrudim,0:0,1:0,1,0,1,H,55,55
+czech2,ChNL,Czech Republic,2023-2024,2024-04-13,08:30,2024-04-13T08:30:00Z,Prostejov,Taborsko,1:1,2:1,2,1,3,H,20,"20,36,80"
+czech2,ChNL,Czech Republic,2023-2024,2024-04-13,14:30,2024-04-13T14:30:00Z,Artis Brno,Dukla Prague,0:0,0:0,0,0,0,D,,
+czech2,ChNL,Czech Republic,2023-2024,2024-04-14,14:30,2024-04-14T14:30:00Z,Varnsdorf,Brno,2:1,4:1,4,1,5,H,9,"9,16,21,49,64"
+czech2,ChNL,Czech Republic,2023-2024,2024-04-14,08:15,2024-04-14T08:15:00Z,Zizkov,Kromeriz,0:0,3:2,3,2,5,H,50,"50,56,61,67,95"
+czech2,ChNL,Czech Republic,2023-2024,2024-04-17,15:00,2024-04-17T15:00:00Z,Sigma Olomouc B,Kromeriz,2:0,4:2,4,2,6,H,35,"35,44,56,60,65,77"
+czech2,ChNL,Czech Republic,2023-2024,2024-04-17,14:30,2024-04-17T14:30:00Z,Prostejov,Vyskov,0:0,0:1,0,1,1,A,48,48
+czech2,ChNL,Czech Republic,2023-2024,2024-04-17,15:00,2024-04-17T15:00:00Z,Dukla Prague,Opava,1:0,2:0,2,0,2,H,38,"38,59"
+czech2,ChNL,Czech Republic,2023-2024,2024-04-17,15:00,2024-04-17T15:00:00Z,Chrudim,Varnsdorf,0:0,1:1,1,1,2,D,47,"47,56"
+czech2,ChNL,Czech Republic,2023-2024,2024-04-17,16:00,2024-04-17T16:00:00Z,Brno,Jihlava,0:0,1:0,1,0,1,H,85,85
+czech2,ChNL,Czech Republic,2023-2024,2024-04-17,16:00,2024-04-17T16:00:00Z,Vlasim,Artis Brno,3:2,4:5,4,5,9,A,23,"23,25,27,33,39,56,64,67,84"
+czech2,ChNL,Czech Republic,2023-2024,2024-04-17,15:00,2024-04-17T15:00:00Z,Taborsko,Zizkov,2:0,5:0,5,0,5,H,4,"4,7,60,64,67"
+czech2,ChNL,Czech Republic,2023-2024,2024-04-17,15:00,2024-04-17T15:00:00Z,Sparta Prague B,Pribram,2:1,5:1,5,1,6,H,11,"11,21,32,60,69,81"
+czech2,ChNL,Czech Republic,2023-2024,2024-04-20,08:15,2024-04-20T08:15:00Z,Vyskov,Brno,0:0,1:1,1,1,2,D,71,"71,78"
+czech2,ChNL,Czech Republic,2023-2024,2024-04-20,15:00,2024-04-20T15:00:00Z,Pribram,Taborsko,1:1,1:1,1,1,2,D,6,"6,21"
+czech2,ChNL,Czech Republic,2023-2024,2024-04-20,15:00,2024-04-20T15:00:00Z,Artis Brno,Sigma Olomouc B,1:0,1:2,1,2,3,A,14,"14,75,81"
+czech2,ChNL,Czech Republic,2023-2024,2024-04-21,15:00,2024-04-21T15:00:00Z,Jihlava,Sparta Prague B,2:1,3:1,3,1,4,H,3,"3,6,26,63"
+czech2,ChNL,Czech Republic,2023-2024,2024-04-21,08:15,2024-04-21T08:15:00Z,Zizkov,Chrudim,1:1,3:1,3,1,4,H,31,"31,33,54,79"
+czech2,ChNL,Czech Republic,2023-2024,2024-04-21,15:00,2024-04-21T15:00:00Z,Varnsdorf,Prostejov,1:0,5:1,5,1,6,H,15,"15,58,63,70,88,92"
+czech2,ChNL,Czech Republic,2023-2024,2024-04-21,15:00,2024-04-21T15:00:00Z,Kromeriz,Dukla Prague,0:1,0:2,0,2,2,A,37,"37,94"
+czech2,ChNL,Czech Republic,2023-2024,2024-04-21,16:00,2024-04-21T16:00:00Z,Opava,Vlasim,2:1,2:2,2,2,4,D,17,"17,31,39,63"
+czech2,ChNL,Czech Republic,2023-2024,2024-04-27,15:00,2024-04-27T15:00:00Z,Taborsko,Artis Brno,0:0,1:0,1,0,1,H,53,53
+czech2,ChNL,Czech Republic,2023-2024,2024-04-27,08:30,2024-04-27T08:30:00Z,Prostejov,Jihlava,2:0,3:0,3,0,3,H,13,"13,28,93"
+czech2,ChNL,Czech Republic,2023-2024,2024-04-27,08:15,2024-04-27T08:15:00Z,Vyskov,Varnsdorf,1:1,2:1,2,1,3,H,14,"14,31,79"
+czech2,ChNL,Czech Republic,2023-2024,2024-04-27,12:00,2024-04-27T12:00:00Z,Dukla Prague,Sigma Olomouc B,0:3,0:3,0,3,3,A,7,"7,11,32"
+czech2,ChNL,Czech Republic,2023-2024,2024-04-27,08:15,2024-04-27T08:15:00Z,Chrudim,Pribram,2:2,6:3,6,3,9,H,2,"2,17,20,32,62,71,78,85,88"
+czech2,ChNL,Czech Republic,2023-2024,2024-04-27,16:00,2024-04-27T16:00:00Z,Brno,Opava,0:1,0:1,0,1,1,A,43,43
+czech2,ChNL,Czech Republic,2023-2024,2024-04-27,15:00,2024-04-27T15:00:00Z,Vlasim,Kromeriz,0:0,2:0,2,0,2,H,54,"54,75"
+czech2,ChNL,Czech Republic,2023-2024,2024-04-28,08:30,2024-04-28T08:30:00Z,Sparta Prague B,Zizkov,2:0,2:0,2,0,2,H,25,"25,44"
+czech2,ChNL,Czech Republic,2023-2024,2024-05-03,16:00,2024-05-03T16:00:00Z,Jihlava,Varnsdorf,1:1,3:3,3,3,6,D,11,"11,37,68,72,76,81"
+czech2,ChNL,Czech Republic,2023-2024,2024-05-03,16:00,2024-05-03T16:00:00Z,Opava,Chrudim,0:0,0:0,0,0,0,D,,
+czech2,ChNL,Czech Republic,2023-2024,2024-05-03,15:00,2024-05-03T15:00:00Z,Pribram,Brno,0:0,0:2,0,2,2,A,68,"68,77"
+czech2,ChNL,Czech Republic,2023-2024,2024-05-04,12:00,2024-05-04T12:00:00Z,Dukla Prague,Vlasim,5:1,5:1,5,1,6,H,6,"6,15,30,35,38,44"
+czech2,ChNL,Czech Republic,2023-2024,2024-05-04,15:00,2024-05-04T15:00:00Z,Kromeriz,Sparta Prague B,0:1,3:3,3,3,6,D,24,"24,63,75,91,97,100"
+czech2,ChNL,Czech Republic,2023-2024,2024-05-04,15:00,2024-05-04T15:00:00Z,Artis Brno,Prostejov,0:0,0:0,0,0,0,D,,
+czech2,ChNL,Czech Republic,2023-2024,2024-05-05,08:15,2024-05-05T08:15:00Z,Zizkov,Vyskov,2:1,3:2,3,2,5,H,20,"20,31,33,52,85"
+czech2,ChNL,Czech Republic,2023-2024,2024-05-05,08:15,2024-05-05T08:15:00Z,Sigma Olomouc B,Taborsko,0:0,1:0,1,0,1,H,58,58
+czech2,ChNL,Czech Republic,2023-2024,2024-05-08,08:30,2024-05-08T08:30:00Z,Prostejov,Pribram,0:1,2:1,2,1,3,H,2,"2,64,89"
+czech2,ChNL,Czech Republic,2023-2024,2024-05-08,16:00,2024-05-08T16:00:00Z,Vlasim,Sigma Olomouc B,0:2,0:3,0,3,3,A,19,"19,22,79"
+czech2,ChNL,Czech Republic,2023-2024,2024-05-08,15:30,2024-05-08T15:30:00Z,Varnsdorf,Kromeriz,1:0,3:2,3,2,5,H,45,"45,69,76,90,91"
+czech2,ChNL,Czech Republic,2023-2024,2024-05-08,15:30,2024-05-08T15:30:00Z,Taborsko,Opava,1:1,2:1,2,1,3,H,3,"3,44,73"
+czech2,ChNL,Czech Republic,2023-2024,2024-05-08,08:30,2024-05-08T08:30:00Z,Sparta Prague B,Artis Brno,1:1,1:3,1,3,4,A,44,"44,48,49,74"
+czech2,ChNL,Czech Republic,2023-2024,2024-05-08,15:00,2024-05-08T15:00:00Z,Vyskov,Jihlava,0:1,0:1,0,1,1,A,15,15
+czech2,ChNL,Czech Republic,2023-2024,2024-05-08,15:30,2024-05-08T15:30:00Z,Chrudim,Dukla Prague,0:1,0:2,0,2,2,A,14,"14,70"
+czech2,ChNL,Czech Republic,2023-2024,2024-05-08,16:00,2024-05-08T16:00:00Z,Brno,Zizkov,0:0,0:2,0,2,2,A,82,"82,92"
+czech2,ChNL,Czech Republic,2023-2024,2024-05-11,15:00,2024-05-11T15:00:00Z,Kromeriz,Chrudim,0:1,1:1,1,1,2,D,6,"6,55"
+czech2,ChNL,Czech Republic,2023-2024,2024-05-11,15:00,2024-05-11T15:00:00Z,Pribram,Jihlava,0:0,1:1,1,1,2,D,48,"48,71"
+czech2,ChNL,Czech Republic,2023-2024,2024-05-11,15:00,2024-05-11T15:00:00Z,Artis Brno,Brno,0:0,1:1,1,1,2,D,54,"54,78"
+czech2,ChNL,Czech Republic,2023-2024,2024-05-12,15:00,2024-05-12T15:00:00Z,Vlasim,Taborsko,0:1,2:1,2,1,3,H,39,"39,60,66"
+czech2,ChNL,Czech Republic,2023-2024,2024-05-12,15:00,2024-05-12T15:00:00Z,Opava,Vyskov,3:1,3:1,3,1,4,H,7,"7,13,28,47"
+czech2,ChNL,Czech Republic,2023-2024,2024-05-12,15:00,2024-05-12T15:00:00Z,Dukla Prague,Prostejov,1:1,3:2,3,2,5,H,4,"4,47,49,68,78"
+czech2,ChNL,Czech Republic,2023-2024,2024-05-12,08:15,2024-05-12T08:15:00Z,Zizkov,Varnsdorf,1:0,1:1,1,1,2,D,27,"27,49"
+czech2,ChNL,Czech Republic,2023-2024,2024-05-13,14:30,2024-05-13T14:30:00Z,Sigma Olomouc B,Sparta Prague B,3:0,3:1,3,1,4,H,22,"22,33,43,92"
+czech2,ChNL,Czech Republic,2023-2024,2024-05-19,15:00,2024-05-19T15:00:00Z,Prostejov,Opava,1:0,3:1,3,1,4,H,9,"9,51,80,83"
+czech2,ChNL,Czech Republic,2023-2024,2024-05-19,15:00,2024-05-19T15:00:00Z,Vyskov,Artis Brno,0:0,0:0,0,0,0,D,,
+czech2,ChNL,Czech Republic,2023-2024,2024-05-19,15:00,2024-05-19T15:00:00Z,Sparta Prague B,Vlasim,1:0,2:2,2,2,4,D,12,"12,47,68,87"
+czech2,ChNL,Czech Republic,2023-2024,2024-05-19,15:00,2024-05-19T15:00:00Z,Taborsko,Dukla Prague,0:0,0:0,0,0,0,D,,
+czech2,ChNL,Czech Republic,2023-2024,2024-05-19,15:00,2024-05-19T15:00:00Z,Varnsdorf,Pribram,0:0,1:0,1,0,1,H,76,76
+czech2,ChNL,Czech Republic,2023-2024,2024-05-19,15:00,2024-05-19T15:00:00Z,Jihlava,Zizkov,0:0,1:2,1,2,3,A,57,"57,59,64"
+czech2,ChNL,Czech Republic,2023-2024,2024-05-19,15:00,2024-05-19T15:00:00Z,Chrudim,Sigma Olomouc B,1:1,1:3,1,3,4,A,10,"10,18,46,89"
+czech2,ChNL,Czech Republic,2023-2024,2024-05-19,15:00,2024-05-19T15:00:00Z,Brno,Kromeriz,3:0,4:3,4,3,7,H,2,"2,6,8,48,55,66,85"
+czech2,ChNL,Czech Republic,2023-2024,2024-05-25,15:00,2024-05-25T15:00:00Z,Kromeriz,Taborsko,0:1,0:2,0,2,2,A,18,"18,94"
+czech2,ChNL,Czech Republic,2023-2024,2024-05-25,15:00,2024-05-25T15:00:00Z,Artis Brno,Chrudim,0:0,1:2,1,2,3,A,63,"63,70,88"
+czech2,ChNL,Czech Republic,2023-2024,2024-05-25,15:00,2024-05-25T15:00:00Z,Opava,Jihlava,1:1,4:1,4,1,5,H,43,"43,53,59,59,83"
+czech2,ChNL,Czech Republic,2023-2024,2024-05-25,15:00,2024-05-25T15:00:00Z,Pribram,Vyskov,1:0,2:0,2,0,2,H,7,"7,51"
+czech2,ChNL,Czech Republic,2023-2024,2024-05-25,15:00,2024-05-25T15:00:00Z,Sigma Olomouc B,Varnsdorf,0:1,2:1,2,1,3,H,13,"13,56,84"
+czech2,ChNL,Czech Republic,2023-2024,2024-05-25,15:00,2024-05-25T15:00:00Z,Vlasim,Brno,1:1,2:2,2,2,4,D,4,"4,26,52,65"
+czech2,ChNL,Czech Republic,2023-2024,2024-05-25,15:00,2024-05-25T15:00:00Z,Zizkov,Prostejov,0:0,0:2,0,2,2,A,51,"51,95"
+czech2,ChNL,Czech Republic,2023-2024,2024-05-25,15:00,2024-05-25T15:00:00Z,Dukla Prague,Sparta Prague B,2:0,6:0,6,0,6,H,23,"23,45,62,82,83,91"
+czech2,ChNL,Czech Republic,2024-2025,2024-07-19,16:00,2024-07-19T16:00:00Z,Opava,Vlasim,1:1,3:3,3,3,6,D,4,"4,32,58,61,82,85"
+czech2,ChNL,Czech Republic,2024-2025,2024-07-20,15:00,2024-07-20T15:00:00Z,Taborsko,Slavia Prague B,1:0,3:1,3,1,4,H,9,"9,50,58,88"
+czech2,ChNL,Czech Republic,2024-2025,2024-07-20,08:15,2024-07-20T08:15:00Z,Vyskov,Prostejov,0:0,0:0,0,0,0,D,,
+czech2,ChNL,Czech Republic,2024-2025,2024-07-20,08:15,2024-07-20T08:15:00Z,Chrudim,Sigma Olomouc B,2:0,3:0,3,0,3,H,19,"19,38,79"
+czech2,ChNL,Czech Republic,2024-2025,2024-07-20,14:30,2024-07-20T14:30:00Z,Artis Brno,Zlin,0:0,0:0,0,0,0,D,,
+czech2,ChNL,Czech Republic,2024-2025,2024-07-21,08:30,2024-07-21T08:30:00Z,Sparta Prague B,Ostrava B,2:0,2:2,2,2,4,D,11,"11,22,63,65"
+czech2,ChNL,Czech Republic,2024-2025,2024-07-21,15:00,2024-07-21T15:00:00Z,Varnsdorf,Zizkov,1:1,1:1,1,1,2,D,16,"16,41"
+czech2,ChNL,Czech Republic,2024-2025,2024-07-22,15:30,2024-07-22T15:30:00Z,Jihlava,Brno,0:1,0:2,0,2,2,A,4,"4,84"
+czech2,ChNL,Czech Republic,2024-2025,2024-07-26,16:00,2024-07-26T16:00:00Z,Vlasim,Chrudim,1:0,2:0,2,0,2,H,38,"38,59"
+czech2,ChNL,Czech Republic,2024-2025,2024-07-26,16:00,2024-07-26T16:00:00Z,Opava,Brno,1:1,1:1,1,1,2,D,25,"25,43"
+czech2,ChNL,Czech Republic,2024-2025,2024-07-26,16:00,2024-07-26T16:00:00Z,Jihlava,Vyskov,1:0,1:1,1,1,2,D,46,"46,59"
+czech2,ChNL,Czech Republic,2024-2025,2024-07-26,16:00,2024-07-26T16:00:00Z,Zlin,Taborsko,0:0,1:0,1,0,1,H,73,73
+czech2,ChNL,Czech Republic,2024-2025,2024-07-27,08:15,2024-07-27T08:15:00Z,Sigma Olomouc B,Prostejov,0:0,0:0,0,0,0,D,,
+czech2,ChNL,Czech Republic,2024-2025,2024-07-28,08:30,2024-07-28T08:30:00Z,Slavia Prague B,Sparta Prague B,1:1,2:1,2,1,3,H,21,"21,31,90"
+czech2,ChNL,Czech Republic,2024-2025,2024-07-28,08:15,2024-07-28T08:15:00Z,Zizkov,Artis Brno,0:1,1:4,1,4,5,A,20,"20,65,67,69,88"
+czech2,ChNL,Czech Republic,2024-2025,2024-07-31,16:00,2024-07-31T16:00:00Z,Taborsko,Ostrava B,1:1,1:2,1,2,3,A,30,"30,41,82"
+czech2,ChNL,Czech Republic,2024-2025,2024-07-31,16:00,2024-07-31T16:00:00Z,Sparta Prague B,Jihlava,3:0,4:0,4,0,4,H,15,"15,22,42,73"
+czech2,ChNL,Czech Republic,2024-2025,2024-07-31,16:00,2024-07-31T16:00:00Z,Sigma Olomouc B,Zizkov,1:1,1:1,1,1,2,D,4,"4,9"
+czech2,ChNL,Czech Republic,2024-2025,2024-07-31,15:30,2024-07-31T15:30:00Z,Prostejov,Zlin,0:1,0:2,0,2,2,A,36,"36,90"
+czech2,ChNL,Czech Republic,2024-2025,2024-07-31,15:00,2024-07-31T15:00:00Z,Artis Brno,Slavia Prague B,0:2,0:4,0,4,4,A,7,"7,18,48,56"
+czech2,ChNL,Czech Republic,2024-2025,2024-07-31,16:00,2024-07-31T16:00:00Z,Chrudim,Brno,1:0,1:0,1,0,1,H,45,45
+czech2,ChNL,Czech Republic,2024-2025,2024-07-31,15:00,2024-07-31T15:00:00Z,Vyskov,Vlasim,1:0,1:1,1,1,2,D,2,"2,48"
+czech2,ChNL,Czech Republic,2024-2025,2024-07-31,16:00,2024-07-31T16:00:00Z,Varnsdorf,Opava,1:0,3:1,3,1,4,H,38,"38,73,81,93"
+czech2,ChNL,Czech Republic,2024-2025,2024-08-03,16:00,2024-08-03T16:00:00Z,Brno,Varnsdorf,0:4,1:6,1,6,7,A,3,"3,21,22,35,57,92,94"
+czech2,ChNL,Czech Republic,2024-2025,2024-08-04,08:15,2024-08-04T08:15:00Z,Zizkov,Prostejov,1:0,3:0,3,0,3,H,37,"37,48,95"
+czech2,ChNL,Czech Republic,2024-2025,2024-08-04,15:00,2024-08-04T15:00:00Z,Vlasim,Artis Brno,1:1,1:1,1,1,2,D,2,"2,13"
+czech2,ChNL,Czech Republic,2024-2025,2024-08-04,08:15,2024-08-04T08:15:00Z,Slavia Prague B,Chrudim,0:1,0:1,0,1,1,A,40,40
+czech2,ChNL,Czech Republic,2024-2025,2024-08-04,08:15,2024-08-04T08:15:00Z,Ostrava B,Vyskov,0:1,1:3,1,3,4,A,27,"27,48,62,97"
+czech2,ChNL,Czech Republic,2024-2025,2024-08-04,14:00,2024-08-04T14:00:00Z,Opava,Sparta Prague B,2:0,4:2,4,2,6,H,6,"6,27,60,74,79,81"
+czech2,ChNL,Czech Republic,2024-2025,2024-08-04,15:00,2024-08-04T15:00:00Z,Jihlava,Taborsko,0:0,1:1,1,1,2,D,59,"59,61"
+czech2,ChNL,Czech Republic,2024-2025,2024-08-05,15:30,2024-08-05T15:30:00Z,Zlin,Sigma Olomouc B,0:0,1:0,1,0,1,H,81,81
+czech2,ChNL,Czech Republic,2024-2025,2024-08-07,15:00,2024-08-07T15:00:00Z,Ostrava B,Varnsdorf,0:0,2:0,2,0,2,H,48,"48,86"
+czech2,ChNL,Czech Republic,2024-2025,2024-08-09,16:00,2024-08-09T16:00:00Z,Prostejov,Vlasim,1:0,1:1,1,1,2,D,21,"21,57"
+czech2,ChNL,Czech Republic,2024-2025,2024-08-09,16:00,2024-08-09T16:00:00Z,Zlin,Zizkov,1:0,1:0,1,0,1,H,7,7
+czech2,ChNL,Czech Republic,2024-2025,2024-08-10,13:00,2024-08-10T13:00:00Z,Taborsko,Brno,0:0,0:1,0,1,1,A,77,77
+czech2,ChNL,Czech Republic,2024-2025,2024-08-10,15:00,2024-08-10T15:00:00Z,Artis Brno,Opava,0:0,0:1,0,1,1,A,67,67
+czech2,ChNL,Czech Republic,2024-2025,2024-08-10,08:15,2024-08-10T08:15:00Z,Chrudim,Ostrava B,4:0,6:1,6,1,7,H,8,"8,31,41,44,65,82,91"
+czech2,ChNL,Czech Republic,2024-2025,2024-08-11,08:15,2024-08-11T08:15:00Z,Sigma Olomouc B,Jihlava,1:0,3:1,3,1,4,H,33,"33,60,68,73"
+czech2,ChNL,Czech Republic,2024-2025,2024-08-11,08:30,2024-08-11T08:30:00Z,Sparta Prague B,Varnsdorf,0:0,1:1,1,1,2,D,83,"83,96"
+czech2,ChNL,Czech Republic,2024-2025,2024-08-12,15:30,2024-08-12T15:30:00Z,Vyskov,Slavia Prague B,1:0,1:0,1,0,1,H,23,23
+czech2,ChNL,Czech Republic,2024-2025,2024-08-16,16:00,2024-08-16T16:00:00Z,Vlasim,Zlin,0:1,1:3,1,3,4,A,46,"46,47,53,81"
+czech2,ChNL,Czech Republic,2024-2025,2024-08-16,16:00,2024-08-16T16:00:00Z,Jihlava,Artis Brno,1:1,2:2,2,2,4,D,26,"26,37,57,93"
+czech2,ChNL,Czech Republic,2024-2025,2024-08-16,16:00,2024-08-16T16:00:00Z,Opava,Vyskov,1:0,1:0,1,0,1,H,19,19
+czech2,ChNL,Czech Republic,2024-2025,2024-08-18,08:15,2024-08-18T08:15:00Z,Slavia Prague B,Sigma Olomouc B,2:0,4:0,4,0,4,H,22,"22,48,65,93"
+czech2,ChNL,Czech Republic,2024-2025,2024-08-18,08:15,2024-08-18T08:15:00Z,Zizkov,Taborsko,1:0,3:1,3,1,4,H,36,"36,69,74,87"
+czech2,ChNL,Czech Republic,2024-2025,2024-08-18,16:00,2024-08-18T16:00:00Z,Brno,Sparta Prague B,0:0,0:0,0,0,0,D,,
+czech2,ChNL,Czech Republic,2024-2025,2024-08-18,08:15,2024-08-18T08:15:00Z,Ostrava B,Prostejov,1:1,1:2,1,2,3,A,16,"16,40,61"
+czech2,ChNL,Czech Republic,2024-2025,2024-08-23,16:00,2024-08-23T16:00:00Z,Prostejov,Jihlava,1:1,2:1,2,1,3,H,28,"28,41,88"
+czech2,ChNL,Czech Republic,2024-2025,2024-08-24,15:00,2024-08-24T15:00:00Z,Artis Brno,Varnsdorf,1:0,1:0,1,0,1,H,29,29
+czech2,ChNL,Czech Republic,2024-2025,2024-08-24,08:15,2024-08-24T08:15:00Z,Chrudim,Sparta Prague B,2:1,4:1,4,1,5,H,15,"15,19,35,60,71"
+czech2,ChNL,Czech Republic,2024-2025,2024-08-25,08:15,2024-08-25T08:15:00Z,Sigma Olomouc B,Ostrava B,0:0,5:0,5,0,5,H,47,"47,63,69,82,91"
+czech2,ChNL,Czech Republic,2024-2025,2024-08-25,08:15,2024-08-25T08:15:00Z,Zizkov,Vlasim,1:0,1:1,1,1,2,D,22,"22,55"
+czech2,ChNL,Czech Republic,2024-2025,2024-08-25,15:00,2024-08-25T15:00:00Z,Taborsko,Opava,0:0,0:1,0,1,1,A,98,98
+czech2,ChNL,Czech Republic,2024-2025,2024-08-26,15:30,2024-08-26T15:30:00Z,Vyskov,Brno,1:0,1:0,1,0,1,H,46,46
+czech2,ChNL,Czech Republic,2024-2025,2024-08-30,16:00,2024-08-30T16:00:00Z,Vlasim,Sigma Olomouc B,1:0,3:0,3,0,3,H,30,"30,47,62"
+czech2,ChNL,Czech Republic,2024-2025,2024-08-30,16:00,2024-08-30T16:00:00Z,Jihlava,Zizkov,1:1,2:1,2,1,3,H,7,"7,31,55"
+czech2,ChNL,Czech Republic,2024-2025,2024-08-30,16:00,2024-08-30T16:00:00Z,Opava,Chrudim,0:0,1:2,1,2,3,A,60,"60,63,92"
+czech2,ChNL,Czech Republic,2024-2025,2024-09-01,15:30,2024-09-01T15:30:00Z,Varnsdorf,Vyskov,0:1,1:2,1,2,3,A,34,"34,55,57"
+czech2,ChNL,Czech Republic,2024-2025,2024-09-01,16:00,2024-09-01T16:00:00Z,Brno,Zlin,0:0,1:2,1,2,3,A,56,"56,74,96"
+czech2,ChNL,Czech Republic,2024-2025,2024-09-01,08:15,2024-09-01T08:15:00Z,Slavia Prague B,Prostejov,1:1,2:2,2,2,4,D,41,"41,44,47,72"
+czech2,ChNL,Czech Republic,2024-2025,2024-09-01,08:15,2024-09-01T08:15:00Z,Ostrava B,Artis Brno,0:1,0:2,0,2,2,A,44,"44,79"
+czech2,ChNL,Czech Republic,2024-2025,2024-09-01,13:00,2024-09-01T13:00:00Z,Sparta Prague B,Taborsko,1:0,1:2,1,2,3,A,4,"4,65,84"
+czech2,ChNL,Czech Republic,2024-2025,2024-09-17,15:30,2024-09-17T15:30:00Z,Zlin,Slavia Prague B,1:0,2:1,2,1,3,H,5,"5,61,84"
+czech2,ChNL,Czech Republic,2024-2025,2024-09-18,14:30,2024-09-18T14:30:00Z,Varnsdorf,Chrudim,0:1,0:3,0,3,3,A,4,"4,53,67"
+czech2,ChNL,Czech Republic,2024-2025,2024-09-21,08:30,2024-09-21T08:30:00Z,Sparta Prague B,Vyskov,0:0,1:0,1,0,1,H,73,73
+czech2,ChNL,Czech Republic,2024-2025,2024-09-21,15:00,2024-09-21T15:00:00Z,Brno,Artis Brno,0:1,1:1,1,1,2,D,29,"29,86"
+czech2,ChNL,Czech Republic,2024-2025,2024-09-21,08:15,2024-09-21T08:15:00Z,Chrudim,Taborsko,0:0,0:0,0,0,0,D,,
+czech2,ChNL,Czech Republic,2024-2025,2024-09-22,14:30,2024-09-22T14:30:00Z,Varnsdorf,Sigma Olomouc B,2:0,2:3,2,3,5,A,1,"1,7,55,68,90"
+czech2,ChNL,Czech Republic,2024-2025,2024-09-22,08:15,2024-09-22T08:15:00Z,Ostrava B,Zlin,0:0,0:1,0,1,1,A,71,71
+czech2,ChNL,Czech Republic,2024-2025,2024-09-22,08:15,2024-09-22T08:15:00Z,Slavia Prague B,Zizkov,1:0,2:2,2,2,4,D,11,"11,78,83,85"
+czech2,ChNL,Czech Republic,2024-2025,2024-09-23,15:45,2024-09-23T15:45:00Z,Jihlava,Vlasim,1:1,2:2,2,2,4,D,40,"40,47,85,95"
+czech2,ChNL,Czech Republic,2024-2025,2024-09-27,16:00,2024-09-27T16:00:00Z,Vlasim,Ostrava B,0:1,3:2,3,2,5,H,6,"6,58,83,91,93"
+czech2,ChNL,Czech Republic,2024-2025,2024-09-28,08:15,2024-09-28T08:15:00Z,Zizkov,Opava,3:0,4:1,4,1,5,H,23,"23,31,33,71,94"
+czech2,ChNL,Czech Republic,2024-2025,2024-09-28,14:00,2024-09-28T14:00:00Z,Zlin,Sparta Prague B,2:0,2:0,2,0,2,H,11,"11,35"
+czech2,ChNL,Czech Republic,2024-2025,2024-09-28,16:00,2024-09-28T16:00:00Z,Prostejov,Varnsdorf,0:0,1:1,1,1,2,D,64,"64,85"
+czech2,ChNL,Czech Republic,2024-2025,2024-09-28,14:30,2024-09-28T14:30:00Z,Artis Brno,Chrudim,0:2,0:2,0,2,2,A,12,"12,35"
+czech2,ChNL,Czech Republic,2024-2025,2024-09-28,14:30,2024-09-28T14:30:00Z,Taborsko,Vyskov,0:0,0:0,0,0,0,D,,
+czech2,ChNL,Czech Republic,2024-2025,2024-09-29,08:15,2024-09-29T08:15:00Z,Sigma Olomouc B,Brno,1:0,4:1,4,1,5,H,3,"3,62,64,77,90"
+czech2,ChNL,Czech Republic,2024-2025,2024-09-29,08:15,2024-09-29T08:15:00Z,Slavia Prague B,Jihlava,2:0,2:0,2,0,2,H,12,"12,35"
+czech2,ChNL,Czech Republic,2024-2025,2024-10-02,16:00,2024-10-02T16:00:00Z,Prostejov,Brno,0:0,3:1,3,1,4,H,51,"51,55,58,66"
+czech2,ChNL,Czech Republic,2024-2025,2024-10-02,14:00,2024-10-02T14:00:00Z,Artis Brno,Sparta Prague B,2:0,2:2,2,2,4,D,33,"33,36,67,87"
+czech2,ChNL,Czech Republic,2024-2025,2024-10-02,14:00,2024-10-02T14:00:00Z,Zizkov,Ostrava B,0:1,0:1,0,1,1,A,28,28
+czech2,ChNL,Czech Republic,2024-2025,2024-10-02,16:00,2024-10-02T16:00:00Z,Vlasim,Slavia Prague B,1:2,2:2,2,2,4,D,15,"15,29,36,74"
+czech2,ChNL,Czech Republic,2024-2025,2024-10-02,14:00,2024-10-02T14:00:00Z,Taborsko,Varnsdorf,1:0,2:0,2,0,2,H,33,"33,93"
+czech2,ChNL,Czech Republic,2024-2025,2024-10-02,14:00,2024-10-02T14:00:00Z,Sigma Olomouc B,Opava,0:0,0:0,0,0,0,D,,
+czech2,ChNL,Czech Republic,2024-2025,2024-10-02,14:00,2024-10-02T14:00:00Z,Vyskov,Chrudim,0:2,0:3,0,3,3,A,17,"17,19,68"
+czech2,ChNL,Czech Republic,2024-2025,2024-10-05,08:15,2024-10-05T08:15:00Z,Chrudim,Zizkov,1:1,1:5,1,5,6,A,24,"24,38,52,63,71,92"
+czech2,ChNL,Czech Republic,2024-2025,2024-10-05,14:00,2024-10-05T14:00:00Z,Taborsko,Artis Brno,0:1,1:1,1,1,2,D,45,"45,51"
+czech2,ChNL,Czech Republic,2024-2025,2024-10-05,15:00,2024-10-05T15:00:00Z,Brno,Vlasim,1:0,2:2,2,2,4,D,17,"17,59,80,83"
+czech2,ChNL,Czech Republic,2024-2025,2024-10-06,08:15,2024-10-06T08:15:00Z,Ostrava B,Jihlava,0:1,1:2,1,2,3,A,46,"46,65,90"
+czech2,ChNL,Czech Republic,2024-2025,2024-10-06,08:15,2024-10-06T08:15:00Z,Sparta Prague B,Prostejov,2:2,5:2,5,2,7,H,9,"9,26,41,45,69,75,77"
+czech2,ChNL,Czech Republic,2024-2025,2024-10-06,08:15,2024-10-06T08:15:00Z,Vyskov,Sigma Olomouc B,0:0,1:0,1,0,1,H,89,89
+czech2,ChNL,Czech Republic,2024-2025,2024-10-06,12:00,2024-10-06T12:00:00Z,Opava,Slavia Prague B,1:1,2:1,2,1,3,H,28,"28,30,63"
+czech2,ChNL,Czech Republic,2024-2025,2024-10-06,14:00,2024-10-06T14:00:00Z,Varnsdorf,Zlin,0:1,0:2,0,2,2,A,44,"44,67"
+czech2,ChNL,Czech Republic,2024-2025,2024-10-18,16:00,2024-10-18T16:00:00Z,Zlin,Opava,1:0,3:0,3,0,3,H,33,"33,51,59"
+czech2,ChNL,Czech Republic,2024-2025,2024-10-18,16:00,2024-10-18T16:00:00Z,Vlasim,Taborsko,0:2,1:2,1,2,3,A,19,"19,32,82"
+czech2,ChNL,Czech Republic,2024-2025,2024-10-18,16:00,2024-10-18T16:00:00Z,Jihlava,Varnsdorf,1:0,1:1,1,1,2,D,32,"32,74"
+czech2,ChNL,Czech Republic,2024-2025,2024-10-19,13:30,2024-10-19T13:30:00Z,Artis Brno,Vyskov,0:0,0:2,0,2,2,A,76,"76,81"
+czech2,ChNL,Czech Republic,2024-2025,2024-10-20,08:15,2024-10-20T08:15:00Z,Zizkov,Brno,2:2,4:2,4,2,6,H,17,"17,20,30,43,73,85"
+czech2,ChNL,Czech Republic,2024-2025,2024-10-20,08:15,2024-10-20T08:15:00Z,Slavia Prague B,Ostrava B,1:2,1:3,1,3,4,A,8,"8,14,20,64"
+czech2,ChNL,Czech Republic,2024-2025,2024-10-20,08:15,2024-10-20T08:15:00Z,Sigma Olomouc B,Sparta Prague B,2:1,3:1,3,1,4,H,16,"16,36,42,56"
+czech2,ChNL,Czech Republic,2024-2025,2024-10-21,15:00,2024-10-21T15:00:00Z,Prostejov,Chrudim,1:0,1:1,1,1,2,D,15,"15,93"
+czech2,ChNL,Czech Republic,2024-2025,2024-10-22,15:30,2024-10-22T15:30:00Z,Zlin,Jihlava,1:0,1:1,1,1,2,D,41,"41,62"
+czech2,ChNL,Czech Republic,2024-2025,2024-10-25,16:00,2024-10-25T16:00:00Z,Opava,Ostrava B,0:0,0:0,0,0,0,D,,
+czech2,ChNL,Czech Republic,2024-2025,2024-10-25,16:00,2024-10-25T16:00:00Z,Brno,Slavia Prague B,1:1,1:1,1,1,2,D,23,"23,38"
+czech2,ChNL,Czech Republic,2024-2025,2024-10-26,11:30,2024-10-26T11:30:00Z,Taborsko,Sigma Olomouc B,1:0,1:0,1,0,1,H,34,34
+czech2,ChNL,Czech Republic,2024-2025,2024-10-26,08:15,2024-10-26T08:15:00Z,Vyskov,Zlin,0:0,1:1,1,1,2,D,53,"53,71"
+czech2,ChNL,Czech Republic,2024-2025,2024-10-26,08:15,2024-10-26T08:15:00Z,Chrudim,Jihlava,1:1,2:1,2,1,3,H,45,"45,49,55"
+czech2,ChNL,Czech Republic,2024-2025,2024-10-26,12:30,2024-10-26T12:30:00Z,Artis Brno,Prostejov,2:0,2:0,2,0,2,H,18,"18,43"
+czech2,ChNL,Czech Republic,2024-2025,2024-10-27,09:30,2024-10-27T09:30:00Z,Sparta Prague B,Zizkov,0:2,1:2,1,2,3,A,19,"19,22,90"
+czech2,ChNL,Czech Republic,2024-2025,2024-10-27,13:30,2024-10-27T13:30:00Z,Varnsdorf,Vlasim,1:1,1:2,1,2,3,A,10,"10,45,93"
+czech2,ChNL,Czech Republic,2024-2025,2024-11-01,17:00,2024-11-01T17:00:00Z,Vlasim,Sparta Prague B,1:1,2:4,2,4,6,A,25,"25,29,49,59,71,84"
+czech2,ChNL,Czech Republic,2024-2025,2024-11-01,16:00,2024-11-01T16:00:00Z,Prostejov,Taborsko,3:2,3:3,3,3,6,D,8,"8,20,30,32,39,95"
+czech2,ChNL,Czech Republic,2024-2025,2024-11-02,17:00,2024-11-02T17:00:00Z,Jihlava,Opava,2:0,2:0,2,0,2,H,37,"37,43"
+czech2,ChNL,Czech Republic,2024-2025,2024-11-03,09:15,2024-11-03T09:15:00Z,Ostrava B,Brno,0:0,1:2,1,2,3,A,46,"46,61,79"
+czech2,ChNL,Czech Republic,2024-2025,2024-11-03,09:15,2024-11-03T09:15:00Z,Zizkov,Vyskov,0:2,0:3,0,3,3,A,24,"24,42,69"
+czech2,ChNL,Czech Republic,2024-2025,2024-11-03,09:15,2024-11-03T09:15:00Z,Slavia Prague B,Varnsdorf,1:0,2:1,2,1,3,H,22,"22,58,81"
+czech2,ChNL,Czech Republic,2024-2025,2024-11-03,09:15,2024-11-03T09:15:00Z,Sigma Olomouc B,Artis Brno,1:1,1:1,1,1,2,D,26,"26,35"
+czech2,ChNL,Czech Republic,2024-2025,2024-11-04,17:00,2024-11-04T17:00:00Z,Zlin,Chrudim,1:0,2:0,2,0,2,H,9,"9,67"
+czech2,ChNL,Czech Republic,2024-2025,2024-11-08,16:00,2024-11-08T16:00:00Z,Prostejov,Sigma Olomouc B,1:0,2:0,2,0,2,H,33,"33,68"
+czech2,ChNL,Czech Republic,2024-2025,2024-11-09,14:00,2024-11-09T14:00:00Z,Brno,Opava,0:1,2:2,2,2,4,D,12,"12,58,69,74"
+czech2,ChNL,Czech Republic,2024-2025,2024-11-09,13:00,2024-11-09T13:00:00Z,Taborsko,Zlin,0:0,0:0,0,0,0,D,,
+czech2,ChNL,Czech Republic,2024-2025,2024-11-09,09:15,2024-11-09T09:15:00Z,Chrudim,Vlasim,1:0,1:1,1,1,2,D,16,"16,90"
+czech2,ChNL,Czech Republic,2024-2025,2024-11-09,13:00,2024-11-09T13:00:00Z,Artis Brno,Zizkov,0:0,0:0,0,0,0,D,,
+czech2,ChNL,Czech Republic,2024-2025,2024-11-10,09:15,2024-11-10T09:15:00Z,Sparta Prague B,Slavia Prague B,1:1,1:1,1,1,2,D,2,"2,39"
+czech2,ChNL,Czech Republic,2024-2025,2024-11-10,09:15,2024-11-10T09:15:00Z,Vyskov,Jihlava,0:0,1:1,1,1,2,D,62,"62,91"
+czech2,ChNL,Czech Republic,2024-2025,2024-11-10,13:00,2024-11-10T13:00:00Z,Varnsdorf,Ostrava B,0:0,0:0,0,0,0,D,,
+czech2,ChNL,Czech Republic,2024-2025,2024-11-16,12:30,2024-11-16T12:30:00Z,Opava,Prostejov,1:1,1:2,1,2,3,A,23,"23,26,64"
+czech2,ChNL,Czech Republic,2024-2025,2025-03-01,13:00,2025-03-01T13:00:00Z,Opava,Varnsdorf,0:1,0:1,0,1,1,A,1,1
+czech2,ChNL,Czech Republic,2024-2025,2025-03-01,14:00,2025-03-01T14:00:00Z,Brno,Chrudim,0:0,0:0,0,0,0,D,,
+czech2,ChNL,Czech Republic,2024-2025,2025-03-02,13:30,2025-03-02T13:30:00Z,Ostrava B,Taborsko,2:2,2:2,2,2,4,D,30,"30,39,41,45"
+czech2,ChNL,Czech Republic,2024-2025,2025-03-02,14:00,2025-03-02T14:00:00Z,Jihlava,Sparta Prague B,0:1,0:1,0,1,1,A,38,38
+czech2,ChNL,Czech Republic,2024-2025,2025-03-02,09:15,2025-03-02T09:15:00Z,Zizkov,Sigma Olomouc B,1:0,2:1,2,1,3,H,18,"18,50,56"
+czech2,ChNL,Czech Republic,2024-2025,2025-03-02,10:00,2025-03-02T10:00:00Z,Slavia Prague B,Artis Brno,1:0,3:0,3,0,3,H,24,"24,61,91"
+czech2,ChNL,Czech Republic,2024-2025,2025-03-03,16:30,2025-03-03T16:30:00Z,Zlin,Prostejov,1:0,3:0,3,0,3,H,23,"23,49,77"
+czech2,ChNL,Czech Republic,2024-2025,2025-03-07,17:00,2025-03-07T17:00:00Z,Prostejov,Zizkov,0:0,2:1,2,1,3,H,55,"55,71,87"
+czech2,ChNL,Czech Republic,2024-2025,2025-03-08,09:15,2025-03-08T09:15:00Z,Vyskov,Ostrava B,0:2,1:3,1,3,4,A,4,"4,47,77,87"
+czech2,ChNL,Czech Republic,2024-2025,2025-03-08,09:15,2025-03-08T09:15:00Z,Chrudim,Slavia Prague B,0:0,0:1,0,1,1,A,59,59
+czech2,ChNL,Czech Republic,2024-2025,2025-03-08,13:30,2025-03-08T13:30:00Z,Artis Brno,Vlasim,1:0,1:0,1,0,1,H,30,30
+czech2,ChNL,Czech Republic,2024-2025,2025-03-09,09:15,2025-03-09T09:15:00Z,Sigma Olomouc B,Zlin,1:1,1:2,1,2,3,A,18,"18,41,47"
+czech2,ChNL,Czech Republic,2024-2025,2025-03-09,09:30,2025-03-09T09:30:00Z,Sparta Prague B,Opava,0:1,1:1,1,1,2,D,41,"41,73"
+czech2,ChNL,Czech Republic,2024-2025,2025-03-09,13:30,2025-03-09T13:30:00Z,Varnsdorf,Brno,0:1,0:3,0,3,3,A,30,"30,54,76"
+czech2,ChNL,Czech Republic,2024-2025,2025-03-10,15:30,2025-03-10T15:30:00Z,Taborsko,Jihlava,0:1,0:1,0,1,1,A,35,35
+czech2,ChNL,Czech Republic,2024-2025,2025-03-14,16:00,2025-03-14T16:00:00Z,Jihlava,Sigma Olomouc B,2:1,3:1,3,1,4,H,16,"16,33,43,67"
+czech2,ChNL,Czech Republic,2024-2025,2025-03-14,16:30,2025-03-14T16:30:00Z,Vlasim,Prostejov,0:0,3:1,3,1,4,H,54,"54,68,71,91"
+czech2,ChNL,Czech Republic,2024-2025,2025-03-15,13:00,2025-03-15T13:00:00Z,Opava,Artis Brno,0:2,1:2,1,2,3,A,18,"18,37,87"
+czech2,ChNL,Czech Republic,2024-2025,2025-03-15,14:00,2025-03-15T14:00:00Z,Brno,Taborsko,0:1,0:2,0,2,2,A,14,"14,59"
+czech2,ChNL,Czech Republic,2024-2025,2025-03-16,10:00,2025-03-16T10:00:00Z,Slavia Prague B,Vyskov,0:0,0:0,0,0,0,D,,
+czech2,ChNL,Czech Republic,2024-2025,2025-03-16,13:30,2025-03-16T13:30:00Z,Ostrava B,Chrudim,1:0,1:0,1,0,1,H,23,23
+czech2,ChNL,Czech Republic,2024-2025,2025-03-16,09:15,2025-03-16T09:15:00Z,Zizkov,Zlin,0:0,1:3,1,3,4,A,64,"64,73,84,92"
+czech2,ChNL,Czech Republic,2024-2025,2025-03-16,13:30,2025-03-16T13:30:00Z,Varnsdorf,Sparta Prague B,1:1,2:1,2,1,3,H,21,"21,29,60"
+czech2,ChNL,Czech Republic,2024-2025,2025-03-28,16:00,2025-03-28T16:00:00Z,Zlin,Vlasim,1:1,2:1,2,1,3,H,10,"10,27,86"
+czech2,ChNL,Czech Republic,2024-2025,2025-03-28,17:00,2025-03-28T17:00:00Z,Prostejov,Ostrava B,0:0,1:0,1,0,1,H,49,49
+czech2,ChNL,Czech Republic,2024-2025,2025-03-29,14:00,2025-03-29T14:00:00Z,Taborsko,Zizkov,0:0,0:1,0,1,1,A,67,67
+czech2,ChNL,Czech Republic,2024-2025,2025-03-29,09:15,2025-03-29T09:15:00Z,Vyskov,Opava,0:0,2:0,2,0,2,H,77,"77,89"
+czech2,ChNL,Czech Republic,2024-2025,2025-03-29,09:15,2025-03-29T09:15:00Z,Chrudim,Varnsdorf,1:0,2:1,2,1,3,H,15,"15,74,81"
+czech2,ChNL,Czech Republic,2024-2025,2025-03-29,14:00,2025-03-29T14:00:00Z,Artis Brno,Jihlava,1:0,2:0,2,0,2,H,30,"30,92"
+czech2,ChNL,Czech Republic,2024-2025,2025-03-30,08:15,2025-03-30T08:15:00Z,Sigma Olomouc B,Slavia Prague B,0:0,2:2,2,2,4,D,55,"55,69,74,76"
+czech2,ChNL,Czech Republic,2024-2025,2025-03-30,08:30,2025-03-30T08:30:00Z,Sparta Prague B,Brno,1:1,1:1,1,1,2,D,14,"14,21"
+czech2,ChNL,Czech Republic,2024-2025,2025-04-01,15:00,2025-04-01T15:00:00Z,Vlasim,Vyskov,0:0,0:0,0,0,0,D,,
+czech2,ChNL,Czech Republic,2024-2025,2025-04-04,16:00,2025-04-04T16:00:00Z,Jihlava,Prostejov,2:0,3:0,3,0,3,H,4,"4,36,49"
+czech2,ChNL,Czech Republic,2024-2025,2025-04-05,12:00,2025-04-05T12:00:00Z,Opava,Taborsko,2:0,2:1,2,1,3,H,4,"4,17,56"
+czech2,ChNL,Czech Republic,2024-2025,2025-04-05,12:00,2025-04-05T12:00:00Z,Brno,Vyskov,0:0,1:2,1,2,3,A,47,"47,53,55"
+czech2,ChNL,Czech Republic,2024-2025,2025-04-06,14:30,2025-04-06T14:30:00Z,Varnsdorf,Artis Brno,2:1,2:1,2,1,3,H,13,"13,21,42"
+czech2,ChNL,Czech Republic,2024-2025,2025-04-06,08:15,2025-04-06T08:15:00Z,Slavia Prague B,Zlin,0:0,0:1,0,1,1,A,55,55
+czech2,ChNL,Czech Republic,2024-2025,2025-04-06,08:30,2025-04-06T08:30:00Z,Sparta Prague B,Chrudim,2:1,2:2,2,2,4,D,16,"16,17,21,93"
+czech2,ChNL,Czech Republic,2024-2025,2025-04-06,15:00,2025-04-06T15:00:00Z,Vlasim,Zizkov,1:0,1:0,1,0,1,H,34,34
+czech2,ChNL,Czech Republic,2024-2025,2025-04-07,15:00,2025-04-07T15:00:00Z,Ostrava B,Sigma Olomouc B,0:0,3:0,3,0,3,H,52,"52,74,81"
+czech2,ChNL,Czech Republic,2024-2025,2025-04-11,16:00,2025-04-11T16:00:00Z,Zlin,Brno,1:0,1:1,1,1,2,D,33,"33,51"
+czech2,ChNL,Czech Republic,2024-2025,2025-04-11,16:00,2025-04-11T16:00:00Z,Prostejov,Slavia Prague B,0:0,0:0,0,0,0,D,,
+czech2,ChNL,Czech Republic,2024-2025,2025-04-12,08:15,2025-04-12T08:15:00Z,Vyskov,Varnsdorf,2:1,2:2,2,2,4,D,4,"4,16,35,74"
+czech2,ChNL,Czech Republic,2024-2025,2025-04-12,14:00,2025-04-12T14:00:00Z,Artis Brno,Ostrava B,0:0,0:0,0,0,0,D,,
+czech2,ChNL,Czech Republic,2024-2025,2025-04-12,14:00,2025-04-12T14:00:00Z,Taborsko,Sparta Prague B,0:0,2:0,2,0,2,H,75,"75,81"
+czech2,ChNL,Czech Republic,2024-2025,2025-04-12,08:15,2025-04-12T08:15:00Z,Chrudim,Opava,2:0,2:0,2,0,2,H,29,"29,44"
+czech2,ChNL,Czech Republic,2024-2025,2025-04-13,08:15,2025-04-13T08:15:00Z,Sigma Olomouc B,Vlasim,0:0,0:0,0,0,0,D,,
+czech2,ChNL,Czech Republic,2024-2025,2025-04-13,08:15,2025-04-13T08:15:00Z,Zizkov,Jihlava,1:1,1:1,1,1,2,D,25,"25,42"
+czech2,ChNL,Czech Republic,2024-2025,2025-04-16,15:00,2025-04-16T15:00:00Z,Opava,Sigma Olomouc B,0:0,2:1,2,1,3,H,54,"54,57,72"
+czech2,ChNL,Czech Republic,2024-2025,2025-04-16,16:00,2025-04-16T16:00:00Z,Brno,Prostejov,1:0,1:1,1,1,2,D,8,"8,61"
+czech2,ChNL,Czech Republic,2024-2025,2025-04-16,15:00,2025-04-16T15:00:00Z,Chrudim,Vyskov,1:0,3:0,3,0,3,H,5,"5,48,83"
+czech2,ChNL,Czech Republic,2024-2025,2025-04-16,15:00,2025-04-16T15:00:00Z,Ostrava B,Zizkov,1:3,3:4,3,4,7,A,8,"8,12,25,32,55,60,77"
+czech2,ChNL,Czech Republic,2024-2025,2025-04-16,15:00,2025-04-16T15:00:00Z,Slavia Prague B,Vlasim,0:0,1:1,1,1,2,D,69,"69,71"
+czech2,ChNL,Czech Republic,2024-2025,2025-04-16,14:30,2025-04-16T14:30:00Z,Sparta Prague B,Artis Brno,0:0,0:0,0,0,0,D,,
+czech2,ChNL,Czech Republic,2024-2025,2025-04-16,15:00,2025-04-16T15:00:00Z,Varnsdorf,Taborsko,0:1,1:2,1,2,3,A,17,"17,52,60"
+czech2,ChNL,Czech Republic,2024-2025,2025-04-16,15:00,2025-04-16T15:00:00Z,Jihlava,Zlin,0:1,1:1,1,1,2,D,9,"9,65"
+czech2,ChNL,Czech Republic,2024-2025,2025-04-19,08:15,2025-04-19T08:15:00Z,Vyskov,Sparta Prague B,0:0,0:0,0,0,0,D,,
+czech2,ChNL,Czech Republic,2024-2025,2025-04-19,15:00,2025-04-19T15:00:00Z,Taborsko,Chrudim,0:1,1:2,1,2,3,A,13,"13,59,71"
+czech2,ChNL,Czech Republic,2024-2025,2025-04-19,10:30,2025-04-19T10:30:00Z,Artis Brno,Brno,0:4,1:4,1,4,5,A,3,"3,10,15,39,49"
+czech2,ChNL,Czech Republic,2024-2025,2025-04-20,15:00,2025-04-20T15:00:00Z,Zlin,Ostrava B,1:0,1:1,1,1,2,D,38,"38,81"
+czech2,ChNL,Czech Republic,2024-2025,2025-04-20,08:15,2025-04-20T08:15:00Z,Zizkov,Slavia Prague B,2:2,4:2,4,2,6,H,23,"23,27,31,33,53,57"
+czech2,ChNL,Czech Republic,2024-2025,2025-04-20,15:00,2025-04-20T15:00:00Z,Vlasim,Jihlava,0:0,1:0,1,0,1,H,73,73
+czech2,ChNL,Czech Republic,2024-2025,2025-04-20,08:15,2025-04-20T08:15:00Z,Sigma Olomouc B,Varnsdorf,0:0,0:3,0,3,3,A,51,"51,62,87"
+czech2,ChNL,Czech Republic,2024-2025,2025-04-20,16:00,2025-04-20T16:00:00Z,Prostejov,Opava,0:0,0:0,0,0,0,D,,
+czech2,ChNL,Czech Republic,2024-2025,2025-04-25,16:00,2025-04-25T16:00:00Z,Jihlava,Slavia Prague B,1:0,2:1,2,1,3,H,12,"12,52,77"
+czech2,ChNL,Czech Republic,2024-2025,2025-04-26,15:00,2025-04-26T15:00:00Z,Opava,Zizkov,0:1,3:1,3,1,4,H,5,"5,52,59,62"
+czech2,ChNL,Czech Republic,2024-2025,2025-04-26,08:15,2025-04-26T08:15:00Z,Chrudim,Artis Brno,1:1,1:1,1,1,2,D,7,"7,44"
+czech2,ChNL,Czech Republic,2024-2025,2025-04-26,15:00,2025-04-26T15:00:00Z,Brno,Sigma Olomouc B,0:0,1:0,1,0,1,H,48,48
+czech2,ChNL,Czech Republic,2024-2025,2025-04-27,15:00,2025-04-27T15:00:00Z,Varnsdorf,Prostejov,0:0,1:0,1,0,1,H,65,65
+czech2,ChNL,Czech Republic,2024-2025,2025-04-27,08:30,2025-04-27T08:30:00Z,Sparta Prague B,Zlin,0:0,1:0,1,0,1,H,53,53
+czech2,ChNL,Czech Republic,2024-2025,2025-04-28,15:00,2025-04-28T15:00:00Z,Ostrava B,Vlasim,1:0,3:1,3,1,4,H,4,"4,78,84,92"
+czech2,ChNL,Czech Republic,2024-2025,2025-04-28,15:00,2025-04-28T15:00:00Z,Vyskov,Taborsko,0:1,0:1,0,1,1,A,40,40
+czech2,ChNL,Czech Republic,2024-2025,2025-05-02,17:00,2025-05-02T17:00:00Z,Jihlava,Ostrava B,0:1,2:1,2,1,3,H,24,"24,49,57"
+czech2,ChNL,Czech Republic,2024-2025,2025-05-02,15:30,2025-05-02T15:30:00Z,Zlin,Varnsdorf,0:0,2:0,2,0,2,H,51,"51,70"
+czech2,ChNL,Czech Republic,2024-2025,2025-05-02,16:00,2025-05-02T16:00:00Z,Vlasim,Brno,1:1,1:2,1,2,3,A,23,"23,28,50"
+czech2,ChNL,Czech Republic,2024-2025,2025-05-03,15:00,2025-05-03T15:00:00Z,Artis Brno,Taborsko,0:1,1:1,1,1,2,D,12,"12,82"
+czech2,ChNL,Czech Republic,2024-2025,2025-05-03,16:00,2025-05-03T16:00:00Z,Prostejov,Sparta Prague B,1:2,1:2,1,2,3,A,7,"7,20,31"
+czech2,ChNL,Czech Republic,2024-2025,2025-05-04,08:15,2025-05-04T08:15:00Z,Zizkov,Chrudim,1:1,1:2,1,2,3,A,13,"13,26,86"
+czech2,ChNL,Czech Republic,2024-2025,2025-05-04,08:15,2025-05-04T08:15:00Z,Slavia Prague B,Opava,0:1,0:1,0,1,1,A,12,12
+czech2,ChNL,Czech Republic,2024-2025,2025-05-04,08:15,2025-05-04T08:15:00Z,Sigma Olomouc B,Vyskov,0:1,0:4,0,4,4,A,34,"34,61,67,84"
+czech2,ChNL,Czech Republic,2024-2025,2025-05-07,15:30,2025-05-07T15:30:00Z,Taborsko,Vlasim,1:1,1:3,1,3,4,A,16,"16,34,52,82"
+czech2,ChNL,Czech Republic,2024-2025,2025-05-07,15:30,2025-05-07T15:30:00Z,Vyskov,Artis Brno,0:0,0:1,0,1,1,A,56,56
+czech2,ChNL,Czech Republic,2024-2025,2025-05-07,15:30,2025-05-07T15:30:00Z,Varnsdorf,Jihlava,2:2,2:2,2,2,4,D,14,"14,26,28,42"
+czech2,ChNL,Czech Republic,2024-2025,2025-05-07,15:00,2025-05-07T15:00:00Z,Brno,Zizkov,3:1,4:1,4,1,5,H,15,"15,34,36,39,90"
+czech2,ChNL,Czech Republic,2024-2025,2025-05-07,15:30,2025-05-07T15:30:00Z,Chrudim,Prostejov,0:1,1:3,1,3,4,A,31,"31,50,75,76"
+czech2,ChNL,Czech Republic,2024-2025,2025-05-07,15:30,2025-05-07T15:30:00Z,Opava,Zlin,0:1,0:1,0,1,1,A,40,40
+czech2,ChNL,Czech Republic,2024-2025,2025-05-07,15:00,2025-05-07T15:00:00Z,Ostrava B,Slavia Prague B,0:1,0:3,0,3,3,A,40,"40,70,86"
+czech2,ChNL,Czech Republic,2024-2025,2025-05-07,15:00,2025-05-07T15:00:00Z,Sparta Prague B,Sigma Olomouc B,0:0,3:0,3,0,3,H,58,"58,74,77"
+czech2,ChNL,Czech Republic,2024-2025,2025-05-10,14:00,2025-05-10T14:00:00Z,Sigma Olomouc B,Taborsko,0:1,0:3,0,3,3,A,14,"14,75,85"
+czech2,ChNL,Czech Republic,2024-2025,2025-05-11,08:15,2025-05-11T08:15:00Z,Zizkov,Sparta Prague B,0:1,0:1,0,1,1,A,19,19
+czech2,ChNL,Czech Republic,2024-2025,2025-05-11,15:00,2025-05-11T15:00:00Z,Zlin,Vyskov,2:0,2:1,2,1,3,H,7,"7,39,76"
+czech2,ChNL,Czech Republic,2024-2025,2025-05-11,15:00,2025-05-11T15:00:00Z,Jihlava,Chrudim,0:0,1:1,1,1,2,D,48,"48,61"
+czech2,ChNL,Czech Republic,2024-2025,2025-05-11,15:00,2025-05-11T15:00:00Z,Vlasim,Varnsdorf,1:0,1:1,1,1,2,D,43,"43,58"
+czech2,ChNL,Czech Republic,2024-2025,2025-05-11,08:15,2025-05-11T08:15:00Z,Slavia Prague B,Brno,0:0,1:1,1,1,2,D,76,"76,86"
+czech2,ChNL,Czech Republic,2024-2025,2025-05-11,16:00,2025-05-11T16:00:00Z,Prostejov,Artis Brno,0:0,1:0,1,0,1,H,55,55
+czech2,ChNL,Czech Republic,2024-2025,2025-05-12,15:00,2025-05-12T15:00:00Z,Ostrava B,Opava,0:0,0:0,0,0,0,D,,
+czech2,ChNL,Czech Republic,2024-2025,2025-05-17,13:00,2025-05-17T13:00:00Z,Taborsko,Prostejov,1:0,1:0,1,0,1,H,45,45
+czech2,ChNL,Czech Republic,2024-2025,2025-05-17,13:00,2025-05-17T13:00:00Z,Sparta Prague B,Vlasim,1:0,1:0,1,0,1,H,10,10
+czech2,ChNL,Czech Republic,2024-2025,2025-05-17,13:00,2025-05-17T13:00:00Z,Brno,Ostrava B,0:0,1:0,1,0,1,H,95,95
+czech2,ChNL,Czech Republic,2024-2025,2025-05-17,13:00,2025-05-17T13:00:00Z,Chrudim,Zlin,0:0,0:0,0,0,0,D,,
+czech2,ChNL,Czech Republic,2024-2025,2025-05-17,13:00,2025-05-17T13:00:00Z,Opava,Jihlava,0:0,0:0,0,0,0,D,,
+czech2,ChNL,Czech Republic,2024-2025,2025-05-17,13:00,2025-05-17T13:00:00Z,Artis Brno,Sigma Olomouc B,0:1,3:2,3,2,5,H,22,"22,47,67,69,90"
+czech2,ChNL,Czech Republic,2024-2025,2025-05-17,13:00,2025-05-17T13:00:00Z,Varnsdorf,Slavia Prague B,2:0,3:0,3,0,3,H,26,"26,45,78"
+czech2,ChNL,Czech Republic,2024-2025,2025-05-17,13:00,2025-05-17T13:00:00Z,Vyskov,Zizkov,1:0,2:0,2,0,2,H,40,"40,70"
+czech2,ChNL,Czech Republic,2024-2025,2025-05-25,15:00,2025-05-25T15:00:00Z,Slavia Prague B,Taborsko,0:0,1:0,1,0,1,H,53,53
+czech2,ChNL,Czech Republic,2024-2025,2025-05-25,15:00,2025-05-25T15:00:00Z,Zizkov,Varnsdorf,3:1,6:2,6,2,8,H,19,"19,24,43,46,51,72,81,90"
+czech2,ChNL,Czech Republic,2024-2025,2025-05-25,15:00,2025-05-25T15:00:00Z,Zlin,Artis Brno,0:1,2:1,2,1,3,H,26,"26,48,91"
+czech2,ChNL,Czech Republic,2024-2025,2025-05-25,15:00,2025-05-25T15:00:00Z,Prostejov,Vyskov,0:1,0:2,0,2,2,A,37,"37,62"
+czech2,ChNL,Czech Republic,2024-2025,2025-05-25,15:00,2025-05-25T15:00:00Z,Ostrava B,Sparta Prague B,0:0,1:0,1,0,1,H,61,61
+czech2,ChNL,Czech Republic,2024-2025,2025-05-25,15:00,2025-05-25T15:00:00Z,Brno,Jihlava,1:0,1:1,1,1,2,D,10,"10,59"
+czech2,ChNL,Czech Republic,2024-2025,2025-05-25,15:00,2025-05-25T15:00:00Z,Sigma Olomouc B,Chrudim,0:1,3:1,3,1,4,H,9,"9,52,77,81"
+czech2,ChNL,Czech Republic,2024-2025,2025-05-25,15:00,2025-05-25T15:00:00Z,Vlasim,Opava,0:0,2:0,2,0,2,H,47,"47,54"
+czech2,ChNL,Czech Republic,2025-2026,2025-07-18,16:00,2025-07-18T16:00:00Z,Ceske Budejovice,Brno,0:1,0:2,0,2,2,A,23,"23,81"
+czech2,ChNL,Czech Republic,2025-2026,2025-07-18,16:00,2025-07-18T16:00:00Z,Pribram,Opava,0:1,0:1,0,1,1,A,6,6
+czech2,ChNL,Czech Republic,2025-2026,2025-07-18,16:00,2025-07-18T16:00:00Z,Usti nad Labem,Jihlava,1:1,2:1,2,1,3,H,44,"44,46,77"
+czech2,ChNL,Czech Republic,2025-2026,2025-07-18,16:00,2025-07-18T16:00:00Z,Vlasim,Slavia Prague B,0:0,0:1,0,1,1,A,65,65
+czech2,ChNL,Czech Republic,2025-2026,2025-07-18,15:00,2025-07-18T15:00:00Z,Sparta Prague B,Ostrava B,0:0,0:1,0,1,1,A,53,53
+czech2,ChNL,Czech Republic,2025-2026,2025-07-19,16:00,2025-07-19T16:00:00Z,Kromeriz,Zizkov,0:0,1:2,1,2,3,A,53,"53,63,87"
+czech2,ChNL,Czech Republic,2025-2026,2025-07-19,15:00,2025-07-19T15:00:00Z,Taborsko,Prostejov,1:0,1:0,1,0,1,H,49,49
+czech2,ChNL,Czech Republic,2025-2026,2025-07-25,16:00,2025-07-25T16:00:00Z,Brno,Sparta Prague B,1:0,3:0,3,0,3,H,31,"31,64,84"
+czech2,ChNL,Czech Republic,2025-2026,2025-07-25,16:00,2025-07-25T16:00:00Z,Jihlava,Taborsko,0:1,0:2,0,2,2,A,6,"6,94"
+czech2,ChNL,Czech Republic,2025-2026,2025-07-25,16:00,2025-07-25T16:00:00Z,Prostejov,Chrudim,0:0,3:1,3,1,4,H,54,"54,57,63,90"
+czech2,ChNL,Czech Republic,2025-2026,2025-07-25,16:00,2025-07-25T16:00:00Z,Usti nad Labem,Vlasim,3:1,4:1,4,1,5,H,13,"13,19,38,40,52"
+czech2,ChNL,Czech Republic,2025-2026,2025-07-26,15:00,2025-07-26T15:00:00Z,Opava,Ceske Budejovice,2:0,3:0,3,0,3,H,22,"22,40,57"
+czech2,ChNL,Czech Republic,2025-2026,2025-07-27,08:15,2025-07-27T08:15:00Z,Slavia Prague B,Artis Brno,1:0,1:2,1,2,3,A,39,"39,50,75"
+czech2,ChNL,Czech Republic,2025-2026,2025-07-27,08:15,2025-07-27T08:15:00Z,Zizkov,Pribram,2:0,2:0,2,0,2,H,13,"13,21"
+czech2,ChNL,Czech Republic,2025-2026,2025-07-30,16:00,2025-07-30T16:00:00Z,Kromeriz,Usti nad Labem,2:2,2:3,2,3,5,A,8,"8,17,30,45,86"
+czech2,ChNL,Czech Republic,2025-2026,2025-07-30,16:00,2025-07-30T16:00:00Z,Pribram,Brno,0:2,2:7,2,7,9,A,16,"16,24,61,68,72,78,89,91,93"
+czech2,ChNL,Czech Republic,2025-2026,2025-07-30,15:30,2025-07-30T15:30:00Z,Artis Brno,Jihlava,0:1,0:3,0,3,3,A,1,"1,75,83"
+czech2,ChNL,Czech Republic,2025-2026,2025-07-30,15:00,2025-07-30T15:00:00Z,Sparta Prague B,Slavia Prague B,1:0,1:0,1,0,1,H,40,40
+czech2,ChNL,Czech Republic,2025-2026,2025-07-30,16:00,2025-07-30T16:00:00Z,Prostejov,Opava,0:0,0:0,0,0,0,D,,
+czech2,ChNL,Czech Republic,2025-2026,2025-07-30,16:00,2025-07-30T16:00:00Z,Chrudim,Zizkov,0:1,3:2,3,2,5,H,13,"13,48,58,69,82"
+czech2,ChNL,Czech Republic,2025-2026,2025-07-30,16:00,2025-07-30T16:00:00Z,Ceske Budejovice,Ostrava B,0:1,2:2,2,2,4,D,28,"28,66,72,93"
+czech2,ChNL,Czech Republic,2025-2026,2025-07-30,16:00,2025-07-30T16:00:00Z,Taborsko,Vlasim,2:1,3:1,3,1,4,H,34,"34,41,45,84"
+czech2,ChNL,Czech Republic,2025-2026,2025-08-02,16:00,2025-08-02T16:00:00Z,Usti nad Labem,Sparta Prague B,2:0,3:0,3,0,3,H,8,"8,42,89"
+czech2,ChNL,Czech Republic,2025-2026,2025-08-02,16:00,2025-08-02T16:00:00Z,Brno,Taborsko,1:1,2:1,2,1,3,H,1,"1,9,93"
+czech2,ChNL,Czech Republic,2025-2026,2025-08-02,15:00,2025-08-02T15:00:00Z,Opava,Chrudim,1:1,3:2,3,2,5,H,2,"2,39,59,67,76"
+czech2,ChNL,Czech Republic,2025-2026,2025-08-03,15:00,2025-08-03T15:00:00Z,Vlasim,Kromeriz,3:0,5:0,5,0,5,H,34,"34,35,39,46,88"
+czech2,ChNL,Czech Republic,2025-2026,2025-08-03,16:00,2025-08-03T16:00:00Z,Jihlava,Pribram,2:1,2:1,2,1,3,H,10,"10,15,35"
+czech2,ChNL,Czech Republic,2025-2026,2025-08-03,08:15,2025-08-03T08:15:00Z,Slavia Prague B,Ceske Budejovice,2:1,6:1,6,1,7,H,14,"14,20,33,61,63,72,75"
+czech2,ChNL,Czech Republic,2025-2026,2025-08-03,08:15,2025-08-03T08:15:00Z,Zizkov,Prostejov,1:0,1:0,1,0,1,H,14,14
+czech2,ChNL,Czech Republic,2025-2026,2025-08-03,12:30,2025-08-03T12:30:00Z,Ostrava B,Artis Brno,2:0,5:0,5,0,5,H,3,"3,35,71,74,78"
+czech2,ChNL,Czech Republic,2025-2026,2025-08-08,15:00,2025-08-08T15:00:00Z,Sparta Prague B,Kromeriz,1:0,1:0,1,0,1,H,12,12
+czech2,ChNL,Czech Republic,2025-2026,2025-08-08,16:00,2025-08-08T16:00:00Z,Prostejov,Slavia Prague B,1:1,2:3,2,3,5,A,18,"18,36,59,61,83"
+czech2,ChNL,Czech Republic,2025-2026,2025-08-08,16:00,2025-08-08T16:00:00Z,Artis Brno,Brno,1:2,2:2,2,2,4,D,8,"8,23,26,62"
+czech2,ChNL,Czech Republic,2025-2026,2025-08-08,16:00,2025-08-08T16:00:00Z,Pribram,Usti nad Labem,2:1,2:1,2,1,3,H,37,"37,42,46"
+czech2,ChNL,Czech Republic,2025-2026,2025-08-08,15:30,2025-08-08T15:30:00Z,Ceske Budejovice,Vlasim,0:0,0:0,0,0,0,D,,
+czech2,ChNL,Czech Republic,2025-2026,2025-08-08,16:00,2025-08-08T16:00:00Z,Taborsko,Ostrava B,1:2,2:3,2,3,5,A,8,"8,43,46,69,91"
+czech2,ChNL,Czech Republic,2025-2026,2025-08-08,16:00,2025-08-08T16:00:00Z,Chrudim,Jihlava,0:0,1:1,1,1,2,D,51,"51,70"
+czech2,ChNL,Czech Republic,2025-2026,2025-08-09,15:00,2025-08-09T15:00:00Z,Opava,Zizkov,2:2,2:2,2,2,4,D,9,"9,37,46,49"
+czech2,ChNL,Czech Republic,2025-2026,2025-08-16,15:00,2025-08-16T15:00:00Z,Jihlava,Opava,0:0,0:0,0,0,0,D,,
+czech2,ChNL,Czech Republic,2025-2026,2025-08-16,16:00,2025-08-16T16:00:00Z,Kromeriz,Taborsko,0:1,1:2,1,2,3,A,36,"36,63,83"
+czech2,ChNL,Czech Republic,2025-2026,2025-08-16,08:15,2025-08-16T08:15:00Z,Zizkov,Ceske Budejovice,0:1,0:1,0,1,1,A,4,4
+czech2,ChNL,Czech Republic,2025-2026,2025-08-16,16:00,2025-08-16T16:00:00Z,Brno,Prostejov,0:1,1:2,1,2,3,A,27,"27,82,89"
+czech2,ChNL,Czech Republic,2025-2026,2025-08-17,12:30,2025-08-17T12:30:00Z,Ostrava B,Chrudim,2:2,2:2,2,2,4,D,9,"9,19,24,46"
+czech2,ChNL,Czech Republic,2025-2026,2025-08-17,08:15,2025-08-17T08:15:00Z,Slavia Prague B,Pribram,1:2,1:2,1,2,3,A,17,"17,19,43"
+czech2,ChNL,Czech Republic,2025-2026,2025-08-17,15:00,2025-08-17T15:00:00Z,Vlasim,Sparta Prague B,1:1,1:2,1,2,3,A,17,"17,23,84"
+czech2,ChNL,Czech Republic,2025-2026,2025-08-18,16:00,2025-08-18T16:00:00Z,Usti nad Labem,Artis Brno,0:0,0:2,0,2,2,A,66,"66,73"
+czech2,ChNL,Czech Republic,2025-2026,2025-08-22,16:00,2025-08-22T16:00:00Z,Ceske Budejovice,Sparta Prague B,2:0,2:1,2,1,3,H,17,"17,26,76"
+czech2,ChNL,Czech Republic,2025-2026,2025-08-22,16:00,2025-08-22T16:00:00Z,Chrudim,Brno,0:0,0:1,0,1,1,A,50,50
+czech2,ChNL,Czech Republic,2025-2026,2025-08-22,16:00,2025-08-22T16:00:00Z,Pribram,Ostrava B,1:0,2:0,2,0,2,H,10,"10,93"
+czech2,ChNL,Czech Republic,2025-2026,2025-08-22,16:00,2025-08-22T16:00:00Z,Prostejov,Jihlava,0:1,0:3,0,3,3,A,36,"36,60,72"
+czech2,ChNL,Czech Republic,2025-2026,2025-08-23,15:00,2025-08-23T15:00:00Z,Taborsko,Usti nad Labem,1:0,2:1,2,1,3,H,25,"25,60,86"
+czech2,ChNL,Czech Republic,2025-2026,2025-08-23,17:00,2025-08-23T17:00:00Z,Artis Brno,Kromeriz,1:0,2:1,2,1,3,H,22,"22,59,79"
+czech2,ChNL,Czech Republic,2025-2026,2025-08-23,15:00,2025-08-23T15:00:00Z,Opava,Vlasim,2:0,3:1,3,1,4,H,28,"28,33,49,87"
+czech2,ChNL,Czech Republic,2025-2026,2025-08-24,08:15,2025-08-24T08:15:00Z,Zizkov,Slavia Prague B,0:0,1:0,1,0,1,H,72,72
+czech2,ChNL,Czech Republic,2025-2026,2025-08-30,15:30,2025-08-30T15:30:00Z,Kromeriz,Pribram,0:1,1:2,1,2,3,A,7,"7,48,55"
+czech2,ChNL,Czech Republic,2025-2026,2025-08-31,15:00,2025-08-31T15:00:00Z,Vlasim,Artis Brno,0:2,0:2,0,2,2,A,17,"17,31"
+czech2,ChNL,Czech Republic,2025-2026,2025-08-31,08:15,2025-08-31T08:15:00Z,Slavia Prague B,Chrudim,2:0,5:0,5,0,5,H,23,"23,27,57,62,68"
+czech2,ChNL,Czech Republic,2025-2026,2025-08-31,16:00,2025-08-31T16:00:00Z,Usti nad Labem,Ceske Budejovice,0:0,3:2,3,2,5,H,57,"57,62,67,81,90"
+czech2,ChNL,Czech Republic,2025-2026,2025-08-31,12:30,2025-08-31T12:30:00Z,Ostrava B,Prostejov,1:0,2:0,2,0,2,H,36,"36,81"
+czech2,ChNL,Czech Republic,2025-2026,2025-08-31,15:00,2025-08-31T15:00:00Z,Jihlava,Zizkov,0:2,0:2,0,2,2,A,13,"13,47"
+czech2,ChNL,Czech Republic,2025-2026,2025-08-31,08:30,2025-08-31T08:30:00Z,Sparta Prague B,Taborsko,0:3,1:3,1,3,4,A,16,"16,20,22,81"
+czech2,ChNL,Czech Republic,2025-2026,2025-09-03,15:00,2025-09-03T15:00:00Z,Ostrava B,Kromeriz,0:0,3:0,3,0,3,H,63,"63,69,89"
+czech2,ChNL,Czech Republic,2025-2026,2025-09-12,16:00,2025-09-12T16:00:00Z,Jihlava,Slavia Prague B,0:1,0:2,0,2,2,A,7,"7,50"
+czech2,ChNL,Czech Republic,2025-2026,2025-09-12,16:00,2025-09-12T16:00:00Z,Prostejov,Kromeriz,0:0,3:1,3,1,4,H,53,"53,72,80,93"
+czech2,ChNL,Czech Republic,2025-2026,2025-09-12,16:00,2025-09-12T16:00:00Z,Ceske Budejovice,Taborsko,1:1,1:2,1,2,3,A,3,"3,11,94"
+czech2,ChNL,Czech Republic,2025-2026,2025-09-12,16:00,2025-09-12T16:00:00Z,Pribram,Vlasim,0:0,0:0,0,0,0,D,,
+czech2,ChNL,Czech Republic,2025-2026,2025-09-13,08:15,2025-09-13T08:15:00Z,Chrudim,Usti nad Labem,0:1,1:1,1,1,2,D,24,"24,51"
+czech2,ChNL,Czech Republic,2025-2026,2025-09-13,17:00,2025-09-13T17:00:00Z,Artis Brno,Sparta Prague B,2:0,5:0,5,0,5,H,7,"7,29,56,73,82"
+czech2,ChNL,Czech Republic,2025-2026,2025-09-14,08:15,2025-09-14T08:15:00Z,Zizkov,Brno,0:3,1:4,1,4,5,A,12,"12,19,40,79,85"
+czech2,ChNL,Czech Republic,2025-2026,2025-09-15,15:00,2025-09-15T15:00:00Z,Opava,Ostrava B,1:0,1:0,1,0,1,H,43,43
+czech2,ChNL,Czech Republic,2025-2026,2025-09-16,16:00,2025-09-16T16:00:00Z,Artis Brno,Chrudim,0:0,0:0,0,0,0,D,,
+czech2,ChNL,Czech Republic,2025-2026,2025-09-19,15:30,2025-09-19T15:30:00Z,Usti nad Labem,Prostejov,0:1,1:2,1,2,3,A,17,"17,59,63"
+czech2,ChNL,Czech Republic,2025-2026,2025-09-19,15:00,2025-09-19T15:00:00Z,Vlasim,Chrudim,0:0,1:1,1,1,2,D,58,"58,66"
+czech2,ChNL,Czech Republic,2025-2026,2025-09-20,14:00,2025-09-20T14:00:00Z,Taborsko,Artis Brno,0:0,0:0,0,0,0,D,,
+czech2,ChNL,Czech Republic,2025-2026,2025-09-20,14:30,2025-09-20T14:30:00Z,Kromeriz,Ceske Budejovice,0:0,1:0,1,0,1,H,55,55
+czech2,ChNL,Czech Republic,2025-2026,2025-09-20,15:00,2025-09-20T15:00:00Z,Brno,Jihlava,0:0,2:1,2,1,3,H,52,"52,79,91"
+czech2,ChNL,Czech Republic,2025-2026,2025-09-21,08:15,2025-09-21T08:15:00Z,Slavia Prague B,Opava,1:0,1:1,1,1,2,D,39,"39,73"
+czech2,ChNL,Czech Republic,2025-2026,2025-09-21,12:30,2025-09-21T12:30:00Z,Ostrava B,Zizkov,0:0,0:2,0,2,2,A,75,"75,87"
+czech2,ChNL,Czech Republic,2025-2026,2025-09-26,16:00,2025-09-26T16:00:00Z,Jihlava,Ostrava B,1:2,2:2,2,2,4,D,17,"17,35,46,89"
+czech2,ChNL,Czech Republic,2025-2026,2025-09-26,16:00,2025-09-26T16:00:00Z,Prostejov,Vlasim,0:0,1:1,1,1,2,D,81,"81,93"
+czech2,ChNL,Czech Republic,2025-2026,2025-09-27,14:00,2025-09-27T14:00:00Z,Opava,Sparta Prague B,2:0,4:0,4,0,4,H,24,"24,26,50,59"
+czech2,ChNL,Czech Republic,2025-2026,2025-09-27,08:15,2025-09-27T08:15:00Z,Chrudim,Kromeriz,2:0,2:1,2,1,3,H,19,"19,26,65"
+czech2,ChNL,Czech Republic,2025-2026,2025-09-27,16:00,2025-09-27T16:00:00Z,Ceske Budejovice,Artis Brno,0:2,0:2,0,2,2,A,30,"30,38"
+czech2,ChNL,Czech Republic,2025-2026,2025-09-27,15:00,2025-09-27T15:00:00Z,Brno,Slavia Prague B,1:0,2:1,2,1,3,H,33,"33,57,91"
+czech2,ChNL,Czech Republic,2025-2026,2025-09-28,08:15,2025-09-28T08:15:00Z,Zizkov,Usti nad Labem,0:1,1:1,1,1,2,D,8,"8,60"
+czech2,ChNL,Czech Republic,2025-2026,2025-09-29,15:00,2025-09-29T15:00:00Z,Pribram,Taborsko,0:2,0:3,0,3,3,A,2,"2,12,53"
+czech2,ChNL,Czech Republic,2025-2026,2025-10-03,15:30,2025-10-03T15:30:00Z,Usti nad Labem,Brno,0:1,0:1,0,1,1,A,39,39
+czech2,ChNL,Czech Republic,2025-2026,2025-10-03,16:00,2025-10-03T16:00:00Z,Ceske Budejovice,Pribram,1:0,2:0,2,0,2,H,12,"12,69"
+czech2,ChNL,Czech Republic,2025-2026,2025-10-04,14:00,2025-10-04T14:00:00Z,Kromeriz,Opava,0:0,1:0,1,0,1,H,62,62
+czech2,ChNL,Czech Republic,2025-2026,2025-10-04,13:00,2025-10-04T13:00:00Z,Taborsko,Zizkov,3:0,6:1,6,1,7,H,26,"26,50,56,57,60,61,62"
+czech2,ChNL,Czech Republic,2025-2026,2025-10-04,16:00,2025-10-04T16:00:00Z,Artis Brno,Prostejov,1:1,3:1,3,1,4,H,12,"12,39,48,93"
+czech2,ChNL,Czech Republic,2025-2026,2025-10-05,08:30,2025-10-05T08:30:00Z,Sparta Prague B,Chrudim,1:2,2:3,2,3,5,A,2,"2,24,42,63,85"
+czech2,ChNL,Czech Republic,2025-2026,2025-10-05,15:30,2025-10-05T15:30:00Z,Vlasim,Jihlava,1:0,3:0,3,0,3,H,39,"39,76,90"
+czech2,ChNL,Czech Republic,2025-2026,2025-10-05,11:45,2025-10-05T11:45:00Z,Ostrava B,Slavia Prague B,0:1,1:2,1,2,3,A,40,"40,91,93"
+czech2,ChNL,Czech Republic,2025-2026,2025-10-17,16:00,2025-10-17T16:00:00Z,Prostejov,Sparta Prague B,0:1,1:2,1,2,3,A,35,"35,49,66"
+czech2,ChNL,Czech Republic,2025-2026,2025-10-17,15:30,2025-10-17T15:30:00Z,Jihlava,Ceske Budejovice,0:1,0:1,0,1,1,A,12,12
+czech2,ChNL,Czech Republic,2025-2026,2025-10-17,15:30,2025-10-17T15:30:00Z,Opava,Usti nad Labem,2:2,3:3,3,3,6,D,23,"23,30,30,41,66,85"
+czech2,ChNL,Czech Republic,2025-2026,2025-10-17,16:00,2025-10-17T16:00:00Z,Pribram,Artis Brno,0:0,1:0,1,0,1,H,81,81
+czech2,ChNL,Czech Republic,2025-2026,2025-10-18,13:30,2025-10-18T13:30:00Z,Brno,Ostrava B,1:0,4:1,4,1,5,H,17,"17,47,50,54,92"
+czech2,ChNL,Czech Republic,2025-2026,2025-10-19,08:15,2025-10-19T08:15:00Z,Zizkov,Vlasim,0:0,2:1,2,1,3,H,58,"58,67,81"
+czech2,ChNL,Czech Republic,2025-2026,2025-10-19,08:15,2025-10-19T08:15:00Z,Slavia Prague B,Kromeriz,0:0,0:1,0,1,1,A,79,79
+czech2,ChNL,Czech Republic,2025-2026,2025-10-20,16:00,2025-10-20T16:00:00Z,Chrudim,Taborsko,0:3,0:3,0,3,3,A,7,"7,35,38"
+czech2,ChNL,Czech Republic,2025-2026,2025-10-21,16:00,2025-10-21T16:00:00Z,Brno,Opava,0:0,0:0,0,0,0,D,,
+czech2,ChNL,Czech Republic,2025-2026,2025-10-21,16:00,2025-10-21T16:00:00Z,Sparta Prague B,Pribram,0:1,0:1,0,1,1,A,23,23
+czech2,ChNL,Czech Republic,2025-2026,2025-10-24,16:00,2025-10-24T16:00:00Z,Ceske Budejovice,Prostejov,1:0,1:0,1,0,1,H,18,18
+czech2,ChNL,Czech Republic,2025-2026,2025-10-24,16:00,2025-10-24T16:00:00Z,Usti nad Labem,Ostrava B,2:1,4:1,4,1,5,H,13,"13,39,46,67,73"
+czech2,ChNL,Czech Republic,2025-2026,2025-10-25,12:30,2025-10-25T12:30:00Z,Kromeriz,Jihlava,0:0,0:0,0,0,0,D,,
+czech2,ChNL,Czech Republic,2025-2026,2025-10-25,12:30,2025-10-25T12:30:00Z,Taborsko,Slavia Prague B,0:1,1:1,1,1,2,D,41,"41,75"
+czech2,ChNL,Czech Republic,2025-2026,2025-10-25,12:30,2025-10-25T12:30:00Z,Pribram,Chrudim,0:0,1:1,1,1,2,D,58,"58,89"
+czech2,ChNL,Czech Republic,2025-2026,2025-10-26,15:30,2025-10-26T15:30:00Z,Vlasim,Brno,0:0,0:1,0,1,1,A,53,53
+czech2,ChNL,Czech Republic,2025-2026,2025-10-26,09:30,2025-10-26T09:30:00Z,Sparta Prague B,Zizkov,2:0,2:0,2,0,2,H,10,"10,41"
+czech2,ChNL,Czech Republic,2025-2026,2025-10-28,13:00,2025-10-28T13:00:00Z,Slavia Prague B,Usti nad Labem,1:0,2:1,2,1,3,H,1,"1,49,85"
+czech2,ChNL,Czech Republic,2025-2026,2025-10-31,17:00,2025-10-31T17:00:00Z,Prostejov,Pribram,0:0,0:0,0,0,0,D,,
+czech2,ChNL,Czech Republic,2025-2026,2025-10-31,17:00,2025-10-31T17:00:00Z,Jihlava,Sparta Prague B,3:0,4:0,4,0,4,H,28,"28,32,44,65"
+czech2,ChNL,Czech Republic,2025-2026,2025-11-01,14:00,2025-11-01T14:00:00Z,Brno,Kromeriz,3:1,5:2,5,2,7,H,10,"10,25,27,35,62,92,93"
+czech2,ChNL,Czech Republic,2025-2026,2025-11-01,13:00,2025-11-01T13:00:00Z,Opava,Taborsko,2:1,2:2,2,2,4,D,4,"4,37,49,84"
+czech2,ChNL,Czech Republic,2025-2026,2025-11-02,09:15,2025-11-02T09:15:00Z,Zizkov,Artis Brno,0:3,0:4,0,4,4,A,9,"9,28,33,56"
+czech2,ChNL,Czech Republic,2025-2026,2025-11-02,12:30,2025-11-02T12:30:00Z,Ostrava B,Vlasim,0:0,1:0,1,0,1,H,62,62
+czech2,ChNL,Czech Republic,2025-2026,2025-11-03,17:00,2025-11-03T17:00:00Z,Chrudim,Ceske Budejovice,0:2,0:4,0,4,4,A,22,"22,39,58,61"
+czech2,ChNL,Czech Republic,2025-2026,2025-11-07,16:00,2025-11-07T16:00:00Z,Taborsko,Jihlava,1:0,2:0,2,0,2,H,4,"4,92"
+czech2,ChNL,Czech Republic,2025-2026,2025-11-07,17:00,2025-11-07T17:00:00Z,Ceske Budejovice,Opava,0:0,0:1,0,1,1,A,63,63
+czech2,ChNL,Czech Republic,2025-2026,2025-11-07,17:00,2025-11-07T17:00:00Z,Pribram,Zizkov,1:0,1:0,1,0,1,H,44,44
+czech2,ChNL,Czech Republic,2025-2026,2025-11-08,13:00,2025-11-08T13:00:00Z,Kromeriz,Ostrava B,0:1,0:2,0,2,2,A,35,"35,53"
+czech2,ChNL,Czech Republic,2025-2026,2025-11-08,09:15,2025-11-08T09:15:00Z,Chrudim,Prostejov,1:0,2:2,2,2,4,D,4,"4,49,76,87"
+czech2,ChNL,Czech Republic,2025-2026,2025-11-08,16:00,2025-11-08T16:00:00Z,Artis Brno,Slavia Prague B,2:1,2:1,2,1,3,H,4,"4,23,34"
+czech2,ChNL,Czech Republic,2025-2026,2025-11-09,09:30,2025-11-09T09:30:00Z,Sparta Prague B,Brno,0:2,0:3,0,3,3,A,34,"34,42,62"
+czech2,ChNL,Czech Republic,2025-2026,2025-11-09,13:00,2025-11-09T13:00:00Z,Vlasim,Usti nad Labem,2:2,7:2,7,2,9,H,8,"8,24,35,41,57,67,71,78,87"
+czech2,ChNL,Czech Republic,2025-2026,2026-02-21,13:00,2026-02-21T13:00:00Z,Artis Brno,Opava,1:3,3:3,3,3,6,D,9,"9,26,39,45,81,85"
+czech2,ChNL,Czech Republic,2025-2026,2026-02-27,17:15,2026-02-27T17:15:00Z,Usti nad Labem,Kromeriz,0:0,0:1,0,1,1,A,75,75
+czech2,ChNL,Czech Republic,2025-2026,2026-02-27,16:00,2026-02-27T16:00:00Z,Jihlava,Artis Brno,1:1,1:1,1,1,2,D,22,"22,43"
+czech2,ChNL,Czech Republic,2025-2026,2026-02-28,16:00,2026-02-28T16:00:00Z,Brno,Pribram,1:0,1:0,1,0,1,H,31,31
+czech2,ChNL,Czech Republic,2025-2026,2026-02-28,13:00,2026-02-28T13:00:00Z,Opava,Prostejov,2:1,2:1,2,1,3,H,3,"3,41,46"
+czech2,ChNL,Czech Republic,2025-2026,2026-02-28,13:30,2026-02-28T13:30:00Z,Slavia Prague B,Sparta Prague B,1:1,2:2,2,2,4,D,10,"10,23,49,95"
+czech2,ChNL,Czech Republic,2025-2026,2026-03-01,09:15,2026-03-01T09:15:00Z,Zizkov,Chrudim,0:1,2:1,2,1,3,H,33,"33,50,83"
+czech2,ChNL,Czech Republic,2025-2026,2026-03-01,13:30,2026-03-01T13:30:00Z,Ostrava B,Ceske Budejovice,0:0,2:0,2,0,2,H,46,"46,74"
+czech2,ChNL,Czech Republic,2025-2026,2026-03-01,13:30,2026-03-01T13:30:00Z,Vlasim,Taborsko,1:0,2:1,2,1,3,H,17,"17,58,85"
+czech2,ChNL,Czech Republic,2025-2026,2026-03-06,16:00,2026-03-06T16:00:00Z,Prostejov,Zizkov,1:1,2:2,2,2,4,D,24,"24,38,64,72"
+czech2,ChNL,Czech Republic,2025-2026,2026-03-06,17:00,2026-03-06T17:00:00Z,Pribram,Jihlava,1:0,1:1,1,1,2,D,46,"46,50"
+czech2,ChNL,Czech Republic,2025-2026,2026-03-07,17:00,2026-03-07T17:00:00Z,Ceske Budejovice,Slavia Prague B,0:0,2:0,2,0,2,H,85,"85,91"
+czech2,ChNL,Czech Republic,2025-2026,2026-03-07,13:30,2026-03-07T13:30:00Z,Kromeriz,Vlasim,0:0,0:1,0,1,1,A,84,84
+czech2,ChNL,Czech Republic,2025-2026,2026-03-07,09:15,2026-03-07T09:15:00Z,Chrudim,Opava,0:0,0:2,0,2,2,A,62,"62,95"
+czech2,ChNL,Czech Republic,2025-2026,2026-03-07,15:00,2026-03-07T15:00:00Z,Artis Brno,Ostrava B,1:0,1:0,1,0,1,H,47,47
+czech2,ChNL,Czech Republic,2025-2026,2026-03-08,09:30,2026-03-08T09:30:00Z,Sparta Prague B,Usti nad Labem,0:0,0:2,0,2,2,A,65,"65,69"
+czech2,ChNL,Czech Republic,2025-2026,2026-03-08,13:45,2026-03-08T13:45:00Z,Taborsko,Brno,0:0,0:1,0,1,1,A,86,86
+czech2,ChNL,Czech Republic,2025-2026,2026-03-13,17:00,2026-03-13T17:00:00Z,Jihlava,Chrudim,0:0,0:1,0,1,1,A,90,90
+czech2,ChNL,Czech Republic,2025-2026,2026-03-13,17:00,2026-03-13T17:00:00Z,Usti nad Labem,Pribram,0:0,0:2,0,2,2,A,54,"54,94"
+czech2,ChNL,Czech Republic,2025-2026,2026-03-14,13:30,2026-03-14T13:30:00Z,Kromeriz,Sparta Prague B,0:1,2:1,2,1,3,H,19,"19,63,71"
+czech2,ChNL,Czech Republic,2025-2026,2026-03-15,09:15,2026-03-15T09:15:00Z,Zizkov,Opava,1:0,1:0,1,0,1,H,40,40
+czech2,ChNL,Czech Republic,2025-2026,2026-03-15,10:00,2026-03-15T10:00:00Z,Slavia Prague B,Prostejov,0:1,1:1,1,1,2,D,2,"2,73"
+czech2,ChNL,Czech Republic,2025-2026,2026-03-15,13:30,2026-03-15T13:30:00Z,Ostrava B,Taborsko,0:1,0:1,0,1,1,A,40,40
+czech2,ChNL,Czech Republic,2025-2026,2026-03-15,13:30,2026-03-15T13:30:00Z,Vlasim,Ceske Budejovice,1:0,1:1,1,1,2,D,32,"32,76"
+czech2,ChNL,Czech Republic,2025-2026,2026-03-16,17:00,2026-03-16T17:00:00Z,Brno,Artis Brno,0:0,2:0,2,0,2,H,80,"80,85"
+czech2,ChNL,Czech Republic,2025-2026,2026-03-20,17:00,2026-03-20T17:00:00Z,Sparta Prague B,Vlasim,0:1,0:1,0,1,1,A,26,26
+czech2,ChNL,Czech Republic,2025-2026,2026-03-20,17:00,2026-03-20T17:00:00Z,Pribram,Slavia Prague B,1:0,1:0,1,0,1,H,14,14
+czech2,ChNL,Czech Republic,2025-2026,2026-03-20,17:00,2026-03-20T17:00:00Z,Ceske Budejovice,Zizkov,0:1,0:2,0,2,2,A,45,"45,56"
+czech2,ChNL,Czech Republic,2025-2026,2026-03-20,16:00,2026-03-20T16:00:00Z,Prostejov,Brno,0:0,1:2,1,2,3,A,56,"56,71,93"
+czech2,ChNL,Czech Republic,2025-2026,2026-03-21,14:00,2026-03-21T14:00:00Z,Taborsko,Kromeriz,1:1,1:2,1,2,3,A,7,"7,18,87"
+czech2,ChNL,Czech Republic,2025-2026,2026-03-21,17:00,2026-03-21T17:00:00Z,Artis Brno,Usti nad Labem,0:1,1:3,1,3,4,A,38,"38,46,67,97"
+czech2,ChNL,Czech Republic,2025-2026,2026-03-21,15:00,2026-03-21T15:00:00Z,Opava,Jihlava,2:0,3:1,3,1,4,H,27,"27,29,47,65"
+czech2,ChNL,Czech Republic,2025-2026,2026-03-21,09:15,2026-03-21T09:15:00Z,Chrudim,Ostrava B,2:1,3:1,3,1,4,H,8,"8,12,17,77"
+czech2,ChNL,Czech Republic,2025-2026,2026-04-03,16:00,2026-04-03T16:00:00Z,Usti nad Labem,Taborsko,2:0,4:0,4,0,4,H,12,"12,23,76,88"
+czech2,ChNL,Czech Republic,2025-2026,2026-04-03,13:00,2026-04-03T13:00:00Z,Jihlava,Prostejov,1:0,1:1,1,1,2,D,21,"21,78"
+czech2,ChNL,Czech Republic,2025-2026,2026-04-03,16:00,2026-04-03T16:00:00Z,Vlasim,Opava,1:0,2:0,2,0,2,H,22,"22,85"
+czech2,ChNL,Czech Republic,2025-2026,2026-04-04,12:15,2026-04-04T12:15:00Z,Brno,Chrudim,2:0,2:0,2,0,2,H,30,"30,35"
+czech2,ChNL,Czech Republic,2025-2026,2026-04-04,14:30,2026-04-04T14:30:00Z,Kromeriz,Artis Brno,0:1,1:2,1,2,3,A,25,"25,53,62"
+czech2,ChNL,Czech Republic,2025-2026,2026-04-04,12:30,2026-04-04T12:30:00Z,Ostrava B,Pribram,0:2,0:3,0,3,3,A,9,"9,22,71"
+czech2,ChNL,Czech Republic,2025-2026,2026-04-05,08:15,2026-04-05T08:15:00Z,Slavia Prague B,Zizkov,0:2,2:2,2,2,4,D,19,"19,45,59,61"
+czech2,ChNL,Czech Republic,2025-2026,2026-04-05,08:30,2026-04-05T08:30:00Z,Sparta Prague B,Ceske Budejovice,0:1,0:1,0,1,1,A,24,24
+czech2,ChNL,Czech Republic,2025-2026,2026-04-10,16:00,2026-04-10T16:00:00Z,Taborsko,Sparta Prague B,0:0,1:1,1,1,2,D,87,"87,94"
+czech2,ChNL,Czech Republic,2025-2026,2026-04-10,16:00,2026-04-10T16:00:00Z,Pribram,Kromeriz,0:2,0:2,0,2,2,A,32,"32,36"
+czech2,ChNL,Czech Republic,2025-2026,2026-04-10,15:00,2026-04-10T15:00:00Z,Chrudim,Slavia Prague B,3:0,6:1,6,1,7,H,3,"3,11,28,52,54,65,88"
+czech2,ChNL,Czech Republic,2025-2026,2026-04-10,16:00,2026-04-10T16:00:00Z,Prostejov,Ostrava B,0:1,1:3,1,3,4,A,2,"2,77,82,92"
+czech2,ChNL,Czech Republic,2025-2026,2026-04-10,16:00,2026-04-10T16:00:00Z,Ceske Budejovice,Usti nad Labem,1:1,1:2,1,2,3,A,3,"3,26,57"
+czech2,ChNL,Czech Republic,2025-2026,2026-04-11,16:00,2026-04-11T16:00:00Z,Artis Brno,Vlasim,0:1,1:3,1,3,4,A,19,"19,54,56,84"
+czech2,ChNL,Czech Republic,2025-2026,2026-04-11,14:00,2026-04-11T14:00:00Z,Opava,Brno,3:0,4:0,4,0,4,H,6,"6,26,29,65"
+czech2,ChNL,Czech Republic,2025-2026,2026-04-12,08:15,2026-04-12T08:15:00Z,Zizkov,Jihlava,1:0,2:1,2,1,3,H,42,"42,49,85"
+czech2,ChNL,Czech Republic,2025-2026,2026-04-15,16:00,2026-04-15T16:00:00Z,Brno,Zizkov,1:0,1:0,1,0,1,H,28,28
+czech2,ChNL,Czech Republic,2025-2026,2026-04-15,15:00,2026-04-15T15:00:00Z,Sparta Prague B,Artis Brno,0:0,1:3,1,3,4,A,49,"49,55,62,84"
+czech2,ChNL,Czech Republic,2025-2026,2026-04-15,16:00,2026-04-15T16:00:00Z,Usti nad Labem,Chrudim,0:0,1:0,1,0,1,H,70,70
+czech2,ChNL,Czech Republic,2025-2026,2026-04-15,16:00,2026-04-15T16:00:00Z,Taborsko,Ceske Budejovice,1:0,1:0,1,0,1,H,2,2
+czech2,ChNL,Czech Republic,2025-2026,2026-04-15,15:00,2026-04-15T15:00:00Z,Kromeriz,Prostejov,0:0,0:0,0,0,0,D,,
+czech2,ChNL,Czech Republic,2025-2026,2026-04-15,15:00,2026-04-15T15:00:00Z,Ostrava B,Opava,0:0,2:0,2,0,2,H,59,"59,63"
+czech2,ChNL,Czech Republic,2025-2026,2026-04-15,15:00,2026-04-15T15:00:00Z,Slavia Prague B,Jihlava,0:0,1:0,1,0,1,H,70,70
+czech2,ChNL,Czech Republic,2025-2026,2026-04-15,16:00,2026-04-15T16:00:00Z,Vlasim,Pribram,0:0,0:0,0,0,0,D,,
+czech2,ChNL,Czech Republic,2025-2026,2026-04-18,16:00,2026-04-18T16:00:00Z,Prostejov,Usti nad Labem,0:1,2:1,2,1,3,H,36,"36,74,88"
+czech2,ChNL,Czech Republic,2025-2026,2026-04-18,15:00,2026-04-18T15:00:00Z,Pribram,Sparta Prague B,0:0,2:0,2,0,2,H,61,"61,94"
+czech2,ChNL,Czech Republic,2025-2026,2026-04-18,08:15,2026-04-18T08:15:00Z,Chrudim,Vlasim,0:0,0:2,0,2,2,A,50,"50,56"
+czech2,ChNL,Czech Republic,2025-2026,2026-04-19,16:00,2026-04-19T16:00:00Z,Jihlava,Brno,0:1,1:2,1,2,3,A,2,"2,50,75"
+czech2,ChNL,Czech Republic,2025-2026,2026-04-19,08:15,2026-04-19T08:15:00Z,Zizkov,Ostrava B,1:1,2:2,2,2,4,D,20,"20,29,77,92"
+czech2,ChNL,Czech Republic,2025-2026,2026-04-19,14:00,2026-04-19T14:00:00Z,Opava,Slavia Prague B,0:1,1:2,1,2,3,A,35,"35,75,92"
+czech2,ChNL,Czech Republic,2025-2026,2026-04-19,14:00,2026-04-19T14:00:00Z,Ceske Budejovice,Kromeriz,1:0,1:0,1,0,1,H,30,30
+czech2,ChNL,Czech Republic,2025-2026,2026-04-20,15:00,2026-04-20T15:00:00Z,Artis Brno,Taborsko,1:1,1:1,1,1,2,D,9,"9,40"
+czech2,ChNL,Czech Republic,2025-2026,2026-04-24,16:00,2026-04-24T16:00:00Z,Usti nad Labem,Zizkov,2:0,3:0,3,0,3,H,27,"27,44,67"
+czech2,ChNL,Czech Republic,2025-2026,2026-04-24,16:00,2026-04-24T16:00:00Z,Vlasim,Prostejov,0:1,1:1,1,1,2,D,10,"10,54"
+czech2,ChNL,Czech Republic,2025-2026,2026-04-25,16:00,2026-04-25T16:00:00Z,Taborsko,Pribram,2:1,2:1,2,1,3,H,3,"3,35,37"
+czech2,ChNL,Czech Republic,2025-2026,2026-04-25,16:00,2026-04-25T16:00:00Z,Artis Brno,Ceske Budejovice,1:1,2:1,2,1,3,H,26,"26,35,56"
+czech2,ChNL,Czech Republic,2025-2026,2026-04-25,15:00,2026-04-25T15:00:00Z,Kromeriz,Chrudim,0:0,1:0,1,0,1,H,54,54
+czech2,ChNL,Czech Republic,2025-2026,2026-04-26,12:30,2026-04-26T12:30:00Z,Ostrava B,Jihlava,1:0,2:1,2,1,3,H,8,"8,49,64"
+czech2,ChNL,Czech Republic,2025-2026,2026-04-26,08:15,2026-04-26T08:15:00Z,Slavia Prague B,Brno,0:0,0:1,0,1,1,A,67,67
+czech2,ChNL,Czech Republic,2025-2026,2026-04-26,08:30,2026-04-26T08:30:00Z,Sparta Prague B,Opava,0:0,0:0,0,0,0,D,,
+czech2,ChNL,Czech Republic,2025-2026,2026-05-01,16:00,2026-05-01T16:00:00Z,Jihlava,Vlasim,0:0,1:1,1,1,2,D,75,"75,82"
+czech2,ChNL,Czech Republic,2025-2026,2026-05-01,15:00,2026-05-01T15:00:00Z,Pribram,Ceske Budejovice,1:1,2:1,2,1,3,H,1,"1,17,79"
+czech2,ChNL,Czech Republic,2025-2026,2026-05-01,15:00,2026-05-01T15:00:00Z,Prostejov,Artis Brno,0:0,1:1,1,1,2,D,57,"57,69"
+czech2,ChNL,Czech Republic,2025-2026,2026-05-02,15:00,2026-05-02T15:00:00Z,Brno,Usti nad Labem,1:0,3:0,3,0,3,H,32,"32,49,73"
+czech2,ChNL,Czech Republic,2025-2026,2026-05-02,14:00,2026-05-02T14:00:00Z,Opava,Kromeriz,1:2,2:2,2,2,4,D,17,"17,19,31,80"
+czech2,ChNL,Czech Republic,2025-2026,2026-05-02,08:15,2026-05-02T08:15:00Z,Chrudim,Sparta Prague B,1:0,2:2,2,2,4,D,3,"3,46,56,91"
+czech2,ChNL,Czech Republic,2025-2026,2026-05-03,08:15,2026-05-03T08:15:00Z,Zizkov,Taborsko,2:1,3:1,3,1,4,H,31,"31,39,42,71"
+czech2,ChNL,Czech Republic,2025-2026,2026-05-03,08:15,2026-05-03T08:15:00Z,Slavia Prague B,Ostrava B,0:1,0:3,0,3,3,A,42,"42,51,56"
+czech2,ChNL,Czech Republic,2025-2026,2026-05-06,15:00,2026-05-06T15:00:00Z,Kromeriz,Slavia Prague B,2:0,5:0,5,0,5,H,12,"12,16,52,69,86"
+czech2,ChNL,Czech Republic,2025-2026,2026-05-06,16:00,2026-05-06T16:00:00Z,Artis Brno,Pribram,0:1,0:2,0,2,2,A,29,"29,81"
+czech2,ChNL,Czech Republic,2025-2026,2026-05-06,15:00,2026-05-06T15:00:00Z,Ceske Budejovice,Jihlava,1:0,3:1,3,1,4,H,34,"34,58,61,76"
+czech2,ChNL,Czech Republic,2025-2026,2026-05-06,15:00,2026-05-06T15:00:00Z,Ostrava B,Brno,0:1,1:1,1,1,2,D,35,"35,93"
+czech2,ChNL,Czech Republic,2025-2026,2026-05-06,15:00,2026-05-06T15:00:00Z,Sparta Prague B,Prostejov,3:1,5:1,5,1,6,H,23,"23,41,44,45,65,80"
+czech2,ChNL,Czech Republic,2025-2026,2026-05-06,16:00,2026-05-06T16:00:00Z,Taborsko,Chrudim,1:0,2:0,2,0,2,H,25,"25,94"
+czech2,ChNL,Czech Republic,2025-2026,2026-05-06,16:00,2026-05-06T16:00:00Z,Usti nad Labem,Opava,1:0,2:1,2,1,3,H,5,"5,55,69"
+czech2,ChNL,Czech Republic,2025-2026,2026-05-06,16:00,2026-05-06T16:00:00Z,Vlasim,Zizkov,0:1,3:1,3,1,4,H,3,"3,50,82,90"
+czech2,ChNL,Czech Republic,2025-2026,2026-05-09,16:00,2026-05-09T16:00:00Z,Prostejov,Ceske Budejovice,1:1,1:1,1,1,2,D,4,"4,17"
+czech2,ChNL,Czech Republic,2025-2026,2026-05-10,08:15,2026-05-10T08:15:00Z,Zizkov,Sparta Prague B,0:1,0:3,0,3,3,A,35,"35,46,78"
+czech2,ChNL,Czech Republic,2025-2026,2026-05-10,08:15,2026-05-10T08:15:00Z,Slavia Prague B,Taborsko,0:0,2:1,2,1,3,H,77,"77,86,92"
+czech2,ChNL,Czech Republic,2025-2026,2026-05-10,12:30,2026-05-10T12:30:00Z,Ostrava B,Usti nad Labem,1:0,1:2,1,2,3,A,4,"4,55,83"
+czech2,ChNL,Czech Republic,2025-2026,2026-05-10,15:00,2026-05-10T15:00:00Z,Brno,Vlasim,0:0,1:0,1,0,1,H,62,62
+czech2,ChNL,Czech Republic,2025-2026,2026-05-10,16:00,2026-05-10T16:00:00Z,Jihlava,Kromeriz,1:0,1:0,1,0,1,H,26,26
+czech2,ChNL,Czech Republic,2025-2026,2026-05-11,15:00,2026-05-11T15:00:00Z,Opava,Artis Brno,0:1,0:2,0,2,2,A,22,"22,73"
+czech2,ChNL,Czech Republic,2025-2026,2026-05-12,15:00,2026-05-12T15:00:00Z,Chrudim,Pribram,0:0,2:0,2,0,2,H,84,"84,86"
+czech2,ChNL,Czech Republic,2025-2026,2026-05-16,15:00,2026-05-16T15:00:00Z,Artis Brno,Zizkov,1:1,5:1,5,1,6,H,19,"19,32,61,63,69,73"
+czech2,ChNL,Czech Republic,2025-2026,2026-05-16,15:00,2026-05-16T15:00:00Z,Ceske Budejovice,Chrudim,0:2,1:2,1,2,3,A,18,"18,47,82"
+czech2,ChNL,Czech Republic,2025-2026,2026-05-16,15:00,2026-05-16T15:00:00Z,Vlasim,Ostrava B,0:0,0:1,0,1,1,A,65,65
+czech2,ChNL,Czech Republic,2025-2026,2026-05-16,15:00,2026-05-16T15:00:00Z,Sparta Prague B,Jihlava,0:1,0:2,0,2,2,A,14,"14,75"
+czech2,ChNL,Czech Republic,2025-2026,2026-05-16,15:00,2026-05-16T15:00:00Z,Pribram,Prostejov,0:0,0:0,0,0,0,D,,
+czech2,ChNL,Czech Republic,2025-2026,2026-05-16,15:00,2026-05-16T15:00:00Z,Usti nad Labem,Slavia Prague B,2:0,2:1,2,1,3,H,4,"4,40,59"
+czech2,ChNL,Czech Republic,2025-2026,2026-05-16,15:00,2026-05-16T15:00:00Z,Kromeriz,Brno,0:0,1:1,1,1,2,D,84,"84,91"
+czech2,ChNL,Czech Republic,2025-2026,2026-05-16,15:00,2026-05-16T15:00:00Z,Taborsko,Opava,0:0,1:0,1,0,1,H,67,67
+czech2,ChNL,Czech Republic,2025-2026,2026-05-23,12:00,2026-05-23T12:00:00Z,Zizkov,Kromeriz,1:1,1:2,1,2,3,A,30,"30,35,53"
+czech2,ChNL,Czech Republic,2025-2026,2026-05-23,12:00,2026-05-23T12:00:00Z,Brno,Ceske Budejovice,1:0,4:1,4,1,5,H,6,"6,50,52,80,89"
+czech2,ChNL,Czech Republic,2025-2026,2026-05-23,12:00,2026-05-23T12:00:00Z,Chrudim,Artis Brno,1:1,2:1,2,1,3,H,21,"21,44,75"
+czech2,ChNL,Czech Republic,2025-2026,2026-05-23,12:00,2026-05-23T12:00:00Z,Jihlava,Usti nad Labem,3:0,3:1,3,1,4,H,1,"1,20,35,52"
+czech2,ChNL,Czech Republic,2025-2026,2026-05-23,12:00,2026-05-23T12:00:00Z,Opava,Pribram,0:0,0:0,0,0,0,D,,
+czech2,ChNL,Czech Republic,2025-2026,2026-05-23,12:00,2026-05-23T12:00:00Z,Ostrava B,Sparta Prague B,0:0,1:0,1,0,1,H,66,66
+czech2,ChNL,Czech Republic,2025-2026,2026-05-23,12:00,2026-05-23T12:00:00Z,Prostejov,Taborsko,0:1,2:1,2,1,3,H,19,"19,51,66"
+czech2,ChNL,Czech Republic,2025-2026,2026-05-23,12:00,2026-05-23T12:00:00Z,Slavia Prague B,Vlasim,1:1,3:2,3,2,5,H,8,"8,10,80,86,88"

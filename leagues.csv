@@ -1,0 +1,93 @@
+country,league_name,league,file,seasons,matches,goals,goals_per_match,goal_minutes_pct
+Algeria,Ligue 1,algir1,leagues/algeria-ligue-1.csv,2023-2024 2024-2025 2025-2026,720,1567,2.18,99.8
+Australia,A-League,australia,leagues/australia-a-league.csv,2023-2024 2024-2025 2025-2026,492,1552,3.15,100.0
+Austria,2. Liga,austria2,leagues/austria-2-liga.csv,2023-2024 2024-2025 2025-2026,703,2025,2.88,99.5
+Austria,Bundesliga,austria1,leagues/austria-bundesliga.csv,2023-2024 2024-2025 2025-2026,459,1232,2.68,100.0
+Azerbaijan,Premier League,azer,leagues/azerbaijan-premier-league.csv,2023-2024 2024-2025 2025-2026,559,1418,2.54,99.8
+Belgium,Jupiler Pro League,belgium1,leagues/belgium-jupiler-pro-league.csv,2023-2024 2024-2025 2025-2026,799,2173,2.72,99.9
+Belgium,Super League Women,wbelgium1,leagues/belgium-super-league-women.csv,2023-2024 2024-2025 2025-2026,282,893,3.17,100.0
+Brazil,Serie A Betano,brazil1,leagues/brazil-serie-a-betano.csv,2023 2024 2025,1135,2818,2.48,100.0
+Brazil,Serie B Superbet,brazil2,leagues/brazil-serie-b-superbet.csv,2023 2024 2025,1133,2454,2.17,100.0
+Bulgaria,Parva liga,bulgaria1,leagues/bulgaria-parva-liga.csv,2023-2024 2024-2025 2025-2026,773,1842,2.38,99.9
+China,Super League,china,leagues/china-super-league.csv,2023 2024 2025,720,2187,3.04,100.0
+Czech Republic,3. CFL - Group A,czech3a,leagues/czech-republic-3-cfl-group-a.csv,2023-2024 2024-2025 2025-2026,752,2416,3.21,100.0
+Czech Republic,3. CFL - Group B,czech3b,leagues/czech-republic-3-cfl-group-b.csv,2023-2024 2024-2025 2025-2026,784,2428,3.1,99.7
+Czech Republic,ChNL,czech2,leagues/czech-republic-chnl.csv,2023-2024 2024-2025 2025-2026,720,1935,2.69,100.0
+Czech Republic,Chance Liga,czech1,leagues/czech-republic-chance-liga.csv,2023-2024 2024-2025 2025-2026,758,2038,2.69,99.9
+Denmark,1st Division,denmark2,leagues/denmark-1st-division.csv,2023-2024 2024-2025 2025-2026,456,1311,2.88,100.0
+Denmark,Superliga,denmark1,leagues/denmark-superliga.csv,2023-2024 2024-2025 2025-2026,456,1357,2.98,100.0
+Egypt,Premier League,egypt,leagues/egypt-premier-league.csv,2023-2024 2024-2025 2025-2026,781,1696,2.17,99.7
+England,Championship,cha,leagues/england-championship.csv,2023-2024 2024-2025 2025-2026,1660,4274,2.57,100.0
+England,League One,eng1,leagues/england-league-one.csv,2023-2024 2024-2025 2025-2026,1661,4316,2.6,100.0
+England,League Two,eng2,leagues/england-league-two.csv,2023-2024 2024-2025 2025-2026,1660,4452,2.68,100.0
+England,National League,national,leagues/england-national-league.csv,2023-2024 2024-2025 2025-2026,1657,4725,2.85,100.0
+England,National League North,north,leagues/england-national-league-north.csv,2023-2024 2024-2025 2025-2026,1661,4596,2.77,100.0
+England,National League South,south,leagues/england-national-league-south.csv,2023-2024 2024-2025 2025-2026,1654,4651,2.81,100.0
+England,Premier League,premier,leagues/england-premier-league.csv,2023-2024 2024-2025 2025-2026,1140,3406,2.99,100.0
+Estonia,Meistriliiga,estonia,leagues/estonia-meistriliiga.csv,2023 2024 2025,540,1569,2.91,100.0
+Finland,Veikkausliiga,finland1,leagues/finland-veikkausliiga.csv,2023 2024 2025,396,1157,2.92,100.0
+Finland,Ykkonen,finland2,leagues/finland-ykkonen.csv,2023 2024 2025,402,1231,3.06,100.0
+France,Division 1 Women,wfrance1,leagues/france-division-1-women.csv,2023-2024 2024-2025 2025-2026,399,1315,3.3,98.7
+France,Ligue 1,france1,leagues/france-ligue-1.csv,2023-2024 2024-2025 2025-2026,921,2610,2.83,100.0
+France,Ligue 2,france2,leagues/france-ligue-2.csv,2023-2024 2024-2025 2025-2026,995,2505,2.52,99.9
+France,National,france3,leagues/france-national.csv,2023-2024 2024-2025 2025-2026,850,2089,2.46,99.9
+Germany,2. Bundesliga,germany2,leagues/germany-2-bundesliga.csv,2023-2024 2024-2025 2025-2026,921,2772,3.01,100.0
+Germany,3. Liga,germany3,leagues/germany-3-liga.csv,2023-2024 2024-2025 2025-2026,1140,3388,2.97,100.0
+Germany,Bundesliga,germany1,leagues/germany-bundesliga.csv,2023-2024 2024-2025 2025-2026,919,2934,3.19,99.9
+Germany,Frauen-Bundesliga,wgermany1,leagues/germany-frauen-bundesliga.csv,2023-2024 2024-2025 2025-2026,446,1460,3.27,100.0
+Germany,Regionalliga North,germany-north,leagues/germany-regionalliga-north.csv,2023-2024 2024-2025 2025-2026,918,3097,3.37,99.9
+Greece,Super League,greece1,leagues/greece-super-league.csv,2023-2024 2024-2025 2025-2026,600,1587,2.65,99.6
+Greece,Super League 2,greece2,leagues/greece-super-league-2.csv,2023-2024 2024-2025 2025-2026,709,1603,2.26,100.0
+Hungary,Merkantil Bank Liga,hungary2,leagues/hungary-merkantil-bank-liga.csv,2023-2024 2024-2025 2025-2026,786,2008,2.55,100.0
+Hungary,NB I.,hungary1,leagues/hungary-nb-i.csv,2023-2024 2024-2025 2025-2026,594,1750,2.95,100.0
+India,ISL,india1,leagues/india-isl.csv,2023-2024 2024-2025 2025-2026,379,1032,2.72,99.7
+Ireland,Division 1,ireland2,leagues/ireland-division-1.csv,2023 2024 2025,539,1525,2.83,99.8
+Ireland,Premier Division,ireland1,leagues/ireland-premier-division.csv,2023 2024 2025,540,1314,2.43,100.0
+Italy,Primavera 1,italy19,leagues/italy-primavera-1.csv,2023-2024 2024-2025 2025-2026,1068,3177,2.97,98.9
+Italy,Serie A,italy1,leagues/italy-serie-a.csv,2023-2024 2024-2025 2025-2026,1140,2887,2.53,100.0
+Italy,Serie B,italy2,leagues/italy-serie-b.csv,2023-2024 2024-2025 2025-2026,1150,2888,2.51,99.9
+Italy,Serie C - Group A,italy3a,leagues/italy-serie-c-group-a.csv,2023-2024 2024-2025 2025-2026,1140,2609,2.29,100.0
+Italy,Serie C - Group B,italy3b,leagues/italy-serie-c-group-b.csv,2023-2024 2024-2025 2025-2026,1117,2614,2.34,100.0
+Japan,J1 League,japan1,leagues/japan-j1-league.csv,2024 2025 2026,873,2238,2.56,100.0
+Japan,J2 League,japan2,leagues/japan-j2-league.csv,2023 2024 2025,1222,3059,2.5,100.0
+Kuwait,Premier League,kuwait,leagues/kuwait-premier-league.csv,2023-2024 2024-2025 2025-2026,278,799,2.87,100.0
+Latvia,Virsliga,latvia,leagues/latvia-virsliga.csv,2023 2024 2025,546,1629,2.98,100.0
+Lithuania,A Lyga,lithuania,leagues/lithuania-a-lyga.csv,2023 2024 2025,540,1333,2.47,99.6
+Morocco,Botola Pro,morocco,leagues/morocco-botola-pro.csv,2023-2024 2024-2025 2025-2026,720,1609,2.23,100.0
+Netherlands,Eerste Divisie,holland2,leagues/netherlands-eerste-divisie.csv,2023-2024 2024-2025 2025-2026,1150,3546,3.08,100.0
+Netherlands,Eredivisie,holland1,leagues/netherlands-eredivisie.csv,2023-2024 2024-2025 2025-2026,930,2912,3.13,100.0
+Netherlands,Tweede Divisie,holland3,leagues/netherlands-tweede-divisie.csv,2023-2024 2024-2025 2025-2026,932,3045,3.27,100.0
+Norway,Eliteserien,norway,leagues/norway-eliteserien.csv,2023 2024 2025,720,2191,3.04,99.9
+Poland,Division 1,poland2,leagues/poland-division-1.csv,2023-2024 2024-2025 2025-2026,920,2564,2.79,99.8
+Poland,Ekstraklasa,poland1,leagues/poland-ekstraklasa.csv,2023-2024 2024-2025 2025-2026,918,2503,2.73,100.0
+Portugal,Liga Portugal,portugal1,leagues/portugal-liga-portugal.csv,2025-2026,308,823,2.67,100.0
+Portugal,Liga Portugal 2,portugal2,leagues/portugal-liga-portugal-2.csv,2023-2024 2024-2025 2025-2026,922,2269,2.46,100.0
+Romania,Liga 1,romania1,leagues/romania-liga-1.csv,2023-2024 2024-2025 2025-2026,798,1974,2.47,100.0
+Russia,Premier League,russia,leagues/russia-premier-league.csv,2023-2024 2024-2025 2025-2026,724,1900,2.62,100.0
+Saudi Arabia,Division 1,saudi2,leagues/saudi-arabia-division-1.csv,2023-2024 2024-2025 2025-2026,919,2521,2.74,99.5
+Saudi Arabia,Saudi Professional League,saudi1,leagues/saudi-arabia-saudi-professional-league.csv,2023-2024 2024-2025 2025-2026,918,2732,2.98,99.9
+Scotland,Championship,scot-champ,leagues/scotland-championship.csv,2023-2024 2024-2025 2025-2026,549,1410,2.57,100.0
+Scotland,League One,scot1,leagues/scotland-league-one.csv,2023-2024 2024-2025 2025-2026,550,1563,2.84,100.0
+Scotland,League Two,scot2,leagues/scotland-league-two.csv,2023-2024 2024-2025 2025-2026,548,1488,2.72,100.0
+Scotland,Premiership,scot-premier,leagues/scotland-premiership.csv,2023-2024 2024-2025 2025-2026,630,1753,2.78,100.0
+Serbia,Serbia,serbia1,leagues/serbia.csv,2023-2024 2024-2025 2025-2026,776,2115,2.73,99.9
+Slovenia,Prva liga,slovenia1,leagues/slovenia-prva-liga.csv,2023-2024 2024-2025 2025-2026,524,1504,2.87,99.4
+South Korea,K League 1,korea1,leagues/south-korea-k-league-1.csv,2023 2024 2025,594,1543,2.6,100.0
+South Korea,K League 2,korea2,leagues/south-korea-k-league-2.csv,2023 2024 2025,741,1903,2.57,100.0
+Spain,La Liga,spain1,leagues/spain-la-liga.csv,2023-2024 2024-2025 2025-2026,1140,3024,2.65,100.0
+Spain,La Liga2,spain2,leagues/spain-la-liga2.csv,2023-2024 2024-2025 2025-2026,1392,3437,2.47,100.0
+Spain,Primera RFEF - Group 1,primera1,leagues/spain-primera-rfef-group-1.csv,2023-2024 2024-2025 2025-2026,1140,2666,2.34,99.9
+Spain,Primera RFEF - Group 2,primera2,leagues/spain-primera-rfef-group-2.csv,2023-2024 2024-2025 2025-2026,1140,2621,2.3,100.0
+Spain,Segunda Division B - Group 1,segunda1,leagues/spain-segunda-division-b-group-1.csv,2023-2024 2024-2025 2025-2026,918,2218,2.42,99.9
+Spain,Segunda Division B - Group 2,segunda2,leagues/spain-segunda-division-b-group-2.csv,2023-2024 2024-2025 2025-2026,918,2196,2.39,100.0
+Spain,Segunda Division B - Group 3,segunda3,leagues/spain-segunda-division-b-group-3.csv,2023-2024 2024-2025 2025-2026,918,2208,2.41,100.0
+Spain,Segunda Division B - Group 4,segunda4,leagues/spain-segunda-division-b-group-4.csv,2023-2024 2024-2025 2025-2026,918,1959,2.13,100.0
+Spain,Segunda Division B - Group 5,segunda5,leagues/spain-segunda-division-b-group-5.csv,2023-2024 2024-2025 2025-2026,918,2218,2.42,100.0
+Sweden,Allsvenskan,sweden1,leagues/sweden-allsvenskan.csv,2023 2024 2025,720,2028,2.82,100.0
+Sweden,Allsvenskan Women,wsweden,leagues/sweden-allsvenskan-women.csv,2023 2024 2025,546,1729,3.17,100.0
+Sweden,Superettan,sweden2,leagues/sweden-superettan.csv,2023 2024 2025,720,1992,2.77,100.0
+Switzerland,Challenge League,swiss2,leagues/switzerland-challenge-league.csv,2023-2024 2024-2025 2025-2026,540,1608,2.98,99.8
+Switzerland,Super League,swiss1,leagues/switzerland-super-league.csv,2023-2024 2024-2025 2025-2026,625,1884,3.01,100.0
+Thailand,Thai League 1,thai1,leagues/thailand-thai-league-1.csv,2023-2024 2024-2025 2025-2026,720,2110,2.93,100.0
+Turkey,1. Lig,turkey2,leagues/turkey-1-lig.csv,2023-2024 2024-2025 2025-2026,1070,2859,2.67,99.8
+Turkey,Super Lig,turkey1,leagues/turkey-super-lig.csv,2023-2024 2024-2025 2025-2026,1028,2878,2.8,99.8

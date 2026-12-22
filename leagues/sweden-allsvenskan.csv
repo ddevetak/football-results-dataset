@@ -1,0 +1,721 @@
+league,league_name,country,season,match_date,time,kickoff_utc,home_team,away_team,ht_result,ft_result,home_goals,away_goals,total_goals,result,first_goal_time,all_goal_times
+sweden1,Allsvenskan,Sweden,2023,2023-04-01,15:30,2023-04-01T15:30:00Z,Djurgarden,Brommapojkarna,2:0,3:1,3,1,4,H,16,"16,43,51,60"
+sweden1,Allsvenskan,Sweden,2023,2023-04-01,13:00,2023-04-01T13:00:00Z,Malmo FF,Kalmar,0:0,1:0,1,0,1,H,67,67
+sweden1,Allsvenskan,Sweden,2023,2023-04-02,13:00,2023-04-02T13:00:00Z,Norrkoping,Sirius,0:1,1:1,1,1,2,D,49,"49,65"
+sweden1,Allsvenskan,Sweden,2023,2023-04-02,15:30,2023-04-02T15:30:00Z,Halmstad,AIK,1:0,2:1,2,1,3,H,16,"16,56,60"
+sweden1,Allsvenskan,Sweden,2023,2023-04-02,13:00,2023-04-02T13:00:00Z,Hammarby,Degerfors,1:1,3:1,3,1,4,H,22,"22,28,60,61"
+sweden1,Allsvenskan,Sweden,2023,2023-04-02,15:30,2023-04-02T15:30:00Z,Goteborg,Varnamo,0:0,0:1,0,1,1,A,92,92
+sweden1,Allsvenskan,Sweden,2023,2023-04-03,17:10,2023-04-03T17:10:00Z,Elfsborg,Hacken,0:1,0:2,0,2,2,A,20,"20,71"
+sweden1,Allsvenskan,Sweden,2023,2023-04-03,17:00,2023-04-03T17:00:00Z,Mjallby,Varberg,1:0,2:2,2,2,4,D,10,"10,56,60,66"
+sweden1,Allsvenskan,Sweden,2023,2023-04-08,13:00,2023-04-08T13:00:00Z,Brommapojkarna,Malmo FF,1:0,1:2,1,2,3,A,17,"17,80,92"
+sweden1,Allsvenskan,Sweden,2023,2023-04-08,13:00,2023-04-08T13:00:00Z,Degerfors,Halmstad,1:1,3:1,3,1,4,H,17,"17,28,51,63"
+sweden1,Allsvenskan,Sweden,2023,2023-04-09,15:30,2023-04-09T15:30:00Z,Sirius,Djurgarden,0:0,0:0,0,0,0,D,,
+sweden1,Allsvenskan,Sweden,2023,2023-04-09,15:30,2023-04-09T15:30:00Z,Kalmar,Goteborg,1:0,2:0,2,0,2,H,31,"31,94"
+sweden1,Allsvenskan,Sweden,2023,2023-04-09,13:00,2023-04-09T13:00:00Z,Hacken,Hammarby,3:0,3:1,3,1,4,H,5,"5,16,46,56"
+sweden1,Allsvenskan,Sweden,2023,2023-04-10,13:00,2023-04-10T13:00:00Z,AIK,Norrkoping,0:2,0:3,0,3,3,A,30,"30,40,82"
+sweden1,Allsvenskan,Sweden,2023,2023-04-10,11:00,2023-04-10T11:00:00Z,Varnamo,Mjallby,0:1,0:1,0,1,1,A,27,27
+sweden1,Allsvenskan,Sweden,2023,2023-04-10,13:00,2023-04-10T13:00:00Z,Varberg,Elfsborg,0:0,0:0,0,0,0,D,,
+sweden1,Allsvenskan,Sweden,2023,2023-04-15,13:00,2023-04-15T13:00:00Z,Elfsborg,Brommapojkarna,2:0,5:0,5,0,5,H,4,"4,19,48,49,62"
+sweden1,Allsvenskan,Sweden,2023,2023-04-15,15:30,2023-04-15T15:30:00Z,Hacken,Kalmar,0:2,1:3,1,3,4,A,3,"3,10,53,71"
+sweden1,Allsvenskan,Sweden,2023,2023-04-16,13:00,2023-04-16T13:00:00Z,AIK,Hammarby,1:0,2:0,2,0,2,H,41,"41,53"
+sweden1,Allsvenskan,Sweden,2023,2023-04-16,15:30,2023-04-16T15:30:00Z,Halmstad,Djurgarden,1:0,2:0,2,0,2,H,18,"18,70"
+sweden1,Allsvenskan,Sweden,2023,2023-04-16,13:00,2023-04-16T13:00:00Z,Norrkoping,Varnamo,1:1,2:1,2,1,3,H,15,"15,47,48"
+sweden1,Allsvenskan,Sweden,2023,2023-04-16,15:30,2023-04-16T15:30:00Z,Mjallby,Degerfors,1:0,2:0,2,0,2,H,45,"45,67"
+sweden1,Allsvenskan,Sweden,2023,2023-04-17,17:00,2023-04-17T17:00:00Z,Varberg,Sirius,1:0,1:1,1,1,2,D,7,"7,76"
+sweden1,Allsvenskan,Sweden,2023,2023-04-17,17:10,2023-04-17T17:10:00Z,Goteborg,Malmo FF,0:1,0:1,0,1,1,A,20,20
+sweden1,Allsvenskan,Sweden,2023,2023-04-22,15:30,2023-04-22T15:30:00Z,Degerfors,Elfsborg,1:1,1:2,1,2,3,A,7,"7,43,60"
+sweden1,Allsvenskan,Sweden,2023,2023-04-22,13:00,2023-04-22T13:00:00Z,Hammarby,Varberg,1:0,2:0,2,0,2,H,39,"39,48"
+sweden1,Allsvenskan,Sweden,2023,2023-04-23,13:00,2023-04-23T13:00:00Z,Djurgarden,Goteborg,1:0,1:0,1,0,1,H,6,6
+sweden1,Allsvenskan,Sweden,2023,2023-04-23,13:00,2023-04-23T13:00:00Z,Kalmar,Halmstad,1:0,2:0,2,0,2,H,14,"14,78"
+sweden1,Allsvenskan,Sweden,2023,2023-04-23,15:30,2023-04-23T15:30:00Z,Sirius,Hacken,0:1,1:4,1,4,5,A,34,"34,52,73,86,95"
+sweden1,Allsvenskan,Sweden,2023,2023-04-24,17:10,2023-04-24T17:10:00Z,Malmo FF,Norrkoping,1:0,3:0,3,0,3,H,14,"14,72,78"
+sweden1,Allsvenskan,Sweden,2023,2023-04-24,17:00,2023-04-24T17:00:00Z,Brommapojkarna,Mjallby,1:0,2:0,2,0,2,H,9,"9,74"
+sweden1,Allsvenskan,Sweden,2023,2023-04-24,17:00,2023-04-24T17:00:00Z,Varnamo,AIK,0:0,1:0,1,0,1,H,62,62
+sweden1,Allsvenskan,Sweden,2023,2023-04-29,13:00,2023-04-29T13:00:00Z,AIK,Sirius,0:0,0:0,0,0,0,D,,
+sweden1,Allsvenskan,Sweden,2023,2023-04-29,15:30,2023-04-29T15:30:00Z,Hacken,Varnamo,2:0,3:1,3,1,4,H,10,"10,45,69,84"
+sweden1,Allsvenskan,Sweden,2023,2023-04-29,13:00,2023-04-29T13:00:00Z,Mjallby,Elfsborg,0:0,0:1,0,1,1,A,74,74
+sweden1,Allsvenskan,Sweden,2023,2023-04-29,15:30,2023-04-29T15:30:00Z,Halmstad,Brommapojkarna,0:1,0:2,0,2,2,A,29,"29,92"
+sweden1,Allsvenskan,Sweden,2023,2023-04-30,15:30,2023-04-30T15:30:00Z,Degerfors,Djurgarden,1:1,2:1,2,1,3,H,25,"25,41,77"
+sweden1,Allsvenskan,Sweden,2023,2023-04-30,13:00,2023-04-30T13:00:00Z,Malmo FF,Hammarby,3:0,4:2,4,2,6,H,15,"15,36,43,58,59,73"
+sweden1,Allsvenskan,Sweden,2023,2023-04-30,13:00,2023-04-30T13:00:00Z,Varberg,Kalmar,0:0,0:0,0,0,0,D,,
+sweden1,Allsvenskan,Sweden,2023,2023-05-01,13:00,2023-05-01T13:00:00Z,Goteborg,Norrkoping,1:1,1:1,1,1,2,D,8,"8,28"
+sweden1,Allsvenskan,Sweden,2023,2023-05-03,17:00,2023-05-03T17:00:00Z,Elfsborg,Halmstad,0:1,6:1,6,1,7,H,41,"41,55,56,61,63,74,83"
+sweden1,Allsvenskan,Sweden,2023,2023-05-03,17:00,2023-05-03T17:00:00Z,Mjallby,AIK,0:0,0:0,0,0,0,D,,
+sweden1,Allsvenskan,Sweden,2023,2023-05-03,17:00,2023-05-03T17:00:00Z,Kalmar,Sirius,2:0,2:2,2,2,4,D,9,"9,27,52,96"
+sweden1,Allsvenskan,Sweden,2023,2023-05-03,17:00,2023-05-03T17:00:00Z,Hacken,Djurgarden,0:1,4:1,4,1,5,H,46,"46,53,67,83,85"
+sweden1,Allsvenskan,Sweden,2023,2023-05-04,17:00,2023-05-04T17:00:00Z,Varnamo,Brommapojkarna,0:0,0:1,0,1,1,A,89,89
+sweden1,Allsvenskan,Sweden,2023,2023-05-04,17:00,2023-05-04T17:00:00Z,Goteborg,Degerfors,3:0,6:0,6,0,6,H,6,"6,21,42,52,62,84"
+sweden1,Allsvenskan,Sweden,2023,2023-05-04,17:00,2023-05-04T17:00:00Z,Varberg,Malmo FF,0:3,0:6,0,6,6,A,3,"3,5,11,49,59,83"
+sweden1,Allsvenskan,Sweden,2023,2023-05-04,17:00,2023-05-04T17:00:00Z,Norrkoping,Hammarby,0:0,2:0,2,0,2,H,79,"79,85"
+sweden1,Allsvenskan,Sweden,2023,2023-05-07,15:30,2023-05-07T15:30:00Z,Halmstad,Hacken,1:0,1:0,1,0,1,H,17,17
+sweden1,Allsvenskan,Sweden,2023,2023-05-07,13:00,2023-05-07T13:00:00Z,Malmo FF,AIK,3:1,3:1,3,1,4,H,8,"8,10,15,40"
+sweden1,Allsvenskan,Sweden,2023,2023-05-08,17:00,2023-05-08T17:00:00Z,Degerfors,Norrkoping,0:1,0:2,0,2,2,A,23,"23,48"
+sweden1,Allsvenskan,Sweden,2023,2023-05-08,17:10,2023-05-08T17:10:00Z,Djurgarden,Kalmar,2:0,3:1,3,1,4,H,23,"23,40,53,66"
+sweden1,Allsvenskan,Sweden,2023,2023-05-08,17:00,2023-05-08T17:00:00Z,Sirius,Elfsborg,2:1,3:4,3,4,7,A,18,"18,32,47,52,55,87,89"
+sweden1,Allsvenskan,Sweden,2023,2023-05-08,17:00,2023-05-08T17:00:00Z,Brommapojkarna,Goteborg,0:0,0:0,0,0,0,D,,
+sweden1,Allsvenskan,Sweden,2023,2023-05-09,17:00,2023-05-09T17:00:00Z,Hammarby,Mjallby,0:0,0:0,0,0,0,D,,
+sweden1,Allsvenskan,Sweden,2023,2023-05-09,17:00,2023-05-09T17:00:00Z,Varnamo,Varberg,2:1,3:1,3,1,4,H,18,"18,22,28,55"
+sweden1,Allsvenskan,Sweden,2023,2023-05-13,13:00,2023-05-13T13:00:00Z,Hacken,Degerfors,4:1,6:1,6,1,7,H,2,"2,25,38,42,44,50,59"
+sweden1,Allsvenskan,Sweden,2023,2023-05-13,15:30,2023-05-13T15:30:00Z,Varberg,Norrkoping,1:0,1:3,1,3,4,A,13,"13,60,69,79"
+sweden1,Allsvenskan,Sweden,2023,2023-05-14,13:00,2023-05-14T13:00:00Z,Mjallby,Sirius,3:0,3:0,3,0,3,H,29,"29,37,41"
+sweden1,Allsvenskan,Sweden,2023,2023-05-14,13:00,2023-05-14T13:00:00Z,Hammarby,Djurgarden,2:0,4:3,4,3,7,H,34,"34,49,49,56,63,84,88"
+sweden1,Allsvenskan,Sweden,2023,2023-05-14,13:00,2023-05-14T13:00:00Z,Elfsborg,Varnamo,0:0,2:0,2,0,2,H,52,"52,70"
+sweden1,Allsvenskan,Sweden,2023,2023-05-14,15:30,2023-05-14T15:30:00Z,Kalmar,Brommapojkarna,1:1,1:3,1,3,4,A,35,"35,40,72,96"
+sweden1,Allsvenskan,Sweden,2023,2023-05-14,15:30,2023-05-14T15:30:00Z,Halmstad,Malmo FF,0:0,0:1,0,1,1,A,96,96
+sweden1,Allsvenskan,Sweden,2023,2023-05-15,17:10,2023-05-15T17:10:00Z,AIK,Goteborg,1:1,2:2,2,2,4,D,5,"5,13,54,72"
+sweden1,Allsvenskan,Sweden,2023,2023-05-20,13:00,2023-05-20T13:00:00Z,Degerfors,AIK,1:1,2:1,2,1,3,H,13,"13,47,69"
+sweden1,Allsvenskan,Sweden,2023,2023-05-21,13:00,2023-05-21T13:00:00Z,Djurgarden,Mjallby,0:0,2:0,2,0,2,H,48,"48,92"
+sweden1,Allsvenskan,Sweden,2023,2023-05-21,13:00,2023-05-21T13:00:00Z,Brommapojkarna,Varberg,2:0,2:1,2,1,3,H,13,"13,26,65"
+sweden1,Allsvenskan,Sweden,2023,2023-05-21,13:00,2023-05-21T13:00:00Z,Malmo FF,Hacken,0:0,2:2,2,2,4,D,50,"50,53,76,86"
+sweden1,Allsvenskan,Sweden,2023,2023-05-21,15:30,2023-05-21T15:30:00Z,Goteborg,Hammarby,0:1,1:1,1,1,2,D,44,"44,87"
+sweden1,Allsvenskan,Sweden,2023,2023-05-21,15:30,2023-05-21T15:30:00Z,Sirius,Halmstad,1:1,1:2,1,2,3,A,16,"16,32,56"
+sweden1,Allsvenskan,Sweden,2023,2023-05-22,17:10,2023-05-22T17:10:00Z,Norrkoping,Elfsborg,1:0,1:2,1,2,3,A,28,"28,75,85"
+sweden1,Allsvenskan,Sweden,2023,2023-05-22,17:00,2023-05-22T17:00:00Z,Varnamo,Kalmar,0:0,0:1,0,1,1,A,61,61
+sweden1,Allsvenskan,Sweden,2023,2023-05-24,17:00,2023-05-24T17:00:00Z,Djurgarden,Hacken,0:0,1:0,1,0,1,H,72,72
+sweden1,Allsvenskan,Sweden,2023,2023-05-25,17:00,2023-05-25T17:00:00Z,Degerfors,Hammarby,0:1,2:2,2,2,4,D,42,"42,59,65,71"
+sweden1,Allsvenskan,Sweden,2023,2023-05-27,13:00,2023-05-27T13:00:00Z,Mjallby,Halmstad,0:0,0:2,0,2,2,A,75,"75,97"
+sweden1,Allsvenskan,Sweden,2023,2023-05-27,15:30,2023-05-27T15:30:00Z,Brommapojkarna,Sirius,1:1,1:2,1,2,3,A,23,"23,27,64"
+sweden1,Allsvenskan,Sweden,2023,2023-05-28,15:30,2023-05-28T15:30:00Z,Elfsborg,Malmo FF,2:0,3:0,3,0,3,H,32,"32,36,54"
+sweden1,Allsvenskan,Sweden,2023,2023-05-28,13:00,2023-05-28T13:00:00Z,Kalmar,Norrkoping,0:0,2:1,2,1,3,H,59,"59,87,91"
+sweden1,Allsvenskan,Sweden,2023,2023-05-28,13:00,2023-05-28T13:00:00Z,Djurgarden,AIK,0:0,1:0,1,0,1,H,82,82
+sweden1,Allsvenskan,Sweden,2023,2023-05-29,17:00,2023-05-29T17:00:00Z,Degerfors,Varberg,0:1,1:1,1,1,2,D,11,"11,63"
+sweden1,Allsvenskan,Sweden,2023,2023-05-29,17:00,2023-05-29T17:00:00Z,Hammarby,Varnamo,0:0,0:2,0,2,2,A,53,"53,79"
+sweden1,Allsvenskan,Sweden,2023,2023-05-29,17:10,2023-05-29T17:10:00Z,Hacken,Goteborg,1:1,4:1,4,1,5,H,16,"16,34,48,55,87"
+sweden1,Allsvenskan,Sweden,2023,2023-06-03,15:30,2023-06-03T15:30:00Z,Norrkoping,Brommapojkarna,0:0,0:2,0,2,2,A,49,"49,90"
+sweden1,Allsvenskan,Sweden,2023,2023-06-03,13:00,2023-06-03T13:00:00Z,Goteborg,Mjallby,0:0,0:1,0,1,1,A,58,58
+sweden1,Allsvenskan,Sweden,2023,2023-06-04,15:30,2023-06-04T15:30:00Z,Sirius,Varnamo,2:0,2:0,2,0,2,H,31,"31,48"
+sweden1,Allsvenskan,Sweden,2023,2023-06-04,13:00,2023-06-04T13:00:00Z,Halmstad,Hammarby,0:0,0:0,0,0,0,D,,
+sweden1,Allsvenskan,Sweden,2023,2023-06-04,13:00,2023-06-04T13:00:00Z,AIK,Kalmar,0:0,1:1,1,1,2,D,50,"50,84"
+sweden1,Allsvenskan,Sweden,2023,2023-06-04,15:30,2023-06-04T15:30:00Z,Elfsborg,Djurgarden,0:0,1:1,1,1,2,D,46,"46,73"
+sweden1,Allsvenskan,Sweden,2023,2023-06-05,17:10,2023-06-05T17:10:00Z,Malmo FF,Degerfors,2:0,5:0,5,0,5,H,17,"17,54,62,68,75"
+sweden1,Allsvenskan,Sweden,2023,2023-06-05,17:00,2023-06-05T17:00:00Z,Varberg,Hacken,0:1,0:2,0,2,2,A,46,"46,72"
+sweden1,Allsvenskan,Sweden,2023,2023-06-09,17:00,2023-06-09T17:00:00Z,Hammarby,Brommapojkarna,1:0,2:1,2,1,3,H,15,"15,73,94"
+sweden1,Allsvenskan,Sweden,2023,2023-06-10,15:30,2023-06-10T15:30:00Z,Varberg,Halmstad,0:0,1:2,1,2,3,A,82,"82,89,90"
+sweden1,Allsvenskan,Sweden,2023,2023-06-10,13:00,2023-06-10T13:00:00Z,Kalmar,Degerfors,2:1,2:1,2,1,3,H,10,"10,14,30"
+sweden1,Allsvenskan,Sweden,2023,2023-06-10,13:00,2023-06-10T13:00:00Z,Varnamo,Malmo FF,1:1,1:3,1,3,4,A,2,"2,35,75,88"
+sweden1,Allsvenskan,Sweden,2023,2023-06-11,13:00,2023-06-11T13:00:00Z,AIK,Elfsborg,0:2,1:2,1,2,3,A,2,"2,30,84"
+sweden1,Allsvenskan,Sweden,2023,2023-06-11,15:30,2023-06-11T15:30:00Z,Djurgarden,Norrkoping,1:2,2:2,2,2,4,D,27,"27,34,39,48"
+sweden1,Allsvenskan,Sweden,2023,2023-06-11,13:00,2023-06-11T13:00:00Z,Sirius,Goteborg,1:0,2:0,2,0,2,H,6,"6,68"
+sweden1,Allsvenskan,Sweden,2023,2023-06-11,15:30,2023-06-11T15:30:00Z,Hacken,Mjallby,2:0,3:0,3,0,3,H,10,"10,38,49"
+sweden1,Allsvenskan,Sweden,2023,2023-07-01,13:00,2023-07-01T13:00:00Z,Degerfors,Varnamo,0:1,0:2,0,2,2,A,25,"25,81"
+sweden1,Allsvenskan,Sweden,2023,2023-07-01,15:30,2023-07-01T15:30:00Z,Malmo FF,Sirius,1:0,3:0,3,0,3,H,5,"5,48,55"
+sweden1,Allsvenskan,Sweden,2023,2023-07-01,13:00,2023-07-01T13:00:00Z,Brommapojkarna,AIK,0:2,0:2,0,2,2,A,5,"5,18"
+sweden1,Allsvenskan,Sweden,2023,2023-07-02,15:30,2023-07-02T15:30:00Z,Djurgarden,Varberg,1:0,2:0,2,0,2,H,4,"4,60"
+sweden1,Allsvenskan,Sweden,2023,2023-07-02,13:00,2023-07-02T13:00:00Z,Norrkoping,Hacken,1:1,2:2,2,2,4,D,14,"14,48,51,56"
+sweden1,Allsvenskan,Sweden,2023,2023-07-02,13:00,2023-07-02T13:00:00Z,Halmstad,Goteborg,0:0,0:0,0,0,0,D,,
+sweden1,Allsvenskan,Sweden,2023,2023-07-03,17:00,2023-07-03T17:00:00Z,Mjallby,Kalmar,1:1,1:1,1,1,2,D,5,"5,16"
+sweden1,Allsvenskan,Sweden,2023,2023-07-03,17:00,2023-07-03T17:00:00Z,Elfsborg,Hammarby,1:0,2:0,2,0,2,H,13,"13,86"
+sweden1,Allsvenskan,Sweden,2023,2023-07-08,13:00,2023-07-08T13:00:00Z,Varnamo,Djurgarden,1:0,1:2,1,2,3,A,7,"7,69,77"
+sweden1,Allsvenskan,Sweden,2023,2023-07-08,15:30,2023-07-08T15:30:00Z,Brommapojkarna,Degerfors,1:0,1:2,1,2,3,A,12,"12,82,84"
+sweden1,Allsvenskan,Sweden,2023,2023-07-08,13:00,2023-07-08T13:00:00Z,AIK,Hacken,1:0,1:2,1,2,3,A,37,"37,53,74"
+sweden1,Allsvenskan,Sweden,2023,2023-07-09,15:30,2023-07-09T15:30:00Z,Kalmar,Elfsborg,0:1,0:4,0,4,4,A,30,"30,52,77,79"
+sweden1,Allsvenskan,Sweden,2023,2023-07-09,13:00,2023-07-09T13:00:00Z,Malmo FF,Mjallby,0:2,1:2,1,2,3,A,3,"3,44,95"
+sweden1,Allsvenskan,Sweden,2023,2023-07-09,13:00,2023-07-09T13:00:00Z,Sirius,Hammarby,1:1,1:2,1,2,3,A,37,"37,41,74"
+sweden1,Allsvenskan,Sweden,2023,2023-07-10,17:00,2023-07-10T17:00:00Z,Norrkoping,Halmstad,0:0,1:2,1,2,3,A,50,"50,81,91"
+sweden1,Allsvenskan,Sweden,2023,2023-07-10,17:00,2023-07-10T17:00:00Z,Goteborg,Varberg,0:0,1:2,1,2,3,A,55,"55,90,94"
+sweden1,Allsvenskan,Sweden,2023,2023-07-15,15:30,2023-07-15T15:30:00Z,Degerfors,Sirius,0:2,0:3,0,3,3,A,17,"17,41,54"
+sweden1,Allsvenskan,Sweden,2023,2023-07-15,15:30,2023-07-15T15:30:00Z,Hacken,Brommapojkarna,1:0,4:2,4,2,6,H,45,"45,74,81,89,91,95"
+sweden1,Allsvenskan,Sweden,2023,2023-07-15,13:00,2023-07-15T13:00:00Z,Halmstad,Varnamo,1:2,2:2,2,2,4,D,19,"19,29,36,83"
+sweden1,Allsvenskan,Sweden,2023,2023-07-16,15:30,2023-07-16T15:30:00Z,Mjallby,Norrkoping,0:1,1:2,1,2,3,A,6,"6,75,88"
+sweden1,Allsvenskan,Sweden,2023,2023-07-16,13:00,2023-07-16T13:00:00Z,Hammarby,Kalmar,2:0,3:1,3,1,4,H,11,"11,32,76,99"
+sweden1,Allsvenskan,Sweden,2023,2023-07-16,13:00,2023-07-16T13:00:00Z,Elfsborg,Goteborg,0:1,1:1,1,1,2,D,29,"29,46"
+sweden1,Allsvenskan,Sweden,2023,2023-07-17,17:00,2023-07-17T17:00:00Z,Varberg,AIK,0:2,1:2,1,2,3,A,37,"37,47,83"
+sweden1,Allsvenskan,Sweden,2023,2023-07-17,17:00,2023-07-17T17:00:00Z,Djurgarden,Malmo FF,1:0,2:0,2,0,2,H,10,"10,81"
+sweden1,Allsvenskan,Sweden,2023,2023-07-21,17:00,2023-07-21T17:00:00Z,Brommapojkarna,Hammarby,0:0,1:0,1,0,1,H,56,56
+sweden1,Allsvenskan,Sweden,2023,2023-07-22,13:00,2023-07-22T13:00:00Z,Djurgarden,Elfsborg,0:3,0:4,0,4,4,A,3,"3,21,42,66"
+sweden1,Allsvenskan,Sweden,2023,2023-07-22,15:30,2023-07-22T15:30:00Z,Varnamo,Hacken,0:0,1:0,1,0,1,H,91,91
+sweden1,Allsvenskan,Sweden,2023,2023-07-23,15:30,2023-07-23T15:30:00Z,Kalmar,Varberg,0:0,1:0,1,0,1,H,83,83
+sweden1,Allsvenskan,Sweden,2023,2023-07-23,13:00,2023-07-23T13:00:00Z,AIK,Malmo FF,0:0,0:0,0,0,0,D,,
+sweden1,Allsvenskan,Sweden,2023,2023-07-23,15:30,2023-07-23T15:30:00Z,Goteborg,Halmstad,0:0,0:0,0,0,0,D,,
+sweden1,Allsvenskan,Sweden,2023,2023-07-23,13:00,2023-07-23T13:00:00Z,Norrkoping,Degerfors,0:0,1:0,1,0,1,H,92,92
+sweden1,Allsvenskan,Sweden,2023,2023-07-24,17:00,2023-07-24T17:00:00Z,Sirius,Mjallby,1:2,2:3,2,3,5,A,36,"36,37,44,49,77"
+sweden1,Allsvenskan,Sweden,2023,2023-07-29,13:00,2023-07-29T13:00:00Z,Hacken,Elfsborg,1:1,3:1,3,1,4,H,22,"22,25,48,58"
+sweden1,Allsvenskan,Sweden,2023,2023-07-29,15:30,2023-07-29T15:30:00Z,Degerfors,Brommapojkarna,0:0,2:0,2,0,2,H,80,"80,92"
+sweden1,Allsvenskan,Sweden,2023,2023-07-29,18:00,2023-07-29T18:00:00Z,Halmstad,Varberg,0:4,0:5,0,5,5,A,12,"12,16,35,50,85"
+sweden1,Allsvenskan,Sweden,2023,2023-07-30,13:00,2023-07-30T13:00:00Z,Hammarby,Norrkoping,0:0,2:1,2,1,3,H,56,"56,82,91"
+sweden1,Allsvenskan,Sweden,2023,2023-07-30,15:30,2023-07-30T15:30:00Z,Goteborg,Kalmar,1:0,2:0,2,0,2,H,40,"40,62"
+sweden1,Allsvenskan,Sweden,2023,2023-07-30,13:00,2023-07-30T13:00:00Z,Mjallby,Djurgarden,0:1,0:1,0,1,1,A,22,22
+sweden1,Allsvenskan,Sweden,2023,2023-07-31,17:00,2023-07-31T17:00:00Z,Malmo FF,Varnamo,1:1,3:1,3,1,4,H,24,"24,27,73,93"
+sweden1,Allsvenskan,Sweden,2023,2023-07-31,17:00,2023-07-31T17:00:00Z,Sirius,AIK,0:0,0:1,0,1,1,A,89,89
+sweden1,Allsvenskan,Sweden,2023,2023-08-05,13:00,2023-08-05T13:00:00Z,Brommapojkarna,Varnamo,0:1,0:2,0,2,2,A,35,"35,97"
+sweden1,Allsvenskan,Sweden,2023,2023-08-06,13:00,2023-08-06T13:00:00Z,Kalmar,AIK,1:0,1:1,1,1,2,D,31,"31,58"
+sweden1,Allsvenskan,Sweden,2023,2023-08-06,13:00,2023-08-06T13:00:00Z,Elfsborg,Sirius,0:0,1:0,1,0,1,H,48,48
+sweden1,Allsvenskan,Sweden,2023,2023-08-07,17:00,2023-08-07T17:00:00Z,Norrkoping,Goteborg,2:0,3:0,3,0,3,H,31,"31,44,73"
+sweden1,Allsvenskan,Sweden,2023,2023-08-07,17:00,2023-08-07T17:00:00Z,Varberg,Mjallby,0:1,0:3,0,3,3,A,21,"21,58,87"
+sweden1,Allsvenskan,Sweden,2023,2023-08-07,17:00,2023-08-07T17:00:00Z,Malmo FF,Halmstad,1:0,3:0,3,0,3,H,28,"28,47,90"
+sweden1,Allsvenskan,Sweden,2023,2023-08-12,13:00,2023-08-12T13:00:00Z,AIK,Brommapojkarna,1:1,2:2,2,2,4,D,17,"17,45,86,87"
+sweden1,Allsvenskan,Sweden,2023,2023-08-13,13:00,2023-08-13T13:00:00Z,Sirius,Kalmar,3:0,3:0,3,0,3,H,11,"11,16,19"
+sweden1,Allsvenskan,Sweden,2023,2023-08-13,15:30,2023-08-13T15:30:00Z,Hacken,Varberg,1:0,2:0,2,0,2,H,33,"33,86"
+sweden1,Allsvenskan,Sweden,2023,2023-08-13,15:30,2023-08-13T15:30:00Z,Halmstad,Norrkoping,1:2,1:3,1,3,4,A,17,"17,30,32,78"
+sweden1,Allsvenskan,Sweden,2023,2023-08-13,13:00,2023-08-13T13:00:00Z,Goteborg,Djurgarden,0:1,2:1,2,1,3,H,20,"20,77,86"
+sweden1,Allsvenskan,Sweden,2023,2023-08-13,15:30,2023-08-13T15:30:00Z,Hammarby,Elfsborg,1:0,1:0,1,0,1,H,36,36
+sweden1,Allsvenskan,Sweden,2023,2023-08-14,17:00,2023-08-14T17:00:00Z,Varnamo,Degerfors,0:0,0:1,0,1,1,A,94,94
+sweden1,Allsvenskan,Sweden,2023,2023-08-14,17:00,2023-08-14T17:00:00Z,Mjallby,Malmo FF,1:0,1:0,1,0,1,H,33,33
+sweden1,Allsvenskan,Sweden,2023,2023-08-19,13:00,2023-08-19T13:00:00Z,Degerfors,Goteborg,0:0,1:2,1,2,3,A,50,"50,65,86"
+sweden1,Allsvenskan,Sweden,2023,2023-08-19,13:00,2023-08-19T13:00:00Z,Brommapojkarna,Halmstad,3:1,3:1,3,1,4,H,7,"7,10,24,36"
+sweden1,Allsvenskan,Sweden,2023,2023-08-19,15:30,2023-08-19T15:30:00Z,Varberg,Varnamo,0:2,0:3,0,3,3,A,16,"16,29,95"
+sweden1,Allsvenskan,Sweden,2023,2023-08-20,13:00,2023-08-20T13:00:00Z,Hacken,Sirius,1:1,3:2,3,2,5,H,2,"2,15,54,73,95"
+sweden1,Allsvenskan,Sweden,2023,2023-08-20,13:00,2023-08-20T13:00:00Z,Malmo FF,Djurgarden,0:0,0:0,0,0,0,D,,
+sweden1,Allsvenskan,Sweden,2023,2023-08-20,15:30,2023-08-20T15:30:00Z,Kalmar,Hammarby,0:0,0:0,0,0,0,D,,
+sweden1,Allsvenskan,Sweden,2023,2023-08-20,15:30,2023-08-20T15:30:00Z,Elfsborg,Mjallby,2:0,2:0,2,0,2,H,37,"37,40"
+sweden1,Allsvenskan,Sweden,2023,2023-08-21,17:10,2023-08-21T17:10:00Z,Norrkoping,AIK,2:1,3:1,3,1,4,H,3,"3,8,22,54"
+sweden1,Allsvenskan,Sweden,2023,2023-08-27,13:00,2023-08-27T13:00:00Z,Brommapojkarna,Kalmar,0:3,2:3,2,3,5,A,7,"7,36,42,56,74"
+sweden1,Allsvenskan,Sweden,2023,2023-08-27,13:00,2023-08-27T13:00:00Z,Varnamo,Halmstad,0:0,0:0,0,0,0,D,,
+sweden1,Allsvenskan,Sweden,2023,2023-08-27,13:00,2023-08-27T13:00:00Z,Mjallby,Hammarby,0:0,0:3,0,3,3,A,47,"47,55,86"
+sweden1,Allsvenskan,Sweden,2023,2023-08-27,15:30,2023-08-27T15:30:00Z,Goteborg,Hacken,3:0,4:2,4,2,6,H,21,"21,35,41,52,59,75"
+sweden1,Allsvenskan,Sweden,2023,2023-08-27,15:30,2023-08-27T15:30:00Z,Djurgarden,Degerfors,3:1,4:1,4,1,5,H,2,"2,20,23,34,64"
+sweden1,Allsvenskan,Sweden,2023,2023-08-28,17:00,2023-08-28T17:00:00Z,Elfsborg,Norrkoping,2:0,3:2,3,2,5,H,11,"11,20,59,68,83"
+sweden1,Allsvenskan,Sweden,2023,2023-08-28,17:10,2023-08-28T17:10:00Z,Sirius,Malmo FF,1:2,1:3,1,3,4,A,2,"2,28,46,74"
+sweden1,Allsvenskan,Sweden,2023,2023-08-28,17:00,2023-08-28T17:00:00Z,AIK,Varberg,2:0,3:0,3,0,3,H,25,"25,32,59"
+sweden1,Allsvenskan,Sweden,2023,2023-09-02,13:00,2023-09-02T13:00:00Z,Halmstad,Sirius,2:0,2:1,2,1,3,H,43,"43,48,53"
+sweden1,Allsvenskan,Sweden,2023,2023-09-02,15:30,2023-09-02T15:30:00Z,Varnamo,Elfsborg,1:0,1:0,1,0,1,H,40,40
+sweden1,Allsvenskan,Sweden,2023,2023-09-03,15:30,2023-09-03T15:30:00Z,Malmo FF,Goteborg,0:2,2:2,2,2,4,D,13,"13,36,49,97"
+sweden1,Allsvenskan,Sweden,2023,2023-09-03,13:00,2023-09-03T13:00:00Z,Kalmar,Mjallby,0:2,0:2,0,2,2,A,7,"7,45"
+sweden1,Allsvenskan,Sweden,2023,2023-09-03,15:30,2023-09-03T15:30:00Z,Norrkoping,Djurgarden,0:0,0:2,0,2,2,A,63,"63,76"
+sweden1,Allsvenskan,Sweden,2023,2023-09-03,13:00,2023-09-03T13:00:00Z,Hammarby,AIK,1:1,4:2,4,2,6,H,24,"24,28,58,65,77,91"
+sweden1,Allsvenskan,Sweden,2023,2023-09-03,15:30,2023-09-03T15:30:00Z,Varberg,Brommapojkarna,2:1,4:3,4,3,7,H,11,"11,25,27,59,60,65,86"
+sweden1,Allsvenskan,Sweden,2023,2023-09-03,13:00,2023-09-03T13:00:00Z,Degerfors,Hacken,0:0,1:0,1,0,1,H,61,61
+sweden1,Allsvenskan,Sweden,2023,2023-09-16,13:00,2023-09-16T13:00:00Z,Goteborg,Brommapojkarna,0:0,1:0,1,0,1,H,62,62
+sweden1,Allsvenskan,Sweden,2023,2023-09-16,13:00,2023-09-16T13:00:00Z,Sirius,Varberg,5:0,7:0,7,0,7,H,8,"8,17,23,33,38,63,89"
+sweden1,Allsvenskan,Sweden,2023,2023-09-16,15:30,2023-09-16T15:30:00Z,Djurgarden,Varnamo,0:1,1:2,1,2,3,A,5,"5,46,69"
+sweden1,Allsvenskan,Sweden,2023,2023-09-17,15:30,2023-09-17T15:30:00Z,Elfsborg,Kalmar,0:3,0:3,0,3,3,A,23,"23,27,30"
+sweden1,Allsvenskan,Sweden,2023,2023-09-17,13:00,2023-09-17T13:00:00Z,Hammarby,Malmo FF,0:2,1:3,1,3,4,A,19,"19,40,74,83"
+sweden1,Allsvenskan,Sweden,2023,2023-09-17,15:30,2023-09-17T15:30:00Z,Hacken,Halmstad,1:0,3:2,3,2,5,H,15,"15,50,53,79,91"
+sweden1,Allsvenskan,Sweden,2023,2023-09-18,17:10,2023-09-18T17:10:00Z,AIK,Degerfors,1:0,2:0,2,0,2,H,32,"32,71"
+sweden1,Allsvenskan,Sweden,2023,2023-09-18,17:00,2023-09-18T17:00:00Z,Norrkoping,Mjallby,0:0,0:2,0,2,2,A,47,"47,85"
+sweden1,Allsvenskan,Sweden,2023,2023-09-23,15:30,2023-09-23T15:30:00Z,Brommapojkarna,Norrkoping,0:2,2:2,2,2,4,D,19,"19,29,59,91"
+sweden1,Allsvenskan,Sweden,2023,2023-09-23,13:00,2023-09-23T13:00:00Z,Degerfors,Malmo FF,0:1,1:2,1,2,3,A,42,"42,60,79"
+sweden1,Allsvenskan,Sweden,2023,2023-09-24,13:00,2023-09-24T13:00:00Z,AIK,Djurgarden,0:0,2:0,2,0,2,H,52,"52,90"
+sweden1,Allsvenskan,Sweden,2023,2023-09-24,15:30,2023-09-24T15:30:00Z,Varberg,Hammarby,0:0,0:1,0,1,1,A,80,80
+sweden1,Allsvenskan,Sweden,2023,2023-09-24,15:30,2023-09-24T15:30:00Z,Kalmar,Hacken,1:0,1:0,1,0,1,H,10,10
+sweden1,Allsvenskan,Sweden,2023,2023-09-24,13:00,2023-09-24T13:00:00Z,Mjallby,Goteborg,0:0,0:1,0,1,1,A,84,84
+sweden1,Allsvenskan,Sweden,2023,2023-09-25,17:00,2023-09-25T17:00:00Z,Halmstad,Elfsborg,0:0,0:1,0,1,1,A,89,89
+sweden1,Allsvenskan,Sweden,2023,2023-09-25,17:00,2023-09-25T17:00:00Z,Varnamo,Sirius,0:0,0:1,0,1,1,A,92,92
+sweden1,Allsvenskan,Sweden,2023,2023-09-30,15:30,2023-09-30T15:30:00Z,Norrkoping,Kalmar,1:0,1:0,1,0,1,H,36,36
+sweden1,Allsvenskan,Sweden,2023,2023-09-30,13:00,2023-09-30T13:00:00Z,Djurgarden,Halmstad,0:0,1:0,1,0,1,H,82,82
+sweden1,Allsvenskan,Sweden,2023,2023-10-01,13:00,2023-10-01T13:00:00Z,Sirius,Degerfors,0:1,3:2,3,2,5,H,48,"48,58,91,95,99"
+sweden1,Allsvenskan,Sweden,2023,2023-10-01,15:30,2023-10-01T15:30:00Z,Hammarby,Goteborg,0:0,1:1,1,1,2,D,53,"53,92"
+sweden1,Allsvenskan,Sweden,2023,2023-10-01,13:00,2023-10-01T13:00:00Z,Hacken,AIK,0:0,2:0,2,0,2,H,63,"63,77"
+sweden1,Allsvenskan,Sweden,2023,2023-10-01,15:30,2023-10-01T15:30:00Z,Mjallby,Varnamo,2:1,2:3,2,3,5,A,8,"8,17,38,74,87"
+sweden1,Allsvenskan,Sweden,2023,2023-10-02,17:10,2023-10-02T17:10:00Z,Malmo FF,Brommapojkarna,2:0,2:1,2,1,3,H,8,"8,13,51"
+sweden1,Allsvenskan,Sweden,2023,2023-10-02,17:00,2023-10-02T17:00:00Z,Elfsborg,Varberg,2:1,2:1,2,1,3,H,19,"19,31,43"
+sweden1,Allsvenskan,Sweden,2023,2023-10-07,13:00,2023-10-07T13:00:00Z,AIK,Mjallby,1:0,1:0,1,0,1,H,20,20
+sweden1,Allsvenskan,Sweden,2023,2023-10-07,13:00,2023-10-07T13:00:00Z,Halmstad,Degerfors,0:0,0:0,0,0,0,D,,
+sweden1,Allsvenskan,Sweden,2023,2023-10-07,15:30,2023-10-07T15:30:00Z,Goteborg,Sirius,0:0,0:1,0,1,1,A,54,54
+sweden1,Allsvenskan,Sweden,2023,2023-10-08,13:00,2023-10-08T13:00:00Z,Brommapojkarna,Elfsborg,0:0,0:3,0,3,3,A,76,"76,86,91"
+sweden1,Allsvenskan,Sweden,2023,2023-10-08,13:00,2023-10-08T13:00:00Z,Varnamo,Norrkoping,0:1,2:1,2,1,3,H,25,"25,52,70"
+sweden1,Allsvenskan,Sweden,2023,2023-10-08,15:30,2023-10-08T15:30:00Z,Varberg,Djurgarden,0:0,0:1,0,1,1,A,46,46
+sweden1,Allsvenskan,Sweden,2023,2023-10-08,13:00,2023-10-08T13:00:00Z,Kalmar,Malmo FF,0:0,1:0,1,0,1,H,95,95
+sweden1,Allsvenskan,Sweden,2023,2023-10-08,15:30,2023-10-08T15:30:00Z,Hammarby,Hacken,1:0,2:2,2,2,4,D,44,"44,61,69,95"
+sweden1,Allsvenskan,Sweden,2023,2023-10-21,13:00,2023-10-21T13:00:00Z,Degerfors,Kalmar,0:3,1:3,1,3,4,A,14,"14,40,45,46"
+sweden1,Allsvenskan,Sweden,2023,2023-10-21,15:30,2023-10-21T15:30:00Z,Sirius,Brommapojkarna,1:1,3:2,3,2,5,H,19,"19,35,53,61,80"
+sweden1,Allsvenskan,Sweden,2023,2023-10-22,13:00,2023-10-22T13:00:00Z,Halmstad,Mjallby,1:0,1:1,1,1,2,D,36,"36,75"
+sweden1,Allsvenskan,Sweden,2023,2023-10-22,15:30,2023-10-22T15:30:00Z,Malmo FF,Varberg,1:0,5:0,5,0,5,H,35,"35,61,66,76,92"
+sweden1,Allsvenskan,Sweden,2023,2023-10-22,13:00,2023-10-22T13:00:00Z,Djurgarden,Hammarby,0:0,0:0,0,0,0,D,,
+sweden1,Allsvenskan,Sweden,2023,2023-10-22,15:30,2023-10-22T15:30:00Z,Hacken,Norrkoping,2:1,4:1,4,1,5,H,11,"11,22,44,63,77"
+sweden1,Allsvenskan,Sweden,2023,2023-10-23,17:10,2023-10-23T17:10:00Z,Elfsborg,AIK,2:0,3:0,3,0,3,H,14,"14,37,79"
+sweden1,Allsvenskan,Sweden,2023,2023-10-23,17:00,2023-10-23T17:00:00Z,Varnamo,Goteborg,0:1,3:1,3,1,4,H,19,"19,52,63,77"
+sweden1,Allsvenskan,Sweden,2023,2023-10-28,15:30,2023-10-28T15:30:00Z,Varberg,Degerfors,1:1,1:1,1,1,2,D,36,"36,46"
+sweden1,Allsvenskan,Sweden,2023,2023-10-28,13:00,2023-10-28T13:00:00Z,Brommapojkarna,Djurgarden,0:1,1:2,1,2,3,A,33,"33,58,79"
+sweden1,Allsvenskan,Sweden,2023,2023-10-29,16:30,2023-10-29T16:30:00Z,AIK,Halmstad,0:1,1:1,1,1,2,D,46,"46,75"
+sweden1,Allsvenskan,Sweden,2023,2023-10-29,14:00,2023-10-29T14:00:00Z,Kalmar,Varnamo,0:1,1:3,1,3,4,A,2,"2,52,69,70"
+sweden1,Allsvenskan,Sweden,2023,2023-10-29,14:00,2023-10-29T14:00:00Z,Mjallby,Hacken,0:0,2:1,2,1,3,H,50,"50,62,80"
+sweden1,Allsvenskan,Sweden,2023,2023-10-29,14:00,2023-10-29T14:00:00Z,Norrkoping,Malmo FF,0:0,0:1,0,1,1,A,60,60
+sweden1,Allsvenskan,Sweden,2023,2023-10-30,18:00,2023-10-30T18:00:00Z,Hammarby,Sirius,1:0,2:2,2,2,4,D,40,"40,60,92,95"
+sweden1,Allsvenskan,Sweden,2023,2023-10-30,18:10,2023-10-30T18:10:00Z,Goteborg,Elfsborg,0:1,1:2,1,2,3,A,32,"32,76,83"
+sweden1,Allsvenskan,Sweden,2023,2023-11-04,16:30,2023-11-04T16:30:00Z,Djurgarden,Sirius,1:1,2:4,2,4,6,A,22,"22,41,48,52,61,67"
+sweden1,Allsvenskan,Sweden,2023,2023-11-04,14:00,2023-11-04T14:00:00Z,Varnamo,Hammarby,0:0,0:0,0,0,0,D,,
+sweden1,Allsvenskan,Sweden,2023,2023-11-05,14:00,2023-11-05T14:00:00Z,Hacken,Malmo FF,1:1,4:2,4,2,6,H,20,"20,26,59,62,81,85"
+sweden1,Allsvenskan,Sweden,2023,2023-11-05,14:00,2023-11-05T14:00:00Z,Halmstad,Kalmar,1:0,3:0,3,0,3,H,42,"42,51,61"
+sweden1,Allsvenskan,Sweden,2023,2023-11-05,16:30,2023-11-05T16:30:00Z,Mjallby,Brommapojkarna,0:1,1:2,1,2,3,A,44,"44,91,94"
+sweden1,Allsvenskan,Sweden,2023,2023-11-05,16:30,2023-11-05T16:30:00Z,Elfsborg,Degerfors,0:1,2:2,2,2,4,D,39,"39,59,79,95"
+sweden1,Allsvenskan,Sweden,2023,2023-11-06,18:00,2023-11-06T18:00:00Z,Norrkoping,Varberg,0:2,4:3,4,3,7,H,44,"44,47,51,70,80,83,90"
+sweden1,Allsvenskan,Sweden,2023,2023-11-06,18:10,2023-11-06T18:10:00Z,Goteborg,AIK,1:0,1:1,1,1,2,D,30,"30,67"
+sweden1,Allsvenskan,Sweden,2023,2023-11-12,14:00,2023-11-12T14:00:00Z,Varberg,Goteborg,0:0,1:2,1,2,3,A,64,"64,74,95"
+sweden1,Allsvenskan,Sweden,2023,2023-11-12,14:00,2023-11-12T14:00:00Z,AIK,Varnamo,3:0,3:1,3,1,4,H,17,"17,19,31,56"
+sweden1,Allsvenskan,Sweden,2023,2023-11-12,14:00,2023-11-12T14:00:00Z,Kalmar,Djurgarden,0:0,2:1,2,1,3,H,58,"58,75,95"
+sweden1,Allsvenskan,Sweden,2023,2023-11-12,14:00,2023-11-12T14:00:00Z,Sirius,Norrkoping,0:0,2:0,2,0,2,H,53,"53,70"
+sweden1,Allsvenskan,Sweden,2023,2023-11-12,14:00,2023-11-12T14:00:00Z,Malmo FF,Elfsborg,0:0,1:0,1,0,1,H,57,57
+sweden1,Allsvenskan,Sweden,2023,2023-11-12,14:00,2023-11-12T14:00:00Z,Hammarby,Halmstad,1:1,2:2,2,2,4,D,10,"10,43,65,69"
+sweden1,Allsvenskan,Sweden,2023,2023-11-12,14:00,2023-11-12T14:00:00Z,Degerfors,Mjallby,0:0,1:2,1,2,3,A,51,"51,65,91"
+sweden1,Allsvenskan,Sweden,2023,2023-11-12,14:00,2023-11-12T14:00:00Z,Brommapojkarna,Hacken,0:1,2:1,2,1,3,H,44,"44,51,53"
+sweden1,Allsvenskan,Sweden,2024,2024-03-30,14:00,2024-03-30T14:00:00Z,Norrkoping,Malmo FF,0:3,1:5,1,5,6,A,14,"14,32,44,57,76,87"
+sweden1,Allsvenskan,Sweden,2024,2024-03-31,12:00,2024-03-31T12:00:00Z,Hammarby,Kalmar,2:1,3:1,3,1,4,H,14,"14,17,25,82"
+sweden1,Allsvenskan,Sweden,2024,2024-03-31,12:00,2024-03-31T12:00:00Z,GAIS,Brommapojkarna,0:2,0:4,0,4,4,A,11,"11,46,69,83"
+sweden1,Allsvenskan,Sweden,2024,2024-03-31,14:30,2024-03-31T14:30:00Z,Hacken,Mjallby,0:0,0:1,0,1,1,A,63,63
+sweden1,Allsvenskan,Sweden,2024,2024-04-01,14:30,2024-04-01T14:30:00Z,AIK,Vasteras SK,0:0,1:0,1,0,1,H,53,53
+sweden1,Allsvenskan,Sweden,2024,2024-04-01,14:30,2024-04-01T14:30:00Z,Elfsborg,Varnamo,2:1,2:2,2,2,4,D,11,"11,28,42,56"
+sweden1,Allsvenskan,Sweden,2024,2024-04-01,12:00,2024-04-01T12:00:00Z,Goteborg,Djurgarden,0:2,1:4,1,4,5,A,39,"39,52,72,76,84"
+sweden1,Allsvenskan,Sweden,2024,2024-04-01,12:00,2024-04-01T12:00:00Z,Sirius,Halmstad,1:0,3:0,3,0,3,H,23,"23,56,93"
+sweden1,Allsvenskan,Sweden,2024,2024-04-06,13:00,2024-04-06T13:00:00Z,Brommapojkarna,AIK,1:0,2:2,2,2,4,D,31,"31,53,70,92"
+sweden1,Allsvenskan,Sweden,2024,2024-04-06,15:30,2024-04-06T15:30:00Z,Mjallby,Norrkoping,2:0,3:0,3,0,3,H,14,"14,19,58"
+sweden1,Allsvenskan,Sweden,2024,2024-04-07,12:00,2024-04-07T12:00:00Z,Malmo FF,Hammarby,1:0,2:0,2,0,2,H,34,"34,48"
+sweden1,Allsvenskan,Sweden,2024,2024-04-07,12:00,2024-04-07T12:00:00Z,Halmstad,Goteborg,1:0,1:0,1,0,1,H,2,2
+sweden1,Allsvenskan,Sweden,2024,2024-04-07,14:30,2024-04-07T14:30:00Z,Vasteras SK,Elfsborg,0:0,0:1,0,1,1,A,63,63
+sweden1,Allsvenskan,Sweden,2024,2024-04-08,17:00,2024-04-08T17:00:00Z,Kalmar,Sirius,0:0,1:2,1,2,3,A,72,"72,85,95"
+sweden1,Allsvenskan,Sweden,2024,2024-04-08,17:10,2024-04-08T17:10:00Z,Djurgarden,Hacken,0:1,3:3,3,3,6,D,23,"23,58,64,87,89,94"
+sweden1,Allsvenskan,Sweden,2024,2024-04-08,17:00,2024-04-08T17:00:00Z,Varnamo,GAIS,1:2,1:2,1,2,3,A,17,"17,26,30"
+sweden1,Allsvenskan,Sweden,2024,2024-04-13,15:30,2024-04-13T15:30:00Z,Vasteras SK,Halmstad,0:1,0:1,0,1,1,A,4,4
+sweden1,Allsvenskan,Sweden,2024,2024-04-13,13:00,2024-04-13T13:00:00Z,Mjallby,AIK,0:0,1:1,1,1,2,D,60,"60,73"
+sweden1,Allsvenskan,Sweden,2024,2024-04-14,12:00,2024-04-14T12:00:00Z,Kalmar,Goteborg,0:0,0:1,0,1,1,A,46,46
+sweden1,Allsvenskan,Sweden,2024,2024-04-14,12:00,2024-04-14T12:00:00Z,Norrkoping,GAIS,0:0,1:0,1,0,1,H,69,69
+sweden1,Allsvenskan,Sweden,2024,2024-04-14,14:30,2024-04-14T14:30:00Z,Djurgarden,Sirius,1:0,2:0,2,0,2,H,16,"16,72"
+sweden1,Allsvenskan,Sweden,2024,2024-04-15,17:00,2024-04-15T17:00:00Z,Hacken,Brommapojkarna,2:2,4:3,4,3,7,H,3,"3,16,25,35,57,60,69"
+sweden1,Allsvenskan,Sweden,2024,2024-04-15,17:00,2024-04-15T17:00:00Z,Varnamo,Malmo FF,0:2,0:4,0,4,4,A,6,"6,33,51,78"
+sweden1,Allsvenskan,Sweden,2024,2024-04-15,17:10,2024-04-15T17:10:00Z,Hammarby,Elfsborg,0:0,3:0,3,0,3,H,49,"49,69,76"
+sweden1,Allsvenskan,Sweden,2024,2024-04-20,13:00,2024-04-20T13:00:00Z,Goteborg,Norrkoping,1:1,1:1,1,1,2,D,33,"33,40"
+sweden1,Allsvenskan,Sweden,2024,2024-04-20,13:00,2024-04-20T13:00:00Z,Sirius,Varnamo,0:1,0:1,0,1,1,A,5,5
+sweden1,Allsvenskan,Sweden,2024,2024-04-20,15:30,2024-04-20T15:30:00Z,Malmo FF,Vasteras SK,0:0,1:0,1,0,1,H,82,82
+sweden1,Allsvenskan,Sweden,2024,2024-04-21,12:00,2024-04-21T12:00:00Z,AIK,Djurgarden,0:0,2:0,2,0,2,H,57,"57,75"
+sweden1,Allsvenskan,Sweden,2024,2024-04-21,12:00,2024-04-21T12:00:00Z,GAIS,Mjallby,0:0,2:1,2,1,3,H,77,"77,80,83"
+sweden1,Allsvenskan,Sweden,2024,2024-04-21,14:30,2024-04-21T14:30:00Z,Halmstad,Brommapojkarna,0:1,0:2,0,2,2,A,2,"2,62"
+sweden1,Allsvenskan,Sweden,2024,2024-04-21,14:30,2024-04-21T14:30:00Z,Hacken,Hammarby,0:1,2:1,2,1,3,H,30,"30,62,87"
+sweden1,Allsvenskan,Sweden,2024,2024-04-22,17:00,2024-04-22T17:00:00Z,Elfsborg,Kalmar,0:1,1:2,1,2,3,A,38,"38,47,55"
+sweden1,Allsvenskan,Sweden,2024,2024-04-24,17:00,2024-04-24T17:00:00Z,Goteborg,Hacken,0:1,0:1,0,1,1,A,51,51
+sweden1,Allsvenskan,Sweden,2024,2024-04-24,17:00,2024-04-24T17:00:00Z,Brommapojkarna,Sirius,0:0,1:1,1,1,2,D,51,"51,59"
+sweden1,Allsvenskan,Sweden,2024,2024-04-24,17:00,2024-04-24T17:00:00Z,AIK,Varnamo,2:0,2:0,2,0,2,H,19,"19,45"
+sweden1,Allsvenskan,Sweden,2024,2024-04-25,17:00,2024-04-25T17:00:00Z,Halmstad,Hammarby,1:0,2:1,2,1,3,H,45,"45,52,90"
+sweden1,Allsvenskan,Sweden,2024,2024-04-25,17:00,2024-04-25T17:00:00Z,Kalmar,GAIS,1:1,2:3,2,3,5,A,6,"6,40,55,87,91"
+sweden1,Allsvenskan,Sweden,2024,2024-04-25,17:00,2024-04-25T17:00:00Z,Norrkoping,Elfsborg,0:2,4:2,4,2,6,H,30,"30,47,56,61,74,84"
+sweden1,Allsvenskan,Sweden,2024,2024-04-25,17:00,2024-04-25T17:00:00Z,Djurgarden,Malmo FF,0:0,0:1,0,1,1,A,94,94
+sweden1,Allsvenskan,Sweden,2024,2024-04-25,17:00,2024-04-25T17:00:00Z,Vasteras SK,Mjallby,1:1,2:1,2,1,3,H,17,"17,34,76"
+sweden1,Allsvenskan,Sweden,2024,2024-04-28,14:30,2024-04-28T14:30:00Z,Djurgarden,GAIS,0:0,1:0,1,0,1,H,54,54
+sweden1,Allsvenskan,Sweden,2024,2024-04-28,14:30,2024-04-28T14:30:00Z,Hacken,Norrkoping,0:1,1:2,1,2,3,A,25,"25,59,63"
+sweden1,Allsvenskan,Sweden,2024,2024-04-28,12:00,2024-04-28T12:00:00Z,Malmo FF,AIK,3:0,5:0,5,0,5,H,15,"15,32,46,57,71"
+sweden1,Allsvenskan,Sweden,2024,2024-04-28,12:00,2024-04-28T12:00:00Z,Varnamo,Halmstad,0:3,1:3,1,3,4,A,5,"5,6,44,73"
+sweden1,Allsvenskan,Sweden,2024,2024-04-29,17:00,2024-04-29T17:00:00Z,Elfsborg,Sirius,1:0,2:0,2,0,2,H,50,"50,59"
+sweden1,Allsvenskan,Sweden,2024,2024-04-29,17:00,2024-04-29T17:00:00Z,Brommapojkarna,Goteborg,0:1,0:3,0,3,3,A,5,"5,64,83"
+sweden1,Allsvenskan,Sweden,2024,2024-04-29,17:00,2024-04-29T17:00:00Z,Mjallby,Kalmar,2:2,3:2,3,2,5,H,18,"18,22,34,43,93"
+sweden1,Allsvenskan,Sweden,2024,2024-04-29,17:10,2024-04-29T17:10:00Z,Hammarby,Vasteras SK,1:0,2:1,2,1,3,H,19,"19,59,63"
+sweden1,Allsvenskan,Sweden,2024,2024-05-04,13:00,2024-05-04T13:00:00Z,Mjallby,Brommapojkarna,1:0,1:1,1,1,2,D,19,"19,88"
+sweden1,Allsvenskan,Sweden,2024,2024-05-04,15:30,2024-05-04T15:30:00Z,Sirius,Hacken,0:3,0:3,0,3,3,A,6,"6,17,27"
+sweden1,Allsvenskan,Sweden,2024,2024-05-04,13:00,2024-05-04T13:00:00Z,Kalmar,Halmstad,1:2,5:2,5,2,7,H,16,"16,24,34,61,62,73,88"
+sweden1,Allsvenskan,Sweden,2024,2024-05-05,14:30,2024-05-05T14:30:00Z,AIK,Norrkoping,3:0,6:2,6,2,8,H,15,"15,37,46,48,52,69,76,85"
+sweden1,Allsvenskan,Sweden,2024,2024-05-05,12:00,2024-05-05T12:00:00Z,Vasteras SK,Djurgarden,0:1,0:2,0,2,2,A,31,"31,54"
+sweden1,Allsvenskan,Sweden,2024,2024-05-05,14:30,2024-05-05T14:30:00Z,Hammarby,Varnamo,0:0,1:2,1,2,3,A,49,"49,64,68"
+sweden1,Allsvenskan,Sweden,2024,2024-05-05,12:00,2024-05-05T12:00:00Z,Elfsborg,Malmo FF,1:0,3:1,3,1,4,H,34,"34,63,74,80"
+sweden1,Allsvenskan,Sweden,2024,2024-05-06,17:10,2024-05-06T17:10:00Z,GAIS,Goteborg,1:0,2:1,2,1,3,H,33,"33,76,94"
+sweden1,Allsvenskan,Sweden,2024,2024-05-11,15:30,2024-05-11T15:30:00Z,GAIS,Vasteras SK,2:0,2:0,2,0,2,H,4,"4,41"
+sweden1,Allsvenskan,Sweden,2024,2024-05-11,13:00,2024-05-11T13:00:00Z,Halmstad,Mjallby,0:3,1:3,1,3,4,A,7,"7,14,37,71"
+sweden1,Allsvenskan,Sweden,2024,2024-05-11,13:00,2024-05-11T13:00:00Z,AIK,Sirius,0:1,1:3,1,3,4,A,25,"25,53,63,96"
+sweden1,Allsvenskan,Sweden,2024,2024-05-12,12:00,2024-05-12T12:00:00Z,Hacken,Kalmar,1:1,3:1,3,1,4,H,36,"36,41,52,55"
+sweden1,Allsvenskan,Sweden,2024,2024-05-12,14:30,2024-05-12T14:30:00Z,Varnamo,Brommapojkarna,1:0,1:1,1,1,2,D,43,"43,90"
+sweden1,Allsvenskan,Sweden,2024,2024-05-12,12:00,2024-05-12T12:00:00Z,Norrkoping,Hammarby,1:1,1:2,1,2,3,A,16,"16,33,74"
+sweden1,Allsvenskan,Sweden,2024,2024-05-12,14:30,2024-05-12T14:30:00Z,Djurgarden,Elfsborg,0:0,2:0,2,0,2,H,47,"47,70"
+sweden1,Allsvenskan,Sweden,2024,2024-05-13,17:10,2024-05-13T17:10:00Z,Goteborg,Malmo FF,0:2,0:3,0,3,3,A,34,"34,42,88"
+sweden1,Allsvenskan,Sweden,2024,2024-05-15,17:00,2024-05-15T17:00:00Z,Mjallby,Hammarby,3:0,3:0,3,0,3,H,24,"24,25,43"
+sweden1,Allsvenskan,Sweden,2024,2024-05-15,17:00,2024-05-15T17:00:00Z,Elfsborg,AIK,3:0,6:1,6,1,7,H,6,"6,18,46,51,60,73,89"
+sweden1,Allsvenskan,Sweden,2024,2024-05-15,17:00,2024-05-15T17:00:00Z,Vasteras SK,Varnamo,0:1,0:2,0,2,2,A,47,"47,51"
+sweden1,Allsvenskan,Sweden,2024,2024-05-15,17:00,2024-05-15T17:00:00Z,Halmstad,Hacken,2:0,3:0,3,0,3,H,22,"22,44,46"
+sweden1,Allsvenskan,Sweden,2024,2024-05-16,17:00,2024-05-16T17:00:00Z,Sirius,Goteborg,1:0,2:2,2,2,4,D,35,"35,63,70,75"
+sweden1,Allsvenskan,Sweden,2024,2024-05-16,17:00,2024-05-16T17:00:00Z,Brommapojkarna,Djurgarden,0:1,0:5,0,5,5,A,3,"3,53,57,80,85"
+sweden1,Allsvenskan,Sweden,2024,2024-05-16,17:00,2024-05-16T17:00:00Z,Kalmar,Norrkoping,0:0,1:1,1,1,2,D,49,"49,52"
+sweden1,Allsvenskan,Sweden,2024,2024-05-16,17:00,2024-05-16T17:00:00Z,Malmo FF,GAIS,0:0,1:0,1,0,1,H,84,84
+sweden1,Allsvenskan,Sweden,2024,2024-05-19,14:30,2024-05-19T14:30:00Z,GAIS,Elfsborg,2:1,2:1,2,1,3,H,4,"4,18,40"
+sweden1,Allsvenskan,Sweden,2024,2024-05-19,14:30,2024-05-19T14:30:00Z,Varnamo,Kalmar,0:2,0:2,0,2,2,A,31,"31,35"
+sweden1,Allsvenskan,Sweden,2024,2024-05-19,12:00,2024-05-19T12:00:00Z,Brommapojkarna,Norrkoping,2:1,2:1,2,1,3,H,5,"5,25,49"
+sweden1,Allsvenskan,Sweden,2024,2024-05-19,12:00,2024-05-19T12:00:00Z,Hammarby,AIK,0:0,2:1,2,1,3,H,60,"60,74,79"
+sweden1,Allsvenskan,Sweden,2024,2024-05-20,17:10,2024-05-20T17:10:00Z,Hacken,Malmo FF,0:1,2:2,2,2,4,D,8,"8,48,76,93"
+sweden1,Allsvenskan,Sweden,2024,2024-05-20,17:00,2024-05-20T17:00:00Z,Sirius,Vasteras SK,0:0,0:0,0,0,0,D,,
+sweden1,Allsvenskan,Sweden,2024,2024-05-20,17:00,2024-05-20T17:00:00Z,Djurgarden,Halmstad,2:0,2:0,2,0,2,H,7,"7,16"
+sweden1,Allsvenskan,Sweden,2024,2024-05-21,17:00,2024-05-21T17:00:00Z,Goteborg,Mjallby,0:0,1:0,1,0,1,H,89,89
+sweden1,Allsvenskan,Sweden,2024,2024-05-24,17:00,2024-05-24T17:00:00Z,Malmo FF,Kalmar,4:0,5:0,5,0,5,H,4,"4,7,31,40,55"
+sweden1,Allsvenskan,Sweden,2024,2024-05-24,17:00,2024-05-24T17:00:00Z,Elfsborg,Halmstad,0:0,2:0,2,0,2,H,49,"49,89"
+sweden1,Allsvenskan,Sweden,2024,2024-05-25,14:00,2024-05-25T14:00:00Z,GAIS,Hacken,2:0,3:0,3,0,3,H,4,"4,47,57"
+sweden1,Allsvenskan,Sweden,2024,2024-05-25,15:30,2024-05-25T15:30:00Z,Mjallby,Djurgarden,0:2,1:3,1,3,4,A,11,"11,23,48,87"
+sweden1,Allsvenskan,Sweden,2024,2024-05-26,14:30,2024-05-26T14:30:00Z,Vasteras SK,Brommapojkarna,1:1,1:1,1,1,2,D,20,"20,39"
+sweden1,Allsvenskan,Sweden,2024,2024-05-26,12:00,2024-05-26T12:00:00Z,Hammarby,Sirius,1:0,3:0,3,0,3,H,44,"44,57,90"
+sweden1,Allsvenskan,Sweden,2024,2024-05-27,17:10,2024-05-27T17:10:00Z,AIK,Goteborg,1:1,5:2,5,2,7,H,26,"26,34,51,67,75,94,97"
+sweden1,Allsvenskan,Sweden,2024,2024-05-27,17:00,2024-05-27T17:00:00Z,Norrkoping,Varnamo,0:1,0:4,0,4,4,A,15,"15,69,73,92"
+sweden1,Allsvenskan,Sweden,2024,2024-05-28,17:00,2024-05-28T17:00:00Z,Malmo FF,Elfsborg,1:1,2:1,2,1,3,H,9,"9,40,57"
+sweden1,Allsvenskan,Sweden,2024,2024-05-29,17:00,2024-05-29T17:00:00Z,Mjallby,Hacken,1:0,2:1,2,1,3,H,6,"6,46,48"
+sweden1,Allsvenskan,Sweden,2024,2024-06-01,13:00,2024-06-01T13:00:00Z,Goteborg,Elfsborg,1:0,1:0,1,0,1,H,34,34
+sweden1,Allsvenskan,Sweden,2024,2024-06-01,15:30,2024-06-01T15:30:00Z,Halmstad,GAIS,2:0,4:0,4,0,4,H,1,"1,35,73,98"
+sweden1,Allsvenskan,Sweden,2024,2024-06-01,13:00,2024-06-01T13:00:00Z,Brommapojkarna,Malmo FF,1:1,2:2,2,2,4,D,23,"23,24,65,96"
+sweden1,Allsvenskan,Sweden,2024,2024-06-01,15:30,2024-06-01T15:30:00Z,Sirius,Norrkoping,3:0,5:1,5,1,6,H,12,"12,19,23,65,71,77"
+sweden1,Allsvenskan,Sweden,2024,2024-06-02,14:30,2024-06-02T14:30:00Z,Hacken,AIK,2:0,4:1,4,1,5,H,21,"21,42,50,53,57"
+sweden1,Allsvenskan,Sweden,2024,2024-06-02,12:00,2024-06-02T12:00:00Z,Kalmar,Vasteras SK,0:1,0:4,0,4,4,A,16,"16,55,62,89"
+sweden1,Allsvenskan,Sweden,2024,2024-06-02,12:00,2024-06-02T12:00:00Z,Djurgarden,Hammarby,0:2,0:3,0,3,3,A,15,"15,28,69"
+sweden1,Allsvenskan,Sweden,2024,2024-06-02,14:30,2024-06-02T14:30:00Z,Varnamo,Mjallby,0:1,1:2,1,2,3,A,1,"1,64,73"
+sweden1,Allsvenskan,Sweden,2024,2024-07-06,13:00,2024-07-06T13:00:00Z,Elfsborg,Brommapojkarna,1:0,3:0,3,0,3,H,30,"30,82,87"
+sweden1,Allsvenskan,Sweden,2024,2024-07-06,13:00,2024-07-06T13:00:00Z,Mjallby,Sirius,0:0,3:2,3,2,5,H,51,"51,63,68,84,97"
+sweden1,Allsvenskan,Sweden,2024,2024-07-07,14:30,2024-07-07T14:30:00Z,Malmo FF,Halmstad,2:1,5:1,5,1,6,H,22,"22,29,37,74,85,93"
+sweden1,Allsvenskan,Sweden,2024,2024-07-07,12:00,2024-07-07T12:00:00Z,AIK,Kalmar,0:1,1:2,1,2,3,A,34,"34,63,75"
+sweden1,Allsvenskan,Sweden,2024,2024-07-07,12:00,2024-07-07T12:00:00Z,Varnamo,Goteborg,0:0,2:0,2,0,2,H,53,"53,57"
+sweden1,Allsvenskan,Sweden,2024,2024-07-07,14:30,2024-07-07T14:30:00Z,GAIS,Hammarby,0:0,0:0,0,0,0,D,,
+sweden1,Allsvenskan,Sweden,2024,2024-07-08,17:00,2024-07-08T17:00:00Z,Vasteras SK,Hacken,1:1,1:2,1,2,3,A,4,"4,32,84"
+sweden1,Allsvenskan,Sweden,2024,2024-07-08,17:00,2024-07-08T17:00:00Z,Norrkoping,Djurgarden,0:1,1:3,1,3,4,A,13,"13,60,63,68"
+sweden1,Allsvenskan,Sweden,2024,2024-07-13,15:30,2024-07-13T15:30:00Z,Sirius,GAIS,1:0,3:1,3,1,4,H,40,"40,51,55,92"
+sweden1,Allsvenskan,Sweden,2024,2024-07-13,13:00,2024-07-13T13:00:00Z,Mjallby,Malmo FF,1:0,2:1,2,1,3,H,33,"33,46,79"
+sweden1,Allsvenskan,Sweden,2024,2024-07-14,14:30,2024-07-14T14:30:00Z,Vasteras SK,Norrkoping,0:0,2:1,2,1,3,H,52,"52,55,90"
+sweden1,Allsvenskan,Sweden,2024,2024-07-14,14:30,2024-07-14T14:30:00Z,Kalmar,Brommapojkarna,0:0,0:1,0,1,1,A,73,73
+sweden1,Allsvenskan,Sweden,2024,2024-07-14,12:00,2024-07-14T12:00:00Z,Djurgarden,Varnamo,1:0,1:0,1,0,1,H,17,17
+sweden1,Allsvenskan,Sweden,2024,2024-07-14,14:30,2024-07-14T14:30:00Z,Hacken,Elfsborg,2:1,3:5,3,5,8,A,22,"22,26,47,48,66,90,92,95"
+sweden1,Allsvenskan,Sweden,2024,2024-07-15,17:00,2024-07-15T17:00:00Z,Hammarby,Goteborg,0:1,0:1,0,1,1,A,23,23
+sweden1,Allsvenskan,Sweden,2024,2024-07-15,17:00,2024-07-15T17:00:00Z,Halmstad,AIK,0:1,1:2,1,2,3,A,14,"14,57,83"
+sweden1,Allsvenskan,Sweden,2024,2024-07-19,17:00,2024-07-19T17:00:00Z,Sirius,Malmo FF,2:0,3:4,3,4,7,A,34,"34,46,60,72,78,83,87"
+sweden1,Allsvenskan,Sweden,2024,2024-07-20,13:00,2024-07-20T13:00:00Z,Kalmar,Djurgarden,1:1,2:1,2,1,3,H,30,"30,56,68"
+sweden1,Allsvenskan,Sweden,2024,2024-07-20,13:00,2024-07-20T13:00:00Z,Varnamo,Hacken,0:2,2:2,2,2,4,D,7,"7,14,52,98"
+sweden1,Allsvenskan,Sweden,2024,2024-07-20,15:30,2024-07-20T15:30:00Z,Brommapojkarna,Hammarby,0:0,0:2,0,2,2,A,54,"54,72"
+sweden1,Allsvenskan,Sweden,2024,2024-07-21,12:00,2024-07-21T12:00:00Z,Norrkoping,Halmstad,1:0,1:0,1,0,1,H,27,27
+sweden1,Allsvenskan,Sweden,2024,2024-07-21,14:30,2024-07-21T14:30:00Z,Goteborg,Vasteras SK,0:0,1:1,1,1,2,D,48,"48,99"
+sweden1,Allsvenskan,Sweden,2024,2024-07-21,14:30,2024-07-21T14:30:00Z,Elfsborg,Mjallby,2:1,3:1,3,1,4,H,1,"1,27,42,51"
+sweden1,Allsvenskan,Sweden,2024,2024-07-22,17:00,2024-07-22T17:00:00Z,GAIS,AIK,1:0,2:0,2,0,2,H,40,"40,81"
+sweden1,Allsvenskan,Sweden,2024,2024-07-27,15:30,2024-07-27T15:30:00Z,Malmo FF,Sirius,0:0,0:1,0,1,1,A,51,51
+sweden1,Allsvenskan,Sweden,2024,2024-07-27,18:00,2024-07-27T18:00:00Z,Halmstad,Varnamo,0:0,1:0,1,0,1,H,63,63
+sweden1,Allsvenskan,Sweden,2024,2024-07-27,15:30,2024-07-27T15:30:00Z,Goteborg,Brommapojkarna,1:1,3:4,3,4,7,A,2,"2,47,52,64,73,75,88"
+sweden1,Allsvenskan,Sweden,2024,2024-07-27,13:00,2024-07-27T13:00:00Z,Norrkoping,Kalmar,1:0,2:0,2,0,2,H,17,"17,66"
+sweden1,Allsvenskan,Sweden,2024,2024-07-28,14:30,2024-07-28T14:30:00Z,Hammarby,Mjallby,0:0,3:0,3,0,3,H,50,"50,59,87"
+sweden1,Allsvenskan,Sweden,2024,2024-07-28,14:30,2024-07-28T14:30:00Z,Hacken,Vasteras SK,2:0,4:0,4,0,4,H,3,"3,23,60,89"
+sweden1,Allsvenskan,Sweden,2024,2024-07-28,14:30,2024-07-28T14:30:00Z,Elfsborg,Djurgarden,1:1,1:2,1,2,3,A,36,"36,46,77"
+sweden1,Allsvenskan,Sweden,2024,2024-07-29,17:00,2024-07-29T17:00:00Z,AIK,GAIS,0:1,0:1,0,1,1,A,3,3
+sweden1,Allsvenskan,Sweden,2024,2024-08-03,15:30,2024-08-03T15:30:00Z,Brommapojkarna,Halmstad,3:1,4:1,4,1,5,H,1,"1,26,36,45,85"
+sweden1,Allsvenskan,Sweden,2024,2024-08-03,13:00,2024-08-03T13:00:00Z,GAIS,Norrkoping,0:0,0:1,0,1,1,A,53,53
+sweden1,Allsvenskan,Sweden,2024,2024-08-03,13:00,2024-08-03T13:00:00Z,Vasteras SK,AIK,1:2,1:2,1,2,3,A,25,"25,34,41"
+sweden1,Allsvenskan,Sweden,2024,2024-08-04,12:00,2024-08-04T12:00:00Z,Varnamo,Sirius,0:2,2:4,2,4,6,A,10,"10,36,51,63,69,84"
+sweden1,Allsvenskan,Sweden,2024,2024-08-04,14:30,2024-08-04T14:30:00Z,Kalmar,Hammarby,0:1,1:4,1,4,5,A,29,"29,62,66,83,92"
+sweden1,Allsvenskan,Sweden,2024,2024-08-04,12:00,2024-08-04T12:00:00Z,Djurgarden,Goteborg,0:0,1:1,1,1,2,D,59,"59,92"
+sweden1,Allsvenskan,Sweden,2024,2024-08-10,13:00,2024-08-10T13:00:00Z,Halmstad,Malmo FF,0:1,0:1,0,1,1,A,31,31
+sweden1,Allsvenskan,Sweden,2024,2024-08-10,15:30,2024-08-10T15:30:00Z,Goteborg,Varnamo,0:0,0:0,0,0,0,D,,
+sweden1,Allsvenskan,Sweden,2024,2024-08-10,13:00,2024-08-10T13:00:00Z,Norrkoping,Vasteras SK,0:0,2:1,2,1,3,H,51,"51,90,96"
+sweden1,Allsvenskan,Sweden,2024,2024-08-11,14:00,2024-08-11T14:00:00Z,Sirius,Kalmar,0:0,3:1,3,1,4,H,47,"47,52,57,77"
+sweden1,Allsvenskan,Sweden,2024,2024-08-11,14:00,2024-08-11T14:00:00Z,Elfsborg,GAIS,2:1,2:1,2,1,3,H,8,"8,14,30"
+sweden1,Allsvenskan,Sweden,2024,2024-08-11,14:00,2024-08-11T14:00:00Z,AIK,Mjallby,0:0,1:0,1,0,1,H,56,56
+sweden1,Allsvenskan,Sweden,2024,2024-08-12,17:00,2024-08-12T17:00:00Z,Hammarby,Brommapojkarna,3:1,3:3,3,3,6,D,5,"5,10,25,30,49,72"
+sweden1,Allsvenskan,Sweden,2024,2024-08-17,13:00,2024-08-17T13:00:00Z,Varnamo,Hammarby,0:1,0:3,0,3,3,A,2,"2,63,88"
+sweden1,Allsvenskan,Sweden,2024,2024-08-17,13:00,2024-08-17T13:00:00Z,Goteborg,Sirius,0:0,1:1,1,1,2,D,52,"52,72"
+sweden1,Allsvenskan,Sweden,2024,2024-08-17,15:30,2024-08-17T15:30:00Z,Vasteras SK,Kalmar,0:1,2:1,2,1,3,H,50,"50,62,97"
+sweden1,Allsvenskan,Sweden,2024,2024-08-17,13:00,2024-08-17T13:00:00Z,Malmo FF,Norrkoping,1:1,2:1,2,1,3,H,21,"21,30,78"
+sweden1,Allsvenskan,Sweden,2024,2024-08-18,12:00,2024-08-18T12:00:00Z,Mjallby,Elfsborg,1:1,1:1,1,1,2,D,16,"16,26"
+sweden1,Allsvenskan,Sweden,2024,2024-08-18,14:30,2024-08-18T14:30:00Z,GAIS,Halmstad,2:0,3:1,3,1,4,H,23,"23,30,54,95"
+sweden1,Allsvenskan,Sweden,2024,2024-08-18,12:00,2024-08-18T12:00:00Z,Djurgarden,AIK,0:1,0:2,0,2,2,A,39,"39,63"
+sweden1,Allsvenskan,Sweden,2024,2024-08-18,12:00,2024-08-18T12:00:00Z,Brommapojkarna,Hacken,0:1,1:3,1,3,4,A,40,"40,54,82,85"
+sweden1,Allsvenskan,Sweden,2024,2024-08-24,13:00,2024-08-24T13:00:00Z,Kalmar,Malmo FF,0:1,2:2,2,2,4,D,9,"9,53,63,77"
+sweden1,Allsvenskan,Sweden,2024,2024-08-25,14:30,2024-08-25T14:30:00Z,Hacken,Varnamo,1:0,1:1,1,1,2,D,27,"27,74"
+sweden1,Allsvenskan,Sweden,2024,2024-08-25,12:00,2024-08-25T12:00:00Z,Elfsborg,Goteborg,1:0,3:1,3,1,4,H,33,"33,58,66,87"
+sweden1,Allsvenskan,Sweden,2024,2024-08-25,14:30,2024-08-25T14:30:00Z,AIK,Brommapojkarna,2:1,2:1,2,1,3,H,10,"10,34,49"
+sweden1,Allsvenskan,Sweden,2024,2024-08-25,12:00,2024-08-25T12:00:00Z,Sirius,Djurgarden,0:0,0:1,0,1,1,A,46,46
+sweden1,Allsvenskan,Sweden,2024,2024-08-26,17:00,2024-08-26T17:00:00Z,Hammarby,GAIS,0:0,0:0,0,0,0,D,,
+sweden1,Allsvenskan,Sweden,2024,2024-08-26,17:00,2024-08-26T17:00:00Z,Halmstad,Vasteras SK,0:1,0:1,0,1,1,A,19,19
+sweden1,Allsvenskan,Sweden,2024,2024-08-26,17:00,2024-08-26T17:00:00Z,Norrkoping,Mjallby,0:2,1:2,1,2,3,A,14,"14,29,69"
+sweden1,Allsvenskan,Sweden,2024,2024-08-31,15:30,2024-08-31T15:30:00Z,Mjallby,Halmstad,3:1,3:1,3,1,4,H,1,"1,14,28,40"
+sweden1,Allsvenskan,Sweden,2024,2024-08-31,13:00,2024-08-31T13:00:00Z,GAIS,Kalmar,1:1,1:1,1,1,2,D,2,"2,33"
+sweden1,Allsvenskan,Sweden,2024,2024-08-31,15:30,2024-08-31T15:30:00Z,Vasteras SK,Sirius,1:1,1:2,1,2,3,A,11,"11,37,55"
+sweden1,Allsvenskan,Sweden,2024,2024-08-31,13:00,2024-08-31T13:00:00Z,Varnamo,AIK,0:1,0:1,0,1,1,A,4,4
+sweden1,Allsvenskan,Sweden,2024,2024-09-01,14:30,2024-09-01T14:30:00Z,Goteborg,Hammarby,0:0,0:1,0,1,1,A,101,101
+sweden1,Allsvenskan,Sweden,2024,2024-09-01,12:00,2024-09-01T12:00:00Z,Brommapojkarna,Elfsborg,2:1,3:3,3,3,6,D,7,"7,28,34,68,85,91"
+sweden1,Allsvenskan,Sweden,2024,2024-09-01,14:30,2024-09-01T14:30:00Z,Norrkoping,Hacken,1:0,3:3,3,3,6,D,25,"25,47,49,54,74,95"
+sweden1,Allsvenskan,Sweden,2024,2024-09-01,12:00,2024-09-01T12:00:00Z,Malmo FF,Djurgarden,3:0,4:0,4,0,4,H,9,"9,20,22,80"
+sweden1,Allsvenskan,Sweden,2024,2024-09-14,13:00,2024-09-14T13:00:00Z,Vasteras SK,GAIS,0:3,2:3,2,3,5,A,20,"20,37,42,57,85"
+sweden1,Allsvenskan,Sweden,2024,2024-09-15,12:00,2024-09-15T12:00:00Z,Djurgarden,Mjallby,1:1,1:1,1,1,2,D,36,"36,42"
+sweden1,Allsvenskan,Sweden,2024,2024-09-15,12:00,2024-09-15T12:00:00Z,AIK,Malmo FF,0:0,0:0,0,0,0,D,,
+sweden1,Allsvenskan,Sweden,2024,2024-09-15,14:30,2024-09-15T14:30:00Z,Halmstad,Elfsborg,0:1,0:1,0,1,1,A,3,3
+sweden1,Allsvenskan,Sweden,2024,2024-09-15,14:30,2024-09-15T14:30:00Z,Hacken,Goteborg,1:2,3:3,3,3,6,D,33,"33,39,41,53,57,96"
+sweden1,Allsvenskan,Sweden,2024,2024-09-15,12:00,2024-09-15T12:00:00Z,Sirius,Brommapojkarna,1:1,3:2,3,2,5,H,13,"13,25,47,65,77"
+sweden1,Allsvenskan,Sweden,2024,2024-09-15,14:30,2024-09-15T14:30:00Z,Kalmar,Varnamo,1:0,3:1,3,1,4,H,2,"2,57,73,94"
+sweden1,Allsvenskan,Sweden,2024,2024-09-16,17:10,2024-09-16T17:10:00Z,Hammarby,Norrkoping,1:0,1:1,1,1,2,D,47,"47,87"
+sweden1,Allsvenskan,Sweden,2024,2024-09-18,17:00,2024-09-18T17:00:00Z,GAIS,Malmo FF,0:0,0:0,0,0,0,D,,
+sweden1,Allsvenskan,Sweden,2024,2024-09-19,17:00,2024-09-19T17:00:00Z,Hacken,Djurgarden,0:0,1:2,1,2,3,A,64,"64,75,89"
+sweden1,Allsvenskan,Sweden,2024,2024-09-19,17:00,2024-09-19T17:00:00Z,Elfsborg,Norrkoping,1:0,2:2,2,2,4,D,11,"11,55,62,73"
+sweden1,Allsvenskan,Sweden,2024,2024-09-21,15:30,2024-09-21T15:30:00Z,Brommapojkarna,Mjallby,0:0,0:0,0,0,0,D,,
+sweden1,Allsvenskan,Sweden,2024,2024-09-21,13:00,2024-09-21T13:00:00Z,Kalmar,AIK,0:0,0:1,0,1,1,A,49,49
+sweden1,Allsvenskan,Sweden,2024,2024-09-22,12:00,2024-09-22T12:00:00Z,GAIS,Djurgarden,1:0,3:0,3,0,3,H,19,"19,54,59"
+sweden1,Allsvenskan,Sweden,2024,2024-09-22,12:00,2024-09-22T12:00:00Z,Elfsborg,Hammarby,0:0,0:0,0,0,0,D,,
+sweden1,Allsvenskan,Sweden,2024,2024-09-22,12:00,2024-09-22T12:00:00Z,Varnamo,Vasteras SK,2:0,2:0,2,0,2,H,38,"38,43"
+sweden1,Allsvenskan,Sweden,2024,2024-09-22,14:30,2024-09-22T14:30:00Z,Malmo FF,Hacken,1:0,4:0,4,0,4,H,7,"7,48,80,83"
+sweden1,Allsvenskan,Sweden,2024,2024-09-23,17:00,2024-09-23T17:00:00Z,Goteborg,Halmstad,0:0,1:1,1,1,2,D,78,"78,89"
+sweden1,Allsvenskan,Sweden,2024,2024-09-25,17:00,2024-09-25T17:00:00Z,Mjallby,Varnamo,0:1,1:1,1,1,2,D,13,"13,75"
+sweden1,Allsvenskan,Sweden,2024,2024-09-25,17:00,2024-09-25T17:00:00Z,Djurgarden,Brommapojkarna,1:0,2:1,2,1,3,H,16,"16,80,88"
+sweden1,Allsvenskan,Sweden,2024,2024-09-25,17:00,2024-09-25T17:00:00Z,Sirius,AIK,0:0,0:1,0,1,1,A,62,62
+sweden1,Allsvenskan,Sweden,2024,2024-09-26,17:00,2024-09-26T17:00:00Z,Halmstad,Kalmar,1:2,2:2,2,2,4,D,7,"7,14,40,64"
+sweden1,Allsvenskan,Sweden,2024,2024-09-26,17:00,2024-09-26T17:00:00Z,Vasteras SK,Goteborg,0:1,1:1,1,1,2,D,21,"21,66"
+sweden1,Allsvenskan,Sweden,2024,2024-09-26,17:00,2024-09-26T17:00:00Z,Hammarby,Hacken,1:0,2:0,2,0,2,H,32,"32,49"
+sweden1,Allsvenskan,Sweden,2024,2024-09-29,14:30,2024-09-29T14:30:00Z,Hacken,Sirius,0:0,2:0,2,0,2,H,71,"71,79"
+sweden1,Allsvenskan,Sweden,2024,2024-09-29,12:00,2024-09-29T12:00:00Z,AIK,Hammarby,0:0,1:0,1,0,1,H,92,92
+sweden1,Allsvenskan,Sweden,2024,2024-09-29,14:30,2024-09-29T14:30:00Z,Kalmar,Elfsborg,1:2,1:3,1,3,4,A,4,"4,8,40,86"
+sweden1,Allsvenskan,Sweden,2024,2024-09-29,14:30,2024-09-29T14:30:00Z,Malmo FF,Mjallby,2:0,2:0,2,0,2,H,20,"20,31"
+sweden1,Allsvenskan,Sweden,2024,2024-09-29,12:00,2024-09-29T12:00:00Z,Varnamo,Djurgarden,0:0,1:1,1,1,2,D,81,"81,94"
+sweden1,Allsvenskan,Sweden,2024,2024-09-29,12:00,2024-09-29T12:00:00Z,Halmstad,Norrkoping,0:0,0:0,0,0,0,D,,
+sweden1,Allsvenskan,Sweden,2024,2024-09-30,17:00,2024-09-30T17:00:00Z,Brommapojkarna,Vasteras SK,0:0,2:1,2,1,3,H,56,"56,74,77"
+sweden1,Allsvenskan,Sweden,2024,2024-09-30,17:10,2024-09-30T17:10:00Z,Goteborg,GAIS,1:0,2:0,2,0,2,H,36,"36,62"
+sweden1,Allsvenskan,Sweden,2024,2024-10-03,17:00,2024-10-03T17:00:00Z,Norrkoping,Sirius,0:1,0:2,0,2,2,A,13,"13,77"
+sweden1,Allsvenskan,Sweden,2024,2024-10-05,13:00,2024-10-05T13:00:00Z,Mjallby,Vasteras SK,1:1,2:1,2,1,3,H,29,"29,38,88"
+sweden1,Allsvenskan,Sweden,2024,2024-10-05,13:00,2024-10-05T13:00:00Z,Hammarby,Halmstad,0:0,1:0,1,0,1,H,54,54
+sweden1,Allsvenskan,Sweden,2024,2024-10-05,15:30,2024-10-05T15:30:00Z,Brommapojkarna,GAIS,0:0,2:0,2,0,2,H,46,"46,50"
+sweden1,Allsvenskan,Sweden,2024,2024-10-06,14:30,2024-10-06T14:30:00Z,Norrkoping,Goteborg,0:1,0:2,0,2,2,A,33,"33,48"
+sweden1,Allsvenskan,Sweden,2024,2024-10-06,12:00,2024-10-06T12:00:00Z,Djurgarden,Kalmar,0:1,1:1,1,1,2,D,20,"20,50"
+sweden1,Allsvenskan,Sweden,2024,2024-10-06,12:00,2024-10-06T12:00:00Z,AIK,Hacken,0:0,0:2,0,2,2,A,56,"56,73"
+sweden1,Allsvenskan,Sweden,2024,2024-10-06,14:30,2024-10-06T14:30:00Z,Sirius,Elfsborg,1:1,4:1,4,1,5,H,7,"7,41,61,72,80"
+sweden1,Allsvenskan,Sweden,2024,2024-10-06,14:30,2024-10-06T14:30:00Z,Malmo FF,Varnamo,0:0,1:1,1,1,2,D,55,"55,89"
+sweden1,Allsvenskan,Sweden,2024,2024-10-19,15:30,2024-10-19T15:30:00Z,Halmstad,Sirius,2:0,3:1,3,1,4,H,4,"4,43,51,81"
+sweden1,Allsvenskan,Sweden,2024,2024-10-19,13:00,2024-10-19T13:00:00Z,Elfsborg,Hacken,0:1,1:3,1,3,4,A,4,"4,59,77,80"
+sweden1,Allsvenskan,Sweden,2024,2024-10-19,13:00,2024-10-19T13:00:00Z,Vasteras SK,Malmo FF,0:1,1:1,1,1,2,D,16,"16,65"
+sweden1,Allsvenskan,Sweden,2024,2024-10-20,12:00,2024-10-20T12:00:00Z,Kalmar,Mjallby,0:2,0:3,0,3,3,A,25,"25,45,63"
+sweden1,Allsvenskan,Sweden,2024,2024-10-20,14:30,2024-10-20T14:30:00Z,GAIS,Varnamo,0:0,0:0,0,0,0,D,,
+sweden1,Allsvenskan,Sweden,2024,2024-10-21,17:00,2024-10-21T17:00:00Z,Norrkoping,Brommapojkarna,1:1,1:1,1,1,2,D,19,"19,46"
+sweden1,Allsvenskan,Sweden,2024,2024-10-21,12:00,2024-10-21T12:00:00Z,Hammarby,Djurgarden,2:0,2:0,2,0,2,H,12,"12,30"
+sweden1,Allsvenskan,Sweden,2024,2024-10-21,17:10,2024-10-21T17:10:00Z,Goteborg,AIK,0:1,1:2,1,2,3,A,30,"30,88,96"
+sweden1,Allsvenskan,Sweden,2024,2024-10-26,15:30,2024-10-26T15:30:00Z,Brommapojkarna,Kalmar,0:0,1:2,1,2,3,A,66,"66,85,88"
+sweden1,Allsvenskan,Sweden,2024,2024-10-26,13:00,2024-10-26T13:00:00Z,Mjallby,GAIS,0:0,1:1,1,1,2,D,62,"62,99"
+sweden1,Allsvenskan,Sweden,2024,2024-10-26,13:00,2024-10-26T13:00:00Z,Sirius,Hammarby,0:2,0:3,0,3,3,A,19,"19,37,71"
+sweden1,Allsvenskan,Sweden,2024,2024-10-27,13:00,2024-10-27T13:00:00Z,AIK,Elfsborg,1:0,2:1,2,1,3,H,2,"2,68,82"
+sweden1,Allsvenskan,Sweden,2024,2024-10-27,15:30,2024-10-27T15:30:00Z,Hacken,Halmstad,0:0,0:1,0,1,1,A,71,71
+sweden1,Allsvenskan,Sweden,2024,2024-10-27,13:00,2024-10-27T13:00:00Z,Varnamo,Norrkoping,0:1,1:2,1,2,3,A,25,"25,59,86"
+sweden1,Allsvenskan,Sweden,2024,2024-10-28,18:10,2024-10-28T18:10:00Z,Malmo FF,Goteborg,0:1,2:1,2,1,3,H,25,"25,59,78"
+sweden1,Allsvenskan,Sweden,2024,2024-10-28,18:00,2024-10-28T18:00:00Z,Djurgarden,Vasteras SK,1:1,2:1,2,1,3,H,22,"22,30,48"
+sweden1,Allsvenskan,Sweden,2024,2024-11-02,14:00,2024-11-02T14:00:00Z,Hammarby,Malmo FF,2:0,2:2,2,2,4,D,15,"15,43,65,67"
+sweden1,Allsvenskan,Sweden,2024,2024-11-02,16:30,2024-11-02T16:30:00Z,Goteborg,Kalmar,1:0,1:1,1,1,2,D,46,"46,78"
+sweden1,Allsvenskan,Sweden,2024,2024-11-02,14:00,2024-11-02T14:00:00Z,Elfsborg,Vasteras SK,1:0,1:0,1,0,1,H,46,46
+sweden1,Allsvenskan,Sweden,2024,2024-11-03,13:00,2024-11-03T13:00:00Z,Brommapojkarna,Varnamo,0:1,0:1,0,1,1,A,36,36
+sweden1,Allsvenskan,Sweden,2024,2024-11-03,13:00,2024-11-03T13:00:00Z,Hacken,GAIS,1:1,1:2,1,2,3,A,17,"17,48,50"
+sweden1,Allsvenskan,Sweden,2024,2024-11-03,15:30,2024-11-03T15:30:00Z,Halmstad,Djurgarden,0:0,1:0,1,0,1,H,51,51
+sweden1,Allsvenskan,Sweden,2024,2024-11-03,15:30,2024-11-03T15:30:00Z,Sirius,Mjallby,1:1,1:1,1,1,2,D,38,"38,43"
+sweden1,Allsvenskan,Sweden,2024,2024-11-04,18:10,2024-11-04T18:10:00Z,Norrkoping,AIK,1:0,1:0,1,0,1,H,26,26
+sweden1,Allsvenskan,Sweden,2024,2024-11-10,14:00,2024-11-10T14:00:00Z,Kalmar,Hacken,1:0,1:0,1,0,1,H,27,27
+sweden1,Allsvenskan,Sweden,2024,2024-11-10,14:00,2024-11-10T14:00:00Z,GAIS,Sirius,1:0,2:1,2,1,3,H,8,"8,66,89"
+sweden1,Allsvenskan,Sweden,2024,2024-11-10,14:00,2024-11-10T14:00:00Z,Djurgarden,Norrkoping,1:0,3:1,3,1,4,H,25,"25,53,63,78"
+sweden1,Allsvenskan,Sweden,2024,2024-11-10,14:00,2024-11-10T14:00:00Z,AIK,Halmstad,3:1,5:1,5,1,6,H,29,"29,32,44,46,60,88"
+sweden1,Allsvenskan,Sweden,2024,2024-11-10,14:00,2024-11-10T14:00:00Z,Vasteras SK,Hammarby,0:0,1:0,1,0,1,H,82,82
+sweden1,Allsvenskan,Sweden,2024,2024-11-10,14:00,2024-11-10T14:00:00Z,Varnamo,Elfsborg,0:0,0:0,0,0,0,D,,
+sweden1,Allsvenskan,Sweden,2024,2024-11-10,14:00,2024-11-10T14:00:00Z,Mjallby,Goteborg,1:0,1:0,1,0,1,H,49,49
+sweden1,Allsvenskan,Sweden,2024,2024-11-10,14:00,2024-11-10T14:00:00Z,Malmo FF,Brommapojkarna,2:1,2:1,2,1,3,H,29,"29,43,47"
+sweden1,Allsvenskan,Sweden,2025,2025-03-29,15:30,2025-03-29T15:30:00Z,Hacken,Brommapojkarna,0:0,2:0,2,0,2,H,73,"73,94"
+sweden1,Allsvenskan,Sweden,2025,2025-03-29,13:00,2025-03-29T13:00:00Z,Djurgarden,Malmo FF,0:1,0:1,0,1,1,A,53,53
+sweden1,Allsvenskan,Sweden,2025,2025-03-30,12:30,2025-03-30T12:30:00Z,Norrkoping,Oster,2:1,4:3,4,3,7,H,17,"17,19,31,50,65,78,90"
+sweden1,Allsvenskan,Sweden,2025,2025-03-30,10:00,2025-03-30T10:00:00Z,Elfsborg,Mjallby,0:2,2:2,2,2,4,D,20,"20,29,60,78"
+sweden1,Allsvenskan,Sweden,2025,2025-03-30,12:30,2025-03-30T12:30:00Z,Halmstad,Degerfors,0:1,0:5,0,5,5,A,46,"46,55,74,83,93"
+sweden1,Allsvenskan,Sweden,2025,2025-03-30,10:00,2025-03-30T10:00:00Z,Hammarby,Goteborg,2:0,4:0,4,0,4,H,21,"21,42,73,85"
+sweden1,Allsvenskan,Sweden,2025,2025-03-31,15:00,2025-03-31T15:00:00Z,Varnamo,Sirius,0:0,1:2,1,2,3,A,50,"50,61,85"
+sweden1,Allsvenskan,Sweden,2025,2025-03-31,15:10,2025-03-31T15:10:00Z,GAIS,AIK,0:0,0:1,0,1,1,A,92,92
+sweden1,Allsvenskan,Sweden,2025,2025-04-05,11:00,2025-04-05T11:00:00Z,Sirius,Djurgarden,0:0,0:1,0,1,1,A,51,51
+sweden1,Allsvenskan,Sweden,2025,2025-04-05,13:30,2025-04-05T13:30:00Z,Oster,Hacken,1:0,2:0,2,0,2,H,35,"35,57"
+sweden1,Allsvenskan,Sweden,2025,2025-04-05,11:00,2025-04-05T11:00:00Z,Goteborg,Halmstad,0:0,1:0,1,0,1,H,54,54
+sweden1,Allsvenskan,Sweden,2025,2025-04-06,12:30,2025-04-06T12:30:00Z,Degerfors,Varnamo,1:0,1:0,1,0,1,H,5,5
+sweden1,Allsvenskan,Sweden,2025,2025-04-06,12:30,2025-04-06T12:30:00Z,Mjallby,GAIS,0:0,1:1,1,1,2,D,90,"90,96"
+sweden1,Allsvenskan,Sweden,2025,2025-04-06,10:00,2025-04-06T10:00:00Z,AIK,Norrkoping,0:1,4:3,4,3,7,H,25,"25,59,62,71,74,85,91"
+sweden1,Allsvenskan,Sweden,2025,2025-04-06,10:00,2025-04-06T10:00:00Z,Brommapojkarna,Hammarby,0:0,0:2,0,2,2,A,55,"55,92"
+sweden1,Allsvenskan,Sweden,2025,2025-04-07,15:10,2025-04-07T15:10:00Z,Malmo FF,Elfsborg,0:0,2:1,2,1,3,H,47,"47,71,78"
+sweden1,Allsvenskan,Sweden,2025,2025-04-12,11:00,2025-04-12T11:00:00Z,Hacken,Mjallby,0:1,0:3,0,3,3,A,46,"46,72,75"
+sweden1,Allsvenskan,Sweden,2025,2025-04-12,13:30,2025-04-12T13:30:00Z,Elfsborg,Norrkoping,1:0,2:0,2,0,2,H,33,"33,93"
+sweden1,Allsvenskan,Sweden,2025,2025-04-13,12:30,2025-04-13T12:30:00Z,GAIS,Degerfors,2:0,2:0,2,0,2,H,21,"21,45"
+sweden1,Allsvenskan,Sweden,2025,2025-04-13,10:00,2025-04-13T10:00:00Z,Hammarby,Djurgarden,1:0,2:0,2,0,2,H,41,"41,83"
+sweden1,Allsvenskan,Sweden,2025,2025-04-13,10:00,2025-04-13T10:00:00Z,Varnamo,Goteborg,0:1,0:1,0,1,1,A,37,37
+sweden1,Allsvenskan,Sweden,2025,2025-04-13,12:30,2025-04-13T12:30:00Z,Sirius,Brommapojkarna,0:0,0:3,0,3,3,A,54,"54,82,94"
+sweden1,Allsvenskan,Sweden,2025,2025-04-14,15:00,2025-04-14T15:00:00Z,Halmstad,Oster,0:0,1:0,1,0,1,H,94,94
+sweden1,Allsvenskan,Sweden,2025,2025-04-14,15:10,2025-04-14T15:10:00Z,AIK,Malmo FF,0:0,0:0,0,0,0,D,,
+sweden1,Allsvenskan,Sweden,2025,2025-04-18,11:00,2025-04-18T11:00:00Z,Mjallby,Hammarby,3:1,3:1,3,1,4,H,7,"7,17,33,46"
+sweden1,Allsvenskan,Sweden,2025,2025-04-18,11:00,2025-04-18T11:00:00Z,Malmo FF,Sirius,0:1,1:1,1,1,2,D,10,"10,85"
+sweden1,Allsvenskan,Sweden,2025,2025-04-19,11:00,2025-04-19T11:00:00Z,Degerfors,Elfsborg,0:0,0:1,0,1,1,A,52,52
+sweden1,Allsvenskan,Sweden,2025,2025-04-19,11:00,2025-04-19T11:00:00Z,Norrkoping,Halmstad,0:0,3:0,3,0,3,H,59,"59,61,91"
+sweden1,Allsvenskan,Sweden,2025,2025-04-20,12:30,2025-04-20T12:30:00Z,Goteborg,Hacken,2:2,2:3,2,3,5,A,23,"23,38,45,47,97"
+sweden1,Allsvenskan,Sweden,2025,2025-04-20,10:00,2025-04-20T10:00:00Z,Oster,AIK,0:0,0:1,0,1,1,A,80,80
+sweden1,Allsvenskan,Sweden,2025,2025-04-20,10:00,2025-04-20T10:00:00Z,Brommapojkarna,Varnamo,1:0,3:2,3,2,5,H,27,"27,50,66,83,91"
+sweden1,Allsvenskan,Sweden,2025,2025-04-21,10:00,2025-04-21T10:00:00Z,Djurgarden,GAIS,0:0,0:0,0,0,0,D,,
+sweden1,Allsvenskan,Sweden,2025,2025-04-23,15:00,2025-04-23T15:00:00Z,Halmstad,Mjallby,1:1,1:3,1,3,4,A,24,"24,45,54,73"
+sweden1,Allsvenskan,Sweden,2025,2025-04-23,15:00,2025-04-23T15:00:00Z,Hammarby,Malmo FF,0:0,2:0,2,0,2,H,74,"74,85"
+sweden1,Allsvenskan,Sweden,2025,2025-04-23,15:00,2025-04-23T15:00:00Z,Hacken,Degerfors,0:1,3:4,3,4,7,A,36,"36,56,63,65,73,81,84"
+sweden1,Allsvenskan,Sweden,2025,2025-04-23,15:00,2025-04-23T15:00:00Z,Elfsborg,Sirius,2:1,4:3,4,3,7,H,11,"11,30,37,55,64,68,86"
+sweden1,Allsvenskan,Sweden,2025,2025-04-24,15:00,2025-04-24T15:00:00Z,Varnamo,AIK,0:1,1:2,1,2,3,A,42,"42,80,87"
+sweden1,Allsvenskan,Sweden,2025,2025-04-24,15:00,2025-04-24T15:00:00Z,Norrkoping,Goteborg,2:0,2:3,2,3,5,A,41,"41,46,61,76,85"
+sweden1,Allsvenskan,Sweden,2025,2025-04-24,15:00,2025-04-24T15:00:00Z,Djurgarden,Oster,0:0,1:0,1,0,1,H,87,87
+sweden1,Allsvenskan,Sweden,2025,2025-04-24,15:00,2025-04-24T15:00:00Z,GAIS,Brommapojkarna,0:1,1:1,1,1,2,D,26,"26,58"
+sweden1,Allsvenskan,Sweden,2025,2025-04-27,12:30,2025-04-27T12:30:00Z,Varnamo,Norrkoping,0:2,1:3,1,3,4,A,30,"30,33,47,51"
+sweden1,Allsvenskan,Sweden,2025,2025-04-27,12:00,2025-04-27T12:00:00Z,AIK,Elfsborg,2:0,2:0,2,0,2,H,3,"3,19"
+sweden1,Allsvenskan,Sweden,2025,2025-04-27,10:00,2025-04-27T10:00:00Z,Mjallby,Degerfors,3:0,4:1,4,1,5,H,2,"2,17,32,54,88"
+sweden1,Allsvenskan,Sweden,2025,2025-04-27,12:30,2025-04-27T12:30:00Z,Sirius,Halmstad,1:1,1:1,1,1,2,D,28,"28,31"
+sweden1,Allsvenskan,Sweden,2025,2025-04-27,10:00,2025-04-27T10:00:00Z,Hacken,Hammarby,0:0,1:1,1,1,2,D,87,"87,90"
+sweden1,Allsvenskan,Sweden,2025,2025-04-28,15:10,2025-04-28T15:10:00Z,Goteborg,GAIS,0:1,1:1,1,1,2,D,15,"15,67"
+sweden1,Allsvenskan,Sweden,2025,2025-04-29,15:00,2025-04-29T15:00:00Z,Malmo FF,Oster,1:0,2:0,2,0,2,H,32,"32,46"
+sweden1,Allsvenskan,Sweden,2025,2025-05-03,13:30,2025-05-03T13:30:00Z,Halmstad,Varnamo,2:0,4:2,4,2,6,H,11,"11,44,48,59,65,77"
+sweden1,Allsvenskan,Sweden,2025,2025-05-03,11:00,2025-05-03T11:00:00Z,Degerfors,Sirius,1:1,1:1,1,1,2,D,22,"22,39"
+sweden1,Allsvenskan,Sweden,2025,2025-05-04,12:30,2025-05-04T12:30:00Z,Mjallby,Goteborg,1:0,1:0,1,0,1,H,30,30
+sweden1,Allsvenskan,Sweden,2025,2025-05-04,10:00,2025-05-04T10:00:00Z,Norrkoping,Hacken,0:1,0:2,0,2,2,A,25,"25,80"
+sweden1,Allsvenskan,Sweden,2025,2025-05-04,10:00,2025-05-04T10:00:00Z,Djurgarden,AIK,1:0,1:1,1,1,2,D,26,"26,83"
+sweden1,Allsvenskan,Sweden,2025,2025-05-04,12:30,2025-05-04T12:30:00Z,Oster,Hammarby,0:3,0:3,0,3,3,A,23,"23,28,43"
+sweden1,Allsvenskan,Sweden,2025,2025-05-05,15:10,2025-05-05T15:10:00Z,Elfsborg,GAIS,1:0,2:0,2,0,2,H,39,"39,57"
+sweden1,Allsvenskan,Sweden,2025,2025-05-05,15:00,2025-05-05T15:00:00Z,Malmo FF,Brommapojkarna,0:0,1:2,1,2,3,A,49,"49,52,83"
+sweden1,Allsvenskan,Sweden,2025,2025-05-10,11:00,2025-05-10T11:00:00Z,Brommapojkarna,Halmstad,0:0,0:1,0,1,1,A,47,47
+sweden1,Allsvenskan,Sweden,2025,2025-05-10,13:30,2025-05-10T13:30:00Z,GAIS,Varnamo,1:0,1:1,1,1,2,D,8,"8,65"
+sweden1,Allsvenskan,Sweden,2025,2025-05-10,13:30,2025-05-10T13:30:00Z,Sirius,Hacken,1:0,2:0,2,0,2,H,23,"23,82"
+sweden1,Allsvenskan,Sweden,2025,2025-05-11,10:00,2025-05-11T10:00:00Z,AIK,Mjallby,1:1,2:1,2,1,3,H,10,"10,23,61"
+sweden1,Allsvenskan,Sweden,2025,2025-05-11,12:30,2025-05-11T12:30:00Z,Oster,Elfsborg,0:0,0:1,0,1,1,A,52,52
+sweden1,Allsvenskan,Sweden,2025,2025-05-11,12:30,2025-05-11T12:30:00Z,Degerfors,Malmo FF,0:2,1:4,1,4,5,A,7,"7,28,49,52,91"
+sweden1,Allsvenskan,Sweden,2025,2025-05-11,10:00,2025-05-11T10:00:00Z,Hammarby,Norrkoping,1:1,1:1,1,1,2,D,15,"15,33"
+sweden1,Allsvenskan,Sweden,2025,2025-05-12,15:10,2025-05-12T15:10:00Z,Goteborg,Djurgarden,1:1,1:2,1,2,3,A,4,"4,25,77"
+sweden1,Allsvenskan,Sweden,2025,2025-05-14,15:00,2025-05-14T15:00:00Z,Hacken,AIK,0:1,3:3,3,3,6,D,16,"16,58,62,69,72,92"
+sweden1,Allsvenskan,Sweden,2025,2025-05-14,15:00,2025-05-14T15:00:00Z,Hammarby,Sirius,1:1,3:2,3,2,5,H,5,"5,11,55,68,71"
+sweden1,Allsvenskan,Sweden,2025,2025-05-14,15:00,2025-05-14T15:00:00Z,Halmstad,GAIS,1:1,1:3,1,3,4,A,21,"21,27,48,81"
+sweden1,Allsvenskan,Sweden,2025,2025-05-15,15:00,2025-05-15T15:00:00Z,Norrkoping,Degerfors,0:0,1:2,1,2,3,A,58,"58,85,88"
+sweden1,Allsvenskan,Sweden,2025,2025-05-15,15:00,2025-05-15T15:00:00Z,Goteborg,Oster,0:0,0:1,0,1,1,A,58,58
+sweden1,Allsvenskan,Sweden,2025,2025-05-15,15:00,2025-05-15T15:00:00Z,Varnamo,Malmo FF,1:2,2:2,2,2,4,D,4,"4,34,39,79"
+sweden1,Allsvenskan,Sweden,2025,2025-05-15,15:00,2025-05-15T15:00:00Z,Djurgarden,Mjallby,1:1,1:3,1,3,4,A,15,"15,38,73,90"
+sweden1,Allsvenskan,Sweden,2025,2025-05-15,15:00,2025-05-15T15:00:00Z,Elfsborg,Brommapojkarna,2:2,4:3,4,3,7,H,7,"7,11,23,27,63,82,84"
+sweden1,Allsvenskan,Sweden,2025,2025-05-18,12:30,2025-05-18T12:30:00Z,Malmo FF,Halmstad,2:0,3:0,3,0,3,H,31,"31,45,63"
+sweden1,Allsvenskan,Sweden,2025,2025-05-18,12:30,2025-05-18T12:30:00Z,Oster,GAIS,0:0,1:1,1,1,2,D,55,"55,66"
+sweden1,Allsvenskan,Sweden,2025,2025-05-18,10:00,2025-05-18T10:00:00Z,Hacken,Varnamo,1:0,2:0,2,0,2,H,32,"32,88"
+sweden1,Allsvenskan,Sweden,2025,2025-05-18,10:00,2025-05-18T10:00:00Z,AIK,Hammarby,0:0,0:0,0,0,0,D,,
+sweden1,Allsvenskan,Sweden,2025,2025-05-19,15:00,2025-05-19T15:00:00Z,Sirius,Norrkoping,1:2,1:2,1,2,3,A,7,"7,28,31"
+sweden1,Allsvenskan,Sweden,2025,2025-05-19,15:00,2025-05-19T15:00:00Z,Mjallby,Brommapojkarna,1:0,1:0,1,0,1,H,23,23
+sweden1,Allsvenskan,Sweden,2025,2025-05-19,15:00,2025-05-19T15:00:00Z,Degerfors,Goteborg,0:3,1:3,1,3,4,A,6,"6,9,32,52"
+sweden1,Allsvenskan,Sweden,2025,2025-05-19,15:10,2025-05-19T15:10:00Z,Elfsborg,Djurgarden,2:0,4:0,4,0,4,H,9,"9,42,56,60"
+sweden1,Allsvenskan,Sweden,2025,2025-05-22,15:00,2025-05-22T15:00:00Z,Hammarby,Mjallby,1:1,1:2,1,2,3,A,21,"21,43,65"
+sweden1,Allsvenskan,Sweden,2025,2025-05-22,15:00,2025-05-22T15:00:00Z,Malmo FF,AIK,0:0,0:0,0,0,0,D,,
+sweden1,Allsvenskan,Sweden,2025,2025-05-24,13:30,2025-05-24T13:30:00Z,GAIS,Sirius,0:0,2:1,2,1,3,H,66,"66,71,86"
+sweden1,Allsvenskan,Sweden,2025,2025-05-24,11:00,2025-05-24T11:00:00Z,Varnamo,Oster,1:0,1:1,1,1,2,D,8,"8,90"
+sweden1,Allsvenskan,Sweden,2025,2025-05-25,10:00,2025-05-25T10:00:00Z,Halmstad,Elfsborg,1:2,1:4,1,4,5,A,18,"18,21,31,48,71"
+sweden1,Allsvenskan,Sweden,2025,2025-05-25,10:00,2025-05-25T10:00:00Z,Goteborg,Malmo FF,0:0,1:0,1,0,1,H,58,58
+sweden1,Allsvenskan,Sweden,2025,2025-05-25,12:30,2025-05-25T12:30:00Z,Brommapojkarna,AIK,0:1,0:1,0,1,1,A,44,44
+sweden1,Allsvenskan,Sweden,2025,2025-05-25,12:30,2025-05-25T12:30:00Z,Djurgarden,Hacken,0:0,1:1,1,1,2,D,50,"50,63"
+sweden1,Allsvenskan,Sweden,2025,2025-05-26,15:00,2025-05-26T15:00:00Z,Norrkoping,Mjallby,0:1,1:1,1,1,2,D,43,"43,85"
+sweden1,Allsvenskan,Sweden,2025,2025-05-26,15:10,2025-05-26T15:10:00Z,Hammarby,Degerfors,0:0,1:0,1,0,1,H,61,61
+sweden1,Allsvenskan,Sweden,2025,2025-05-29,14:00,2025-05-29T14:00:00Z,Brommapojkarna,Djurgarden,0:1,0:1,0,1,1,A,19,19
+sweden1,Allsvenskan,Sweden,2025,2025-05-31,11:00,2025-05-31T11:00:00Z,Degerfors,Oster,1:2,1:2,1,2,3,A,8,"8,18,43"
+sweden1,Allsvenskan,Sweden,2025,2025-05-31,11:00,2025-05-31T11:00:00Z,Norrkoping,GAIS,0:1,0:3,0,3,3,A,18,"18,74,77"
+sweden1,Allsvenskan,Sweden,2025,2025-05-31,11:00,2025-05-31T11:00:00Z,Elfsborg,Hammarby,0:0,0:2,0,2,2,A,52,"52,82"
+sweden1,Allsvenskan,Sweden,2025,2025-06-01,10:00,2025-06-01T10:00:00Z,Halmstad,Djurgarden,0:0,1:0,1,0,1,H,69,69
+sweden1,Allsvenskan,Sweden,2025,2025-06-01,12:30,2025-06-01T12:30:00Z,Mjallby,Varnamo,0:0,2:0,2,0,2,H,74,"74,91"
+sweden1,Allsvenskan,Sweden,2025,2025-06-01,12:30,2025-06-01T12:30:00Z,Sirius,AIK,2:0,3:1,3,1,4,H,7,"7,34,57,65"
+sweden1,Allsvenskan,Sweden,2025,2025-06-01,10:00,2025-06-01T10:00:00Z,Malmo FF,Hacken,2:0,3:0,3,0,3,H,9,"9,33,85"
+sweden1,Allsvenskan,Sweden,2025,2025-06-01,10:00,2025-06-01T10:00:00Z,Brommapojkarna,Goteborg,0:2,1:3,1,3,4,A,24,"24,42,63,98"
+sweden1,Allsvenskan,Sweden,2025,2025-06-28,13:30,2025-06-28T13:30:00Z,Oster,Sirius,0:0,2:2,2,2,4,D,46,"46,70,76,95"
+sweden1,Allsvenskan,Sweden,2025,2025-06-28,11:00,2025-06-28T11:00:00Z,Hammarby,Halmstad,1:0,2:0,2,0,2,H,30,"30,59"
+sweden1,Allsvenskan,Sweden,2025,2025-06-29,12:30,2025-06-29T12:30:00Z,Varnamo,Elfsborg,0:0,0:0,0,0,0,D,,
+sweden1,Allsvenskan,Sweden,2025,2025-06-29,12:30,2025-06-29T12:30:00Z,Hacken,GAIS,0:2,1:3,1,3,4,A,7,"7,16,68,81"
+sweden1,Allsvenskan,Sweden,2025,2025-06-29,10:00,2025-06-29T10:00:00Z,AIK,Goteborg,2:0,3:0,3,0,3,H,30,"30,43,61"
+sweden1,Allsvenskan,Sweden,2025,2025-06-29,10:00,2025-06-29T10:00:00Z,Degerfors,Brommapojkarna,0:1,0:3,0,3,3,A,19,"19,49,52"
+sweden1,Allsvenskan,Sweden,2025,2025-06-30,15:00,2025-06-30T15:00:00Z,Djurgarden,Norrkoping,1:0,1:1,1,1,2,D,47,"47,59"
+sweden1,Allsvenskan,Sweden,2025,2025-06-30,15:00,2025-06-30T15:00:00Z,Mjallby,Malmo FF,0:1,1:1,1,1,2,D,9,"9,73"
+sweden1,Allsvenskan,Sweden,2025,2025-07-05,13:30,2025-07-05T13:30:00Z,Hammarby,Varnamo,0:0,1:0,1,0,1,H,91,91
+sweden1,Allsvenskan,Sweden,2025,2025-07-05,11:00,2025-07-05T11:00:00Z,GAIS,Malmo FF,0:0,0:0,0,0,0,D,,
+sweden1,Allsvenskan,Sweden,2025,2025-07-05,11:00,2025-07-05T11:00:00Z,Oster,Mjallby,0:0,0:1,0,1,1,A,66,66
+sweden1,Allsvenskan,Sweden,2025,2025-07-06,12:30,2025-07-06T12:30:00Z,Djurgarden,Degerfors,3:0,5:1,5,1,6,H,10,"10,24,26,51,53,88"
+sweden1,Allsvenskan,Sweden,2025,2025-07-06,10:00,2025-07-06T10:00:00Z,Halmstad,AIK,2:0,2:0,2,0,2,H,20,"20,29"
+sweden1,Allsvenskan,Sweden,2025,2025-07-06,10:00,2025-07-06T10:00:00Z,Goteborg,Sirius,1:1,3:1,3,1,4,H,4,"4,38,87,93"
+sweden1,Allsvenskan,Sweden,2025,2025-07-06,12:30,2025-07-06T12:30:00Z,Elfsborg,Hacken,0:1,0:2,0,2,2,A,33,"33,93"
+sweden1,Allsvenskan,Sweden,2025,2025-07-07,15:00,2025-07-07T15:00:00Z,Norrkoping,Brommapojkarna,0:0,0:1,0,1,1,A,88,88
+sweden1,Allsvenskan,Sweden,2025,2025-07-12,11:00,2025-07-12T11:00:00Z,Goteborg,Elfsborg,1:2,1:2,1,2,3,A,26,"26,40,45"
+sweden1,Allsvenskan,Sweden,2025,2025-07-12,13:30,2025-07-12T13:30:00Z,Malmo FF,Norrkoping,1:0,3:1,3,1,4,H,32,"32,49,81,87"
+sweden1,Allsvenskan,Sweden,2025,2025-07-13,10:00,2025-07-13T10:00:00Z,GAIS,Hammarby,1:0,3:2,3,2,5,H,30,"30,52,60,81,85"
+sweden1,Allsvenskan,Sweden,2025,2025-07-13,10:00,2025-07-13T10:00:00Z,Brommapojkarna,Oster,0:0,2:0,2,0,2,H,62,"62,78"
+sweden1,Allsvenskan,Sweden,2025,2025-07-13,12:30,2025-07-13T12:30:00Z,Varnamo,Djurgarden,0:0,1:0,1,0,1,H,94,94
+sweden1,Allsvenskan,Sweden,2025,2025-07-13,12:30,2025-07-13T12:30:00Z,AIK,Degerfors,1:0,3:0,3,0,3,H,30,"30,64,92"
+sweden1,Allsvenskan,Sweden,2025,2025-07-13,14:30,2025-07-13T14:30:00Z,Hacken,Halmstad,3:0,4:1,4,1,5,H,17,"17,19,45,48,93"
+sweden1,Allsvenskan,Sweden,2025,2025-07-14,15:00,2025-07-14T15:00:00Z,Sirius,Mjallby,0:2,1:2,1,2,3,A,7,"7,16,80"
+sweden1,Allsvenskan,Sweden,2025,2025-07-19,11:00,2025-07-19T11:00:00Z,Oster,Malmo FF,0:1,0:2,0,2,2,A,24,"24,67"
+sweden1,Allsvenskan,Sweden,2025,2025-07-19,11:00,2025-07-19T11:00:00Z,Djurgarden,Elfsborg,1:0,1:0,1,0,1,H,11,11
+sweden1,Allsvenskan,Sweden,2025,2025-07-19,13:30,2025-07-19T13:30:00Z,Degerfors,GAIS,0:1,0:3,0,3,3,A,15,"15,52,61"
+sweden1,Allsvenskan,Sweden,2025,2025-07-20,10:00,2025-07-20T10:00:00Z,Mjallby,AIK,0:0,2:0,2,0,2,H,55,"55,83"
+sweden1,Allsvenskan,Sweden,2025,2025-07-20,10:00,2025-07-20T10:00:00Z,Sirius,Goteborg,0:0,0:1,0,1,1,A,59,59
+sweden1,Allsvenskan,Sweden,2025,2025-07-20,12:30,2025-07-20T12:30:00Z,Halmstad,Hacken,0:0,0:0,0,0,0,D,,
+sweden1,Allsvenskan,Sweden,2025,2025-07-20,12:30,2025-07-20T12:30:00Z,Hammarby,Brommapojkarna,0:2,3:2,3,2,5,H,43,"43,52,54,72,76"
+sweden1,Allsvenskan,Sweden,2025,2025-07-21,15:00,2025-07-21T15:00:00Z,Norrkoping,Varnamo,1:0,3:1,3,1,4,H,3,"3,48,52,55"
+sweden1,Allsvenskan,Sweden,2025,2025-07-26,15:30,2025-07-26T15:30:00Z,Degerfors,Norrkoping,0:0,0:0,0,0,0,D,,
+sweden1,Allsvenskan,Sweden,2025,2025-07-26,13:00,2025-07-26T13:00:00Z,Brommapojkarna,Malmo FF,1:1,2:3,2,3,5,A,15,"15,23,55,66,72"
+sweden1,Allsvenskan,Sweden,2025,2025-07-26,13:00,2025-07-26T13:00:00Z,GAIS,Halmstad,2:0,3:0,3,0,3,H,7,"7,36,64"
+sweden1,Allsvenskan,Sweden,2025,2025-07-27,12:30,2025-07-27T12:30:00Z,Varnamo,Hammarby,2:1,2:3,2,3,5,A,4,"4,14,32,68,78"
+sweden1,Allsvenskan,Sweden,2025,2025-07-27,12:30,2025-07-27T12:30:00Z,Mjallby,Sirius,0:1,2:1,2,1,3,H,7,"7,54,65"
+sweden1,Allsvenskan,Sweden,2025,2025-07-27,10:00,2025-07-27T10:00:00Z,AIK,Oster,0:0,0:0,0,0,0,D,,
+sweden1,Allsvenskan,Sweden,2025,2025-07-27,10:00,2025-07-27T10:00:00Z,Hacken,Djurgarden,0:4,1:6,1,6,7,A,10,"10,18,21,44,58,66,87"
+sweden1,Allsvenskan,Sweden,2025,2025-07-28,15:00,2025-07-28T15:00:00Z,Elfsborg,Goteborg,1:3,4:3,4,3,7,H,4,"4,14,19,20,62,93,95"
+sweden1,Allsvenskan,Sweden,2025,2025-08-02,13:30,2025-08-02T13:30:00Z,Varnamo,GAIS,1:1,2:2,2,2,4,D,2,"2,5,74,78"
+sweden1,Allsvenskan,Sweden,2025,2025-08-02,11:00,2025-08-02T11:00:00Z,Brommapojkarna,Norrkoping,3:4,6:4,6,4,10,H,5,"5,7,10,16,36,45,46,71,76,84"
+sweden1,Allsvenskan,Sweden,2025,2025-08-03,12:00,2025-08-03T12:00:00Z,Hacken,Elfsborg,0:0,1:2,1,2,3,A,75,"75,87,94"
+sweden1,Allsvenskan,Sweden,2025,2025-08-03,12:00,2025-08-03T12:00:00Z,Djurgarden,Halmstad,1:1,1:1,1,1,2,D,24,"24,29"
+sweden1,Allsvenskan,Sweden,2025,2025-08-03,14:30,2025-08-03T14:30:00Z,Sirius,Oster,0:0,1:1,1,1,2,D,68,"68,73"
+sweden1,Allsvenskan,Sweden,2025,2025-08-04,17:00,2025-08-04T17:00:00Z,Goteborg,Degerfors,2:0,3:0,3,0,3,H,36,"36,45,51"
+sweden1,Allsvenskan,Sweden,2025,2025-08-09,13:00,2025-08-09T13:00:00Z,Malmo FF,Mjallby,0:0,1:3,1,3,4,A,50,"50,58,70,93"
+sweden1,Allsvenskan,Sweden,2025,2025-08-09,15:30,2025-08-09T15:30:00Z,Halmstad,Sirius,0:0,0:1,0,1,1,A,76,76
+sweden1,Allsvenskan,Sweden,2025,2025-08-10,14:30,2025-08-10T14:30:00Z,Oster,Brommapojkarna,1:0,1:1,1,1,2,D,10,"10,46"
+sweden1,Allsvenskan,Sweden,2025,2025-08-10,12:00,2025-08-10T12:00:00Z,Degerfors,Hacken,0:0,0:0,0,0,0,D,,
+sweden1,Allsvenskan,Sweden,2025,2025-08-10,12:00,2025-08-10T12:00:00Z,AIK,Djurgarden,0:0,0:0,0,0,0,D,,
+sweden1,Allsvenskan,Sweden,2025,2025-08-10,14:30,2025-08-10T14:30:00Z,Norrkoping,Hammarby,0:0,0:2,0,2,2,A,51,"51,64"
+sweden1,Allsvenskan,Sweden,2025,2025-08-11,17:00,2025-08-11T17:00:00Z,GAIS,Goteborg,0:1,0:1,0,1,1,A,12,12
+sweden1,Allsvenskan,Sweden,2025,2025-08-11,17:00,2025-08-11T17:00:00Z,Elfsborg,Varnamo,1:0,2:2,2,2,4,D,45,"45,62,72,77"
+sweden1,Allsvenskan,Sweden,2025,2025-08-16,13:00,2025-08-16T13:00:00Z,Halmstad,Malmo FF,0:3,0:4,0,4,4,A,15,"15,35,44,53"
+sweden1,Allsvenskan,Sweden,2025,2025-08-16,15:30,2025-08-16T15:30:00Z,Norrkoping,Elfsborg,1:0,2:1,2,1,3,H,18,"18,68,78"
+sweden1,Allsvenskan,Sweden,2025,2025-08-17,12:00,2025-08-17T12:00:00Z,Goteborg,AIK,1:0,2:1,2,1,3,H,37,"37,55,60"
+sweden1,Allsvenskan,Sweden,2025,2025-08-17,14:30,2025-08-17T14:30:00Z,Hacken,Oster,0:1,0:2,0,2,2,A,48,"48,81"
+sweden1,Allsvenskan,Sweden,2025,2025-08-17,14:30,2025-08-17T14:30:00Z,Hammarby,GAIS,1:1,1:2,1,2,3,A,12,"12,15,88"
+sweden1,Allsvenskan,Sweden,2025,2025-08-17,12:00,2025-08-17T12:00:00Z,Brommapojkarna,Sirius,0:0,2:4,2,4,6,A,50,"50,55,56,65,71,83"
+sweden1,Allsvenskan,Sweden,2025,2025-08-17,14:30,2025-08-17T14:30:00Z,Mjallby,Djurgarden,0:1,1:1,1,1,2,D,35,"35,95"
+sweden1,Allsvenskan,Sweden,2025,2025-08-18,17:00,2025-08-18T17:00:00Z,Varnamo,Degerfors,1:1,3:2,3,2,5,H,8,"8,29,57,71,77"
+sweden1,Allsvenskan,Sweden,2025,2025-08-24,12:00,2025-08-24T12:00:00Z,Sirius,Hammarby,1:0,3:1,3,1,4,H,14,"14,52,61,96"
+sweden1,Allsvenskan,Sweden,2025,2025-08-24,14:30,2025-08-24T14:30:00Z,Degerfors,AIK,0:1,0:1,0,1,1,A,11,11
+sweden1,Allsvenskan,Sweden,2025,2025-08-24,14:30,2025-08-24T14:30:00Z,Varnamo,Hacken,1:2,1:5,1,5,6,A,3,"3,26,28,54,80,91"
+sweden1,Allsvenskan,Sweden,2025,2025-08-24,12:00,2025-08-24T12:00:00Z,Djurgarden,Brommapojkarna,1:0,1:0,1,0,1,H,39,39
+sweden1,Allsvenskan,Sweden,2025,2025-08-24,14:30,2025-08-24T14:30:00Z,Elfsborg,Halmstad,0:1,1:2,1,2,3,A,48,"48,66,85"
+sweden1,Allsvenskan,Sweden,2025,2025-08-24,14:30,2025-08-24T14:30:00Z,Malmo FF,Goteborg,0:0,0:0,0,0,0,D,,
+sweden1,Allsvenskan,Sweden,2025,2025-08-25,17:00,2025-08-25T17:00:00Z,GAIS,Mjallby,0:0,0:2,0,2,2,A,64,"64,88"
+sweden1,Allsvenskan,Sweden,2025,2025-08-25,17:00,2025-08-25T17:00:00Z,Oster,Norrkoping,0:1,1:2,1,2,3,A,37,"37,53,82"
+sweden1,Allsvenskan,Sweden,2025,2025-08-30,15:30,2025-08-30T15:30:00Z,Mjallby,Halmstad,0:0,1:0,1,0,1,H,80,80
+sweden1,Allsvenskan,Sweden,2025,2025-08-30,13:00,2025-08-30T13:00:00Z,Goteborg,Varnamo,1:0,1:0,1,0,1,H,45,45
+sweden1,Allsvenskan,Sweden,2025,2025-08-30,13:00,2025-08-30T13:00:00Z,Brommapojkarna,Elfsborg,0:0,3:0,3,0,3,H,55,"55,68,83"
+sweden1,Allsvenskan,Sweden,2025,2025-08-31,14:30,2025-08-31T14:30:00Z,GAIS,Hacken,1:0,2:1,2,1,3,H,20,"20,72,79"
+sweden1,Allsvenskan,Sweden,2025,2025-08-31,12:00,2025-08-31T12:00:00Z,Norrkoping,Djurgarden,0:2,0:4,0,4,4,A,27,"27,36,66,88"
+sweden1,Allsvenskan,Sweden,2025,2025-08-31,14:30,2025-08-31T14:30:00Z,Hammarby,Oster,3:0,4:0,4,0,4,H,3,"3,21,43,86"
+sweden1,Allsvenskan,Sweden,2025,2025-08-31,12:00,2025-08-31T12:00:00Z,Malmo FF,Degerfors,1:1,1:1,1,1,2,D,10,"10,43"
+sweden1,Allsvenskan,Sweden,2025,2025-08-31,12:00,2025-08-31T12:00:00Z,AIK,Sirius,0:1,2:1,2,1,3,H,39,"39,59,62"
+sweden1,Allsvenskan,Sweden,2025,2025-09-13,15:30,2025-09-13T15:30:00Z,Halmstad,Norrkoping,1:0,1:1,1,1,2,D,30,"30,52"
+sweden1,Allsvenskan,Sweden,2025,2025-09-13,13:00,2025-09-13T13:00:00Z,Degerfors,Mjallby,0:1,0:1,0,1,1,A,13,13
+sweden1,Allsvenskan,Sweden,2025,2025-09-14,12:00,2025-09-14T12:00:00Z,Djurgarden,Hammarby,1:2,3:3,3,3,6,D,13,"13,16,22,55,68,96"
+sweden1,Allsvenskan,Sweden,2025,2025-09-14,14:30,2025-09-14T14:30:00Z,Elfsborg,Malmo FF,0:2,2:2,2,2,4,D,8,"8,33,71,77"
+sweden1,Allsvenskan,Sweden,2025,2025-09-14,12:00,2025-09-14T12:00:00Z,Oster,Varnamo,2:2,4:3,4,3,7,H,14,"14,23,28,45,50,92,95"
+sweden1,Allsvenskan,Sweden,2025,2025-09-14,14:30,2025-09-14T14:30:00Z,Sirius,GAIS,1:0,3:0,3,0,3,H,11,"11,67,91"
+sweden1,Allsvenskan,Sweden,2025,2025-09-15,17:00,2025-09-15T17:00:00Z,AIK,Brommapojkarna,1:0,2:1,2,1,3,H,35,"35,64,96"
+sweden1,Allsvenskan,Sweden,2025,2025-09-15,17:10,2025-09-15T17:10:00Z,Hacken,Goteborg,1:1,1:2,1,2,3,A,13,"13,40,71"
+sweden1,Allsvenskan,Sweden,2025,2025-09-20,15:30,2025-09-20T15:30:00Z,Mjallby,Oster,1:0,1:1,1,1,2,D,31,"31,82"
+sweden1,Allsvenskan,Sweden,2025,2025-09-20,13:00,2025-09-20T13:00:00Z,GAIS,Elfsborg,1:0,2:0,2,0,2,H,46,"46,96"
+sweden1,Allsvenskan,Sweden,2025,2025-09-20,13:00,2025-09-20T13:00:00Z,Malmo FF,Djurgarden,0:0,0:1,0,1,1,A,88,88
+sweden1,Allsvenskan,Sweden,2025,2025-09-21,14:30,2025-09-21T14:30:00Z,Sirius,Degerfors,1:0,1:3,1,3,4,A,19,"19,58,91,92"
+sweden1,Allsvenskan,Sweden,2025,2025-09-21,12:00,2025-09-21T12:00:00Z,Goteborg,Brommapojkarna,0:0,0:1,0,1,1,A,56,56
+sweden1,Allsvenskan,Sweden,2025,2025-09-21,12:00,2025-09-21T12:00:00Z,Hammarby,Hacken,0:0,4:0,4,0,4,H,49,"49,52,57,70"
+sweden1,Allsvenskan,Sweden,2025,2025-09-22,17:00,2025-09-22T17:00:00Z,Varnamo,Halmstad,1:0,1:2,1,2,3,A,21,"21,47,59"
+sweden1,Allsvenskan,Sweden,2025,2025-09-22,17:10,2025-09-22T17:10:00Z,Norrkoping,AIK,2:0,3:1,3,1,4,H,33,"33,40,74,80"
+sweden1,Allsvenskan,Sweden,2025,2025-09-27,15:30,2025-09-27T15:30:00Z,Hacken,Norrkoping,0:0,2:0,2,0,2,H,53,"53,72"
+sweden1,Allsvenskan,Sweden,2025,2025-09-27,13:00,2025-09-27T13:00:00Z,Elfsborg,Degerfors,0:2,1:2,1,2,3,A,8,"8,36,76"
+sweden1,Allsvenskan,Sweden,2025,2025-09-28,14:30,2025-09-28T14:30:00Z,AIK,GAIS,0:1,1:1,1,1,2,D,9,"9,52"
+sweden1,Allsvenskan,Sweden,2025,2025-09-28,12:00,2025-09-28T12:00:00Z,Halmstad,Hammarby,0:0,1:0,1,0,1,H,54,54
+sweden1,Allsvenskan,Sweden,2025,2025-09-28,12:00,2025-09-28T12:00:00Z,Brommapojkarna,Mjallby,0:0,0:1,0,1,1,A,74,74
+sweden1,Allsvenskan,Sweden,2025,2025-09-28,14:30,2025-09-28T14:30:00Z,Malmo FF,Varnamo,1:1,3:2,3,2,5,H,39,"39,44,48,59,72"
+sweden1,Allsvenskan,Sweden,2025,2025-09-29,17:10,2025-09-29T17:10:00Z,Oster,Goteborg,0:0,0:2,0,2,2,A,62,"62,89"
+sweden1,Allsvenskan,Sweden,2025,2025-09-29,17:00,2025-09-29T17:00:00Z,Djurgarden,Sirius,4:1,8:2,8,2,10,H,5,"5,10,19,29,39,61,64,67,72,87"
+sweden1,Allsvenskan,Sweden,2025,2025-10-04,15:30,2025-10-04T15:30:00Z,GAIS,Norrkoping,2:0,2:1,2,1,3,H,22,"22,43,78"
+sweden1,Allsvenskan,Sweden,2025,2025-10-04,13:00,2025-10-04T13:00:00Z,Degerfors,Djurgarden,0:0,1:1,1,1,2,D,58,"58,89"
+sweden1,Allsvenskan,Sweden,2025,2025-10-04,13:00,2025-10-04T13:00:00Z,Mjallby,Elfsborg,1:0,2:0,2,0,2,H,39,"39,59"
+sweden1,Allsvenskan,Sweden,2025,2025-10-04,13:00,2025-10-04T13:00:00Z,Oster,Halmstad,2:0,3:0,3,0,3,H,32,"32,41,78"
+sweden1,Allsvenskan,Sweden,2025,2025-10-05,14:30,2025-10-05T14:30:00Z,Brommapojkarna,Hacken,1:1,1:3,1,3,4,A,9,"9,33,58,63"
+sweden1,Allsvenskan,Sweden,2025,2025-10-05,12:00,2025-10-05T12:00:00Z,AIK,Varnamo,0:3,2:3,2,3,5,A,15,"15,19,27,62,82"
+sweden1,Allsvenskan,Sweden,2025,2025-10-05,14:30,2025-10-05T14:30:00Z,Sirius,Malmo FF,2:1,5:1,5,1,6,H,3,"3,23,38,65,68,78"
+sweden1,Allsvenskan,Sweden,2025,2025-10-05,12:00,2025-10-05T12:00:00Z,Goteborg,Hammarby,0:1,1:2,1,2,3,A,3,"3,61,81"
+sweden1,Allsvenskan,Sweden,2025,2025-10-18,15:30,2025-10-18T15:30:00Z,Hacken,Sirius,1:1,1:1,1,1,2,D,16,"16,45"
+sweden1,Allsvenskan,Sweden,2025,2025-10-18,13:00,2025-10-18T13:00:00Z,Norrkoping,Malmo FF,0:1,0:2,0,2,2,A,34,"34,82"
+sweden1,Allsvenskan,Sweden,2025,2025-10-19,14:30,2025-10-19T14:30:00Z,Varnamo,Brommapojkarna,0:0,1:1,1,1,2,D,84,"84,90"
+sweden1,Allsvenskan,Sweden,2025,2025-10-19,14:30,2025-10-19T14:30:00Z,Elfsborg,Oster,2:1,5:1,5,1,6,H,3,"3,5,13,46,54,94"
+sweden1,Allsvenskan,Sweden,2025,2025-10-19,12:00,2025-10-19T12:00:00Z,GAIS,Djurgarden,2:1,3:2,3,2,5,H,16,"16,24,35,59,70"
+sweden1,Allsvenskan,Sweden,2025,2025-10-19,12:00,2025-10-19T12:00:00Z,Hammarby,AIK,1:0,2:1,2,1,3,H,40,"40,59,79"
+sweden1,Allsvenskan,Sweden,2025,2025-10-20,17:00,2025-10-20T17:00:00Z,Degerfors,Halmstad,0:1,0:1,0,1,1,A,16,16
+sweden1,Allsvenskan,Sweden,2025,2025-10-20,17:10,2025-10-20T17:10:00Z,Goteborg,Mjallby,0:2,0:2,0,2,2,A,21,"21,28"
+sweden1,Allsvenskan,Sweden,2025,2025-10-25,15:30,2025-10-25T15:30:00Z,Oster,Degerfors,0:0,1:2,1,2,3,A,66,"66,78,93"
+sweden1,Allsvenskan,Sweden,2025,2025-10-25,13:00,2025-10-25T13:00:00Z,Djurgarden,Varnamo,2:0,6:2,6,2,8,H,16,"16,38,50,51,66,81,84,88"
+sweden1,Allsvenskan,Sweden,2025,2025-10-26,13:00,2025-10-26T13:00:00Z,Mjallby,Norrkoping,0:1,2:1,2,1,3,H,21,"21,55,67"
+sweden1,Allsvenskan,Sweden,2025,2025-10-26,13:00,2025-10-26T13:00:00Z,Sirius,Elfsborg,2:0,4:0,4,0,4,H,27,"27,45,77,86"
+sweden1,Allsvenskan,Sweden,2025,2025-10-26,15:30,2025-10-26T15:30:00Z,AIK,Hacken,2:1,2:2,2,2,4,D,10,"10,17,23,74"
+sweden1,Allsvenskan,Sweden,2025,2025-10-26,15:30,2025-10-26T15:30:00Z,Halmstad,Goteborg,0:1,0:3,0,3,3,A,45,"45,48,86"
+sweden1,Allsvenskan,Sweden,2025,2025-10-27,18:10,2025-10-27T18:10:00Z,Malmo FF,Hammarby,0:3,1:3,1,3,4,A,17,"17,26,46,58"
+sweden1,Allsvenskan,Sweden,2025,2025-10-27,18:00,2025-10-27T18:00:00Z,Brommapojkarna,GAIS,0:2,0:2,0,2,2,A,33,"33,40"
+sweden1,Allsvenskan,Sweden,2025,2025-11-01,14:00,2025-11-01T14:00:00Z,Hacken,Malmo FF,0:1,1:1,1,1,2,D,29,"29,89"
+sweden1,Allsvenskan,Sweden,2025,2025-11-01,16:30,2025-11-01T16:30:00Z,Norrkoping,Sirius,0:0,1:2,1,2,3,A,49,"49,57,92"
+sweden1,Allsvenskan,Sweden,2025,2025-11-02,15:30,2025-11-02T15:30:00Z,Djurgarden,Goteborg,0:0,0:0,0,0,0,D,,
+sweden1,Allsvenskan,Sweden,2025,2025-11-02,15:30,2025-11-02T15:30:00Z,GAIS,Oster,1:1,1:1,1,1,2,D,24,"24,40"
+sweden1,Allsvenskan,Sweden,2025,2025-11-02,13:00,2025-11-02T13:00:00Z,Elfsborg,AIK,0:1,0:3,0,3,3,A,13,"13,77,92"
+sweden1,Allsvenskan,Sweden,2025,2025-11-02,13:00,2025-11-02T13:00:00Z,Halmstad,Brommapojkarna,0:0,0:0,0,0,0,D,,
+sweden1,Allsvenskan,Sweden,2025,2025-11-03,18:00,2025-11-03T18:00:00Z,Varnamo,Mjallby,0:2,0:5,0,5,5,A,11,"11,18,50,69,82"
+sweden1,Allsvenskan,Sweden,2025,2025-11-03,18:00,2025-11-03T18:00:00Z,Degerfors,Hammarby,0:0,1:1,1,1,2,D,57,"57,81"
+sweden1,Allsvenskan,Sweden,2025,2025-11-09,14:00,2025-11-09T14:00:00Z,Brommapojkarna,Degerfors,0:1,1:3,1,3,4,A,30,"30,75,78,86"
+sweden1,Allsvenskan,Sweden,2025,2025-11-09,14:00,2025-11-09T14:00:00Z,Malmo FF,GAIS,0:1,2:1,2,1,3,H,42,"42,52,63"
+sweden1,Allsvenskan,Sweden,2025,2025-11-09,14:00,2025-11-09T14:00:00Z,Goteborg,Norrkoping,0:0,2:0,2,0,2,H,62,"62,93"
+sweden1,Allsvenskan,Sweden,2025,2025-11-09,14:00,2025-11-09T14:00:00Z,Oster,Djurgarden,1:0,1:3,1,3,4,A,47,"47,48,79,100"
+sweden1,Allsvenskan,Sweden,2025,2025-11-09,14:00,2025-11-09T14:00:00Z,Sirius,Varnamo,2:0,3:1,3,1,4,H,16,"16,41,60,88"
+sweden1,Allsvenskan,Sweden,2025,2025-11-09,14:00,2025-11-09T14:00:00Z,AIK,Halmstad,0:1,0:2,0,2,2,A,19,"19,83"
+sweden1,Allsvenskan,Sweden,2025,2025-11-09,14:00,2025-11-09T14:00:00Z,Mjallby,Hacken,0:0,1:0,1,0,1,H,81,81
+sweden1,Allsvenskan,Sweden,2025,2025-11-09,14:00,2025-11-09T14:00:00Z,Hammarby,Elfsborg,1:0,3:0,3,0,3,H,17,"17,49,61"

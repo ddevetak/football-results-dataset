@@ -1,0 +1,1141 @@
+league,league_name,country,season,match_date,time,kickoff_utc,home_team,away_team,ht_result,ft_result,home_goals,away_goals,total_goals,result,first_goal_time,all_goal_times
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-08-26,18:30,2023-08-26T18:30:00Z,Osasuna B,Cornella,0:0,1:0,1,0,1,H,73,73
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-08-26,19:30,2023-08-26T19:30:00Z,Gimnastic,Arenteiro,1:0,1:0,1,0,1,H,4,4
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-08-26,18:30,2023-08-26T18:30:00Z,Dep. A Coruna,Rayo Majadahonda,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-08-26,19:30,2023-08-26T19:30:00Z,Unionistas,Sestao,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-08-27,19:30,2023-08-27T19:30:00Z,SD Logrones,Barcelona B,1:0,1:0,1,0,1,H,10,10
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-08-27,18:30,2023-08-27T18:30:00Z,R. Union,Sabadell,1:0,2:1,2,1,3,H,2,"2,79,84"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-08-27,19:30,2023-08-27T19:30:00Z,Fuenlabrada,Cultural Leonesa,0:1,0:1,0,1,1,A,27,27
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-08-27,18:30,2023-08-27T18:30:00Z,Lugo,Teruel,1:1,2:1,2,1,3,H,29,"29,34,82"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-08-27,19:30,2023-08-27T19:30:00Z,Ponferradina,Celta Vigo B,2:0,2:1,2,1,3,H,18,"18,22,67"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-08-27,18:30,2023-08-27T18:30:00Z,Real Sociedad B,Tarazona,0:0,1:0,1,0,1,H,52,52
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-09-02,18:30,2023-09-02T18:30:00Z,Unionistas,Cultural Leonesa,0:0,1:0,1,0,1,H,65,65
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-09-02,19:30,2023-09-02T19:30:00Z,Rayo Majadahonda,Gimnastic,1:0,1:1,1,1,2,D,2,"2,62"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-09-02,18:30,2023-09-02T18:30:00Z,Celta Vigo B,Tarazona,0:0,1:0,1,0,1,H,78,78
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-09-02,19:30,2023-09-02T19:30:00Z,Lugo,Dep. A Coruna,0:1,0:3,0,3,3,A,8,"8,77,81"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-09-03,18:30,2023-09-03T18:30:00Z,Arenteiro,SD Logrones,2:0,3:0,3,0,3,H,9,"9,38,90"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-09-03,19:30,2023-09-03T19:30:00Z,Teruel,Real Sociedad B,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-09-03,18:30,2023-09-03T18:30:00Z,Sestao,Ponferradina,0:1,0:1,0,1,1,A,9,9
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-09-03,19:30,2023-09-03T19:30:00Z,Sabadell,Osasuna B,1:0,2:1,2,1,3,H,16,"16,52,96"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-09-03,19:30,2023-09-03T19:30:00Z,Cornella,Fuenlabrada,0:0,1:0,1,0,1,H,47,47
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-09-03,18:30,2023-09-03T18:30:00Z,Barcelona B,R. Union,2:0,2:1,2,1,3,H,11,"11,37,58"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-09-09,17:30,2023-09-09T17:30:00Z,Tarazona,Cultural Leonesa,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-09-09,19:30,2023-09-09T19:30:00Z,Osasuna B,Arenteiro,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-09-09,19:30,2023-09-09T19:30:00Z,Celta Vigo B,Cornella,1:0,1:2,1,2,3,A,29,"29,83,91"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-09-09,17:30,2023-09-09T17:30:00Z,Ponferradina,Sabadell,0:1,1:1,1,1,2,D,32,"32,83"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-09-10,17:30,2023-09-10T17:30:00Z,Dep. A Coruna,Teruel,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-09-10,17:30,2023-09-10T17:30:00Z,R. Union,Rayo Majadahonda,2:0,4:0,4,0,4,H,40,"40,48,49,93"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-09-10,10:00,2023-09-10T10:00:00Z,Real Sociedad B,Unionistas,1:0,1:1,1,1,2,D,13,"13,95"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-09-10,17:30,2023-09-10T17:30:00Z,Gimnastic,Barcelona B,0:0,1:0,1,0,1,H,91,91
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-09-10,10:00,2023-09-10T10:00:00Z,Fuenlabrada,Lugo,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-09-10,10:00,2023-09-10T10:00:00Z,SD Logrones,Sestao,2:0,3:0,3,0,3,H,4,"4,37,49"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-09-16,15:30,2023-09-16T15:30:00Z,Barcelona B,Fuenlabrada,2:1,2:2,2,2,4,D,17,"17,44,46,51"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-09-16,19:30,2023-09-16T19:30:00Z,Unionistas,Dep. A Coruna,0:0,1:1,1,1,2,D,47,"47,62"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-09-16,19:30,2023-09-16T19:30:00Z,Sabadell,SD Logrones,0:1,1:2,1,2,3,A,12,"12,69,77"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-09-16,17:30,2023-09-16T17:30:00Z,Arenteiro,R. Union,1:2,2:3,2,3,5,A,2,"2,17,36,53,65"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-09-17,16:00,2023-09-17T16:00:00Z,Rayo Majadahonda,Celta Vigo B,0:1,1:1,1,1,2,D,24,"24,90"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-09-17,17:30,2023-09-17T17:30:00Z,Lugo,Ponferradina,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-09-17,10:00,2023-09-17T10:00:00Z,Cultural Leonesa,Osasuna B,0:2,0:2,0,2,2,A,12,"12,32"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-09-17,10:00,2023-09-17T10:00:00Z,Cornella,Tarazona,0:0,1:1,1,1,2,D,60,"60,83"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-09-17,10:00,2023-09-17T10:00:00Z,Teruel,Gimnastic,0:0,0:1,0,1,1,A,89,89
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-09-17,15:30,2023-09-17T15:30:00Z,Sestao,Real Sociedad B,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-09-23,18:00,2023-09-23T18:00:00Z,Dep. A Coruna,Cornella,1:0,1:1,1,1,2,D,30,"30,68"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-09-23,14:00,2023-09-23T14:00:00Z,Sestao,Cultural Leonesa,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-09-23,16:00,2023-09-23T16:00:00Z,Real Sociedad B,Lugo,1:0,1:1,1,1,2,D,29,"29,81"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-09-24,18:00,2023-09-24T18:00:00Z,Tarazona,Barcelona B,0:1,0:2,0,2,2,A,42,"42,89"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-09-24,17:00,2023-09-24T17:00:00Z,Celta Vigo B,Arenteiro,1:0,4:3,4,3,7,H,14,"14,47,49,52,55,58,63"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-09-24,17:30,2023-09-24T17:30:00Z,Gimnastic,Sabadell,0:0,2:0,2,0,2,H,58,"58,74"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-09-24,14:00,2023-09-24T14:00:00Z,Osasuna B,Unionistas,0:0,1:0,1,0,1,H,69,69
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-09-24,16:00,2023-09-24T16:00:00Z,Ponferradina,Fuenlabrada,0:0,1:0,1,0,1,H,58,58
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-09-24,10:00,2023-09-24T10:00:00Z,R. Union,Teruel,0:0,3:2,3,2,5,H,59,"59,69,73,85,93"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-09-24,10:00,2023-09-24T10:00:00Z,SD Logrones,Rayo Majadahonda,0:0,0:1,0,1,1,A,58,58
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-09-30,16:00,2023-09-30T16:00:00Z,Ponferradina,Osasuna B,1:0,2:1,2,1,3,H,45,"45,50,61"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-09-30,18:00,2023-09-30T18:00:00Z,Rayo Majadahonda,Teruel,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-09-30,17:00,2023-09-30T17:00:00Z,Lugo,Gimnastic,0:1,0:1,0,1,1,A,47,47
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-09-30,14:00,2023-09-30T14:00:00Z,Cultural Leonesa,SD Logrones,0:0,1:0,1,0,1,H,78,78
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-10-01,17:00,2023-10-01T17:00:00Z,Arenteiro,Tarazona,0:0,1:1,1,1,2,D,81,"81,94"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-10-01,16:00,2023-10-01T16:00:00Z,Unionistas,R. Union,1:0,1:0,1,0,1,H,39,39
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-10-01,14:00,2023-10-01T14:00:00Z,Sabadell,Sestao,0:0,3:0,3,0,3,H,46,"46,53,84"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-10-01,10:00,2023-10-01T10:00:00Z,Cornella,Real Sociedad B,0:1,0:1,0,1,1,A,36,36
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-10-01,15:00,2023-10-01T15:00:00Z,Barcelona B,Celta Vigo B,1:1,1:1,1,1,2,D,28,"28,41"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-10-01,10:00,2023-10-01T10:00:00Z,Fuenlabrada,Dep. A Coruna,0:1,2:1,2,1,3,H,8,"8,93,95"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-10-07,16:00,2023-10-07T16:00:00Z,Sestao,Cornella,0:0,1:1,1,1,2,D,77,"77,93"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-10-07,18:00,2023-10-07T18:00:00Z,SD Logrones,Unionistas,0:0,0:1,0,1,1,A,81,81
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-10-07,14:00,2023-10-07T14:00:00Z,Gimnastic,Ponferradina,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-10-07,17:00,2023-10-07T17:00:00Z,Teruel,Arenteiro,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-10-08,10:00,2023-10-08T10:00:00Z,R. Union,Tarazona,0:0,1:0,1,0,1,H,93,93
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-10-08,18:00,2023-10-08T18:00:00Z,Osasuna B,Lugo,0:1,1:2,1,2,3,A,5,"5,59,83"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-10-08,14:00,2023-10-08T14:00:00Z,Cultural Leonesa,Rayo Majadahonda,1:0,2:1,2,1,3,H,35,"35,75,87"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-10-08,17:00,2023-10-08T17:00:00Z,Dep. A Coruna,Celta Vigo B,0:1,0:1,0,1,1,A,32,32
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-10-08,15:00,2023-10-08T15:00:00Z,Sabadell,Fuenlabrada,0:0,0:1,0,1,1,A,91,91
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-10-08,18:00,2023-10-08T18:00:00Z,Real Sociedad B,Barcelona B,1:0,1:0,1,0,1,H,48,48
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-10-14,16:00,2023-10-14T16:00:00Z,Tarazona,Osasuna B,0:0,1:3,1,3,4,A,65,"65,68,73,95"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-10-14,14:00,2023-10-14T14:00:00Z,Cornella,Unionistas,1:0,3:0,3,0,3,H,28,"28,93,96"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-10-14,15:00,2023-10-14T15:00:00Z,Celta Vigo B,R. Union,0:0,3:0,3,0,3,H,48,"48,54,64"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-10-14,14:00,2023-10-14T14:00:00Z,Rayo Majadahonda,Sabadell,1:1,3:1,3,1,4,H,21,"21,36,55,93"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-10-15,14:15,2023-10-15T14:15:00Z,Barcelona B,Teruel,1:0,1:0,1,0,1,H,26,26
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-10-15,18:00,2023-10-15T18:00:00Z,Arenteiro,Sestao,0:0,1:0,1,0,1,H,97,97
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-10-15,18:00,2023-10-15T18:00:00Z,Real Sociedad B,Cultural Leonesa,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-10-15,16:00,2023-10-15T16:00:00Z,Lugo,SD Logrones,2:0,2:1,2,1,3,H,30,"30,43,62"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-10-15,16:00,2023-10-15T16:00:00Z,Ponferradina,Dep. A Coruna,0:0,1:1,1,1,2,D,71,"71,86"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-10-15,10:00,2023-10-15T10:00:00Z,Fuenlabrada,Gimnastic,0:0,2:1,2,1,3,H,48,"48,74,78"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-10-21,18:00,2023-10-21T18:00:00Z,Cultural Leonesa,Arenteiro,1:0,1:0,1,0,1,H,37,37
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-10-21,16:00,2023-10-21T16:00:00Z,Teruel,Fuenlabrada,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-10-21,14:00,2023-10-21T14:00:00Z,Unionistas,Tarazona,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-10-21,17:00,2023-10-21T17:00:00Z,Sabadell,Dep. A Coruna,0:1,0:1,0,1,1,A,7,7
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-10-22,16:00,2023-10-22T16:00:00Z,Sestao,Barcelona B,0:1,1:3,1,3,4,A,21,"21,59,75,87"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-10-22,15:00,2023-10-22T15:00:00Z,Gimnastic,Real Sociedad B,1:0,2:2,2,2,4,D,18,"18,47,50,68"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-10-22,10:00,2023-10-22T10:00:00Z,Osasuna B,Celta Vigo B,1:1,2:3,2,3,5,A,7,"7,45,73,79,88"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-10-22,15:00,2023-10-22T15:00:00Z,Rayo Majadahonda,Lugo,0:0,1:2,1,2,3,A,61,"61,75,94"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-10-22,14:00,2023-10-22T14:00:00Z,R. Union,Ponferradina,0:0,1:1,1,1,2,D,46,"46,57"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-10-22,10:00,2023-10-22T10:00:00Z,SD Logrones,Cornella,2:2,2:2,2,2,4,D,14,"14,22,25,35"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-10-28,16:00,2023-10-28T16:00:00Z,Fuenlabrada,SD Logrones,0:0,2:1,2,1,3,H,83,"83,94,96"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-10-28,14:00,2023-10-28T14:00:00Z,Arenteiro,Unionistas,1:0,4:0,4,0,4,H,3,"3,55,66,75"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-10-28,14:00,2023-10-28T14:00:00Z,Celta Vigo B,Sabadell,2:1,4:2,4,2,6,H,42,"42,45,45,55,64,74"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-10-29,19:00,2023-10-29T19:00:00Z,Real Sociedad B,Rayo Majadahonda,1:0,2:0,2,0,2,H,29,"29,67"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-10-29,17:00,2023-10-29T17:00:00Z,Ponferradina,Cultural Leonesa,1:2,1:2,1,2,3,A,5,"5,11,26"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-10-29,11:00,2023-10-29T11:00:00Z,Lugo,R. Union,0:0,2:0,2,0,2,H,59,"59,83"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-10-29,18:00,2023-10-29T18:00:00Z,Dep. A Coruna,Gimnastic,0:0,1:0,1,0,1,H,70,70
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-10-29,15:00,2023-10-29T15:00:00Z,Cornella,Teruel,0:1,1:1,1,1,2,D,32,"32,90"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-10-29,15:00,2023-10-29T15:00:00Z,Tarazona,Sestao,2:0,3:0,3,0,3,H,6,"6,26,79"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-10-29,16:00,2023-10-29T16:00:00Z,Barcelona B,Osasuna B,0:1,2:1,2,1,3,H,31,"31,78,90"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-11-04,19:00,2023-11-04T19:00:00Z,Cultural Leonesa,Cornella,1:0,1:0,1,0,1,H,13,13
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-11-04,16:00,2023-11-04T16:00:00Z,Rayo Majadahonda,Barcelona B,0:0,1:2,1,2,3,A,53,"53,60,66"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-11-04,18:00,2023-11-04T18:00:00Z,Arenteiro,Fuenlabrada,0:0,1:1,1,1,2,D,76,"76,90"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-11-05,11:00,2023-11-05T11:00:00Z,SD Logrones,Tarazona,2:1,2:1,2,1,3,H,21,"21,43,45"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-11-05,15:00,2023-11-05T15:00:00Z,R. Union,Dep. A Coruna,1:0,3:0,3,0,3,H,23,"23,47,55"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-11-05,16:00,2023-11-05T16:00:00Z,Sabadell,Real Sociedad B,0:1,1:2,1,2,3,A,3,"3,56,64"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-11-05,19:00,2023-11-05T19:00:00Z,Osasuna B,Gimnastic,0:0,1:0,1,0,1,H,65,65
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-11-05,18:00,2023-11-05T18:00:00Z,Unionistas,Lugo,1:1,1:1,1,1,2,D,5,"5,16"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-11-05,15:00,2023-11-05T15:00:00Z,Sestao,Celta Vigo B,1:0,1:0,1,0,1,H,22,22
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-11-05,17:00,2023-11-05T17:00:00Z,Teruel,Ponferradina,0:1,0:2,0,2,2,A,44,"44,64"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-11-11,16:00,2023-11-11T16:00:00Z,Cornella,R. Union,1:1,3:1,3,1,4,H,25,"25,40,73,84"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-11-11,18:00,2023-11-11T18:00:00Z,Dep. A Coruna,SD Logrones,1:0,2:0,2,0,2,H,9,"9,64"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-11-11,17:00,2023-11-11T17:00:00Z,Real Sociedad B,Arenteiro,2:0,2:2,2,2,4,D,23,"23,43,61,76"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-11-11,16:30,2023-11-11T16:30:00Z,Barcelona B,Sabadell,3:1,4:1,4,1,5,H,2,"2,6,12,43,67"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-11-12,15:00,2023-11-12T15:00:00Z,Fuenlabrada,Osasuna B,1:1,4:1,4,1,5,H,14,"14,30,46,60,90"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-11-12,17:00,2023-11-12T17:00:00Z,Ponferradina,Rayo Majadahonda,0:0,1:0,1,0,1,H,85,85
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-11-12,16:00,2023-11-12T16:00:00Z,Lugo,Cultural Leonesa,0:0,0:3,0,3,3,A,60,"60,63,74"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-11-12,19:00,2023-11-12T19:00:00Z,Gimnastic,Sestao,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-11-12,15:00,2023-11-12T15:00:00Z,Celta Vigo B,Unionistas,1:0,2:1,2,1,3,H,9,"9,58,79"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-11-12,11:00,2023-11-12T11:00:00Z,Tarazona,Teruel,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-11-18,15:00,2023-11-18T15:00:00Z,Tarazona,Dep. A Coruna,0:0,1:1,1,1,2,D,86,"86,95"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-11-18,18:00,2023-11-18T18:00:00Z,Arenteiro,Cornella,0:0,1:0,1,0,1,H,73,73
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-11-18,17:00,2023-11-18T17:00:00Z,R. Union,Gimnastic,0:1,1:1,1,1,2,D,20,"20,88"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-11-18,17:00,2023-11-18T17:00:00Z,Unionistas,Ponferradina,0:0,0:1,0,1,1,A,73,73
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-11-19,17:00,2023-11-19T17:00:00Z,Cultural Leonesa,Barcelona B,0:0,3:1,3,1,4,H,47,"47,58,75,77"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-11-19,11:00,2023-11-19T11:00:00Z,Teruel,Celta Vigo B,0:0,0:2,0,2,2,A,48,"48,79"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-11-19,19:00,2023-11-19T19:00:00Z,Sestao,Fuenlabrada,0:0,1:2,1,2,3,A,49,"49,57,85"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-11-19,11:00,2023-11-19T11:00:00Z,SD Logrones,Real Sociedad B,0:0,0:2,0,2,2,A,64,"64,95"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-11-19,15:00,2023-11-19T15:00:00Z,Sabadell,Lugo,0:0,0:1,0,1,1,A,87,87
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-11-19,11:00,2023-11-19T11:00:00Z,Osasuna B,Rayo Majadahonda,0:1,1:1,1,1,2,D,18,"18,47"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-11-25,19:00,2023-11-25T19:00:00Z,Gimnastic,Cultural Leonesa,2:0,3:0,3,0,3,H,10,"10,37,82"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-11-25,17:00,2023-11-25T17:00:00Z,Ponferradina,Tarazona,0:0,0:1,0,1,1,A,75,75
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-11-25,15:00,2023-11-25T15:00:00Z,Teruel,Sabadell,2:0,2:2,2,2,4,D,29,"29,32,61,87"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-11-25,18:00,2023-11-25T18:00:00Z,Lugo,Arenteiro,0:0,0:1,0,1,1,A,58,58
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-11-26,15:00,2023-11-26T15:00:00Z,Rayo Majadahonda,Sestao,0:2,0:2,0,2,2,A,23,"23,44"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-11-26,11:00,2023-11-26T11:00:00Z,Fuenlabrada,Unionistas,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-11-26,11:00,2023-11-26T11:00:00Z,Cornella,Barcelona B,0:1,0:2,0,2,2,A,42,"42,75"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-11-26,14:30,2023-11-26T14:30:00Z,Celta Vigo B,Real Sociedad B,0:2,1:2,1,2,3,A,7,"7,10,92"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-11-26,19:00,2023-11-26T19:00:00Z,Dep. A Coruna,Osasuna B,1:1,1:1,1,1,2,D,21,"21,36"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-11-26,11:00,2023-11-26T11:00:00Z,R. Union,SD Logrones,0:0,0:1,0,1,1,A,92,92
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-12-02,15:00,2023-12-02T15:00:00Z,Sestao,Lugo,0:0,0:1,0,1,1,A,66,66
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-12-02,17:00,2023-12-02T17:00:00Z,Cornella,Rayo Majadahonda,1:0,2:2,2,2,4,D,26,"26,74,85,90"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-12-02,17:00,2023-12-02T17:00:00Z,Tarazona,Fuenlabrada,0:0,1:0,1,0,1,H,53,53
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-12-02,19:00,2023-12-02T19:00:00Z,Cultural Leonesa,R. Union,1:0,2:0,2,0,2,H,3,"3,83"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-12-03,17:00,2023-12-03T17:00:00Z,Unionistas,Gimnastic,2:0,2:0,2,0,2,H,6,"6,24"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-12-03,16:00,2023-12-03T16:00:00Z,Barcelona B,Dep. A Coruna,1:1,1:2,1,2,3,A,18,"18,30,93"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-12-03,11:00,2023-12-03T11:00:00Z,Osasuna B,Teruel,0:0,1:1,1,1,2,D,48,"48,66"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-12-03,18:00,2023-12-03T18:00:00Z,Arenteiro,Sabadell,1:0,2:0,2,0,2,H,42,"42,74"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-12-03,19:00,2023-12-03T19:00:00Z,Real Sociedad B,Ponferradina,1:2,1:2,1,2,3,A,4,"4,15,36"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-12-03,15:00,2023-12-03T15:00:00Z,SD Logrones,Celta Vigo B,1:0,2:3,2,3,5,A,35,"35,66,75,86,91"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-12-09,19:00,2023-12-09T19:00:00Z,Celta Vigo B,Cultural Leonesa,1:0,2:0,2,0,2,H,25,"25,73"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-12-09,15:00,2023-12-09T15:00:00Z,Fuenlabrada,Real Sociedad B,0:0,1:1,1,1,2,D,64,"64,85"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-12-09,17:00,2023-12-09T17:00:00Z,Sabadell,Unionistas,0:0,1:0,1,0,1,H,87,87
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-12-10,11:00,2023-12-10T11:00:00Z,R. Union,Osasuna B,1:2,2:3,2,3,5,A,30,"30,31,46,77,85"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-12-10,15:00,2023-12-10T15:00:00Z,Teruel,SD Logrones,0:0,0:2,0,2,2,A,50,"50,89"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-12-10,15:00,2023-12-10T15:00:00Z,Dep. A Coruna,Sestao,1:1,1:1,1,1,2,D,28,"28,35"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-12-10,16:00,2023-12-10T16:00:00Z,Gimnastic,Tarazona,1:0,2:1,2,1,3,H,19,"19,46,98"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-12-10,17:00,2023-12-10T17:00:00Z,Lugo,Barcelona B,1:1,1:1,1,1,2,D,11,"11,15"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-12-10,17:00,2023-12-10T17:00:00Z,Ponferradina,Cornella,0:0,1:0,1,0,1,H,90,90
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-12-10,19:00,2023-12-10T19:00:00Z,Rayo Majadahonda,Arenteiro,1:0,2:0,2,0,2,H,4,"4,69"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-12-16,17:00,2023-12-16T17:00:00Z,Unionistas,Teruel,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-12-16,15:00,2023-12-16T15:00:00Z,Tarazona,Rayo Majadahonda,1:0,2:0,2,0,2,H,32,"32,55"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-12-16,19:00,2023-12-16T19:00:00Z,Sestao,Osasuna B,1:0,2:1,2,1,3,H,42,"42,60,80"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-12-16,14:00,2023-12-16T14:00:00Z,Cornella,Lugo,0:0,1:0,1,0,1,H,60,60
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-12-17,15:00,2023-12-17T15:00:00Z,Fuenlabrada,Celta Vigo B,0:1,0:2,0,2,2,A,43,"43,82"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-12-17,16:00,2023-12-17T16:00:00Z,Barcelona B,Ponferradina,0:0,1:1,1,1,2,D,69,"69,74"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-12-17,19:00,2023-12-17T19:00:00Z,Cultural Leonesa,Sabadell,1:0,3:0,3,0,3,H,33,"33,72,87"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-12-17,18:00,2023-12-17T18:00:00Z,Arenteiro,Dep. A Coruna,1:0,1:2,1,2,3,A,31,"31,57,78"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-12-17,11:00,2023-12-17T11:00:00Z,SD Logrones,Gimnastic,0:1,0:2,0,2,2,A,4,"4,56"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2023-12-17,11:00,2023-12-17T11:00:00Z,Real Sociedad B,R. Union,1:2,2:2,2,2,4,D,4,"4,13,18,52"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-01-02,18:00,2024-01-02T18:00:00Z,Lugo,Celta Vigo B,0:1,0:1,0,1,1,A,15,15
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-01-03,18:00,2024-01-03T18:00:00Z,Ponferradina,Arenteiro,0:0,2:1,2,1,3,H,56,"56,85,96"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-01-03,20:00,2024-01-03T20:00:00Z,Barcelona B,Unionistas,0:1,0:2,0,2,2,A,11,"11,82"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-01-03,19:30,2024-01-03T19:30:00Z,Gimnastic,Cornella,1:0,3:0,3,0,3,H,32,"32,47,77"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-01-03,18:00,2024-01-03T18:00:00Z,R. Union,Sestao,3:2,4:2,4,2,6,H,11,"11,22,25,44,47,84"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-01-03,18:30,2024-01-03T18:30:00Z,Teruel,Cultural Leonesa,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-01-04,20:00,2024-01-04T20:00:00Z,Osasuna B,SD Logrones,1:0,3:0,3,0,3,H,12,"12,81,87"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-01-04,18:00,2024-01-04T18:00:00Z,Rayo Majadahonda,Fuenlabrada,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-01-04,18:00,2024-01-04T18:00:00Z,Sabadell,Tarazona,1:0,3:1,3,1,4,H,19,"19,56,75,81"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-01-04,18:00,2024-01-04T18:00:00Z,Dep. A Coruna,Real Sociedad B,2:0,2:1,2,1,3,H,3,"3,28,55"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-01-13,17:00,2024-01-13T17:00:00Z,Tarazona,Lugo,1:0,1:0,1,0,1,H,9,9
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-01-13,15:00,2024-01-13T15:00:00Z,Sestao,Teruel,1:1,1:1,1,1,2,D,18,"18,39"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-01-13,17:00,2024-01-13T17:00:00Z,Arenteiro,Barcelona B,1:0,2:0,2,0,2,H,39,"39,75"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-01-13,19:00,2024-01-13T19:00:00Z,Unionistas,Rayo Majadahonda,1:1,2:1,2,1,3,H,26,"26,39,84"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-01-14,16:00,2024-01-14T16:00:00Z,Cornella,Sabadell,0:0,0:1,0,1,1,A,59,59
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-01-14,11:00,2024-01-14T11:00:00Z,Fuenlabrada,R. Union,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-01-14,15:00,2024-01-14T15:00:00Z,SD Logrones,Ponferradina,0:3,0:3,0,3,3,A,1,"1,5,46"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-01-14,19:00,2024-01-14T19:00:00Z,Real Sociedad B,Osasuna B,1:1,2:2,2,2,4,D,31,"31,41,46,60"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-01-14,14:45,2024-01-14T14:45:00Z,Celta Vigo B,Gimnastic,0:0,0:1,0,1,1,A,52,52
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-01-14,17:00,2024-01-14T17:00:00Z,Cultural Leonesa,Dep. A Coruna,1:0,1:0,1,0,1,H,45,45
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-01-20,19:00,2024-01-20T19:00:00Z,Teruel,Cornella,1:0,1:0,1,0,1,H,25,25
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-01-20,15:00,2024-01-20T15:00:00Z,Cultural Leonesa,Fuenlabrada,1:1,1:1,1,1,2,D,4,"4,35"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-01-21,17:00,2024-01-21T17:00:00Z,Sestao,Unionistas,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-01-21,11:00,2024-01-21T11:00:00Z,R. Union,Arenteiro,0:1,1:2,1,2,3,A,32,"32,49,85"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-01-21,17:00,2024-01-21T17:00:00Z,Osasuna B,Tarazona,0:1,1:1,1,1,2,D,21,"21,56"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-01-21,15:00,2024-01-21T15:00:00Z,Rayo Majadahonda,SD Logrones,1:0,1:0,1,0,1,H,40,40
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-01-21,11:00,2024-01-21T11:00:00Z,Sabadell,Celta Vigo B,0:1,2:1,2,1,3,H,31,"31,64,83"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-01-21,18:00,2024-01-21T18:00:00Z,Dep. A Coruna,Ponferradina,1:0,2:0,2,0,2,H,43,"43,62"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-01-21,15:00,2024-01-21T15:00:00Z,Barcelona B,Real Sociedad B,2:0,2:1,2,1,3,H,40,"40,43,66"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-01-21,11:00,2024-01-21T11:00:00Z,Gimnastic,Lugo,0:0,2:0,2,0,2,H,75,"75,84"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-01-27,17:00,2024-01-27T17:00:00Z,SD Logrones,Sabadell,0:0,1:1,1,1,2,D,73,"73,77"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-01-27,15:00,2024-01-27T15:00:00Z,Arenteiro,Teruel,1:0,1:1,1,1,2,D,34,"34,54"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-01-27,19:00,2024-01-27T19:00:00Z,Fuenlabrada,Barcelona B,0:1,1:2,1,2,3,A,33,"33,55,66"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-01-27,18:00,2024-01-27T18:00:00Z,Lugo,Real Sociedad B,1:0,1:0,1,0,1,H,25,25
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-01-27,17:00,2024-01-27T17:00:00Z,Ponferradina,Sestao,0:1,1:1,1,1,2,D,20,"20,82"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-01-27,15:00,2024-01-27T15:00:00Z,Tarazona,R. Union,0:1,0:1,0,1,1,A,44,44
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-01-28,11:00,2024-01-28T11:00:00Z,Rayo Majadahonda,Cultural Leonesa,1:0,1:1,1,1,2,D,29,"29,80"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-01-28,20:00,2024-01-28T20:00:00Z,Celta Vigo B,Dep. A Coruna,0:0,1:2,1,2,3,A,73,"73,89,90"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-01-28,11:00,2024-01-28T11:00:00Z,Unionistas,Cornella,2:0,3:0,3,0,3,H,11,"11,16,83"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-01-28,17:30,2024-01-28T17:30:00Z,Gimnastic,Osasuna B,1:0,1:1,1,1,2,D,42,"42,63"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-02-03,15:00,2024-02-03T15:00:00Z,Cornella,Celta Vigo B,0:0,2:1,2,1,3,H,58,"58,84,89"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-02-03,19:00,2024-02-03T19:00:00Z,R. Union,Lugo,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-02-03,17:30,2024-02-03T17:30:00Z,Teruel,Tarazona,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-02-04,15:00,2024-02-04T15:00:00Z,Real Sociedad B,Gimnastic,0:0,0:2,0,2,2,A,54,"54,56"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-02-04,11:00,2024-02-04T11:00:00Z,Barcelona B,SD Logrones,1:0,1:1,1,1,2,D,15,"15,86"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-02-04,19:00,2024-02-04T19:00:00Z,Osasuna B,Ponferradina,0:0,0:1,0,1,1,A,48,48
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-02-04,19:00,2024-02-04T19:00:00Z,Sestao,Arenteiro,1:0,1:0,1,0,1,H,25,25
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-02-04,11:00,2024-02-04T11:00:00Z,Sabadell,Rayo Majadahonda,1:0,1:1,1,1,2,D,44,"44,80"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-02-04,15:00,2024-02-04T15:00:00Z,Cultural Leonesa,Unionistas,1:1,1:1,1,1,2,D,33,"33,39"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-02-04,18:00,2024-02-04T18:00:00Z,Dep. A Coruna,Fuenlabrada,2:0,4:1,4,1,5,H,10,"10,13,60,85,87"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-02-10,15:00,2024-02-10T15:00:00Z,Celta Vigo B,Teruel,1:1,3:3,3,3,6,D,12,"12,28,53,77,89,90"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-02-10,19:00,2024-02-10T19:00:00Z,Tarazona,Cornella,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-02-10,15:00,2024-02-10T15:00:00Z,Ponferradina,Unionistas,1:0,1:1,1,1,2,D,5,"5,85"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-02-10,15:00,2024-02-10T15:00:00Z,Gimnastic,R. Union,2:0,2:1,2,1,3,H,11,"11,37,48"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-02-10,18:00,2024-02-10T18:00:00Z,Arenteiro,Cultural Leonesa,0:0,1:0,1,0,1,H,79,79
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-02-10,17:00,2024-02-10T17:00:00Z,SD Logrones,Dep. A Coruna,0:3,0:5,0,5,5,A,9,"9,19,32,49,79"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-02-11,18:00,2024-02-11T18:00:00Z,Lugo,Osasuna B,1:0,1:1,1,1,2,D,8,"8,74"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-02-11,17:00,2024-02-11T17:00:00Z,Rayo Majadahonda,Real Sociedad B,0:0,1:1,1,1,2,D,95,"95,96"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-02-11,15:00,2024-02-11T15:00:00Z,Fuenlabrada,Sestao,0:1,3:1,3,1,4,H,36,"36,65,73,83"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-02-11,17:00,2024-02-11T17:00:00Z,Sabadell,Barcelona B,0:0,0:1,0,1,1,A,80,80
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-02-17,15:00,2024-02-17T15:00:00Z,Cornella,SD Logrones,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-02-17,18:00,2024-02-17T18:00:00Z,Arenteiro,Osasuna B,0:0,1:0,1,0,1,H,83,83
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-02-17,19:00,2024-02-17T19:00:00Z,Teruel,Lugo,0:0,1:2,1,2,3,A,50,"50,58,65"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-02-17,17:00,2024-02-17T17:00:00Z,Real Sociedad B,Sabadell,0:1,0:1,0,1,1,A,24,24
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-02-18,15:00,2024-02-18T15:00:00Z,Unionistas,Fuenlabrada,2:0,2:0,2,0,2,H,27,"27,37"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-02-18,18:00,2024-02-18T18:00:00Z,Barcelona B,Rayo Majadahonda,1:1,3:1,3,1,4,H,9,"9,21,49,86"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-02-18,16:00,2024-02-18T16:00:00Z,Cultural Leonesa,Ponferradina,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-02-18,11:00,2024-02-18T11:00:00Z,R. Union,Celta Vigo B,0:0,1:1,1,1,2,D,75,"75,96"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-02-18,18:00,2024-02-18T18:00:00Z,Dep. A Coruna,Tarazona,1:0,4:1,4,1,5,H,44,"44,56,65,82,88"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-02-18,17:00,2024-02-18T17:00:00Z,Sestao,Gimnastic,0:0,1:1,1,1,2,D,65,"65,92"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-02-24,15:00,2024-02-24T15:00:00Z,Sabadell,R. Union,0:0,1:0,1,0,1,H,79,79
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-02-24,19:00,2024-02-24T19:00:00Z,SD Logrones,Arenteiro,1:0,1:0,1,0,1,H,38,38
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-02-24,17:00,2024-02-24T17:00:00Z,Rayo Majadahonda,Cornella,1:1,1:3,1,3,4,A,31,"31,47,49,65"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-02-24,17:00,2024-02-24T17:00:00Z,Ponferradina,Real Sociedad B,0:0,2:0,2,0,2,H,66,"66,77"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-02-24,15:00,2024-02-24T15:00:00Z,Celta Vigo B,Sestao,0:0,4:0,4,0,4,H,47,"47,67,70,90"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-02-24,19:00,2024-02-24T19:00:00Z,Tarazona,Unionistas,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-02-25,19:00,2024-02-25T19:00:00Z,Osasuna B,Dep. A Coruna,0:2,0:4,0,4,4,A,7,"7,18,48,59"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-02-25,15:00,2024-02-25T15:00:00Z,Gimnastic,Teruel,0:2,0:2,0,2,2,A,9,"9,44"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-02-25,18:00,2024-02-25T18:00:00Z,Lugo,Fuenlabrada,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-02-25,17:00,2024-02-25T17:00:00Z,Barcelona B,Cultural Leonesa,2:0,4:0,4,0,4,H,7,"7,32,80,83"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-03-02,17:00,2024-03-02T17:00:00Z,Teruel,Rayo Majadahonda,1:0,1:0,1,0,1,H,30,30
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-03-02,19:00,2024-03-02T19:00:00Z,Unionistas,Celta Vigo B,0:0,0:2,0,2,2,A,53,"53,78"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-03-02,17:00,2024-03-02T17:00:00Z,Real Sociedad B,SD Logrones,0:0,1:0,1,0,1,H,47,47
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-03-02,17:00,2024-03-02T17:00:00Z,Cultural Leonesa,Tarazona,1:0,1:1,1,1,2,D,5,"5,62"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-03-02,19:00,2024-03-02T19:00:00Z,Cornella,Osasuna B,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-03-02,15:00,2024-03-02T15:00:00Z,Fuenlabrada,Ponferradina,1:1,2:1,2,1,3,H,40,"40,41,54"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-03-02,15:00,2024-03-02T15:00:00Z,Arenteiro,Gimnastic,0:0,0:1,0,1,1,A,50,50
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-03-03,17:00,2024-03-03T17:00:00Z,Sestao,Sabadell,0:0,3:0,3,0,3,H,58,"58,89,96"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-03-03,15:00,2024-03-03T15:00:00Z,R. Union,Barcelona B,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-03-03,18:00,2024-03-03T18:00:00Z,Dep. A Coruna,Lugo,1:0,4:1,4,1,5,H,38,"38,51,60,85,95"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-03-09,19:00,2024-03-09T19:00:00Z,Real Sociedad B,Cornella,0:0,1:2,1,2,3,A,57,"57,75,88"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-03-09,19:00,2024-03-09T19:00:00Z,Tarazona,Arenteiro,1:0,1:2,1,2,3,A,35,"35,57,74"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-03-09,17:00,2024-03-09T17:00:00Z,SD Logrones,Teruel,0:1,0:2,0,2,2,A,32,"32,68"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-03-09,15:00,2024-03-09T15:00:00Z,Rayo Majadahonda,R. Union,1:0,1:1,1,1,2,D,27,"27,48"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-03-09,18:00,2024-03-09T18:00:00Z,Celta Vigo B,Ponferradina,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-03-09,15:00,2024-03-09T15:00:00Z,Barcelona B,Sestao,2:0,2:1,2,1,3,H,29,"29,39,49"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-03-10,11:00,2024-03-10T11:00:00Z,Gimnastic,Dep. A Coruna,0:0,1:1,1,1,2,D,48,"48,78"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-03-10,16:00,2024-03-10T16:00:00Z,Lugo,Unionistas,0:1,1:1,1,1,2,D,24,"24,60"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-03-10,17:00,2024-03-10T17:00:00Z,Osasuna B,Fuenlabrada,0:2,1:2,1,2,3,A,19,"19,30,47"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-03-10,15:00,2024-03-10T15:00:00Z,Sabadell,Cultural Leonesa,1:0,1:1,1,1,2,D,13,"13,86"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-03-16,15:00,2024-03-16T15:00:00Z,Fuenlabrada,Tarazona,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-03-16,16:00,2024-03-16T16:00:00Z,Cornella,Gimnastic,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-03-16,17:00,2024-03-16T17:00:00Z,Sestao,SD Logrones,2:0,2:0,2,0,2,H,8,"8,14"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-03-16,15:00,2024-03-16T15:00:00Z,Unionistas,Osasuna B,1:1,1:2,1,2,3,A,26,"26,47,48"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-03-16,15:00,2024-03-16T15:00:00Z,Teruel,Barcelona B,0:3,2:4,2,4,6,A,5,"5,24,42,60,77,91"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-03-16,17:00,2024-03-16T17:00:00Z,Dep. A Coruna,Sabadell,0:1,1:1,1,1,2,D,44,"44,90"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-03-17,15:00,2024-03-17T15:00:00Z,R. Union,Real Sociedad B,1:1,1:3,1,3,4,A,25,"25,41,57,66"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-03-17,19:00,2024-03-17T19:00:00Z,Ponferradina,Lugo,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-03-17,17:00,2024-03-17T17:00:00Z,Cultural Leonesa,Celta Vigo B,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-03-17,16:00,2024-03-17T16:00:00Z,Arenteiro,Rayo Majadahonda,1:1,2:2,2,2,4,D,19,"19,37,66,80"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-03-23,17:00,2024-03-23T17:00:00Z,Rayo Majadahonda,Dep. A Coruna,0:1,0:2,0,2,2,A,32,"32,54"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-03-23,15:00,2024-03-23T15:00:00Z,Real Sociedad B,Teruel,0:1,2:2,2,2,4,D,44,"44,56,89,92"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-03-23,15:00,2024-03-23T15:00:00Z,SD Logrones,R. Union,1:0,1:1,1,1,2,D,20,"20,47"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-03-23,19:00,2024-03-23T19:00:00Z,Sabadell,Arenteiro,0:1,0:1,0,1,1,A,29,29
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-03-23,18:00,2024-03-23T18:00:00Z,Celta Vigo B,Fuenlabrada,2:1,4:1,4,1,5,H,4,"4,32,41,65,93"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-03-24,18:00,2024-03-24T18:00:00Z,Lugo,Sestao,1:3,4:3,4,3,7,H,13,"13,15,28,31,49,64,66"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-03-24,17:00,2024-03-24T17:00:00Z,Tarazona,Ponferradina,1:0,2:0,2,0,2,H,35,"35,55"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-03-24,15:30,2024-03-24T15:30:00Z,Barcelona B,Cornella,0:0,1:0,1,0,1,H,71,71
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-03-24,19:00,2024-03-24T19:00:00Z,Gimnastic,Unionistas,0:0,0:1,0,1,1,A,55,55
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-03-24,19:00,2024-03-24T19:00:00Z,Osasuna B,Cultural Leonesa,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-03-30,17:00,2024-03-30T17:00:00Z,Teruel,R. Union,1:0,2:1,2,1,3,H,38,"38,82,86"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-03-30,15:00,2024-03-30T15:00:00Z,Unionistas,SD Logrones,0:0,1:0,1,0,1,H,90,90
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-03-30,15:00,2024-03-30T15:00:00Z,Fuenlabrada,Sabadell,0:0,1:2,1,2,3,A,48,"48,54,60"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-03-30,17:00,2024-03-30T17:00:00Z,Tarazona,Celta Vigo B,0:0,1:0,1,0,1,H,91,91
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-03-30,15:00,2024-03-30T15:00:00Z,Cornella,Dep. A Coruna,0:1,0:1,0,1,1,A,30,30
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-03-30,17:00,2024-03-30T17:00:00Z,Sestao,Rayo Majadahonda,,3:0,3,0,3,H,,
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-03-31,17:00,2024-03-31T17:00:00Z,Arenteiro,Real Sociedad B,0:1,1:1,1,1,2,D,38,"38,48"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-03-31,14:00,2024-03-31T14:00:00Z,Cultural Leonesa,Lugo,2:0,2:0,2,0,2,H,22,"22,33"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-03-31,17:00,2024-03-31T17:00:00Z,Osasuna B,Barcelona B,2:1,2:3,2,3,5,A,8,"8,20,40,84,89"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-03-31,10:00,2024-03-31T10:00:00Z,Ponferradina,Gimnastic,0:0,0:1,0,1,1,A,48,48
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-04-06,16:00,2024-04-06T16:00:00Z,Celta Vigo B,Osasuna B,2:0,4:1,4,1,5,H,29,"29,41,60,70,83"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-04-06,14:00,2024-04-06T14:00:00Z,Sabadell,Teruel,1:0,1:1,1,1,2,D,25,"25,83"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-04-06,18:00,2024-04-06T18:00:00Z,R. Union,Cornella,0:0,1:0,1,0,1,H,64,64
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-04-06,13:00,2024-04-06T13:00:00Z,Real Sociedad B,Sestao,1:2,2:3,2,3,5,A,1,"1,26,31,50,69"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-04-06,14:00,2024-04-06T14:00:00Z,Rayo Majadahonda,Ponferradina,0:0,0:1,0,1,1,A,74,74
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-04-07,14:00,2024-04-07T14:00:00Z,Gimnastic,Fuenlabrada,1:0,1:0,1,0,1,H,32,32
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-04-07,16:00,2024-04-07T16:00:00Z,SD Logrones,Cultural Leonesa,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-04-07,14:00,2024-04-07T14:00:00Z,Lugo,Tarazona,0:0,0:1,0,1,1,A,55,55
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-04-07,17:00,2024-04-07T17:00:00Z,Barcelona B,Arenteiro,1:0,1:1,1,1,2,D,36,"36,61"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-04-07,15:00,2024-04-07T15:00:00Z,Dep. A Coruna,Unionistas,0:0,1:0,1,0,1,H,52,52
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-04-13,18:00,2024-04-13T18:00:00Z,Teruel,Dep. A Coruna,1:1,1:3,1,3,4,A,19,"19,29,47,57"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-04-13,16:00,2024-04-13T16:00:00Z,Fuenlabrada,Rayo Majadahonda,0:0,0:1,0,1,1,A,50,50
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-04-13,14:00,2024-04-13T14:00:00Z,Cornella,Arenteiro,0:1,1:2,1,2,3,A,24,"24,70,96"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-04-13,16:00,2024-04-13T16:00:00Z,Cultural Leonesa,Real Sociedad B,1:1,3:1,3,1,4,H,11,"11,17,50,90"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-04-13,18:00,2024-04-13T18:00:00Z,Sestao,R. Union,1:0,3:1,3,1,4,H,43,"43,53,73,80"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-04-14,17:00,2024-04-14T17:00:00Z,Celta Vigo B,Lugo,1:1,4:1,4,1,5,H,5,"5,44,52,75,85"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-04-14,14:00,2024-04-14T14:00:00Z,Ponferradina,SD Logrones,3:0,3:0,3,0,3,H,5,"5,9,12"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-04-14,14:00,2024-04-14T14:00:00Z,Tarazona,Gimnastic,0:0,1:0,1,0,1,H,52,52
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-04-14,17:00,2024-04-14T17:00:00Z,Unionistas,Barcelona B,3:0,4:1,4,1,5,H,10,"10,20,45,71,76"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-04-14,10:00,2024-04-14T10:00:00Z,Osasuna B,Sabadell,0:0,2:0,2,0,2,H,50,"50,79"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-04-20,14:00,2024-04-20T14:00:00Z,Real Sociedad B,Fuenlabrada,1:0,2:0,2,0,2,H,21,"21,63"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-04-20,17:00,2024-04-20T17:00:00Z,Dep. A Coruna,Cultural Leonesa,1:0,2:0,2,0,2,H,20,"20,85"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-04-20,16:00,2024-04-20T16:00:00Z,Teruel,Sestao,1:0,1:0,1,0,1,H,32,32
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-04-20,15:00,2024-04-20T15:00:00Z,Sabadell,Cornella,1:1,2:1,2,1,3,H,15,"15,38,91"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-04-20,18:00,2024-04-20T18:00:00Z,Rayo Majadahonda,Tarazona,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-04-21,10:00,2024-04-21T10:00:00Z,Gimnastic,Celta Vigo B,0:0,1:0,1,0,1,H,54,54
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-04-21,16:00,2024-04-21T16:00:00Z,Arenteiro,Ponferradina,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-04-21,14:00,2024-04-21T14:00:00Z,Barcelona B,Lugo,0:0,1:0,1,0,1,H,74,74
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-04-21,16:00,2024-04-21T16:00:00Z,R. Union,Unionistas,0:0,3:1,3,1,4,H,57,"57,79,94,96"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-04-21,16:00,2024-04-21T16:00:00Z,SD Logrones,Osasuna B,0:0,1:1,1,1,2,D,53,"53,71"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-04-27,14:30,2024-04-27T14:30:00Z,Celta Vigo B,SD Logrones,2:0,4:0,4,0,4,H,29,"29,42,61,70"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-04-27,18:00,2024-04-27T18:00:00Z,Cornella,Sestao,1:0,1:1,1,1,2,D,19,"19,52"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-04-27,14:00,2024-04-27T14:00:00Z,Unionistas,Sabadell,1:0,4:0,4,0,4,H,10,"10,48,59,74"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-04-27,14:00,2024-04-27T14:00:00Z,Ponferradina,Barcelona B,1:1,1:3,1,3,4,A,11,"11,17,69,80"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-04-27,14:00,2024-04-27T14:00:00Z,Osasuna B,R. Union,0:0,2:1,2,1,3,H,57,"57,61,63"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-04-27,16:00,2024-04-27T16:00:00Z,Lugo,Rayo Majadahonda,1:0,3:1,3,1,4,H,43,"43,50,91,96"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-04-27,16:00,2024-04-27T16:00:00Z,Fuenlabrada,Teruel,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-04-28,17:00,2024-04-28T17:00:00Z,Dep. A Coruna,Arenteiro,1:0,2:2,2,2,4,D,13,"13,63,66,94"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-04-28,10:00,2024-04-28T10:00:00Z,Cultural Leonesa,Gimnastic,1:0,3:0,3,0,3,H,28,"28,57,72"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-04-28,14:00,2024-04-28T14:00:00Z,Tarazona,Real Sociedad B,0:0,0:1,0,1,1,A,63,63
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-05-04,17:00,2024-05-04T17:00:00Z,R. Union,Cultural Leonesa,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-05-04,16:00,2024-05-04T16:00:00Z,Barcelona B,Tarazona,2:1,2:1,2,1,3,H,7,"7,35,47"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-05-04,18:00,2024-05-04T18:00:00Z,SD Logrones,Fuenlabrada,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-05-04,16:00,2024-05-04T16:00:00Z,Sestao,Dep. A Coruna,0:0,0:1,0,1,1,A,73,73
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-05-04,16:00,2024-05-04T16:00:00Z,Teruel,Unionistas,0:1,1:2,1,2,3,A,12,"12,64,82"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-05-04,15:00,2024-05-04T15:00:00Z,Real Sociedad B,Celta Vigo B,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-05-05,16:00,2024-05-05T16:00:00Z,Sabadell,Gimnastic,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-05-05,10:00,2024-05-05T10:00:00Z,Rayo Majadahonda,Osasuna B,0:0,2:2,2,2,4,D,62,"62,66,79,90"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-05-05,14:00,2024-05-05T14:00:00Z,Cornella,Ponferradina,0:0,0:1,0,1,1,A,90,90
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-05-05,17:00,2024-05-05T17:00:00Z,Arenteiro,Lugo,1:0,1:3,1,3,4,A,12,"12,65,77,86"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-05-11,15:00,2024-05-11T15:00:00Z,Lugo,Cornella,1:0,3:1,3,1,4,H,7,"7,48,51,55"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-05-11,14:00,2024-05-11T14:00:00Z,Tarazona,Sabadell,2:0,3:1,3,1,4,H,26,"26,43,67,71"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-05-11,16:00,2024-05-11T16:00:00Z,Gimnastic,SD Logrones,1:1,2:1,2,1,3,H,28,"28,47,47"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-05-11,18:00,2024-05-11T18:00:00Z,Fuenlabrada,Arenteiro,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-05-11,17:00,2024-05-11T17:00:00Z,Celta Vigo B,Rayo Majadahonda,3:0,3:0,3,0,3,H,14,"14,28,39"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-05-12,17:00,2024-05-12T17:00:00Z,Dep. A Coruna,Barcelona B,0:0,1:0,1,0,1,H,57,57
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-05-12,14:00,2024-05-12T14:00:00Z,Unionistas,Real Sociedad B,1:0,1:0,1,0,1,H,34,34
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-05-12,10:00,2024-05-12T10:00:00Z,Ponferradina,R. Union,2:1,2:1,2,1,3,H,12,"12,17,47"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-05-12,18:00,2024-05-12T18:00:00Z,Osasuna B,Sestao,0:1,0:1,0,1,1,A,37,37
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-05-12,16:00,2024-05-12T16:00:00Z,Cultural Leonesa,Teruel,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-05-18,15:00,2024-05-18T15:00:00Z,Real Sociedad B,Dep. A Coruna,0:0,1:1,1,1,2,D,54,"54,74"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-05-18,17:00,2024-05-18T17:00:00Z,Cornella,Cultural Leonesa,1:2,1:2,1,2,3,A,19,"19,22,32"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-05-18,17:00,2024-05-18T17:00:00Z,R. Union,Fuenlabrada,1:1,2:1,2,1,3,H,10,"10,44,92"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-05-18,17:00,2024-05-18T17:00:00Z,Teruel,Osasuna B,1:0,2:3,2,3,5,A,27,"27,72,76,82,94"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-05-18,17:00,2024-05-18T17:00:00Z,Arenteiro,Celta Vigo B,0:1,1:1,1,1,2,D,35,"35,80"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-05-18,17:00,2024-05-18T17:00:00Z,Sabadell,Ponferradina,0:0,1:0,1,0,1,H,71,71
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-05-18,17:00,2024-05-18T17:00:00Z,Sestao,Tarazona,1:0,1:1,1,1,2,D,33,"33,60"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-05-18,17:00,2024-05-18T17:00:00Z,SD Logrones,Lugo,2:1,2:1,2,1,3,H,28,"28,42,45"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-05-18,17:00,2024-05-18T17:00:00Z,Barcelona B,Gimnastic,0:1,1:2,1,2,3,A,16,"16,80,94"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-05-18,17:00,2024-05-18T17:00:00Z,Rayo Majadahonda,Unionistas,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-05-25,17:00,2024-05-25T17:00:00Z,Unionistas,Arenteiro,1:0,4:0,4,0,4,H,42,"42,53,78,87"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-05-25,17:00,2024-05-25T17:00:00Z,Dep. A Coruna,R. Union,1:0,3:1,3,1,4,H,21,"21,65,83,94"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-05-25,17:00,2024-05-25T17:00:00Z,Tarazona,SD Logrones,0:0,0:2,0,2,2,A,50,"50,93"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-05-25,17:00,2024-05-25T17:00:00Z,Ponferradina,Teruel,1:0,1:1,1,1,2,D,7,"7,47"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-05-25,17:00,2024-05-25T17:00:00Z,Osasuna B,Real Sociedad B,0:2,1:2,1,2,3,A,32,"32,35,84"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-05-25,17:00,2024-05-25T17:00:00Z,Lugo,Sabadell,1:1,3:3,3,3,6,D,11,"11,31,77,80,89,94"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-05-25,17:00,2024-05-25T17:00:00Z,Cultural Leonesa,Sestao,0:1,0:1,0,1,1,A,27,27
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-05-25,17:00,2024-05-25T17:00:00Z,Gimnastic,Rayo Majadahonda,0:0,1:0,1,0,1,H,81,81
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-05-25,17:00,2024-05-25T17:00:00Z,Fuenlabrada,Cornella,2:0,2:0,2,0,2,H,8,"8,36"
+primera1,Primera RFEF - Group 1,Spain,2023-2024,2024-05-25,17:00,2024-05-25T17:00:00Z,Celta Vigo B,Barcelona B,1:0,1:2,1,2,3,A,7,"7,48,99"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-08-24,18:00,2024-08-24T18:00:00Z,Gimnastic,Ourense CF,1:0,1:1,1,1,2,D,32,"32,56"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-08-24,19:00,2024-08-24T19:00:00Z,Osasuna B,Zamora,0:0,1:0,1,0,1,H,58,58
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-08-24,16:00,2024-08-24T16:00:00Z,Amorebieta,Gimnastica Segoviana,0:0,0:1,0,1,1,A,87,87
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-08-24,18:00,2024-08-24T18:00:00Z,Cultural Leonesa,Lugo,2:0,2:0,2,0,2,H,10,"10,41"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-08-25,17:00,2024-08-25T17:00:00Z,Ponferradina,Real Sociedad B,0:1,0:1,0,1,1,A,21,21
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-08-25,16:00,2024-08-25T16:00:00Z,Celta Vigo B,Barakaldo,2:1,2:2,2,2,4,D,9,"9,20,36,46"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-08-25,16:00,2024-08-25T16:00:00Z,Ath Bilbao B,Andorra,1:0,1:0,1,0,1,H,3,3
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-08-25,18:00,2024-08-25T18:00:00Z,Tarazona,Arenteiro,2:0,2:1,2,1,3,H,26,"26,36,58"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-08-25,16:00,2024-08-25T16:00:00Z,Sestao,Unionistas,0:1,1:1,1,1,2,D,14,"14,70"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-08-25,18:00,2024-08-25T18:00:00Z,Barcelona B,R. Union,0:0,1:1,1,1,2,D,81,"81,92"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-08-31,16:00,2024-08-31T16:00:00Z,Barakaldo,Real Sociedad B,0:0,0:1,0,1,1,A,55,55
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-08-31,17:00,2024-08-31T17:00:00Z,Andorra,Barcelona B,0:0,2:1,2,1,3,H,75,"75,81,85"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-08-31,19:00,2024-08-31T19:00:00Z,Unionistas,Ath Bilbao B,1:1,3:2,3,2,5,H,23,"23,36,58,64,87"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-08-31,16:00,2024-08-31T16:00:00Z,Arenteiro,Cultural Leonesa,0:1,0:1,0,1,1,A,21,21
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-09-01,16:00,2024-09-01T16:00:00Z,R. Union,Celta Vigo B,0:0,3:2,3,2,5,H,55,"55,65,75,82,84"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-09-01,17:00,2024-09-01T17:00:00Z,Gimnastica Segoviana,Ponferradina,0:0,2:2,2,2,4,D,48,"48,59,68,91"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-09-01,16:00,2024-09-01T16:00:00Z,Gimnastic,Sestao,0:0,1:1,1,1,2,D,64,"64,69"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-09-01,18:00,2024-09-01T18:00:00Z,Lugo,Amorebieta,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-09-01,18:00,2024-09-01T18:00:00Z,Zamora,Tarazona,0:0,0:1,0,1,1,A,48,48
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-09-01,16:00,2024-09-01T16:00:00Z,Ourense CF,Osasuna B,0:1,0:1,0,1,1,A,44,44
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-09-06,19:00,2024-09-06T19:00:00Z,Cultural Leonesa,Real Sociedad B,1:0,1:1,1,1,2,D,32,"32,60"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-09-07,15:30,2024-09-07T15:30:00Z,Osasuna B,R. Union,1:2,1:2,1,2,3,A,20,"20,25,36"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-09-07,17:30,2024-09-07T17:30:00Z,Celta Vigo B,Arenteiro,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-09-07,19:30,2024-09-07T19:30:00Z,Barcelona B,Ourense CF,3:0,3:0,3,0,3,H,31,"31,41,45"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-09-07,13:30,2024-09-07T13:30:00Z,Ath Bilbao B,Zamora,0:0,3:3,3,3,6,D,50,"50,57,60,66,93,97"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-09-07,18:00,2024-09-07T18:00:00Z,Ponferradina,Unionistas,0:0,1:0,1,0,1,H,90,90
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-09-08,17:00,2024-09-08T17:00:00Z,Sestao,Lugo,0:1,0:1,0,1,1,A,11,11
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-09-08,10:00,2024-09-08T10:00:00Z,Tarazona,Andorra,0:0,0:1,0,1,1,A,60,60
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-09-08,10:00,2024-09-08T10:00:00Z,Barakaldo,Gimnastica Segoviana,1:0,2:0,2,0,2,H,40,"40,88"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-09-08,14:00,2024-09-08T14:00:00Z,Amorebieta,Gimnastic,0:0,0:1,0,1,1,A,96,96
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-09-14,17:30,2024-09-14T17:30:00Z,Gimnastic,Tarazona,1:0,1:0,1,0,1,H,22,22
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-09-14,15:30,2024-09-14T15:30:00Z,Real Sociedad B,Sestao,0:1,0:1,0,1,1,A,32,32
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-09-14,13:30,2024-09-14T13:30:00Z,Ourense CF,Gimnastica Segoviana,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-09-15,15:30,2024-09-15T15:30:00Z,Arenteiro,Ath Bilbao B,0:0,1:0,1,0,1,H,74,74
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-09-15,10:00,2024-09-15T10:00:00Z,Lugo,Barakaldo,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-09-15,17:30,2024-09-15T17:30:00Z,Osasuna B,Celta Vigo B,0:0,3:1,3,1,4,H,69,"69,81,90,94"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-09-15,17:30,2024-09-15T17:30:00Z,R. Union,Amorebieta,1:1,1:1,1,1,2,D,15,"15,34"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-09-15,10:00,2024-09-15T10:00:00Z,Unionistas,Barcelona B,0:1,2:1,2,1,3,H,6,"6,74,90"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-09-15,15:30,2024-09-15T15:30:00Z,Zamora,Cultural Leonesa,0:0,0:1,0,1,1,A,88,88
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-09-15,10:00,2024-09-15T10:00:00Z,Andorra,Ponferradina,1:0,1:1,1,1,2,D,29,"29,51"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-09-20,18:30,2024-09-20T18:30:00Z,Barakaldo,Gimnastic,1:1,2:1,2,1,3,H,25,"25,38,95"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-09-21,17:30,2024-09-21T17:30:00Z,Barcelona B,Zamora,0:0,1:0,1,0,1,H,62,62
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-09-21,15:30,2024-09-21T15:30:00Z,Sestao,Andorra,0:0,0:1,0,1,1,A,83,83
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-09-21,17:30,2024-09-21T17:30:00Z,Celta Vigo B,Unionistas,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-09-22,10:00,2024-09-22T10:00:00Z,Amorebieta,Ourense CF,1:0,2:0,2,0,2,H,42,"42,50"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-09-22,10:00,2024-09-22T10:00:00Z,Gimnastica Segoviana,Ath Bilbao B,1:0,2:1,2,1,3,H,17,"17,48,72"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-09-22,13:30,2024-09-22T13:30:00Z,Cultural Leonesa,Osasuna B,1:0,1:0,1,0,1,H,27,27
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-09-22,17:30,2024-09-22T17:30:00Z,Ponferradina,Arenteiro,0:1,1:2,1,2,3,A,29,"29,85,93"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-09-22,15:30,2024-09-22T15:30:00Z,Real Sociedad B,Lugo,1:0,1:0,1,0,1,H,28,28
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-09-27,18:30,2024-09-27T18:30:00Z,Tarazona,Barcelona B,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-09-28,13:30,2024-09-28T13:30:00Z,R. Union,Sestao,1:0,2:1,2,1,3,H,13,"13,72,80"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-09-28,15:30,2024-09-28T15:30:00Z,Osasuna B,Ponferradina,0:1,0:3,0,3,3,A,33,"33,77,94"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-09-28,19:30,2024-09-28T19:30:00Z,Unionistas,Cultural Leonesa,0:1,1:2,1,2,3,A,14,"14,80,92"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-09-29,17:30,2024-09-29T17:30:00Z,Ourense CF,Barakaldo,0:3,1:3,1,3,4,A,5,"5,12,39,46"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-09-29,15:00,2024-09-29T15:00:00Z,Gimnastic,Real Sociedad B,2:1,2:1,2,1,3,H,2,"2,7,26"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-09-29,10:00,2024-09-29T10:00:00Z,Ath Bilbao B,Celta Vigo B,0:0,0:1,0,1,1,A,48,48
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-09-29,13:30,2024-09-29T13:30:00Z,Arenteiro,Gimnastica Segoviana,1:0,2:0,2,0,2,H,45,"45,77"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-09-29,15:30,2024-09-29T15:30:00Z,Lugo,Andorra,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-09-29,10:00,2024-09-29T10:00:00Z,Zamora,Amorebieta,3:0,5:0,5,0,5,H,7,"7,13,36,54,89"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-10-02,17:30,2024-10-02T17:30:00Z,Tarazona,R. Union,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-10-04,18:30,2024-10-04T18:30:00Z,Amorebieta,Ath Bilbao B,0:1,0:2,0,2,2,A,31,"31,72"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-10-05,13:30,2024-10-05T13:30:00Z,Barakaldo,Arenteiro,1:0,2:0,2,0,2,H,37,"37,62"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-10-05,17:30,2024-10-05T17:30:00Z,Cultural Leonesa,Tarazona,1:1,2:1,2,1,3,H,23,"23,40,96"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-10-05,19:30,2024-10-05T19:30:00Z,Ourense CF,Unionistas,0:0,2:2,2,2,4,D,53,"53,73,82,87"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-10-05,15:30,2024-10-05T15:30:00Z,Ponferradina,Celta Vigo B,0:0,2:1,2,1,3,H,63,"63,89,94"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-10-06,17:30,2024-10-06T17:30:00Z,Sestao,Barcelona B,0:1,2:2,2,2,4,D,13,"13,50,81,91"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-10-06,13:30,2024-10-06T13:30:00Z,Gimnastica Segoviana,Zamora,1:1,1:1,1,1,2,D,30,"30,45"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-10-06,10:00,2024-10-06T10:00:00Z,Real Sociedad B,Osasuna B,0:1,3:1,3,1,4,H,43,"43,65,80,90"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-10-06,17:30,2024-10-06T17:30:00Z,Lugo,Gimnastic,1:2,2:2,2,2,4,D,4,"4,13,32,73"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-10-06,10:00,2024-10-06T10:00:00Z,Andorra,R. Union,1:0,2:0,2,0,2,H,36,"36,49"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-10-11,18:30,2024-10-11T18:30:00Z,Ath Bilbao B,Ponferradina,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-10-12,16:30,2024-10-12T16:30:00Z,Osasuna B,Gimnastica Segoviana,2:1,3:2,3,2,5,H,2,"2,34,39,58,75"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-10-12,16:30,2024-10-12T16:30:00Z,Cultural Leonesa,Ourense CF,1:0,3:0,3,0,3,H,33,"33,49,57"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-10-12,13:30,2024-10-12T13:30:00Z,Zamora,Andorra,2:0,2:0,2,0,2,H,25,"25,27"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-10-13,15:30,2024-10-13T15:30:00Z,Tarazona,Sestao,0:0,1:0,1,0,1,H,65,65
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-10-13,13:30,2024-10-13T13:30:00Z,Arenteiro,Gimnastic,2:0,4:0,4,0,4,H,32,"32,42,66,70"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-10-13,15:30,2024-10-13T15:30:00Z,Celta Vigo B,Amorebieta,1:1,3:1,3,1,4,H,28,"28,36,50,79"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-10-13,10:00,2024-10-13T10:00:00Z,Unionistas,Lugo,1:1,1:1,1,1,2,D,43,"43,49"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-10-13,13:30,2024-10-13T13:30:00Z,R. Union,Barakaldo,1:0,1:1,1,1,2,D,42,"42,52"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-10-18,18:30,2024-10-18T18:30:00Z,Barakaldo,Zamora,0:0,0:3,0,3,3,A,52,"52,84,91"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-10-19,15:30,2024-10-19T15:30:00Z,Ponferradina,Barcelona B,1:1,1:1,1,1,2,D,10,"10,23"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-10-19,15:30,2024-10-19T15:30:00Z,Lugo,Celta Vigo B,1:0,1:0,1,0,1,H,36,36
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-10-19,13:30,2024-10-19T13:30:00Z,Andorra,Cultural Leonesa,0:0,1:1,1,1,2,D,90,"90,94"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-10-19,15:30,2024-10-19T15:30:00Z,Amorebieta,Unionistas,0:1,3:3,3,3,6,D,2,"2,74,77,81,83,94"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-10-19,19:30,2024-10-19T19:30:00Z,Real Sociedad B,Tarazona,0:0,3:2,3,2,5,H,47,"47,58,63,80,95"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-10-20,10:00,2024-10-20T10:00:00Z,Gimnastica Segoviana,R. Union,1:0,3:0,3,0,3,H,44,"44,50,55"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-10-20,13:30,2024-10-20T13:30:00Z,Sestao,Ath Bilbao B,0:1,0:1,0,1,1,A,34,34
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-10-20,17:30,2024-10-20T17:30:00Z,Ourense CF,Arenteiro,0:1,0:1,0,1,1,A,44,44
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-10-20,15:30,2024-10-20T15:30:00Z,Gimnastic,Osasuna B,1:0,2:0,2,0,2,H,14,"14,66"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-10-25,18:30,2024-10-25T18:30:00Z,Arenteiro,Unionistas,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-10-26,17:30,2024-10-26T17:30:00Z,Celta Vigo B,Gimnastica Segoviana,1:0,4:1,4,1,5,H,22,"22,56,69,73,95"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-10-26,13:30,2024-10-26T13:30:00Z,R. Union,Gimnastic,0:0,1:0,1,0,1,H,72,72
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-10-26,15:30,2024-10-26T15:30:00Z,Ath Bilbao B,Ourense CF,0:2,0:2,0,2,2,A,13,"13,43"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-10-27,11:00,2024-10-27T11:00:00Z,Andorra,Real Sociedad B,0:0,1:1,1,1,2,D,82,"82,88"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-10-27,14:30,2024-10-27T14:30:00Z,Tarazona,Amorebieta,1:0,3:0,3,0,3,H,13,"13,50,65"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-10-27,11:00,2024-10-27T11:00:00Z,Osasuna B,Lugo,0:1,0:1,0,1,1,A,6,6
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-10-27,16:30,2024-10-27T16:30:00Z,Cultural Leonesa,Ponferradina,0:0,2:0,2,0,2,H,75,"75,92"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-10-27,18:30,2024-10-27T18:30:00Z,Barcelona B,Barakaldo,2:0,2:2,2,2,4,D,29,"29,39,59,88"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-10-27,18:30,2024-10-27T18:30:00Z,Zamora,Sestao,0:0,1:2,1,2,3,A,49,"49,52,88"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-11-02,14:30,2024-11-02T14:30:00Z,Gimnastica Segoviana,Barcelona B,1:1,2:2,2,2,4,D,20,"20,49,59,61"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-11-02,18:30,2024-11-02T18:30:00Z,Lugo,Ath Bilbao B,1:0,1:0,1,0,1,H,18,18
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-11-02,16:30,2024-11-02T16:30:00Z,Real Sociedad B,Arenteiro,0:0,0:1,0,1,1,A,48,48
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-11-02,16:30,2024-11-02T16:30:00Z,Sestao,Osasuna B,1:2,1:2,1,2,3,A,24,"24,26,30"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-11-03,11:00,2024-11-03T11:00:00Z,Unionistas,R. Union,1:1,4:1,4,1,5,H,6,"6,37,58,84,94"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-11-03,16:30,2024-11-03T16:30:00Z,Ponferradina,Zamora,2:0,2:2,2,2,4,D,28,"28,39,47,53"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-11-03,14:30,2024-11-03T14:30:00Z,Ourense CF,Andorra,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-11-03,18:30,2024-11-03T18:30:00Z,Barakaldo,Tarazona,0:0,3:0,3,0,3,H,52,"52,80,92"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-11-03,11:00,2024-11-03T11:00:00Z,Amorebieta,Cultural Leonesa,1:0,1:1,1,1,2,D,44,"44,89"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-11-06,17:00,2024-11-06T17:00:00Z,Barcelona B,Real Sociedad B,0:1,1:1,1,1,2,D,36,"36,70"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-11-08,19:30,2024-11-08T19:30:00Z,Tarazona,Gimnastica Segoviana,0:1,2:2,2,2,4,D,13,"13,49,79,95"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-11-09,16:30,2024-11-09T16:30:00Z,R. Union,Ponferradina,0:1,2:2,2,2,4,D,19,"19,50,64,72"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-11-09,15:00,2024-11-09T15:00:00Z,Ath Bilbao B,Gimnastic,0:2,1:3,1,3,4,A,22,"22,43,52,87"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-11-09,18:30,2024-11-09T18:30:00Z,Celta Vigo B,Ourense CF,1:0,1:0,1,0,1,H,18,18
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-11-10,11:00,2024-11-10T11:00:00Z,Andorra,Barakaldo,0:0,1:0,1,0,1,H,77,77
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-11-10,16:00,2024-11-10T16:00:00Z,Barcelona B,Lugo,1:0,1:1,1,1,2,D,18,"18,65"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-11-10,11:00,2024-11-10T11:00:00Z,Arenteiro,Amorebieta,1:0,1:1,1,1,2,D,47,"47,60"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-11-10,16:30,2024-11-10T16:30:00Z,Zamora,Real Sociedad B,0:0,1:0,1,0,1,H,74,74
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-11-10,16:30,2024-11-10T16:30:00Z,Osasuna B,Unionistas,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-11-10,18:30,2024-11-10T18:30:00Z,Cultural Leonesa,Sestao,0:0,1:2,1,2,3,A,62,"62,78,81"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-11-15,19:30,2024-11-15T19:30:00Z,Ath Bilbao B,Osasuna B,0:0,0:1,0,1,1,A,49,49
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-11-16,14:45,2024-11-16T14:45:00Z,Celta Vigo B,Cultural Leonesa,0:1,1:3,1,3,4,A,5,"5,52,79,84"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-11-16,16:30,2024-11-16T16:30:00Z,Real Sociedad B,R. Union,3:0,5:0,5,0,5,H,14,"14,22,33,46,57"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-11-16,18:30,2024-11-16T18:30:00Z,Unionistas,Zamora,0:0,1:1,1,1,2,D,74,"74,86"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-11-17,16:30,2024-11-17T16:30:00Z,Gimnastic,Andorra,1:1,1:1,1,1,2,D,29,"29,42"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-11-17,16:30,2024-11-17T16:30:00Z,Barakaldo,Ponferradina,0:1,0:1,0,1,1,A,27,27
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-11-17,11:00,2024-11-17T11:00:00Z,Amorebieta,Barcelona B,0:0,2:1,2,1,3,H,86,"86,92,93"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-11-17,18:30,2024-11-17T18:30:00Z,Lugo,Arenteiro,0:0,1:1,1,1,2,D,67,"67,76"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-11-17,11:00,2024-11-17T11:00:00Z,Gimnastica Segoviana,Sestao,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-11-17,14:30,2024-11-17T14:30:00Z,Ourense CF,Tarazona,2:0,3:2,3,2,5,H,2,"2,27,70,71,79"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-11-22,19:30,2024-11-22T19:30:00Z,Zamora,Lugo,2:0,2:0,2,0,2,H,20,"20,30"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-11-23,18:30,2024-11-23T18:30:00Z,Sestao,Barakaldo,0:0,0:1,0,1,1,A,60,60
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-11-23,14:30,2024-11-23T14:30:00Z,Real Sociedad B,Gimnastica Segoviana,1:1,4:1,4,1,5,H,15,"15,21,67,69,78"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-11-23,16:30,2024-11-23T16:30:00Z,Cultural Leonesa,Ath Bilbao B,1:1,1:3,1,3,4,A,10,"10,33,48,73"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-11-23,18:30,2024-11-23T18:30:00Z,Arenteiro,Osasuna B,0:0,1:1,1,1,2,D,82,"82,87"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-11-24,18:30,2024-11-24T18:30:00Z,Barcelona B,Gimnastic,0:2,0:2,0,2,2,A,23,"23,36"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-11-24,11:00,2024-11-24T11:00:00Z,Tarazona,Celta Vigo B,2:2,2:3,2,3,5,A,19,"19,37,41,47,53"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-11-24,11:00,2024-11-24T11:00:00Z,R. Union,Ourense CF,0:0,0:1,0,1,1,A,61,61
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-11-24,18:30,2024-11-24T18:30:00Z,Ponferradina,Amorebieta,1:2,5:2,5,2,7,H,11,"11,33,38,61,71,78,94"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-11-24,14:30,2024-11-24T14:30:00Z,Andorra,Unionistas,0:0,1:1,1,1,2,D,73,"73,76"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-11-27,18:30,2024-11-27T18:30:00Z,Gimnastic,Celta Vigo B,2:1,2:1,2,1,3,H,17,"17,38,45"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-11-30,16:30,2024-11-30T16:30:00Z,Amorebieta,Sestao,1:0,2:0,2,0,2,H,25,"25,81"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-11-30,18:30,2024-11-30T18:30:00Z,Ourense CF,Ponferradina,1:0,2:1,2,1,3,H,12,"12,53,72"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-11-30,14:30,2024-11-30T14:30:00Z,Unionistas,Barakaldo,0:0,1:0,1,0,1,H,84,84
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-11-30,20:30,2024-11-30T20:30:00Z,Ath Bilbao B,Real Sociedad B,0:0,2:1,2,1,3,H,61,"61,87,91"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-12-01,16:30,2024-12-01T16:30:00Z,Arenteiro,Barcelona B,0:1,1:2,1,2,3,A,29,"29,83,92"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-12-01,14:30,2024-12-01T14:30:00Z,Lugo,R. Union,2:1,3:1,3,1,4,H,24,"24,33,46,53"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-12-01,18:30,2024-12-01T18:30:00Z,Gimnastic,Cultural Leonesa,0:2,2:3,2,3,5,A,5,"5,29,53,56,95"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-12-01,11:00,2024-12-01T11:00:00Z,Gimnastica Segoviana,Andorra,0:0,3:2,3,2,5,H,51,"51,63,80,95,97"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-12-01,16:30,2024-12-01T16:30:00Z,Celta Vigo B,Zamora,0:0,2:0,2,0,2,H,55,"55,92"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-12-01,11:00,2024-12-01T11:00:00Z,Osasuna B,Tarazona,0:1,0:3,0,3,3,A,35,"35,58,70"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-12-06,19:30,2024-12-06T19:30:00Z,Real Sociedad B,Amorebieta,1:0,2:0,2,0,2,H,35,"35,54"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-12-07,14:30,2024-12-07T14:30:00Z,Gimnastica Segoviana,Unionistas,0:1,1:1,1,1,2,D,10,"10,71"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-12-07,16:30,2024-12-07T16:30:00Z,R. Union,Ath Bilbao B,2:1,3:1,3,1,4,H,14,"14,25,35,69"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-12-07,18:30,2024-12-07T18:30:00Z,Zamora,Ourense CF,0:1,1:1,1,1,2,D,36,"36,95"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-12-08,11:00,2024-12-08T11:00:00Z,Sestao,Arenteiro,2:0,2:1,2,1,3,H,22,"22,41,94"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-12-08,18:30,2024-12-08T18:30:00Z,Barakaldo,Cultural Leonesa,1:0,3:0,3,0,3,H,14,"14,75,97"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-12-08,11:00,2024-12-08T11:00:00Z,Barcelona B,Celta Vigo B,0:1,2:2,2,2,4,D,38,"38,47,50,56"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-12-08,14:30,2024-12-08T14:30:00Z,Andorra,Osasuna B,3:0,7:2,7,2,9,H,10,"10,21,37,48,58,64,77,86,90"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-12-08,15:30,2024-12-08T15:30:00Z,Tarazona,Lugo,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-12-08,18:30,2024-12-08T18:30:00Z,Ponferradina,Gimnastic,0:0,2:0,2,0,2,H,54,"54,64"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-12-13,19:30,2024-12-13T19:30:00Z,Osasuna B,Barcelona B,1:1,1:2,1,2,3,A,27,"27,40,63"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-12-14,14:30,2024-12-14T14:30:00Z,Ath Bilbao B,Tarazona,0:0,1:1,1,1,2,D,76,"76,83"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-12-14,16:30,2024-12-14T16:30:00Z,Gimnastic,Zamora,0:0,1:0,1,0,1,H,93,93
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-12-14,16:30,2024-12-14T16:30:00Z,Arenteiro,R. Union,2:0,3:0,3,0,3,H,10,"10,31,58"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-12-14,19:30,2024-12-14T19:30:00Z,Amorebieta,Barakaldo,1:0,2:2,2,2,4,D,28,"28,52,67,71"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-12-14,16:00,2024-12-14T16:00:00Z,Lugo,Ponferradina,0:0,0:1,0,1,1,A,61,61
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-12-15,16:30,2024-12-15T16:30:00Z,Cultural Leonesa,Gimnastica Segoviana,1:1,2:3,2,3,5,A,30,"30,46,48,57,92"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-12-15,11:00,2024-12-15T11:00:00Z,Unionistas,Real Sociedad B,0:0,1:1,1,1,2,D,58,"58,96"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-12-15,14:30,2024-12-15T14:30:00Z,Ourense CF,Sestao,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-12-15,14:30,2024-12-15T14:30:00Z,Celta Vigo B,Andorra,1:0,3:0,3,0,3,H,26,"26,78,89"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-12-20,19:30,2024-12-20T19:30:00Z,Ponferradina,Tarazona,0:0,2:0,2,0,2,H,71,"71,73"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-12-21,16:30,2024-12-21T16:30:00Z,Unionistas,Gimnastic,1:0,1:0,1,0,1,H,8,8
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-12-22,11:00,2024-12-22T11:00:00Z,Sestao,Celta Vigo B,1:0,2:0,2,0,2,H,27,"27,88"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-12-22,11:00,2024-12-22T11:00:00Z,Barakaldo,Osasuna B,1:0,2:1,2,1,3,H,1,"1,58,62"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-12-22,15:30,2024-12-22T15:30:00Z,Barcelona B,Ath Bilbao B,1:0,2:2,2,2,4,D,22,"22,53,70,72"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-12-22,14:30,2024-12-22T14:30:00Z,Andorra,Amorebieta,1:0,2:0,2,0,2,H,15,"15,57"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-12-22,11:00,2024-12-22T11:00:00Z,Gimnastica Segoviana,Lugo,1:0,1:0,1,0,1,H,23,23
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-12-22,18:30,2024-12-22T18:30:00Z,R. Union,Cultural Leonesa,0:0,0:1,0,1,1,A,51,51
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-12-22,11:00,2024-12-22T11:00:00Z,Real Sociedad B,Ourense CF,1:0,2:1,2,1,3,H,11,"11,54,93"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2024-12-22,18:30,2024-12-22T18:30:00Z,Zamora,Arenteiro,0:0,3:0,3,0,3,H,51,"51,64,71"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-01-10,19:30,2025-01-10T19:30:00Z,Arenteiro,Andorra,2:0,3:0,3,0,3,H,12,"12,29,50"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-01-11,14:30,2025-01-11T14:30:00Z,Ponferradina,Sestao,1:0,1:2,1,2,3,A,14,"14,88,92"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-01-11,14:30,2025-01-11T14:30:00Z,Celta Vigo B,Real Sociedad B,2:0,2:1,2,1,3,H,17,"17,37,88"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-01-11,16:30,2025-01-11T16:30:00Z,Gimnastic,Gimnastica Segoviana,2:0,5:0,5,0,5,H,16,"16,31,48,55,65"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-01-11,16:00,2025-01-11T16:00:00Z,Cultural Leonesa,Barcelona B,1:1,1:1,1,1,2,D,6,"6,16"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-01-11,16:30,2025-01-11T16:30:00Z,Ourense CF,Lugo,0:1,2:1,2,1,3,H,13,"13,84,91"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-01-12,11:00,2025-01-12T11:00:00Z,Ath Bilbao B,Barakaldo,0:0,0:2,0,2,2,A,57,"57,65"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-01-12,14:30,2025-01-12T14:30:00Z,Osasuna B,Amorebieta,2:0,3:0,3,0,3,H,26,"26,41,77"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-01-12,16:30,2025-01-12T16:30:00Z,Tarazona,Unionistas,0:0,1:0,1,0,1,H,81,81
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-01-12,11:00,2025-01-12T11:00:00Z,R. Union,Zamora,1:1,1:2,1,2,3,A,19,"19,27,80"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-01-17,19:30,2025-01-17T19:30:00Z,Sestao,R. Union,0:1,0:1,0,1,1,A,13,13
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-01-18,17:00,2025-01-18T17:00:00Z,Real Sociedad B,Gimnastic,0:0,1:1,1,1,2,D,67,"67,74"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-01-18,17:00,2025-01-18T17:00:00Z,Gimnastica Segoviana,Arenteiro,0:1,1:2,1,2,3,A,15,"15,50,87"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-01-19,11:00,2025-01-19T11:00:00Z,Zamora,Osasuna B,0:0,1:0,1,0,1,H,81,81
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-01-19,11:00,2025-01-19T11:00:00Z,Andorra,Ath Bilbao B,0:0,0:2,0,2,2,A,69,"69,89"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-01-19,18:30,2025-01-19T18:30:00Z,Amorebieta,Tarazona,1:1,2:2,2,2,4,D,9,"9,21,65,79"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-01-19,16:00,2025-01-19T16:00:00Z,Barakaldo,Ourense CF,0:1,1:1,1,1,2,D,19,"19,63"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-01-19,14:30,2025-01-19T14:30:00Z,Barcelona B,Ponferradina,0:1,0:3,0,3,3,A,31,"31,74,91"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-01-19,16:00,2025-01-19T16:00:00Z,Lugo,Cultural Leonesa,1:1,1:4,1,4,5,A,39,"39,46,68,79,91"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-01-19,11:00,2025-01-19T11:00:00Z,Unionistas,Celta Vigo B,2:1,2:1,2,1,3,H,8,"8,12,32"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-01-24,19:30,2025-01-24T19:30:00Z,Osasuna B,Real Sociedad B,0:1,1:1,1,1,2,D,41,"41,52"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-01-25,16:00,2025-01-25T16:00:00Z,Ourense CF,Barcelona B,0:0,1:1,1,1,2,D,76,"76,92"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-01-25,19:00,2025-01-25T19:00:00Z,R. Union,Gimnastica Segoviana,3:0,5:0,5,0,5,H,12,"12,21,26,61,75"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-01-25,17:00,2025-01-25T17:00:00Z,Ath Bilbao B,Sestao,1:0,2:0,2,0,2,H,42,"42,59"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-01-26,14:30,2025-01-26T14:30:00Z,Tarazona,Zamora,0:0,1:0,1,0,1,H,47,47
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-01-26,11:00,2025-01-26T11:00:00Z,Ponferradina,Andorra,1:0,1:0,1,0,1,H,20,20
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-01-26,16:30,2025-01-26T16:30:00Z,Cultural Leonesa,Unionistas,2:0,4:3,4,3,7,H,8,"8,40,49,53,80,81,85"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-01-26,14:30,2025-01-26T14:30:00Z,Gimnastic,Amorebieta,0:0,1:1,1,1,2,D,56,"56,77"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-01-31,19:30,2025-01-31T19:30:00Z,Gimnastica Segoviana,Tarazona,0:1,0:1,0,1,1,A,43,43
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-02-01,17:00,2025-02-01T17:00:00Z,Real Sociedad B,Barcelona B,1:0,3:0,3,0,3,H,30,"30,71,79"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-02-01,15:00,2025-02-01T15:00:00Z,Celta Vigo B,Gimnastic,0:1,0:1,0,1,1,A,24,24
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-02-01,19:00,2025-02-01T19:00:00Z,Sestao,Cultural Leonesa,0:0,1:1,1,1,2,D,65,"65,89"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-02-01,19:00,2025-02-01T19:00:00Z,Zamora,Ath Bilbao B,0:1,0:2,0,2,2,A,39,"39,70"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-02-02,15:30,2025-02-02T15:30:00Z,Unionistas,Ponferradina,0:0,1:1,1,1,2,D,48,"48,55"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-02-02,11:00,2025-02-02T11:00:00Z,Barakaldo,R. Union,0:0,0:2,0,2,2,A,47,"47,70"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-02-02,11:00,2025-02-02T11:00:00Z,Amorebieta,Arenteiro,1:0,3:0,3,0,3,H,40,"40,63,68"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-02-02,16:30,2025-02-02T16:30:00Z,Andorra,Ourense CF,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-02-02,15:30,2025-02-02T15:30:00Z,Lugo,Osasuna B,2:1,3:1,3,1,4,H,21,"21,24,34,71"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-02-07,19:30,2025-02-07T19:30:00Z,Ponferradina,Barakaldo,0:1,0:1,0,1,1,A,38,38
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-02-08,16:30,2025-02-08T16:30:00Z,Barcelona B,Gimnastica Segoviana,2:0,2:2,2,2,4,D,5,"5,25,63,74"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-02-08,17:00,2025-02-08T17:00:00Z,Tarazona,Real Sociedad B,0:0,0:1,0,1,1,A,68,68
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-02-08,19:00,2025-02-08T19:00:00Z,Sestao,Zamora,0:1,1:1,1,1,2,D,18,"18,77"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-02-09,16:30,2025-02-09T16:30:00Z,Cultural Leonesa,Amorebieta,1:1,2:1,2,1,3,H,2,"2,47,80"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-02-09,11:00,2025-02-09T11:00:00Z,R. Union,Unionistas,1:2,3:2,3,2,5,H,3,"3,8,23,52,83"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-02-09,17:00,2025-02-09T17:00:00Z,Ourense CF,Celta Vigo B,0:0,1:0,1,0,1,H,87,87
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-02-09,11:00,2025-02-09T11:00:00Z,Osasuna B,Gimnastic,1:0,1:1,1,1,2,D,11,"11,73"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-02-09,11:00,2025-02-09T11:00:00Z,Andorra,Lugo,1:0,2:0,2,0,2,H,14,"14,89"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-02-09,14:30,2025-02-09T14:30:00Z,Ath Bilbao B,Arenteiro,0:0,1:0,1,0,1,H,90,90
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-02-14,19:30,2025-02-14T19:30:00Z,Unionistas,Ourense CF,0:1,2:1,2,1,3,H,26,"26,66,86"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-02-15,16:00,2025-02-15T16:00:00Z,Zamora,Barcelona B,1:0,1:0,1,0,1,H,25,25
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-02-15,17:00,2025-02-15T17:00:00Z,Real Sociedad B,Cultural Leonesa,1:0,2:2,2,2,4,D,28,"28,68,76,80"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-02-15,15:00,2025-02-15T15:00:00Z,Gimnastic,Ath Bilbao B,0:1,0:2,0,2,2,A,15,"15,79"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-02-15,19:00,2025-02-15T19:00:00Z,Barakaldo,Andorra,1:2,2:3,2,3,5,A,6,"6,43,45,72,93"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-02-15,16:00,2025-02-15T16:00:00Z,Arenteiro,Tarazona,0:0,2:1,2,1,3,H,54,"54,90,93"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-02-16,15:00,2025-02-16T15:00:00Z,Lugo,Sestao,1:0,2:1,2,1,3,H,26,"26,60,79"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-02-16,11:00,2025-02-16T11:00:00Z,Celta Vigo B,R. Union,2:1,2:1,2,1,3,H,38,"38,48,50"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-02-16,11:00,2025-02-16T11:00:00Z,Amorebieta,Ponferradina,1:0,3:1,3,1,4,H,34,"34,51,57,93"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-02-16,16:30,2025-02-16T16:30:00Z,Gimnastica Segoviana,Osasuna B,1:3,2:4,2,4,6,A,13,"13,19,29,47,64,79"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-02-19,16:00,2025-02-19T16:00:00Z,Arenteiro,Barakaldo,1:0,1:1,1,1,2,D,23,"23,52"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-02-21,19:30,2025-02-21T19:30:00Z,Ath Bilbao B,Lugo,0:1,2:2,2,2,4,D,27,"27,50,59,88"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-02-22,15:00,2025-02-22T15:00:00Z,Ourense CF,Gimnastic,1:0,2:1,2,1,3,H,7,"7,58,62"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-02-22,17:00,2025-02-22T17:00:00Z,Cultural Leonesa,Celta Vigo B,1:0,2:0,2,0,2,H,10,"10,66"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-02-22,17:00,2025-02-22T17:00:00Z,Sestao,Amorebieta,0:0,1:0,1,0,1,H,63,63
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-02-22,19:00,2025-02-22T19:00:00Z,R. Union,Real Sociedad B,0:0,0:1,0,1,1,A,94,94
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-02-23,11:00,2025-02-23T11:00:00Z,Andorra,Zamora,0:1,2:1,2,1,3,H,27,"27,64,93"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-02-23,11:00,2025-02-23T11:00:00Z,Barcelona B,Arenteiro,1:1,2:3,2,3,5,A,35,"35,39,47,52,86"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-02-23,17:30,2025-02-23T17:30:00Z,Barakaldo,Unionistas,2:0,3:1,3,1,4,H,4,"4,25,75,89"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-02-23,14:30,2025-02-23T14:30:00Z,Tarazona,Osasuna B,1:0,1:1,1,1,2,D,4,"4,93"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-02-23,16:30,2025-02-23T16:30:00Z,Ponferradina,Gimnastica Segoviana,2:0,4:0,4,0,4,H,33,"33,44,57,59"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-03-01,19:00,2025-03-01T19:00:00Z,Amorebieta,R. Union,1:0,1:0,1,0,1,H,13,13
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-03-01,18:00,2025-03-01T18:00:00Z,Lugo,Tarazona,0:1,1:2,1,2,3,A,31,"31,58,81"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-03-01,15:00,2025-03-01T15:00:00Z,Arenteiro,Sestao,1:2,2:2,2,2,4,D,6,"6,31,47,92"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-03-02,11:00,2025-03-02T11:00:00Z,Real Sociedad B,Ath Bilbao B,0:0,1:2,1,2,3,A,66,"66,71,89"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-03-02,11:00,2025-03-02T11:00:00Z,Osasuna B,Cultural Leonesa,1:0,1:1,1,1,2,D,14,"14,94"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-03-02,18:45,2025-03-02T18:45:00Z,Gimnastic,Barcelona B,3:1,3:2,3,2,5,H,30,"30,37,44,46,67"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-03-02,14:30,2025-03-02T14:30:00Z,Gimnastica Segoviana,Ourense CF,0:0,0:2,0,2,2,A,55,"55,58"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-03-02,17:00,2025-03-02T17:00:00Z,Celta Vigo B,Ponferradina,0:0,1:1,1,1,2,D,51,"51,66"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-03-02,18:30,2025-03-02T18:30:00Z,Zamora,Barakaldo,2:0,2:1,2,1,3,H,2,"2,29,64"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-03-02,14:00,2025-03-02T14:00:00Z,Unionistas,Andorra,2:0,3:1,3,1,4,H,10,"10,24,84,87"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-03-07,19:30,2025-03-07T19:30:00Z,Sestao,Real Sociedad B,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-03-08,17:00,2025-03-08T17:00:00Z,Ath Bilbao B,Gimnastica Segoviana,1:1,1:2,1,2,3,A,41,"41,45,68"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-03-08,15:00,2025-03-08T15:00:00Z,Unionistas,Amorebieta,0:0,1:0,1,0,1,H,64,64
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-03-09,11:00,2025-03-09T11:00:00Z,R. Union,Arenteiro,0:0,1:0,1,0,1,H,53,53
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-03-09,18:00,2025-03-09T18:00:00Z,Tarazona,Gimnastic,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-03-09,18:00,2025-03-09T18:00:00Z,Ponferradina,Ourense CF,1:0,2:0,2,0,2,H,31,"31,51"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-03-09,16:30,2025-03-09T16:30:00Z,Cultural Leonesa,Zamora,0:0,1:1,1,1,2,D,71,"71,93"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-03-09,11:00,2025-03-09T11:00:00Z,Andorra,Celta Vigo B,0:0,2:0,2,0,2,H,51,"51,67"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-03-09,17:00,2025-03-09T17:00:00Z,Barcelona B,Osasuna B,0:0,0:2,0,2,2,A,60,"60,77"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-03-09,11:00,2025-03-09T11:00:00Z,Barakaldo,Lugo,1:2,3:2,3,2,5,H,3,"3,8,14,70,85"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-03-14,19:30,2025-03-14T19:30:00Z,Celta Vigo B,Sestao,1:0,1:1,1,1,2,D,28,"28,89"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-03-15,19:30,2025-03-15T19:30:00Z,Lugo,Unionistas,1:0,2:1,2,1,3,H,24,"24,59,88"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-03-15,17:00,2025-03-15T17:00:00Z,Real Sociedad B,Zamora,0:0,0:1,0,1,1,A,65,65
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-03-15,17:00,2025-03-15T17:00:00Z,Barcelona B,Tarazona,1:1,1:1,1,1,2,D,30,"30,36"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-03-15,16:00,2025-03-15T16:00:00Z,Arenteiro,Ponferradina,0:1,0:1,0,1,1,A,38,38
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-03-15,16:00,2025-03-15T16:00:00Z,Gimnastic,Barakaldo,0:0,1:0,1,0,1,H,87,87
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-03-15,15:00,2025-03-15T15:00:00Z,Osasuna B,Ath Bilbao B,0:0,1:1,1,1,2,D,86,"86,88"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-03-16,11:00,2025-03-16T11:00:00Z,Amorebieta,Andorra,1:0,1:1,1,1,2,D,3,"3,73"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-03-16,11:00,2025-03-16T11:00:00Z,Ourense CF,R. Union,0:0,1:0,1,0,1,H,91,91
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-03-16,16:30,2025-03-16T16:30:00Z,Gimnastica Segoviana,Cultural Leonesa,1:0,1:1,1,1,2,D,40,"40,93"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-03-19,18:00,2025-03-19T18:00:00Z,Celta Vigo B,Lugo,0:0,1:2,1,2,3,A,46,"46,81,86"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-03-21,19:30,2025-03-21T19:30:00Z,Ath Bilbao B,Barcelona B,1:1,2:2,2,2,4,D,17,"17,34,52,66"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-03-22,17:00,2025-03-22T17:00:00Z,Cultural Leonesa,R. Union,0:1,1:1,1,1,2,D,9,"9,63"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-03-22,15:00,2025-03-22T15:00:00Z,Sestao,Tarazona,0:0,0:2,0,2,2,A,59,"59,94"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-03-22,18:00,2025-03-22T18:00:00Z,Zamora,Gimnastic,0:0,1:1,1,1,2,D,49,"49,92"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-03-23,11:00,2025-03-23T11:00:00Z,Ourense CF,Real Sociedad B,0:0,1:0,1,0,1,H,47,47
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-03-23,18:30,2025-03-23T18:30:00Z,Amorebieta,Osasuna B,1:0,1:1,1,1,2,D,3,"3,67"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-03-23,11:00,2025-03-23T11:00:00Z,Andorra,Arenteiro,1:1,1:1,1,1,2,D,8,"8,35"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-03-23,16:00,2025-03-23T16:00:00Z,Barakaldo,Celta Vigo B,0:0,0:1,0,1,1,A,60,60
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-03-23,16:30,2025-03-23T16:30:00Z,Ponferradina,Lugo,0:0,0:1,0,1,1,A,50,50
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-03-23,16:30,2025-03-23T16:30:00Z,Unionistas,Gimnastica Segoviana,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-03-28,19:30,2025-03-28T19:30:00Z,R. Union,Andorra,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-03-29,17:00,2025-03-29T17:00:00Z,Barcelona B,Cultural Leonesa,1:0,2:0,2,0,2,H,11,"11,74"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-03-29,19:00,2025-03-29T19:00:00Z,Tarazona,Ath Bilbao B,0:1,1:1,1,1,2,D,43,"43,48"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-03-29,18:00,2025-03-29T18:00:00Z,Lugo,Ourense CF,0:1,0:2,0,2,2,A,1,"1,71"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-03-30,10:00,2025-03-30T10:00:00Z,Gimnastica Segoviana,Amorebieta,1:1,1:1,1,1,2,D,14,"14,18"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-03-30,17:00,2025-03-30T17:00:00Z,Arenteiro,Celta Vigo B,0:1,1:2,1,2,3,A,21,"21,47,68"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-03-30,10:00,2025-03-30T10:00:00Z,Gimnastic,Ponferradina,1:1,5:1,5,1,6,H,20,"20,44,50,60,75,90"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-03-30,13:30,2025-03-30T13:30:00Z,Osasuna B,Sestao,0:3,1:5,1,5,6,A,1,"1,20,28,55,64,74"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-03-30,17:30,2025-03-30T17:30:00Z,Real Sociedad B,Barakaldo,2:0,2:2,2,2,4,D,38,"38,41,85,87"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-03-30,15:30,2025-03-30T15:30:00Z,Zamora,Unionistas,0:0,1:0,1,0,1,H,80,80
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-04-04,18:30,2025-04-04T18:30:00Z,Celta Vigo B,Barcelona B,2:1,3:1,3,1,4,H,3,"3,12,39,46"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-04-05,16:00,2025-04-05T16:00:00Z,Sestao,Gimnastic,2:1,3:2,3,2,5,H,5,"5,17,19,60,89"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-04-05,16:00,2025-04-05T16:00:00Z,Cultural Leonesa,Arenteiro,0:0,1:0,1,0,1,H,89,89
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-04-05,17:30,2025-04-05T17:30:00Z,Barakaldo,Ath Bilbao B,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-04-06,10:00,2025-04-06T10:00:00Z,Andorra,Tarazona,0:0,1:0,1,0,1,H,67,67
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-04-06,17:30,2025-04-06T17:30:00Z,Unionistas,Osasuna B,1:0,1:3,1,3,4,A,17,"17,48,53,79"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-04-06,15:30,2025-04-06T15:30:00Z,Amorebieta,Real Sociedad B,0:1,0:1,0,1,1,A,40,40
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-04-06,10:00,2025-04-06T10:00:00Z,Ponferradina,R. Union,2:0,3:1,3,1,4,H,5,"5,17,55,66"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-04-06,16:00,2025-04-06T16:00:00Z,Ourense CF,Zamora,0:0,1:0,1,0,1,H,48,48
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-04-06,13:30,2025-04-06T13:30:00Z,Lugo,Gimnastica Segoviana,0:1,0:1,0,1,1,A,2,2
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-04-12,16:00,2025-04-12T16:00:00Z,Zamora,Ponferradina,0:0,1:2,1,2,3,A,59,"59,79,90"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-04-12,14:00,2025-04-12T14:00:00Z,Tarazona,Cultural Leonesa,1:0,1:0,1,0,1,H,30,30
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-04-12,18:00,2025-04-12T18:00:00Z,Osasuna B,Barakaldo,2:1,2:1,2,1,3,H,6,"6,19,44"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-04-12,15:00,2025-04-12T15:00:00Z,Gimnastic,Unionistas,1:0,4:0,4,0,4,H,30,"30,72,84,90"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-04-12,16:00,2025-04-12T16:00:00Z,Ath Bilbao B,Amorebieta,2:1,2:1,2,1,3,H,23,"23,31,41"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-04-13,13:30,2025-04-13T13:30:00Z,Real Sociedad B,Andorra,2:1,2:1,2,1,3,H,1,"1,19,35"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-04-13,15:30,2025-04-13T15:30:00Z,Gimnastica Segoviana,Celta Vigo B,1:1,1:3,1,3,4,A,26,"26,46,58,94"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-04-13,16:00,2025-04-13T16:00:00Z,Barcelona B,Sestao,1:0,2:0,2,0,2,H,13,"13,87"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-04-13,17:00,2025-04-13T17:00:00Z,Arenteiro,Ourense CF,0:1,1:1,1,1,2,D,9,"9,62"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-04-13,10:00,2025-04-13T10:00:00Z,R. Union,Lugo,0:0,3:0,3,0,3,H,55,"55,64,81"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-04-18,18:30,2025-04-18T18:30:00Z,Unionistas,Arenteiro,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-04-19,17:00,2025-04-19T17:00:00Z,Lugo,Real Sociedad B,1:0,1:0,1,0,1,H,14,14
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-04-19,16:00,2025-04-19T16:00:00Z,Barakaldo,Sestao,1:0,2:3,2,3,5,A,42,"42,53,80,85,97"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-04-20,17:00,2025-04-20T17:00:00Z,Celta Vigo B,Tarazona,1:0,1:1,1,1,2,D,17,"17,57"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-04-20,10:00,2025-04-20T10:00:00Z,Ponferradina,Osasuna B,2:2,3:2,3,2,5,H,19,"19,30,37,40,90"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-04-20,10:00,2025-04-20T10:00:00Z,Ourense CF,Ath Bilbao B,0:0,1:2,1,2,3,A,49,"49,85,91"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-04-20,18:00,2025-04-20T18:00:00Z,R. Union,Barcelona B,0:1,1:3,1,3,4,A,37,"37,55,69,93"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-04-20,16:00,2025-04-20T16:00:00Z,Amorebieta,Zamora,0:1,0:2,0,2,2,A,42,"42,66"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-04-20,17:00,2025-04-20T17:00:00Z,Cultural Leonesa,Gimnastic,0:0,2:1,2,1,3,H,56,"56,65,70"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-04-20,10:00,2025-04-20T10:00:00Z,Andorra,Gimnastica Segoviana,1:1,5:1,5,1,6,H,15,"15,42,53,56,67,70"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-04-26,16:00,2025-04-26T16:00:00Z,Osasuna B,Andorra,0:0,0:1,0,1,1,A,87,87
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-04-26,18:00,2025-04-26T18:00:00Z,Real Sociedad B,Unionistas,0:0,1:0,1,0,1,H,92,92
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-04-26,17:00,2025-04-26T17:00:00Z,Arenteiro,Lugo,0:0,2:1,2,1,3,H,46,"46,54,81"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-04-26,15:00,2025-04-26T15:00:00Z,Barcelona B,Amorebieta,0:1,0:2,0,2,2,A,36,"36,65"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-04-26,14:00,2025-04-26T14:00:00Z,Ath Bilbao B,Cultural Leonesa,0:0,2:0,2,0,2,H,51,"51,82"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-04-27,10:00,2025-04-27T10:00:00Z,Gimnastica Segoviana,Barakaldo,0:1,1:1,1,1,2,D,9,"9,92"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-04-27,17:30,2025-04-27T17:30:00Z,Zamora,Celta Vigo B,0:0,1:1,1,1,2,D,72,"72,86"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-04-27,13:30,2025-04-27T13:30:00Z,Tarazona,Ponferradina,1:0,1:0,1,0,1,H,20,20
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-04-27,10:00,2025-04-27T10:00:00Z,Sestao,Ourense CF,2:2,2:2,2,2,4,D,8,"8,14,23,44"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-04-27,15:00,2025-04-27T15:00:00Z,Gimnastic,R. Union,1:1,4:1,4,1,5,H,10,"10,15,55,61,73"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-05-02,18:30,2025-05-02T18:30:00Z,Gimnastica Segoviana,Real Sociedad B,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-05-03,18:00,2025-05-03T18:00:00Z,Barakaldo,Amorebieta,1:0,2:0,2,0,2,H,29,"29,59"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-05-03,16:00,2025-05-03T16:00:00Z,Arenteiro,Zamora,1:0,1:1,1,1,2,D,36,"36,71"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-05-03,17:00,2025-05-03T17:00:00Z,Ourense CF,Cultural Leonesa,1:0,1:0,1,0,1,H,9,9
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-05-03,14:00,2025-05-03T14:00:00Z,Ponferradina,Ath Bilbao B,1:0,2:0,2,0,2,H,24,"24,83"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-05-03,16:00,2025-05-03T16:00:00Z,R. Union,Tarazona,0:0,1:0,1,0,1,H,82,82
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-05-04,13:30,2025-05-04T13:30:00Z,Andorra,Gimnastic,0:0,1:0,1,0,1,H,72,72
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-05-04,17:30,2025-05-04T17:30:00Z,Celta Vigo B,Osasuna B,0:0,3:0,3,0,3,H,67,"67,82,92"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-05-04,10:00,2025-05-04T10:00:00Z,Lugo,Barcelona B,0:1,0:4,0,4,4,A,4,"4,65,74,83"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-05-04,10:00,2025-05-04T10:00:00Z,Unionistas,Sestao,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-05-10,18:00,2025-05-10T18:00:00Z,Cultural Leonesa,Barakaldo,1:0,2:1,2,1,3,H,30,"30,73,93"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-05-10,16:00,2025-05-10T16:00:00Z,Tarazona,Ourense CF,1:0,4:0,4,0,4,H,41,"41,51,87,96"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-05-10,16:00,2025-05-10T16:00:00Z,Gimnastic,Lugo,2:0,2:2,2,2,4,D,28,"28,42,67,92"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-05-10,14:00,2025-05-10T14:00:00Z,Barcelona B,Andorra,1:2,1:3,1,3,4,A,16,"16,19,23,63"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-05-10,16:00,2025-05-10T16:00:00Z,Ath Bilbao B,Unionistas,0:0,0:1,0,1,1,A,66,66
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-05-11,10:00,2025-05-11T10:00:00Z,Osasuna B,Arenteiro,2:0,3:0,3,0,3,H,5,"5,21,72"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-05-11,15:30,2025-05-11T15:30:00Z,Real Sociedad B,Ponferradina,2:1,3:2,3,2,5,H,10,"10,20,32,58,81"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-05-11,17:30,2025-05-11T17:30:00Z,Sestao,Gimnastica Segoviana,0:1,1:2,1,2,3,A,14,"14,86,95"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-05-11,10:00,2025-05-11T10:00:00Z,Zamora,R. Union,0:0,1:0,1,0,1,H,60,60
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-05-11,10:00,2025-05-11T10:00:00Z,Amorebieta,Celta Vigo B,3:1,4:3,4,3,7,H,4,"4,9,13,34,58,68,94"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-05-17,17:00,2025-05-17T17:00:00Z,R. Union,Osasuna B,1:0,1:1,1,1,2,D,4,"4,88"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-05-17,17:00,2025-05-17T17:00:00Z,Celta Vigo B,Ath Bilbao B,0:0,2:1,2,1,3,H,56,"56,88,93"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-05-17,17:00,2025-05-17T17:00:00Z,Ponferradina,Cultural Leonesa,0:1,2:1,2,1,3,H,3,"3,81,90"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-05-17,17:00,2025-05-17T17:00:00Z,Unionistas,Tarazona,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-05-17,17:00,2025-05-17T17:00:00Z,Arenteiro,Real Sociedad B,0:0,1:1,1,1,2,D,57,"57,60"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-05-17,17:00,2025-05-17T17:00:00Z,Barakaldo,Barcelona B,1:1,1:2,1,2,3,A,7,"7,45,69"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-05-17,17:00,2025-05-17T17:00:00Z,Ourense CF,Amorebieta,0:1,0:3,0,3,3,A,35,"35,76,81"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-05-17,17:00,2025-05-17T17:00:00Z,Lugo,Zamora,1:0,2:0,2,0,2,H,38,"38,69"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-05-17,17:00,2025-05-17T17:00:00Z,Gimnastica Segoviana,Gimnastic,2:2,2:2,2,2,4,D,9,"9,13,17,39"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-05-17,17:00,2025-05-17T17:00:00Z,Andorra,Sestao,1:0,1:2,1,2,3,A,11,"11,75,80"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-05-24,17:00,2025-05-24T17:00:00Z,Osasuna B,Ourense CF,0:0,1:1,1,1,2,D,86,"86,90"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-05-24,17:00,2025-05-24T17:00:00Z,Gimnastic,Arenteiro,1:0,2:0,2,0,2,H,39,"39,85"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-05-24,17:00,2025-05-24T17:00:00Z,Zamora,Gimnastica Segoviana,0:0,1:1,1,1,2,D,58,"58,85"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-05-24,17:00,2025-05-24T17:00:00Z,Tarazona,Barakaldo,0:0,1:0,1,0,1,H,75,75
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-05-24,17:00,2025-05-24T17:00:00Z,Sestao,Ponferradina,0:1,0:2,0,2,2,A,15,"15,98"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-05-24,17:00,2025-05-24T17:00:00Z,Real Sociedad B,Celta Vigo B,1:0,2:0,2,0,2,H,44,"44,91"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-05-24,17:00,2025-05-24T17:00:00Z,Cultural Leonesa,Andorra,1:0,1:1,1,1,2,D,41,"41,55"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-05-24,17:00,2025-05-24T17:00:00Z,Barcelona B,Unionistas,0:1,2:1,2,1,3,H,45,"45,67,88"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-05-24,17:00,2025-05-24T17:00:00Z,Ath Bilbao B,R. Union,0:0,4:2,4,2,6,H,48,"48,60,64,66,83,90"
+primera1,Primera RFEF - Group 1,Spain,2024-2025,2025-05-24,17:00,2025-05-24T17:00:00Z,Amorebieta,Lugo,1:0,1:0,1,0,1,H,19,19
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-08-29,17:15,2025-08-29T17:15:00Z,Real Madrid B,Lugo,0:0,2:1,2,1,3,H,55,"55,59,74"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-08-30,15:00,2025-08-30T15:00:00Z,Pontevedra,Cacereno,0:1,1:1,1,1,2,D,8,"8,99"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-08-30,17:30,2025-08-30T17:30:00Z,Zamora,Celta Vigo B,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-08-30,17:30,2025-08-30T17:30:00Z,Unionistas,Osasuna B,0:0,0:1,0,1,1,A,89,89
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-08-30,17:30,2025-08-30T17:30:00Z,AD Merida,Barakaldo,0:0,1:0,1,0,1,H,70,70
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-08-31,10:00,2025-08-31T10:00:00Z,Racing Club Ferrol,CF Talavera,1:1,2:1,2,1,3,H,19,"19,27,50"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-08-31,17:15,2025-08-31T17:15:00Z,Guadalajara,Tenerife,0:1,0:2,0,2,2,A,23,"23,50"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-08-31,19:30,2025-08-31T19:30:00Z,Real Aviles,Ponferradina,0:3,0:3,0,3,3,A,2,"2,31,43"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-08-31,17:30,2025-08-31T17:30:00Z,Ourense CF,Ath Bilbao B,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-08-31,15:00,2025-08-31T15:00:00Z,Arenas Getxo,Arenteiro,1:0,2:1,2,1,3,H,35,"35,72,90"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-09-06,12:15,2025-09-06T12:15:00Z,Lugo,Real Aviles,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-09-06,14:30,2025-09-06T14:30:00Z,Barakaldo,Zamora,0:0,1:1,1,1,2,D,77,"77,86"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-09-06,17:00,2025-09-06T17:00:00Z,Ponferradina,Pontevedra,0:0,0:1,0,1,1,A,63,63
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-09-06,19:30,2025-09-06T19:30:00Z,Tenerife,AD Merida,1:0,3:0,3,0,3,H,11,"11,61,72"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-09-06,14:00,2025-09-06T14:00:00Z,Arenas Getxo,Cacereno,2:1,2:2,2,2,4,D,26,"26,39,46,74"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-09-07,12:00,2025-09-07T12:00:00Z,Celta Vigo B,Guadalajara,0:0,0:1,0,1,1,A,89,89
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-09-07,16:15,2025-09-07T16:15:00Z,Arenteiro,Unionistas,0:0,1:0,1,0,1,H,52,52
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-09-07,10:00,2025-09-07T10:00:00Z,CF Talavera,Ath Bilbao B,1:1,1:1,1,1,2,D,43,"43,52"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-09-07,14:00,2025-09-07T14:00:00Z,Osasuna B,Ourense CF,0:1,1:1,1,1,2,D,39,"39,83"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-09-12,19:30,2025-09-12T19:30:00Z,Barakaldo,Arenas Getxo,0:0,2:1,2,1,3,H,47,"47,56,62"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-09-13,16:30,2025-09-13T16:30:00Z,AD Merida,Celta Vigo B,0:1,2:4,2,4,6,A,14,"14,55,63,69,86,102"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-09-14,16:15,2025-09-14T16:15:00Z,Zamora,Lugo,0:0,1:0,1,0,1,H,64,64
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-09-14,18:30,2025-09-14T18:30:00Z,Racing Club Ferrol,Ponferradina,0:0,2:1,2,1,3,H,48,"48,59,82"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-09-14,10:00,2025-09-14T10:00:00Z,Real Aviles,Osasuna B,1:0,2:0,2,0,2,H,14,"14,85"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-09-14,16:15,2025-09-14T16:15:00Z,Pontevedra,Tenerife,0:1,0:2,0,2,2,A,30,"30,77"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-09-14,10:00,2025-09-14T10:00:00Z,Ourense CF,CF Talavera,1:1,1:2,1,2,3,A,7,"7,58,76"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-09-14,14:00,2025-09-14T14:00:00Z,Ath Bilbao B,Real Madrid B,1:0,1:0,1,0,1,H,2,2
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-09-14,14:00,2025-09-14T14:00:00Z,Cacereno,Arenteiro,0:1,0:2,0,2,2,A,44,"44,68"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-09-14,16:15,2025-09-14T16:15:00Z,Guadalajara,Unionistas,1:0,2:0,2,0,2,H,42,"42,81"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-09-17,15:00,2025-09-17T15:00:00Z,Real Madrid B,Racing Club Ferrol,0:1,0:1,0,1,1,A,50,50
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-09-19,17:15,2025-09-19T17:15:00Z,Ponferradina,Guadalajara,0:1,1:3,1,3,4,A,35,"35,52,83,95"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-09-20,16:30,2025-09-20T16:30:00Z,Cacereno,AD Merida,0:0,2:1,2,1,3,H,47,"47,62,83"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-09-20,14:15,2025-09-20T14:15:00Z,Arenteiro,Zamora,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-09-20,16:30,2025-09-20T16:30:00Z,Ath Bilbao B,Pontevedra,1:0,1:0,1,0,1,H,22,22
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-09-21,11:00,2025-09-21T11:00:00Z,Tenerife,Ourense CF,1:0,3:0,3,0,3,H,15,"15,64,97"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-09-21,10:00,2025-09-21T10:00:00Z,Osasuna B,Real Madrid B,1:0,1:0,1,0,1,H,22,22
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-09-21,18:30,2025-09-21T18:30:00Z,Unionistas,Real Aviles,0:0,3:2,3,2,5,H,51,"51,56,60,74,87"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-09-21,14:00,2025-09-21T14:00:00Z,Celta Vigo B,Arenas Getxo,1:0,2:0,2,0,2,H,1,"1,95"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-09-21,10:00,2025-09-21T10:00:00Z,CF Talavera,Barakaldo,1:0,1:1,1,1,2,D,8,"8,47"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-09-21,14:00,2025-09-21T14:00:00Z,Lugo,Racing Club Ferrol,0:1,2:1,2,1,3,H,9,"9,84,93"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-09-26,17:15,2025-09-26T17:15:00Z,CF Talavera,Lugo,0:0,1:0,1,0,1,H,57,57
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-09-26,19:30,2025-09-26T19:30:00Z,Racing Club Ferrol,Guadalajara,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-09-27,16:30,2025-09-27T16:30:00Z,Real Madrid B,Tenerife,0:3,1:3,1,3,4,A,17,"17,37,45,68"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-09-27,16:00,2025-09-27T16:00:00Z,Arenas Getxo,Unionistas,1:0,2:1,2,1,3,H,20,"20,47,73"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-09-28,15:00,2025-09-28T15:00:00Z,Barakaldo,Cacereno,0:1,1:1,1,1,2,D,5,"5,67"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-09-27,14:15,2025-09-27T14:15:00Z,Celta Vigo B,Arenteiro,1:0,2:1,2,1,3,H,37,"37,70,73"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-09-27,14:15,2025-09-27T14:15:00Z,Ourense CF,Pontevedra,0:2,1:2,1,2,3,A,18,"18,51,85"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-09-28,14:00,2025-09-28T14:00:00Z,Osasuna B,Ponferradina,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-09-28,14:00,2025-09-28T14:00:00Z,Zamora,AD Merida,1:0,3:0,3,0,3,H,22,"22,46,77"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-09-28,10:00,2025-09-28T10:00:00Z,Real Aviles,Ath Bilbao B,0:1,3:2,3,2,5,H,15,"15,53,73,80,90"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-10-04,16:30,2025-10-04T16:30:00Z,Racing Club Ferrol,Ourense CF,0:1,1:1,1,1,2,D,10,"10,61"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-10-04,16:30,2025-10-04T16:30:00Z,Unionistas,Celta Vigo B,0:0,0:2,0,2,2,A,48,"48,75"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-10-04,19:00,2025-10-04T19:00:00Z,Tenerife,Zamora,1:0,3:1,3,1,4,H,47,"47,53,82,99"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-10-04,14:15,2025-10-04T14:15:00Z,Lugo,Cacereno,0:0,1:0,1,0,1,H,73,73
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-10-05,16:15,2025-10-05T16:15:00Z,Ponferradina,Real Madrid B,1:1,2:3,2,3,5,A,15,"15,27,52,67,85"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-10-05,16:15,2025-10-05T16:15:00Z,Guadalajara,Real Aviles,0:2,3:4,3,4,7,A,8,"8,43,53,64,85,101,107"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-10-05,14:00,2025-10-05T14:00:00Z,Arenteiro,Barakaldo,0:0,1:1,1,1,2,D,80,"80,86"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-10-05,10:00,2025-10-05T10:00:00Z,AD Merida,Arenas Getxo,3:0,3:0,3,0,3,H,16,"16,22,54"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-10-05,18:30,2025-10-05T18:30:00Z,Ath Bilbao B,Osasuna B,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-10-05,10:00,2025-10-05T10:00:00Z,Pontevedra,CF Talavera,1:0,2:1,2,1,3,H,32,"32,69,76"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-10-10,19:15,2025-10-10T19:15:00Z,Barakaldo,Ath Bilbao B,0:0,2:1,2,1,3,H,60,"60,87,90"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-10-11,16:00,2025-10-11T16:00:00Z,Unionistas,AD Merida,0:0,2:0,2,0,2,H,47,"47,62"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-10-11,16:30,2025-10-11T16:30:00Z,CF Talavera,Ponferradina,0:0,0:1,0,1,1,A,69,69
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-10-11,14:00,2025-10-11T14:00:00Z,Celta Vigo B,Ourense CF,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-10-11,16:30,2025-10-11T16:30:00Z,Arenas Getxo,Lugo,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-10-12,10:00,2025-10-12T10:00:00Z,Real Madrid B,Pontevedra,1:0,1:0,1,0,1,H,18,18
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-10-12,19:00,2025-10-12T19:00:00Z,Cacereno,Tenerife,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-10-12,14:00,2025-10-12T14:00:00Z,Arenteiro,Guadalajara,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-10-12,10:00,2025-10-12T10:00:00Z,Osasuna B,Racing Club Ferrol,1:0,1:2,1,2,3,A,29,"29,65,77"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-10-12,12:15,2025-10-12T12:15:00Z,Zamora,Real Aviles,1:1,2:3,2,3,5,A,5,"5,44,57,89,96"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-10-18,14:00,2025-10-18T14:00:00Z,Guadalajara,Barakaldo,0:0,1:1,1,1,2,D,69,"69,87"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-10-18,14:00,2025-10-18T14:00:00Z,Pontevedra,Osasuna B,0:0,2:2,2,2,4,D,65,"65,79,87,96"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-10-18,16:30,2025-10-18T16:30:00Z,Lugo,Celta Vigo B,1:0,2:0,2,0,2,H,30,"30,67"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-10-18,12:00,2025-10-18T12:00:00Z,Racing Club Ferrol,Arenas Getxo,3:0,3:1,3,1,4,H,2,"2,5,19,85"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-10-18,17:30,2025-10-18T17:30:00Z,Tenerife,Unionistas,0:1,0:2,0,2,2,A,37,"37,81"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-10-18,14:00,2025-10-18T14:00:00Z,AD Merida,Arenteiro,1:0,3:1,3,1,4,H,1,"1,52,61,65"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-10-19,10:00,2025-10-19T10:00:00Z,Ourense CF,Real Madrid B,0:0,1:3,1,3,4,A,56,"56,66,76,91"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-10-19,14:00,2025-10-19T14:00:00Z,Real Aviles,CF Talavera,0:0,1:1,1,1,2,D,79,"79,83"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-10-19,10:00,2025-10-19T10:00:00Z,Ponferradina,Zamora,1:0,2:0,2,0,2,H,36,"36,87"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-10-19,18:30,2025-10-19T18:30:00Z,Ath Bilbao B,Cacereno,0:2,1:3,1,3,4,A,19,"19,35,61,81"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-10-24,19:15,2025-10-24T19:15:00Z,Barakaldo,Tenerife,0:0,2:0,2,0,2,H,48,"48,55"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-10-24,17:00,2025-10-24T17:00:00Z,AD Merida,Ponferradina,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-10-25,14:15,2025-10-25T14:15:00Z,Cacereno,Ourense CF,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-10-25,14:15,2025-10-25T14:15:00Z,Arenas Getxo,Guadalajara,2:0,3:0,3,0,3,H,12,"12,48,75"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-10-25,19:00,2025-10-25T19:00:00Z,Real Madrid B,Real Aviles,2:0,2:0,2,0,2,H,19,"19,25"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-10-25,16:30,2025-10-25T16:30:00Z,CF Talavera,Osasuna B,2:0,2:0,2,0,2,H,1,"1,41"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-10-25,14:15,2025-10-25T14:15:00Z,Celta Vigo B,Racing Club Ferrol,0:0,2:1,2,1,3,H,49,"49,57,78"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-10-26,11:00,2025-10-26T11:00:00Z,Arenteiro,Pontevedra,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-10-26,17:15,2025-10-26T17:15:00Z,Zamora,Ath Bilbao B,2:0,4:1,4,1,5,H,14,"14,43,70,71,85"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-10-26,15:00,2025-10-26T15:00:00Z,Unionistas,Lugo,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-10-31,18:00,2025-10-31T18:00:00Z,Lugo,Barakaldo,1:2,2:2,2,2,4,D,27,"27,34,37,86"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-11-01,13:00,2025-11-01T13:00:00Z,Pontevedra,Zamora,1:1,4:1,4,1,5,H,43,"43,50,50,65,85"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-11-01,17:30,2025-11-01T17:30:00Z,Racing Club Ferrol,Tenerife,0:1,0:2,0,2,2,A,29,"29,90"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-11-01,17:00,2025-11-01T17:00:00Z,Osasuna B,Celta Vigo B,0:0,1:1,1,1,2,D,52,"52,56"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-11-01,15:00,2025-11-01T15:00:00Z,Guadalajara,AD Merida,0:2,0:2,0,2,2,A,8,"8,30"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-11-01,15:00,2025-11-01T15:00:00Z,Ath Bilbao B,Unionistas,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-11-02,17:15,2025-11-02T17:15:00Z,Ponferradina,Cacereno,0:0,2:0,2,0,2,H,72,"72,88"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-11-02,17:15,2025-11-02T17:15:00Z,Real Madrid B,CF Talavera,0:0,1:0,1,0,1,H,82,82
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-11-02,17:15,2025-11-02T17:15:00Z,Real Aviles,Arenteiro,1:0,1:0,1,0,1,H,48,48
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-11-02,15:00,2025-11-02T15:00:00Z,Ourense CF,Arenas Getxo,1:0,1:0,1,0,1,H,34,34
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-11-08,20:00,2025-11-08T20:00:00Z,Arenas Getxo,Osasuna B,1:0,1:0,1,0,1,H,12,12
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-11-08,17:00,2025-11-08T17:00:00Z,Unionistas,Pontevedra,0:1,1:1,1,1,2,D,12,"12,88"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-11-08,15:15,2025-11-08T15:15:00Z,Arenteiro,Racing Club Ferrol,0:1,0:2,0,2,2,A,47,"47,48"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-11-08,15:00,2025-11-08T15:00:00Z,Celta Vigo B,CF Talavera,0:3,4:3,4,3,7,H,20,"20,30,50,55,58,75,91"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-11-08,18:30,2025-11-08T18:30:00Z,Tenerife,Ath Bilbao B,0:0,0:1,0,1,1,A,62,62
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-11-09,15:00,2025-11-09T15:00:00Z,Cacereno,Real Aviles,0:2,0:4,0,4,4,A,26,"26,39,70,84"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-11-09,11:00,2025-11-09T11:00:00Z,AD Merida,Real Madrid B,2:0,3:0,3,0,3,H,42,"42,49,77"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-11-09,17:15,2025-11-09T17:15:00Z,Guadalajara,Lugo,0:0,1:1,1,1,2,D,49,"49,68"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-11-09,17:15,2025-11-09T17:15:00Z,Barakaldo,Ponferradina,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-11-12,19:30,2025-11-12T19:30:00Z,Zamora,Ourense CF,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-11-14,20:15,2025-11-14T20:15:00Z,Real Aviles,Arenas Getxo,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-11-15,13:00,2025-11-15T13:00:00Z,Real Madrid B,Cacereno,0:0,2:0,2,0,2,H,78,"78,82"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-11-15,15:15,2025-11-15T15:15:00Z,Pontevedra,AD Merida,1:0,1:1,1,1,2,D,33,"33,68"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-11-15,19:00,2025-11-15T19:00:00Z,Ponferradina,Lugo,1:1,1:1,1,1,2,D,26,"26,35"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-11-15,20:00,2025-11-15T20:00:00Z,Tenerife,Celta Vigo B,2:0,4:0,4,0,4,H,1,"1,45,91,97"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-11-15,15:00,2025-11-15T15:00:00Z,Osasuna B,Barakaldo,1:0,2:0,2,0,2,H,41,"41,69"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-11-16,17:30,2025-11-16T17:30:00Z,CF Talavera,Unionistas,0:1,0:1,0,1,1,A,5,5
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-11-16,17:45,2025-11-16T17:45:00Z,Racing Club Ferrol,Zamora,1:0,1:0,1,0,1,H,24,24
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-11-16,17:30,2025-11-16T17:30:00Z,Ath Bilbao B,Arenteiro,1:0,2:1,2,1,3,H,23,"23,71,85"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-11-16,15:00,2025-11-16T15:00:00Z,Ourense CF,Guadalajara,1:0,3:0,3,0,3,H,46,"46,70,74"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-11-21,20:15,2025-11-21T20:15:00Z,Unionistas,Real Madrid B,1:0,3:0,3,0,3,H,15,"15,78,81"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-11-22,15:15,2025-11-22T15:15:00Z,AD Merida,Real Aviles,1:0,2:1,2,1,3,H,10,"10,78,92"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-11-22,15:15,2025-11-22T15:15:00Z,Lugo,Pontevedra,0:0,1:0,1,0,1,H,55,55
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-11-22,17:30,2025-11-22T17:30:00Z,Arenas Getxo,Tenerife,0:3,1:4,1,4,5,A,3,"3,22,34,49,58"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-11-22,17:30,2025-11-22T17:30:00Z,Arenteiro,Ourense CF,0:0,0:2,0,2,2,A,59,"59,96"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-11-22,17:30,2025-11-22T17:30:00Z,Guadalajara,Ath Bilbao B,1:1,2:3,2,3,5,A,4,"4,27,50,67,100"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-11-23,15:00,2025-11-23T15:00:00Z,Zamora,CF Talavera,2:1,2:1,2,1,3,H,2,"2,17,36"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-11-23,17:30,2025-11-23T17:30:00Z,Cacereno,Osasuna B,1:2,1:2,1,2,3,A,5,"5,31,46"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-11-23,11:00,2025-11-23T11:00:00Z,Celta Vigo B,Ponferradina,0:0,2:0,2,0,2,H,70,"70,89"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-11-23,15:00,2025-11-23T15:00:00Z,Barakaldo,Racing Club Ferrol,1:1,2:1,2,1,3,H,21,"21,45,86"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-11-29,15:15,2025-11-29T15:15:00Z,Ath Bilbao B,Lugo,0:0,2:0,2,0,2,H,61,"61,85"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-11-29,13:00,2025-11-29T13:00:00Z,Real Madrid B,Barakaldo,1:0,2:1,2,1,3,H,44,"44,56,72"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-11-29,15:15,2025-11-29T15:15:00Z,Ourense CF,Unionistas,0:0,4:3,4,3,7,H,49,"49,54,71,89,96,99,102"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-11-29,17:30,2025-11-29T17:30:00Z,Tenerife,Arenteiro,1:0,1:0,1,0,1,H,43,43
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-11-29,19:00,2025-11-29T19:00:00Z,Ponferradina,Arenas Getxo,1:1,1:2,1,2,3,A,13,"13,18,87"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-11-29,17:30,2025-11-29T17:30:00Z,Pontevedra,Guadalajara,1:1,1:1,1,1,2,D,30,"30,43"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-11-29,20:00,2025-11-29T20:00:00Z,Racing Club Ferrol,AD Merida,0:0,2:2,2,2,4,D,57,"57,89,93,102"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-11-30,17:15,2025-11-30T17:15:00Z,Real Aviles,Celta Vigo B,1:1,1:2,1,2,3,A,29,"29,38,90"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-11-30,11:00,2025-11-30T11:00:00Z,Osasuna B,Zamora,0:2,1:3,1,3,4,A,18,"18,22,49,66"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-11-30,11:00,2025-11-30T11:00:00Z,CF Talavera,Cacereno,0:1,0:1,0,1,1,A,10,10
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-12-06,15:15,2025-12-06T15:15:00Z,Celta Vigo B,Pontevedra,1:1,1:2,1,2,3,A,27,"27,43,68"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-12-06,19:30,2025-12-06T19:30:00Z,Cacereno,Racing Club Ferrol,0:0,0:1,0,1,1,A,75,75
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-12-07,17:15,2025-12-07T17:15:00Z,Barakaldo,Real Aviles,1:2,1:2,1,2,3,A,2,"2,28,40"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-12-07,11:00,2025-12-07T11:00:00Z,AD Merida,Ourense CF,1:1,3:2,3,2,5,H,20,"20,24,71,85,96"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-12-07,15:00,2025-12-07T15:00:00Z,Zamora,Real Madrid B,1:0,2:2,2,2,4,D,5,"5,47,67,89"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-12-07,11:00,2025-12-07T11:00:00Z,Arenas Getxo,Ath Bilbao B,2:1,3:1,3,1,4,H,10,"10,42,46,78"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-12-07,17:15,2025-12-07T17:15:00Z,Guadalajara,Osasuna B,1:0,1:0,1,0,1,H,5,5
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-12-07,11:00,2025-12-07T11:00:00Z,Arenteiro,CF Talavera,0:0,1:0,1,0,1,H,73,73
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-12-07,19:30,2025-12-07T19:30:00Z,Lugo,Tenerife,0:2,2:2,2,2,4,D,13,"13,34,67,83"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-12-08,15:00,2025-12-08T15:00:00Z,Unionistas,Ponferradina,0:2,2:2,2,2,4,D,15,"15,27,57,77"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-12-12,20:15,2025-12-12T20:15:00Z,Cacereno,Zamora,0:2,0:2,0,2,2,A,11,"11,22"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-12-13,15:15,2025-12-13T15:15:00Z,Osasuna B,Lugo,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-12-13,13:00,2025-12-13T13:00:00Z,Real Madrid B,Guadalajara,1:1,3:1,3,1,4,H,26,"26,49,50,65"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-12-13,17:30,2025-12-13T17:30:00Z,Real Aviles,Tenerife,0:1,0:1,0,1,1,A,19,19
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-12-13,15:15,2025-12-13T15:15:00Z,Ponferradina,Arenteiro,0:0,1:3,1,3,4,A,53,"53,63,69,87"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-12-13,17:30,2025-12-13T17:30:00Z,Ourense CF,Barakaldo,2:0,2:2,2,2,4,D,3,"3,17,62,92"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-12-14,15:00,2025-12-14T15:00:00Z,Racing Club Ferrol,Unionistas,1:0,2:1,2,1,3,H,37,"37,60,88"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-12-14,11:00,2025-12-14T11:00:00Z,CF Talavera,AD Merida,1:1,2:1,2,1,3,H,16,"16,36,47"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-12-14,17:15,2025-12-14T17:15:00Z,Pontevedra,Arenas Getxo,1:0,2:0,2,0,2,H,7,"7,56"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-12-14,11:00,2025-12-14T11:00:00Z,Ath Bilbao B,Celta Vigo B,1:0,1:2,1,2,3,A,27,"27,53,61"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-12-19,20:15,2025-12-19T20:15:00Z,AD Merida,Ath Bilbao B,2:2,2:3,2,3,5,A,22,"22,24,30,44,82"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-12-20,17:30,2025-12-20T17:30:00Z,Tenerife,Ponferradina,0:0,2:0,2,0,2,H,67,"67,96"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-12-20,17:30,2025-12-20T17:30:00Z,Unionistas,Cacereno,0:0,2:2,2,2,4,D,50,"50,56,71,73"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-12-20,15:15,2025-12-20T15:15:00Z,Celta Vigo B,Real Madrid B,1:0,1:0,1,0,1,H,9,9
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-12-21,11:00,2025-12-21T11:00:00Z,Arenas Getxo,CF Talavera,0:1,1:2,1,2,3,A,13,"13,50,79"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-12-21,11:00,2025-12-21T11:00:00Z,Arenteiro,Osasuna B,1:0,2:0,2,0,2,H,29,"29,69"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-12-21,15:15,2025-12-21T15:15:00Z,Lugo,Ourense CF,0:0,2:1,2,1,3,H,75,"75,82,90"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-12-21,15:00,2025-12-21T15:00:00Z,Barakaldo,Pontevedra,0:1,0:1,0,1,1,A,15,15
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-12-21,17:15,2025-12-21T17:15:00Z,Real Aviles,Racing Club Ferrol,1:1,2:1,2,1,3,H,28,"28,43,92"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2025-12-21,15:00,2025-12-21T15:00:00Z,Guadalajara,Zamora,0:0,2:3,2,3,5,A,47,"47,51,82,90,97"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-01-03,17:45,2026-01-03T17:45:00Z,Barakaldo,Unionistas,4:0,5:0,5,0,5,H,2,"2,22,35,39,61"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-01-03,15:30,2026-01-03T15:30:00Z,Pontevedra,Racing Club Ferrol,1:0,2:1,2,1,3,H,18,"18,54,81"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-01-03,11:00,2026-01-03T11:00:00Z,Lugo,AD Merida,1:0,1:0,1,0,1,H,34,34
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-01-03,17:45,2026-01-03T17:45:00Z,Ourense CF,Real Aviles,0:1,2:1,2,1,3,H,41,"41,68,73"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-01-04,15:30,2026-01-04T15:30:00Z,Zamora,Arenas Getxo,1:0,1:0,1,0,1,H,22,22
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-01-04,11:00,2026-01-04T11:00:00Z,CF Talavera,Guadalajara,1:0,2:0,2,0,2,H,43,"43,48"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-01-04,11:00,2026-01-04T11:00:00Z,Cacereno,Celta Vigo B,1:2,2:3,2,3,5,A,9,"9,38,39,51,93"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-01-04,13:15,2026-01-04T13:15:00Z,Osasuna B,Tenerife,0:1,0:2,0,2,2,A,5,"5,82"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-01-04,15:30,2026-01-04T15:30:00Z,Ath Bilbao B,Ponferradina,0:0,1:0,1,0,1,H,57,57
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-01-04,11:00,2026-01-04T11:00:00Z,Real Madrid B,Arenteiro,0:0,2:0,2,0,2,H,71,"71,90"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-01-09,21:15,2026-01-09T21:15:00Z,Tenerife,CF Talavera,0:0,1:0,1,0,1,H,92,92
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-01-10,20:00,2026-01-10T20:00:00Z,Ponferradina,Ourense CF,0:0,2:0,2,0,2,H,55,"55,72"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-01-10,17:30,2026-01-10T17:30:00Z,Guadalajara,Cacereno,1:1,1:1,1,1,2,D,6,"6,40"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-01-10,15:15,2026-01-10T15:15:00Z,Arenas Getxo,Real Madrid B,4:1,4:1,4,1,5,H,18,"18,28,32,42,45"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-01-10,15:15,2026-01-10T15:15:00Z,Arenteiro,Lugo,0:1,0:2,0,2,2,A,44,"44,72"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-01-10,15:15,2026-01-10T15:15:00Z,Racing Club Ferrol,Ath Bilbao B,0:0,0:1,0,1,1,A,73,73
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-01-10,17:30,2026-01-10T17:30:00Z,Real Aviles,Pontevedra,0:1,0:3,0,3,3,A,28,"28,51,59"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-01-11,11:00,2026-01-11T11:00:00Z,Celta Vigo B,Barakaldo,0:2,1:2,1,2,3,A,8,"8,28,73"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-01-11,11:00,2026-01-11T11:00:00Z,AD Merida,Osasuna B,1:0,1:0,1,0,1,H,39,39
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-01-11,15:00,2026-01-11T15:00:00Z,Unionistas,Zamora,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-01-16,20:15,2026-01-16T20:15:00Z,Ath Bilbao B,Real Aviles,0:1,0:2,0,2,2,A,44,"44,97"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-01-17,17:30,2026-01-17T17:30:00Z,Zamora,Tenerife,0:1,0:1,0,1,1,A,17,17
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-01-17,15:15,2026-01-17T15:15:00Z,Pontevedra,Arenteiro,1:1,1:1,1,1,2,D,35,"35,39"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-01-17,17:30,2026-01-17T17:30:00Z,CF Talavera,Celta Vigo B,1:0,1:1,1,1,2,D,24,"24,89"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-01-17,20:00,2026-01-17T20:00:00Z,Ponferradina,Racing Club Ferrol,2:0,3:0,3,0,3,H,22,"22,39,98"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-01-18,17:15,2026-01-18T17:15:00Z,Barakaldo,Guadalajara,2:0,2:1,2,1,3,H,30,"30,34,50"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-01-18,11:00,2026-01-18T11:00:00Z,Ourense CF,Osasuna B,1:0,2:0,2,0,2,H,23,"23,61"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-01-18,17:15,2026-01-18T17:15:00Z,Real Madrid B,AD Merida,1:1,1:1,1,1,2,D,14,"14,37"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-01-18,15:00,2026-01-18T15:00:00Z,Cacereno,Arenas Getxo,1:0,2:0,2,0,2,H,1,"1,62"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-01-18,15:00,2026-01-18T15:00:00Z,Lugo,Unionistas,0:2,1:3,1,3,4,A,7,"7,30,62,92"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-01-23,18:00,2026-01-23T18:00:00Z,Celta Vigo B,Zamora,2:1,3:3,3,3,6,D,26,"26,52,53,58,69,100"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-01-23,20:15,2026-01-23T20:15:00Z,AD Merida,Pontevedra,1:0,1:1,1,1,2,D,24,"24,94"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-01-24,15:15,2026-01-24T15:15:00Z,Racing Club Ferrol,Arenteiro,2:0,2:0,2,0,2,H,9,"9,33"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-01-24,15:15,2026-01-24T15:15:00Z,Osasuna B,Arenas Getxo,1:2,2:3,2,3,5,A,6,"6,30,34,59,85"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-01-24,17:30,2026-01-24T17:30:00Z,Unionistas,CF Talavera,3:0,5:1,5,1,6,H,35,"35,38,43,49,70,96"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-01-25,16:00,2026-01-25T16:00:00Z,Tenerife,Real Madrid B,3:1,4:2,4,2,6,H,3,"3,20,23,42,47,95"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-01-25,17:15,2026-01-25T17:15:00Z,Ath Bilbao B,Barakaldo,0:0,2:0,2,0,2,H,58,"58,90"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-01-25,15:00,2026-01-25T15:00:00Z,Ourense CF,Cacereno,0:1,0:1,0,1,1,A,38,38
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-01-25,17:15,2026-01-25T17:15:00Z,Real Aviles,Lugo,1:1,1:2,1,2,3,A,3,"3,15,83"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-01-25,11:00,2026-01-25T11:00:00Z,Guadalajara,Ponferradina,0:0,0:1,0,1,1,A,56,56
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-01-30,18:00,2026-01-30T18:00:00Z,Real Madrid B,Osasuna B,1:0,1:1,1,1,2,D,48,"48,51"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-01-30,19:30,2026-01-30T19:30:00Z,Arenteiro,Ath Bilbao B,0:0,1:1,1,1,2,D,82,"82,91"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-01-31,15:15,2026-01-31T15:15:00Z,CF Talavera,Pontevedra,0:2,0:4,0,4,4,A,22,"22,47,51,74"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-01-31,15:00,2026-01-31T15:00:00Z,Celta Vigo B,Unionistas,0:0,2:0,2,0,2,H,75,"75,100"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-01-31,17:30,2026-01-31T17:30:00Z,Zamora,Racing Club Ferrol,1:0,1:0,1,0,1,H,16,16
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-01-31,20:00,2026-01-31T20:00:00Z,Real Aviles,AD Merida,0:1,1:2,1,2,3,A,33,"33,50,72"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-01-31,15:15,2026-01-31T15:15:00Z,Tenerife,Guadalajara,1:0,4:0,4,0,4,H,22,"22,62,67,89"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-02-01,17:15,2026-02-01T17:15:00Z,Cacereno,Barakaldo,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-02-01,17:15,2026-02-01T17:15:00Z,Lugo,Ponferradina,0:1,0:2,0,2,2,A,3,"3,75"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-02-01,11:00,2026-02-01T11:00:00Z,Arenas Getxo,Ourense CF,1:0,2:1,2,1,3,H,26,"26,54,81"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-02-06,18:00,2026-02-06T18:00:00Z,Barakaldo,CF Talavera,1:1,2:1,2,1,3,H,21,"21,40,87"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-02-07,17:30,2026-02-07T17:30:00Z,Unionistas,Ourense CF,1:0,1:0,1,0,1,H,34,34
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-02-07,15:15,2026-02-07T15:15:00Z,Racing Club Ferrol,Lugo,0:0,1:1,1,1,2,D,47,"47,67"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-02-07,13:00,2026-02-07T13:00:00Z,Ath Bilbao B,Tenerife,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-02-07,15:15,2026-02-07T15:15:00Z,Arenteiro,Real Aviles,3:1,6:3,6,3,9,H,12,"12,13,30,41,48,57,69,81,88"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-02-08,11:00,2026-02-08T11:00:00Z,Pontevedra,Real Madrid B,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-02-08,19:30,2026-02-08T19:30:00Z,Ponferradina,Celta Vigo B,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-02-08,17:15,2026-02-08T17:15:00Z,AD Merida,Zamora,0:0,2:0,2,0,2,H,65,"65,76"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-02-08,11:00,2026-02-08T11:00:00Z,Osasuna B,Cacereno,1:1,2:2,2,2,4,D,18,"18,24,50,65"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-02-08,15:00,2026-02-08T15:00:00Z,Guadalajara,Arenas Getxo,0:0,1:0,1,0,1,H,65,65
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-02-13,20:15,2026-02-13T20:15:00Z,Real Madrid B,Ath Bilbao B,1:1,2:1,2,1,3,H,5,"5,22,90"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-02-14,15:15,2026-02-14T15:15:00Z,Arenas Getxo,Ponferradina,0:0,0:1,0,1,1,A,93,93
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-02-14,13:00,2026-02-14T13:00:00Z,Cacereno,Pontevedra,0:0,1:0,1,0,1,H,71,71
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-02-14,18:30,2026-02-14T18:30:00Z,Tenerife,Racing Club Ferrol,0:0,0:1,0,1,1,A,87,87
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-02-14,15:15,2026-02-14T15:15:00Z,Ourense CF,AD Merida,2:0,3:1,3,1,4,H,30,"30,44,66,70"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-02-15,11:00,2026-02-15T11:00:00Z,Celta Vigo B,Real Aviles,1:1,4:2,4,2,6,H,9,"9,43,52,62,72,88"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-02-15,15:00,2026-02-15T15:00:00Z,Lugo,Guadalajara,1:0,2:0,2,0,2,H,23,"23,60"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-02-15,11:00,2026-02-15T11:00:00Z,Osasuna B,Unionistas,0:0,0:2,0,2,2,A,82,"82,89"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-02-15,15:00,2026-02-15T15:00:00Z,CF Talavera,Arenteiro,0:0,2:1,2,1,3,H,46,"46,54,95"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-02-15,11:00,2026-02-15T11:00:00Z,Zamora,Barakaldo,1:0,2:2,2,2,4,D,5,"5,59,70,87"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-02-20,20:15,2026-02-20T20:15:00Z,Ponferradina,CF Talavera,1:0,1:0,1,0,1,H,7,7
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-02-20,18:00,2026-02-20T18:00:00Z,Racing Club Ferrol,Celta Vigo B,1:1,1:2,1,2,3,A,3,"3,17,93"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-02-21,13:00,2026-02-21T13:00:00Z,Ath Bilbao B,Zamora,1:0,1:0,1,0,1,H,16,16
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-02-21,20:00,2026-02-21T20:00:00Z,Real Aviles,Real Madrid B,0:1,1:1,1,1,2,D,32,"32,85"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-02-21,17:30,2026-02-21T17:30:00Z,Unionistas,Arenas Getxo,1:0,2:0,2,0,2,H,18,"18,68"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-02-21,17:30,2026-02-21T17:30:00Z,Pontevedra,Lugo,0:0,1:1,1,1,2,D,79,"79,84"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-02-21,17:30,2026-02-21T17:30:00Z,Arenteiro,Tenerife,0:0,0:1,0,1,1,A,99,99
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-02-22,17:30,2026-02-22T17:30:00Z,Barakaldo,Osasuna B,0:0,1:0,1,0,1,H,93,93
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-02-22,15:00,2026-02-22T15:00:00Z,Guadalajara,Ourense CF,0:0,1:0,1,0,1,H,85,85
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-02-22,15:00,2026-02-22T15:00:00Z,AD Merida,Cacereno,1:0,1:0,1,0,1,H,35,35
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-02-27,21:15,2026-02-27T21:15:00Z,Tenerife,Real Aviles,1:0,2:2,2,2,4,D,40,"40,49,76,89"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-02-27,18:00,2026-02-27T18:00:00Z,Lugo,Ath Bilbao B,1:0,1:0,1,0,1,H,38,38
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-02-28,15:15,2026-02-28T15:15:00Z,Cacereno,Unionistas,2:2,3:3,3,3,6,D,4,"4,7,30,47,73,106"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-02-28,15:15,2026-02-28T15:15:00Z,Osasuna B,Pontevedra,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-02-28,13:00,2026-02-28T13:00:00Z,CF Talavera,Racing Club Ferrol,2:0,3:1,3,1,4,H,27,"27,34,60,79"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-02-28,15:00,2026-02-28T15:00:00Z,Celta Vigo B,AD Merida,1:0,1:1,1,1,2,D,35,"35,67"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-02-28,15:15,2026-02-28T15:15:00Z,Ourense CF,Arenteiro,1:0,2:0,2,0,2,H,16,"16,62"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-03-01,11:00,2026-03-01T11:00:00Z,Arenas Getxo,Barakaldo,2:0,2:1,2,1,3,H,39,"39,45,68"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-03-01,11:00,2026-03-01T11:00:00Z,Real Madrid B,Ponferradina,0:0,0:1,0,1,1,A,90,90
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-03-01,17:15,2026-03-01T17:15:00Z,Zamora,Guadalajara,1:1,1:1,1,1,2,D,9,"9,44"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-03-07,15:15,2026-03-07T15:15:00Z,Tenerife,Lugo,1:0,1:1,1,1,2,D,27,"27,78"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-03-07,17:30,2026-03-07T17:30:00Z,Ponferradina,Osasuna B,0:1,0:1,0,1,1,A,18,18
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-03-07,15:15,2026-03-07T15:15:00Z,Arenteiro,Real Madrid B,1:1,2:2,2,2,4,D,16,"16,36,66,85"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-03-07,20:00,2026-03-07T20:00:00Z,AD Merida,CF Talavera,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-03-08,19:30,2026-03-08T19:30:00Z,Racing Club Ferrol,Cacereno,1:0,3:1,3,1,4,H,8,"8,59,71,83"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-03-08,15:00,2026-03-08T15:00:00Z,Ath Bilbao B,Arenas Getxo,0:0,1:1,1,1,2,D,54,"54,82"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-03-08,17:30,2026-03-08T17:30:00Z,Barakaldo,Ourense CF,0:0,1:0,1,0,1,H,56,56
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-03-08,15:00,2026-03-08T15:00:00Z,Guadalajara,Celta Vigo B,1:0,3:0,3,0,3,H,34,"34,73,85"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-03-08,15:00,2026-03-08T15:00:00Z,Pontevedra,Unionistas,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-03-08,11:00,2026-03-08T11:00:00Z,Real Aviles,Zamora,0:1,0:2,0,2,2,A,41,"41,89"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-03-13,20:15,2026-03-13T20:15:00Z,Celta Vigo B,Tenerife,0:0,1:1,1,1,2,D,49,"49,94"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-03-13,18:00,2026-03-13T18:00:00Z,AD Merida,Guadalajara,0:1,1:4,1,4,5,A,38,"38,62,76,94,96"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-03-14,15:15,2026-03-14T15:15:00Z,Zamora,Arenteiro,0:0,1:0,1,0,1,H,68,68
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-03-14,15:15,2026-03-14T15:15:00Z,Ourense CF,Racing Club Ferrol,0:1,1:1,1,1,2,D,19,"19,52"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-03-14,17:30,2026-03-14T17:30:00Z,Lugo,Real Madrid B,0:2,0:4,0,4,4,A,29,"29,31,60,72"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-03-14,20:00,2026-03-14T20:00:00Z,CF Talavera,Real Aviles,1:1,1:1,1,1,2,D,19,"19,30"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-03-15,11:00,2026-03-15T11:00:00Z,Osasuna B,Ath Bilbao B,0:0,0:1,0,1,1,A,66,66
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-03-15,19:30,2026-03-15T19:30:00Z,Unionistas,Barakaldo,0:1,0:3,0,3,3,A,38,"38,47,73"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-03-15,15:00,2026-03-15T15:00:00Z,Cacereno,Ponferradina,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-03-20,19:30,2026-03-20T19:30:00Z,Arenteiro,Celta Vigo B,1:0,1:1,1,1,2,D,9,"9,94"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-03-20,18:00,2026-03-20T18:00:00Z,Ath Bilbao B,AD Merida,1:1,1:1,1,1,2,D,29,"29,39"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-03-21,13:00,2026-03-21T13:00:00Z,Real Madrid B,Zamora,1:0,2:2,2,2,4,D,35,"35,53,81,89"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-03-21,15:15,2026-03-21T15:15:00Z,Pontevedra,Ourense CF,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-03-21,20:00,2026-03-21T20:00:00Z,Ponferradina,Unionistas,1:0,3:1,3,1,4,H,43,"43,49,71,77"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-03-22,11:00,2026-03-22T11:00:00Z,Guadalajara,CF Talavera,0:1,1:1,1,1,2,D,7,"7,82"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-03-22,15:00,2026-03-22T15:00:00Z,Lugo,Arenas Getxo,1:1,1:1,1,1,2,D,22,"22,33"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-03-22,17:15,2026-03-22T17:15:00Z,Real Aviles,Cacereno,0:1,1:1,1,1,2,D,36,"36,63"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-03-22,17:15,2026-03-22T17:15:00Z,Racing Club Ferrol,Barakaldo,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-03-22,16:00,2026-03-22T16:00:00Z,Tenerife,Osasuna B,0:0,1:0,1,0,1,H,50,50
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-03-27,18:00,2026-03-27T18:00:00Z,Barakaldo,Real Madrid B,0:0,2:1,2,1,3,H,70,"70,80,84"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-03-28,17:30,2026-03-28T17:30:00Z,AD Merida,Racing Club Ferrol,2:1,2:1,2,1,3,H,11,"11,27,49"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-03-28,17:30,2026-03-28T17:30:00Z,Unionistas,Arenteiro,2:0,3:1,3,1,4,H,8,"8,43,76,94"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-03-28,15:15,2026-03-28T15:15:00Z,Zamora,Pontevedra,1:0,2:1,2,1,3,H,44,"44,51,86"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-03-28,20:00,2026-03-28T20:00:00Z,CF Talavera,Tenerife,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-03-28,17:30,2026-03-28T17:30:00Z,Arenas Getxo,Real Aviles,1:0,3:2,3,2,5,H,35,"35,49,66,80,96"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-03-29,19:00,2026-03-29T19:00:00Z,Cacereno,Lugo,0:1,1:2,1,2,3,A,45,"45,67,92"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-03-29,10:00,2026-03-29T10:00:00Z,Celta Vigo B,Ath Bilbao B,0:0,2:1,2,1,3,H,67,"67,92,97"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-03-29,10:00,2026-03-29T10:00:00Z,Ourense CF,Ponferradina,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-03-29,10:00,2026-03-29T10:00:00Z,Osasuna B,Guadalajara,0:0,4:3,4,3,7,H,50,"50,56,75,85,93,99,100"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-04-03,14:00,2026-04-03T14:00:00Z,Guadalajara,Racing Club Ferrol,1:0,1:0,1,0,1,H,40,40
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-04-03,19:15,2026-04-03T19:15:00Z,Real Madrid B,Celta Vigo B,2:1,5:1,5,1,6,H,5,"5,20,44,48,60,67"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-04-04,16:30,2026-04-04T16:30:00Z,Ath Bilbao B,CF Talavera,1:0,1:2,1,2,3,A,44,"44,57,80"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-04-04,19:00,2026-04-04T19:00:00Z,Ponferradina,AD Merida,2:0,4:1,4,1,5,H,36,"36,50,68,84,91"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-04-04,14:15,2026-04-04T14:15:00Z,Pontevedra,Barakaldo,1:0,2:0,2,0,2,H,39,"39,93"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-04-04,17:30,2026-04-04T17:30:00Z,Tenerife,Cacereno,1:1,1:1,1,1,2,D,4,"4,28"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-04-05,18:30,2026-04-05T18:30:00Z,Real Aviles,Ourense CF,1:1,2:1,2,1,3,H,13,"13,45,66"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-04-05,16:15,2026-04-05T16:15:00Z,Lugo,Osasuna B,0:0,0:1,0,1,1,A,91,91
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-04-05,14:00,2026-04-05T14:00:00Z,Zamora,Unionistas,1:0,2:3,2,3,5,A,44,"44,87,90,94,101"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-04-05,10:00,2026-04-05T10:00:00Z,Arenteiro,Arenas Getxo,0:0,1:2,1,2,3,A,52,"52,68,76"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-04-08,17:00,2026-04-08T17:00:00Z,Arenas Getxo,Pontevedra,0:0,1:0,1,0,1,H,81,81
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-04-10,19:15,2026-04-10T19:15:00Z,Cacereno,Ath Bilbao B,1:0,1:0,1,0,1,H,1,1
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-04-11,14:15,2026-04-11T14:15:00Z,Osasuna B,Real Aviles,0:0,0:1,0,1,1,A,69,69
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-04-11,19:00,2026-04-11T19:00:00Z,Racing Club Ferrol,Real Madrid B,0:4,0:5,0,5,5,A,18,"18,26,36,47,69"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-04-11,14:15,2026-04-11T14:15:00Z,Ourense CF,Lugo,3:0,4:2,4,2,6,H,32,"32,35,48,56,65,98"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-04-12,14:00,2026-04-12T14:00:00Z,Pontevedra,Ponferradina,2:0,3:1,3,1,4,H,18,"18,27,61,71"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-04-12,16:15,2026-04-12T16:15:00Z,AD Merida,Tenerife,0:0,1:1,1,1,2,D,74,"74,98"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-04-12,14:00,2026-04-12T14:00:00Z,CF Talavera,Zamora,0:0,0:1,0,1,1,A,48,48
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-04-12,14:00,2026-04-12T14:00:00Z,Barakaldo,Arenteiro,1:1,1:1,1,1,2,D,19,"19,29"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-04-12,14:00,2026-04-12T14:00:00Z,Arenas Getxo,Celta Vigo B,0:2,0:5,0,5,5,A,24,"24,35,48,66,73"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-04-12,14:00,2026-04-12T14:00:00Z,Unionistas,Guadalajara,1:0,1:0,1,0,1,H,46,46
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-04-14,15:00,2026-04-14T15:00:00Z,Real Madrid B,Ourense CF,0:1,1:1,1,1,2,D,23,"23,76"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-04-17,17:00,2026-04-17T17:00:00Z,Celta Vigo B,Cacereno,1:0,3:0,3,0,3,H,12,"12,65,83"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-04-18,16:30,2026-04-18T16:30:00Z,Tenerife,Arenas Getxo,1:0,2:0,2,0,2,H,43,"43,82"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-04-18,14:15,2026-04-18T14:15:00Z,Real Aviles,Unionistas,1:0,1:1,1,1,2,D,24,"24,68"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-04-19,18:30,2026-04-19T18:30:00Z,Lugo,CF Talavera,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-04-19,16:15,2026-04-19T16:15:00Z,Guadalajara,Pontevedra,1:1,1:4,1,4,5,A,14,"14,47,70,75,90"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-04-19,10:00,2026-04-19T10:00:00Z,Ath Bilbao B,Racing Club Ferrol,0:1,0:1,0,1,1,A,6,6
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-04-19,14:00,2026-04-19T14:00:00Z,Arenteiro,AD Merida,0:2,0:2,0,2,2,A,4,"4,54"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-04-19,14:00,2026-04-19T14:00:00Z,Ponferradina,Barakaldo,1:0,1:0,1,0,1,H,16,16
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-04-19,14:00,2026-04-19T14:00:00Z,Zamora,Osasuna B,0:0,1:0,1,0,1,H,90,90
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-04-24,19:15,2026-04-24T19:15:00Z,Cacereno,Guadalajara,0:0,1:1,1,1,2,D,58,"58,63"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-04-24,18:30,2026-04-24T18:30:00Z,Arenas Getxo,AD Merida,0:0,2:0,2,0,2,H,67,"67,91"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-04-25,14:15,2026-04-25T14:15:00Z,Osasuna B,Arenteiro,0:0,1:0,1,0,1,H,72,72
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-04-25,16:30,2026-04-25T16:30:00Z,Ponferradina,Tenerife,1:0,1:1,1,1,2,D,25,"25,84"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-04-25,16:30,2026-04-25T16:30:00Z,Barakaldo,Lugo,1:0,3:0,3,0,3,H,25,"25,54,91"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-04-25,14:15,2026-04-25T14:15:00Z,Pontevedra,Celta Vigo B,1:1,1:1,1,1,2,D,30,"30,47"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-04-25,19:00,2026-04-25T19:00:00Z,CF Talavera,Real Madrid B,1:0,1:2,1,2,3,A,10,"10,52,68"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-04-26,14:00,2026-04-26T14:00:00Z,Ourense CF,Zamora,1:1,1:2,1,2,3,A,2,"2,7,77"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-04-26,16:15,2026-04-26T16:15:00Z,Unionistas,Ath Bilbao B,0:0,1:1,1,1,2,D,64,"64,66"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-04-26,18:30,2026-04-26T18:30:00Z,Racing Club Ferrol,Real Aviles,0:1,2:2,2,2,4,D,22,"22,56,76,91"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-05-01,14:15,2026-05-01T14:15:00Z,Celta Vigo B,Osasuna B,0:0,0:1,0,1,1,A,81,81
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-05-01,17:00,2026-05-01T17:00:00Z,Tenerife,Barakaldo,0:0,2:0,2,0,2,H,49,"49,81"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-05-02,19:00,2026-05-02T19:00:00Z,Real Madrid B,Unionistas,0:0,1:0,1,0,1,H,82,82
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-05-02,14:15,2026-05-02T14:15:00Z,Racing Club Ferrol,Pontevedra,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-05-02,16:30,2026-05-02T16:30:00Z,CF Talavera,Arenas Getxo,0:1,2:1,2,1,3,H,31,"31,83,86"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-05-02,16:30,2026-05-02T16:30:00Z,Zamora,Ponferradina,0:0,3:0,3,0,3,H,57,"57,96,100"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-05-02,16:30,2026-05-02T16:30:00Z,Real Aviles,Guadalajara,1:1,2:2,2,2,4,D,5,"5,9,86,97"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-05-03,14:00,2026-05-03T14:00:00Z,Ath Bilbao B,Ourense CF,1:1,2:2,2,2,4,D,30,"30,45,48,90"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-05-03,14:00,2026-05-03T14:00:00Z,AD Merida,Lugo,0:2,0:2,0,2,2,A,8,"8,34"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-05-03,10:00,2026-05-03T10:00:00Z,Arenteiro,Cacereno,0:0,0:4,0,4,4,A,52,"52,58,65,70"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-05-08,18:30,2026-05-08T18:30:00Z,Arenas Getxo,Racing Club Ferrol,0:0,1:1,1,1,2,D,77,"77,81"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-05-09,14:15,2026-05-09T14:15:00Z,Pontevedra,Ath Bilbao B,2:0,4:0,4,0,4,H,20,"20,48,61,90"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-05-09,12:00,2026-05-09T12:00:00Z,Barakaldo,AD Merida,1:0,2:0,2,0,2,H,33,"33,73"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-05-09,16:30,2026-05-09T16:30:00Z,Guadalajara,Arenteiro,2:0,2:0,2,0,2,H,18,"18,53"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-05-09,16:30,2026-05-09T16:30:00Z,Unionistas,Tenerife,1:1,2:1,2,1,3,H,7,"7,42,63"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-05-09,19:00,2026-05-09T19:00:00Z,Cacereno,Real Madrid B,2:0,4:1,4,1,5,H,13,"13,46,50,62,77"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-05-09,16:30,2026-05-09T16:30:00Z,Ponferradina,Real Aviles,2:1,3:1,3,1,4,H,19,"19,26,54,86"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-05-10,10:00,2026-05-10T10:00:00Z,Osasuna B,CF Talavera,1:0,2:1,2,1,3,H,36,"36,85,89"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-05-10,14:30,2026-05-10T14:30:00Z,Ourense CF,Celta Vigo B,1:1,2:4,2,4,6,A,25,"25,29,54,78,91,104"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-05-10,12:15,2026-05-10T12:15:00Z,Lugo,Zamora,1:1,1:3,1,3,4,A,39,"39,48,58,77"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-05-17,15:00,2026-05-17T15:00:00Z,Real Madrid B,Arenas Getxo,2:2,3:3,3,3,6,D,19,"19,42,44,49,91,94"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-05-17,15:00,2026-05-17T15:00:00Z,Tenerife,Pontevedra,2:0,3:0,3,0,3,H,10,"10,18,49"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-05-17,15:00,2026-05-17T15:00:00Z,AD Merida,Unionistas,1:1,1:1,1,1,2,D,37,"37,47"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-05-17,15:00,2026-05-17T15:00:00Z,Zamora,Cacereno,1:0,1:2,1,2,3,A,38,"38,72,89"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-05-17,15:00,2026-05-17T15:00:00Z,Arenteiro,Ponferradina,0:1,0:1,0,1,1,A,34,34
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-05-17,15:00,2026-05-17T15:00:00Z,Ath Bilbao B,Guadalajara,1:0,2:1,2,1,3,H,29,"29,70,77"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-05-17,15:00,2026-05-17T15:00:00Z,Celta Vigo B,Lugo,0:0,0:1,0,1,1,A,93,93
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-05-17,15:00,2026-05-17T15:00:00Z,CF Talavera,Ourense CF,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-05-17,15:00,2026-05-17T15:00:00Z,Racing Club Ferrol,Osasuna B,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-05-17,15:00,2026-05-17T15:00:00Z,Real Aviles,Barakaldo,1:2,1:4,1,4,5,A,5,"5,29,38,77,91"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-05-23,16:30,2026-05-23T16:30:00Z,Guadalajara,Real Madrid B,2:1,2:2,2,2,4,D,11,"11,28,43,81"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-05-23,16:30,2026-05-23T16:30:00Z,Barakaldo,Celta Vigo B,0:0,1:1,1,1,2,D,60,"60,66"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-05-23,16:30,2026-05-23T16:30:00Z,Cacereno,CF Talavera,1:0,1:2,1,2,3,A,3,"3,56,76"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-05-23,16:30,2026-05-23T16:30:00Z,Ourense CF,Tenerife,0:1,2:1,2,1,3,H,40,"40,58,65"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-05-23,16:30,2026-05-23T16:30:00Z,Ponferradina,Ath Bilbao B,1:0,1:0,1,0,1,H,35,35
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-05-23,16:30,2026-05-23T16:30:00Z,Pontevedra,Real Aviles,0:1,2:2,2,2,4,D,3,"3,49,95,105"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-05-23,16:30,2026-05-23T16:30:00Z,Unionistas,Racing Club Ferrol,1:0,3:2,3,2,5,H,40,"40,48,56,70,73"
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-05-23,16:30,2026-05-23T16:30:00Z,Lugo,Arenteiro,0:0,0:0,0,0,0,D,,
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-05-23,16:30,2026-05-23T16:30:00Z,Arenas Getxo,Zamora,1:0,1:0,1,0,1,H,23,23
+primera1,Primera RFEF - Group 1,Spain,2025-2026,2026-05-23,16:30,2026-05-23T16:30:00Z,Osasuna B,AD Merida,1:1,1:2,1,2,3,A,16,"16,39,49"

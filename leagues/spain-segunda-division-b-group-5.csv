@@ -1,0 +1,919 @@
+league,league_name,country,season,match_date,time,kickoff_utc,home_team,away_team,ht_result,ft_result,home_goals,away_goals,total_goals,result,first_goal_time,all_goal_times
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-09-02,18:00,2023-09-02T18:00:00Z,CD Badajoz,Union Adarve,0:2,1:2,1,2,3,A,1,"1,38,75"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-09-03,17:00,2023-09-03T17:00:00Z,CF Talavera,Villanovense,1:0,1:0,1,0,1,H,12,12
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-09-03,16:00,2023-09-03T16:00:00Z,Gimnastica Segoviana,Numancia,1:0,2:0,2,0,2,H,33,"33,89"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-09-03,10:00,2023-09-03T10:00:00Z,Montijo,Illescas,0:0,0:1,0,1,1,A,60,60
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-09-03,11:00,2023-09-03T11:00:00Z,San Fernando,Mensajero,1:1,1:1,1,1,2,D,9,"9,16"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-09-03,10:00,2023-09-03T10:00:00Z,Ursaria,Getafe B,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-09-03,10:00,2023-09-03T10:00:00Z,Cacereno,Navalcarnero,1:0,2:0,2,0,2,H,10,"10,91"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-09-03,16:30,2023-09-03T16:30:00Z,Llerenense,Atl. Paso,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-09-09,16:00,2023-09-09T16:00:00Z,Illescas,Llerenense,0:1,0:3,0,3,3,A,15,"15,47,90"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-09-10,14:30,2023-09-10T14:30:00Z,Navalcarnero,Gimnastica Segoviana,1:2,2:2,2,2,4,D,24,"24,32,41,71"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-09-10,10:00,2023-09-10T10:00:00Z,San Sebastian Reyes,San Fernando,1:0,2:3,2,3,5,A,18,"18,52,60,67,72"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-09-10,17:00,2023-09-10T17:00:00Z,Villanovense,Cacereno,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-09-10,10:00,2023-09-10T10:00:00Z,Numancia,Montijo,1:0,1:2,1,2,3,A,35,"35,82,84"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-09-10,10:00,2023-09-10T10:00:00Z,Union Adarve,Guadalajara,2:0,2:2,2,2,4,D,10,"10,13,56,86"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-09-10,11:00,2023-09-10T11:00:00Z,Mensajero,Ursaria,1:0,1:1,1,1,2,D,15,"15,78"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-09-10,09:30,2023-09-10T09:30:00Z,Getafe B,CF Talavera,0:3,1:4,1,4,5,A,23,"23,32,45,51,85"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-09-10,11:00,2023-09-10T11:00:00Z,Atl. Paso,CD Badajoz,0:0,1:0,1,0,1,H,65,65
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-09-16,16:00,2023-09-16T16:00:00Z,Llerenense,Numancia,0:0,0:2,0,2,2,A,63,"63,72"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-09-17,10:00,2023-09-17T10:00:00Z,CF Talavera,Mensajero,1:0,2:0,2,0,2,H,17,"17,49"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-09-17,11:00,2023-09-17T11:00:00Z,San Fernando,Union Adarve,0:1,1:1,1,1,2,D,19,"19,69"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-09-17,10:00,2023-09-17T10:00:00Z,Montijo,Navalcarnero,0:1,0:1,0,1,1,A,39,39
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-09-17,15:00,2023-09-17T15:00:00Z,CD Badajoz,Guadalajara,0:2,1:2,1,2,3,A,7,"7,45,70"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-09-17,10:00,2023-09-17T10:00:00Z,Cacereno,Getafe B,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-09-17,11:00,2023-09-17T11:00:00Z,Atl. Paso,Illescas,0:0,1:1,1,1,2,D,68,"68,89"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-09-17,16:00,2023-09-17T16:00:00Z,Gimnastica Segoviana,Villanovense,1:0,3:0,3,0,3,H,15,"15,67,71"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-09-17,10:00,2023-09-17T10:00:00Z,Ursaria,San Sebastian Reyes,0:0,1:1,1,1,2,D,51,"51,85"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-09-20,16:30,2023-09-20T16:30:00Z,Guadalajara,San Sebastian Reyes,1:1,1:2,1,2,3,A,7,"7,12,55"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-09-23,16:00,2023-09-23T16:00:00Z,Union Adarve,Ursaria,0:1,2:1,2,1,3,H,36,"36,60,85"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-09-23,15:00,2023-09-23T15:00:00Z,Illescas,CD Badajoz,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-09-24,10:00,2023-09-24T10:00:00Z,San Sebastian Reyes,CF Talavera,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-09-24,09:30,2023-09-24T09:30:00Z,Getafe B,Gimnastica Segoviana,1:1,1:1,1,1,2,D,10,"10,45"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-09-24,15:00,2023-09-24T15:00:00Z,Numancia,Atl. Paso,0:1,3:1,3,1,4,H,28,"28,51,54,65"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-09-24,16:00,2023-09-24T16:00:00Z,Villanovense,Montijo,1:0,2:1,2,1,3,H,10,"10,56,79"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-09-24,14:30,2023-09-24T14:30:00Z,Navalcarnero,Llerenense,0:0,1:0,1,0,1,H,63,63
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-09-24,11:00,2023-09-24T11:00:00Z,Mensajero,Cacereno,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-09-24,10:00,2023-09-24T10:00:00Z,Guadalajara,San Fernando,1:0,1:3,1,3,4,A,42,"42,68,75,90"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-09-30,15:00,2023-09-30T15:00:00Z,Montijo,Getafe B,0:1,0:1,0,1,1,A,34,34
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-10-01,11:00,2023-10-01T11:00:00Z,Atl. Paso,Navalcarnero,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-10-01,10:00,2023-10-01T10:00:00Z,Cacereno,San Sebastian Reyes,0:1,1:2,1,2,3,A,23,"23,90,91"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-10-01,10:00,2023-10-01T10:00:00Z,CD Badajoz,San Fernando,1:0,1:0,1,0,1,H,5,5
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-10-01,10:00,2023-10-01T10:00:00Z,Gimnastica Segoviana,Mensajero,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-10-01,15:00,2023-10-01T15:00:00Z,Illescas,Numancia,1:0,1:2,1,2,3,A,6,"6,71,94"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-10-01,10:00,2023-10-01T10:00:00Z,Ursaria,Guadalajara,1:0,3:2,3,2,5,H,37,"37,62,73,74,88"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-10-01,16:00,2023-10-01T16:00:00Z,CF Talavera,Union Adarve,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-10-01,15:00,2023-10-01T15:00:00Z,Llerenense,Villanovense,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-10-07,16:00,2023-10-07T16:00:00Z,Getafe B,Llerenense,2:0,4:1,4,1,5,H,3,"3,37,66,84,87"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-10-08,10:00,2023-10-08T10:00:00Z,Union Adarve,Cacereno,1:0,2:2,2,2,4,D,44,"44,68,77,98"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-10-08,10:00,2023-10-08T10:00:00Z,San Sebastian Reyes,Gimnastica Segoviana,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-10-08,11:00,2023-10-08T11:00:00Z,San Fernando,Ursaria,0:0,0:1,0,1,1,A,48,48
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-10-08,11:00,2023-10-08T11:00:00Z,Mensajero,Montijo,1:1,1:1,1,1,2,D,29,"29,37"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-10-08,10:00,2023-10-08T10:00:00Z,Villanovense,Atl. Paso,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-10-08,10:00,2023-10-08T10:00:00Z,Guadalajara,CF Talavera,0:1,0:2,0,2,2,A,13,"13,90"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-10-08,10:00,2023-10-08T10:00:00Z,Numancia,CD Badajoz,0:1,2:2,2,2,4,D,32,"32,61,83,90"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-10-08,14:30,2023-10-08T14:30:00Z,Navalcarnero,Illescas,1:1,2:2,2,2,4,D,17,"17,37,53,55"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-10-14,18:30,2023-10-14T18:30:00Z,Cacereno,Guadalajara,0:2,1:3,1,3,4,A,15,"15,46,56,95"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-10-14,15:00,2023-10-14T15:00:00Z,Illescas,Villanovense,1:1,1:1,1,1,2,D,15,"15,43"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-10-14,15:00,2023-10-14T15:00:00Z,Montijo,San Sebastian Reyes,1:0,1:1,1,1,2,D,27,"27,90"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-10-15,11:00,2023-10-15T11:00:00Z,Atl. Paso,Getafe B,0:0,1:0,1,0,1,H,66,66
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-10-15,15:00,2023-10-15T15:00:00Z,Numancia,Navalcarnero,1:0,2:0,2,0,2,H,4,"4,94"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-10-15,15:00,2023-10-15T15:00:00Z,Llerenense,Mensajero,1:0,2:1,2,1,3,H,15,"15,76,82"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-10-15,15:00,2023-10-15T15:00:00Z,CD Badajoz,Ursaria,0:1,1:1,1,1,2,D,42,"42,68"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-10-15,16:00,2023-10-15T16:00:00Z,Gimnastica Segoviana,Union Adarve,0:0,0:1,0,1,1,A,87,87
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-10-15,10:00,2023-10-15T10:00:00Z,CF Talavera,San Fernando,1:0,1:0,1,0,1,H,7,7
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-10-21,15:00,2023-10-21T15:00:00Z,San Sebastian Reyes,Llerenense,0:0,3:0,3,0,3,H,76,"76,84,91"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-10-22,15:00,2023-10-22T15:00:00Z,Villanovense,Numancia,1:2,1:2,1,2,3,A,7,"7,37,45"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-10-22,11:00,2023-10-22T11:00:00Z,Mensajero,Atl. Paso,0:1,0:2,0,2,2,A,43,"43,97"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-10-22,10:00,2023-10-22T10:00:00Z,San Fernando,Cacereno,1:2,2:3,2,3,5,A,8,"8,26,37,49,86"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-10-22,14:30,2023-10-22T14:30:00Z,Navalcarnero,CD Badajoz,1:1,3:1,3,1,4,H,21,"21,42,48,59"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-10-22,09:30,2023-10-22T09:30:00Z,Getafe B,Illescas,0:1,0:1,0,1,1,A,43,43
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-10-22,10:00,2023-10-22T10:00:00Z,Ursaria,CF Talavera,0:0,1:1,1,1,2,D,52,"52,95"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-10-22,10:00,2023-10-22T10:00:00Z,Union Adarve,Montijo,1:0,2:2,2,2,4,D,27,"27,50,79,90"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-10-22,15:00,2023-10-22T15:00:00Z,Guadalajara,Gimnastica Segoviana,1:0,1:1,1,1,2,D,14,"14,91"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-10-28,18:30,2023-10-28T18:30:00Z,Cacereno,Ursaria,1:2,2:3,2,3,5,A,4,"4,28,45,47,90"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-10-28,18:00,2023-10-28T18:00:00Z,CD Badajoz,CF Talavera,2:1,3:2,3,2,5,H,22,"22,32,44,51,76"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-10-28,15:00,2023-10-28T15:00:00Z,Illescas,Mensajero,1:0,3:1,3,1,4,H,14,"14,51,54,59"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-10-29,15:00,2023-10-29T15:00:00Z,Numancia,Getafe B,1:0,1:1,1,1,2,D,4,"4,82"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-10-29,15:00,2023-10-29T15:00:00Z,Llerenense,Union Adarve,2:0,3:1,3,1,4,H,38,"38,44,54,82"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-10-29,12:00,2023-10-29T12:00:00Z,Atl. Paso,San Sebastian Reyes,1:0,1:0,1,0,1,H,26,26
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-10-29,10:30,2023-10-29T10:30:00Z,Gimnastica Segoviana,San Fernando,0:0,1:0,1,0,1,H,90,90
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-10-29,11:00,2023-10-29T11:00:00Z,Montijo,Guadalajara,1:0,1:2,1,2,3,A,19,"19,73,83"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-10-29,15:30,2023-10-29T15:30:00Z,Navalcarnero,Villanovense,0:0,0:2,0,2,2,A,73,"73,75"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-11-04,18:00,2023-11-04T18:00:00Z,CF Talavera,Cacereno,0:1,1:2,1,2,3,A,16,"16,46,81"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-11-05,11:00,2023-11-05T11:00:00Z,San Sebastian Reyes,Illescas,0:0,2:0,2,0,2,H,77,"77,86"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-11-05,11:30,2023-11-05T11:30:00Z,Mensajero,Numancia,1:2,2:3,2,3,5,A,12,"12,42,44,70,77"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-11-05,11:00,2023-11-05T11:00:00Z,Guadalajara,Llerenense,1:1,3:2,3,2,5,H,24,"24,27,53,72,85"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-11-05,10:30,2023-11-05T10:30:00Z,Getafe B,Navalcarnero,1:0,2:1,2,1,3,H,37,"37,76,77"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-11-05,11:00,2023-11-05T11:00:00Z,Ursaria,Gimnastica Segoviana,0:0,3:0,3,0,3,H,50,"50,63,68"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-11-05,12:00,2023-11-05T12:00:00Z,San Fernando,Montijo,0:0,0:2,0,2,2,A,76,"76,84"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-11-05,16:00,2023-11-05T16:00:00Z,Villanovense,CD Badajoz,0:1,1:2,1,2,3,A,9,"9,53,80"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-11-05,10:00,2023-11-05T10:00:00Z,Union Adarve,Atl. Paso,0:0,1:0,1,0,1,H,60,60
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-11-11,15:00,2023-11-11T15:00:00Z,Illescas,Union Adarve,1:0,2:1,2,1,3,H,44,"44,66,70"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-11-12,11:00,2023-11-12T11:00:00Z,Villanovense,Getafe B,1:0,4:0,4,0,4,H,30,"30,50,65,83"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-11-12,11:00,2023-11-12T11:00:00Z,Llerenense,San Fernando,0:0,1:0,1,0,1,H,63,63
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-11-12,11:30,2023-11-12T11:30:00Z,Atl. Paso,Guadalajara,0:0,2:0,2,0,2,H,72,"72,77"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-11-12,11:00,2023-11-12T11:00:00Z,Montijo,Ursaria,0:0,0:2,0,2,2,A,72,"72,83"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-11-12,16:00,2023-11-12T16:00:00Z,CD Badajoz,Cacereno,2:0,2:0,2,0,2,H,4,"4,29"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-11-12,16:00,2023-11-12T16:00:00Z,Gimnastica Segoviana,CF Talavera,0:0,0:1,0,1,1,A,90,90
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-11-12,11:00,2023-11-12T11:00:00Z,Navalcarnero,Mensajero,0:0,2:2,2,2,4,D,54,"54,77,84,93"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-11-12,15:00,2023-11-12T15:00:00Z,Numancia,San Sebastian Reyes,0:0,1:1,1,1,2,D,68,"68,86"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-11-18,18:00,2023-11-18T18:00:00Z,CF Talavera,Montijo,1:0,2:0,2,0,2,H,31,"31,55"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-11-19,11:00,2023-11-19T11:00:00Z,Guadalajara,Illescas,1:1,1:2,1,2,3,A,5,"5,13,82"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-11-19,11:30,2023-11-19T11:30:00Z,Mensajero,Villanovense,0:1,1:2,1,2,3,A,25,"25,47,78"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-11-19,10:30,2023-11-19T10:30:00Z,Getafe B,CD Badajoz,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-11-19,11:00,2023-11-19T11:00:00Z,Cacereno,Gimnastica Segoviana,1:2,2:3,2,3,5,A,8,"8,9,26,80,83"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-11-19,11:00,2023-11-19T11:00:00Z,Ursaria,Llerenense,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-11-19,11:00,2023-11-19T11:00:00Z,Union Adarve,Numancia,0:0,1:1,1,1,2,D,76,"76,85"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-11-19,12:00,2023-11-19T12:00:00Z,San Fernando,Atl. Paso,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-11-19,11:00,2023-11-19T11:00:00Z,San Sebastian Reyes,Navalcarnero,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-11-25,15:15,2023-11-25T15:15:00Z,Llerenense,CF Talavera,0:0,1:0,1,0,1,H,86,86
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-11-26,11:00,2023-11-26T11:00:00Z,Montijo,Cacereno,0:0,0:1,0,1,1,A,63,63
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-11-26,16:00,2023-11-26T16:00:00Z,CD Badajoz,Gimnastica Segoviana,0:0,0:1,0,1,1,A,88,88
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-11-26,10:30,2023-11-26T10:30:00Z,Getafe B,Mensajero,1:0,2:0,2,0,2,H,15,"15,53"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-11-26,11:00,2023-11-26T11:00:00Z,Illescas,San Fernando,2:0,6:0,6,0,6,H,17,"17,20,48,54,76,89"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-11-26,11:00,2023-11-26T11:00:00Z,Navalcarnero,Union Adarve,1:1,1:2,1,2,3,A,33,"33,50,55"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-11-26,11:00,2023-11-26T11:00:00Z,Numancia,Guadalajara,0:0,0:2,0,2,2,A,88,"88,95"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-11-26,16:00,2023-11-26T16:00:00Z,Villanovense,San Sebastian Reyes,0:0,0:2,0,2,2,A,60,"60,79"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-11-26,12:00,2023-11-26T12:00:00Z,Atl. Paso,Ursaria,0:0,2:0,2,0,2,H,56,"56,84"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-12-03,16:00,2023-12-03T16:00:00Z,Gimnastica Segoviana,Montijo,1:0,4:1,4,1,5,H,11,"11,47,69,87,90"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-12-03,12:00,2023-12-03T12:00:00Z,Mensajero,CD Badajoz,0:0,1:1,1,1,2,D,55,"55,64"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-12-03,11:00,2023-12-03T11:00:00Z,Union Adarve,Villanovense,0:0,1:1,1,1,2,D,91,"91,94"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-12-03,12:00,2023-12-03T12:00:00Z,San Fernando,Numancia,0:0,1:0,1,0,1,H,68,68
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-12-03,11:00,2023-12-03T11:00:00Z,Guadalajara,Navalcarnero,2:1,3:2,3,2,5,H,8,"8,22,33,81,93"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-12-03,11:00,2023-12-03T11:00:00Z,Ursaria,Illescas,0:0,0:1,0,1,1,A,93,93
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-12-03,16:00,2023-12-03T16:00:00Z,CF Talavera,Atl. Paso,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-12-03,11:00,2023-12-03T11:00:00Z,Cacereno,Llerenense,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-12-03,11:00,2023-12-03T11:00:00Z,San Sebastian Reyes,Getafe B,1:1,1:2,1,2,3,A,20,"20,36,77"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-12-10,11:00,2023-12-10T11:00:00Z,Illescas,CF Talavera,1:0,1:0,1,0,1,H,1,1
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-12-10,16:00,2023-12-10T16:00:00Z,CD Badajoz,Montijo,0:0,1:1,1,1,2,D,62,"62,97"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-12-10,10:30,2023-12-10T10:30:00Z,Getafe B,Union Adarve,1:1,2:1,2,1,3,H,2,"2,15,62"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-12-10,15:00,2023-12-10T15:00:00Z,Llerenense,Gimnastica Segoviana,0:0,1:1,1,1,2,D,51,"51,76"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-12-10,12:00,2023-12-10T12:00:00Z,Atl. Paso,Cacereno,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-12-10,11:30,2023-12-10T11:30:00Z,Mensajero,San Sebastian Reyes,0:1,0:3,0,3,3,A,26,"26,87,90"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-12-10,11:00,2023-12-10T11:00:00Z,Navalcarnero,San Fernando,0:0,0:1,0,1,1,A,53,53
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-12-10,11:00,2023-12-10T11:00:00Z,Numancia,Ursaria,0:0,3:0,3,0,3,H,48,"48,72,84"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-12-10,16:00,2023-12-10T16:00:00Z,Villanovense,Guadalajara,2:0,2:0,2,0,2,H,11,"11,35"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-12-16,18:00,2023-12-16T18:00:00Z,CF Talavera,Numancia,1:1,1:1,1,1,2,D,16,"16,45"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-12-17,11:00,2023-12-17T11:00:00Z,Montijo,Llerenense,0:0,0:1,0,1,1,A,57,57
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-12-17,11:00,2023-12-17T11:00:00Z,Ursaria,Navalcarnero,0:0,1:0,1,0,1,H,79,79
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-12-17,11:00,2023-12-17T11:00:00Z,Union Adarve,Mensajero,1:1,3:3,3,3,6,D,26,"26,30,51,59,62,96"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-12-17,12:00,2023-12-17T12:00:00Z,San Fernando,Villanovense,1:0,2:0,2,0,2,H,45,"45,77"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-12-17,16:00,2023-12-17T16:00:00Z,Guadalajara,Getafe B,0:0,1:0,1,0,1,H,65,65
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-12-17,11:00,2023-12-17T11:00:00Z,Cacereno,Illescas,1:0,1:0,1,0,1,H,44,44
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-12-17,10:30,2023-12-17T10:30:00Z,Gimnastica Segoviana,Atl. Paso,2:0,2:1,2,1,3,H,4,"4,23,76"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2023-12-17,16:00,2023-12-17T16:00:00Z,CD Badajoz,San Sebastian Reyes,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-01-07,11:00,2024-01-07T11:00:00Z,Numancia,Cacereno,2:0,5:1,5,1,6,H,19,"19,26,48,80,83,86"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-01-07,11:00,2024-01-07T11:00:00Z,Navalcarnero,CF Talavera,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-01-07,11:30,2024-01-07T11:30:00Z,Mensajero,Guadalajara,2:1,4:1,4,1,5,H,23,"23,27,44,55,83"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-01-07,11:00,2024-01-07T11:00:00Z,Illescas,Gimnastica Segoviana,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-01-07,10:30,2024-01-07T10:30:00Z,Getafe B,San Fernando,0:0,2:0,2,0,2,H,67,"67,71"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-01-07,12:00,2024-01-07T12:00:00Z,Atl. Paso,Montijo,1:1,2:1,2,1,3,H,21,"21,42,57"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-01-07,15:00,2024-01-07T15:00:00Z,Llerenense,CD Badajoz,0:1,2:1,2,1,3,H,26,"26,49,90"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-01-07,11:00,2024-01-07T11:00:00Z,San Sebastian Reyes,Union Adarve,2:0,4:0,4,0,4,H,6,"6,32,60,70"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-01-07,16:00,2024-01-07T16:00:00Z,Villanovense,Ursaria,1:0,3:0,3,0,3,H,1,"1,67,74"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-01-13,15:00,2024-01-13T15:00:00Z,Illescas,Montijo,1:1,1:2,1,2,3,A,3,"3,21,73"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-01-14,16:00,2024-01-14T16:00:00Z,Villanovense,CF Talavera,0:0,0:1,0,1,1,A,76,76
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-01-14,12:00,2024-01-14T12:00:00Z,Atl. Paso,Llerenense,0:0,1:0,1,0,1,H,84,84
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-01-14,10:30,2024-01-14T10:30:00Z,Getafe B,Ursaria,0:0,1:0,1,0,1,H,61,61
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-01-14,12:00,2024-01-14T12:00:00Z,Mensajero,San Fernando,1:0,1:0,1,0,1,H,43,43
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-01-14,11:00,2024-01-14T11:00:00Z,Navalcarnero,Cacereno,0:0,0:2,0,2,2,A,63,"63,79"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-01-14,16:00,2024-01-14T16:00:00Z,Numancia,Gimnastica Segoviana,2:1,3:1,3,1,4,H,16,"16,27,34,52"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-01-14,11:00,2024-01-14T11:00:00Z,San Sebastian Reyes,Guadalajara,1:0,2:1,2,1,3,H,23,"23,78,90"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-01-14,11:00,2024-01-14T11:00:00Z,Union Adarve,CD Badajoz,1:0,3:1,3,1,4,H,32,"32,51,71,87"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-01-20,15:00,2024-01-20T15:00:00Z,Llerenense,Illescas,0:0,0:1,0,1,1,A,50,50
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-01-21,11:00,2024-01-21T11:00:00Z,Cacereno,Villanovense,0:1,0:1,0,1,1,A,8,8
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-01-21,11:00,2024-01-21T11:00:00Z,Montijo,Numancia,0:0,1:0,1,0,1,H,77,77
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-01-21,11:00,2024-01-21T11:00:00Z,Ursaria,Mensajero,0:0,2:2,2,2,4,D,48,"48,73,88,90"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-01-21,12:00,2024-01-21T12:00:00Z,San Fernando,San Sebastian Reyes,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-01-21,11:00,2024-01-21T11:00:00Z,Guadalajara,Union Adarve,1:1,2:1,2,1,3,H,31,"31,35,49"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-01-21,16:00,2024-01-21T16:00:00Z,Gimnastica Segoviana,Navalcarnero,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-01-21,16:00,2024-01-21T16:00:00Z,CF Talavera,Getafe B,1:0,3:0,3,0,3,H,20,"20,81,85"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-01-21,11:00,2024-01-21T11:00:00Z,CD Badajoz,Atl. Paso,0:0,0:1,0,1,1,A,73,73
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-01-27,16:00,2024-01-27T16:00:00Z,Guadalajara,CD Badajoz,0:0,1:1,1,1,2,D,76,"76,81"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-01-28,10:00,2024-01-28T10:00:00Z,Illescas,Atl. Paso,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-01-28,10:30,2024-01-28T10:30:00Z,Getafe B,Cacereno,2:0,3:3,3,3,6,D,28,"28,36,49,55,68,85"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-01-28,11:00,2024-01-28T11:00:00Z,Navalcarnero,Montijo,3:1,4:2,4,2,6,H,11,"11,14,26,43,69,75"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-01-28,11:00,2024-01-28T11:00:00Z,Numancia,Llerenense,2:0,2:0,2,0,2,H,31,"31,50"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-01-28,11:00,2024-01-28T11:00:00Z,San Sebastian Reyes,Ursaria,2:0,3:1,3,1,4,H,1,"1,7,80,89"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-01-28,11:00,2024-01-28T11:00:00Z,Union Adarve,San Fernando,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-01-28,16:00,2024-01-28T16:00:00Z,Villanovense,Gimnastica Segoviana,0:1,1:2,1,2,3,A,35,"35,51,63"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-01-28,11:30,2024-01-28T11:30:00Z,Mensajero,CF Talavera,0:0,1:0,1,0,1,H,86,86
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-02-03,15:00,2024-02-03T15:00:00Z,Llerenense,Navalcarnero,0:1,0:1,0,1,1,A,30,30
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-02-04,16:00,2024-02-04T16:00:00Z,CF Talavera,San Sebastian Reyes,1:4,1:4,1,4,5,A,14,"14,26,33,36,39"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-02-04,16:00,2024-02-04T16:00:00Z,CD Badajoz,Illescas,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-02-04,11:00,2024-02-04T11:00:00Z,Cacereno,Mensajero,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-02-04,16:00,2024-02-04T16:00:00Z,Gimnastica Segoviana,Getafe B,0:0,1:1,1,1,2,D,84,"84,85"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-02-04,11:00,2024-02-04T11:00:00Z,Atl. Paso,Numancia,0:0,0:1,0,1,1,A,73,73
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-02-04,11:00,2024-02-04T11:00:00Z,Ursaria,Union Adarve,0:0,0:1,0,1,1,A,46,46
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-02-04,11:00,2024-02-04T11:00:00Z,Montijo,Villanovense,0:0,1:0,1,0,1,H,47,47
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-02-04,12:00,2024-02-04T12:00:00Z,San Fernando,Guadalajara,1:0,2:0,2,0,2,H,8,"8,58"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-02-11,11:30,2024-02-11T11:30:00Z,Mensajero,Gimnastica Segoviana,0:1,0:1,0,1,1,A,34,34
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-02-11,11:00,2024-02-11T11:00:00Z,Villanovense,Llerenense,0:0,1:0,1,0,1,H,67,67
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-02-11,12:00,2024-02-11T12:00:00Z,San Fernando,CD Badajoz,0:0,2:1,2,1,3,H,65,"65,72,85"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-02-11,11:00,2024-02-11T11:00:00Z,San Sebastian Reyes,Cacereno,0:1,1:1,1,1,2,D,14,"14,78"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-02-11,11:00,2024-02-11T11:00:00Z,Numancia,Illescas,0:3,2:3,2,3,5,A,25,"25,36,48,54,61"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-02-11,11:00,2024-02-11T11:00:00Z,Navalcarnero,Atl. Paso,0:0,1:1,1,1,2,D,58,"58,85"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-02-11,11:00,2024-02-11T11:00:00Z,Guadalajara,Ursaria,1:0,1:0,1,0,1,H,17,17
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-02-11,16:00,2024-02-11T16:00:00Z,Getafe B,Montijo,0:0,1:0,1,0,1,H,73,73
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-02-11,11:00,2024-02-11T11:00:00Z,Union Adarve,CF Talavera,1:0,1:0,1,0,1,H,19,19
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-02-18,16:00,2024-02-18T16:00:00Z,CF Talavera,Guadalajara,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-02-18,11:00,2024-02-18T11:00:00Z,CD Badajoz,Numancia,1:0,1:0,1,0,1,H,1,1
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-02-18,11:00,2024-02-18T11:00:00Z,Cacereno,Union Adarve,0:1,1:1,1,1,2,D,45,"45,82"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-02-18,11:30,2024-02-18T11:30:00Z,Atl. Paso,Villanovense,0:1,0:1,0,1,1,A,8,8
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-02-18,11:00,2024-02-18T11:00:00Z,Llerenense,Getafe B,0:1,0:2,0,2,2,A,21,"21,94"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-02-18,11:00,2024-02-18T11:00:00Z,Illescas,Navalcarnero,1:0,2:0,2,0,2,H,38,"38,85"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-02-18,11:00,2024-02-18T11:00:00Z,Montijo,Mensajero,0:1,0:2,0,2,2,A,32,"32,84"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-02-18,11:00,2024-02-18T11:00:00Z,Ursaria,San Fernando,1:1,1:1,1,1,2,D,11,"11,17"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-02-18,16:00,2024-02-18T16:00:00Z,Gimnastica Segoviana,San Sebastian Reyes,1:0,1:0,1,0,1,H,28,28
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-02-24,16:00,2024-02-24T16:00:00Z,Guadalajara,Cacereno,0:0,0:2,0,2,2,A,47,"47,64"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-02-24,16:00,2024-02-24T16:00:00Z,San Sebastian Reyes,Montijo,1:0,4:0,4,0,4,H,44,"44,68,77,86"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-02-25,12:00,2024-02-25T12:00:00Z,San Fernando,CF Talavera,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-02-25,15:30,2024-02-25T15:30:00Z,Navalcarnero,Numancia,0:1,1:1,1,1,2,D,34,"34,63"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-02-25,11:00,2024-02-25T11:00:00Z,Ursaria,CD Badajoz,1:0,1:0,1,0,1,H,36,36
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-02-25,10:00,2024-02-25T10:00:00Z,Getafe B,Atl. Paso,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-02-25,12:00,2024-02-25T12:00:00Z,Mensajero,Llerenense,0:1,0:1,0,1,1,A,36,36
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-02-25,16:00,2024-02-25T16:00:00Z,Villanovense,Illescas,1:0,2:1,2,1,3,H,3,"3,68,90"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-02-25,11:00,2024-02-25T11:00:00Z,Union Adarve,Gimnastica Segoviana,0:2,3:3,3,3,6,D,23,"23,46,64,74,75,97"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-03-02,15:30,2024-03-02T15:30:00Z,Illescas,Getafe B,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-03-03,11:00,2024-03-03T11:00:00Z,CD Badajoz,Navalcarnero,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-03-03,11:00,2024-03-03T11:00:00Z,Numancia,Villanovense,1:0,1:0,1,0,1,H,44,44
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-03-03,11:00,2024-03-03T11:00:00Z,Montijo,Union Adarve,0:0,2:1,2,1,3,H,61,"61,70,85"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-03-03,16:00,2024-03-03T16:00:00Z,CF Talavera,Ursaria,1:0,3:0,3,0,3,H,14,"14,93,96"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-03-03,10:00,2024-03-03T10:00:00Z,Cacereno,San Fernando,0:0,2:0,2,0,2,H,52,"52,84"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-03-03,12:00,2024-03-03T12:00:00Z,Atl. Paso,Mensajero,0:0,1:0,1,0,1,H,88,88
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-03-03,15:30,2024-03-03T15:30:00Z,Llerenense,San Sebastian Reyes,0:1,2:2,2,2,4,D,14,"14,56,72,84"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-03-09,17:00,2024-03-09T17:00:00Z,Guadalajara,Montijo,0:0,2:1,2,1,3,H,70,"70,77,89"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-03-10,11:00,2024-03-10T11:00:00Z,Union Adarve,Llerenense,0:0,2:1,2,1,3,H,65,"65,78,88"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-03-10,11:30,2024-03-10T11:30:00Z,San Fernando,Gimnastica Segoviana,1:0,1:0,1,0,1,H,5,5
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-03-10,11:00,2024-03-10T11:00:00Z,San Sebastian Reyes,Atl. Paso,1:0,2:0,2,0,2,H,39,"39,53"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-03-10,11:00,2024-03-10T11:00:00Z,Ursaria,Cacereno,1:0,1:0,1,0,1,H,2,2
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-03-10,16:00,2024-03-10T16:00:00Z,CF Talavera,CD Badajoz,1:0,1:2,1,2,3,A,32,"32,60,81"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-03-10,16:00,2024-03-10T16:00:00Z,Villanovense,Navalcarnero,0:1,0:1,0,1,1,A,33,33
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-03-10,12:00,2024-03-10T12:00:00Z,Mensajero,Illescas,1:0,1:0,1,0,1,H,26,26
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-03-10,10:30,2024-03-10T10:30:00Z,Getafe B,Numancia,0:2,0:3,0,3,3,A,31,"31,40,46"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-03-17,16:00,2024-03-17T16:00:00Z,Llerenense,Guadalajara,0:0,1:0,1,0,1,H,55,55
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-03-17,15:30,2024-03-17T15:30:00Z,Navalcarnero,Getafe B,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-03-17,16:00,2024-03-17T16:00:00Z,Gimnastica Segoviana,Ursaria,0:0,2:0,2,0,2,H,60,"60,77"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-03-17,10:00,2024-03-17T10:00:00Z,Montijo,San Fernando,0:1,1:2,1,2,3,A,22,"22,54,85"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-03-17,11:00,2024-03-17T11:00:00Z,Illescas,San Sebastian Reyes,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-03-17,11:00,2024-03-17T11:00:00Z,Atl. Paso,Union Adarve,2:1,2:1,2,1,3,H,5,"5,16,35"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-03-17,16:00,2024-03-17T16:00:00Z,Numancia,Mensajero,1:0,3:0,3,0,3,H,11,"11,82,97"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-03-17,11:00,2024-03-17T11:00:00Z,CD Badajoz,Villanovense,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-03-17,16:00,2024-03-17T16:00:00Z,Cacereno,CF Talavera,0:0,4:0,4,0,4,H,57,"57,63,71,75"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-03-23,16:00,2024-03-23T16:00:00Z,San Sebastian Reyes,Numancia,4:1,7:1,7,1,8,H,11,"11,23,28,32,45,46,61,78"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-03-23,19:30,2024-03-23T19:30:00Z,Cacereno,CD Badajoz,1:1,1:1,1,1,2,D,21,"21,39"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-03-24,10:30,2024-03-24T10:30:00Z,Getafe B,Villanovense,2:0,4:1,4,1,5,H,4,"4,14,51,55,62"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-03-24,16:00,2024-03-24T16:00:00Z,CF Talavera,Gimnastica Segoviana,1:0,1:0,1,0,1,H,34,34
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-03-24,10:00,2024-03-24T10:00:00Z,Guadalajara,Atl. Paso,2:0,3:1,3,1,4,H,1,"1,33,64,93"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-03-24,11:30,2024-03-24T11:30:00Z,Mensajero,Navalcarnero,0:1,0:1,0,1,1,A,24,24
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-03-24,12:00,2024-03-24T12:00:00Z,San Fernando,Llerenense,0:1,0:2,0,2,2,A,34,"34,88"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-03-24,11:00,2024-03-24T11:00:00Z,Union Adarve,Illescas,0:0,2:0,2,0,2,H,63,"63,90"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-03-24,11:00,2024-03-24T11:00:00Z,Ursaria,Montijo,1:1,4:1,4,1,5,H,26,"26,38,58,63,90"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-03-27,19:00,2024-03-27T19:00:00Z,Gimnastica Segoviana,Guadalajara,0:0,2:0,2,0,2,H,78,"78,83"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-03-30,16:00,2024-03-30T16:00:00Z,Numancia,Union Adarve,0:0,1:0,1,0,1,H,87,87
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-03-31,16:00,2024-03-31T16:00:00Z,Gimnastica Segoviana,Cacereno,2:0,5:0,5,0,5,H,34,"34,38,62,70,72"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-03-31,10:00,2024-03-31T10:00:00Z,Villanovense,Mensajero,1:0,3:1,3,1,4,H,36,"36,63,68,80"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-03-31,15:00,2024-03-31T15:00:00Z,Navalcarnero,San Sebastian Reyes,0:0,1:1,1,1,2,D,83,"83,94"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-03-31,10:00,2024-03-31T10:00:00Z,Illescas,Guadalajara,1:1,1:2,1,2,3,A,15,"15,30,58"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-03-31,15:30,2024-03-31T15:30:00Z,Llerenense,Ursaria,0:1,0:2,0,2,2,A,12,"12,75"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-03-31,11:00,2024-03-31T11:00:00Z,Atl. Paso,San Fernando,1:1,1:1,1,1,2,D,7,"7,45"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-03-31,10:30,2024-03-31T10:30:00Z,Montijo,CF Talavera,0:1,1:1,1,1,2,D,30,"30,73"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-03-31,15:00,2024-03-31T15:00:00Z,CD Badajoz,Getafe B,0:0,1:1,1,1,2,D,84,"84,90"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-04-06,16:00,2024-04-06T16:00:00Z,San Sebastian Reyes,Villanovense,0:0,1:1,1,1,2,D,53,"53,75"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-04-07,15:30,2024-04-07T15:30:00Z,Cacereno,Montijo,1:0,2:1,2,1,3,H,22,"22,75,90"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-04-07,10:00,2024-04-07T10:00:00Z,CF Talavera,Llerenense,0:0,1:1,1,1,2,D,61,"61,65"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-04-07,16:00,2024-04-07T16:00:00Z,Gimnastica Segoviana,CD Badajoz,1:1,2:1,2,1,3,H,10,"10,52,77"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-04-07,10:30,2024-04-07T10:30:00Z,Mensajero,Getafe B,0:1,0:1,0,1,1,A,32,32
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-04-07,11:00,2024-04-07T11:00:00Z,San Fernando,Illescas,1:2,2:2,2,2,4,D,10,"10,16,41,65"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-04-07,15:00,2024-04-07T15:00:00Z,Guadalajara,Numancia,0:0,1:0,1,0,1,H,78,78
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-04-07,09:30,2024-04-07T09:30:00Z,Ursaria,Atl. Paso,0:0,0:1,0,1,1,A,88,88
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-04-07,10:00,2024-04-07T10:00:00Z,Union Adarve,Navalcarnero,0:1,1:1,1,1,2,D,43,"43,63"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-04-14,10:00,2024-04-14T10:00:00Z,Atl. Paso,CF Talavera,0:0,1:0,1,0,1,H,57,57
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-04-14,10:00,2024-04-14T10:00:00Z,Numancia,San Fernando,1:0,2:0,2,0,2,H,20,"20,53"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-04-14,10:00,2024-04-14T10:00:00Z,Villanovense,Union Adarve,0:0,0:1,0,1,1,A,65,65
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-04-14,15:00,2024-04-14T15:00:00Z,Navalcarnero,Guadalajara,3:1,3:1,3,1,4,H,7,"7,15,37,44"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-04-14,10:30,2024-04-14T10:30:00Z,Montijo,Gimnastica Segoviana,0:2,0:2,0,2,2,A,35,"35,47"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-04-14,10:00,2024-04-14T10:00:00Z,Illescas,Ursaria,1:2,1:2,1,2,3,A,4,"4,29,42"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-04-14,15:00,2024-04-14T15:00:00Z,CD Badajoz,Mensajero,1:0,3:0,3,0,3,H,46,"46,47,66"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-04-14,15:30,2024-04-14T15:30:00Z,Llerenense,Cacereno,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-04-14,09:30,2024-04-14T09:30:00Z,Getafe B,San Sebastian Reyes,1:0,3:1,3,1,4,H,21,"21,48,69,77"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-04-20,16:00,2024-04-20T16:00:00Z,Guadalajara,Villanovense,1:0,1:2,1,2,3,A,25,"25,66,90"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-04-21,10:00,2024-04-21T10:00:00Z,San Sebastian Reyes,Mensajero,1:0,4:0,4,0,4,H,4,"4,51,60,82"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-04-21,10:00,2024-04-21T10:00:00Z,Ursaria,Numancia,0:0,0:1,0,1,1,A,47,47
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-04-21,10:00,2024-04-21T10:00:00Z,Union Adarve,Getafe B,0:2,0:2,0,2,2,A,10,"10,41"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-04-21,15:30,2024-04-21T15:30:00Z,Cacereno,Atl. Paso,1:0,2:0,2,0,2,H,15,"15,77"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-04-21,16:00,2024-04-21T16:00:00Z,Gimnastica Segoviana,Llerenense,1:0,1:0,1,0,1,H,24,24
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-04-21,15:00,2024-04-21T15:00:00Z,CF Talavera,Illescas,1:0,1:0,1,0,1,H,14,14
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-04-21,10:30,2024-04-21T10:30:00Z,Montijo,CD Badajoz,0:1,1:2,1,2,3,A,45,"45,62,74"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-04-21,11:00,2024-04-21T11:00:00Z,San Fernando,Navalcarnero,0:0,1:2,1,2,3,A,58,"58,86,89"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-04-28,10:00,2024-04-28T10:00:00Z,Llerenense,Montijo,1:0,3:1,3,1,4,H,44,"44,68,79,87"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-04-28,10:00,2024-04-28T10:00:00Z,Illescas,Cacereno,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-04-28,10:00,2024-04-28T10:00:00Z,Getafe B,Guadalajara,0:0,2:0,2,0,2,H,69,"69,81"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-04-28,10:00,2024-04-28T10:00:00Z,San Sebastian Reyes,CD Badajoz,1:1,3:2,3,2,5,H,15,"15,33,73,87,89"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-04-28,10:00,2024-04-28T10:00:00Z,Villanovense,San Fernando,2:1,3:3,3,3,6,D,7,"7,21,44,62,62,84"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-04-28,10:00,2024-04-28T10:00:00Z,Numancia,CF Talavera,1:0,1:0,1,0,1,H,7,7
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-04-28,10:00,2024-04-28T10:00:00Z,Atl. Paso,Gimnastica Segoviana,2:1,2:1,2,1,3,H,12,"12,17,42"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-04-28,10:00,2024-04-28T10:00:00Z,Mensajero,Union Adarve,0:2,0:3,0,3,3,A,24,"24,27,92"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-04-28,10:00,2024-04-28T10:00:00Z,Navalcarnero,Ursaria,0:1,2:1,2,1,3,H,16,"16,82,84"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-05-05,10:00,2024-05-05T10:00:00Z,San Fernando,Getafe B,0:0,2:2,2,2,4,D,64,"64,83,87,93"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-05-05,10:00,2024-05-05T10:00:00Z,Montijo,Atl. Paso,0:2,0:2,0,2,2,A,18,"18,23"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-05-05,10:00,2024-05-05T10:00:00Z,Guadalajara,Mensajero,2:1,6:2,6,2,8,H,5,"5,37,45,51,54,61,69,75"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-05-05,10:00,2024-05-05T10:00:00Z,Gimnastica Segoviana,Illescas,1:0,1:0,1,0,1,H,34,34
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-05-05,10:00,2024-05-05T10:00:00Z,CF Talavera,Navalcarnero,0:0,0:1,0,1,1,A,53,53
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-05-05,10:00,2024-05-05T10:00:00Z,Cacereno,Numancia,2:0,5:0,5,0,5,H,25,"25,30,55,85,94"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-05-05,10:00,2024-05-05T10:00:00Z,CD Badajoz,Llerenense,0:0,2:3,2,3,5,A,52,"52,55,65,67,90"
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-05-05,10:00,2024-05-05T10:00:00Z,Ursaria,Villanovense,1:0,1:0,1,0,1,H,32,32
+segunda5,Segunda Division B - Group 5,Spain,2023-2024,2024-05-05,10:00,2024-05-05T10:00:00Z,Union Adarve,San Sebastian Reyes,0:1,0:2,0,2,2,A,44,"44,76"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-08-31,10:00,2024-08-31T10:00:00Z,Tenerife B,Melilla,2:0,3:1,3,1,4,H,18,"18,19,63,80"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-08-31,19:00,2024-08-31T19:00:00Z,Cacereno,CD Mostoles,0:0,3:0,3,0,3,H,68,"68,89,97"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-08-31,18:00,2024-08-31T18:00:00Z,Rayo Majadahonda,Conquense,0:1,2:1,2,1,3,H,19,"19,49,90"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-09-01,10:00,2024-09-01T10:00:00Z,San Sebastian Reyes,Getafe B,0:2,1:2,1,2,3,A,20,"20,37,54"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-09-01,17:00,2024-09-01T17:00:00Z,CF Talavera,Colonia M.,0:0,1:0,1,0,1,H,95,95
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-09-01,09:00,2024-09-01T09:00:00Z,Guadalajara,Atl. Paso,1:0,2:0,2,0,2,H,5,"5,59"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-09-01,16:30,2024-09-01T16:30:00Z,Real Madrid C,CD Coria,1:0,3:3,3,3,6,D,22,"22,54,87,94,97,99"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-09-01,11:00,2024-09-01T11:00:00Z,Yaiza,Illescas,2:0,2:1,2,1,3,H,34,"34,37,49"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-09-01,10:00,2024-09-01T10:00:00Z,Union Adarve,Navalcarnero,1:1,1:2,1,2,3,A,1,"1,15,59"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-09-07,17:00,2024-09-07T17:00:00Z,Navalcarnero,Real Madrid C,0:0,2:1,2,1,3,H,88,"88,89,93"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-09-07,16:00,2024-09-07T16:00:00Z,Colonia M.,Cacereno,0:0,1:2,1,2,3,A,57,"57,78,94"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-09-08,10:00,2024-09-08T10:00:00Z,Conquense,Tenerife B,1:0,1:1,1,1,2,D,36,"36,89"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-09-08,09:30,2024-09-08T09:30:00Z,Getafe B,Union Adarve,0:0,2:0,2,0,2,H,73,"73,93"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-09-08,10:00,2024-09-08T10:00:00Z,Melilla,Guadalajara,1:0,1:0,1,0,1,H,5,5
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-09-08,10:00,2024-09-08T10:00:00Z,Illescas,Rayo Majadahonda,0:1,0:2,0,2,2,A,23,"23,71"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-09-08,10:00,2024-09-08T10:00:00Z,Atl. Paso,CF Talavera,0:1,1:2,1,2,3,A,8,"8,75,79"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-09-08,10:00,2024-09-08T10:00:00Z,CD Mostoles,San Sebastian Reyes,0:1,1:1,1,1,2,D,8,"8,86"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-09-08,10:00,2024-09-08T10:00:00Z,CD Coria,Yaiza,1:0,1:0,1,0,1,H,42,42
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-09-14,14:00,2024-09-14T14:00:00Z,Real Madrid C,Getafe B,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-09-14,18:00,2024-09-14T18:00:00Z,Rayo Majadahonda,CD Coria,3:0,3:0,3,0,3,H,39,"39,42,45"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-09-15,10:00,2024-09-15T10:00:00Z,San Sebastian Reyes,Colonia M.,0:1,1:1,1,1,2,D,37,"37,66"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-09-15,11:00,2024-09-15T11:00:00Z,Yaiza,Navalcarnero,0:0,1:0,1,0,1,H,50,50
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-09-15,10:00,2024-09-15T10:00:00Z,Union Adarve,CD Mostoles,1:0,2:1,2,1,3,H,29,"29,76,91"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-09-15,10:00,2024-09-15T10:00:00Z,CF Talavera,Melilla,0:0,1:0,1,0,1,H,75,75
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-09-15,15:00,2024-09-15T15:00:00Z,Conquense,Illescas,0:0,1:0,1,0,1,H,56,56
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-09-15,10:00,2024-09-15T10:00:00Z,Cacereno,Atl. Paso,0:0,2:0,2,0,2,H,71,"71,84"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-09-15,10:00,2024-09-15T10:00:00Z,Tenerife B,Guadalajara,0:2,2:2,2,2,4,D,12,"12,22,70,86"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-09-21,18:00,2024-09-21T18:00:00Z,CD Coria,Conquense,0:0,1:0,1,0,1,H,56,56
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-09-21,16:00,2024-09-21T16:00:00Z,Colonia M.,Union Adarve,1:0,2:0,2,0,2,H,39,"39,80"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-09-22,11:00,2024-09-22T11:00:00Z,Atl. Paso,San Sebastian Reyes,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-09-22,10:00,2024-09-22T10:00:00Z,CD Mostoles,Real Madrid C,0:0,1:1,1,1,2,D,51,"51,55"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-09-22,09:30,2024-09-22T09:30:00Z,Getafe B,Yaiza,1:0,3:1,3,1,4,H,16,"16,70,92,95"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-09-22,17:00,2024-09-22T17:00:00Z,Guadalajara,CF Talavera,1:0,2:0,2,0,2,H,39,"39,91"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-09-22,10:00,2024-09-22T10:00:00Z,Illescas,Tenerife B,2:1,3:1,3,1,4,H,9,"9,30,36,53"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-09-22,10:00,2024-09-22T10:00:00Z,Melilla,Cacereno,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-09-22,15:00,2024-09-22T15:00:00Z,Navalcarnero,Rayo Majadahonda,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-09-28,15:00,2024-09-28T15:00:00Z,Illescas,CD Coria,0:1,2:1,2,1,3,H,24,"24,63,72"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-09-29,15:00,2024-09-29T15:00:00Z,Conquense,Navalcarnero,1:0,1:0,1,0,1,H,2,2
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-09-29,10:00,2024-09-29T10:00:00Z,Cacereno,Guadalajara,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-09-29,10:00,2024-09-29T10:00:00Z,Real Madrid C,Colonia M.,0:1,0:1,0,1,1,A,10,10
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-09-29,10:00,2024-09-29T10:00:00Z,Tenerife B,CF Talavera,2:0,2:0,2,0,2,H,9,"9,13"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-09-29,10:00,2024-09-29T10:00:00Z,San Sebastian Reyes,Melilla,1:0,2:0,2,0,2,H,17,"17,86"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-09-29,09:30,2024-09-29T09:30:00Z,Union Adarve,Atl. Paso,1:0,1:0,1,0,1,H,2,2
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-09-29,11:00,2024-09-29T11:00:00Z,Yaiza,CD Mostoles,0:0,3:0,3,0,3,H,58,"58,62,75"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-09-29,10:00,2024-09-29T10:00:00Z,Rayo Majadahonda,Getafe B,0:1,1:2,1,2,3,A,7,"7,51,71"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-10-05,16:00,2024-10-05T16:00:00Z,Guadalajara,San Sebastian Reyes,2:0,6:0,6,0,6,H,6,"6,44,46,65,86,87"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-10-06,10:00,2024-10-06T10:00:00Z,CD Mostoles,Rayo Majadahonda,0:0,0:1,0,1,1,A,57,57
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-10-06,10:00,2024-10-06T10:00:00Z,CD Coria,Tenerife B,0:0,1:3,1,3,4,A,77,"77,80,82,87"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-10-06,15:00,2024-10-06T15:00:00Z,CF Talavera,Cacereno,0:1,2:2,2,2,4,D,11,"11,72,83,95"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-10-06,10:00,2024-10-06T10:00:00Z,Atl. Paso,Real Madrid C,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-10-06,10:00,2024-10-06T10:00:00Z,Colonia M.,Yaiza,1:1,1:1,1,1,2,D,21,"21,39"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-10-06,09:30,2024-10-06T09:30:00Z,Getafe B,Conquense,1:1,4:1,4,1,5,H,8,"8,40,49,51,91"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-10-06,09:30,2024-10-06T09:30:00Z,Melilla,Union Adarve,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-10-06,15:00,2024-10-06T15:00:00Z,Navalcarnero,Illescas,1:1,1:1,1,1,2,D,6,"6,12"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-10-12,15:00,2024-10-12T15:00:00Z,Conquense,CD Mostoles,1:0,1:0,1,0,1,H,3,3
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-10-13,10:00,2024-10-13T10:00:00Z,Illescas,Getafe B,0:0,1:0,1,0,1,H,52,52
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-10-13,16:00,2024-10-13T16:00:00Z,CD Coria,Navalcarnero,0:1,1:2,1,2,3,A,44,"44,80,94"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-10-13,10:00,2024-10-13T10:00:00Z,Real Madrid C,Melilla,1:0,2:1,2,1,3,H,14,"14,72,77"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-10-13,10:00,2024-10-13T10:00:00Z,Tenerife B,Cacereno,3:1,4:1,4,1,5,H,3,"3,17,29,42,61"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-10-13,10:00,2024-10-13T10:00:00Z,Union Adarve,Guadalajara,0:1,0:1,0,1,1,A,25,25
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-10-13,11:00,2024-10-13T11:00:00Z,Yaiza,Atl. Paso,0:0,1:0,1,0,1,H,51,51
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-10-13,10:00,2024-10-13T10:00:00Z,San Sebastian Reyes,CF Talavera,2:0,3:1,3,1,4,H,25,"25,36,47,71"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-10-13,10:00,2024-10-13T10:00:00Z,Rayo Majadahonda,Colonia M.,1:0,1:2,1,2,3,A,5,"5,54,88"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-10-19,16:00,2024-10-19T16:00:00Z,Guadalajara,Real Madrid C,1:0,2:0,2,0,2,H,31,"31,75"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-10-19,15:00,2024-10-19T15:00:00Z,Colonia M.,Conquense,0:1,0:2,0,2,2,A,40,"40,58"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-10-19,15:00,2024-10-19T15:00:00Z,CF Talavera,Union Adarve,0:0,2:0,2,0,2,H,73,"73,93"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-10-20,09:30,2024-10-20T09:30:00Z,Getafe B,CD Coria,0:0,1:0,1,0,1,H,84,84
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-10-20,16:30,2024-10-20T16:30:00Z,Cacereno,San Sebastian Reyes,0:2,2:3,2,3,5,A,11,"11,45,53,69,82"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-10-20,10:00,2024-10-20T10:00:00Z,Melilla,Yaiza,1:0,1:2,1,2,3,A,33,"33,59,90"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-10-20,10:00,2024-10-20T10:00:00Z,Atl. Paso,Rayo Majadahonda,1:1,2:3,2,3,5,A,25,"25,45,46,60,72"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-10-20,10:00,2024-10-20T10:00:00Z,CD Mostoles,Illescas,0:0,0:1,0,1,1,A,77,77
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-10-20,10:00,2024-10-20T10:00:00Z,Navalcarnero,Tenerife B,0:2,0:2,0,2,2,A,13,"13,33"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-10-26,16:30,2024-10-26T16:30:00Z,CD Coria,CD Mostoles,1:1,3:1,3,1,4,H,25,"25,43,54,68"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-10-27,17:00,2024-10-27T17:00:00Z,Real Madrid C,CF Talavera,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-10-27,11:00,2024-10-27T11:00:00Z,Rayo Majadahonda,Melilla,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-10-27,15:30,2024-10-27T15:30:00Z,Navalcarnero,Getafe B,0:2,3:2,3,2,5,H,10,"10,39,70,78,81"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-10-27,11:00,2024-10-27T11:00:00Z,Illescas,Colonia M.,0:0,0:1,0,1,1,A,54,54
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-10-27,12:00,2024-10-27T12:00:00Z,Yaiza,Guadalajara,0:1,2:2,2,2,4,D,13,"13,68,74,92"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-10-27,11:00,2024-10-27T11:00:00Z,Union Adarve,Cacereno,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-10-27,11:00,2024-10-27T11:00:00Z,Tenerife B,San Sebastian Reyes,2:0,2:0,2,0,2,H,20,"20,40"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-10-27,10:00,2024-10-27T10:00:00Z,Conquense,Atl. Paso,2:0,3:0,3,0,3,H,20,"20,29,49"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-11-02,15:00,2024-11-02T15:00:00Z,Colonia M.,CD Coria,1:0,2:1,2,1,3,H,12,"12,69,86"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-11-03,11:00,2024-11-03T11:00:00Z,CD Mostoles,Navalcarnero,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-11-03,11:00,2024-11-03T11:00:00Z,Cacereno,Real Madrid C,0:2,2:2,2,2,4,D,8,"8,32,60,61"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-11-03,16:00,2024-11-03T16:00:00Z,San Sebastian Reyes,Union Adarve,0:1,1:2,1,2,3,A,41,"41,69,72"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-11-03,11:00,2024-11-03T11:00:00Z,Melilla,Conquense,0:0,1:0,1,0,1,H,80,80
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-11-03,16:30,2024-11-03T16:30:00Z,Guadalajara,Rayo Majadahonda,0:0,3:0,3,0,3,H,46,"46,63,96"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-11-03,10:30,2024-11-03T10:30:00Z,Getafe B,Tenerife B,1:0,2:0,2,0,2,H,27,"27,78"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-11-03,12:00,2024-11-03T12:00:00Z,Atl. Paso,Illescas,1:1,2:1,2,1,3,H,35,"35,40,49"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-11-03,11:00,2024-11-03T11:00:00Z,CF Talavera,Yaiza,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-11-10,11:00,2024-11-10T11:00:00Z,Tenerife B,Union Adarve,1:0,2:0,2,0,2,H,14,"14,90"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-11-10,10:30,2024-11-10T10:30:00Z,Getafe B,CD Mostoles,1:0,4:0,4,0,4,H,42,"42,48,88,92"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-11-10,16:00,2024-11-10T16:00:00Z,Conquense,Guadalajara,0:1,0:2,0,2,2,A,34,"34,65"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-11-10,16:00,2024-11-10T16:00:00Z,CD Coria,Atl. Paso,1:0,2:1,2,1,3,H,37,"37,83,93"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-11-10,11:00,2024-11-10T11:00:00Z,Illescas,Melilla,0:1,1:3,1,3,4,A,42,"42,77,81,100"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-11-10,12:00,2024-11-10T12:00:00Z,Yaiza,Cacereno,2:1,2:3,2,3,5,A,18,"18,23,45,58,64"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-11-10,15:30,2024-11-10T15:30:00Z,Navalcarnero,Colonia M.,2:0,3:3,3,3,6,D,36,"36,41,57,65,67,76"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-11-10,11:00,2024-11-10T11:00:00Z,Rayo Majadahonda,CF Talavera,0:0,0:1,0,1,1,A,86,86
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-11-10,17:00,2024-11-10T17:00:00Z,Real Madrid C,San Sebastian Reyes,0:0,1:0,1,0,1,H,67,67
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-11-16,17:00,2024-11-16T17:00:00Z,CF Talavera,Conquense,1:0,1:0,1,0,1,H,4,4
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-11-17,16:30,2024-11-17T16:30:00Z,Cacereno,Rayo Majadahonda,1:0,1:0,1,0,1,H,13,13
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-11-17,11:00,2024-11-17T11:00:00Z,Union Adarve,Real Madrid C,0:0,1:0,1,0,1,H,74,74
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-11-17,10:00,2024-11-17T10:00:00Z,San Sebastian Reyes,Yaiza,1:0,5:2,5,2,7,H,6,"6,50,53,55,65,82,97"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-11-17,10:30,2024-11-17T10:30:00Z,Melilla,CD Coria,1:0,1:2,1,2,3,A,25,"25,58,70"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-11-17,11:00,2024-11-17T11:00:00Z,Guadalajara,Illescas,0:0,1:0,1,0,1,H,92,92
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-11-17,11:00,2024-11-17T11:00:00Z,Colonia M.,Getafe B,3:2,3:2,3,2,5,H,4,"4,18,22,31,47"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-11-17,11:00,2024-11-17T11:00:00Z,CD Mostoles,Tenerife B,0:0,0:1,0,1,1,A,92,92
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-11-17,11:00,2024-11-17T11:00:00Z,Atl. Paso,Navalcarnero,1:1,1:1,1,1,2,D,23,"23,33"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-11-24,11:00,2024-11-24T11:00:00Z,Conquense,Cacereno,0:0,1:4,1,4,5,A,48,"48,54,69,83,96"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-11-24,11:00,2024-11-24T11:00:00Z,Navalcarnero,Melilla,0:1,2:2,2,2,4,D,6,"6,65,86,94"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-11-24,11:00,2024-11-24T11:00:00Z,Illescas,CF Talavera,0:0,0:1,0,1,1,A,61,61
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-11-24,11:00,2024-11-24T11:00:00Z,Rayo Majadahonda,San Sebastian Reyes,2:0,2:1,2,1,3,H,15,"15,33,51"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-11-24,11:00,2024-11-24T11:00:00Z,Tenerife B,Real Madrid C,0:0,1:1,1,1,2,D,53,"53,83"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-11-24,16:00,2024-11-24T16:00:00Z,CD Coria,Guadalajara,0:1,0:3,0,3,3,A,47,"47,87,91"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-11-24,11:00,2024-11-24T11:00:00Z,CD Mostoles,Colonia M.,2:0,3:1,3,1,4,H,18,"18,43,47,94"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-11-24,12:00,2024-11-24T12:00:00Z,Yaiza,Union Adarve,0:1,0:1,0,1,1,A,18,18
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-11-24,10:00,2024-11-24T10:00:00Z,Getafe B,Atl. Paso,0:0,1:0,1,0,1,H,96,96
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-11-30,16:30,2024-11-30T16:30:00Z,Cacereno,Illescas,0:0,2:0,2,0,2,H,50,"50,96"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-12-01,16:00,2024-12-01T16:00:00Z,CF Talavera,CD Coria,1:0,2:1,2,1,3,H,26,"26,46,94"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-12-01,10:30,2024-12-01T10:30:00Z,Real Madrid C,Yaiza,4:0,4:1,4,1,5,H,6,"6,15,31,43,54"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-12-01,11:00,2024-12-01T11:00:00Z,Union Adarve,Rayo Majadahonda,1:0,1:0,1,0,1,H,24,24
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-12-01,11:00,2024-12-01T11:00:00Z,Atl. Paso,CD Mostoles,1:1,1:3,1,3,4,A,7,"7,28,63,84"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-12-01,11:00,2024-12-01T11:00:00Z,San Sebastian Reyes,Conquense,1:1,2:2,2,2,4,D,16,"16,21,46,63"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-12-01,10:30,2024-12-01T10:30:00Z,Melilla,Getafe B,0:0,1:1,1,1,2,D,46,"46,79"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-12-01,11:00,2024-12-01T11:00:00Z,Guadalajara,Navalcarnero,0:0,2:0,2,0,2,H,49,"49,63"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-12-01,11:00,2024-12-01T11:00:00Z,Colonia M.,Tenerife B,0:1,0:4,0,4,4,A,20,"20,66,78,83"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-12-07,16:00,2024-12-07T16:00:00Z,Rayo Majadahonda,Real Madrid C,2:0,2:1,2,1,3,H,3,"3,23,59"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-12-08,11:00,2024-12-08T11:00:00Z,Illescas,San Sebastian Reyes,0:0,2:1,2,1,3,H,57,"57,66,88"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-12-08,11:00,2024-12-08T11:00:00Z,Tenerife B,Yaiza,0:2,2:2,2,2,4,D,2,"2,4,74,75"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-12-08,11:00,2024-12-08T11:00:00Z,Colonia M.,Atl. Paso,3:0,4:3,4,3,7,H,3,"3,14,39,47,55,71,92"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-12-08,16:00,2024-12-08T16:00:00Z,CD Coria,Cacereno,0:1,1:1,1,1,2,D,29,"29,56"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-12-08,11:00,2024-12-08T11:00:00Z,CD Mostoles,Melilla,0:0,0:1,0,1,1,A,83,83
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-12-08,16:00,2024-12-08T16:00:00Z,Conquense,Union Adarve,0:1,1:1,1,1,2,D,15,"15,72"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-12-08,11:00,2024-12-08T11:00:00Z,Navalcarnero,CF Talavera,1:2,1:4,1,4,5,A,17,"17,37,41,77,90"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-12-08,10:30,2024-12-08T10:30:00Z,Getafe B,Guadalajara,1:1,2:2,2,2,4,D,21,"21,44,75,82"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-12-14,16:00,2024-12-14T16:00:00Z,San Sebastian Reyes,CD Coria,0:1,1:1,1,1,2,D,9,"9,66"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-12-14,16:30,2024-12-14T16:30:00Z,Guadalajara,CD Mostoles,1:0,3:0,3,0,3,H,48,"48,54,79"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-12-14,17:00,2024-12-14T17:00:00Z,CF Talavera,Getafe B,0:0,0:1,0,1,1,A,46,46
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-12-15,16:30,2024-12-15T16:30:00Z,Real Madrid C,Conquense,0:0,0:1,0,1,1,A,80,80
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-12-15,10:30,2024-12-15T10:30:00Z,Melilla,Colonia M.,1:0,3:1,3,1,4,H,36,"36,46,85,89"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-12-15,16:30,2024-12-15T16:30:00Z,Cacereno,Navalcarnero,2:1,3:1,3,1,4,H,15,"15,33,36,65"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-12-15,11:00,2024-12-15T11:00:00Z,Union Adarve,Illescas,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-12-15,12:00,2024-12-15T12:00:00Z,Yaiza,Rayo Majadahonda,0:1,1:1,1,1,2,D,38,"38,55"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-12-21,17:00,2024-12-21T17:00:00Z,CD Coria,Union Adarve,0:0,1:0,1,0,1,H,54,54
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-12-21,15:00,2024-12-21T15:00:00Z,Colonia M.,Guadalajara,1:1,1:3,1,3,4,A,27,"27,39,66,93"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-12-22,10:30,2024-12-22T10:30:00Z,Getafe B,Cacereno,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-12-22,11:00,2024-12-22T11:00:00Z,Illescas,Real Madrid C,0:1,0:1,0,1,1,A,41,41
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-12-22,11:00,2024-12-22T11:00:00Z,Rayo Majadahonda,Tenerife B,1:0,2:0,2,0,2,H,42,"42,68"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-12-22,11:00,2024-12-22T11:00:00Z,CD Mostoles,CF Talavera,0:2,2:3,2,3,5,A,6,"6,32,67,73,87"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-12-22,11:00,2024-12-22T11:00:00Z,Conquense,Yaiza,1:0,4:1,4,1,5,H,13,"13,52,62,85,91"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-12-22,11:00,2024-12-22T11:00:00Z,Navalcarnero,San Sebastian Reyes,1:0,2:0,2,0,2,H,28,"28,72"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2024-12-22,11:00,2024-12-22T11:00:00Z,Atl. Paso,Melilla,1:0,2:3,2,3,5,A,36,"36,54,63,74,95"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-01-08,16:30,2025-01-08T16:30:00Z,Tenerife B,Atl. Paso,1:2,3:2,3,2,5,H,13,"13,21,42,74,79"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-01-11,16:00,2025-01-11T16:00:00Z,CD Coria,Real Madrid C,0:0,1:0,1,0,1,H,90,90
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-01-12,11:00,2025-01-12T11:00:00Z,Atl. Paso,Guadalajara,0:0,0:1,0,1,1,A,65,65
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-01-12,11:00,2025-01-12T11:00:00Z,CD Mostoles,Cacereno,0:1,1:2,1,2,3,A,28,"28,62,92"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-01-12,11:00,2025-01-12T11:00:00Z,Colonia M.,CF Talavera,0:1,0:1,0,1,1,A,36,36
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-01-12,16:00,2025-01-12T16:00:00Z,Conquense,Rayo Majadahonda,2:2,2:3,2,3,5,A,17,"17,29,43,44,72"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-01-12,10:30,2025-01-12T10:30:00Z,Getafe B,San Sebastian Reyes,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-01-12,11:00,2025-01-12T11:00:00Z,Melilla,Tenerife B,2:0,3:1,3,1,4,H,2,"2,8,60,67"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-01-12,11:00,2025-01-12T11:00:00Z,Navalcarnero,Union Adarve,0:0,3:0,3,0,3,H,70,"70,77,89"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-01-12,10:30,2025-01-12T10:30:00Z,Illescas,Yaiza,1:1,2:1,2,1,3,H,13,"13,32,60"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-01-18,16:00,2025-01-18T16:00:00Z,San Sebastian Reyes,CD Mostoles,0:0,1:0,1,0,1,H,61,61
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-01-19,11:00,2025-01-19T11:00:00Z,Cacereno,Colonia M.,0:0,1:0,1,0,1,H,95,95
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-01-19,11:00,2025-01-19T11:00:00Z,Guadalajara,Melilla,0:0,2:0,2,0,2,H,49,"49,64"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-01-19,11:00,2025-01-19T11:00:00Z,Rayo Majadahonda,Illescas,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-01-19,11:00,2025-01-19T11:00:00Z,Real Madrid C,Navalcarnero,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-01-19,11:00,2025-01-19T11:00:00Z,Tenerife B,Conquense,0:0,2:0,2,0,2,H,47,"47,89"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-01-19,11:00,2025-01-19T11:00:00Z,Union Adarve,Getafe B,2:0,2:2,2,2,4,D,19,"19,36,78,96"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-01-19,12:00,2025-01-19T12:00:00Z,Yaiza,CD Coria,1:1,1:2,1,2,3,A,4,"4,12,85"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-01-19,11:00,2025-01-19T11:00:00Z,CF Talavera,Atl. Paso,3:0,4:0,4,0,4,H,2,"2,28,32,77"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-01-26,10:30,2025-01-26T10:30:00Z,Navalcarnero,Yaiza,1:1,2:1,2,1,3,H,3,"3,37,57"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-01-26,11:00,2025-01-26T11:00:00Z,Atl. Paso,Cacereno,0:1,0:1,0,1,1,A,20,20
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-01-26,11:00,2025-01-26T11:00:00Z,CD Mostoles,Union Adarve,0:0,1:0,1,0,1,H,88,88
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-01-26,11:00,2025-01-26T11:00:00Z,Colonia M.,San Sebastian Reyes,1:0,1:1,1,1,2,D,18,"18,62"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-01-26,10:30,2025-01-26T10:30:00Z,Getafe B,Real Madrid C,1:0,3:0,3,0,3,H,40,"40,51,61"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-01-26,11:00,2025-01-26T11:00:00Z,Guadalajara,Tenerife B,0:0,3:1,3,1,4,H,47,"47,55,68,83"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-01-26,11:00,2025-01-26T11:00:00Z,Illescas,Conquense,0:1,0:2,0,2,2,A,22,"22,94"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-01-26,11:00,2025-01-26T11:00:00Z,Melilla,CF Talavera,1:0,2:2,2,2,4,D,18,"18,57,85,90"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-01-26,16:00,2025-01-26T16:00:00Z,CD Coria,Rayo Majadahonda,1:3,1:4,1,4,5,A,5,"5,32,35,39,83"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-02-01,17:00,2025-02-01T17:00:00Z,CF Talavera,Guadalajara,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-02-02,12:00,2025-02-02T12:00:00Z,Yaiza,Getafe B,0:0,0:1,0,1,1,A,70,70
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-02-02,16:00,2025-02-02T16:00:00Z,Conquense,CD Coria,0:0,0:1,0,1,1,A,84,84
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-02-02,10:00,2025-02-02T10:00:00Z,San Sebastian Reyes,Atl. Paso,0:0,2:1,2,1,3,H,55,"55,60,75"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-02-02,18:00,2025-02-02T18:00:00Z,Real Madrid C,CD Mostoles,1:1,3:1,3,1,4,H,2,"2,11,55,80"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-02-02,11:00,2025-02-02T11:00:00Z,Tenerife B,Illescas,2:0,2:1,2,1,3,H,39,"39,42,51"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-02-02,11:00,2025-02-02T11:00:00Z,Rayo Majadahonda,Navalcarnero,0:0,2:1,2,1,3,H,73,"73,85,91"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-02-02,11:00,2025-02-02T11:00:00Z,Union Adarve,Colonia M.,0:0,1:1,1,1,2,D,65,"65,97"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-02-02,11:00,2025-02-02T11:00:00Z,Cacereno,Melilla,0:1,0:2,0,2,2,A,16,"16,54"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-02-08,16:00,2025-02-08T16:00:00Z,Guadalajara,Cacereno,0:0,1:0,1,0,1,H,59,59
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-02-09,11:00,2025-02-09T11:00:00Z,Navalcarnero,Conquense,2:0,2:0,2,0,2,H,31,"31,43"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-02-09,11:00,2025-02-09T11:00:00Z,Melilla,San Sebastian Reyes,0:1,1:1,1,1,2,D,28,"28,93"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-02-09,16:00,2025-02-09T16:00:00Z,CD Coria,Illescas,2:1,4:3,4,3,7,H,5,"5,20,26,70,75,78,84"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-02-09,10:00,2025-02-09T10:00:00Z,CD Mostoles,Yaiza,2:0,3:2,3,2,5,H,32,"32,39,87,91,97"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-02-09,11:00,2025-02-09T11:00:00Z,CF Talavera,Tenerife B,3:0,4:3,4,3,7,H,5,"5,9,11,49,75,86,91"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-02-09,11:00,2025-02-09T11:00:00Z,Colonia M.,Real Madrid C,1:1,2:1,2,1,3,H,30,"30,39,63"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-02-09,10:30,2025-02-09T10:30:00Z,Getafe B,Rayo Majadahonda,0:0,1:1,1,1,2,D,50,"50,53"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-02-09,11:00,2025-02-09T11:00:00Z,Atl. Paso,Union Adarve,2:0,3:2,3,2,5,H,4,"4,39,53,60,95"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-02-16,11:00,2025-02-16T11:00:00Z,Rayo Majadahonda,CD Mostoles,0:0,0:1,0,1,1,A,95,95
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-02-16,16:00,2025-02-16T16:00:00Z,Conquense,Getafe B,2:0,3:0,3,0,3,H,15,"15,34,75"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-02-16,12:00,2025-02-16T12:00:00Z,Yaiza,Colonia M.,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-02-16,11:00,2025-02-16T11:00:00Z,Cacereno,CF Talavera,1:1,1:1,1,1,2,D,20,"20,38"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-02-16,11:00,2025-02-16T11:00:00Z,Tenerife B,CD Coria,1:1,1:1,1,1,2,D,27,"27,38"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-02-16,11:00,2025-02-16T11:00:00Z,Union Adarve,Melilla,0:0,1:0,1,0,1,H,79,79
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-02-16,10:00,2025-02-16T10:00:00Z,Real Madrid C,Atl. Paso,1:1,1:1,1,1,2,D,14,"14,46"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-02-16,11:00,2025-02-16T11:00:00Z,San Sebastian Reyes,Guadalajara,0:1,1:2,1,2,3,A,45,"45,64,95"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-02-16,11:00,2025-02-16T11:00:00Z,Illescas,Navalcarnero,0:0,0:1,0,1,1,A,98,98
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-02-22,16:30,2025-02-22T16:30:00Z,Guadalajara,Union Adarve,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-02-22,17:00,2025-02-22T17:00:00Z,CF Talavera,San Sebastian Reyes,3:0,4:0,4,0,4,H,9,"9,29,46,46"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-02-23,11:00,2025-02-23T11:00:00Z,Navalcarnero,CD Coria,0:1,0:2,0,2,2,A,26,"26,74"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-02-23,11:30,2025-02-23T11:30:00Z,Atl. Paso,Yaiza,0:0,1:1,1,1,2,D,52,"52,64"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-02-23,11:00,2025-02-23T11:00:00Z,CD Mostoles,Conquense,0:1,0:1,0,1,1,A,6,6
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-02-23,11:00,2025-02-23T11:00:00Z,Melilla,Real Madrid C,1:0,1:2,1,2,3,A,43,"43,63,69"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-02-23,10:30,2025-02-23T10:30:00Z,Getafe B,Illescas,2:0,2:1,2,1,3,H,17,"17,38,78"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-02-23,11:00,2025-02-23T11:00:00Z,Colonia M.,Rayo Majadahonda,0:3,1:4,1,4,5,A,3,"3,16,35,75,93"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-02-23,11:00,2025-02-23T11:00:00Z,Cacereno,Tenerife B,1:1,3:1,3,1,4,H,29,"29,37,55,91"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-03-01,17:00,2025-03-01T17:00:00Z,San Sebastian Reyes,Cacereno,1:2,1:3,1,3,4,A,14,"14,18,44,75"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-03-01,17:30,2025-03-01T17:30:00Z,Real Madrid C,Guadalajara,1:1,1:1,1,1,2,D,24,"24,32"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-03-01,16:00,2025-03-01T16:00:00Z,Conquense,Colonia M.,2:0,2:1,2,1,3,H,13,"13,15,83"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-03-01,17:00,2025-03-01T17:00:00Z,Rayo Majadahonda,Atl. Paso,1:1,1:1,1,1,2,D,14,"14,16"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-03-02,16:00,2025-03-02T16:00:00Z,CD Coria,Getafe B,1:0,2:0,2,0,2,H,15,"15,54"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-03-02,11:00,2025-03-02T11:00:00Z,Tenerife B,Navalcarnero,1:1,1:2,1,2,3,A,6,"6,28,56"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-03-02,11:00,2025-03-02T11:00:00Z,Union Adarve,CF Talavera,1:0,1:2,1,2,3,A,15,"15,76,89"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-03-02,12:00,2025-03-02T12:00:00Z,Yaiza,Melilla,0:0,1:0,1,0,1,H,89,89
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-03-02,11:00,2025-03-02T11:00:00Z,Illescas,CD Mostoles,0:1,0:3,0,3,3,A,32,"32,49,59"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-03-08,17:00,2025-03-08T17:00:00Z,CF Talavera,Real Madrid C,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-03-09,11:00,2025-03-09T11:00:00Z,Melilla,Rayo Majadahonda,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-03-09,10:30,2025-03-09T10:30:00Z,Getafe B,Navalcarnero,0:1,0:1,0,1,1,A,43,43
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-03-09,10:00,2025-03-09T10:00:00Z,Guadalajara,Yaiza,1:0,1:0,1,0,1,H,23,23
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-03-09,11:00,2025-03-09T11:00:00Z,Colonia M.,Illescas,0:0,1:0,1,0,1,H,58,58
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-03-09,11:00,2025-03-09T11:00:00Z,CD Mostoles,CD Coria,0:0,1:3,1,3,4,A,50,"50,60,68,72"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-03-09,11:00,2025-03-09T11:00:00Z,Cacereno,Union Adarve,1:0,1:0,1,0,1,H,24,24
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-03-09,11:00,2025-03-09T11:00:00Z,Atl. Paso,Conquense,0:0,1:0,1,0,1,H,92,92
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-03-09,11:00,2025-03-09T11:00:00Z,San Sebastian Reyes,Tenerife B,0:0,2:0,2,0,2,H,48,"48,71"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-03-16,11:00,2025-03-16T11:00:00Z,Conquense,Melilla,1:0,1:0,1,0,1,H,44,44
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-03-16,12:00,2025-03-16T12:00:00Z,Yaiza,CF Talavera,0:3,0:4,0,4,4,A,33,"33,38,45,70"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-03-16,10:30,2025-03-16T10:30:00Z,Illescas,Atl. Paso,1:1,2:1,2,1,3,H,9,"9,25,81"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-03-16,11:00,2025-03-16T11:00:00Z,Union Adarve,San Sebastian Reyes,0:0,0:1,0,1,1,A,74,74
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-03-16,11:00,2025-03-16T11:00:00Z,Tenerife B,Getafe B,0:1,1:3,1,3,4,A,30,"30,49,76,96"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-03-16,11:00,2025-03-16T11:00:00Z,Real Madrid C,Cacereno,0:0,1:2,1,2,3,A,69,"69,78,93"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-03-16,11:00,2025-03-16T11:00:00Z,Rayo Majadahonda,Guadalajara,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-03-16,11:00,2025-03-16T11:00:00Z,Navalcarnero,CD Mostoles,2:1,4:2,4,2,6,H,3,"3,27,38,81,92,96"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-03-16,16:00,2025-03-16T16:00:00Z,CD Coria,Colonia M.,0:0,2:0,2,0,2,H,56,"56,60"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-03-22,17:00,2025-03-22T17:00:00Z,Guadalajara,Conquense,0:0,2:0,2,0,2,H,90,"90,93"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-03-22,17:00,2025-03-22T17:00:00Z,San Sebastian Reyes,Real Madrid C,0:0,1:0,1,0,1,H,66,66
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-03-23,11:00,2025-03-23T11:00:00Z,Cacereno,Yaiza,2:2,2:2,2,2,4,D,6,"6,11,27,43"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-03-23,11:00,2025-03-23T11:00:00Z,CD Mostoles,Getafe B,0:0,2:0,2,0,2,H,65,"65,70"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-03-23,16:00,2025-03-23T16:00:00Z,CF Talavera,Rayo Majadahonda,0:1,0:1,0,1,1,A,28,28
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-03-23,11:00,2025-03-23T11:00:00Z,Melilla,Illescas,1:0,1:0,1,0,1,H,19,19
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-03-23,11:00,2025-03-23T11:00:00Z,Colonia M.,Navalcarnero,0:1,0:3,0,3,3,A,25,"25,51,80"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-03-23,11:00,2025-03-23T11:00:00Z,Union Adarve,Tenerife B,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-03-23,11:00,2025-03-23T11:00:00Z,Atl. Paso,CD Coria,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-03-29,19:30,2025-03-29T19:30:00Z,Rayo Majadahonda,Cacereno,0:1,0:2,0,2,2,A,6,"6,78"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-03-29,16:00,2025-03-29T16:00:00Z,Illescas,Guadalajara,0:0,1:2,1,2,3,A,59,"59,71,78"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-03-30,10:00,2025-03-30T10:00:00Z,Navalcarnero,Atl. Paso,1:0,1:0,1,0,1,H,29,29
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-03-30,16:00,2025-03-30T16:00:00Z,Real Madrid C,Union Adarve,0:0,1:0,1,0,1,H,54,54
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-03-30,10:00,2025-03-30T10:00:00Z,Tenerife B,CD Mostoles,1:0,2:1,2,1,3,H,25,"25,57,89"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-03-30,09:30,2025-03-30T09:30:00Z,CD Coria,Melilla,1:1,2:2,2,2,4,D,4,"4,27,47,53"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-03-30,09:30,2025-03-30T09:30:00Z,Getafe B,Colonia M.,0:1,1:1,1,1,2,D,43,"43,60"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-03-30,15:00,2025-03-30T15:00:00Z,Conquense,CF Talavera,0:0,1:0,1,0,1,H,72,72
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-03-30,11:00,2025-03-30T11:00:00Z,Yaiza,San Sebastian Reyes,0:1,0:2,0,2,2,A,8,"8,47"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-04-05,17:00,2025-04-05T17:00:00Z,Guadalajara,CD Coria,1:0,2:0,2,0,2,H,12,"12,86"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-04-05,15:00,2025-04-05T15:00:00Z,Colonia M.,CD Mostoles,0:1,0:2,0,2,2,A,47,"47,92"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-04-05,17:00,2025-04-05T17:00:00Z,CF Talavera,Illescas,1:0,1:1,1,1,2,D,34,"34,55"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-04-06,10:00,2025-04-06T10:00:00Z,Cacereno,Conquense,0:1,3:1,3,1,4,H,19,"19,48,59,64"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-04-06,10:00,2025-04-06T10:00:00Z,Atl. Paso,Getafe B,1:0,2:2,2,2,4,D,22,"22,70,75,81"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-04-06,10:00,2025-04-06T10:00:00Z,Melilla,Navalcarnero,1:0,1:0,1,0,1,H,7,7
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-04-06,10:00,2025-04-06T10:00:00Z,Union Adarve,Yaiza,0:0,1:0,1,0,1,H,75,75
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-04-06,08:00,2025-04-06T08:00:00Z,Real Madrid C,Tenerife B,1:0,2:1,2,1,3,H,33,"33,46,49"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-04-06,10:00,2025-04-06T10:00:00Z,San Sebastian Reyes,Rayo Majadahonda,2:0,2:0,2,0,2,H,7,"7,18"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-04-12,15:00,2025-04-12T15:00:00Z,Conquense,San Sebastian Reyes,0:2,0:2,0,2,2,A,26,"26,30"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-04-12,15:00,2025-04-12T15:00:00Z,Illescas,Cacereno,0:1,1:1,1,1,2,D,9,"9,75"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-04-12,16:30,2025-04-12T16:30:00Z,CD Coria,CF Talavera,0:1,1:1,1,1,2,D,33,"33,97"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-04-13,09:30,2025-04-13T09:30:00Z,Getafe B,Melilla,1:0,2:0,2,0,2,H,21,"21,67"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-04-13,09:00,2025-04-13T09:00:00Z,CD Mostoles,Atl. Paso,1:0,4:1,4,1,5,H,22,"22,68,71,74,87"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-04-13,10:00,2025-04-13T10:00:00Z,Tenerife B,Colonia M.,0:1,1:1,1,1,2,D,20,"20,47"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-04-13,10:30,2025-04-13T10:30:00Z,Yaiza,Real Madrid C,0:2,0:2,0,2,2,A,15,"15,23"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-04-13,10:00,2025-04-13T10:00:00Z,Rayo Majadahonda,Union Adarve,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-04-13,15:00,2025-04-13T15:00:00Z,Navalcarnero,Guadalajara,1:1,2:1,2,1,3,H,4,"4,15,61"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-04-19,10:00,2025-04-19T10:00:00Z,Melilla,CD Mostoles,1:1,3:2,3,2,5,H,15,"15,29,50,86,90"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-04-20,16:00,2025-04-20T16:00:00Z,Guadalajara,Getafe B,0:1,2:1,2,1,3,H,8,"8,55,75"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-04-20,16:00,2025-04-20T16:00:00Z,CF Talavera,Navalcarnero,2:0,2:0,2,0,2,H,23,"23,47"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-04-20,15:30,2025-04-20T15:30:00Z,Cacereno,CD Coria,1:0,3:0,3,0,3,H,20,"20,88,95"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-04-20,11:00,2025-04-20T11:00:00Z,Atl. Paso,Colonia M.,0:1,0:1,0,1,1,A,43,43
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-04-20,10:00,2025-04-20T10:00:00Z,San Sebastian Reyes,Illescas,0:1,2:2,2,2,4,D,40,"40,57,77,90"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-04-20,10:00,2025-04-20T10:00:00Z,Union Adarve,Conquense,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-04-20,11:00,2025-04-20T11:00:00Z,Yaiza,Tenerife B,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-04-20,16:00,2025-04-20T16:00:00Z,Real Madrid C,Rayo Majadahonda,0:0,0:1,0,1,1,A,53,53
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-04-27,10:00,2025-04-27T10:00:00Z,Rayo Majadahonda,Yaiza,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-04-27,10:00,2025-04-27T10:00:00Z,CD Coria,San Sebastian Reyes,1:2,2:2,2,2,4,D,12,"12,36,50,97"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-04-27,10:00,2025-04-27T10:00:00Z,CD Mostoles,Guadalajara,2:2,4:2,4,2,6,H,2,"2,5,13,45,51,92"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-04-27,10:00,2025-04-27T10:00:00Z,Colonia M.,Melilla,2:2,4:4,4,4,8,D,1,"1,18,23,27,54,58,68,93"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-04-27,10:00,2025-04-27T10:00:00Z,Conquense,Real Madrid C,0:0,1:1,1,1,2,D,46,"46,69"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-04-27,10:00,2025-04-27T10:00:00Z,Atl. Paso,Tenerife B,0:2,3:2,3,2,5,H,33,"33,45,65,73,87"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-04-27,10:00,2025-04-27T10:00:00Z,Navalcarnero,Cacereno,0:1,1:1,1,1,2,D,1,"1,86"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-04-27,10:00,2025-04-27T10:00:00Z,Getafe B,CF Talavera,0:0,1:2,1,2,3,A,68,"68,80,96"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-04-27,10:00,2025-04-27T10:00:00Z,Illescas,Union Adarve,1:1,2:1,2,1,3,H,7,"7,11,80"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-05-04,10:00,2025-05-04T10:00:00Z,Tenerife B,Rayo Majadahonda,0:1,2:4,2,4,6,A,6,"6,48,60,83,88,90"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-05-04,10:00,2025-05-04T10:00:00Z,CF Talavera,CD Mostoles,0:0,1:0,1,0,1,H,94,94
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-05-04,10:00,2025-05-04T10:00:00Z,Guadalajara,Colonia M.,0:0,2:3,2,3,5,A,54,"54,72,77,85,97"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-05-04,10:00,2025-05-04T10:00:00Z,Melilla,Atl. Paso,1:1,2:2,2,2,4,D,1,"1,19,60,67"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-05-04,10:00,2025-05-04T10:00:00Z,Real Madrid C,Illescas,1:1,2:1,2,1,3,H,16,"16,19,82"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-05-04,10:00,2025-05-04T10:00:00Z,San Sebastian Reyes,Navalcarnero,0:0,2:0,2,0,2,H,90,"90,92"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-05-04,10:00,2025-05-04T10:00:00Z,Union Adarve,CD Coria,2:0,3:1,3,1,4,H,16,"16,33,92,94"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-05-04,10:00,2025-05-04T10:00:00Z,Cacereno,Getafe B,0:0,3:0,3,0,3,H,57,"57,87,91"
+segunda5,Segunda Division B - Group 5,Spain,2024-2025,2025-05-04,10:00,2025-05-04T10:00:00Z,Yaiza,Conquense,2:2,3:3,3,3,6,D,23,"23,26,30,39,55,65"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-09-06,17:00,2025-09-06T17:00:00Z,San Sebastian Reyes,RSD Alcala,1:0,1:0,1,0,1,H,24,24
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-09-06,17:00,2025-09-06T17:00:00Z,Colonia M.,Real Madrid C,0:1,1:2,1,2,3,A,28,"28,58,94"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-09-07,10:00,2025-09-07T10:00:00Z,Conquense,Rayo Majadahonda,0:0,0:1,0,1,1,A,78,78
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-09-07,11:00,2025-09-07T11:00:00Z,Las Palmas B,Tenerife B,0:1,0:1,0,1,1,A,8,8
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-09-07,16:30,2025-09-07T16:30:00Z,Quintanar del Rey,CF Intercity,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-09-07,10:30,2025-09-07T10:30:00Z,Rayo Vallecano B,CD Coria,1:0,2:1,2,1,3,H,28,"28,63,71"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-09-07,10:00,2025-09-07T10:00:00Z,Ilicitano,Socuellamos,0:1,1:1,1,1,2,D,44,"44,80"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-09-07,17:30,2025-09-07T17:30:00Z,Orihuela,Fuenlabrada,1:0,2:0,2,0,2,H,5,"5,52"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-09-07,09:30,2025-09-07T09:30:00Z,Getafe B,Navalcarnero,1:0,3:2,3,2,5,H,18,"18,64,71,75,92"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-09-14,10:00,2025-09-14T10:00:00Z,Tenerife B,Quintanar del Rey,0:0,1:0,1,0,1,H,79,79
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-09-14,10:00,2025-09-14T10:00:00Z,RSD Alcala,Conquense,2:0,2:1,2,1,3,H,28,"28,45,70"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-09-14,16:30,2025-09-14T16:30:00Z,CD Coria,Getafe B,1:0,3:0,3,0,3,H,3,"3,61,74"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-09-14,16:30,2025-09-14T16:30:00Z,Socuellamos,Colonia M.,0:0,0:2,0,2,2,A,87,"87,92"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-09-14,16:00,2025-09-14T16:00:00Z,Navalcarnero,Rayo Vallecano B,2:1,2:1,2,1,3,H,7,"7,41,48"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-09-14,09:00,2025-09-14T09:00:00Z,Real Madrid C,Las Palmas B,1:0,2:0,2,0,2,H,19,"19,77"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-09-14,10:00,2025-09-14T10:00:00Z,Fuenlabrada,San Sebastian Reyes,0:1,0:1,0,1,1,A,22,22
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-09-14,17:00,2025-09-14T17:00:00Z,CF Intercity,Ilicitano,0:1,1:1,1,1,2,D,1,"1,64"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-09-14,10:00,2025-09-14T10:00:00Z,Rayo Majadahonda,Orihuela,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-09-20,15:30,2025-09-20T15:30:00Z,Colonia M.,RSD Alcala,0:1,1:1,1,1,2,D,44,"44,96"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-09-20,15:00,2025-09-20T15:00:00Z,Rayo Vallecano B,Real Madrid C,3:1,3:2,3,2,5,H,1,"1,40,41,46,71"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-09-21,10:30,2025-09-21T10:30:00Z,Las Palmas B,Rayo Majadahonda,0:0,1:0,1,0,1,H,47,47
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-09-21,10:00,2025-09-21T10:00:00Z,Conquense,CD Coria,0:0,2:0,2,0,2,H,58,"58,63"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-09-21,16:30,2025-09-21T16:30:00Z,Quintanar del Rey,Socuellamos,0:0,3:0,3,0,3,H,48,"48,61,87"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-09-21,17:00,2025-09-21T17:00:00Z,Orihuela,CF Intercity,0:3,0:4,0,4,4,A,6,"6,8,36,86"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-09-21,09:30,2025-09-21T09:30:00Z,Getafe B,Fuenlabrada,1:1,2:1,2,1,3,H,15,"15,32,61"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-09-21,10:00,2025-09-21T10:00:00Z,San Sebastian Reyes,Navalcarnero,2:0,3:1,3,1,4,H,26,"26,34,69,93"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-09-21,10:00,2025-09-21T10:00:00Z,Ilicitano,Tenerife B,0:0,0:2,0,2,2,A,70,"70,85"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-09-27,11:30,2025-09-27T11:30:00Z,Real Madrid C,Ilicitano,0:0,0:1,0,1,1,A,50,50
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-09-28,10:00,2025-09-28T10:00:00Z,CF Intercity,Las Palmas B,2:0,3:2,3,2,5,H,39,"39,42,63,89,95"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-09-28,15:00,2025-09-28T15:00:00Z,Navalcarnero,Quintanar del Rey,0:0,1:0,1,0,1,H,66,66
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-09-28,10:00,2025-09-28T10:00:00Z,Socuellamos,Orihuela,0:1,1:2,1,2,3,A,43,"43,71,75"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-09-28,10:00,2025-09-28T10:00:00Z,Tenerife B,Conquense,0:0,1:1,1,1,2,D,57,"57,87"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-09-28,10:00,2025-09-28T10:00:00Z,RSD Alcala,Getafe B,1:1,1:1,1,1,2,D,8,"8,44"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-09-28,16:00,2025-09-28T16:00:00Z,CD Coria,Colonia M.,1:0,5:0,5,0,5,H,16,"16,47,57,60,89"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-09-28,10:00,2025-09-28T10:00:00Z,Fuenlabrada,Rayo Vallecano B,1:0,5:0,5,0,5,H,8,"8,51,54,61,85"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-09-28,18:00,2025-09-28T18:00:00Z,Rayo Majadahonda,San Sebastian Reyes,0:1,2:1,2,1,3,H,20,"20,56,86"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-10-04,15:00,2025-10-04T15:00:00Z,Colonia M.,San Sebastian Reyes,0:0,0:1,0,1,1,A,75,75
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-10-04,16:30,2025-10-04T16:30:00Z,Ilicitano,Navalcarnero,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-10-05,09:30,2025-10-05T09:30:00Z,Getafe B,Rayo Majadahonda,2:0,2:0,2,0,2,H,4,"4,6"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-10-05,15:00,2025-10-05T15:00:00Z,Conquense,Real Madrid C,1:0,1:0,1,0,1,H,4,4
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-10-05,11:00,2025-10-05T11:00:00Z,Las Palmas B,Fuenlabrada,1:1,1:2,1,2,3,A,17,"17,33,55"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-10-05,10:00,2025-10-05T10:00:00Z,CF Intercity,Socuellamos,1:1,1:1,1,1,2,D,3,"3,22"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-10-05,16:00,2025-10-05T16:00:00Z,Quintanar del Rey,CD Coria,0:1,0:1,0,1,1,A,33,33
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-10-05,09:30,2025-10-05T09:30:00Z,Orihuela,Tenerife B,0:2,1:2,1,2,3,A,16,"16,22,55"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-10-11,15:30,2025-10-11T15:30:00Z,Real Madrid C,Getafe B,1:0,1:1,1,1,2,D,43,"43,82"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-10-12,18:00,2025-10-12T18:00:00Z,Rayo Majadahonda,CD Coria,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-10-12,14:30,2025-10-12T14:30:00Z,Navalcarnero,Orihuela,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-10-12,10:00,2025-10-12T10:00:00Z,San Sebastian Reyes,Rayo Vallecano B,0:0,0:1,0,1,1,A,67,67
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-10-12,10:00,2025-10-12T10:00:00Z,RSD Alcala,Quintanar del Rey,1:0,1:0,1,0,1,H,4,4
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-10-12,10:00,2025-10-12T10:00:00Z,Colonia M.,Conquense,2:0,2:2,2,2,4,D,30,"30,38,59,68"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-10-12,10:00,2025-10-12T10:00:00Z,Fuenlabrada,CF Intercity,1:1,1:1,1,1,2,D,29,"29,39"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-10-12,10:00,2025-10-12T10:00:00Z,Ilicitano,Las Palmas B,0:0,0:1,0,1,1,A,80,80
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-10-12,10:00,2025-10-12T10:00:00Z,Tenerife B,Socuellamos,0:0,0:1,0,1,1,A,75,75
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-10-19,10:00,2025-10-19T10:00:00Z,Socuellamos,Rayo Majadahonda,0:1,1:2,1,2,3,A,35,"35,46,74"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-10-19,15:00,2025-10-19T15:00:00Z,Quintanar del Rey,Ilicitano,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-10-19,10:00,2025-10-19T10:00:00Z,CF Intercity,Tenerife B,1:1,2:3,2,3,5,A,25,"25,31,56,80,90"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-10-19,16:30,2025-10-19T16:30:00Z,Orihuela,Real Madrid C,1:1,1:2,1,2,3,A,18,"18,45,52"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-10-19,10:00,2025-10-19T10:00:00Z,Conquense,Navalcarnero,1:1,1:1,1,1,2,D,19,"19,37"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-10-19,14:00,2025-10-19T14:00:00Z,Rayo Vallecano B,Colonia M.,0:0,0:1,0,1,1,A,72,72
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-10-19,11:00,2025-10-19T11:00:00Z,Las Palmas B,RSD Alcala,0:0,2:0,2,0,2,H,74,"74,75"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-10-19,09:30,2025-10-19T09:30:00Z,Getafe B,San Sebastian Reyes,3:0,4:0,4,0,4,H,11,"11,16,31,77"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-10-19,15:30,2025-10-19T15:30:00Z,CD Coria,Fuenlabrada,1:0,2:0,2,0,2,H,35,"35,91"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-10-25,19:00,2025-10-25T19:00:00Z,Rayo Majadahonda,Ilicitano,3:1,4:2,4,2,6,H,10,"10,17,29,41,63,75"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-10-25,16:00,2025-10-25T16:00:00Z,RSD Alcala,Tenerife B,1:0,1:0,1,0,1,H,40,40
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-10-25,15:30,2025-10-25T15:30:00Z,San Sebastian Reyes,CD Coria,1:0,3:0,3,0,3,H,35,"35,51,79"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-10-26,10:30,2025-10-26T10:30:00Z,Navalcarnero,Las Palmas B,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-10-26,18:00,2025-10-26T18:00:00Z,Orihuela,Quintanar del Rey,0:1,3:1,3,1,4,H,38,"38,61,69,72"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-10-26,15:00,2025-10-26T15:00:00Z,Rayo Vallecano B,Conquense,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-10-26,11:00,2025-10-26T11:00:00Z,Fuenlabrada,Socuellamos,0:0,1:1,1,1,2,D,47,"47,66"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-10-26,10:00,2025-10-26T10:00:00Z,Real Madrid C,CF Intercity,0:1,1:1,1,1,2,D,6,"6,88"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-10-26,11:00,2025-10-26T11:00:00Z,Colonia M.,Getafe B,0:0,1:2,1,2,3,A,52,"52,55,96"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-11-01,17:30,2025-11-01T17:30:00Z,CD Coria,Real Madrid C,0:1,2:1,2,1,3,H,14,"14,61,77"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-11-02,11:30,2025-11-02T11:30:00Z,Socuellamos,RSD Alcala,2:0,2:2,2,2,4,D,5,"5,26,55,65"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-11-02,10:30,2025-11-02T10:30:00Z,Getafe B,Rayo Vallecano B,2:0,3:0,3,0,3,H,25,"25,46,82"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-11-02,15:00,2025-11-02T15:00:00Z,Conquense,San Sebastian Reyes,0:0,1:0,1,0,1,H,70,70
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-11-02,10:00,2025-11-02T10:00:00Z,Ilicitano,Orihuela,1:2,2:5,2,5,7,A,14,"14,22,28,48,58,70,75"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-11-02,12:00,2025-11-02T12:00:00Z,Las Palmas B,Colonia M.,1:0,3:0,3,0,3,H,34,"34,64,85"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-11-02,11:00,2025-11-02T11:00:00Z,Tenerife B,Fuenlabrada,0:2,1:3,1,3,4,A,18,"18,20,55,59"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-11-02,11:00,2025-11-02T11:00:00Z,CF Intercity,Navalcarnero,1:0,3:0,3,0,3,H,35,"35,60,66"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-11-02,16:00,2025-11-02T16:00:00Z,Quintanar del Rey,Rayo Majadahonda,0:0,0:1,0,1,1,A,92,92
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-11-08,16:30,2025-11-08T16:30:00Z,Real Madrid C,Fuenlabrada,1:0,3:1,3,1,4,H,26,"26,47,58,90"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-11-08,17:00,2025-11-08T17:00:00Z,RSD Alcala,CF Intercity,0:0,2:0,2,0,2,H,57,"57,90"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-11-08,16:00,2025-11-08T16:00:00Z,Colonia M.,Ilicitano,2:0,3:2,3,2,5,H,2,"2,33,47,78,82"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-11-09,13:45,2025-11-09T13:45:00Z,Rayo Vallecano B,Quintanar del Rey,2:1,4:1,4,1,5,H,16,"16,28,41,51,61"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-11-09,11:00,2025-11-09T11:00:00Z,Rayo Majadahonda,Tenerife B,1:1,2:1,2,1,3,H,18,"18,32,84"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-11-09,10:00,2025-11-09T10:00:00Z,San Sebastian Reyes,Las Palmas B,1:1,1:1,1,1,2,D,29,"29,36"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-11-09,10:30,2025-11-09T10:30:00Z,Navalcarnero,Socuellamos,1:0,1:0,1,0,1,H,24,24
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-11-09,15:00,2025-11-09T15:00:00Z,Conquense,Getafe B,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-11-12,19:00,2025-11-12T19:00:00Z,Rayo Vallecano B,RSD Alcala,2:0,3:1,3,1,4,H,8,"8,31,88,93"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-11-15,18:00,2025-11-15T18:00:00Z,Orihuela,Rayo Vallecano B,1:0,2:0,2,0,2,H,34,"34,61"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-11-15,15:00,2025-11-15T15:00:00Z,CF Intercity,CD Coria,0:1,0:2,0,2,2,A,43,"43,70"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-11-16,11:00,2025-11-16T11:00:00Z,Las Palmas B,Getafe B,1:1,3:2,3,2,5,H,10,"10,44,85,88,95"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-11-16,11:00,2025-11-16T11:00:00Z,Socuellamos,San Sebastian Reyes,0:0,0:2,0,2,2,A,50,"50,79"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-11-16,16:00,2025-11-16T16:00:00Z,Ilicitano,RSD Alcala,1:2,3:3,3,3,6,D,19,"19,25,42,71,72,75"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-11-16,11:00,2025-11-16T11:00:00Z,Tenerife B,Colonia M.,0:1,3:1,3,1,4,H,33,"33,63,78,81"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-11-16,11:00,2025-11-16T11:00:00Z,Fuenlabrada,Navalcarnero,1:0,1:0,1,0,1,H,2,2
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-11-16,11:00,2025-11-16T11:00:00Z,Rayo Majadahonda,Real Madrid C,1:0,1:0,1,0,1,H,39,39
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-11-16,15:30,2025-11-16T15:30:00Z,Quintanar del Rey,Conquense,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-11-19,16:00,2025-11-19T16:00:00Z,CD Coria,Orihuela,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-11-22,16:30,2025-11-22T16:30:00Z,San Sebastian Reyes,Orihuela,1:1,2:1,2,1,3,H,25,"25,33,76"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-11-22,15:15,2025-11-22T15:15:00Z,Colonia M.,CF Intercity,0:2,1:3,1,3,4,A,12,"12,21,69,72"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-11-23,10:30,2025-11-23T10:30:00Z,Getafe B,Socuellamos,0:0,1:0,1,0,1,H,65,65
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-11-23,11:00,2025-11-23T11:00:00Z,RSD Alcala,Rayo Majadahonda,0:1,0:2,0,2,2,A,38,"38,54"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-11-23,15:00,2025-11-23T15:00:00Z,Conquense,Fuenlabrada,0:0,2:0,2,0,2,H,67,"67,78"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-11-23,15:00,2025-11-23T15:00:00Z,Rayo Vallecano B,Ilicitano,0:1,0:2,0,2,2,A,44,"44,68"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-11-23,10:30,2025-11-23T10:30:00Z,Navalcarnero,Tenerife B,3:0,4:1,4,1,5,H,3,"3,6,42,47,90"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-11-23,16:00,2025-11-23T16:00:00Z,Real Madrid C,Quintanar del Rey,0:0,0:1,0,1,1,A,93,93
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-11-23,11:00,2025-11-23T11:00:00Z,CD Coria,Las Palmas B,1:0,1:0,1,0,1,H,42,42
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-11-29,16:30,2025-11-29T16:30:00Z,Rayo Majadahonda,Navalcarnero,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-11-29,16:00,2025-11-29T16:00:00Z,Quintanar del Rey,Getafe B,0:1,3:1,3,1,4,H,13,"13,48,52,68"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-11-29,16:00,2025-11-29T16:00:00Z,Ilicitano,San Sebastian Reyes,0:0,1:2,1,2,3,A,69,"69,86,90"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-11-30,16:00,2025-11-30T16:00:00Z,Orihuela,RSD Alcala,0:1,0:1,0,1,1,A,7,7
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-11-30,11:00,2025-11-30T11:00:00Z,Fuenlabrada,Colonia M.,2:0,3:0,3,0,3,H,11,"11,19,63"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-11-30,11:00,2025-11-30T11:00:00Z,CF Intercity,Rayo Vallecano B,1:0,2:0,2,0,2,H,31,"31,86"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-11-30,11:00,2025-11-30T11:00:00Z,Socuellamos,CD Coria,2:0,2:0,2,0,2,H,18,"18,28"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-11-30,11:00,2025-11-30T11:00:00Z,Tenerife B,Real Madrid C,0:1,3:3,3,3,6,D,41,"41,49,68,76,83,92"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-11-30,12:00,2025-11-30T12:00:00Z,Las Palmas B,Conquense,0:0,1:1,1,1,2,D,65,"65,88"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-12-06,17:00,2025-12-06T17:00:00Z,Conquense,Orihuela,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-12-06,16:30,2025-12-06T16:30:00Z,Real Madrid C,Socuellamos,0:0,1:1,1,1,2,D,81,"81,94"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-12-06,15:15,2025-12-06T15:15:00Z,Colonia M.,Rayo Majadahonda,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-12-07,11:00,2025-12-07T11:00:00Z,San Sebastian Reyes,CF Intercity,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-12-07,11:00,2025-12-07T11:00:00Z,CD Coria,Tenerife B,1:1,2:1,2,1,3,H,31,"31,40,68"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-12-07,10:30,2025-12-07T10:30:00Z,Getafe B,Ilicitano,1:1,2:2,2,2,4,D,12,"12,46,46,86"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-12-07,11:00,2025-12-07T11:00:00Z,Fuenlabrada,Quintanar del Rey,0:1,2:1,2,1,3,H,24,"24,48,56"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-12-07,10:30,2025-12-07T10:30:00Z,Navalcarnero,RSD Alcala,1:1,3:1,3,1,4,H,27,"27,38,85,96"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-12-07,10:00,2025-12-07T10:00:00Z,Rayo Vallecano B,Las Palmas B,2:0,3:0,3,0,3,H,27,"27,35,82"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-12-13,15:00,2025-12-13T15:00:00Z,Rayo Majadahonda,Fuenlabrada,1:0,1:0,1,0,1,H,37,37
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-12-14,11:00,2025-12-14T11:00:00Z,RSD Alcala,Real Madrid C,0:0,1:0,1,0,1,H,62,62
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-12-14,15:30,2025-12-14T15:30:00Z,Quintanar del Rey,San Sebastian Reyes,0:0,0:2,0,2,2,A,86,"86,90"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-12-14,11:00,2025-12-14T11:00:00Z,Orihuela,Las Palmas B,2:1,3:2,3,2,5,H,3,"3,18,23,77,86"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-12-14,10:30,2025-12-14T10:30:00Z,Navalcarnero,Colonia M.,0:0,2:1,2,1,3,H,74,"74,80,92"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-12-14,11:00,2025-12-14T11:00:00Z,CF Intercity,Getafe B,1:0,1:0,1,0,1,H,3,3
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-12-14,11:00,2025-12-14T11:00:00Z,Socuellamos,Conquense,0:0,0:1,0,1,1,A,71,71
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-12-14,16:00,2025-12-14T16:00:00Z,Ilicitano,CD Coria,1:0,1:1,1,1,2,D,38,"38,61"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-12-20,15:00,2025-12-20T15:00:00Z,Conquense,CF Intercity,1:0,2:2,2,2,4,D,43,"43,64,73,77"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-12-20,16:30,2025-12-20T16:30:00Z,Fuenlabrada,Ilicitano,0:0,1:1,1,1,2,D,48,"48,77"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-12-20,16:45,2025-12-20T16:45:00Z,CD Coria,RSD Alcala,0:0,1:1,1,1,2,D,67,"67,88"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-12-20,11:00,2025-12-20T11:00:00Z,San Sebastian Reyes,Tenerife B,0:1,1:2,1,2,3,A,35,"35,48,53"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-12-20,15:00,2025-12-20T15:00:00Z,Colonia M.,Quintanar del Rey,1:1,1:5,1,5,6,A,18,"18,27,54,62,68,95"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-12-20,15:00,2025-12-20T15:00:00Z,Getafe B,Orihuela,1:2,2:3,2,3,5,A,3,"3,45,49,71,76"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-12-21,11:15,2025-12-21T11:15:00Z,Rayo Vallecano B,Rayo Majadahonda,0:2,0:4,0,4,4,A,1,"1,33,66,78"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-12-21,16:30,2025-12-21T16:30:00Z,Real Madrid C,Navalcarnero,0:1,1:1,1,1,2,D,8,"8,92"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2025-12-21,12:00,2025-12-21T12:00:00Z,Las Palmas B,Socuellamos,2:0,3:0,3,0,3,H,14,"14,21,72"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-01-03,15:00,2026-01-03T15:00:00Z,Ilicitano,Conquense,3:1,5:2,5,2,7,H,5,"5,15,16,22,51,63,79"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-01-03,20:00,2026-01-03T20:00:00Z,Rayo Majadahonda,CF Intercity,2:0,4:1,4,1,5,H,7,"7,22,57,74,94"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-01-04,11:00,2026-01-04T11:00:00Z,Tenerife B,Getafe B,1:0,1:2,1,2,3,A,26,"26,59,86"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-01-04,11:00,2026-01-04T11:00:00Z,Navalcarnero,CD Coria,0:0,1:1,1,1,2,D,52,"52,59"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-01-04,17:30,2026-01-04T17:30:00Z,Orihuela,Colonia M.,1:0,1:1,1,1,2,D,34,"34,70"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-01-04,11:00,2026-01-04T11:00:00Z,Quintanar del Rey,Las Palmas B,0:1,0:2,0,2,2,A,3,"3,95"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-01-04,11:00,2026-01-04T11:00:00Z,Socuellamos,Rayo Vallecano B,0:1,0:1,0,1,1,A,28,28
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-01-04,11:00,2026-01-04T11:00:00Z,RSD Alcala,Fuenlabrada,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-01-04,18:30,2026-01-04T18:30:00Z,Real Madrid C,San Sebastian Reyes,1:0,1:2,1,2,3,A,6,"6,68,79"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-01-11,16:30,2026-01-11T16:30:00Z,Rayo Vallecano B,Navalcarnero,1:0,2:1,2,1,3,H,24,"24,51,83"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-01-11,12:00,2026-01-11T12:00:00Z,Las Palmas B,Ilicitano,1:1,1:2,1,2,3,A,21,"21,25,51"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-01-11,11:00,2026-01-11T11:00:00Z,Colonia M.,Socuellamos,1:1,3:1,3,1,4,H,22,"22,46,46,92"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-01-11,11:00,2026-01-11T11:00:00Z,San Sebastian Reyes,Rayo Majadahonda,0:1,1:1,1,1,2,D,29,"29,67"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-01-11,11:00,2026-01-11T11:00:00Z,Fuenlabrada,Tenerife B,0:0,1:1,1,1,2,D,64,"64,82"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-01-11,11:00,2026-01-11T11:00:00Z,CF Intercity,Orihuela,1:1,2:1,2,1,3,H,7,"7,29,94"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-01-11,10:30,2026-01-11T10:30:00Z,Getafe B,Real Madrid C,1:1,2:1,2,1,3,H,16,"16,37,88"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-01-11,16:00,2026-01-11T16:00:00Z,CD Coria,Quintanar del Rey,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-01-11,15:30,2026-01-11T15:30:00Z,Conquense,RSD Alcala,1:0,2:1,2,1,3,H,45,"45,66,100"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-01-17,16:00,2026-01-17T16:00:00Z,Ilicitano,Colonia M.,1:0,1:1,1,1,2,D,12,"12,74"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-01-17,17:30,2026-01-17T17:30:00Z,Fuenlabrada,CD Coria,0:0,1:2,1,2,3,A,85,"85,87,91"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-01-17,16:30,2026-01-17T16:30:00Z,Real Madrid C,Orihuela,1:2,1:3,1,3,4,A,2,"2,14,27,89"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-01-18,11:00,2026-01-18T11:00:00Z,Socuellamos,CF Intercity,1:0,1:1,1,1,2,D,15,"15,74"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-01-18,11:00,2026-01-18T11:00:00Z,Navalcarnero,Getafe B,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-01-18,11:00,2026-01-18T11:00:00Z,RSD Alcala,San Sebastian Reyes,1:1,1:1,1,1,2,D,8,"8,24"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-01-18,16:30,2026-01-18T16:30:00Z,Rayo Majadahonda,Conquense,0:0,2:0,2,0,2,H,58,"58,78"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-01-18,15:30,2026-01-18T15:30:00Z,Quintanar del Rey,Rayo Vallecano B,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-01-24,17:00,2026-01-24T17:00:00Z,Rayo Vallecano B,Fuenlabrada,0:2,1:2,1,2,3,A,6,"6,23,89"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-01-24,16:00,2026-01-24T16:00:00Z,San Sebastian Reyes,Socuellamos,1:0,3:0,3,0,3,H,14,"14,54,67"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-01-25,15:00,2026-01-25T15:00:00Z,Conquense,Quintanar del Rey,1:1,2:1,2,1,3,H,28,"28,37,90"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-01-25,16:00,2026-01-25T16:00:00Z,Orihuela,Ilicitano,1:0,1:1,1,1,2,D,38,"38,82"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-01-25,11:00,2026-01-25T11:00:00Z,Colonia M.,Tenerife B,0:1,0:2,0,2,2,A,9,"9,85"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-01-25,12:00,2026-01-25T12:00:00Z,Las Palmas B,Navalcarnero,2:2,3:2,3,2,5,H,6,"6,13,37,40,67"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-01-25,10:30,2026-01-25T10:30:00Z,Getafe B,RSD Alcala,1:0,3:0,3,0,3,H,15,"15,75,84"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-01-25,11:00,2026-01-25T11:00:00Z,CF Intercity,Real Madrid C,1:0,1:2,1,2,3,A,43,"43,54,65"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-01-25,16:00,2026-01-25T16:00:00Z,CD Coria,Rayo Majadahonda,0:0,0:1,0,1,1,A,80,80
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-01-28,16:00,2026-01-28T16:00:00Z,Tenerife B,Rayo Vallecano B,0:0,2:1,2,1,3,H,68,"68,72,84"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-02-01,10:00,2026-02-01T10:00:00Z,Rayo Majadahonda,Las Palmas B,0:1,2:2,2,2,4,D,20,"20,61,62,74"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-02-01,11:00,2026-02-01T11:00:00Z,Ilicitano,Real Madrid C,2:0,2:0,2,0,2,H,1,"1,15"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-02-01,11:00,2026-02-01T11:00:00Z,Navalcarnero,San Sebastian Reyes,0:2,0:2,0,2,2,A,3,"3,31"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-02-01,15:30,2026-02-01T15:30:00Z,Quintanar del Rey,Orihuela,1:0,2:0,2,0,2,H,11,"11,83"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-02-01,11:00,2026-02-01T11:00:00Z,Fuenlabrada,Conquense,0:0,0:1,0,1,1,A,82,82
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-02-01,11:00,2026-02-01T11:00:00Z,RSD Alcala,Colonia M.,2:0,3:0,3,0,3,H,18,"18,45,64"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-02-01,16:00,2026-02-01T16:00:00Z,CD Coria,Rayo Vallecano B,3:0,3:2,3,2,5,H,1,"1,8,33,94,95"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-02-01,11:00,2026-02-01T11:00:00Z,Tenerife B,CF Intercity,0:0,2:0,2,0,2,H,72,"72,93"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-02-01,11:00,2026-02-01T11:00:00Z,Socuellamos,Getafe B,1:0,2:1,2,1,3,H,18,"18,49,52"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-02-07,15:00,2026-02-07T15:00:00Z,Colonia M.,Fuenlabrada,1:0,3:0,3,0,3,H,31,"31,87,94"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-02-07,16:00,2026-02-07T16:00:00Z,Conquense,Rayo Vallecano B,0:0,2:1,2,1,3,H,67,"67,94,97"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-02-07,16:00,2026-02-07T16:00:00Z,San Sebastian Reyes,Ilicitano,1:0,2:0,2,0,2,H,16,"16,93"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-02-08,12:00,2026-02-08T12:00:00Z,Las Palmas B,CD Coria,1:1,1:1,1,1,2,D,13,"13,34"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-02-08,16:00,2026-02-08T16:00:00Z,Real Madrid C,Rayo Majadahonda,0:0,0:3,0,3,3,A,53,"53,80,83"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-02-08,11:00,2026-02-08T11:00:00Z,Tenerife B,Navalcarnero,2:1,3:3,3,3,6,D,20,"20,22,41,59,71,87"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-02-08,10:30,2026-02-08T10:30:00Z,Getafe B,Quintanar del Rey,1:0,3:0,3,0,3,H,38,"38,72,78"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-02-08,16:00,2026-02-08T16:00:00Z,Orihuela,Socuellamos,1:1,1:1,1,1,2,D,17,"17,42"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-02-08,11:00,2026-02-08T11:00:00Z,CF Intercity,RSD Alcala,0:0,2:1,2,1,3,H,55,"55,62,91"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-02-15,11:00,2026-02-15T11:00:00Z,Socuellamos,Real Madrid C,0:0,2:1,2,1,3,H,54,"54,62,83"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-02-15,11:00,2026-02-15T11:00:00Z,Rayo Majadahonda,Colonia M.,0:1,1:1,1,1,2,D,33,"33,83"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-02-15,15:00,2026-02-15T15:00:00Z,CD Coria,Conquense,0:2,1:2,1,2,3,A,26,"26,34,59"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-02-15,11:00,2026-02-15T11:00:00Z,Navalcarnero,CF Intercity,2:1,3:1,3,1,4,H,21,"21,24,26,79"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-02-15,16:00,2026-02-15T16:00:00Z,RSD Alcala,Orihuela,0:0,0:1,0,1,1,A,53,53
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-02-15,11:00,2026-02-15T11:00:00Z,Rayo Vallecano B,San Sebastian Reyes,0:1,0:1,0,1,1,A,11,11
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-02-15,11:00,2026-02-15T11:00:00Z,Fuenlabrada,Las Palmas B,0:0,1:1,1,1,2,D,76,"76,97"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-02-15,11:00,2026-02-15T11:00:00Z,Quintanar del Rey,Tenerife B,1:2,2:3,2,3,5,A,6,"6,36,37,50,89"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-02-21,15:00,2026-02-21T15:00:00Z,Colonia M.,CD Coria,1:0,2:1,2,1,3,H,16,"16,60,88"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-02-21,16:00,2026-02-21T16:00:00Z,San Sebastian Reyes,Quintanar del Rey,0:1,3:2,3,2,5,H,15,"15,49,59,70,89"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-02-22,11:00,2026-02-22T11:00:00Z,Socuellamos,Ilicitano,1:3,2:5,2,5,7,A,5,"5,29,36,42,58,61,88"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-02-22,16:00,2026-02-22T16:00:00Z,Orihuela,Navalcarnero,1:0,4:0,4,0,4,H,24,"24,70,75,90"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-02-22,10:30,2026-02-22T10:30:00Z,Getafe B,Conquense,1:1,1:1,1,1,2,D,19,"19,35"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-02-22,11:00,2026-02-22T11:00:00Z,Tenerife B,Rayo Majadahonda,0:1,1:3,1,3,4,A,4,"4,53,60,93"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-02-22,12:00,2026-02-22T12:00:00Z,Las Palmas B,Rayo Vallecano B,0:0,2:0,2,0,2,H,80,"80,89"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-02-22,17:00,2026-02-22T17:00:00Z,Real Madrid C,RSD Alcala,1:0,2:2,2,2,4,D,22,"22,23,73,83"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-02-22,11:00,2026-02-22T11:00:00Z,CF Intercity,Fuenlabrada,2:0,2:1,2,1,3,H,2,"2,8,90"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-02-28,15:00,2026-02-28T15:00:00Z,Fuenlabrada,Orihuela,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-02-28,11:00,2026-02-28T11:00:00Z,Ilicitano,CF Intercity,1:0,3:2,3,2,5,H,12,"12,64,69,73,82"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-03-01,17:00,2026-03-01T17:00:00Z,Rayo Majadahonda,Getafe B,0:0,0:1,0,1,1,A,77,77
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-03-01,11:00,2026-03-01T11:00:00Z,RSD Alcala,Socuellamos,1:1,3:1,3,1,4,H,44,"44,48,52,73"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-03-01,16:00,2026-03-01T16:00:00Z,CD Coria,San Sebastian Reyes,1:1,1:1,1,1,2,D,3,"3,16"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-03-01,16:00,2026-03-01T16:00:00Z,Quintanar del Rey,Colonia M.,2:1,3:2,3,2,5,H,7,"7,20,22,75,96"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-03-01,11:00,2026-03-01T11:00:00Z,Navalcarnero,Real Madrid C,0:0,2:0,2,0,2,H,57,"57,67"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-03-01,11:00,2026-03-01T11:00:00Z,Rayo Vallecano B,Tenerife B,1:2,1:4,1,4,5,A,16,"16,23,45,55,81"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-03-01,11:00,2026-03-01T11:00:00Z,Conquense,Las Palmas B,1:0,3:0,3,0,3,H,30,"30,91,96"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-03-07,16:00,2026-03-07T16:00:00Z,San Sebastian Reyes,Fuenlabrada,2:0,3:0,3,0,3,H,2,"2,35,85"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-03-07,17:00,2026-03-07T17:00:00Z,RSD Alcala,Ilicitano,1:0,2:0,2,0,2,H,22,"22,57"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-03-08,11:00,2026-03-08T11:00:00Z,Real Madrid C,Tenerife B,2:0,4:0,4,0,4,H,2,"2,10,67,73"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-03-08,11:00,2026-03-08T11:00:00Z,Socuellamos,Navalcarnero,0:0,1:0,1,0,1,H,64,64
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-03-08,17:30,2026-03-08T17:30:00Z,Orihuela,Rayo Majadahonda,1:2,2:3,2,3,5,A,4,"4,20,48,57,86"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-03-08,11:00,2026-03-08T11:00:00Z,Las Palmas B,Quintanar del Rey,1:0,1:2,1,2,3,A,1,"1,49,90"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-03-08,10:30,2026-03-08T10:30:00Z,Getafe B,CD Coria,3:0,4:1,4,1,5,H,18,"18,24,48,65,78"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-03-08,11:00,2026-03-08T11:00:00Z,CF Intercity,Conquense,0:0,0:2,0,2,2,A,57,"57,90"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-03-08,11:00,2026-03-08T11:00:00Z,Colonia M.,Rayo Vallecano B,2:0,4:0,4,0,4,H,10,"10,45,52,66"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-03-11,16:00,2026-03-11T16:00:00Z,Tenerife B,Las Palmas B,1:2,2:2,2,2,4,D,26,"26,29,45,90"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-03-11,12:00,2026-03-11T12:00:00Z,Ilicitano,Getafe B,1:1,2:2,2,2,4,D,22,"22,28,66,95"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-03-14,17:30,2026-03-14T17:30:00Z,Rayo Majadahonda,Socuellamos,1:0,1:1,1,1,2,D,36,"36,80"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-03-15,11:00,2026-03-15T11:00:00Z,Tenerife B,RSD Alcala,1:0,3:0,3,0,3,H,17,"17,68,95"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-03-15,15:00,2026-03-15T15:00:00Z,Rayo Vallecano B,Orihuela,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-03-15,16:30,2026-03-15T16:30:00Z,Quintanar del Rey,Real Madrid C,0:0,1:2,1,2,3,A,68,"68,82,89"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-03-15,11:00,2026-03-15T11:00:00Z,Navalcarnero,Ilicitano,1:1,2:1,2,1,3,H,8,"8,43,72"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-03-15,11:30,2026-03-15T11:30:00Z,CD Coria,CF Intercity,1:0,1:0,1,0,1,H,27,27
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-03-15,12:00,2026-03-15T12:00:00Z,Las Palmas B,San Sebastian Reyes,1:2,1:2,1,2,3,A,29,"29,43,45"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-03-15,11:00,2026-03-15T11:00:00Z,Fuenlabrada,Getafe B,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-03-15,16:00,2026-03-15T16:00:00Z,Conquense,Colonia M.,1:0,3:0,3,0,3,H,18,"18,62,86"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-03-21,16:00,2026-03-21T16:00:00Z,San Sebastian Reyes,Conquense,0:1,1:1,1,1,2,D,34,"34,58"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-03-22,11:00,2026-03-22T11:00:00Z,CF Intercity,Rayo Majadahonda,0:1,1:1,1,1,2,D,20,"20,89"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-03-22,10:30,2026-03-22T10:30:00Z,Getafe B,Tenerife B,1:0,2:1,2,1,3,H,36,"36,82,88"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-03-22,17:00,2026-03-22T17:00:00Z,Real Madrid C,Rayo Vallecano B,0:0,1:0,1,0,1,H,76,76
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-03-22,17:30,2026-03-22T17:30:00Z,Orihuela,CD Coria,0:1,0:4,0,4,4,A,9,"9,59,86,94"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-03-22,11:00,2026-03-22T11:00:00Z,Ilicitano,Fuenlabrada,1:2,2:3,2,3,5,A,4,"4,15,43,70,84"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-03-22,11:00,2026-03-22T11:00:00Z,Colonia M.,Las Palmas B,0:1,1:2,1,2,3,A,1,"1,47,61"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-03-22,11:00,2026-03-22T11:00:00Z,Socuellamos,Quintanar del Rey,1:0,3:1,3,1,4,H,4,"4,83,85,93"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-03-22,11:00,2026-03-22T11:00:00Z,RSD Alcala,Navalcarnero,0:0,1:0,1,0,1,H,83,83
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-03-28,15:00,2026-03-28T15:00:00Z,Fuenlabrada,Real Madrid C,0:0,1:1,1,1,2,D,59,"59,70"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-03-28,17:30,2026-03-28T17:30:00Z,CD Coria,Socuellamos,1:1,2:2,2,2,4,D,41,"41,46,53,81"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-03-28,17:00,2026-03-28T17:00:00Z,San Sebastian Reyes,Colonia M.,1:0,2:1,2,1,3,H,16,"16,78,87"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-03-28,16:30,2026-03-28T16:30:00Z,Conquense,Ilicitano,0:1,0:2,0,2,2,A,43,"43,62"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-03-29,15:30,2026-03-29T15:30:00Z,Quintanar del Rey,Navalcarnero,0:0,1:0,1,0,1,H,50,50
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-03-29,10:00,2026-03-29T10:00:00Z,Tenerife B,Orihuela,1:2,1:3,1,3,4,A,9,"9,36,49,69"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-03-29,10:00,2026-03-29T10:00:00Z,Las Palmas B,CF Intercity,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-03-29,10:00,2026-03-29T10:00:00Z,Rayo Vallecano B,Getafe B,0:3,0:4,0,4,4,A,8,"8,30,37,82"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-03-29,10:00,2026-03-29T10:00:00Z,Rayo Majadahonda,RSD Alcala,0:1,1:2,1,2,3,A,10,"10,85,94"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-04-04,14:00,2026-04-04T14:00:00Z,Ilicitano,Rayo Vallecano B,1:1,2:1,2,1,3,H,31,"31,42,63"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-04-05,10:30,2026-04-05T10:30:00Z,Real Madrid C,CD Coria,1:1,2:3,2,3,5,A,34,"34,38,54,87,90"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-04-05,16:30,2026-04-05T16:30:00Z,Orihuela,Conquense,0:0,2:2,2,2,4,D,58,"58,70,79,100"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-04-05,15:30,2026-04-05T15:30:00Z,Quintanar del Rey,Fuenlabrada,0:0,1:0,1,0,1,H,75,75
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-04-05,10:00,2026-04-05T10:00:00Z,CF Intercity,San Sebastian Reyes,0:1,0:2,0,2,2,A,25,"25,63"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-04-05,10:00,2026-04-05T10:00:00Z,Navalcarnero,Rayo Majadahonda,1:1,2:3,2,3,5,A,34,"34,36,49,57,87"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-04-05,10:00,2026-04-05T10:00:00Z,Socuellamos,Tenerife B,0:0,0:3,0,3,3,A,60,"60,78,81"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-04-05,09:30,2026-04-05T09:30:00Z,RSD Alcala,Las Palmas B,1:0,2:1,2,1,3,H,33,"33,76,87"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-04-05,09:30,2026-04-05T09:30:00Z,Getafe B,Colonia M.,0:0,0:2,0,2,2,A,59,"59,82"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-04-11,16:00,2026-04-11T16:00:00Z,San Sebastian Reyes,Getafe B,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-04-11,09:00,2026-04-11T09:00:00Z,Las Palmas B,Real Madrid C,0:0,0:1,0,1,1,A,86,86
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-04-11,15:00,2026-04-11T15:00:00Z,Colonia M.,Orihuela,0:0,1:0,1,0,1,H,72,72
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-04-12,10:00,2026-04-12T10:00:00Z,Fuenlabrada,RSD Alcala,0:0,0:2,0,2,2,A,52,"52,70"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-04-12,16:30,2026-04-12T16:30:00Z,CD Coria,Navalcarnero,0:1,2:1,2,1,3,H,10,"10,50,95"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-04-12,15:30,2026-04-12T15:30:00Z,Conquense,Socuellamos,0:0,2:1,2,1,3,H,51,"51,55,89"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-04-12,16:00,2026-04-12T16:00:00Z,Rayo Majadahonda,Quintanar del Rey,1:0,2:0,2,0,2,H,28,"28,94"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-04-12,10:00,2026-04-12T10:00:00Z,Tenerife B,Ilicitano,1:1,1:3,1,3,4,A,10,"10,20,60,85"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-04-12,14:30,2026-04-12T14:30:00Z,Rayo Vallecano B,CF Intercity,1:1,3:1,3,1,4,H,28,"28,40,53,83"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-04-14,17:15,2026-04-14T17:15:00Z,Real Madrid C,Colonia M.,0:0,1:0,1,0,1,H,54,54
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-04-18,16:30,2026-04-18T16:30:00Z,Orihuela,San Sebastian Reyes,0:0,0:2,0,2,2,A,47,"47,95"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-04-19,10:00,2026-04-19T10:00:00Z,RSD Alcala,Rayo Vallecano B,2:0,3:0,3,0,3,H,4,"4,44,88"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-04-19,09:00,2026-04-19T09:00:00Z,Getafe B,Las Palmas B,1:0,3:0,3,0,3,H,31,"31,49,56"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-04-19,10:00,2026-04-19T10:00:00Z,Tenerife B,CD Coria,2:0,4:0,4,0,4,H,10,"10,16,56,60"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-04-19,10:00,2026-04-19T10:00:00Z,CF Intercity,Quintanar del Rey,1:0,1:2,1,2,3,A,46,"46,78,91"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-04-19,10:00,2026-04-19T10:00:00Z,Socuellamos,Fuenlabrada,0:0,2:3,2,3,5,A,49,"49,61,69,74,86"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-04-19,10:00,2026-04-19T10:00:00Z,Ilicitano,Rayo Majadahonda,0:0,0:1,0,1,1,A,54,54
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-04-19,10:00,2026-04-19T10:00:00Z,Navalcarnero,Conquense,1:0,2:0,2,0,2,H,20,"20,89"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-04-26,10:00,2026-04-26T10:00:00Z,CD Coria,Ilicitano,2:0,4:0,4,0,4,H,27,"27,32,57,59"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-04-26,10:00,2026-04-26T10:00:00Z,Las Palmas B,Orihuela,1:1,2:1,2,1,3,H,18,"18,37,53"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-04-26,10:00,2026-04-26T10:00:00Z,Fuenlabrada,Rayo Majadahonda,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-04-26,10:00,2026-04-26T10:00:00Z,Rayo Vallecano B,Socuellamos,0:1,0:2,0,2,2,A,1,"1,65"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-04-26,10:00,2026-04-26T10:00:00Z,San Sebastian Reyes,Real Madrid C,0:1,0:3,0,3,3,A,32,"32,84,90"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-04-26,10:00,2026-04-26T10:00:00Z,Conquense,Tenerife B,1:0,1:0,1,0,1,H,26,26
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-04-26,10:00,2026-04-26T10:00:00Z,Quintanar del Rey,RSD Alcala,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-04-26,10:00,2026-04-26T10:00:00Z,Getafe B,CF Intercity,0:0,0:1,0,1,1,A,74,74
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-04-26,10:00,2026-04-26T10:00:00Z,Colonia M.,Navalcarnero,0:0,0:0,0,0,0,D,,
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-05-03,10:00,2026-05-03T10:00:00Z,Orihuela,Getafe B,0:0,2:1,2,1,3,H,53,"53,65,88"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-05-03,10:00,2026-05-03T10:00:00Z,Real Madrid C,Conquense,0:0,0:1,0,1,1,A,71,71
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-05-03,10:00,2026-05-03T10:00:00Z,CF Intercity,Colonia M.,2:0,2:0,2,0,2,H,14,"14,39"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-05-03,10:00,2026-05-03T10:00:00Z,Ilicitano,Quintanar del Rey,0:2,1:3,1,3,4,A,7,"7,43,70,91"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-05-03,10:00,2026-05-03T10:00:00Z,Navalcarnero,Fuenlabrada,1:1,3:1,3,1,4,H,31,"31,41,88,96"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-05-03,10:00,2026-05-03T10:00:00Z,Rayo Majadahonda,Rayo Vallecano B,2:0,3:0,3,0,3,H,13,"13,36,71"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-05-03,10:00,2026-05-03T10:00:00Z,Socuellamos,Las Palmas B,0:0,1:1,1,1,2,D,77,"77,82"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-05-03,10:00,2026-05-03T10:00:00Z,Tenerife B,San Sebastian Reyes,0:1,1:3,1,3,4,A,10,"10,68,73,89"
+segunda5,Segunda Division B - Group 5,Spain,2025-2026,2026-05-03,10:00,2026-05-03T10:00:00Z,RSD Alcala,CD Coria,1:2,1:2,1,2,3,A,12,"12,30,47"

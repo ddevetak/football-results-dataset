@@ -1,0 +1,800 @@
+league,league_name,country,season,match_date,time,kickoff_utc,home_team,away_team,ht_result,ft_result,home_goals,away_goals,total_goals,result,first_goal_time,all_goal_times
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-07-28,18:45,2023-07-28T18:45:00Z,Royale Union SG,Anderlecht,1:0,2:0,2,0,2,H,30,"30,98"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-07-29,18:45,2023-07-29T18:45:00Z,RWDM Brussels,Genk,0:3,0:4,0,4,4,A,31,"31,38,45,71"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-07-29,14:00,2023-07-29T14:00:00Z,Eupen,Westerlo,1:0,2:2,2,2,4,D,20,"20,55,69,91"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-07-29,16:15,2023-07-29T16:15:00Z,Charleroi,Leuven,1:0,1:1,1,1,2,D,9,"9,84"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-07-30,11:30,2023-07-30T11:30:00Z,Antwerp,Cercle Brugge KSV,1:0,1:0,1,0,1,H,46,46
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-07-30,17:15,2023-07-30T17:15:00Z,St. Truiden,St. Liege,0:0,1:0,1,0,1,H,86,86
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-07-30,14:00,2023-07-30T14:00:00Z,Gent,Kortrijk,2:1,3:2,3,2,5,H,5,"5,8,30,70,85"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-07-30,16:30,2023-07-30T16:30:00Z,Club Brugge KV,KV Mechelen,0:1,1:1,1,1,2,D,38,"38,65"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-08-04,18:45,2023-08-04T18:45:00Z,St. Liege,Royale Union SG,0:1,0:1,0,1,1,A,21,21
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-08-05,14:00,2023-08-05T14:00:00Z,Genk,Eupen,0:1,0:1,0,1,1,A,2,2
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-08-05,16:15,2023-08-05T16:15:00Z,Cercle Brugge KSV,Charleroi,2:0,2:0,2,0,2,H,16,"16,43"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-08-05,18:45,2023-08-05T18:45:00Z,Leuven,RWDM Brussels,1:1,1:2,1,2,3,A,18,"18,44,48"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-08-06,11:30,2023-08-06T11:30:00Z,Anderlecht,Antwerp,1:0,1:0,1,0,1,H,50,50
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-08-06,17:15,2023-08-06T17:15:00Z,Kortrijk,St. Truiden,0:0,0:1,0,1,1,A,56,56
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-08-06,16:30,2023-08-06T16:30:00Z,Westerlo,Club Brugge KV,0:1,0:1,0,1,1,A,36,36
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-08-06,14:00,2023-08-06T14:00:00Z,KV Mechelen,Gent,0:0,0:1,0,1,1,A,54,54
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-08-11,18:45,2023-08-11T18:45:00Z,Antwerp,Kortrijk,4:0,6:0,6,0,6,H,10,"10,22,36,44,58,67"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-08-12,16:15,2023-08-12T16:15:00Z,Royale Union SG,Leuven,2:1,5:1,5,1,6,H,21,"21,34,39,65,74,98"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-08-12,14:00,2023-08-12T14:00:00Z,RWDM Brussels,KV Mechelen,0:0,1:0,1,0,1,H,74,74
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-08-13,14:00,2023-08-13T14:00:00Z,Eupen,Club Brugge KV,0:3,0:5,0,5,5,A,6,"6,17,29,62,66"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-08-13,17:15,2023-08-13T17:15:00Z,Westerlo,Gent,1:1,1:3,1,3,4,A,18,"18,35,60,74"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-08-13,11:30,2023-08-13T11:30:00Z,St. Truiden,Anderlecht,0:0,0:1,0,1,1,A,53,53
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-08-13,16:30,2023-08-13T16:30:00Z,Charleroi,St. Liege,0:1,1:1,1,1,2,D,31,"31,91"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-08-13,14:00,2023-08-13T14:00:00Z,Cercle Brugge KSV,Genk,0:0,0:1,0,1,1,A,71,71
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-08-18,18:45,2023-08-18T18:45:00Z,Leuven,Antwerp,0:1,1:1,1,1,2,D,34,"34,82"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-08-19,14:00,2023-08-19T14:00:00Z,St. Liege,Cercle Brugge KSV,0:0,0:1,0,1,1,A,76,76
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-08-19,18:45,2023-08-19T18:45:00Z,KV Mechelen,Royale Union SG,1:0,4:0,4,0,4,H,38,"38,78,89,95"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-08-20,16:30,2023-08-20T16:30:00Z,Club Brugge KV,RWDM Brussels,2:1,7:1,7,1,8,H,15,"15,17,19,52,63,74,78,92"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-08-20,14:00,2023-08-20T14:00:00Z,Genk,Charleroi,0:0,0:0,0,0,0,D,,
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-08-20,14:00,2023-08-20T14:00:00Z,Gent,St. Truiden,1:2,2:2,2,2,4,D,7,"7,13,35,58"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-08-20,17:15,2023-08-20T17:15:00Z,Kortrijk,Eupen,0:0,1:3,1,3,4,A,56,"56,60,66,101"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-08-20,11:30,2023-08-20T11:30:00Z,Anderlecht,Westerlo,1:0,2:1,2,1,3,H,2,"2,72,81"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-08-26,14:00,2023-08-26T14:00:00Z,Westerlo,KV Mechelen,2:0,2:3,2,3,5,A,19,"19,27,74,76,84"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-08-26,18:45,2023-08-26T18:45:00Z,Kortrijk,St. Liege,1:0,1:1,1,1,2,D,23,"23,72"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-08-26,16:15,2023-08-26T16:15:00Z,Eupen,Leuven,1:0,3:1,3,1,4,H,23,"23,49,80,86"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-08-27,14:00,2023-08-27T14:00:00Z,St. Truiden,Cercle Brugge KSV,0:0,0:2,0,2,2,A,63,"63,68"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-08-27,16:30,2023-08-27T16:30:00Z,Anderlecht,Charleroi,1:0,2:1,2,1,3,H,33,"33,75,77"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-09-01,18:45,2023-09-01T18:45:00Z,Leuven,Kortrijk,1:0,3:0,3,0,3,H,40,"40,53,59"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-09-02,18:45,2023-09-02T18:45:00Z,St. Liege,RWDM Brussels,1:1,1:1,1,1,2,D,19,"19,24"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-09-02,16:15,2023-09-02T16:15:00Z,KV Mechelen,Eupen,0:0,1:0,1,0,1,H,80,80
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-09-02,14:00,2023-09-02T14:00:00Z,Cercle Brugge KSV,Westerlo,1:0,2:1,2,1,3,H,46,"46,69,92"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-09-03,14:00,2023-09-03T14:00:00Z,Royale Union SG,Antwerp,1:2,2:2,2,2,4,D,3,"3,22,43,86"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-09-03,11:30,2023-09-03T11:30:00Z,Gent,Club Brugge KV,1:1,2:1,2,1,3,H,24,"24,42,48"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-09-03,16:30,2023-09-03T16:30:00Z,Genk,Anderlecht,0:0,1:1,1,1,2,D,70,"70,96"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-09-03,17:15,2023-09-03T17:15:00Z,Charleroi,St. Truiden,0:0,1:1,1,1,2,D,79,"79,88"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-09-15,18:45,2023-09-15T18:45:00Z,Westerlo,Antwerp,0:1,0:3,0,3,3,A,15,"15,67,83"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-09-16,14:00,2023-09-16T14:00:00Z,RWDM Brussels,Cercle Brugge KSV,1:1,2:1,2,1,3,H,6,"6,17,57"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-09-16,18:45,2023-09-16T18:45:00Z,Club Brugge KV,Charleroi,2:2,4:2,4,2,6,H,6,"6,27,42,45,87,95"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-09-16,16:15,2023-09-16T16:15:00Z,Royale Union SG,Genk,0:1,0:2,0,2,2,A,16,"16,92"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-09-17,16:30,2023-09-17T16:30:00Z,Leuven,Gent,1:1,1:1,1,1,2,D,6,"6,38"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-09-17,11:30,2023-09-17T11:30:00Z,Eupen,St. Liege,0:2,1:3,1,3,4,A,48,"48,50,75,80"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-09-17,14:00,2023-09-17T14:00:00Z,Kortrijk,Anderlecht,1:1,2:2,2,2,4,D,19,"19,20,57,97"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-09-17,17:15,2023-09-17T17:15:00Z,St. Truiden,KV Mechelen,1:0,2:0,2,0,2,H,32,"32,62"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-09-22,18:45,2023-09-22T18:45:00Z,St. Liege,Westerlo,0:0,0:0,0,0,0,D,,
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-09-23,14:00,2023-09-23T14:00:00Z,Charleroi,Kortrijk,1:0,1:0,1,0,1,H,32,32
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-09-23,16:15,2023-09-23T16:15:00Z,KV Mechelen,Leuven,0:2,1:2,1,2,3,A,2,"2,46,52"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-09-23,18:45,2023-09-23T18:45:00Z,Antwerp,RWDM Brussels,0:0,0:0,0,0,0,D,,
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-09-24,14:00,2023-09-24T14:00:00Z,Cercle Brugge KSV,Royale Union SG,0:1,0:2,0,2,2,A,16,"16,52"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-09-24,16:30,2023-09-24T16:30:00Z,Anderlecht,Club Brugge KV,1:0,1:1,1,1,2,D,40,"40,64"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-09-24,17:15,2023-09-24T17:15:00Z,Gent,Eupen,0:1,2:1,2,1,3,H,27,"27,48,57"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-09-24,11:30,2023-09-24T11:30:00Z,Genk,St. Truiden,0:3,3:3,3,3,6,D,31,"31,36,37,58,71,85"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-09-27,18:45,2023-09-27T18:45:00Z,Antwerp,Gent,0:0,0:0,0,0,0,D,,
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-09-28,18:45,2023-09-28T18:45:00Z,Club Brugge KV,Genk,0:1,1:1,1,1,2,D,46,"46,67"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-09-28,16:30,2023-09-28T16:30:00Z,RWDM Brussels,Royale Union SG,2:2,2:3,2,3,5,A,12,"12,32,42,45,95"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-09-29,18:45,2023-09-29T18:45:00Z,Kortrijk,Cercle Brugge KSV,0:0,2:1,2,1,3,H,58,"58,77,92"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-09-30,14:00,2023-09-30T14:00:00Z,Eupen,Anderlecht,1:1,1:3,1,3,4,A,1,"1,38,67,88"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-09-30,16:15,2023-09-30T16:15:00Z,Leuven,St. Liege,0:1,1:2,1,2,3,A,44,"44,65,81"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-09-30,18:45,2023-09-30T18:45:00Z,KV Mechelen,Antwerp,0:0,0:0,0,0,0,D,,
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-10-01,14:00,2023-10-01T14:00:00Z,Genk,Westerlo,2:1,3:3,3,3,6,D,9,"9,18,44,48,58,87"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-10-01,16:30,2023-10-01T16:30:00Z,Club Brugge KV,St. Truiden,0:0,1:1,1,1,2,D,46,"46,65"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-10-01,17:15,2023-10-01T17:15:00Z,RWDM Brussels,Gent,1:1,1:1,1,1,2,D,21,"21,48"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-10-01,11:30,2023-10-01T11:30:00Z,Royale Union SG,Charleroi,3:1,3:1,3,1,4,H,17,"17,28,45,49"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-10-06,18:45,2023-10-06T18:45:00Z,Charleroi,RWDM Brussels,0:0,2:1,2,1,3,H,82,"82,93,101"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-10-07,18:45,2023-10-07T18:45:00Z,Anderlecht,KV Mechelen,1:0,3:1,3,1,4,H,14,"14,60,73,93"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-10-07,14:00,2023-10-07T14:00:00Z,Cercle Brugge KSV,Leuven,2:2,3:2,3,2,5,H,3,"3,4,37,44,87"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-10-07,16:15,2023-10-07T16:15:00Z,Westerlo,Kortrijk,1:0,1:0,1,0,1,H,35,35
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-10-08,11:30,2023-10-08T11:30:00Z,St. Liege,Club Brugge KV,1:0,2:1,2,1,3,H,11,"11,85,90"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-10-08,17:15,2023-10-08T17:15:00Z,St. Truiden,Royale Union SG,0:2,0:4,0,4,4,A,37,"37,47,58,86"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-10-08,16:30,2023-10-08T16:30:00Z,Gent,Genk,0:0,1:1,1,1,2,D,63,"63,84"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-10-08,14:00,2023-10-08T14:00:00Z,Antwerp,Eupen,2:1,4:1,4,1,5,H,11,"11,14,33,61,90"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-10-20,18:45,2023-10-20T18:45:00Z,Royale Union SG,Eupen,2:0,4:1,4,1,5,H,27,"27,31,68,81,82"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-10-21,16:15,2023-10-21T16:15:00Z,RWDM Brussels,Westerlo,0:0,1:1,1,1,2,D,64,"64,94"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-10-21,14:00,2023-10-21T14:00:00Z,Kortrijk,Club Brugge KV,1:0,1:0,1,0,1,H,35,35
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-10-21,18:45,2023-10-21T18:45:00Z,Charleroi,Antwerp,0:0,3:2,3,2,5,H,49,"49,55,64,76,87"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-10-22,16:30,2023-10-22T16:30:00Z,St. Liege,Anderlecht,0:2,3:2,3,2,5,H,18,"18,24,52,55,61"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-10-22,14:00,2023-10-22T14:00:00Z,Cercle Brugge KSV,Gent,0:0,2:0,2,0,2,H,46,"46,98"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-10-22,11:30,2023-10-22T11:30:00Z,Genk,KV Mechelen,2:0,4:0,4,0,4,H,16,"16,41,75,91"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-10-22,17:15,2023-10-22T17:15:00Z,Leuven,St. Truiden,2:0,4:0,4,0,4,H,12,"12,22,60,79"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-10-27,18:45,2023-10-27T18:45:00Z,St. Truiden,RWDM Brussels,0:0,2:1,2,1,3,H,82,"82,93,96"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-10-28,18:45,2023-10-28T18:45:00Z,Anderlecht,Leuven,2:1,5:1,5,1,6,H,6,"6,12,42,47,52,86"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-10-28,14:00,2023-10-28T14:00:00Z,KV Mechelen,Cercle Brugge KSV,0:0,0:2,0,2,2,A,53,"53,72"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-10-28,16:15,2023-10-28T16:15:00Z,Eupen,Charleroi,1:0,2:0,2,0,2,H,45,"45,54"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-10-29,17:30,2023-10-29T17:30:00Z,Gent,St. Liege,3:0,3:1,3,1,4,H,32,"32,35,39,67"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-10-29,15:00,2023-10-29T15:00:00Z,Westerlo,Royale Union SG,1:1,1:3,1,3,4,A,11,"11,33,56,88"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-10-29,12:30,2023-10-29T12:30:00Z,Club Brugge KV,Antwerp,1:0,2:1,2,1,3,H,45,"45,72,89"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-10-29,18:15,2023-10-29T18:15:00Z,Kortrijk,Genk,0:0,0:3,0,3,3,A,56,"56,73,79"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-11-03,19:45,2023-11-03T19:45:00Z,St. Truiden,Eupen,1:0,1:1,1,1,2,D,20,"20,94"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-11-04,19:45,2023-11-04T19:45:00Z,Antwerp,Genk,3:1,3:2,3,2,5,H,5,"5,11,39,45,99"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-11-04,17:15,2023-11-04T17:15:00Z,Leuven,Westerlo,0:0,0:2,0,2,2,A,64,"64,69"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-11-04,15:00,2023-11-04T15:00:00Z,RWDM Brussels,Kortrijk,1:1,1:1,1,1,2,D,16,"16,24"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-11-05,17:30,2023-11-05T17:30:00Z,Royale Union SG,Club Brugge KV,1:0,2:1,2,1,3,H,22,"22,60,68"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-11-05,12:30,2023-11-05T12:30:00Z,Cercle Brugge KSV,Anderlecht,0:2,0:3,0,3,3,A,37,"37,40,59"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-11-05,18:15,2023-11-05T18:15:00Z,Charleroi,Gent,0:1,1:3,1,3,4,A,17,"17,58,89,96"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-11-05,15:00,2023-11-05T15:00:00Z,St. Liege,KV Mechelen,1:0,1:1,1,1,2,D,21,"21,88"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-11-10,19:45,2023-11-10T19:45:00Z,Westerlo,St. Truiden,2:1,3:3,3,3,6,D,5,"5,15,33,77,88,91"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-11-11,15:00,2023-11-11T15:00:00Z,Antwerp,St. Liege,4:0,6:0,6,0,6,H,4,"4,14,33,41,74,86"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-11-11,19:45,2023-11-11T19:45:00Z,KV Mechelen,Charleroi,0:0,1:0,1,0,1,H,48,48
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-11-11,17:15,2023-11-11T17:15:00Z,Eupen,RWDM Brussels,1:1,1:3,1,3,4,A,29,"29,34,66,86"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-11-12,12:30,2023-11-12T12:30:00Z,Club Brugge KV,Cercle Brugge KSV,0:0,0:0,0,0,0,D,,
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-11-12,15:00,2023-11-12T15:00:00Z,Genk,Leuven,1:0,3:1,3,1,4,H,25,"25,85,90,95"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-11-12,18:15,2023-11-12T18:15:00Z,Royale Union SG,Kortrijk,2:0,3:0,3,0,3,H,45,"45,49,54"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-11-12,17:30,2023-11-12T17:30:00Z,Gent,Anderlecht,1:1,1:1,1,1,2,D,38,"38,49"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-11-24,19:45,2023-11-24T19:45:00Z,St. Truiden,Antwerp,1:0,1:1,1,1,2,D,42,"42,81"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-11-25,15:00,2023-11-25T15:00:00Z,Cercle Brugge KSV,Eupen,0:0,2:0,2,0,2,H,46,"46,96"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-11-25,19:45,2023-11-25T19:45:00Z,St. Liege,Genk,0:0,1:0,1,0,1,H,66,66
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-11-25,17:15,2023-11-25T17:15:00Z,Charleroi,Westerlo,0:1,3:2,3,2,5,H,24,"24,59,66,91,96"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-11-26,18:15,2023-11-26T18:15:00Z,Kortrijk,KV Mechelen,0:2,0:3,0,3,3,A,6,"6,16,79"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-11-26,15:00,2023-11-26T15:00:00Z,Leuven,Club Brugge KV,0:1,0:1,0,1,1,A,47,47
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-11-26,12:30,2023-11-26T12:30:00Z,Gent,Royale Union SG,1:0,1:1,1,1,2,D,48,"48,55"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-11-26,17:30,2023-11-26T17:30:00Z,Anderlecht,RWDM Brussels,0:1,2:1,2,1,3,H,16,"16,74,91"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-12-01,19:45,2023-12-01T19:45:00Z,Westerlo,Anderlecht,0:1,1:3,1,3,4,A,19,"19,67,82,90"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-12-02,17:15,2023-12-02T17:15:00Z,Eupen,Kortrijk,0:0,1:1,1,1,2,D,68,"68,93"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-12-02,15:00,2023-12-02T15:00:00Z,RWDM Brussels,Charleroi,0:0,0:0,0,0,0,D,,
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-12-02,19:45,2023-12-02T19:45:00Z,Antwerp,Leuven,1:0,1:0,1,0,1,H,44,44
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-12-03,15:00,2023-12-03T15:00:00Z,KV Mechelen,St. Truiden,0:2,0:2,0,2,2,A,5,"5,42"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-12-03,17:30,2023-12-03T17:30:00Z,Club Brugge KV,St. Liege,1:0,2:0,2,0,2,H,3,"3,55"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-12-03,12:30,2023-12-03T12:30:00Z,Genk,Gent,1:1,2:2,2,2,4,D,12,"12,21,51,99"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-12-03,18:15,2023-12-03T18:15:00Z,Royale Union SG,Cercle Brugge KSV,2:1,2:1,2,1,3,H,27,"27,31,33"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-12-08,19:45,2023-12-08T19:45:00Z,Kortrijk,Westerlo,0:1,1:2,1,2,3,A,32,"32,66,86"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-12-09,19:45,2023-12-09T19:45:00Z,Gent,RWDM Brussels,2:0,4:0,4,0,4,H,33,"33,49,88,94"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-12-09,17:15,2023-12-09T17:15:00Z,St. Truiden,Leuven,1:1,1:1,1,1,2,D,6,"6,18"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-12-09,15:00,2023-12-09T15:00:00Z,Cercle Brugge KSV,Antwerp,0:1,1:3,1,3,4,A,20,"20,57,70,97"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-12-10,18:15,2023-12-10T18:15:00Z,Charleroi,Royale Union SG,0:1,1:3,1,3,4,A,14,"14,49,64,91"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-12-10,12:30,2023-12-10T12:30:00Z,KV Mechelen,Club Brugge KV,0:0,0:0,0,0,0,D,,
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-12-10,15:00,2023-12-10T15:00:00Z,Eupen,Genk,0:1,1:3,1,3,4,A,47,"47,55,64,91"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-12-10,17:30,2023-12-10T17:30:00Z,Anderlecht,St. Liege,1:1,2:2,2,2,4,D,21,"21,47,55,77"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-12-15,19:45,2023-12-15T19:45:00Z,Westerlo,Eupen,0:0,2:0,2,0,2,H,61,"61,67"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-12-16,15:00,2023-12-16T15:00:00Z,Leuven,Cercle Brugge KSV,1:0,1:2,1,2,3,A,2,"2,58,95"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-12-16,19:45,2023-12-16T19:45:00Z,St. Liege,Charleroi,0:0,0:0,0,0,0,D,,
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-12-16,17:15,2023-12-16T17:15:00Z,RWDM Brussels,St. Truiden,1:0,3:0,3,0,3,H,32,"32,64,74"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-12-17,15:00,2023-12-17T15:00:00Z,Royale Union SG,KV Mechelen,0:0,1:0,1,0,1,H,53,53
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-12-17,17:30,2023-12-17T17:30:00Z,Antwerp,Anderlecht,0:1,1:1,1,1,2,D,7,"7,88"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-12-17,12:30,2023-12-17T12:30:00Z,Club Brugge KV,Gent,2:0,2:0,2,0,2,H,24,"24,41"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-12-17,18:15,2023-12-17T18:15:00Z,Genk,Kortrijk,1:0,4:0,4,0,4,H,23,"23,49,54,60"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-12-20,19:45,2023-12-20T19:45:00Z,KV Mechelen,St. Liege,1:0,3:0,3,0,3,H,35,"35,67,93"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-12-20,17:30,2023-12-20T17:30:00Z,Cercle Brugge KSV,Kortrijk,1:0,3:0,3,0,3,H,46,"46,47,55"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-12-21,19:45,2023-12-21T19:45:00Z,Gent,Leuven,1:0,4:0,4,0,4,H,3,"3,56,64,68"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-12-22,19:45,2023-12-22T19:45:00Z,RWDM Brussels,Club Brugge KV,0:3,1:6,1,6,7,A,9,"9,13,46,55,56,64,72"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-12-23,17:15,2023-12-23T17:15:00Z,Antwerp,Westerlo,1:0,2:2,2,2,4,D,46,"46,71,77,85"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-12-23,19:45,2023-12-23T19:45:00Z,Anderlecht,Genk,0:0,2:1,2,1,3,H,70,"70,74,91"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-12-23,17:15,2023-12-23T17:15:00Z,St. Truiden,Charleroi,0:0,1:0,1,0,1,H,84,84
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-12-23,15:00,2023-12-23T15:00:00Z,Eupen,Royale Union SG,0:2,1:2,1,2,3,A,21,"21,23,66"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-12-26,12:30,2023-12-26T12:30:00Z,Genk,Antwerp,1:0,3:0,3,0,3,H,10,"10,75,77"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-12-26,19:45,2023-12-26T19:45:00Z,Club Brugge KV,Royale Union SG,0:1,1:1,1,1,2,D,27,"27,56"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-12-26,17:30,2023-12-26T17:30:00Z,Westerlo,RWDM Brussels,1:0,3:0,3,0,3,H,13,"13,63,81"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-12-26,15:00,2023-12-26T15:00:00Z,Leuven,Eupen,2:0,3:0,3,0,3,H,2,"2,29,89"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-12-26,15:00,2023-12-26T15:00:00Z,Kortrijk,Gent,0:1,0:2,0,2,2,A,6,"6,55"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-12-27,19:45,2023-12-27T19:45:00Z,Anderlecht,Cercle Brugge KSV,1:0,2:0,2,0,2,H,10,"10,52"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-12-27,19:45,2023-12-27T19:45:00Z,Charleroi,KV Mechelen,2:0,3:1,3,1,4,H,3,"3,28,66,99"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2023-12-27,17:30,2023-12-27T17:30:00Z,St. Liege,St. Truiden,0:0,1:1,1,1,2,D,86,"86,98"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2024-01-19,19:45,2024-01-19T19:45:00Z,Gent,KV Mechelen,0:1,1:2,1,2,3,A,26,"26,60,83"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2024-01-20,19:45,2024-01-20T19:45:00Z,Club Brugge KV,Westerlo,1:0,3:0,3,0,3,H,37,"37,65,80"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2024-01-20,17:15,2024-01-20T17:15:00Z,St. Liege,Kortrijk,0:1,0:1,0,1,1,A,45,45
+belgium1,Jupiler Pro League,Belgium,2023-2024,2024-01-20,15:00,2024-01-20T15:00:00Z,Genk,Cercle Brugge KSV,0:1,1:1,1,1,2,D,7,"7,63"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2024-01-21,17:30,2024-01-21T17:30:00Z,Leuven,Anderlecht,1:0,1:1,1,1,2,D,9,"9,69"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2024-01-21,15:00,2024-01-21T15:00:00Z,Royale Union SG,St. Truiden,1:1,2:1,2,1,3,H,17,"17,47,97"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2024-01-21,12:30,2024-01-21T12:30:00Z,Antwerp,Charleroi,2:0,4:1,4,1,5,H,19,"19,41,65,76,85"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2024-01-24,14:00,2024-01-24T14:00:00Z,RWDM Brussels,Eupen,0:0,0:1,0,1,1,A,57,57
+belgium1,Jupiler Pro League,Belgium,2023-2024,2024-01-26,19:45,2024-01-26T19:45:00Z,Cercle Brugge KSV,St. Liege,0:0,1:1,1,1,2,D,78,"78,87"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2024-01-27,19:45,2024-01-27T19:45:00Z,Charleroi,Club Brugge KV,0:3,1:4,1,4,5,A,12,"12,22,34,54,94"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2024-01-27,19:45,2024-01-27T19:45:00Z,Gent,Westerlo,1:1,2:2,2,2,4,D,17,"17,44,87,97"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2024-01-27,15:00,2024-01-27T15:00:00Z,Kortrijk,Leuven,0:0,0:0,0,0,0,D,,
+belgium1,Jupiler Pro League,Belgium,2023-2024,2024-01-28,15:00,2024-01-28T15:00:00Z,Eupen,Antwerp,1:0,1:0,1,0,1,H,30,30
+belgium1,Jupiler Pro League,Belgium,2023-2024,2024-01-28,17:30,2024-01-28T17:30:00Z,Anderlecht,Royale Union SG,1:2,2:2,2,2,4,D,8,"8,29,35,92"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2024-01-28,12:30,2024-01-28T12:30:00Z,St. Truiden,Genk,0:1,1:1,1,1,2,D,2,"2,90"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2024-01-28,18:15,2024-01-28T18:15:00Z,KV Mechelen,RWDM Brussels,0:0,3:1,3,1,4,H,72,"72,86,96,98"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2024-01-30,19:30,2024-01-30T19:30:00Z,Westerlo,Cercle Brugge KSV,4:1,4:2,4,2,6,H,7,"7,19,22,31,33,94"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2024-01-30,19:30,2024-01-30T19:30:00Z,Club Brugge KV,Kortrijk,1:0,3:3,3,3,6,D,16,"16,53,68,78,86,97"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2024-01-31,17:45,2024-01-31T17:45:00Z,Leuven,Genk,0:0,2:1,2,1,3,H,54,"54,80,90"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2024-01-31,20:00,2024-01-31T20:00:00Z,St. Liege,Antwerp,0:0,0:1,0,1,1,A,63,63
+belgium1,Jupiler Pro League,Belgium,2023-2024,2024-01-31,20:00,2024-01-31T20:00:00Z,Royale Union SG,RWDM Brussels,2:0,3:2,3,2,5,H,23,"23,32,52,64,94"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2024-01-31,17:45,2024-01-31T17:45:00Z,Charleroi,Eupen,0:0,1:0,1,0,1,H,66,66
+belgium1,Jupiler Pro League,Belgium,2023-2024,2024-02-01,19:30,2024-02-01T19:30:00Z,KV Mechelen,Anderlecht,0:1,2:2,2,2,4,D,8,"8,53,78,90"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2024-02-01,19:30,2024-02-01T19:30:00Z,St. Truiden,Gent,0:1,4:1,4,1,5,H,34,"34,47,67,84,89"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2024-02-03,15:00,2024-02-03T15:00:00Z,RWDM Brussels,St. Liege,1:1,2:2,2,2,4,D,10,"10,20,83,85"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2024-02-03,17:15,2024-02-03T17:15:00Z,Westerlo,Leuven,0:2,0:3,0,3,3,A,2,"2,11,60"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2024-02-03,17:15,2024-02-03T17:15:00Z,Kortrijk,Charleroi,1:0,1:0,1,0,1,H,45,45
+belgium1,Jupiler Pro League,Belgium,2023-2024,2024-02-03,19:45,2024-02-03T19:45:00Z,Genk,Royale Union SG,0:0,0:1,0,1,1,A,67,67
+belgium1,Jupiler Pro League,Belgium,2023-2024,2024-02-04,17:30,2024-02-04T17:30:00Z,Anderlecht,Gent,1:0,1:0,1,0,1,H,46,46
+belgium1,Jupiler Pro League,Belgium,2023-2024,2024-02-04,12:30,2024-02-04T12:30:00Z,Antwerp,Club Brugge KV,0:0,2:1,2,1,3,H,54,"54,86,99"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2024-02-04,18:15,2024-02-04T18:15:00Z,Cercle Brugge KSV,St. Truiden,2:0,4:1,4,1,5,H,10,"10,42,54,67,97"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2024-02-04,15:00,2024-02-04T15:00:00Z,Eupen,KV Mechelen,0:0,0:1,0,1,1,A,64,64
+belgium1,Jupiler Pro League,Belgium,2023-2024,2024-02-09,19:45,2024-02-09T19:45:00Z,St. Truiden,Kortrijk,1:0,1:0,1,0,1,H,40,40
+belgium1,Jupiler Pro League,Belgium,2023-2024,2024-02-10,19:45,2024-02-10T19:45:00Z,Club Brugge KV,Eupen,2:0,4:0,4,0,4,H,14,"14,30,75,78"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2024-02-10,15:00,2024-02-10T15:00:00Z,St. Liege,Leuven,1:0,1:0,1,0,1,H,19,19
+belgium1,Jupiler Pro League,Belgium,2023-2024,2024-02-10,17:15,2024-02-10T17:15:00Z,Royale Union SG,Westerlo,1:1,2:2,2,2,4,D,6,"6,16,59,96"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2024-02-11,17:30,2024-02-11T17:30:00Z,Charleroi,Anderlecht,1:2,1:3,1,3,4,A,6,"6,29,42,85"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2024-02-11,12:30,2024-02-11T12:30:00Z,RWDM Brussels,Antwerp,0:3,0:4,0,4,4,A,15,"15,36,45,63"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2024-02-11,15:00,2024-02-11T15:00:00Z,KV Mechelen,Genk,1:1,1:1,1,1,2,D,32,"32,38"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2024-02-11,18:15,2024-02-11T18:15:00Z,Gent,Cercle Brugge KSV,0:1,1:2,1,2,3,A,4,"4,51,66"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2024-02-16,19:45,2024-02-16T19:45:00Z,Westerlo,St. Liege,1:1,2:1,2,1,3,H,35,"35,44,61"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2024-02-17,17:15,2024-02-17T17:15:00Z,Leuven,Charleroi,0:0,0:0,0,0,0,D,,
+belgium1,Jupiler Pro League,Belgium,2023-2024,2024-02-17,15:00,2024-02-17T15:00:00Z,Genk,RWDM Brussels,2:1,3:1,3,1,4,H,2,"2,21,35,92"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2024-02-17,19:45,2024-02-17T19:45:00Z,Antwerp,KV Mechelen,0:0,0:1,0,1,1,A,57,57
+belgium1,Jupiler Pro League,Belgium,2023-2024,2024-02-18,18:15,2024-02-18T18:15:00Z,Eupen,Gent,0:1,0:2,0,2,2,A,13,"13,60"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2024-02-18,15:00,2024-02-18T15:00:00Z,Kortrijk,Royale Union SG,0:2,1:3,1,3,4,A,8,"8,17,52,54"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2024-02-18,12:30,2024-02-18T12:30:00Z,Cercle Brugge KSV,Club Brugge KV,0:0,1:1,1,1,2,D,59,"59,81"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2024-02-18,17:30,2024-02-18T17:30:00Z,Anderlecht,St. Truiden,0:1,4:1,4,1,5,H,8,"8,49,52,55,75"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2024-02-23,19:45,2024-02-23T19:45:00Z,Charleroi,Genk,0:0,0:1,0,1,1,A,71,71
+belgium1,Jupiler Pro League,Belgium,2023-2024,2024-02-24,17:15,2024-02-24T17:15:00Z,St. Truiden,Westerlo,1:0,1:0,1,0,1,H,37,37
+belgium1,Jupiler Pro League,Belgium,2023-2024,2024-02-24,19:45,2024-02-24T19:45:00Z,KV Mechelen,Kortrijk,1:0,3:0,3,0,3,H,31,"31,79,93"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2024-02-24,15:00,2024-02-24T15:00:00Z,RWDM Brussels,Leuven,1:1,1:1,1,1,2,D,29,"29,35"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2024-02-25,17:30,2024-02-25T17:30:00Z,Royale Union SG,St. Liege,2:0,2:1,2,1,3,H,35,"35,38,50"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2024-02-25,15:00,2024-02-25T15:00:00Z,Gent,Antwerp,2:1,2:2,2,2,4,D,16,"16,25,28,84"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2024-02-25,12:30,2024-02-25T12:30:00Z,Club Brugge KV,Anderlecht,1:0,1:2,1,2,3,A,18,"18,79,91"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2024-02-25,18:15,2024-02-25T18:15:00Z,Eupen,Cercle Brugge KSV,0:0,0:2,0,2,2,A,63,"63,66"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2024-03-01,19:45,2024-03-01T19:45:00Z,Westerlo,Charleroi,0:0,0:1,0,1,1,A,65,65
+belgium1,Jupiler Pro League,Belgium,2023-2024,2024-03-02,17:15,2024-03-02T17:15:00Z,Leuven,Royale Union SG,0:1,0:2,0,2,2,A,28,"28,74"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2024-03-02,15:00,2024-03-02T15:00:00Z,Cercle Brugge KSV,KV Mechelen,2:2,2:3,2,3,5,A,21,"21,41,44,46,85"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2024-03-02,19:45,2024-03-02T19:45:00Z,St. Liege,Gent,1:1,4:2,4,2,6,H,14,"14,53,55,62,65,80"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2024-03-03,12:30,2024-03-03T12:30:00Z,Genk,Club Brugge KV,0:1,0:3,0,3,3,A,26,"26,73,85"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2024-03-03,15:00,2024-03-03T15:00:00Z,Antwerp,St. Truiden,0:0,3:0,3,0,3,H,61,"61,73,86"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2024-03-03,17:30,2024-03-03T17:30:00Z,Anderlecht,Eupen,1:0,1:0,1,0,1,H,9,9
+belgium1,Jupiler Pro League,Belgium,2023-2024,2024-03-03,18:15,2024-03-03T18:15:00Z,Kortrijk,RWDM Brussels,1:1,3:2,3,2,5,H,9,"9,24,63,65,74"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2024-03-08,19:45,2024-03-08T19:45:00Z,KV Mechelen,Westerlo,2:0,3:1,3,1,4,H,11,"11,37,73,90"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2024-03-09,19:45,2024-03-09T19:45:00Z,RWDM Brussels,Anderlecht,0:3,0:3,0,3,3,A,10,"10,18,31"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2024-03-09,15:00,2024-03-09T15:00:00Z,Kortrijk,Antwerp,0:1,0:1,0,1,1,A,31,31
+belgium1,Jupiler Pro League,Belgium,2023-2024,2024-03-09,17:15,2024-03-09T17:15:00Z,Charleroi,Cercle Brugge KSV,0:0,0:0,0,0,0,D,,
+belgium1,Jupiler Pro League,Belgium,2023-2024,2024-03-10,15:00,2024-03-10T15:00:00Z,Club Brugge KV,Leuven,1:1,3:1,3,1,4,H,31,"31,40,62,64"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2024-03-10,12:30,2024-03-10T12:30:00Z,Genk,St. Liege,0:0,1:0,1,0,1,H,50,50
+belgium1,Jupiler Pro League,Belgium,2023-2024,2024-03-10,18:15,2024-03-10T18:15:00Z,Eupen,St. Truiden,1:0,1:0,1,0,1,H,10,10
+belgium1,Jupiler Pro League,Belgium,2023-2024,2024-03-10,17:30,2024-03-10T17:30:00Z,Royale Union SG,Gent,0:0,1:1,1,1,2,D,53,"53,65"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2024-03-16,19:45,2024-03-16T19:45:00Z,Anderlecht,Kortrijk,0:0,0:1,0,1,1,A,79,79
+belgium1,Jupiler Pro League,Belgium,2023-2024,2024-03-16,17:15,2024-03-16T17:15:00Z,St. Liege,Eupen,2:0,4:0,4,0,4,H,9,"9,40,82,89"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2024-03-17,17:30,2024-03-17T17:30:00Z,Westerlo,Genk,0:0,1:1,1,1,2,D,79,"79,86"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2024-03-17,12:30,2024-03-17T12:30:00Z,St. Truiden,Club Brugge KV,0:1,2:1,2,1,3,H,6,"6,59,85"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2024-03-17,17:30,2024-03-17T17:30:00Z,Leuven,KV Mechelen,0:0,1:0,1,0,1,H,92,92
+belgium1,Jupiler Pro League,Belgium,2023-2024,2024-03-17,17:30,2024-03-17T17:30:00Z,Gent,Charleroi,2:0,5:0,5,0,5,H,38,"38,41,48,55,67"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2024-03-17,17:30,2024-03-17T17:30:00Z,Cercle Brugge KSV,RWDM Brussels,2:0,4:0,4,0,4,H,4,"4,22,47,84"
+belgium1,Jupiler Pro League,Belgium,2023-2024,2024-03-17,15:00,2024-03-17T15:00:00Z,Antwerp,Royale Union SG,0:0,1:1,1,1,2,D,84,"84,92"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-07-26,18:45,2024-07-26T18:45:00Z,Club Brugge KV,KV Mechelen,0:0,1:1,1,1,2,D,51,"51,65"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-07-27,16:15,2024-07-27T16:15:00Z,Beerschot VA,Leuven,0:0,0:0,0,0,0,D,,
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-07-27,18:45,2024-07-27T18:45:00Z,Anderlecht,St. Truiden,0:0,1:0,1,0,1,H,92,92
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-07-27,14:00,2024-07-27T14:00:00Z,Dender,Royale Union SG,0:0,0:0,0,0,0,D,,
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-07-28,11:30,2024-07-28T11:30:00Z,Genk,St. Liege,0:0,0:0,0,0,0,D,,
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-07-28,17:15,2024-07-28T17:15:00Z,Westerlo,Cercle Brugge KSV,1:0,3:0,3,0,3,H,18,"18,55,64"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-07-28,16:30,2024-07-28T16:30:00Z,Charleroi,Antwerp,0:1,0:1,0,1,1,A,10,10
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-07-28,14:00,2024-07-28T14:00:00Z,Kortrijk,Gent,0:0,0:1,0,1,1,A,59,59
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-08-02,18:45,2024-08-02T18:45:00Z,Royale Union SG,Beerschot VA,2:0,3:1,3,1,4,H,2,"2,42,48,83"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-08-03,14:00,2024-08-03T14:00:00Z,KV Mechelen,Westerlo,0:2,2:4,2,4,6,A,17,"17,35,64,78,87,94"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-08-03,16:15,2024-08-03T16:15:00Z,Leuven,Genk,2:0,3:1,3,1,4,H,22,"22,36,62,85"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-08-03,18:45,2024-08-03T18:45:00Z,St. Truiden,Charleroi,0:4,1:4,1,4,5,A,18,"18,30,43,46,61"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-08-04,11:30,2024-08-04T11:30:00Z,Antwerp,Anderlecht,1:1,1:2,1,2,3,A,25,"25,34,80"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-08-04,16:30,2024-08-04T16:30:00Z,St. Liege,Club Brugge KV,0:0,1:0,1,0,1,H,64,64
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-08-04,14:00,2024-08-04T14:00:00Z,Cercle Brugge KSV,Kortrijk,1:1,1:2,1,2,3,A,13,"13,43,67"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-08-04,17:15,2024-08-04T17:15:00Z,Gent,Dender,0:1,1:2,1,2,3,A,23,"23,47,86"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-08-09,18:45,2024-08-09T18:45:00Z,St. Liege,KV Mechelen,0:0,0:0,0,0,0,D,,
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-08-10,18:45,2024-08-10T18:45:00Z,Anderlecht,Leuven,1:1,1:1,1,1,2,D,35,"35,43"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-08-10,16:15,2024-08-10T16:15:00Z,Westerlo,Royale Union SG,3:1,4:3,4,3,7,H,4,"4,13,16,31,53,70,91"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-08-10,14:00,2024-08-10T14:00:00Z,Dender,Kortrijk,2:1,4:1,4,1,5,H,22,"22,35,38,67,87"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-08-11,17:15,2024-08-11T17:15:00Z,Cercle Brugge KSV,Beerschot VA,3:1,4:1,4,1,5,H,10,"10,22,25,42,89"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-08-11,11:30,2024-08-11T11:30:00Z,Genk,Club Brugge KV,0:1,3:2,3,2,5,H,45,"45,60,68,83,94"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-08-11,16:30,2024-08-11T16:30:00Z,Charleroi,Gent,0:0,1:0,1,0,1,H,90,90
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-08-11,14:00,2024-08-11T14:00:00Z,Antwerp,St. Truiden,2:0,6:1,6,1,7,H,3,"3,38,53,54,64,67,80"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-08-16,18:45,2024-08-16T18:45:00Z,Royale Union SG,Charleroi,0:0,1:0,1,0,1,H,93,93
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-08-17,16:15,2024-08-17T16:15:00Z,St. Truiden,Dender,2:1,3:3,3,3,6,D,13,"13,22,30,48,53,91"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-08-17,14:00,2024-08-17T14:00:00Z,Beerschot VA,Genk,1:3,3:4,3,4,7,A,6,"6,14,29,39,60,63,86"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-08-17,18:45,2024-08-17T18:45:00Z,KV Mechelen,Anderlecht,1:2,1:3,1,3,4,A,23,"23,42,50,90"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-08-18,11:30,2024-08-18T11:30:00Z,Club Brugge KV,Antwerp,0:0,1:0,1,0,1,H,81,81
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-08-18,17:15,2024-08-18T17:15:00Z,Gent,Westerlo,3:1,4:1,4,1,5,H,27,"27,29,32,41,80"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-08-18,14:00,2024-08-18T14:00:00Z,Leuven,Cercle Brugge KSV,1:1,1:1,1,1,2,D,16,"16,37"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-08-18,16:30,2024-08-18T16:30:00Z,Kortrijk,St. Liege,0:0,1:0,1,0,1,H,67,67
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-08-24,18:45,2024-08-24T18:45:00Z,Antwerp,KV Mechelen,0:1,0:1,0,1,1,A,42,42
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-08-24,16:15,2024-08-24T16:15:00Z,Westerlo,Leuven,1:1,1:1,1,1,2,D,14,"14,19"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-08-25,11:30,2024-08-25T11:30:00Z,Dender,Club Brugge KV,1:2,1:2,1,2,3,A,8,"8,13,46"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-08-25,14:00,2024-08-25T14:00:00Z,St. Truiden,Royale Union SG,0:0,0:0,0,0,0,D,,
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-08-25,16:30,2024-08-25T16:30:00Z,St. Liege,Beerschot VA,0:0,1:0,1,0,1,H,72,72
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-08-25,17:15,2024-08-25T17:15:00Z,Charleroi,Kortrijk,1:0,1:0,1,0,1,H,10,10
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-08-30,18:45,2024-08-30T18:45:00Z,Genk,Westerlo,0:0,1:0,1,0,1,H,81,81
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-08-31,18:45,2024-08-31T18:45:00Z,Leuven,St. Liege,1:0,2:0,2,0,2,H,32,"32,63"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-08-31,14:00,2024-08-31T14:00:00Z,KV Mechelen,Charleroi,3:2,5:2,5,2,7,H,11,"11,33,39,40,45,57,79"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-08-31,16:15,2024-08-31T16:15:00Z,Beerschot VA,Dender,0:2,1:2,1,2,3,A,2,"2,12,71"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-09-01,11:30,2024-09-01T11:30:00Z,Club Brugge KV,Cercle Brugge KSV,2:0,3:0,3,0,3,H,39,"39,48,55"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-09-01,14:00,2024-09-01T14:00:00Z,Gent,Antwerp,1:1,1:1,1,1,2,D,16,"16,30"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-09-01,16:30,2024-09-01T16:30:00Z,Royale Union SG,Anderlecht,0:0,0:0,0,0,0,D,,
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-09-01,17:15,2024-09-01T17:15:00Z,Kortrijk,St. Truiden,0:1,1:1,1,1,2,D,10,"10,51"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-09-13,18:45,2024-09-13T18:45:00Z,Dender,St. Liege,0:1,0:2,0,2,2,A,8,"8,64"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-09-14,16:15,2024-09-14T16:15:00Z,Kortrijk,Club Brugge KV,0:1,0:3,0,3,3,A,13,"13,83,93"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-09-14,14:00,2024-09-14T14:00:00Z,Cercle Brugge KSV,Genk,2:2,2:3,2,3,5,A,1,"1,13,17,20,55"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-09-14,18:45,2024-09-14T18:45:00Z,Anderlecht,Westerlo,1:1,2:2,2,2,4,D,8,"8,37,59,83"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-09-15,14:00,2024-09-15T14:00:00Z,St. Truiden,Leuven,1:0,2:1,2,1,3,H,47,"47,64,81"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-09-15,17:15,2024-09-15T17:15:00Z,Gent,KV Mechelen,2:0,2:0,2,0,2,H,6,"6,31"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-09-15,16:30,2024-09-15T16:30:00Z,Charleroi,Beerschot VA,1:0,3:0,3,0,3,H,15,"15,47,57"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-09-15,11:30,2024-09-15T11:30:00Z,Antwerp,Royale Union SG,0:0,2:0,2,0,2,H,53,"53,62"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-09-17,18:00,2024-09-17T18:00:00Z,Anderlecht,Genk,0:1,0:2,0,2,2,A,37,"37,86"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-09-20,18:45,2024-09-20T18:45:00Z,St. Liege,Royale Union SG,0:0,0:0,0,0,0,D,,
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-09-21,14:00,2024-09-21T14:00:00Z,Beerschot VA,St. Truiden,0:1,0:3,0,3,3,A,9,"9,85,88"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-09-21,16:15,2024-09-21T16:15:00Z,Westerlo,Antwerp,1:1,1:2,1,2,3,A,41,"41,45,95"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-09-21,18:45,2024-09-21T18:45:00Z,Anderlecht,Charleroi,0:0,0:0,0,0,0,D,,
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-09-22,14:00,2024-09-22T14:00:00Z,KV Mechelen,Cercle Brugge KSV,1:0,2:0,2,0,2,H,31,"31,85"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-09-22,16:30,2024-09-22T16:30:00Z,Genk,Dender,1:0,4:0,4,0,4,H,23,"23,53,76,83"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-09-22,11:30,2024-09-22T11:30:00Z,Club Brugge KV,Gent,0:2,2:4,2,4,6,A,40,"40,44,47,48,64,70"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-09-22,17:15,2024-09-22T17:15:00Z,Leuven,Kortrijk,0:0,1:1,1,1,2,D,57,"57,62"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-09-26,18:45,2024-09-26T18:45:00Z,Cercle Brugge KSV,Gent,0:0,2:1,2,1,3,H,77,"77,94,98"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-09-27,18:45,2024-09-27T18:45:00Z,Charleroi,Club Brugge KV,0:0,1:1,1,1,2,D,48,"48,91"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-09-28,18:45,2024-09-28T18:45:00Z,Dender,Anderlecht,0:1,1:1,1,1,2,D,28,"28,52"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-09-28,16:15,2024-09-28T16:15:00Z,St. Liege,Westerlo,0:1,1:2,1,2,3,A,6,"6,63,64"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-09-28,14:00,2024-09-28T14:00:00Z,Genk,KV Mechelen,0:0,2:1,2,1,3,H,60,"60,76,97"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-09-29,17:15,2024-09-29T17:15:00Z,Cercle Brugge KSV,St. Truiden,1:0,1:1,1,1,2,D,34,"34,89"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-09-29,16:30,2024-09-29T16:30:00Z,Gent,Leuven,2:0,3:0,3,0,3,H,9,"9,13,78"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-09-29,14:00,2024-09-29T14:00:00Z,Royale Union SG,Kortrijk,1:0,3:0,3,0,3,H,18,"18,51,76"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-09-29,11:30,2024-09-29T11:30:00Z,Antwerp,Beerschot VA,,5:0,5,0,5,H,,
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-10-04,18:45,2024-10-04T18:45:00Z,Westerlo,Beerschot VA,0:1,2:2,2,2,4,D,24,"24,61,81,84"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-10-05,16:15,2024-10-05T16:15:00Z,Kortrijk,Genk,2:1,2:1,2,1,3,H,6,"6,16,19"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-10-05,14:00,2024-10-05T14:00:00Z,KV Mechelen,Leuven,2:0,5:0,5,0,5,H,14,"14,17,58,77,93"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-10-05,18:45,2024-10-05T18:45:00Z,Dender,Charleroi,1:0,1:0,1,0,1,H,13,13
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-10-06,11:30,2024-10-06T11:30:00Z,Anderlecht,St. Liege,2:0,3:0,3,0,3,H,9,"9,30,92"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-10-06,14:00,2024-10-06T14:00:00Z,Antwerp,Cercle Brugge KSV,2:0,3:0,3,0,3,H,19,"19,23,83"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-10-06,16:30,2024-10-06T16:30:00Z,Club Brugge KV,Royale Union SG,0:0,1:1,1,1,2,D,52,"52,82"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-10-06,17:15,2024-10-06T17:15:00Z,St. Truiden,Gent,0:1,1:1,1,1,2,D,24,"24,68"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-10-18,18:45,2024-10-18T18:45:00Z,Beerschot VA,Anderlecht,1:0,2:1,2,1,3,H,30,"30,50,70"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-10-19,14:00,2024-10-19T14:00:00Z,Westerlo,Club Brugge KV,1:2,1:2,1,2,3,A,4,"4,24,41"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-10-19,16:15,2024-10-19T16:15:00Z,Cercle Brugge KSV,Dender,0:0,0:0,0,0,0,D,,
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-10-19,18:45,2024-10-19T18:45:00Z,Royale Union SG,Gent,0:0,0:0,0,0,0,D,,
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-10-20,16:30,2024-10-20T16:30:00Z,St. Liege,Charleroi,2:0,2:1,2,1,3,H,40,"40,50,95"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-10-20,14:00,2024-10-20T14:00:00Z,Leuven,Antwerp,0:1,1:1,1,1,2,D,34,"34,66"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-10-20,11:30,2024-10-20T11:30:00Z,Genk,St. Truiden,3:1,3:2,3,2,5,H,18,"18,31,34,45,58"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-10-20,17:15,2024-10-20T17:15:00Z,KV Mechelen,Kortrijk,1:0,3:0,3,0,3,H,48,"48,49,55"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-10-25,18:45,2024-10-25T18:45:00Z,Kortrijk,Beerschot VA,0:0,1:0,1,0,1,H,62,62
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-10-26,18:45,2024-10-26T18:45:00Z,St. Truiden,Westerlo,1:0,2:0,2,0,2,H,21,"21,86"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-10-26,16:15,2024-10-26T16:15:00Z,Dender,KV Mechelen,0:0,2:5,2,5,7,A,53,"53,60,82,91,94,96,97"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-10-26,14:00,2024-10-26T14:00:00Z,Charleroi,Leuven,0:2,0:2,0,2,2,A,32,"32,47"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-10-27,15:00,2024-10-27T15:00:00Z,Antwerp,St. Liege,1:0,3:0,3,0,3,H,45,"45,63,98"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-10-27,12:30,2024-10-27T12:30:00Z,Club Brugge KV,Anderlecht,1:0,2:1,2,1,3,H,8,"8,76,88"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-10-27,17:30,2024-10-27T17:30:00Z,Gent,Genk,0:0,0:2,0,2,2,A,46,"46,58"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-10-27,18:15,2024-10-27T18:15:00Z,Royale Union SG,Cercle Brugge KSV,1:0,1:3,1,3,4,A,8,"8,52,55,98"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-11-01,19:45,2024-11-01T19:45:00Z,Westerlo,Dender,1:0,2:0,2,0,2,H,36,"36,72"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-11-02,15:00,2024-11-02T15:00:00Z,St. Liege,St. Truiden,2:0,2:1,2,1,3,H,33,"33,45,70"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-11-02,19:45,2024-11-02T19:45:00Z,KV Mechelen,Royale Union SG,0:1,1:1,1,1,2,D,20,"20,94"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-11-02,17:15,2024-11-02T17:15:00Z,Leuven,Club Brugge KV,0:0,0:1,0,1,1,A,58,58
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-11-03,12:30,2024-11-03T12:30:00Z,Genk,Antwerp,1:0,2:0,2,0,2,H,46,"46,54"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-11-03,15:00,2024-11-03T15:00:00Z,Cercle Brugge KSV,Charleroi,0:0,2:0,2,0,2,H,67,"67,72"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-11-03,18:15,2024-11-03T18:15:00Z,Beerschot VA,Gent,0:0,0:0,0,0,0,D,,
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-11-03,17:30,2024-11-03T17:30:00Z,Anderlecht,Kortrijk,1:0,4:0,4,0,4,H,37,"37,50,57,77"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-11-08,19:45,2024-11-08T19:45:00Z,St. Truiden,KV Mechelen,1:0,2:1,2,1,3,H,2,"2,54,74"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-11-09,17:15,2024-11-09T17:15:00Z,Dender,Leuven,1:1,1:1,1,1,2,D,22,"22,43"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-11-09,15:00,2024-11-09T15:00:00Z,Kortrijk,Antwerp,0:1,1:2,1,2,3,A,8,"8,50,56"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-11-09,19:45,2024-11-09T19:45:00Z,Charleroi,Westerlo,0:0,1:0,1,0,1,H,67,67
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-11-10,18:15,2024-11-10T18:15:00Z,Beerschot VA,Club Brugge KV,0:2,2:2,2,2,4,D,3,"3,14,53,55"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-11-10,17:30,2024-11-10T17:30:00Z,Royale Union SG,Genk,2:0,4:0,4,0,4,H,5,"5,46,51,64"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-11-10,15:00,2024-11-10T15:00:00Z,Gent,St. Liege,2:0,5:0,5,0,5,H,5,"5,41,51,59,89"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-11-10,12:30,2024-11-10T12:30:00Z,Cercle Brugge KSV,Anderlecht,0:1,0:5,0,5,5,A,18,"18,62,72,75,90"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-11-22,19:45,2024-11-22T19:45:00Z,Antwerp,Dender,0:1,1:1,1,1,2,D,2,"2,79"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-11-23,17:15,2024-11-23T17:15:00Z,St. Liege,Cercle Brugge KSV,0:0,1:0,1,0,1,H,57,57
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-11-23,15:00,2024-11-23T15:00:00Z,Club Brugge KV,St. Truiden,3:0,7:0,7,0,7,H,12,"12,22,42,48,51,57,77"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-11-23,19:45,2024-11-23T19:45:00Z,Genk,Charleroi,0:0,3:0,3,0,3,H,77,"77,83,90"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-11-24,15:00,2024-11-24T15:00:00Z,Leuven,Royale Union SG,1:1,1:1,1,1,2,D,11,"11,41"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-11-24,12:30,2024-11-24T12:30:00Z,KV Mechelen,Beerschot VA,1:0,3:0,3,0,3,H,41,"41,71,92"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-11-24,18:15,2024-11-24T18:15:00Z,Westerlo,Kortrijk,0:0,4:0,4,0,4,H,49,"49,71,74,90"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-11-24,17:30,2024-11-24T17:30:00Z,Anderlecht,Gent,3:0,6:0,6,0,6,H,23,"23,38,46,77,85,88"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-11-29,19:45,2024-11-29T19:45:00Z,Kortrijk,KV Mechelen,2:0,3:1,3,1,4,H,25,"25,48,90,96"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-11-30,17:15,2024-11-30T17:15:00Z,Club Brugge KV,Dender,2:1,4:1,4,1,5,H,16,"16,24,33,89,91"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-11-30,19:45,2024-11-30T19:45:00Z,Charleroi,St. Liege,0:1,1:1,1,1,2,D,36,"36,94"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-12-01,15:00,2024-12-01T15:00:00Z,Leuven,Anderlecht,0:0,0:0,0,0,0,D,,
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-12-01,18:15,2024-12-01T18:15:00Z,Westerlo,Gent,1:1,2:2,2,2,4,D,15,"15,42,47,86"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-12-01,12:30,2024-12-01T12:30:00Z,St. Truiden,Genk,0:1,2:2,2,2,4,D,26,"26,66,77,93"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-12-01,17:30,2024-12-01T17:30:00Z,Royale Union SG,Antwerp,1:1,2:1,2,1,3,H,1,"1,50,69"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-12-01,15:00,2024-12-01T15:00:00Z,Beerschot VA,Cercle Brugge KSV,0:2,3:2,3,2,5,H,36,"36,48,54,81,88"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-12-07,17:15,2024-12-07T17:15:00Z,KV Mechelen,Club Brugge KV,0:1,1:2,1,2,3,A,47,"47,95,101"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-12-07,15:00,2024-12-07T15:00:00Z,Genk,Kortrijk,1:1,3:2,3,2,5,H,4,"4,41,47,68,91"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-12-07,19:45,2024-12-07T19:45:00Z,Gent,St. Truiden,1:0,2:0,2,0,2,H,17,"17,91"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-12-07,17:15,2024-12-07T17:15:00Z,St. Liege,Leuven,1:0,1:1,1,1,2,D,45,"45,94"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-12-08,15:00,2024-12-08T15:00:00Z,Cercle Brugge KSV,Royale Union SG,0:0,0:0,0,0,0,D,,
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-12-08,12:30,2024-12-08T12:30:00Z,Antwerp,Charleroi,0:1,1:3,1,3,4,A,2,"2,49,54,91"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-12-08,17:30,2024-12-08T17:30:00Z,Anderlecht,Beerschot VA,1:1,2:1,2,1,3,H,7,"7,52,93"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-12-08,18:15,2024-12-08T18:15:00Z,Dender,Westerlo,1:0,1:0,1,0,1,H,39,39
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-12-13,19:45,2024-12-13T19:45:00Z,KV Mechelen,Antwerp,0:1,1:1,1,1,2,D,45,"45,79"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-12-14,17:15,2024-12-14T17:15:00Z,Leuven,Charleroi,0:0,1:0,1,0,1,H,60,60
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-12-14,19:45,2024-12-14T19:45:00Z,Kortrijk,Dender,0:3,0:3,0,3,3,A,15,"15,17,46"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-12-14,15:00,2024-12-14T15:00:00Z,Beerschot VA,St. Liege,0:0,0:0,0,0,0,D,,
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-12-15,17:30,2024-12-15T17:30:00Z,St. Truiden,Anderlecht,0:1,0:2,0,2,2,A,27,"27,62"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-12-15,18:15,2024-12-15T18:15:00Z,Gent,Cercle Brugge KSV,1:0,1:1,1,1,2,D,24,"24,71"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-12-15,15:00,2024-12-15T15:00:00Z,Royale Union SG,Westerlo,2:0,3:1,3,1,4,H,40,"40,45,53,54"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-12-15,12:30,2024-12-15T12:30:00Z,Club Brugge KV,Genk,0:0,2:0,2,0,2,H,77,"77,86"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-12-20,19:45,2024-12-20T19:45:00Z,Westerlo,KV Mechelen,0:1,1:1,1,1,2,D,35,"35,75"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-12-21,15:00,2024-12-21T15:00:00Z,Charleroi,St. Truiden,1:0,2:1,2,1,3,H,37,"37,53,90"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-12-21,19:45,2024-12-21T19:45:00Z,Beerschot VA,Kortrijk,0:0,2:2,2,2,4,D,49,"49,55,62,83"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-12-21,17:15,2024-12-21T17:15:00Z,Dender,Antwerp,0:1,1:3,1,3,4,A,6,"6,56,60,72"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-12-22,17:30,2024-12-22T17:30:00Z,Royale Union SG,Club Brugge KV,1:0,2:2,2,2,4,D,48,"48,59,66,78"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-12-22,15:00,2024-12-22T15:00:00Z,St. Liege,Gent,0:0,0:1,0,1,1,A,82,82
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-12-22,12:30,2024-12-22T12:30:00Z,Genk,Anderlecht,1:0,2:0,2,0,2,H,29,"29,72"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-12-22,18:15,2024-12-22T18:15:00Z,Cercle Brugge KSV,Leuven,0:0,1:0,1,0,1,H,100,100
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-12-26,19:45,2024-12-26T19:45:00Z,Gent,Royale Union SG,0:1,1:3,1,3,4,A,30,"30,51,54,60"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-12-26,12:30,2024-12-26T12:30:00Z,Antwerp,Genk,2:1,2:2,2,2,4,D,9,"9,12,32,51"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-12-26,15:00,2024-12-26T15:00:00Z,Club Brugge KV,Westerlo,2:1,4:3,4,3,7,H,5,"5,16,47,56,64,71,94"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-12-26,17:30,2024-12-26T17:30:00Z,KV Mechelen,St. Liege,0:0,0:0,0,0,0,D,,
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-12-26,15:00,2024-12-26T15:00:00Z,Kortrijk,Charleroi,0:1,0:1,0,1,1,A,4,4
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-12-27,17:30,2024-12-27T17:30:00Z,Leuven,Beerschot VA,0:0,2:0,2,0,2,H,76,"76,86"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-12-27,19:45,2024-12-27T19:45:00Z,St. Truiden,Cercle Brugge KSV,0:1,1:1,1,1,2,D,17,"17,72"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2024-12-27,19:45,2024-12-27T19:45:00Z,Anderlecht,Dender,2:1,2:3,2,3,5,A,9,"9,21,30,77,88"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2025-01-10,19:45,2025-01-10T19:45:00Z,St. Liege,Kortrijk,0:0,1:0,1,0,1,H,50,50
+belgium1,Jupiler Pro League,Belgium,2024-2025,2025-01-11,15:00,2025-01-11T15:00:00Z,Westerlo,St. Truiden,1:1,1:2,1,2,3,A,6,"6,48,65"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2025-01-11,17:15,2025-01-11T17:15:00Z,Genk,Leuven,0:0,2:0,2,0,2,H,48,"48,84"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2025-01-11,19:45,2025-01-11T19:45:00Z,Charleroi,Royale Union SG,1:0,1:2,1,2,3,A,13,"13,59,63"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2025-01-12,17:30,2025-01-12T17:30:00Z,Anderlecht,Club Brugge KV,0:2,0:3,0,3,3,A,10,"10,41,79"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2025-01-12,12:30,2025-01-12T12:30:00Z,Beerschot VA,Antwerp,1:0,1:1,1,1,2,D,1,"1,59"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2025-01-12,18:15,2025-01-12T18:15:00Z,Cercle Brugge KSV,KV Mechelen,1:0,1:0,1,0,1,H,34,34
+belgium1,Jupiler Pro League,Belgium,2024-2025,2025-01-12,15:00,2025-01-12T15:00:00Z,Dender,Gent,0:0,0:0,0,0,0,D,,
+belgium1,Jupiler Pro League,Belgium,2024-2025,2025-01-17,19:45,2025-01-17T19:45:00Z,Gent,Charleroi,0:1,1:1,1,1,2,D,12,"12,72"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2025-01-18,17:15,2025-01-18T17:15:00Z,KV Mechelen,Genk,1:2,1:2,1,2,3,A,8,"8,15,25"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2025-01-18,19:45,2025-01-18T19:45:00Z,Club Brugge KV,Beerschot VA,2:0,4:2,4,2,6,H,19,"19,22,77,80,92,95"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2025-01-18,15:00,2025-01-18T15:00:00Z,Dender,Cercle Brugge KSV,0:1,0:1,0,1,1,A,28,28
+belgium1,Jupiler Pro League,Belgium,2024-2025,2025-01-19,18:15,2025-01-19T18:15:00Z,Antwerp,Westerlo,1:2,3:2,3,2,5,H,15,"15,23,36,57,97"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2025-01-19,12:30,2025-01-19T12:30:00Z,Kortrijk,Anderlecht,0:0,0:2,0,2,2,A,62,"62,93"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2025-01-19,17:30,2025-01-19T17:30:00Z,St. Truiden,St. Liege,1:1,1:2,1,2,3,A,2,"2,42,62"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2025-01-19,15:00,2025-01-19T15:00:00Z,Royale Union SG,Leuven,1:0,1:0,1,0,1,H,14,14
+belgium1,Jupiler Pro League,Belgium,2024-2025,2025-01-24,19:45,2025-01-24T19:45:00Z,St. Truiden,Antwerp,1:1,1:1,1,1,2,D,10,"10,18"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2025-01-25,17:15,2025-01-25T17:15:00Z,Charleroi,Cercle Brugge KSV,1:1,1:1,1,1,2,D,12,"12,35"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2025-01-25,15:00,2025-01-25T15:00:00Z,Westerlo,Genk,0:2,1:2,1,2,3,A,18,"18,30,87"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2025-01-25,19:45,2025-01-25T19:45:00Z,Club Brugge KV,Kortrijk,1:1,1:1,1,1,2,D,24,"24,42"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2025-01-26,15:00,2025-01-26T15:00:00Z,Beerschot VA,Royale Union SG,0:3,0:4,0,4,4,A,16,"16,18,36,65"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2025-01-26,17:30,2025-01-26T17:30:00Z,Anderlecht,KV Mechelen,2:0,4:1,4,1,5,H,24,"24,41,49,67,82"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2025-01-26,12:30,2025-01-26T12:30:00Z,St. Liege,Dender,1:0,1:0,1,0,1,H,3,3
+belgium1,Jupiler Pro League,Belgium,2024-2025,2025-01-26,18:15,2025-01-26T18:15:00Z,Leuven,Gent,0:0,0:0,0,0,0,D,,
+belgium1,Jupiler Pro League,Belgium,2024-2025,2025-01-31,19:45,2025-01-31T19:45:00Z,Leuven,KV Mechelen,1:0,1:0,1,0,1,H,6,6
+belgium1,Jupiler Pro League,Belgium,2024-2025,2025-02-01,17:15,2025-02-01T17:15:00Z,Cercle Brugge KSV,St. Liege,0:0,1:1,1,1,2,D,64,"64,98"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2025-02-01,19:45,2025-02-01T19:45:00Z,Genk,Beerschot VA,1:0,1:0,1,0,1,H,30,30
+belgium1,Jupiler Pro League,Belgium,2024-2025,2025-02-01,15:00,2025-02-01T15:00:00Z,Charleroi,Dender,3:0,5:0,5,0,5,H,8,"8,17,44,71,82"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2025-02-02,18:15,2025-02-02T18:15:00Z,Kortrijk,Westerlo,1:0,1:2,1,2,3,A,27,"27,67,89"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2025-02-02,12:30,2025-02-02T12:30:00Z,Antwerp,Club Brugge KV,0:1,2:1,2,1,3,H,23,"23,86,90"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2025-02-02,17:30,2025-02-02T17:30:00Z,Gent,Anderlecht,1:0,1:0,1,0,1,H,6,6
+belgium1,Jupiler Pro League,Belgium,2024-2025,2025-02-02,15:00,2025-02-02T15:00:00Z,Royale Union SG,St. Truiden,0:0,2:1,2,1,3,H,60,"60,76,96"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2025-02-07,19:45,2025-02-07T19:45:00Z,KV Mechelen,Gent,1:1,3:3,3,3,6,D,14,"14,28,46,54,84,94"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2025-02-08,15:00,2025-02-08T15:00:00Z,Club Brugge KV,Leuven,1:0,1:0,1,0,1,H,31,31
+belgium1,Jupiler Pro League,Belgium,2024-2025,2025-02-08,17:15,2025-02-08T17:15:00Z,Dender,St. Truiden,1:0,2:1,2,1,3,H,39,"39,52,53"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2025-02-08,19:45,2025-02-08T19:45:00Z,Genk,Cercle Brugge KSV,2:1,2:1,2,1,3,H,10,"10,18,40"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2025-02-09,17:30,2025-02-09T17:30:00Z,Westerlo,St. Liege,2:1,4:2,4,2,6,H,10,"10,17,31,46,89,93"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2025-02-09,12:30,2025-02-09T12:30:00Z,Anderlecht,Antwerp,0:0,2:0,2,0,2,H,58,"58,64"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2025-02-09,18:15,2025-02-09T18:15:00Z,Beerschot VA,Charleroi,1:0,1:1,1,1,2,D,32,"32,60"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2025-02-09,15:00,2025-02-09T15:00:00Z,Kortrijk,Royale Union SG,0:1,1:2,1,2,3,A,34,"34,66,91"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2025-02-14,19:45,2025-02-14T19:45:00Z,St. Liege,Genk,0:1,1:2,1,2,3,A,35,"35,78,99"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2025-02-15,17:15,2025-02-15T17:15:00Z,Antwerp,Kortrijk,2:0,2:1,2,1,3,H,22,"22,42,53"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2025-02-15,15:00,2025-02-15T15:00:00Z,Leuven,Dender,1:2,3:2,3,2,5,H,9,"9,30,39,89,92"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2025-02-15,19:45,2025-02-15T19:45:00Z,St. Truiden,Club Brugge KV,2:0,2:2,2,2,4,D,10,"10,20,72,90"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2025-02-16,18:15,2025-02-16T18:15:00Z,Cercle Brugge KSV,Westerlo,0:1,1:1,1,1,2,D,27,"27,72"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2025-02-16,12:30,2025-02-16T12:30:00Z,Gent,Beerschot VA,1:1,3:2,3,2,5,H,6,"6,10,55,67,90"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2025-02-16,15:00,2025-02-16T15:00:00Z,Royale Union SG,KV Mechelen,0:1,0:1,0,1,1,A,42,42
+belgium1,Jupiler Pro League,Belgium,2024-2025,2025-02-16,17:30,2025-02-16T17:30:00Z,Charleroi,Anderlecht,0:0,0:1,0,1,1,A,63,63
+belgium1,Jupiler Pro League,Belgium,2024-2025,2025-02-21,19:45,2025-02-21T19:45:00Z,KV Mechelen,St. Truiden,1:0,1:1,1,1,2,D,26,"26,91"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2025-02-22,19:45,2025-02-22T19:45:00Z,Antwerp,Leuven,0:0,2:2,2,2,4,D,47,"47,56,58,96"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2025-02-22,15:00,2025-02-22T15:00:00Z,Dender,Beerschot VA,0:0,0:0,0,0,0,D,,
+belgium1,Jupiler Pro League,Belgium,2024-2025,2025-02-22,17:15,2025-02-22T17:15:00Z,Westerlo,Charleroi,1:0,1:3,1,3,4,A,31,"31,56,62,93"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2025-02-23,18:15,2025-02-23T18:15:00Z,Kortrijk,Cercle Brugge KSV,1:0,1:1,1,1,2,D,13,"13,89"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2025-02-23,17:30,2025-02-23T17:30:00Z,Anderlecht,Royale Union SG,0:1,0:2,0,2,2,A,33,"33,70"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2025-02-23,12:30,2025-02-23T12:30:00Z,Club Brugge KV,St. Liege,0:0,1:2,1,2,3,A,51,"51,67,85"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2025-02-23,15:00,2025-02-23T15:00:00Z,Genk,Gent,0:0,0:0,0,0,0,D,,
+belgium1,Jupiler Pro League,Belgium,2024-2025,2025-02-28,19:45,2025-02-28T19:45:00Z,Charleroi,Genk,0:0,1:1,1,1,2,D,71,"71,89"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2025-03-01,19:45,2025-03-01T19:45:00Z,Royale Union SG,Dender,2:0,4:1,4,1,5,H,28,"28,32,53,75,86"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2025-03-01,15:00,2025-03-01T15:00:00Z,Gent,Club Brugge KV,0:1,1:1,1,1,2,D,29,"29,92"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2025-03-01,17:15,2025-03-01T17:15:00Z,St. Truiden,Kortrijk,2:1,4:2,4,2,6,H,11,"11,20,45,70,75,81"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2025-03-01,15:00,2025-03-01T15:00:00Z,Cercle Brugge KSV,Antwerp,0:0,0:0,0,0,0,D,,
+belgium1,Jupiler Pro League,Belgium,2024-2025,2025-03-02,15:00,2025-03-02T15:00:00Z,Beerschot VA,KV Mechelen,1:0,1:0,1,0,1,H,44,44
+belgium1,Jupiler Pro League,Belgium,2024-2025,2025-03-02,18:15,2025-03-02T18:15:00Z,Leuven,Westerlo,0:0,0:0,0,0,0,D,,
+belgium1,Jupiler Pro League,Belgium,2024-2025,2025-03-02,17:30,2025-03-02T17:30:00Z,St. Liege,Anderlecht,0:0,0:2,0,2,2,A,63,"63,88"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2025-03-07,19:45,2025-03-07T19:45:00Z,St. Truiden,Beerschot VA,1:0,2:0,2,0,2,H,17,"17,96"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2025-03-08,19:45,2025-03-08T19:45:00Z,Dender,Genk,0:0,0:1,0,1,1,A,100,100
+belgium1,Jupiler Pro League,Belgium,2024-2025,2025-03-08,17:15,2025-03-08T17:15:00Z,Charleroi,KV Mechelen,0:1,0:1,0,1,1,A,1,1
+belgium1,Jupiler Pro League,Belgium,2024-2025,2025-03-08,15:00,2025-03-08T15:00:00Z,Kortrijk,Leuven,1:0,2:0,2,0,2,H,44,"44,63"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2025-03-09,15:00,2025-03-09T15:00:00Z,Westerlo,Anderlecht,2:0,2:0,2,0,2,H,2,"2,22"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2025-03-09,12:30,2025-03-09T12:30:00Z,Cercle Brugge KSV,Club Brugge KV,0:3,1:3,1,3,4,A,26,"26,34,36,57"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2025-03-09,17:30,2025-03-09T17:30:00Z,Antwerp,Gent,0:0,0:1,0,1,1,A,83,83
+belgium1,Jupiler Pro League,Belgium,2024-2025,2025-03-09,18:15,2025-03-09T18:15:00Z,Royale Union SG,St. Liege,1:0,3:0,3,0,3,H,20,"20,55,82"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2025-03-15,19:45,2025-03-15T19:45:00Z,Genk,Royale Union SG,0:0,2:1,2,1,3,H,69,"69,83,89"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2025-03-16,17:30,2025-03-16T17:30:00Z,KV Mechelen,Dender,0:0,2:1,2,1,3,H,54,"54,65,73"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2025-03-16,12:30,2025-03-16T12:30:00Z,St. Liege,Antwerp,0:0,0:0,0,0,0,D,,
+belgium1,Jupiler Pro League,Belgium,2024-2025,2025-03-16,17:30,2025-03-16T17:30:00Z,Leuven,St. Truiden,1:1,3:2,3,2,5,H,13,"13,44,66,74,83"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2025-03-16,17:30,2025-03-16T17:30:00Z,Gent,Kortrijk,0:1,1:2,1,2,3,A,50,"50,70,93"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2025-03-16,17:30,2025-03-16T17:30:00Z,Club Brugge KV,Charleroi,1:1,4:2,4,2,6,H,3,"3,34,49,63,77,80"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2025-03-16,17:34,2025-03-16T17:34:00Z,Beerschot VA,Westerlo,0:1,1:2,1,2,3,A,52,"52,71,86"
+belgium1,Jupiler Pro League,Belgium,2024-2025,2025-03-16,17:30,2025-03-16T17:30:00Z,Anderlecht,Cercle Brugge KSV,1:0,3:0,3,0,3,H,6,"6,87,96"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-07-25,18:45,2025-07-25T18:45:00Z,Antwerp,Royale Union SG,1:0,1:1,1,1,2,D,36,"36,68"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-07-26,16:15,2025-07-26T16:15:00Z,Waregem,KV Mechelen,0:1,1:1,1,1,2,D,16,"16,99"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-07-26,14:00,2025-07-26T14:00:00Z,Dender,Cercle Brugge KSV,0:0,0:0,0,0,0,D,,
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-07-26,18:45,2025-07-26T18:45:00Z,RAAL La Louviere,St. Liege,0:2,0:2,0,2,2,A,5,"5,39"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-07-27,14:00,2025-07-27T14:00:00Z,Leuven,Charleroi,1:0,2:2,2,2,4,D,3,"3,79,90,94"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-07-27,16:30,2025-07-27T16:30:00Z,Club Brugge KV,Genk,0:1,2:1,2,1,3,H,9,"9,62,81"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-07-27,11:30,2025-07-27T11:30:00Z,Anderlecht,Westerlo,2:0,5:2,5,2,7,H,19,"19,37,46,58,65,70,91"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-07-27,17:15,2025-07-27T17:15:00Z,St. Truiden,Gent,0:0,3:1,3,1,4,H,77,"77,83,88,96"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-08-01,18:45,2025-08-01T18:45:00Z,KV Mechelen,Club Brugge KV,1:0,2:1,2,1,3,H,7,"7,51,68"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-08-02,18:45,2025-08-02T18:45:00Z,Gent,RAAL La Louviere,0:0,1:0,1,0,1,H,87,87
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-08-02,16:15,2025-08-02T16:15:00Z,St. Liege,Dender,0:0,1:1,1,1,2,D,65,"65,85"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-08-02,14:00,2025-08-02T14:00:00Z,Westerlo,Waregem,2:1,3:1,3,1,4,H,1,"1,11,30,82"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-08-03,11:30,2025-08-03T11:30:00Z,Genk,Antwerp,1:1,1:1,1,1,2,D,24,"24,28"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-08-03,17:15,2025-08-03T17:15:00Z,Charleroi,St. Truiden,1:1,1:1,1,1,2,D,24,"24,41"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-08-03,16:30,2025-08-03T16:30:00Z,Royale Union SG,Leuven,2:0,5:0,5,0,5,H,1,"1,4,48,59,71"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-08-03,14:00,2025-08-03T14:00:00Z,Cercle Brugge KSV,Anderlecht,0:1,0:2,0,2,2,A,8,"8,79"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-08-08,18:45,2025-08-08T18:45:00Z,St. Truiden,Dender,1:0,2:0,2,0,2,H,28,"28,53"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-08-09,18:45,2025-08-09T18:45:00Z,Gent,Royale Union SG,0:1,2:3,2,3,5,A,27,"27,51,73,81,95"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-08-09,14:00,2025-08-09T14:00:00Z,Club Brugge KV,Cercle Brugge KSV,0:0,2:0,2,0,2,H,59,"59,63"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-08-09,16:15,2025-08-09T16:15:00Z,Westerlo,KV Mechelen,0:0,0:1,0,1,1,A,84,84
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-08-10,17:15,2025-08-10T17:15:00Z,Antwerp,Leuven,1:0,3:1,3,1,4,H,36,"36,78,87,97"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-08-10,14:00,2025-08-10T14:00:00Z,Anderlecht,Waregem,0:1,2:3,2,3,5,A,30,"30,50,69,74,94"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-08-10,16:30,2025-08-10T16:30:00Z,St. Liege,Genk,1:0,2:1,2,1,3,H,37,"37,54,70"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-08-10,11:30,2025-08-10T11:30:00Z,RAAL La Louviere,Charleroi,1:0,1:0,1,0,1,H,16,16
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-08-15,18:45,2025-08-15T18:45:00Z,Leuven,Genk,1:2,1:2,1,2,3,A,14,"14,20,38"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-08-16,18:45,2025-08-16T18:45:00Z,Royale Union SG,St. Liege,1:0,3:0,3,0,3,H,23,"23,61,84"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-08-16,16:15,2025-08-16T16:15:00Z,KV Mechelen,Gent,1:0,1:1,1,1,2,D,17,"17,64"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-08-16,14:00,2025-08-16T14:00:00Z,Waregem,Club Brugge KV,0:0,0:1,0,1,1,A,92,92
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-08-17,17:15,2025-08-17T17:15:00Z,Cercle Brugge KSV,Westerlo,3:0,4:1,4,1,5,H,35,"35,37,46,70,92"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-08-17,16:30,2025-08-17T16:30:00Z,Charleroi,Antwerp,1:1,1:1,1,1,2,D,13,"13,34"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-08-17,11:30,2025-08-17T11:30:00Z,Dender,Anderlecht,0:0,0:2,0,2,2,A,71,"71,84"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-08-17,14:00,2025-08-17T14:00:00Z,St. Truiden,RAAL La Louviere,1:0,2:1,2,1,3,H,20,"20,70,91"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-08-23,16:15,2025-08-23T16:15:00Z,St. Liege,Cercle Brugge KSV,0:3,0:3,0,3,3,A,14,"14,45,48"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-08-23,18:45,2025-08-23T18:45:00Z,Waregem,St. Truiden,0:0,0:2,0,2,2,A,72,"72,81"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-08-24,11:30,2025-08-24T11:30:00Z,Antwerp,KV Mechelen,1:1,2:1,2,1,3,H,11,"11,27,80"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-08-24,17:15,2025-08-24T17:15:00Z,Dender,Leuven,0:0,0:1,0,1,1,A,71,71
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-08-24,16:30,2025-08-24T16:30:00Z,RAAL La Louviere,Royale Union SG,0:0,0:0,0,0,0,D,,
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-08-29,18:45,2025-08-29T18:45:00Z,Cercle Brugge KSV,St. Truiden,1:1,1:1,1,1,2,D,30,"30,38"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-08-30,14:00,2025-08-30T14:00:00Z,KV Mechelen,RAAL La Louviere,1:0,3:2,3,2,5,H,26,"26,69,86,90,95"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-08-30,16:15,2025-08-30T16:15:00Z,Westerlo,Antwerp,1:0,2:0,2,0,2,H,28,"28,75"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-08-30,18:45,2025-08-30T18:45:00Z,Charleroi,Dender,1:0,3:1,3,1,4,H,5,"5,50,67,88"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-08-31,17:15,2025-08-31T17:15:00Z,Genk,Waregem,2:2,3:2,3,2,5,H,2,"2,13,29,35,56"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-08-31,14:00,2025-08-31T14:00:00Z,Leuven,St. Liege,0:0,1:0,1,0,1,H,65,65
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-08-31,16:30,2025-08-31T16:30:00Z,Royale Union SG,Anderlecht,1:0,2:0,2,0,2,H,4,"4,91"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-08-31,11:30,2025-08-31T11:30:00Z,Gent,Club Brugge KV,0:0,1:1,1,1,2,D,53,"53,97"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-09-12,18:45,2025-09-12T18:45:00Z,St. Liege,KV Mechelen,0:0,1:1,1,1,2,D,59,"59,73"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-09-13,16:15,2025-09-13T16:15:00Z,Dender,Royale Union SG,0:0,0:1,0,1,1,A,87,87
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-09-13,14:00,2025-09-13T14:00:00Z,Waregem,Leuven,2:0,2:0,2,0,2,H,13,"13,38"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-09-13,18:45,2025-09-13T18:45:00Z,RAAL La Louviere,Club Brugge KV,1:0,1:0,1,0,1,H,24,24
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-09-14,16:30,2025-09-14T16:30:00Z,Anderlecht,Genk,0:0,1:1,1,1,2,D,57,"57,79"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-09-14,17:15,2025-09-14T17:15:00Z,St. Truiden,Westerlo,0:1,0:3,0,3,3,A,39,"39,50,58"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-09-14,14:00,2025-09-14T14:00:00Z,Cercle Brugge KSV,Charleroi,0:2,2:3,2,3,5,A,2,"2,39,54,56,87"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-09-14,11:30,2025-09-14T11:30:00Z,Antwerp,Gent,1:1,1:2,1,2,3,A,36,"36,47,47"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-09-17,18:30,2025-09-17T18:30:00Z,Genk,Charleroi,0:1,0:1,0,1,1,A,16,16
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-09-19,18:45,2025-09-19T18:45:00Z,Gent,Dender,1:0,3:0,3,0,3,H,6,"6,48,83"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-09-20,14:00,2025-09-20T14:00:00Z,Leuven,RAAL La Louviere,1:2,1:2,1,2,3,A,8,"8,16,27"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-09-20,16:15,2025-09-20T16:15:00Z,Charleroi,Waregem,1:0,1:2,1,2,3,A,15,"15,62,94"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-09-20,18:45,2025-09-20T18:45:00Z,Anderlecht,Antwerp,0:0,0:0,0,0,0,D,,
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-09-21,11:30,2025-09-21T11:30:00Z,Genk,Royale Union SG,0:1,1:2,1,2,3,A,10,"10,56,94"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-09-21,16:30,2025-09-21T16:30:00Z,Club Brugge KV,St. Truiden,1:0,2:0,2,0,2,H,45,"45,59"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-09-21,17:15,2025-09-21T17:15:00Z,KV Mechelen,Cercle Brugge KSV,0:0,0:0,0,0,0,D,,
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-09-21,14:00,2025-09-21T14:00:00Z,Westerlo,St. Liege,0:2,0:2,0,2,2,A,24,"24,40"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-09-23,18:30,2025-09-23T18:30:00Z,Anderlecht,Gent,0:0,1:0,1,0,1,H,68,68
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-09-24,18:30,2025-09-24T18:30:00Z,Club Brugge KV,Westerlo,1:2,5:5,5,5,10,D,1,"1,47,49,49,55,61,68,86,92,98"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-09-26,18:45,2025-09-26T18:45:00Z,Leuven,Anderlecht,0:0,1:1,1,1,2,D,55,"55,80"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-09-27,18:45,2025-09-27T18:45:00Z,Royale Union SG,Westerlo,0:0,2:0,2,0,2,H,63,"63,78"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-09-27,14:00,2025-09-27T14:00:00Z,Waregem,Antwerp,0:0,2:0,2,0,2,H,56,"56,84"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-09-27,16:15,2025-09-27T16:15:00Z,St. Liege,Club Brugge KV,1:1,1:2,1,2,3,A,8,"8,10,91"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-09-28,17:15,2025-09-28T17:15:00Z,Dender,RAAL La Louviere,0:0,0:0,0,0,0,D,,
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-09-28,14:00,2025-09-28T14:00:00Z,Cercle Brugge KSV,Gent,2:2,2:4,2,4,6,A,16,"16,22,43,46,69,87"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-09-28,11:30,2025-09-28T11:30:00Z,St. Truiden,Genk,1:0,1:2,1,2,3,A,4,"4,57,95"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-09-28,16:30,2025-09-28T16:30:00Z,Charleroi,KV Mechelen,0:2,0:2,0,2,2,A,36,"36,41"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-10-03,18:45,2025-10-03T18:45:00Z,Gent,Charleroi,1:1,2:1,2,1,3,H,9,"9,28,71"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-10-04,16:15,2025-10-04T16:15:00Z,RAAL La Louviere,Waregem,0:0,0:0,0,0,0,D,,
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-10-04,18:45,2025-10-04T18:45:00Z,Antwerp,Cercle Brugge KSV,1:1,1:1,1,1,2,D,28,"28,41"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-10-04,14:00,2025-10-04T14:00:00Z,KV Mechelen,St. Truiden,1:0,1:3,1,3,4,A,40,"40,74,87,95"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-10-05,17:15,2025-10-05T17:15:00Z,Westerlo,Leuven,1:0,2:0,2,0,2,H,19,"19,77"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-10-05,11:30,2025-10-05T11:30:00Z,Anderlecht,St. Liege,0:0,1:0,1,0,1,H,54,54
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-10-05,16:30,2025-10-05T16:30:00Z,Club Brugge KV,Royale Union SG,0:0,1:0,1,0,1,H,77,77
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-10-05,14:00,2025-10-05T14:00:00Z,Genk,Dender,1:1,2:1,2,1,3,H,10,"10,45,83"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-10-18,18:45,2025-10-18T18:45:00Z,Royale Union SG,Charleroi,1:1,3:1,3,1,4,H,16,"16,47,48,73"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-10-18,14:00,2025-10-18T14:00:00Z,RAAL La Louviere,Westerlo,0:0,0:0,0,0,0,D,,
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-10-18,16:15,2025-10-18T16:15:00Z,Leuven,Club Brugge KV,0:0,0:1,0,1,1,A,77,77
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-10-19,17:15,2025-10-19T17:15:00Z,Waregem,Gent,3:0,4:1,4,1,5,H,15,"15,25,41,78,81"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-10-19,14:00,2025-10-19T14:00:00Z,Dender,KV Mechelen,0:1,1:3,1,3,4,A,7,"7,62,91,97"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-10-19,11:30,2025-10-19T11:30:00Z,Cercle Brugge KSV,Genk,1:1,2:2,2,2,4,D,13,"13,43,57,68"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-10-19,16:30,2025-10-19T16:30:00Z,St. Truiden,Anderlecht,1:2,2:2,2,2,4,D,11,"11,18,19,76"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-10-20,13:00,2025-10-20T13:00:00Z,St. Liege,Antwerp,1:0,1:0,1,0,1,H,1,1
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-10-24,18:45,2025-10-24T18:45:00Z,Charleroi,Anderlecht,0:0,1:0,1,0,1,H,82,82
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-10-25,18:45,2025-10-25T18:45:00Z,Gent,St. Liege,3:0,4:0,4,0,4,H,7,"7,17,49,83"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-10-25,16:15,2025-10-25T16:15:00Z,KV Mechelen,Leuven,0:0,1:1,1,1,2,D,74,"74,95"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-10-25,14:00,2025-10-25T14:00:00Z,Westerlo,Dender,0:1,1:1,1,1,2,D,3,"3,65"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-10-26,12:30,2025-10-26T12:30:00Z,Antwerp,Club Brugge KV,0:1,0:1,0,1,1,A,12,12
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-10-26,17:30,2025-10-26T17:30:00Z,Genk,RAAL La Louviere,1:1,1:1,1,1,2,D,8,"8,41"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-10-26,18:15,2025-10-26T18:15:00Z,Royale Union SG,St. Truiden,0:0,2:0,2,0,2,H,64,"64,91"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-10-26,15:00,2025-10-26T15:00:00Z,Cercle Brugge KSV,Waregem,0:1,1:1,1,1,2,D,24,"24,68"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-10-31,19:45,2025-10-31T19:45:00Z,St. Liege,Charleroi,1:1,3:1,3,1,4,H,26,"26,40,47,58"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-11-01,15:00,2025-11-01T15:00:00Z,Waregem,Royale Union SG,0:2,1:4,1,4,5,A,38,"38,46,47,60,92"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-11-01,17:15,2025-11-01T17:15:00Z,Club Brugge KV,Dender,2:0,2:1,2,1,3,H,17,"17,29,91"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-11-01,19:45,2025-11-01T19:45:00Z,Anderlecht,KV Mechelen,2:1,3:1,3,1,4,H,12,"12,20,25,60"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-11-02,18:15,2025-11-02T18:15:00Z,RAAL La Louviere,Cercle Brugge KSV,1:0,2:1,2,1,3,H,24,"24,92,93"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-11-02,15:00,2025-11-02T15:00:00Z,Leuven,Gent,2:0,4:0,4,0,4,H,32,"32,43,63,80"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-11-02,17:30,2025-11-02T17:30:00Z,St. Truiden,Antwerp,1:0,1:0,1,0,1,H,16,16
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-11-02,12:30,2025-11-02T12:30:00Z,Westerlo,Genk,0:1,0:1,0,1,1,A,35,35
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-11-07,19:45,2025-11-07T19:45:00Z,Dender,Waregem,1:0,2:2,2,2,4,D,13,"13,59,67,86"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-11-08,17:15,2025-11-08T17:15:00Z,Charleroi,Westerlo,1:0,2:0,2,0,2,H,44,"44,70"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-11-08,19:45,2025-11-08T19:45:00Z,Antwerp,RAAL La Louviere,0:0,3:1,3,1,4,H,59,"59,63,72,86"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-11-08,15:00,2025-11-08T15:00:00Z,Cercle Brugge KSV,Leuven,1:0,1:2,1,2,3,A,37,"37,49,61"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-11-09,15:00,2025-11-09T15:00:00Z,St. Truiden,St. Liege,0:0,1:0,1,0,1,H,57,57
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-11-09,18:15,2025-11-09T18:15:00Z,KV Mechelen,Royale Union SG,0:0,1:1,1,1,2,D,85,"85,93"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-11-09,12:30,2025-11-09T12:30:00Z,Anderlecht,Club Brugge KV,1:0,1:0,1,0,1,H,6,6
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-11-09,17:30,2025-11-09T17:30:00Z,Gent,Genk,0:1,1:1,1,1,2,D,24,"24,56"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-11-21,19:45,2025-11-21T19:45:00Z,St. Liege,Waregem,0:0,0:0,0,0,0,D,,
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-11-22,17:15,2025-11-22T17:15:00Z,Westerlo,Gent,0:0,0:0,0,0,0,D,,
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-11-22,19:45,2025-11-22T19:45:00Z,Club Brugge KV,Charleroi,0:0,1:0,1,0,1,H,59,59
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-11-22,15:00,2025-11-22T15:00:00Z,Royale Union SG,Cercle Brugge KSV,1:0,2:0,2,0,2,H,41,"41,79"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-11-23,18:15,2025-11-23T18:15:00Z,Leuven,St. Truiden,1:2,1:2,1,2,3,A,21,"21,41,49"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-11-23,17:30,2025-11-23T17:30:00Z,RAAL La Louviere,Anderlecht,0:0,0:1,0,1,1,A,92,92
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-11-23,12:30,2025-11-23T12:30:00Z,Genk,KV Mechelen,0:1,0:1,0,1,1,A,35,35
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-11-23,15:00,2025-11-23T15:00:00Z,Antwerp,Dender,0:0,1:2,1,2,3,A,50,"50,76,88"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-11-28,19:45,2025-11-28T19:45:00Z,KV Mechelen,St. Liege,0:0,0:1,0,1,1,A,56,56
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-11-29,19:45,2025-11-29T19:45:00Z,Charleroi,RAAL La Louviere,0:0,0:0,0,0,0,D,,
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-11-29,15:00,2025-11-29T15:00:00Z,Dender,Westerlo,1:0,2:2,2,2,4,D,40,"40,50,56,64"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-11-29,17:15,2025-11-29T17:15:00Z,Waregem,Cercle Brugge KSV,1:0,1:1,1,1,2,D,26,"26,46"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-11-30,18:15,2025-11-30T18:15:00Z,Gent,St. Truiden,1:0,1:2,1,2,3,A,21,"21,59,66"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-11-30,12:30,2025-11-30T12:30:00Z,Club Brugge KV,Antwerp,0:0,0:1,0,1,1,A,88,88
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-11-30,15:00,2025-11-30T15:00:00Z,Genk,Leuven,0:0,2:1,2,1,3,H,50,"50,78,81"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-11-30,17:30,2025-11-30T17:30:00Z,Anderlecht,Royale Union SG,1:0,1:0,1,0,1,H,11,11
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-12-05,19:45,2025-12-05T19:45:00Z,RAAL La Louviere,Dender,1:1,1:2,1,2,3,A,11,"11,32,52"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-12-06,19:45,2025-12-06T19:45:00Z,St. Truiden,Club Brugge KV,2:1,3:2,3,2,5,H,16,"16,21,32,70,81"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-12-06,17:15,2025-12-06T17:15:00Z,Royale Union SG,Gent,0:1,1:1,1,1,2,D,4,"4,77"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-12-06,15:00,2025-12-06T15:00:00Z,Cercle Brugge KSV,St. Liege,0:2,1:2,1,2,3,A,32,"32,39,82"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-12-07,18:15,2025-12-07T18:15:00Z,Leuven,Waregem,1:1,1:1,1,1,2,D,8,"8,35"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-12-07,15:00,2025-12-07T15:00:00Z,Westerlo,Anderlecht,3:0,4:0,4,0,4,H,1,"1,34,44,57"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-12-07,12:30,2025-12-07T12:30:00Z,KV Mechelen,Charleroi,1:0,1:0,1,0,1,H,15,15
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-12-07,17:30,2025-12-07T17:30:00Z,Antwerp,Genk,2:0,3:0,3,0,3,H,8,"8,14,56"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-12-12,19:45,2025-12-12T19:45:00Z,St. Liege,Leuven,0:0,0:1,0,1,1,A,73,73
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-12-13,19:45,2025-12-13T19:45:00Z,Anderlecht,St. Truiden,0:0,2:1,2,1,3,H,53,"53,68,71"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-12-13,17:15,2025-12-13T17:15:00Z,Waregem,RAAL La Louviere,1:1,2:2,2,2,4,D,33,"33,51,76,93"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-12-13,15:00,2025-12-13T15:00:00Z,Cercle Brugge KSV,KV Mechelen,0:2,2:3,2,3,5,A,35,"35,39,47,49,98"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-12-14,17:30,2025-12-14T17:30:00Z,Charleroi,Royale Union SG,0:1,1:1,1,1,2,D,39,"39,81"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-12-14,15:00,2025-12-14T15:00:00Z,Dender,Club Brugge KV,1:1,1:5,1,5,6,A,23,"23,49,50,69,73,93"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-12-14,12:30,2025-12-14T12:30:00Z,Gent,Antwerp,0:1,0:2,0,2,2,A,30,"30,83"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-12-14,18:15,2025-12-14T18:15:00Z,Genk,Westerlo,0:1,1:1,1,1,2,D,13,"13,93"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-12-19,19:45,2025-12-19T19:45:00Z,Charleroi,Genk,1:1,2:2,2,2,4,D,14,"14,42,69,89"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-12-20,15:00,2025-12-20T15:00:00Z,Dender,St. Liege,0:1,0:1,0,1,1,A,1,1
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-12-20,17:15,2025-12-20T17:15:00Z,Westerlo,RAAL La Louviere,1:0,2:1,2,1,3,H,5,"5,88,90"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-12-20,19:45,2025-12-20T19:45:00Z,Royale Union SG,Waregem,1:0,2:0,2,0,2,H,36,"36,75"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-12-21,15:00,2025-12-21T15:00:00Z,St. Truiden,KV Mechelen,1:0,1:0,1,0,1,H,8,8
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-12-21,18:15,2025-12-21T18:15:00Z,Leuven,Cercle Brugge KSV,0:2,0:2,0,2,2,A,7,"7,19"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-12-21,12:30,2025-12-21T12:30:00Z,Club Brugge KV,Gent,1:0,2:1,2,1,3,H,21,"21,52,86"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-12-21,17:30,2025-12-21T17:30:00Z,Antwerp,Anderlecht,2:0,2:2,2,2,4,D,16,"16,19,49,87"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-12-26,19:45,2025-12-26T19:45:00Z,Anderlecht,Charleroi,1:2,1:2,1,2,3,A,12,"12,15,24"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-12-26,17:30,2025-12-26T17:30:00Z,St. Liege,St. Truiden,1:1,1:2,1,2,3,A,20,"20,35,63"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-12-26,12:30,2025-12-26T12:30:00Z,Genk,Club Brugge KV,1:3,3:5,3,5,8,A,13,"13,22,24,43,51,75,80,93"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-12-26,15:00,2025-12-26T15:00:00Z,Cercle Brugge KSV,Royale Union SG,1:1,1:1,1,1,2,D,17,"17,43"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-12-27,19:45,2025-12-27T19:45:00Z,Gent,Westerlo,2:0,2:0,2,0,2,H,18,"18,23"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-12-27,12:30,2025-12-27T12:30:00Z,Antwerp,Waregem,1:1,2:1,2,1,3,H,29,"29,43,60"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-12-27,17:15,2025-12-27T17:15:00Z,KV Mechelen,Dender,1:0,1:1,1,1,2,D,8,"8,61"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2025-12-27,15:00,2025-12-27T15:00:00Z,RAAL La Louviere,Leuven,0:0,0:0,0,0,0,D,,
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-01-17,15:00,2026-01-17T15:00:00Z,Club Brugge KV,RAAL La Louviere,2:0,2:3,2,3,5,A,23,"23,29,61,81,89"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-01-17,19:45,2026-01-17T19:45:00Z,Royale Union SG,KV Mechelen,1:0,1:0,1,0,1,H,35,35
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-01-17,15:00,2026-01-17T15:00:00Z,Waregem,Genk,0:0,2:1,2,1,3,H,74,"74,76,86"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-01-17,17:15,2026-01-17T17:15:00Z,Westerlo,Cercle Brugge KSV,0:2,0:2,0,2,2,A,6,"6,39"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-01-18,18:15,2026-01-18T18:15:00Z,St. Truiden,Leuven,1:0,1:0,1,0,1,H,9,9
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-01-18,15:00,2026-01-18T15:00:00Z,Dender,Antwerp,1:0,1:0,1,0,1,H,32,32
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-01-18,17:30,2026-01-18T17:30:00Z,Charleroi,St. Liege,2:0,2:0,2,0,2,H,6,"6,24"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-01-18,12:30,2026-01-18T12:30:00Z,Gent,Anderlecht,1:2,4:2,4,2,6,H,4,"4,37,43,81,84,94"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-01-23,19:45,2026-01-23T19:45:00Z,St. Liege,Gent,0:2,0:4,0,4,4,A,11,"11,31,84,88"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-01-24,19:45,2026-01-24T19:45:00Z,Leuven,Royale Union SG,0:0,0:0,0,0,0,D,,
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-01-24,17:15,2026-01-24T17:15:00Z,Club Brugge KV,Waregem,1:2,4:3,4,3,7,H,6,"6,38,40,46,60,78,80"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-01-24,15:00,2026-01-24T15:00:00Z,RAAL La Louviere,St. Truiden,0:0,1:2,1,2,3,A,59,"59,63,89"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-01-25,15:00,2026-01-25T15:00:00Z,Genk,Cercle Brugge KSV,1:0,1:1,1,1,2,D,17,"17,93"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-01-25,12:30,2026-01-25T12:30:00Z,Antwerp,Charleroi,0:1,0:2,0,2,2,A,9,"9,57"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-01-25,17:30,2026-01-25T17:30:00Z,Anderlecht,Dender,0:0,0:0,0,0,0,D,,
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-01-25,18:15,2026-01-25T18:15:00Z,KV Mechelen,Westerlo,0:1,1:1,1,1,2,D,16,"16,88"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-01-30,19:45,2026-01-30T19:45:00Z,RAAL La Louviere,Gent,0:0,1:1,1,1,2,D,56,"56,81"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-01-31,19:45,2026-01-31T19:45:00Z,St. Truiden,Charleroi,0:0,0:2,0,2,2,A,63,"63,85"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-01-31,17:15,2026-01-31T17:15:00Z,Waregem,Westerlo,0:1,0:1,0,1,1,A,18,18
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-01-31,15:00,2026-01-31T15:00:00Z,Cercle Brugge KSV,Antwerp,0:2,0:4,0,4,4,A,43,"43,49,51,59"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-02-01,18:15,2026-02-01T18:15:00Z,Leuven,KV Mechelen,1:0,2:2,2,2,4,D,33,"33,52,61,79"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-02-01,15:00,2026-02-01T15:00:00Z,Dender,Genk,0:2,1:2,1,2,3,A,3,"3,8,58"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-02-01,17:30,2026-02-01T17:30:00Z,Royale Union SG,Club Brugge KV,1:0,1:0,1,0,1,H,31,31
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-02-01,12:30,2026-02-01T12:30:00Z,St. Liege,Anderlecht,1:0,2:0,2,0,2,H,29,"29,48"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-02-06,19:45,2026-02-06T19:45:00Z,Westerlo,St. Truiden,0:3,0:4,0,4,4,A,10,"10,31,42,82"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-02-07,19:45,2026-02-07T19:45:00Z,Gent,Leuven,0:2,1:3,1,3,4,A,17,"17,25,54,70"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-02-07,15:00,2026-02-07T15:00:00Z,Waregem,Dender,0:0,1:0,1,0,1,H,81,81
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-02-07,17:15,2026-02-07T17:15:00Z,Charleroi,Cercle Brugge KSV,1:3,3:4,3,4,7,A,11,"11,17,28,34,58,68,80"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-02-08,12:30,2026-02-08T12:30:00Z,Genk,Anderlecht,0:0,2:0,2,0,2,H,68,"68,84"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-02-08,17:30,2026-02-08T17:30:00Z,Club Brugge KV,St. Liege,3:0,3:0,3,0,3,H,34,"34,45,47"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-02-08,15:00,2026-02-08T15:00:00Z,Royale Union SG,RAAL La Louviere,1:1,2:1,2,1,3,H,5,"5,46,82"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-02-08,18:15,2026-02-08T18:15:00Z,KV Mechelen,Antwerp,1:0,2:0,2,0,2,H,11,"11,65"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-02-13,19:45,2026-02-13T19:45:00Z,KV Mechelen,Genk,1:1,2:3,2,3,5,A,19,"19,26,49,61,76"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-02-14,15:00,2026-02-14T15:00:00Z,Leuven,Dender,2:1,3:2,3,2,5,H,7,"7,16,40,90,95"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-02-14,19:45,2026-02-14T19:45:00Z,St. Liege,Royale Union SG,1:0,1:1,1,1,2,D,15,"15,76"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-02-14,17:15,2026-02-14T17:15:00Z,Charleroi,Gent,0:1,2:3,2,3,5,A,11,"11,59,67,71,88"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-02-15,18:15,2026-02-15T18:15:00Z,St. Truiden,Waregem,2:2,3:2,3,2,5,H,18,"18,25,46,51,85"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-02-15,17:30,2026-02-15T17:30:00Z,Anderlecht,RAAL La Louviere,0:0,0:0,0,0,0,D,,
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-02-15,15:00,2026-02-15T15:00:00Z,Antwerp,Westerlo,0:1,0:2,0,2,2,A,16,"16,64"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-02-15,12:30,2026-02-15T12:30:00Z,Cercle Brugge KSV,Club Brugge KV,0:0,1:2,1,2,3,A,51,"51,54,71"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-02-20,19:45,2026-02-20T19:45:00Z,Gent,Cercle Brugge KSV,0:1,0:1,0,1,1,A,46,46
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-02-21,17:15,2026-02-21T17:15:00Z,Club Brugge KV,Leuven,0:0,2:1,2,1,3,H,53,"53,55,61"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-02-21,15:00,2026-02-21T15:00:00Z,Dender,St. Truiden,1:2,1:4,1,4,5,A,1,"1,24,34,67,87"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-02-21,19:45,2026-02-21T19:45:00Z,Royale Union SG,Antwerp,1:0,2:1,2,1,3,H,44,"44,51,90"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-02-22,12:30,2026-02-22T12:30:00Z,Genk,St. Liege,0:2,0:3,0,3,3,A,36,"36,45,74"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-02-22,17:30,2026-02-22T17:30:00Z,Waregem,Anderlecht,0:3,2:4,2,4,6,A,39,"39,41,43,53,85,91"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-02-22,15:00,2026-02-22T15:00:00Z,RAAL La Louviere,KV Mechelen,0:1,0:2,0,2,2,A,37,"37,49"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-02-22,18:15,2026-02-22T18:15:00Z,Westerlo,Charleroi,1:1,2:1,2,1,3,H,29,"29,41,92"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-02-27,19:45,2026-02-27T19:45:00Z,St. Liege,RAAL La Louviere,1:1,1:1,1,1,2,D,5,"5,24"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-02-28,15:00,2026-02-28T15:00:00Z,KV Mechelen,Waregem,1:0,2:1,2,1,3,H,7,"7,71,95"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-02-28,17:15,2026-02-28T17:15:00Z,Antwerp,St. Truiden,0:0,1:0,1,0,1,H,51,51
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-02-28,19:45,2026-02-28T19:45:00Z,Anderlecht,Leuven,1:1,5:1,5,1,6,H,7,"7,29,47,52,71,94"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-03-01,15:00,2026-03-01T15:00:00Z,Westerlo,Royale Union SG,0:0,0:0,0,0,0,D,,
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-03-01,12:30,2026-03-01T12:30:00Z,Genk,Gent,1:0,3:0,3,0,3,H,4,"4,48,91"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-03-01,17:30,2026-03-01T17:30:00Z,Charleroi,Club Brugge KV,1:0,1:2,1,2,3,A,35,"35,74,100"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-03-01,18:15,2026-03-01T18:15:00Z,Cercle Brugge KSV,Dender,0:0,0:0,0,0,0,D,,
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-03-06,19:45,2026-03-06T19:45:00Z,RAAL La Louviere,Antwerp,0:0,0:0,0,0,0,D,,
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-03-07,15:00,2026-03-07T15:00:00Z,Leuven,Westerlo,0:1,0:1,0,1,1,A,4,4
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-03-07,19:45,2026-03-07T19:45:00Z,Royale Union SG,Genk,1:0,2:1,2,1,3,H,15,"15,52,68"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-03-07,17:15,2026-03-07T17:15:00Z,Dender,Charleroi,2:1,2:2,2,2,4,D,6,"6,21,39,78"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-03-08,18:15,2026-03-08T18:15:00Z,St. Truiden,Cercle Brugge KSV,1:0,2:1,2,1,3,H,24,"24,57,81"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-03-08,12:30,2026-03-08T12:30:00Z,Club Brugge KV,Anderlecht,1:1,2:2,2,2,4,D,36,"36,42,53,85"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-03-08,15:00,2026-03-08T15:00:00Z,Gent,KV Mechelen,2:0,3:1,3,1,4,H,31,"31,47,69,83"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-03-08,17:30,2026-03-08T17:30:00Z,Waregem,St. Liege,0:0,0:1,0,1,1,A,87,87
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-03-13,19:45,2026-03-13T19:45:00Z,Gent,Waregem,1:0,2:0,2,0,2,H,38,"38,68"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-03-14,17:15,2026-03-14T17:15:00Z,Royale Union SG,Dender,0:0,2:0,2,0,2,H,59,"59,80"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-03-14,15:00,2026-03-14T15:00:00Z,Charleroi,Leuven,0:0,0:2,0,2,2,A,70,"70,74"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-03-14,19:45,2026-03-14T19:45:00Z,Westerlo,Club Brugge KV,0:2,1:2,1,2,3,A,6,"6,35,64"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-03-15,17:30,2026-03-15T17:30:00Z,KV Mechelen,Anderlecht,0:0,1:0,1,0,1,H,91,91
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-03-15,12:30,2026-03-15T12:30:00Z,Genk,St. Truiden,1:0,1:0,1,0,1,H,20,20
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-03-15,18:15,2026-03-15T18:15:00Z,Cercle Brugge KSV,RAAL La Louviere,0:1,1:3,1,3,4,A,6,"6,59,70,76"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-03-15,15:00,2026-03-15T15:00:00Z,Antwerp,St. Liege,0:0,1:1,1,1,2,D,79,"79,90"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-03-22,17:30,2026-03-22T17:30:00Z,St. Truiden,Royale Union SG,0:2,1:3,1,3,4,A,23,"23,27,56,79"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-03-22,17:30,2026-03-22T17:30:00Z,RAAL La Louviere,Genk,2:3,5:5,5,5,10,D,6,"6,15,37,43,48,50,68,86,95,96"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-03-22,17:30,2026-03-22T17:30:00Z,Dender,Gent,1:1,1:3,1,3,4,A,11,"11,14,65,89"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-03-22,17:30,2026-03-22T17:30:00Z,Club Brugge KV,KV Mechelen,3:0,4:1,4,1,5,H,2,"2,23,37,55,71"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-03-22,17:30,2026-03-22T17:30:00Z,Leuven,Antwerp,0:0,1:0,1,0,1,H,90,90
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-03-22,17:30,2026-03-22T17:30:00Z,Waregem,Charleroi,1:0,1:0,1,0,1,H,41,41
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-03-22,17:30,2026-03-22T17:30:00Z,Anderlecht,Cercle Brugge KSV,1:3,2:3,2,3,5,A,10,"10,25,28,35,91"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-03-22,17:30,2026-03-22T17:30:00Z,St. Liege,Westerlo,0:0,0:0,0,0,0,D,,
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-04-03,18:45,2026-04-03T18:45:00Z,Antwerp,Genk,0:1,1:2,1,2,3,A,47,"47,51,86"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-04-04,16:15,2026-04-04T16:15:00Z,Leuven,St. Liege,0:0,1:3,1,3,4,A,48,"48,65,80,97"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-04-04,14:00,2026-04-04T14:00:00Z,Waregem,Cercle Brugge KSV,0:1,2:2,2,2,4,D,28,"28,59,71,77"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-04-04,18:45,2026-04-04T18:45:00Z,Royale Union SG,St. Truiden,0:0,1:0,1,0,1,H,62,62
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-04-05,16:30,2026-04-05T16:30:00Z,Westerlo,Charleroi,1:0,2:0,2,0,2,H,34,"34,79"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-04-06,14:00,2026-04-06T14:00:00Z,RAAL La Louviere,Dender,0:0,0:1,0,1,1,A,68,68
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-04-06,16:30,2026-04-06T16:30:00Z,Gent,KV Mechelen,1:0,1:1,1,1,2,D,15,"15,95"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-04-06,11:30,2026-04-06T11:30:00Z,Club Brugge KV,Anderlecht,3:0,4:2,4,2,6,H,15,"15,29,37,55,91,94"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-04-10,18:45,2026-04-10T18:45:00Z,Charleroi,Antwerp,1:0,2:1,2,1,3,H,30,"30,63,94"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-04-11,14:00,2026-04-11T14:00:00Z,Cercle Brugge KSV,RAAL La Louviere,2:0,3:0,3,0,3,H,2,"2,47,89"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-04-11,16:15,2026-04-11T16:15:00Z,St. Liege,Westerlo,0:1,1:2,1,2,3,A,10,"10,76,85"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-04-11,18:45,2026-04-11T18:45:00Z,St. Truiden,Club Brugge KV,1:0,1:2,1,2,3,A,22,"22,48,80"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-04-12,14:00,2026-04-12T14:00:00Z,Genk,Leuven,0:0,0:0,0,0,0,D,,
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-04-12,16:30,2026-04-12T16:30:00Z,Anderlecht,Gent,0:1,3:1,3,1,4,H,22,"22,79,93,96"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-04-12,11:30,2026-04-12T11:30:00Z,KV Mechelen,Royale Union SG,0:1,0:1,0,1,1,A,47,47
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-04-12,17:15,2026-04-12T17:15:00Z,Dender,Waregem,0:0,1:2,1,2,3,A,48,"48,55,62"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-04-18,18:45,2026-04-18T18:45:00Z,KV Mechelen,Anderlecht,1:0,1:2,1,2,3,A,53,"53,62,71"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-04-18,14:00,2026-04-18T14:00:00Z,Antwerp,Leuven,0:0,2:0,2,0,2,H,51,"51,89"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-04-18,16:15,2026-04-18T16:15:00Z,Westerlo,Genk,0:0,1:2,1,2,3,A,68,"68,71,77"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-04-18,16:15,2026-04-18T16:15:00Z,Charleroi,St. Liege,0:0,1:2,1,2,3,A,62,"62,68,93"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-04-19,11:30,2026-04-19T11:30:00Z,Gent,St. Truiden,0:0,0:0,0,0,0,D,,
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-04-19,16:30,2026-04-19T16:30:00Z,Royale Union SG,Club Brugge KV,1:1,2:1,2,1,3,H,15,"15,29,81"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-04-19,17:15,2026-04-19T17:15:00Z,RAAL La Louviere,Waregem,0:1,0:2,0,2,2,A,30,"30,95"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-04-19,14:00,2026-04-19T14:00:00Z,Dender,Cercle Brugge KSV,1:1,1:4,1,4,5,A,2,"2,46,47,54,61"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-04-21,18:30,2026-04-21T18:30:00Z,Genk,Charleroi,0:1,1:1,1,1,2,D,13,"13,86"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-04-21,18:30,2026-04-21T18:30:00Z,Leuven,Westerlo,0:0,0:2,0,2,2,A,62,"62,67"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-04-21,18:30,2026-04-21T18:30:00Z,St. Liege,Antwerp,0:0,1:2,1,2,3,A,47,"47,66,78"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-04-22,18:30,2026-04-22T18:30:00Z,Club Brugge KV,KV Mechelen,1:1,6:1,6,1,7,H,4,"4,10,46,56,60,78,95"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-04-22,18:30,2026-04-22T18:30:00Z,Royale Union SG,Gent,0:0,0:0,0,0,0,D,,
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-04-23,18:30,2026-04-23T18:30:00Z,Lommel SK,RFC Liege,2:0,3:0,3,0,3,H,12,"12,17,50"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-04-23,18:30,2026-04-23T18:30:00Z,St. Truiden,Anderlecht,0:0,2:0,2,0,2,H,75,"75,92"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-04-23,18:30,2026-04-23T18:30:00Z,Patro Eisden,Beerschot VA,1:0,1:1,1,1,2,D,18,"18,93"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-04-24,18:45,2026-04-24T18:45:00Z,Cercle Brugge KSV,Dender,1:0,2:1,2,1,3,H,29,"29,69,84"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-04-25,18:45,2026-04-25T18:45:00Z,Westerlo,Antwerp,0:3,2:4,2,4,6,A,25,"25,28,44,58,60,87"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-04-25,16:15,2026-04-25T16:15:00Z,Genk,St. Liege,0:0,1:1,1,1,2,D,73,"73,90"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-04-25,14:00,2026-04-25T14:00:00Z,Leuven,Charleroi,0:0,0:2,0,2,2,A,53,"53,69"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-04-26,11:30,2026-04-26T11:30:00Z,Gent,Club Brugge KV,0:1,0:2,0,2,2,A,4,"4,89"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-04-26,14:00,2026-04-26T14:00:00Z,KV Mechelen,St. Truiden,1:1,1:4,1,4,5,A,26,"26,44,49,63,75"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-04-26,17:15,2026-04-26T17:15:00Z,Waregem,RAAL La Louviere,2:0,4:0,4,0,4,H,13,"13,25,64,74"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-04-26,16:30,2026-04-26T16:30:00Z,Anderlecht,Royale Union SG,1:2,1:3,1,3,4,A,17,"17,25,32,65"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-04-27,18:30,2026-04-27T18:30:00Z,RFC Liege,Lommel SK,1:2,1:2,1,2,3,A,8,"8,18,29"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-05-01,18:45,2026-05-01T18:45:00Z,Cercle Brugge KSV,Waregem,1:0,2:3,2,3,5,A,21,"21,57,65,67,88"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-05-02,14:00,2026-05-02T14:00:00Z,Westerlo,Leuven,0:3,3:3,3,3,6,D,10,"10,15,41,50,52,68"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-05-02,18:45,2026-05-02T18:45:00Z,St. Truiden,Royale Union SG,0:0,2:1,2,1,3,H,86,"86,92,100"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-05-02,16:15,2026-05-02T16:15:00Z,Charleroi,Genk,0:0,2:0,2,0,2,H,55,"55,69"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-05-02,18:00,2026-05-02T18:00:00Z,Lommel SK,Beerschot VA,2:1,3:1,3,1,4,H,14,"14,15,24,85"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-05-03,11:30,2026-05-03T11:30:00Z,KV Mechelen,Gent,1:0,1:0,1,0,1,H,16,16
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-05-03,14:00,2026-05-03T14:00:00Z,Antwerp,St. Liege,0:3,0:5,0,5,5,A,33,"33,38,42,48,62"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-05-03,17:15,2026-05-03T17:15:00Z,Dender,RAAL La Louviere,2:1,2:1,2,1,3,H,31,"31,34,44"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-05-03,16:30,2026-05-03T16:30:00Z,Anderlecht,Club Brugge KV,0:1,1:3,1,3,4,A,8,"8,59,61,83"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-05-08,18:45,2026-05-08T18:45:00Z,St. Liege,Leuven,0:1,2:1,2,1,3,H,40,"40,47,69"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-05-09,16:15,2026-05-09T16:15:00Z,Beerschot VA,Lommel SK,0:0,1:3,1,3,4,A,48,"48,74,76,83"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-05-09,14:00,2026-05-09T14:00:00Z,RAAL La Louviere,Cercle Brugge KSV,0:1,4:1,4,1,5,H,34,"34,51,55,69,76"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-05-09,14:00,2026-05-09T14:00:00Z,Waregem,Dender,2:1,2:1,2,1,3,H,25,"25,41,47"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-05-09,18:45,2026-05-09T18:45:00Z,Club Brugge KV,St. Truiden,1:0,2:0,2,0,2,H,13,"13,52"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-05-10,14:00,2026-05-10T14:00:00Z,Antwerp,Charleroi,0:1,0:1,0,1,1,A,41,41
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-05-10,11:30,2026-05-10T11:30:00Z,Gent,Anderlecht,1:1,1:1,1,1,2,D,11,"11,44"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-05-10,16:30,2026-05-10T16:30:00Z,Royale Union SG,KV Mechelen,1:0,3:0,3,0,3,H,11,"11,61,91"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-05-10,17:15,2026-05-10T17:15:00Z,Genk,Westerlo,0:0,3:0,3,0,3,H,64,"64,69,84"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-05-15,18:45,2026-05-15T18:45:00Z,Leuven,Antwerp,2:0,3:0,3,0,3,H,34,"34,44,53"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-05-16,14:00,2026-05-16T14:00:00Z,Charleroi,Westerlo,0:0,0:1,0,1,1,A,85,85
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-05-16,16:15,2026-05-16T16:15:00Z,St. Liege,Genk,0:0,0:0,0,0,0,D,,
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-05-16,18:45,2026-05-16T18:45:00Z,St. Truiden,Gent,0:1,1:1,1,1,2,D,45,"45,69"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-05-17,16:30,2026-05-17T16:30:00Z,Club Brugge KV,Royale Union SG,3:0,5:0,5,0,5,H,31,"31,37,46,87,94"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-05-17,14:00,2026-05-17T14:00:00Z,Lommel SK,Dender,0:1,3:2,3,2,5,H,34,"34,55,83,86,96"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-05-17,11:30,2026-05-17T11:30:00Z,Anderlecht,KV Mechelen,1:1,2:2,2,2,4,D,15,"15,17,60,91"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-05-19,18:30,2026-05-19T18:30:00Z,Westerlo,St. Liege,1:2,1:2,1,2,3,A,12,"12,18,41"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-05-19,18:30,2026-05-19T18:30:00Z,Genk,Antwerp,0:0,0:0,0,0,0,D,,
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-05-19,18:30,2026-05-19T18:30:00Z,Charleroi,Leuven,0:1,1:1,1,1,2,D,20,"20,48"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-05-21,18:30,2026-05-21T18:30:00Z,KV Mechelen,Club Brugge KV,0:1,2:2,2,2,4,D,17,"17,49,51,87"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-05-21,18:30,2026-05-21T18:30:00Z,Gent,Royale Union SG,0:0,0:0,0,0,0,D,,
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-05-21,18:30,2026-05-21T18:30:00Z,Anderlecht,St. Truiden,2:0,3:1,3,1,4,H,20,"20,47,77,92"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-05-23,18:45,2026-05-23T18:45:00Z,Antwerp,Westerlo,1:0,2:0,2,0,2,H,47,"47,69"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-05-23,18:45,2026-05-23T18:45:00Z,Leuven,Genk,0:2,0:2,0,2,2,A,16,"16,33"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-05-23,16:15,2026-05-23T16:15:00Z,Dender,Lommel SK,0:0,0:0,0,0,0,D,,
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-05-23,18:45,2026-05-23T18:45:00Z,St. Liege,Charleroi,0:0,0:2,0,2,2,A,75,"75,86"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-05-24,16:30,2026-05-24T16:30:00Z,Royale Union SG,Anderlecht,4:0,5:1,5,1,6,H,18,"18,21,32,42,59,75"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-05-24,16:30,2026-05-24T16:30:00Z,St. Truiden,KV Mechelen,2:0,3:0,3,0,3,H,24,"24,48,71"
+belgium1,Jupiler Pro League,Belgium,2025-2026,2026-05-24,16:30,2026-05-24T16:30:00Z,Club Brugge KV,Gent,3:0,5:0,5,0,5,H,21,"21,33,41,53,79"

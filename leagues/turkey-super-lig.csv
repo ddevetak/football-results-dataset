@@ -1,0 +1,1029 @@
+league,league_name,country,season,match_date,time,kickoff_utc,home_team,away_team,ht_result,ft_result,home_goals,away_goals,total_goals,result,first_goal_time,all_goal_times
+turkey1,Super Lig,Turkey,2023-2024,2023-08-11,18:00,2023-08-11T18:00:00Z,Trabzonspor,Antalyaspor,1:0,1:0,1,0,1,H,9,9
+turkey1,Super Lig,Turkey,2023-2024,2023-08-12,16:15,2023-08-12T16:15:00Z,Kasimpasa,Ankaragucu,1:0,3:2,3,2,5,H,30,"30,69,73,78,93"
+turkey1,Super Lig,Turkey,2023-2024,2023-08-12,18:45,2023-08-12T18:45:00Z,Kayserispor,Galatasaray,0:0,0:0,0,0,0,D,,
+turkey1,Super Lig,Turkey,2023-2024,2023-08-12,16:15,2023-08-12T16:15:00Z,Konyaspor,Istanbulspor AS,0:1,1:1,1,1,2,D,6,"6,86"
+turkey1,Super Lig,Turkey,2023-2024,2023-08-12,18:45,2023-08-12T18:45:00Z,Pendikspor,Hatayspor,0:2,1:5,1,5,6,A,3,"3,23,46,57,85,93"
+turkey1,Super Lig,Turkey,2023-2024,2023-08-13,18:45,2023-08-13T18:45:00Z,Fenerbahce,Gaziantep,2:1,2:1,2,1,3,H,3,"3,19,50"
+turkey1,Super Lig,Turkey,2023-2024,2023-08-13,16:15,2023-08-13T16:15:00Z,Sivasspor,Samsunspor,1:0,1:1,1,1,2,D,11,"11,78"
+turkey1,Super Lig,Turkey,2023-2024,2023-08-13,18:45,2023-08-13T18:45:00Z,Adana Demirspor,Rizespor,1:0,2:1,2,1,3,H,27,"27,87,91"
+turkey1,Super Lig,Turkey,2023-2024,2023-08-14,18:00,2023-08-14T18:00:00Z,Alanyaspor,Basaksehir,1:0,2:0,2,0,2,H,49,"49,96"
+turkey1,Super Lig,Turkey,2023-2024,2023-08-14,18:00,2023-08-14T18:00:00Z,Karagumruk,Besiktas,0:0,0:1,0,1,1,A,85,85
+turkey1,Super Lig,Turkey,2023-2024,2023-08-18,18:00,2023-08-18T18:00:00Z,Istanbulspor AS,Kayserispor,0:0,1:1,1,1,2,D,77,"77,81"
+turkey1,Super Lig,Turkey,2023-2024,2023-08-18,18:00,2023-08-18T18:00:00Z,Antalyaspor,Konyaspor,0:0,1:1,1,1,2,D,60,"60,87"
+turkey1,Super Lig,Turkey,2023-2024,2023-08-19,16:15,2023-08-19T16:15:00Z,Rizespor,Alanyaspor,0:0,0:0,0,0,0,D,,
+turkey1,Super Lig,Turkey,2023-2024,2023-08-19,18:45,2023-08-19T18:45:00Z,Hatayspor,Kasimpasa,0:0,0:0,0,0,0,D,,
+turkey1,Super Lig,Turkey,2023-2024,2023-08-19,18:45,2023-08-19T18:45:00Z,Galatasaray,Trabzonspor,1:0,2:0,2,0,2,H,23,"23,93"
+turkey1,Super Lig,Turkey,2023-2024,2023-08-20,18:45,2023-08-20T18:45:00Z,Besiktas,Pendikspor,1:0,1:1,1,1,2,D,12,"12,94"
+turkey1,Super Lig,Turkey,2023-2024,2023-08-20,16:15,2023-08-20T16:15:00Z,Basaksehir,Karagumruk,0:2,0:2,0,2,2,A,6,"6,30"
+turkey1,Super Lig,Turkey,2023-2024,2023-08-20,18:45,2023-08-20T18:45:00Z,Gaziantep,Sivasspor,0:2,1:3,1,3,4,A,12,"12,44,50,84"
+turkey1,Super Lig,Turkey,2023-2024,2023-08-21,18:00,2023-08-21T18:00:00Z,Ankaragucu,Adana Demirspor,1:1,1:1,1,1,2,D,26,"26,42"
+turkey1,Super Lig,Turkey,2023-2024,2023-08-21,18:00,2023-08-21T18:00:00Z,Samsunspor,Fenerbahce,0:0,0:2,0,2,2,A,62,"62,98"
+turkey1,Super Lig,Turkey,2023-2024,2023-08-25,18:00,2023-08-25T18:00:00Z,Konyaspor,Gaziantep,0:0,2:0,2,0,2,H,68,"68,94"
+turkey1,Super Lig,Turkey,2023-2024,2023-08-26,18:45,2023-08-26T18:45:00Z,Sivasspor,Antalyaspor,1:1,1:1,1,1,2,D,10,"10,36"
+turkey1,Super Lig,Turkey,2023-2024,2023-08-26,16:15,2023-08-26T16:15:00Z,Trabzonspor,Rizespor,0:2,2:3,2,3,5,A,20,"20,43,58,66,83"
+turkey1,Super Lig,Turkey,2023-2024,2023-08-26,16:15,2023-08-26T16:15:00Z,Kasimpasa,Pendikspor,0:1,1:1,1,1,2,D,51,"51,81"
+turkey1,Super Lig,Turkey,2023-2024,2023-08-27,18:45,2023-08-27T18:45:00Z,Alanyaspor,Hatayspor,0:0,0:0,0,0,0,D,,
+turkey1,Super Lig,Turkey,2023-2024,2023-08-27,16:15,2023-08-27T16:15:00Z,Karagumruk,Ankaragucu,1:0,1:1,1,1,2,D,44,"44,57"
+turkey1,Super Lig,Turkey,2023-2024,2023-08-27,16:15,2023-08-27T16:15:00Z,Kayserispor,Samsunspor,2:1,2:1,2,1,3,H,16,"16,22,38"
+turkey1,Super Lig,Turkey,2023-2024,2023-09-01,18:00,2023-09-01T18:00:00Z,Kasimpasa,Trabzonspor,0:3,1:5,1,5,6,A,15,"15,28,49,64,82,85"
+turkey1,Super Lig,Turkey,2023-2024,2023-09-01,18:00,2023-09-01T18:00:00Z,Rizespor,Karagumruk,1:0,1:0,1,0,1,H,46,46
+turkey1,Super Lig,Turkey,2023-2024,2023-09-02,18:45,2023-09-02T18:45:00Z,Antalyaspor,Kayserispor,1:1,1:1,1,1,2,D,34,"34,44"
+turkey1,Super Lig,Turkey,2023-2024,2023-09-02,16:15,2023-09-02T16:15:00Z,Pendikspor,Alanyaspor,0:0,1:1,1,1,2,D,88,"88,93"
+turkey1,Super Lig,Turkey,2023-2024,2023-09-02,18:45,2023-09-02T18:45:00Z,Gaziantep,Galatasaray,0:1,0:3,0,3,3,A,5,"5,64,73"
+turkey1,Super Lig,Turkey,2023-2024,2023-09-02,16:15,2023-09-02T16:15:00Z,Basaksehir,Konyaspor,0:0,0:1,0,1,1,A,53,53
+turkey1,Super Lig,Turkey,2023-2024,2023-09-03,18:45,2023-09-03T18:45:00Z,Ankaragucu,Fenerbahce,0:0,0:1,0,1,1,A,60,60
+turkey1,Super Lig,Turkey,2023-2024,2023-09-03,16:15,2023-09-03T16:15:00Z,Besiktas,Sivasspor,2:0,2:0,2,0,2,H,25,"25,40"
+turkey1,Super Lig,Turkey,2023-2024,2023-09-03,18:45,2023-09-03T18:45:00Z,Hatayspor,Adana Demirspor,0:1,3:3,3,3,6,D,41,"41,52,73,75,83,89"
+turkey1,Super Lig,Turkey,2023-2024,2023-09-16,17:00,2023-09-16T17:00:00Z,Adana Demirspor,Pendikspor,2:0,3:0,3,0,3,H,15,"15,41,88"
+turkey1,Super Lig,Turkey,2023-2024,2023-09-16,14:00,2023-09-16T14:00:00Z,Konyaspor,Rizespor,1:0,1:2,1,2,3,A,35,"35,89,92"
+turkey1,Super Lig,Turkey,2023-2024,2023-09-16,14:00,2023-09-16T14:00:00Z,Kayserispor,Gaziantep,1:0,2:0,2,0,2,H,6,"6,89"
+turkey1,Super Lig,Turkey,2023-2024,2023-09-16,17:00,2023-09-16T17:00:00Z,Galatasaray,Samsunspor,3:0,4:2,4,2,6,H,7,"7,29,42,46,60,67"
+turkey1,Super Lig,Turkey,2023-2024,2023-09-17,14:00,2023-09-17T14:00:00Z,Fenerbahce,Antalyaspor,1:1,3:2,3,2,5,H,31,"31,46,56,64,80"
+turkey1,Super Lig,Turkey,2023-2024,2023-09-17,17:00,2023-09-17T17:00:00Z,Trabzonspor,Besiktas,2:0,3:0,3,0,3,H,29,"29,41,61"
+turkey1,Super Lig,Turkey,2023-2024,2023-09-17,17:00,2023-09-17T17:00:00Z,Alanyaspor,Kasimpasa,2:1,3:3,3,3,6,D,18,"18,24,47,51,79,87"
+turkey1,Super Lig,Turkey,2023-2024,2023-09-17,14:00,2023-09-17T14:00:00Z,Istanbulspor AS,Basaksehir,0:0,0:2,0,2,2,A,52,"52,90"
+turkey1,Super Lig,Turkey,2023-2024,2023-09-18,17:00,2023-09-18T17:00:00Z,Sivasspor,Ankaragucu,1:1,1:3,1,3,4,A,18,"18,31,66,95"
+turkey1,Super Lig,Turkey,2023-2024,2023-09-18,17:00,2023-09-18T17:00:00Z,Karagumruk,Hatayspor,0:0,0:0,0,0,0,D,,
+turkey1,Super Lig,Turkey,2023-2024,2023-09-22,17:00,2023-09-22T17:00:00Z,Gaziantep,Istanbulspor AS,0:0,2:0,2,0,2,H,74,"74,95"
+turkey1,Super Lig,Turkey,2023-2024,2023-09-23,14:00,2023-09-23T14:00:00Z,Pendikspor,Karagumruk,1:0,1:1,1,1,2,D,47,"47,91"
+turkey1,Super Lig,Turkey,2023-2024,2023-09-23,17:00,2023-09-23T17:00:00Z,Basaksehir,Galatasaray,0:1,1:2,1,2,3,A,43,"43,50,64"
+turkey1,Super Lig,Turkey,2023-2024,2023-09-23,14:00,2023-09-23T14:00:00Z,Rizespor,Sivasspor,1:1,1:1,1,1,2,D,7,"7,35"
+turkey1,Super Lig,Turkey,2023-2024,2023-09-23,17:00,2023-09-23T17:00:00Z,Antalyaspor,Samsunspor,2:0,2:0,2,0,2,H,10,"10,18"
+turkey1,Super Lig,Turkey,2023-2024,2023-09-24,17:00,2023-09-24T17:00:00Z,Alanyaspor,Fenerbahce,0:1,0:1,0,1,1,A,43,43
+turkey1,Super Lig,Turkey,2023-2024,2023-09-24,17:00,2023-09-24T17:00:00Z,Kasimpasa,Adana Demirspor,1:0,2:1,2,1,3,H,25,"25,51,80"
+turkey1,Super Lig,Turkey,2023-2024,2023-09-24,14:00,2023-09-24T14:00:00Z,Besiktas,Kayserispor,0:0,2:1,2,1,3,H,46,"46,56,62"
+turkey1,Super Lig,Turkey,2023-2024,2023-09-24,14:00,2023-09-24T14:00:00Z,Ankaragucu,Konyaspor,1:1,1:1,1,1,2,D,3,"3,28"
+turkey1,Super Lig,Turkey,2023-2024,2023-09-25,17:00,2023-09-25T17:00:00Z,Hatayspor,Trabzonspor,0:1,3:2,3,2,5,H,44,"44,62,72,88,97"
+turkey1,Super Lig,Turkey,2023-2024,2023-09-26,17:00,2023-09-26T17:00:00Z,Istanbulspor AS,Galatasaray,0:1,0:1,0,1,1,A,42,42
+turkey1,Super Lig,Turkey,2023-2024,2023-09-27,17:00,2023-09-27T17:00:00Z,Adana Demirspor,Besiktas,2:0,4:2,4,2,6,H,8,"8,17,59,75,79,90"
+turkey1,Super Lig,Turkey,2023-2024,2023-09-28,17:00,2023-09-28T17:00:00Z,Fenerbahce,Basaksehir,3:0,4:0,4,0,4,H,5,"5,10,20,80"
+turkey1,Super Lig,Turkey,2023-2024,2023-09-29,17:00,2023-09-29T17:00:00Z,Samsunspor,Gaziantep,0:2,1:2,1,2,3,A,3,"3,17,93"
+turkey1,Super Lig,Turkey,2023-2024,2023-09-30,16:00,2023-09-30T16:00:00Z,Galatasaray,Ankaragucu,0:0,2:1,2,1,3,H,48,"48,56,69"
+turkey1,Super Lig,Turkey,2023-2024,2023-09-30,13:00,2023-09-30T13:00:00Z,Istanbulspor AS,Antalyaspor,1:0,1:2,1,2,3,A,26,"26,50,60"
+turkey1,Super Lig,Turkey,2023-2024,2023-09-30,10:30,2023-09-30T10:30:00Z,Sivasspor,Hatayspor,0:0,0:0,0,0,0,D,,
+turkey1,Super Lig,Turkey,2023-2024,2023-09-30,13:00,2023-09-30T13:00:00Z,Trabzonspor,Pendikspor,2:1,2:1,2,1,3,H,3,"3,27,36"
+turkey1,Super Lig,Turkey,2023-2024,2023-10-01,10:30,2023-10-01T10:30:00Z,Karagumruk,Kasimpasa,1:3,2:3,2,3,5,A,3,"3,7,34,43,88"
+turkey1,Super Lig,Turkey,2023-2024,2023-10-01,16:00,2023-10-01T16:00:00Z,Adana Demirspor,Alanyaspor,1:0,4:0,4,0,4,H,30,"30,47,71,88"
+turkey1,Super Lig,Turkey,2023-2024,2023-10-01,13:00,2023-10-01T13:00:00Z,Fenerbahce,Rizespor,1:0,5:0,5,0,5,H,3,"3,47,62,75,93"
+turkey1,Super Lig,Turkey,2023-2024,2023-10-01,16:00,2023-10-01T16:00:00Z,Konyaspor,Besiktas,0:1,0:2,0,2,2,A,46,"46,63"
+turkey1,Super Lig,Turkey,2023-2024,2023-10-02,17:00,2023-10-02T17:00:00Z,Kayserispor,Basaksehir,0:0,0:0,0,0,0,D,,
+turkey1,Super Lig,Turkey,2023-2024,2023-10-06,17:00,2023-10-06T17:00:00Z,Alanyaspor,Karagumruk,1:0,2:1,2,1,3,H,18,"18,83,92"
+turkey1,Super Lig,Turkey,2023-2024,2023-10-06,17:00,2023-10-06T17:00:00Z,Adana Demirspor,Trabzonspor,1:0,1:0,1,0,1,H,29,29
+turkey1,Super Lig,Turkey,2023-2024,2023-10-07,13:00,2023-10-07T13:00:00Z,Ankaragucu,Kayserispor,0:0,3:0,3,0,3,H,49,"49,52,89"
+turkey1,Super Lig,Turkey,2023-2024,2023-10-07,16:00,2023-10-07T16:00:00Z,Basaksehir,Gaziantep,2:0,2:0,2,0,2,H,4,"4,37"
+turkey1,Super Lig,Turkey,2023-2024,2023-10-07,10:30,2023-10-07T10:30:00Z,Pendikspor,Sivasspor,0:1,2:3,2,3,5,A,4,"4,57,68,74,77"
+turkey1,Super Lig,Turkey,2023-2024,2023-10-07,16:00,2023-10-07T16:00:00Z,Antalyaspor,Galatasaray,0:0,0:2,0,2,2,A,58,"58,86"
+turkey1,Super Lig,Turkey,2023-2024,2023-10-08,13:00,2023-10-08T13:00:00Z,Besiktas,Istanbulspor AS,1:0,2:0,2,0,2,H,6,"6,90"
+turkey1,Super Lig,Turkey,2023-2024,2023-10-08,16:00,2023-10-08T16:00:00Z,Kasimpasa,Fenerbahce,0:2,0:2,0,2,2,A,6,"6,48"
+turkey1,Super Lig,Turkey,2023-2024,2023-10-08,16:00,2023-10-08T16:00:00Z,Hatayspor,Konyaspor,1:1,3:1,3,1,4,H,22,"22,32,53,83"
+turkey1,Super Lig,Turkey,2023-2024,2023-10-08,10:30,2023-10-08T10:30:00Z,Rizespor,Samsunspor,0:0,1:0,1,0,1,H,80,80
+turkey1,Super Lig,Turkey,2023-2024,2023-10-21,13:00,2023-10-21T13:00:00Z,Gaziantep,Antalyaspor,0:0,1:0,1,0,1,H,71,71
+turkey1,Super Lig,Turkey,2023-2024,2023-10-21,10:30,2023-10-21T10:30:00Z,Kayserispor,Rizespor,1:0,3:1,3,1,4,H,31,"31,66,70,89"
+turkey1,Super Lig,Turkey,2023-2024,2023-10-21,13:00,2023-10-21T13:00:00Z,Konyaspor,Pendikspor,0:0,1:2,1,2,3,A,49,"49,64,88"
+turkey1,Super Lig,Turkey,2023-2024,2023-10-21,16:00,2023-10-21T16:00:00Z,Galatasaray,Besiktas,1:0,2:1,2,1,3,H,26,"26,69,82"
+turkey1,Super Lig,Turkey,2023-2024,2023-10-22,10:30,2023-10-22T10:30:00Z,Sivasspor,Kasimpasa,0:0,0:1,0,1,1,A,53,53
+turkey1,Super Lig,Turkey,2023-2024,2023-10-22,16:00,2023-10-22T16:00:00Z,Fenerbahce,Hatayspor,3:0,4:2,4,2,6,H,7,"7,15,39,55,63,94"
+turkey1,Super Lig,Turkey,2023-2024,2023-10-22,13:00,2023-10-22T13:00:00Z,Istanbulspor AS,Ankaragucu,1:1,2:1,2,1,3,H,12,"12,24,62"
+turkey1,Super Lig,Turkey,2023-2024,2023-10-22,16:00,2023-10-22T16:00:00Z,Samsunspor,Basaksehir,0:0,0:0,0,0,0,D,,
+turkey1,Super Lig,Turkey,2023-2024,2023-10-23,17:00,2023-10-23T17:00:00Z,Karagumruk,Adana Demirspor,0:0,2:0,2,0,2,H,52,"52,89"
+turkey1,Super Lig,Turkey,2023-2024,2023-10-23,17:00,2023-10-23T17:00:00Z,Trabzonspor,Alanyaspor,0:0,1:0,1,0,1,H,54,54
+turkey1,Super Lig,Turkey,2023-2024,2023-10-27,17:00,2023-10-27T17:00:00Z,Kasimpasa,Istanbulspor AS,1:0,3:1,3,1,4,H,33,"33,56,72,76"
+turkey1,Super Lig,Turkey,2023-2024,2023-10-27,17:00,2023-10-27T17:00:00Z,Hatayspor,Kayserispor,0:1,1:2,1,2,3,A,33,"33,47,68"
+turkey1,Super Lig,Turkey,2023-2024,2023-10-28,16:00,2023-10-28T16:00:00Z,Rizespor,Galatasaray,0:0,0:1,0,1,1,A,68,68
+turkey1,Super Lig,Turkey,2023-2024,2023-10-28,13:00,2023-10-28T13:00:00Z,Alanyaspor,Sivasspor,0:0,1:2,1,2,3,A,66,"66,93,97"
+turkey1,Super Lig,Turkey,2023-2024,2023-10-28,16:00,2023-10-28T16:00:00Z,Adana Demirspor,Konyaspor,0:0,3:0,3,0,3,H,54,"54,81,93"
+turkey1,Super Lig,Turkey,2023-2024,2023-10-29,13:00,2023-10-29T13:00:00Z,Karagumruk,Trabzonspor,0:0,0:0,0,0,0,D,,
+turkey1,Super Lig,Turkey,2023-2024,2023-10-29,16:00,2023-10-29T16:00:00Z,Ankaragucu,Samsunspor,0:0,2:0,2,0,2,H,71,"71,75"
+turkey1,Super Lig,Turkey,2023-2024,2023-10-29,16:00,2023-10-29T16:00:00Z,Pendikspor,Fenerbahce,0:2,0:5,0,5,5,A,30,"30,42,65,77,87"
+turkey1,Super Lig,Turkey,2023-2024,2023-10-29,16:00,2023-10-29T16:00:00Z,Antalyaspor,Basaksehir,1:0,1:0,1,0,1,H,16,16
+turkey1,Super Lig,Turkey,2023-2024,2023-10-30,17:00,2023-10-30T17:00:00Z,Besiktas,Gaziantep,0:0,2:0,2,0,2,H,63,"63,75"
+turkey1,Super Lig,Turkey,2023-2024,2023-11-03,17:00,2023-11-03T17:00:00Z,Galatasaray,Kasimpasa,1:0,2:1,2,1,3,H,33,"33,52,54"
+turkey1,Super Lig,Turkey,2023-2024,2023-11-04,13:00,2023-11-04T13:00:00Z,Samsunspor,Hatayspor,0:1,2:1,2,1,3,H,36,"36,77,99"
+turkey1,Super Lig,Turkey,2023-2024,2023-11-04,16:00,2023-11-04T16:00:00Z,Fenerbahce,Trabzonspor,0:1,2:3,2,3,5,A,10,"10,46,47,61,90"
+turkey1,Super Lig,Turkey,2023-2024,2023-11-04,10:30,2023-11-04T10:30:00Z,Istanbulspor AS,Pendikspor,1:2,2:4,2,4,6,A,30,"30,40,48,60,83,89"
+turkey1,Super Lig,Turkey,2023-2024,2023-11-05,13:00,2023-11-05T13:00:00Z,Basaksehir,Ankaragucu,2:2,3:3,3,3,6,D,2,"2,14,20,27,59,75"
+turkey1,Super Lig,Turkey,2023-2024,2023-11-05,10:30,2023-11-05T10:30:00Z,Sivasspor,Adana Demirspor,1:0,1:1,1,1,2,D,10,"10,57"
+turkey1,Super Lig,Turkey,2023-2024,2023-11-05,13:00,2023-11-05T13:00:00Z,Konyaspor,Karagumruk,0:0,1:1,1,1,2,D,47,"47,97"
+turkey1,Super Lig,Turkey,2023-2024,2023-11-05,16:00,2023-11-05T16:00:00Z,Antalyaspor,Besiktas,0:1,3:2,3,2,5,H,46,"46,47,50,57,79"
+turkey1,Super Lig,Turkey,2023-2024,2023-11-06,17:00,2023-11-06T17:00:00Z,Kayserispor,Alanyaspor,0:0,1:0,1,0,1,H,64,64
+turkey1,Super Lig,Turkey,2023-2024,2023-11-06,17:00,2023-11-06T17:00:00Z,Gaziantep,Rizespor,1:0,2:0,2,0,2,H,20,"20,50"
+turkey1,Super Lig,Turkey,2023-2024,2023-11-08,17:00,2023-11-08T17:00:00Z,Samsunspor,Istanbulspor AS,0:1,2:1,2,1,3,H,41,"41,71,93"
+turkey1,Super Lig,Turkey,2023-2024,2023-11-10,17:00,2023-11-10T17:00:00Z,Trabzonspor,Konyaspor,0:0,2:1,2,1,3,H,59,"59,77,85"
+turkey1,Super Lig,Turkey,2023-2024,2023-11-10,17:00,2023-11-10T17:00:00Z,Ankaragucu,Antalyaspor,0:2,0:4,0,4,4,A,8,"8,29,70,86"
+turkey1,Super Lig,Turkey,2023-2024,2023-11-11,13:00,2023-11-11T13:00:00Z,Karagumruk,Sivasspor,1:0,3:0,3,0,3,H,42,"42,79,86"
+turkey1,Super Lig,Turkey,2023-2024,2023-11-11,16:00,2023-11-11T16:00:00Z,Hatayspor,Galatasaray,1:1,2:1,2,1,3,H,14,"14,28,55"
+turkey1,Super Lig,Turkey,2023-2024,2023-11-11,13:00,2023-11-11T13:00:00Z,Alanyaspor,Gaziantep,0:2,0:3,0,3,3,A,51,"51,54,95"
+turkey1,Super Lig,Turkey,2023-2024,2023-11-11,10:30,2023-11-11T10:30:00Z,Kasimpasa,Kayserispor,1:3,3:4,3,4,7,A,12,"12,27,36,45,47,50,74"
+turkey1,Super Lig,Turkey,2023-2024,2023-11-12,13:00,2023-11-12T13:00:00Z,Rizespor,Istanbulspor AS,1:0,1:0,1,0,1,H,5,5
+turkey1,Super Lig,Turkey,2023-2024,2023-11-12,10:30,2023-11-12T10:30:00Z,Pendikspor,Samsunspor,0:0,1:0,1,0,1,H,47,47
+turkey1,Super Lig,Turkey,2023-2024,2023-11-12,13:00,2023-11-12T13:00:00Z,Besiktas,Basaksehir,0:0,1:0,1,0,1,H,56,56
+turkey1,Super Lig,Turkey,2023-2024,2023-11-12,16:00,2023-11-12T16:00:00Z,Adana Demirspor,Fenerbahce,0:0,0:0,0,0,0,D,,
+turkey1,Super Lig,Turkey,2023-2024,2023-11-25,13:00,2023-11-25T13:00:00Z,Gaziantep,Ankaragucu,0:1,0:1,0,1,1,A,49,49
+turkey1,Super Lig,Turkey,2023-2024,2023-11-25,13:00,2023-11-25T13:00:00Z,Konyaspor,Kasimpasa,0:0,2:0,2,0,2,H,63,"63,77"
+turkey1,Super Lig,Turkey,2023-2024,2023-11-25,16:00,2023-11-25T16:00:00Z,Galatasaray,Alanyaspor,2:0,4:0,4,0,4,H,37,"37,45,59,69"
+turkey1,Super Lig,Turkey,2023-2024,2023-11-25,10:30,2023-11-25T10:30:00Z,Istanbulspor AS,Hatayspor,1:0,2:1,2,1,3,H,26,"26,48,79"
+turkey1,Super Lig,Turkey,2023-2024,2023-11-26,10:30,2023-11-26T10:30:00Z,Kayserispor,Adana Demirspor,0:1,1:1,1,1,2,D,47,"47,74"
+turkey1,Super Lig,Turkey,2023-2024,2023-11-26,13:00,2023-11-26T13:00:00Z,Antalyaspor,Rizespor,0:0,0:0,0,0,0,D,,
+turkey1,Super Lig,Turkey,2023-2024,2023-11-26,16:00,2023-11-26T16:00:00Z,Fenerbahce,Karagumruk,0:1,2:1,2,1,3,H,39,"39,48,58"
+turkey1,Super Lig,Turkey,2023-2024,2023-11-26,13:00,2023-11-26T13:00:00Z,Samsunspor,Besiktas,1:1,1:2,1,2,3,A,17,"17,25,84"
+turkey1,Super Lig,Turkey,2023-2024,2023-11-27,17:00,2023-11-27T17:00:00Z,Basaksehir,Pendikspor,1:1,4:1,4,1,5,H,12,"12,36,49,59,63"
+turkey1,Super Lig,Turkey,2023-2024,2023-11-27,17:00,2023-11-27T17:00:00Z,Sivasspor,Trabzonspor,2:2,3:3,3,3,6,D,4,"4,20,39,46,67,76"
+turkey1,Super Lig,Turkey,2023-2024,2023-12-01,17:00,2023-12-01T17:00:00Z,Hatayspor,Antalyaspor,1:1,3:3,3,3,6,D,19,"19,35,57,62,71,88"
+turkey1,Super Lig,Turkey,2023-2024,2023-12-01,17:00,2023-12-01T17:00:00Z,Karagumruk,Istanbulspor AS,1:0,3:0,3,0,3,H,45,"45,49,52"
+turkey1,Super Lig,Turkey,2023-2024,2023-12-02,13:00,2023-12-02T13:00:00Z,Rizespor,Basaksehir,2:2,3:2,3,2,5,H,6,"6,13,17,47,92"
+turkey1,Super Lig,Turkey,2023-2024,2023-12-02,16:00,2023-12-02T16:00:00Z,Pendikspor,Galatasaray,0:0,0:2,0,2,2,A,69,"69,82"
+turkey1,Super Lig,Turkey,2023-2024,2023-12-02,10:30,2023-12-02T10:30:00Z,Alanyaspor,Konyaspor,2:1,2:2,2,2,4,D,28,"28,32,39,52"
+turkey1,Super Lig,Turkey,2023-2024,2023-12-02,16:00,2023-12-02T16:00:00Z,Adana Demirspor,Samsunspor,1:2,2:3,2,3,5,A,27,"27,35,49,64,70"
+turkey1,Super Lig,Turkey,2023-2024,2023-12-03,10:30,2023-12-03T10:30:00Z,Kasimpasa,Gaziantep,3:0,4:2,4,2,6,H,3,"3,16,31,52,53,82"
+turkey1,Super Lig,Turkey,2023-2024,2023-12-03,13:00,2023-12-03T13:00:00Z,Trabzonspor,Kayserispor,0:0,0:1,0,1,1,A,88,88
+turkey1,Super Lig,Turkey,2023-2024,2023-12-03,16:00,2023-12-03T16:00:00Z,Ankaragucu,Besiktas,1:0,1:1,1,1,2,D,21,"21,74"
+turkey1,Super Lig,Turkey,2023-2024,2023-12-04,17:00,2023-12-04T17:00:00Z,Fenerbahce,Sivasspor,2:0,4:1,4,1,5,H,16,"16,42,50,68,75"
+turkey1,Super Lig,Turkey,2023-2024,2023-12-08,17:00,2023-12-08T17:00:00Z,Galatasaray,Adana Demirspor,2:1,3:1,3,1,4,H,22,"22,29,49,95"
+turkey1,Super Lig,Turkey,2023-2024,2023-12-09,10:30,2023-12-09T10:30:00Z,Antalyaspor,Karagumruk,2:1,2:1,2,1,3,H,7,"7,13,42"
+turkey1,Super Lig,Turkey,2023-2024,2023-12-09,16:00,2023-12-09T16:00:00Z,Besiktas,Fenerbahce,1:1,1:3,1,3,4,A,10,"10,24,63,96"
+turkey1,Super Lig,Turkey,2023-2024,2023-12-09,13:00,2023-12-09T13:00:00Z,Samsunspor,Kasimpasa,2:0,4:2,4,2,6,H,11,"11,22,60,76,92,94"
+turkey1,Super Lig,Turkey,2023-2024,2023-12-10,16:00,2023-12-10T16:00:00Z,Gaziantep,Trabzonspor,0:0,1:3,1,3,4,A,48,"48,59,76,80"
+turkey1,Super Lig,Turkey,2023-2024,2023-12-10,13:00,2023-12-10T13:00:00Z,Kayserispor,Pendikspor,0:0,2:0,2,0,2,H,61,"61,91"
+turkey1,Super Lig,Turkey,2023-2024,2023-12-10,10:30,2023-12-10T10:30:00Z,Istanbulspor AS,Alanyaspor,0:0,0:1,0,1,1,A,89,89
+turkey1,Super Lig,Turkey,2023-2024,2023-12-10,13:00,2023-12-10T13:00:00Z,Basaksehir,Hatayspor,1:0,1:0,1,0,1,H,11,11
+turkey1,Super Lig,Turkey,2023-2024,2023-12-11,17:00,2023-12-11T17:00:00Z,Konyaspor,Sivasspor,0:1,0:1,0,1,1,A,15,15
+turkey1,Super Lig,Turkey,2023-2024,2023-12-11,17:00,2023-12-11T17:00:00Z,Ankaragucu,Rizespor,1:0,1:1,1,1,2,D,14,"14,97"
+turkey1,Super Lig,Turkey,2023-2024,2023-12-19,14:00,2023-12-19T14:00:00Z,Basaksehir,Sivasspor,1:1,3:1,3,1,4,H,26,"26,45,51,62"
+turkey1,Super Lig,Turkey,2023-2024,2023-12-19,17:00,2023-12-19T17:00:00Z,Gaziantep,Adana Demirspor,1:0,2:2,2,2,4,D,17,"17,54,72,73"
+turkey1,Super Lig,Turkey,2023-2024,2023-12-19,17:00,2023-12-19T17:00:00Z,Istanbulspor AS,Trabzonspor,,0:3,0,3,3,A,,
+turkey1,Super Lig,Turkey,2023-2024,2023-12-20,17:00,2023-12-20T17:00:00Z,Antalyaspor,Kasimpasa,0:0,0:0,0,0,0,D,,
+turkey1,Super Lig,Turkey,2023-2024,2023-12-20,17:00,2023-12-20T17:00:00Z,Galatasaray,Karagumruk,1:0,1:0,1,0,1,H,40,40
+turkey1,Super Lig,Turkey,2023-2024,2023-12-20,14:00,2023-12-20T14:00:00Z,Kayserispor,Fenerbahce,1:2,3:4,3,4,7,A,8,"8,40,49,50,56,73,79"
+turkey1,Super Lig,Turkey,2023-2024,2023-12-21,17:00,2023-12-21T17:00:00Z,Ankaragucu,Hatayspor,0:0,0:0,0,0,0,D,,
+turkey1,Super Lig,Turkey,2023-2024,2023-12-21,14:00,2023-12-21T14:00:00Z,Rizespor,Pendikspor,3:1,5:1,5,1,6,H,9,"9,16,41,46,54,58"
+turkey1,Super Lig,Turkey,2023-2024,2023-12-21,14:00,2023-12-21T14:00:00Z,Samsunspor,Konyaspor,0:1,1:1,1,1,2,D,29,"29,69"
+turkey1,Super Lig,Turkey,2023-2024,2023-12-21,17:00,2023-12-21T17:00:00Z,Besiktas,Alanyaspor,1:1,1:3,1,3,4,A,9,"9,38,87,90"
+turkey1,Super Lig,Turkey,2023-2024,2023-12-23,10:30,2023-12-23T10:30:00Z,Sivasspor,Istanbulspor AS,0:0,1:0,1,0,1,H,86,86
+turkey1,Super Lig,Turkey,2023-2024,2023-12-23,16:00,2023-12-23T16:00:00Z,Trabzonspor,Basaksehir,1:1,1:1,1,1,2,D,12,"12,34"
+turkey1,Super Lig,Turkey,2023-2024,2023-12-23,13:00,2023-12-23T13:00:00Z,Karagumruk,Gaziantep,0:1,0:3,0,3,3,A,27,"27,50,87"
+turkey1,Super Lig,Turkey,2023-2024,2023-12-24,13:00,2023-12-24T13:00:00Z,Adana Demirspor,Antalyaspor,2:0,2:1,2,1,3,H,1,"1,45,85"
+turkey1,Super Lig,Turkey,2023-2024,2023-12-24,10:30,2023-12-24T10:30:00Z,Konyaspor,Kayserispor,0:0,2:0,2,0,2,H,51,"51,63"
+turkey1,Super Lig,Turkey,2023-2024,2023-12-24,16:00,2023-12-24T16:00:00Z,Fenerbahce,Galatasaray,0:0,0:0,0,0,0,D,,
+turkey1,Super Lig,Turkey,2023-2024,2023-12-25,14:00,2023-12-25T14:00:00Z,Kasimpasa,Rizespor,1:1,2:2,2,2,4,D,30,"30,47,60,73"
+turkey1,Super Lig,Turkey,2023-2024,2023-12-25,14:00,2023-12-25T14:00:00Z,Alanyaspor,Samsunspor,2:0,3:1,3,1,4,H,14,"14,27,86,93"
+turkey1,Super Lig,Turkey,2023-2024,2023-12-25,17:00,2023-12-25T17:00:00Z,Pendikspor,Ankaragucu,0:1,1:1,1,1,2,D,18,"18,78"
+turkey1,Super Lig,Turkey,2023-2024,2023-12-25,17:00,2023-12-25T17:00:00Z,Hatayspor,Besiktas,0:1,1:2,1,2,3,A,38,"38,53,80"
+turkey1,Super Lig,Turkey,2023-2024,2024-01-05,14:00,2024-01-05T14:00:00Z,Gaziantep,Pendikspor,1:0,2:2,2,2,4,D,12,"12,49,77,80"
+turkey1,Super Lig,Turkey,2023-2024,2024-01-05,17:00,2024-01-05T17:00:00Z,Antalyaspor,Alanyaspor,0:0,0:0,0,0,0,D,,
+turkey1,Super Lig,Turkey,2023-2024,2024-01-05,17:00,2024-01-05T17:00:00Z,Besiktas,Kasimpasa,1:1,1:3,1,3,4,A,41,"41,47,80,83"
+turkey1,Super Lig,Turkey,2023-2024,2024-01-06,16:00,2024-01-06T16:00:00Z,Ankaragucu,Trabzonspor,0:1,0:1,0,1,1,A,30,30
+turkey1,Super Lig,Turkey,2023-2024,2024-01-06,10:30,2024-01-06T10:30:00Z,Rizespor,Hatayspor,1:0,2:0,2,0,2,H,19,"19,82"
+turkey1,Super Lig,Turkey,2023-2024,2024-01-06,16:00,2024-01-06T16:00:00Z,Samsunspor,Karagumruk,0:0,1:0,1,0,1,H,84,84
+turkey1,Super Lig,Turkey,2023-2024,2024-01-06,13:00,2024-01-06T13:00:00Z,Basaksehir,Adana Demirspor,0:0,0:0,0,0,0,D,,
+turkey1,Super Lig,Turkey,2023-2024,2024-01-07,10:30,2024-01-07T10:30:00Z,Kayserispor,Sivasspor,1:1,1:3,1,3,4,A,23,"23,42,93,98"
+turkey1,Super Lig,Turkey,2023-2024,2024-01-07,13:00,2024-01-07T13:00:00Z,Istanbulspor AS,Fenerbahce,1:4,1:5,1,5,6,A,6,"6,32,34,44,46,46"
+turkey1,Super Lig,Turkey,2023-2024,2024-01-07,16:00,2024-01-07T16:00:00Z,Galatasaray,Konyaspor,0:0,3:0,3,0,3,H,63,"63,90,93"
+turkey1,Super Lig,Turkey,2023-2024,2024-01-09,14:00,2024-01-09T14:00:00Z,Alanyaspor,Ankaragucu,0:0,1:1,1,1,2,D,48,"48,68"
+turkey1,Super Lig,Turkey,2023-2024,2024-01-09,17:00,2024-01-09T17:00:00Z,Kasimpasa,Basaksehir,0:1,0:3,0,3,3,A,24,"24,54,69"
+turkey1,Super Lig,Turkey,2023-2024,2024-01-09,17:00,2024-01-09T17:00:00Z,Rizespor,Besiktas,0:2,0:4,0,4,4,A,4,"4,45,46,79"
+turkey1,Super Lig,Turkey,2023-2024,2024-01-09,14:00,2024-01-09T14:00:00Z,Pendikspor,Antalyaspor,0:1,0:1,0,1,1,A,19,19
+turkey1,Super Lig,Turkey,2023-2024,2024-01-10,14:00,2024-01-10T14:00:00Z,Hatayspor,Gaziantep,0:0,0:0,0,0,0,D,,
+turkey1,Super Lig,Turkey,2023-2024,2024-01-10,14:00,2024-01-10T14:00:00Z,Karagumruk,Kayserispor,3:1,4:1,4,1,5,H,23,"23,38,42,46,52"
+turkey1,Super Lig,Turkey,2023-2024,2024-01-10,17:00,2024-01-10T17:00:00Z,Fenerbahce,Konyaspor,5:0,7:1,7,1,8,H,11,"11,32,40,42,44,63,83,90"
+turkey1,Super Lig,Turkey,2023-2024,2024-01-10,17:00,2024-01-10T17:00:00Z,Adana Demirspor,Istanbulspor AS,1:0,2:2,2,2,4,D,29,"29,78,80,84"
+turkey1,Super Lig,Turkey,2023-2024,2024-01-11,14:00,2024-01-11T14:00:00Z,Sivasspor,Galatasaray,0:1,1:1,1,1,2,D,46,"46,86"
+turkey1,Super Lig,Turkey,2023-2024,2024-01-11,17:00,2024-01-11T17:00:00Z,Trabzonspor,Samsunspor,2:0,2:1,2,1,3,H,21,"21,46,94"
+turkey1,Super Lig,Turkey,2023-2024,2024-01-13,10:30,2024-01-13T10:30:00Z,Hatayspor,Pendikspor,0:0,1:1,1,1,2,D,47,"47,94"
+turkey1,Super Lig,Turkey,2023-2024,2024-01-13,16:00,2024-01-13T16:00:00Z,Besiktas,Karagumruk,0:0,3:0,3,0,3,H,62,"62,65,92"
+turkey1,Super Lig,Turkey,2023-2024,2024-01-13,16:00,2024-01-13T16:00:00Z,Rizespor,Adana Demirspor,0:0,1:0,1,0,1,H,55,55
+turkey1,Super Lig,Turkey,2023-2024,2024-01-13,13:00,2024-01-13T13:00:00Z,Basaksehir,Alanyaspor,2:1,3:2,3,2,5,H,2,"2,35,46,58,61"
+turkey1,Super Lig,Turkey,2023-2024,2024-01-13,10:30,2024-01-13T10:30:00Z,Ankaragucu,Kasimpasa,1:1,3:1,3,1,4,H,35,"35,46,64,83"
+turkey1,Super Lig,Turkey,2023-2024,2024-01-14,13:00,2024-01-14T13:00:00Z,Antalyaspor,Trabzonspor,0:1,1:1,1,1,2,D,2,"2,68"
+turkey1,Super Lig,Turkey,2023-2024,2024-01-14,13:00,2024-01-14T13:00:00Z,Samsunspor,Sivasspor,2:0,2:0,2,0,2,H,4,"4,36"
+turkey1,Super Lig,Turkey,2023-2024,2024-01-14,10:30,2024-01-14T10:30:00Z,Istanbulspor AS,Konyaspor,0:0,0:0,0,0,0,D,,
+turkey1,Super Lig,Turkey,2023-2024,2024-01-14,16:00,2024-01-14T16:00:00Z,Gaziantep,Fenerbahce,0:0,0:1,0,1,1,A,81,81
+turkey1,Super Lig,Turkey,2023-2024,2024-01-15,17:00,2024-01-15T17:00:00Z,Galatasaray,Kayserispor,1:0,2:1,2,1,3,H,26,"26,57,86"
+turkey1,Super Lig,Turkey,2023-2024,2024-01-20,10:30,2024-01-20T10:30:00Z,Kasimpasa,Hatayspor,0:0,3:0,3,0,3,H,74,"74,79,89"
+turkey1,Super Lig,Turkey,2023-2024,2024-01-20,13:00,2024-01-20T13:00:00Z,Karagumruk,Basaksehir,0:1,1:1,1,1,2,D,45,"45,88"
+turkey1,Super Lig,Turkey,2023-2024,2024-01-20,13:00,2024-01-20T13:00:00Z,Alanyaspor,Rizespor,0:0,2:1,2,1,3,H,52,"52,69,91"
+turkey1,Super Lig,Turkey,2023-2024,2024-01-20,16:00,2024-01-20T16:00:00Z,Adana Demirspor,Ankaragucu,0:0,1:1,1,1,2,D,52,"52,63"
+turkey1,Super Lig,Turkey,2023-2024,2024-01-20,16:00,2024-01-20T16:00:00Z,Pendikspor,Besiktas,1:0,4:0,4,0,4,H,4,"4,70,74,82"
+turkey1,Super Lig,Turkey,2023-2024,2024-01-21,10:30,2024-01-21T10:30:00Z,Sivasspor,Gaziantep,2:2,2:2,2,2,4,D,8,"8,15,29,41"
+turkey1,Super Lig,Turkey,2023-2024,2024-01-21,13:00,2024-01-21T13:00:00Z,Konyaspor,Antalyaspor,1:0,1:1,1,1,2,D,44,"44,69"
+turkey1,Super Lig,Turkey,2023-2024,2024-01-21,13:00,2024-01-21T13:00:00Z,Fenerbahce,Samsunspor,1:0,1:1,1,1,2,D,12,"12,62"
+turkey1,Super Lig,Turkey,2023-2024,2024-01-21,16:00,2024-01-21T16:00:00Z,Trabzonspor,Galatasaray,0:1,1:5,1,5,6,A,13,"13,61,64,79,81,96"
+turkey1,Super Lig,Turkey,2023-2024,2024-01-22,17:00,2024-01-22T17:00:00Z,Kayserispor,Istanbulspor AS,0:0,0:1,0,1,1,A,95,95
+turkey1,Super Lig,Turkey,2023-2024,2024-01-23,17:00,2024-01-23T17:00:00Z,Besiktas,Adana Demirspor,0:0,0:0,0,0,0,D,,
+turkey1,Super Lig,Turkey,2023-2024,2024-01-23,14:00,2024-01-23T14:00:00Z,Hatayspor,Alanyaspor,1:0,1:1,1,1,2,D,5,"5,89"
+turkey1,Super Lig,Turkey,2023-2024,2024-01-23,17:00,2024-01-23T17:00:00Z,Pendikspor,Kasimpasa,2:2,3:2,3,2,5,H,5,"5,19,25,44,89"
+turkey1,Super Lig,Turkey,2023-2024,2024-01-24,17:00,2024-01-24T17:00:00Z,Antalyaspor,Sivasspor,2:1,2:1,2,1,3,H,12,"12,28,47"
+turkey1,Super Lig,Turkey,2023-2024,2024-01-24,14:00,2024-01-24T14:00:00Z,Ankaragucu,Karagumruk,1:0,2:0,2,0,2,H,24,"24,61"
+turkey1,Super Lig,Turkey,2023-2024,2024-01-24,14:00,2024-01-24T14:00:00Z,Gaziantep,Konyaspor,1:1,1:1,1,1,2,D,31,"31,42"
+turkey1,Super Lig,Turkey,2023-2024,2024-01-24,17:00,2024-01-24T17:00:00Z,Basaksehir,Fenerbahce,0:0,0:1,0,1,1,A,94,94
+turkey1,Super Lig,Turkey,2023-2024,2024-01-25,17:00,2024-01-25T17:00:00Z,Galatasaray,Istanbulspor AS,1:1,3:1,3,1,4,H,28,"28,36,79,92"
+turkey1,Super Lig,Turkey,2023-2024,2024-01-25,14:00,2024-01-25T14:00:00Z,Samsunspor,Kayserispor,1:0,2:0,2,0,2,H,10,"10,57"
+turkey1,Super Lig,Turkey,2023-2024,2024-01-25,17:00,2024-01-25T17:00:00Z,Rizespor,Trabzonspor,0:0,1:0,1,0,1,H,78,78
+turkey1,Super Lig,Turkey,2023-2024,2024-01-27,13:00,2024-01-27T13:00:00Z,Alanyaspor,Pendikspor,0:0,1:1,1,1,2,D,78,"78,82"
+turkey1,Super Lig,Turkey,2023-2024,2024-01-27,16:00,2024-01-27T16:00:00Z,Adana Demirspor,Hatayspor,0:1,0:1,0,1,1,A,44,44
+turkey1,Super Lig,Turkey,2023-2024,2024-01-28,13:00,2024-01-28T13:00:00Z,Sivasspor,Besiktas,1:0,1:0,1,0,1,H,6,6
+turkey1,Super Lig,Turkey,2023-2024,2024-01-28,10:30,2024-01-28T10:30:00Z,Konyaspor,Basaksehir,2:0,2:3,2,3,5,A,8,"8,14,67,79,92"
+turkey1,Super Lig,Turkey,2023-2024,2024-01-28,13:00,2024-01-28T13:00:00Z,Karagumruk,Rizespor,1:0,4:0,4,0,4,H,38,"38,66,75,85"
+turkey1,Super Lig,Turkey,2023-2024,2024-01-28,16:00,2024-01-28T16:00:00Z,Fenerbahce,Ankaragucu,2:1,2:1,2,1,3,H,13,"13,20,32"
+turkey1,Super Lig,Turkey,2023-2024,2024-01-29,17:00,2024-01-29T17:00:00Z,Trabzonspor,Kasimpasa,1:0,2:3,2,3,5,A,19,"19,46,58,75,91"
+turkey1,Super Lig,Turkey,2023-2024,2024-01-29,17:00,2024-01-29T17:00:00Z,Galatasaray,Gaziantep,0:1,2:1,2,1,3,H,29,"29,72,89"
+turkey1,Super Lig,Turkey,2023-2024,2024-01-29,14:00,2024-01-29T14:00:00Z,Istanbulspor AS,Samsunspor,0:0,1:1,1,1,2,D,54,"54,72"
+turkey1,Super Lig,Turkey,2023-2024,2024-01-29,14:00,2024-01-29T14:00:00Z,Kayserispor,Antalyaspor,0:1,1:1,1,1,2,D,31,"31,61"
+turkey1,Super Lig,Turkey,2023-2024,2024-02-02,14:00,2024-02-02T14:00:00Z,Ankaragucu,Sivasspor,0:0,0:0,0,0,0,D,,
+turkey1,Super Lig,Turkey,2023-2024,2024-02-02,17:00,2024-02-02T17:00:00Z,Samsunspor,Galatasaray,0:2,0:2,0,2,2,A,4,"4,11"
+turkey1,Super Lig,Turkey,2023-2024,2024-02-02,14:00,2024-02-02T14:00:00Z,Hatayspor,Karagumruk,1:0,3:1,3,1,4,H,41,"41,51,86,95"
+turkey1,Super Lig,Turkey,2023-2024,2024-02-03,16:00,2024-02-03T16:00:00Z,Gaziantep,Kayserispor,0:1,1:1,1,1,2,D,11,"11,68"
+turkey1,Super Lig,Turkey,2023-2024,2024-02-03,13:00,2024-02-03T13:00:00Z,Basaksehir,Istanbulspor AS,1:0,2:0,2,0,2,H,36,"36,71"
+turkey1,Super Lig,Turkey,2023-2024,2024-02-03,10:30,2024-02-03T10:30:00Z,Rizespor,Konyaspor,0:0,0:0,0,0,0,D,,
+turkey1,Super Lig,Turkey,2023-2024,2024-02-03,16:00,2024-02-03T16:00:00Z,Antalyaspor,Fenerbahce,0:1,0:2,0,2,2,A,42,"42,95"
+turkey1,Super Lig,Turkey,2023-2024,2024-02-04,10:30,2024-02-04T10:30:00Z,Pendikspor,Adana Demirspor,2:0,2:1,2,1,3,H,11,"11,22,99"
+turkey1,Super Lig,Turkey,2023-2024,2024-02-04,13:00,2024-02-04T13:00:00Z,Kasimpasa,Alanyaspor,1:1,2:1,2,1,3,H,28,"28,36,59"
+turkey1,Super Lig,Turkey,2023-2024,2024-02-04,16:00,2024-02-04T16:00:00Z,Besiktas,Trabzonspor,1:0,2:0,2,0,2,H,44,"44,65"
+turkey1,Super Lig,Turkey,2023-2024,2024-02-09,17:00,2024-02-09T17:00:00Z,Adana Demirspor,Kasimpasa,0:2,1:3,1,3,4,A,29,"29,32,57,86"
+turkey1,Super Lig,Turkey,2023-2024,2024-02-10,13:00,2024-02-10T13:00:00Z,Karagumruk,Pendikspor,1:0,2:0,2,0,2,H,31,"31,76"
+turkey1,Super Lig,Turkey,2023-2024,2024-02-10,16:00,2024-02-10T16:00:00Z,Galatasaray,Basaksehir,2:0,2:0,2,0,2,H,25,"25,31"
+turkey1,Super Lig,Turkey,2023-2024,2024-02-11,10:30,2024-02-11T10:30:00Z,Sivasspor,Rizespor,1:0,1:0,1,0,1,H,30,30
+turkey1,Super Lig,Turkey,2023-2024,2024-02-11,13:00,2024-02-11T13:00:00Z,Konyaspor,Ankaragucu,1:0,1:0,1,0,1,H,38,38
+turkey1,Super Lig,Turkey,2023-2024,2024-02-11,13:00,2024-02-11T13:00:00Z,Istanbulspor AS,Gaziantep,1:1,1:3,1,3,4,A,6,"6,15,60,95"
+turkey1,Super Lig,Turkey,2023-2024,2024-02-11,16:00,2024-02-11T16:00:00Z,Fenerbahce,Alanyaspor,0:1,2:2,2,2,4,D,12,"12,49,59,63"
+turkey1,Super Lig,Turkey,2023-2024,2024-02-12,17:00,2024-02-12T17:00:00Z,Samsunspor,Antalyaspor,0:0,2:0,2,0,2,H,59,"59,91"
+turkey1,Super Lig,Turkey,2023-2024,2024-02-12,14:00,2024-02-12T14:00:00Z,Trabzonspor,Hatayspor,0:0,2:0,2,0,2,H,49,"49,77"
+turkey1,Super Lig,Turkey,2023-2024,2024-02-12,17:00,2024-02-12T17:00:00Z,Kayserispor,Besiktas,0:0,0:0,0,0,0,D,,
+turkey1,Super Lig,Turkey,2023-2024,2024-02-16,17:00,2024-02-16T17:00:00Z,Kasimpasa,Karagumruk,1:1,1:1,1,1,2,D,11,"11,38"
+turkey1,Super Lig,Turkey,2023-2024,2024-02-17,10:30,2024-02-17T10:30:00Z,Antalyaspor,Istanbulspor AS,2:0,2:2,2,2,4,D,14,"14,16,75,99"
+turkey1,Super Lig,Turkey,2023-2024,2024-02-17,13:00,2024-02-17T13:00:00Z,Hatayspor,Sivasspor,0:1,1:1,1,1,2,D,17,"17,75"
+turkey1,Super Lig,Turkey,2023-2024,2024-02-17,16:00,2024-02-17T16:00:00Z,Rizespor,Fenerbahce,1:0,1:3,1,3,4,A,27,"27,48,65,93"
+turkey1,Super Lig,Turkey,2023-2024,2024-02-18,10:30,2024-02-18T10:30:00Z,Alanyaspor,Adana Demirspor,2:0,3:3,3,3,6,D,20,"20,32,67,69,76,97"
+turkey1,Super Lig,Turkey,2023-2024,2024-02-18,13:00,2024-02-18T13:00:00Z,Pendikspor,Trabzonspor,0:0,0:2,0,2,2,A,75,"75,80"
+turkey1,Super Lig,Turkey,2023-2024,2024-02-18,13:00,2024-02-18T13:00:00Z,Gaziantep,Samsunspor,0:0,1:1,1,1,2,D,83,"83,92"
+turkey1,Super Lig,Turkey,2023-2024,2024-02-18,16:00,2024-02-18T16:00:00Z,Ankaragucu,Galatasaray,0:3,0:3,0,3,3,A,13,"13,14,39"
+turkey1,Super Lig,Turkey,2023-2024,2024-02-19,17:00,2024-02-19T17:00:00Z,Basaksehir,Kayserispor,0:2,2:3,2,3,5,A,9,"9,15,58,84,89"
+turkey1,Super Lig,Turkey,2023-2024,2024-02-19,17:00,2024-02-19T17:00:00Z,Besiktas,Konyaspor,0:0,2:0,2,0,2,H,49,"49,71"
+turkey1,Super Lig,Turkey,2023-2024,2024-02-23,17:00,2024-02-23T17:00:00Z,Samsunspor,Rizespor,1:0,3:0,3,0,3,H,12,"12,54,78"
+turkey1,Super Lig,Turkey,2023-2024,2024-02-24,10:30,2024-02-24T10:30:00Z,Kayserispor,Ankaragucu,0:2,3:2,3,2,5,H,45,"45,49,53,62,93"
+turkey1,Super Lig,Turkey,2023-2024,2024-02-24,16:00,2024-02-24T16:00:00Z,Konyaspor,Hatayspor,0:0,2:0,2,0,2,H,52,"52,56"
+turkey1,Super Lig,Turkey,2023-2024,2024-02-24,13:00,2024-02-24T13:00:00Z,Gaziantep,Basaksehir,0:0,0:2,0,2,2,A,60,"60,98"
+turkey1,Super Lig,Turkey,2023-2024,2024-02-24,16:00,2024-02-24T16:00:00Z,Fenerbahce,Kasimpasa,0:0,2:1,2,1,3,H,58,"58,65,96"
+turkey1,Super Lig,Turkey,2023-2024,2024-02-25,13:00,2024-02-25T13:00:00Z,Trabzonspor,Adana Demirspor,1:0,1:0,1,0,1,H,21,21
+turkey1,Super Lig,Turkey,2023-2024,2024-02-25,13:00,2024-02-25T13:00:00Z,Karagumruk,Alanyaspor,1:0,1:1,1,1,2,D,24,"24,93"
+turkey1,Super Lig,Turkey,2023-2024,2024-02-25,16:00,2024-02-25T16:00:00Z,Istanbulspor AS,Besiktas,0:1,0:2,0,2,2,A,23,"23,54"
+turkey1,Super Lig,Turkey,2023-2024,2024-02-25,10:30,2024-02-25T10:30:00Z,Sivasspor,Pendikspor,1:1,4:1,4,1,5,H,16,"16,26,58,69,95"
+turkey1,Super Lig,Turkey,2023-2024,2024-02-26,17:00,2024-02-26T17:00:00Z,Galatasaray,Antalyaspor,2:1,2:1,2,1,3,H,12,"12,33,46"
+turkey1,Super Lig,Turkey,2023-2024,2024-03-01,17:00,2024-03-01T17:00:00Z,Kasimpasa,Sivasspor,0:0,0:0,0,0,0,D,,
+turkey1,Super Lig,Turkey,2023-2024,2024-03-02,10:30,2024-03-02T10:30:00Z,Ankaragucu,Istanbulspor AS,0:1,1:1,1,1,2,D,53,"53,53"
+turkey1,Super Lig,Turkey,2023-2024,2024-03-02,16:00,2024-03-02T16:00:00Z,Hatayspor,Fenerbahce,0:2,0:2,0,2,2,A,25,"25,40"
+turkey1,Super Lig,Turkey,2023-2024,2024-03-02,13:00,2024-03-02T13:00:00Z,Rizespor,Kayserispor,0:0,3:0,3,0,3,H,62,"62,81,90"
+turkey1,Super Lig,Turkey,2023-2024,2024-03-03,10:30,2024-03-03T10:30:00Z,Basaksehir,Samsunspor,0:0,1:0,1,0,1,H,47,47
+turkey1,Super Lig,Turkey,2023-2024,2024-03-03,10:30,2024-03-03T10:30:00Z,Pendikspor,Konyaspor,0:1,0:2,0,2,2,A,12,"12,73"
+turkey1,Super Lig,Turkey,2023-2024,2024-03-03,16:00,2024-03-03T16:00:00Z,Besiktas,Galatasaray,0:1,0:1,0,1,1,A,2,2
+turkey1,Super Lig,Turkey,2023-2024,2024-03-04,14:00,2024-03-04T14:00:00Z,Adana Demirspor,Karagumruk,1:0,1:0,1,0,1,H,27,27
+turkey1,Super Lig,Turkey,2023-2024,2024-03-04,17:00,2024-03-04T17:00:00Z,Alanyaspor,Trabzonspor,2:0,3:1,3,1,4,H,8,"8,38,73,95"
+turkey1,Super Lig,Turkey,2023-2024,2024-03-04,17:00,2024-03-04T17:00:00Z,Antalyaspor,Gaziantep,1:0,1:0,1,0,1,H,40,40
+turkey1,Super Lig,Turkey,2023-2024,2024-03-08,17:00,2024-03-08T17:00:00Z,Galatasaray,Rizespor,4:1,6:2,6,2,8,H,9,"9,31,38,40,45,61,64,85"
+turkey1,Super Lig,Turkey,2023-2024,2024-03-09,16:00,2024-03-09T16:00:00Z,Trabzonspor,Karagumruk,1:1,5:1,5,1,6,H,14,"14,32,64,70,77,94"
+turkey1,Super Lig,Turkey,2023-2024,2024-03-09,10:30,2024-03-09T10:30:00Z,Sivasspor,Alanyaspor,0:0,1:2,1,2,3,A,49,"49,64,79"
+turkey1,Super Lig,Turkey,2023-2024,2024-03-09,13:00,2024-03-09T13:00:00Z,Konyaspor,Adana Demirspor,2:1,2:2,2,2,4,D,9,"9,32,45,87"
+turkey1,Super Lig,Turkey,2023-2024,2024-03-09,16:00,2024-03-09T16:00:00Z,Basaksehir,Antalyaspor,0:0,1:0,1,0,1,H,92,92
+turkey1,Super Lig,Turkey,2023-2024,2024-03-10,16:00,2024-03-10T16:00:00Z,Fenerbahce,Pendikspor,0:1,4:1,4,1,5,H,30,"30,59,87,94,99"
+turkey1,Super Lig,Turkey,2023-2024,2024-03-10,13:00,2024-03-10T13:00:00Z,Istanbulspor AS,Kasimpasa,1:0,1:2,1,2,3,A,25,"25,53,71"
+turkey1,Super Lig,Turkey,2023-2024,2024-03-10,10:30,2024-03-10T10:30:00Z,Kayserispor,Hatayspor,1:1,1:1,1,1,2,D,2,"2,23"
+turkey1,Super Lig,Turkey,2023-2024,2024-03-10,13:00,2024-03-10T13:00:00Z,Samsunspor,Ankaragucu,1:1,2:1,2,1,3,H,12,"12,15,83"
+turkey1,Super Lig,Turkey,2023-2024,2024-03-11,17:30,2024-03-11T17:30:00Z,Gaziantep,Besiktas,1:0,2:0,2,0,2,H,9,"9,85"
+turkey1,Super Lig,Turkey,2023-2024,2024-03-15,17:30,2024-03-15T17:30:00Z,Pendikspor,Istanbulspor AS,0:0,1:0,1,0,1,H,97,97
+turkey1,Super Lig,Turkey,2023-2024,2024-03-15,17:30,2024-03-15T17:30:00Z,Karagumruk,Konyaspor,0:1,1:1,1,1,2,D,43,"43,85"
+turkey1,Super Lig,Turkey,2023-2024,2024-03-16,17:30,2024-03-16T17:30:00Z,Besiktas,Antalyaspor,0:2,1:2,1,2,3,A,5,"5,38,46"
+turkey1,Super Lig,Turkey,2023-2024,2024-03-16,17:30,2024-03-16T17:30:00Z,Adana Demirspor,Sivasspor,1:0,4:1,4,1,5,H,13,"13,51,54,65,83"
+turkey1,Super Lig,Turkey,2023-2024,2024-03-16,13:00,2024-03-16T13:00:00Z,Ankaragucu,Basaksehir,0:0,2:1,2,1,3,H,57,"57,67,80"
+turkey1,Super Lig,Turkey,2023-2024,2024-03-16,10:30,2024-03-16T10:30:00Z,Alanyaspor,Kayserispor,0:0,1:0,1,0,1,H,103,103
+turkey1,Super Lig,Turkey,2023-2024,2024-03-17,13:00,2024-03-17T13:00:00Z,Hatayspor,Samsunspor,1:0,3:0,3,0,3,H,3,"3,89,92"
+turkey1,Super Lig,Turkey,2023-2024,2024-03-17,10:30,2024-03-17T10:30:00Z,Rizespor,Gaziantep,0:0,3:1,3,1,4,H,54,"54,64,84,97"
+turkey1,Super Lig,Turkey,2023-2024,2024-03-17,13:00,2024-03-17T13:00:00Z,Kasimpasa,Galatasaray,1:1,3:4,3,4,7,A,27,"27,34,48,57,77,83,90"
+turkey1,Super Lig,Turkey,2023-2024,2024-03-17,17:30,2024-03-17T17:30:00Z,Trabzonspor,Fenerbahce,0:2,2:3,2,3,5,A,13,"13,48,63,78,87"
+turkey1,Super Lig,Turkey,2023-2024,2024-04-02,17:30,2024-04-02T17:30:00Z,Galatasaray,Hatayspor,1:0,1:0,1,0,1,H,13,13
+turkey1,Super Lig,Turkey,2023-2024,2024-04-02,17:30,2024-04-02T17:30:00Z,Antalyaspor,Ankaragucu,1:0,1:1,1,1,2,D,40,"40,64"
+turkey1,Super Lig,Turkey,2023-2024,2024-04-02,14:00,2024-04-02T14:00:00Z,Istanbulspor AS,Rizespor,0:2,0:4,0,4,4,A,4,"4,44,64,90"
+turkey1,Super Lig,Turkey,2023-2024,2024-04-02,17:30,2024-04-02T17:30:00Z,Gaziantep,Alanyaspor,0:2,0:3,0,3,3,A,6,"6,32,72"
+turkey1,Super Lig,Turkey,2023-2024,2024-04-03,17:30,2024-04-03T17:30:00Z,Konyaspor,Trabzonspor,0:1,1:3,1,3,4,A,19,"19,59,79,89"
+turkey1,Super Lig,Turkey,2023-2024,2024-04-03,14:00,2024-04-03T14:00:00Z,Sivasspor,Karagumruk,0:0,1:0,1,0,1,H,88,88
+turkey1,Super Lig,Turkey,2023-2024,2024-04-03,17:30,2024-04-03T17:30:00Z,Fenerbahce,Adana Demirspor,1:1,4:2,4,2,6,H,17,"17,25,51,70,80,85"
+turkey1,Super Lig,Turkey,2023-2024,2024-04-03,17:30,2024-04-03T17:30:00Z,Kayserispor,Kasimpasa,0:1,0:2,0,2,2,A,22,"22,57"
+turkey1,Super Lig,Turkey,2023-2024,2024-04-04,17:30,2024-04-04T17:30:00Z,Samsunspor,Pendikspor,0:0,0:0,0,0,0,D,,
+turkey1,Super Lig,Turkey,2023-2024,2024-04-04,17:30,2024-04-04T17:30:00Z,Basaksehir,Besiktas,0:1,1:1,1,1,2,D,16,"16,95"
+turkey1,Super Lig,Turkey,2023-2024,2024-04-12,17:00,2024-04-12T17:00:00Z,Trabzonspor,Sivasspor,0:0,0:1,0,1,1,A,52,52
+turkey1,Super Lig,Turkey,2023-2024,2024-04-13,10:30,2024-04-13T10:30:00Z,Kasimpasa,Konyaspor,0:1,0:2,0,2,2,A,21,"21,95"
+turkey1,Super Lig,Turkey,2023-2024,2024-04-13,16:00,2024-04-13T16:00:00Z,Adana Demirspor,Kayserispor,0:0,0:0,0,0,0,D,,
+turkey1,Super Lig,Turkey,2023-2024,2024-04-13,16:00,2024-04-13T16:00:00Z,Besiktas,Samsunspor,1:0,1:1,1,1,2,D,18,"18,68"
+turkey1,Super Lig,Turkey,2023-2024,2024-04-13,13:00,2024-04-13T13:00:00Z,Ankaragucu,Gaziantep,1:1,3:1,3,1,4,H,7,"7,31,65,68"
+turkey1,Super Lig,Turkey,2023-2024,2024-04-14,16:00,2024-04-14T16:00:00Z,Karagumruk,Fenerbahce,1:0,1:2,1,2,3,A,46,"46,49,57"
+turkey1,Super Lig,Turkey,2023-2024,2024-04-14,13:00,2024-04-14T13:00:00Z,Hatayspor,Istanbulspor AS,0:0,0:3,0,3,3,A,68,"68,71,87"
+turkey1,Super Lig,Turkey,2023-2024,2024-04-14,10:30,2024-04-14T10:30:00Z,Pendikspor,Basaksehir,1:1,2:3,2,3,5,A,18,"18,36,50,56,80"
+turkey1,Super Lig,Turkey,2023-2024,2024-04-14,13:00,2024-04-14T13:00:00Z,Rizespor,Antalyaspor,1:0,3:0,3,0,3,H,33,"33,60,82"
+turkey1,Super Lig,Turkey,2023-2024,2024-04-15,17:00,2024-04-15T17:00:00Z,Alanyaspor,Galatasaray,0:0,0:4,0,4,4,A,56,"56,61,72,83"
+turkey1,Super Lig,Turkey,2023-2024,2024-04-19,17:00,2024-04-19T17:00:00Z,Besiktas,Ankaragucu,1:0,2:0,2,0,2,H,18,"18,67"
+turkey1,Super Lig,Turkey,2023-2024,2024-04-20,16:00,2024-04-20T16:00:00Z,Kayserispor,Trabzonspor,0:1,1:2,1,2,3,A,24,"24,58,87"
+turkey1,Super Lig,Turkey,2023-2024,2024-04-20,13:00,2024-04-20T13:00:00Z,Konyaspor,Alanyaspor,0:1,0:2,0,2,2,A,46,"46,92"
+turkey1,Super Lig,Turkey,2023-2024,2024-04-20,16:00,2024-04-20T16:00:00Z,Samsunspor,Adana Demirspor,0:1,1:1,1,1,2,D,41,"41,92"
+turkey1,Super Lig,Turkey,2023-2024,2024-04-20,10:30,2024-04-20T10:30:00Z,Istanbulspor AS,Karagumruk,0:0,1:2,1,2,3,A,85,"85,86,97"
+turkey1,Super Lig,Turkey,2023-2024,2024-04-21,16:00,2024-04-21T16:00:00Z,Antalyaspor,Hatayspor,0:1,2:1,2,1,3,H,27,"27,67,92"
+turkey1,Super Lig,Turkey,2023-2024,2024-04-21,16:00,2024-04-21T16:00:00Z,Galatasaray,Pendikspor,2:0,4:1,4,1,5,H,35,"35,40,77,85,96"
+turkey1,Super Lig,Turkey,2023-2024,2024-04-21,10:30,2024-04-21T10:30:00Z,Basaksehir,Rizespor,1:0,2:0,2,0,2,H,12,"12,93"
+turkey1,Super Lig,Turkey,2023-2024,2024-04-21,16:00,2024-04-21T16:00:00Z,Gaziantep,Kasimpasa,2:0,2:0,2,0,2,H,6,"6,33"
+turkey1,Super Lig,Turkey,2023-2024,2024-04-22,17:00,2024-04-22T17:00:00Z,Sivasspor,Fenerbahce,0:1,2:2,2,2,4,D,47,"47,58,81,93"
+turkey1,Super Lig,Turkey,2023-2024,2024-04-26,17:00,2024-04-26T17:00:00Z,Adana Demirspor,Galatasaray,0:0,0:3,0,3,3,A,53,"53,64,91"
+turkey1,Super Lig,Turkey,2023-2024,2024-04-27,13:00,2024-04-27T13:00:00Z,Kasimpasa,Samsunspor,1:0,1:0,1,0,1,H,3,3
+turkey1,Super Lig,Turkey,2023-2024,2024-04-27,16:00,2024-04-27T16:00:00Z,Fenerbahce,Besiktas,1:0,2:1,2,1,3,H,30,"30,69,82"
+turkey1,Super Lig,Turkey,2023-2024,2024-04-27,13:00,2024-04-27T13:00:00Z,Sivasspor,Konyaspor,0:0,1:0,1,0,1,H,86,86
+turkey1,Super Lig,Turkey,2023-2024,2024-04-27,16:00,2024-04-27T16:00:00Z,Hatayspor,Basaksehir,0:1,1:2,1,2,3,A,5,"5,69,73"
+turkey1,Super Lig,Turkey,2023-2024,2024-04-28,13:00,2024-04-28T13:00:00Z,Pendikspor,Kayserispor,1:1,1:2,1,2,3,A,7,"7,47,56"
+turkey1,Super Lig,Turkey,2023-2024,2024-04-28,16:00,2024-04-28T16:00:00Z,Rizespor,Ankaragucu,2:0,2:2,2,2,4,D,25,"25,32,57,99"
+turkey1,Super Lig,Turkey,2023-2024,2024-04-28,13:00,2024-04-28T13:00:00Z,Alanyaspor,Istanbulspor AS,3:0,6:0,6,0,6,H,3,"3,8,28,55,67,92"
+turkey1,Super Lig,Turkey,2023-2024,2024-04-28,16:00,2024-04-28T16:00:00Z,Trabzonspor,Gaziantep,0:2,4:2,4,2,6,H,12,"12,21,50,65,66,69"
+turkey1,Super Lig,Turkey,2023-2024,2024-04-29,17:00,2024-04-29T17:00:00Z,Karagumruk,Antalyaspor,1:0,4:1,4,1,5,H,36,"36,64,78,81,91"
+turkey1,Super Lig,Turkey,2023-2024,2024-05-03,17:00,2024-05-03T17:00:00Z,Besiktas,Rizespor,1:1,3:2,3,2,5,H,5,"5,7,65,68,97"
+turkey1,Super Lig,Turkey,2023-2024,2024-05-03,17:00,2024-05-03T17:00:00Z,Ankaragucu,Alanyaspor,1:0,1:1,1,1,2,D,10,"10,95"
+turkey1,Super Lig,Turkey,2023-2024,2024-05-04,16:00,2024-05-04T16:00:00Z,Samsunspor,Trabzonspor,3:1,3:1,3,1,4,H,14,"14,28,32,36"
+turkey1,Super Lig,Turkey,2023-2024,2024-05-04,16:00,2024-05-04T16:00:00Z,Kayserispor,Karagumruk,1:0,2:2,2,2,4,D,3,"3,52,60,64"
+turkey1,Super Lig,Turkey,2023-2024,2024-05-04,13:00,2024-05-04T13:00:00Z,Istanbulspor AS,Adana Demirspor,0:1,0:1,0,1,1,A,9,9
+turkey1,Super Lig,Turkey,2023-2024,2024-05-05,16:00,2024-05-05T16:00:00Z,Galatasaray,Sivasspor,2:0,6:1,6,1,7,H,11,"11,38,54,59,60,73,85"
+turkey1,Super Lig,Turkey,2023-2024,2024-05-05,16:00,2024-05-05T16:00:00Z,Gaziantep,Hatayspor,1:1,1:1,1,1,2,D,12,"12,15"
+turkey1,Super Lig,Turkey,2023-2024,2024-05-05,13:00,2024-05-05T13:00:00Z,Basaksehir,Kasimpasa,2:0,4:1,4,1,5,H,16,"16,23,47,69,86"
+turkey1,Super Lig,Turkey,2023-2024,2024-05-06,17:00,2024-05-06T17:00:00Z,Antalyaspor,Pendikspor,1:2,1:2,1,2,3,A,13,"13,15,50"
+turkey1,Super Lig,Turkey,2023-2024,2024-05-06,17:00,2024-05-06T17:00:00Z,Konyaspor,Fenerbahce,0:0,0:0,0,0,0,D,,
+turkey1,Super Lig,Turkey,2023-2024,2024-05-12,16:00,2024-05-12T16:00:00Z,Alanyaspor,Besiktas,0:0,1:1,1,1,2,D,61,"61,79"
+turkey1,Super Lig,Turkey,2023-2024,2024-05-12,16:00,2024-05-12T16:00:00Z,Adana Demirspor,Gaziantep,1:3,1:6,1,6,7,A,11,"11,31,32,52,67,77,90"
+turkey1,Super Lig,Turkey,2023-2024,2024-05-12,16:00,2024-05-12T16:00:00Z,Trabzonspor,Istanbulspor AS,2:0,3:0,3,0,3,H,6,"6,7,49"
+turkey1,Super Lig,Turkey,2023-2024,2024-05-12,16:00,2024-05-12T16:00:00Z,Sivasspor,Basaksehir,0:1,0:1,0,1,1,A,29,29
+turkey1,Super Lig,Turkey,2023-2024,2024-05-12,16:00,2024-05-12T16:00:00Z,Pendikspor,Rizespor,0:1,2:1,2,1,3,H,44,"44,65,74"
+turkey1,Super Lig,Turkey,2023-2024,2024-05-12,16:00,2024-05-12T16:00:00Z,Konyaspor,Samsunspor,3:0,3:0,3,0,3,H,21,"21,28,38"
+turkey1,Super Lig,Turkey,2023-2024,2024-05-12,16:00,2024-05-12T16:00:00Z,Kasimpasa,Antalyaspor,2:0,3:1,3,1,4,H,16,"16,37,82,91"
+turkey1,Super Lig,Turkey,2023-2024,2024-05-12,16:00,2024-05-12T16:00:00Z,Hatayspor,Ankaragucu,0:0,2:1,2,1,3,H,69,"69,84,90"
+turkey1,Super Lig,Turkey,2023-2024,2024-05-12,16:00,2024-05-12T16:00:00Z,Karagumruk,Galatasaray,1:1,2:3,2,3,5,A,34,"34,49,70,84,90"
+turkey1,Super Lig,Turkey,2023-2024,2024-05-12,16:00,2024-05-12T16:00:00Z,Fenerbahce,Kayserispor,2:0,3:0,3,0,3,H,18,"18,43,59"
+turkey1,Super Lig,Turkey,2023-2024,2024-05-17,14:00,2024-05-17T14:00:00Z,Istanbulspor AS,Sivasspor,0:2,1:3,1,3,4,A,17,"17,43,54,81"
+turkey1,Super Lig,Turkey,2023-2024,2024-05-17,17:00,2024-05-17T17:00:00Z,Antalyaspor,Adana Demirspor,1:0,2:1,2,1,3,H,30,"30,65,74"
+turkey1,Super Lig,Turkey,2023-2024,2024-05-18,16:00,2024-05-18T16:00:00Z,Basaksehir,Trabzonspor,0:1,0:1,0,1,1,A,47,47
+turkey1,Super Lig,Turkey,2023-2024,2024-05-18,16:00,2024-05-18T16:00:00Z,Ankaragucu,Pendikspor,0:0,0:0,0,0,0,D,,
+turkey1,Super Lig,Turkey,2023-2024,2024-05-18,16:00,2024-05-18T16:00:00Z,Kayserispor,Konyaspor,1:1,2:2,2,2,4,D,32,"32,36,74,77"
+turkey1,Super Lig,Turkey,2023-2024,2024-05-18,16:00,2024-05-18T16:00:00Z,Samsunspor,Alanyaspor,0:1,1:1,1,1,2,D,14,"14,60"
+turkey1,Super Lig,Turkey,2023-2024,2024-05-18,16:00,2024-05-18T16:00:00Z,Gaziantep,Karagumruk,0:0,3:1,3,1,4,H,46,"46,66,89,99"
+turkey1,Super Lig,Turkey,2023-2024,2024-05-18,16:00,2024-05-18T16:00:00Z,Rizespor,Kasimpasa,0:0,0:0,0,0,0,D,,
+turkey1,Super Lig,Turkey,2023-2024,2024-05-18,16:00,2024-05-18T16:00:00Z,Besiktas,Hatayspor,0:1,2:2,2,2,4,D,26,"26,50,56,97"
+turkey1,Super Lig,Turkey,2023-2024,2024-05-19,16:00,2024-05-19T16:00:00Z,Galatasaray,Fenerbahce,0:0,0:1,0,1,1,A,71,71
+turkey1,Super Lig,Turkey,2023-2024,2024-05-24,17:00,2024-05-24T17:00:00Z,Alanyaspor,Antalyaspor,1:0,1:1,1,1,2,D,3,"3,80"
+turkey1,Super Lig,Turkey,2023-2024,2024-05-25,16:00,2024-05-25T16:00:00Z,Sivasspor,Kayserispor,1:1,2:1,2,1,3,H,9,"9,24,53"
+turkey1,Super Lig,Turkey,2023-2024,2024-05-25,13:00,2024-05-25T13:00:00Z,Karagumruk,Samsunspor,1:0,3:1,3,1,4,H,42,"42,50,57,92"
+turkey1,Super Lig,Turkey,2023-2024,2024-05-26,16:00,2024-05-26T16:00:00Z,Kasimpasa,Besiktas,1:0,2:1,2,1,3,H,4,"4,60,87"
+turkey1,Super Lig,Turkey,2023-2024,2024-05-26,16:00,2024-05-26T16:00:00Z,Hatayspor,Rizespor,1:0,2:0,2,0,2,H,3,"3,57"
+turkey1,Super Lig,Turkey,2023-2024,2024-05-26,16:00,2024-05-26T16:00:00Z,Fenerbahce,Istanbulspor AS,3:0,6:0,6,0,6,H,8,"8,15,35,66,76,78"
+turkey1,Super Lig,Turkey,2023-2024,2024-05-26,16:00,2024-05-26T16:00:00Z,Trabzonspor,Ankaragucu,0:1,4:2,4,2,6,H,25,"25,63,78,87,91,95"
+turkey1,Super Lig,Turkey,2023-2024,2024-05-26,16:00,2024-05-26T16:00:00Z,Adana Demirspor,Basaksehir,1:4,2:6,2,6,8,A,5,"5,13,36,40,44,68,88,91"
+turkey1,Super Lig,Turkey,2023-2024,2024-05-26,16:00,2024-05-26T16:00:00Z,Pendikspor,Gaziantep,0:1,0:1,0,1,1,A,33,33
+turkey1,Super Lig,Turkey,2023-2024,2024-05-26,16:00,2024-05-26T16:00:00Z,Konyaspor,Galatasaray,0:1,1:3,1,3,4,A,29,"29,51,53,78"
+turkey1,Super Lig,Turkey,2024-2025,2024-08-09,18:00,2024-08-09T18:00:00Z,Galatasaray,Hatayspor,0:0,2:1,2,1,3,H,52,"52,80,90"
+turkey1,Super Lig,Turkey,2024-2025,2024-08-10,18:45,2024-08-10T18:45:00Z,Fenerbahce,Adana Demirspor,1:0,1:0,1,0,1,H,34,34
+turkey1,Super Lig,Turkey,2024-2025,2024-08-10,16:15,2024-08-10T16:15:00Z,Kasimpasa,Konyaspor,0:1,2:3,2,3,5,A,7,"7,47,73,81,89"
+turkey1,Super Lig,Turkey,2024-2025,2024-08-10,18:45,2024-08-10T18:45:00Z,Antalyaspor,Goztepe,0:0,0:0,0,0,0,D,,
+turkey1,Super Lig,Turkey,2024-2025,2024-08-11,18:45,2024-08-11T18:45:00Z,Samsunspor,Besiktas,0:2,0:2,0,2,2,A,31,"31,36"
+turkey1,Super Lig,Turkey,2024-2025,2024-08-11,16:15,2024-08-11T16:15:00Z,Sivasspor,Trabzonspor,0:0,0:0,0,0,0,D,,
+turkey1,Super Lig,Turkey,2024-2025,2024-08-11,18:45,2024-08-11T18:45:00Z,Alanyaspor,Eyupspor,0:0,1:1,1,1,2,D,64,"64,76"
+turkey1,Super Lig,Turkey,2024-2025,2024-08-12,18:00,2024-08-12T18:00:00Z,Bodrumspor,Gaziantep,0:0,0:1,0,1,1,A,96,96
+turkey1,Super Lig,Turkey,2024-2025,2024-08-12,18:00,2024-08-12T18:00:00Z,Rizespor,Basaksehir,1:1,1:1,1,1,2,D,39,"39,51"
+turkey1,Super Lig,Turkey,2024-2025,2024-08-16,18:00,2024-08-16T18:00:00Z,Konyaspor,Galatasaray,1:1,1:2,1,2,3,A,41,"41,45,59"
+turkey1,Super Lig,Turkey,2024-2025,2024-08-17,18:45,2024-08-17T18:45:00Z,Adana Demirspor,Rizespor,0:1,1:2,1,2,3,A,42,"42,74,97"
+turkey1,Super Lig,Turkey,2024-2025,2024-08-17,16:15,2024-08-17T16:15:00Z,Kayserispor,Sivasspor,1:1,1:2,1,2,3,A,14,"14,17,50"
+turkey1,Super Lig,Turkey,2024-2025,2024-08-17,18:45,2024-08-17T18:45:00Z,Goztepe,Fenerbahce,0:2,2:2,2,2,4,D,48,"48,52,68,95"
+turkey1,Super Lig,Turkey,2024-2025,2024-08-18,16:15,2024-08-18T16:15:00Z,Basaksehir,Alanyaspor,1:2,4:2,4,2,6,H,16,"16,26,48,54,91,95"
+turkey1,Super Lig,Turkey,2024-2025,2024-08-18,18:45,2024-08-18T18:45:00Z,Gaziantep,Samsunspor,0:1,0:1,0,1,1,A,5,5
+turkey1,Super Lig,Turkey,2024-2025,2024-08-18,18:45,2024-08-18T18:45:00Z,Besiktas,Antalyaspor,2:1,4:2,4,2,6,H,1,"1,13,23,51,56,95"
+turkey1,Super Lig,Turkey,2024-2025,2024-08-19,18:00,2024-08-19T18:00:00Z,Eyupspor,Bodrumspor,0:1,4:1,4,1,5,H,30,"30,46,55,86,95"
+turkey1,Super Lig,Turkey,2024-2025,2024-08-19,18:00,2024-08-19T18:00:00Z,Hatayspor,Kasimpasa,1:0,1:1,1,1,2,D,21,"21,91"
+turkey1,Super Lig,Turkey,2024-2025,2024-08-23,18:00,2024-08-23T18:00:00Z,Alanyaspor,Goztepe,0:1,1:1,1,1,2,D,45,"45,48"
+turkey1,Super Lig,Turkey,2024-2025,2024-08-24,18:45,2024-08-24T18:45:00Z,Bodrumspor,Konyaspor,2:1,3:1,3,1,4,H,28,"28,40,49,88"
+turkey1,Super Lig,Turkey,2024-2025,2024-08-24,16:15,2024-08-24T16:15:00Z,Sivasspor,Eyupspor,0:1,0:1,0,1,1,A,8,8
+turkey1,Super Lig,Turkey,2024-2025,2024-08-25,16:15,2024-08-25T16:15:00Z,Kasimpasa,Adana Demirspor,1:0,2:2,2,2,4,D,30,"30,60,65,93"
+turkey1,Super Lig,Turkey,2024-2025,2024-08-25,18:45,2024-08-25T18:45:00Z,Antalyaspor,Hatayspor,0:2,3:2,3,2,5,H,26,"26,32,60,66,94"
+turkey1,Super Lig,Turkey,2024-2025,2024-08-25,18:45,2024-08-25T18:45:00Z,Rizespor,Fenerbahce,0:1,0:5,0,5,5,A,16,"16,53,61,64,67"
+turkey1,Super Lig,Turkey,2024-2025,2024-08-30,18:00,2024-08-30T18:00:00Z,Fenerbahce,Alanyaspor,1:0,3:0,3,0,3,H,43,"43,65,67"
+turkey1,Super Lig,Turkey,2024-2025,2024-08-31,16:15,2024-08-31T16:15:00Z,Rizespor,Kasimpasa,0:1,0:1,0,1,1,A,6,6
+turkey1,Super Lig,Turkey,2024-2025,2024-08-31,18:45,2024-08-31T18:45:00Z,Adana Demirspor,Galatasaray,0:4,1:5,1,5,6,A,9,"9,17,31,37,60,79"
+turkey1,Super Lig,Turkey,2024-2025,2024-08-31,18:45,2024-08-31T18:45:00Z,Goztepe,Bodrumspor,2:0,2:0,2,0,2,H,16,"16,42"
+turkey1,Super Lig,Turkey,2024-2025,2024-08-31,16:15,2024-08-31T16:15:00Z,Konyaspor,Kayserispor,0:0,0:0,0,0,0,D,,
+turkey1,Super Lig,Turkey,2024-2025,2024-09-01,16:15,2024-09-01T16:15:00Z,Eyupspor,Trabzonspor,0:0,0:0,0,0,0,D,,
+turkey1,Super Lig,Turkey,2024-2025,2024-09-01,16:15,2024-09-01T16:15:00Z,Basaksehir,Antalyaspor,1:2,5:2,5,2,7,H,2,"2,41,43,62,64,72,80"
+turkey1,Super Lig,Turkey,2024-2025,2024-09-01,18:45,2024-09-01T18:45:00Z,Besiktas,Sivasspor,1:0,2:0,2,0,2,H,27,"27,89"
+turkey1,Super Lig,Turkey,2024-2025,2024-09-01,18:45,2024-09-01T18:45:00Z,Hatayspor,Samsunspor,0:1,0:3,0,3,3,A,37,"37,51,75"
+turkey1,Super Lig,Turkey,2024-2025,2024-09-14,14:00,2024-09-14T14:00:00Z,Samsunspor,Konyaspor,0:1,0:1,0,1,1,A,30,30
+turkey1,Super Lig,Turkey,2024-2025,2024-09-14,17:00,2024-09-14T17:00:00Z,Galatasaray,Rizespor,2:0,5:0,5,0,5,H,3,"3,25,49,62,80"
+turkey1,Super Lig,Turkey,2024-2025,2024-09-14,17:00,2024-09-14T17:00:00Z,Bodrumspor,Basaksehir,0:0,0:1,0,1,1,A,90,90
+turkey1,Super Lig,Turkey,2024-2025,2024-09-14,14:00,2024-09-14T14:00:00Z,Sivasspor,Gaziantep,1:1,3:2,3,2,5,H,7,"7,37,69,83,88"
+turkey1,Super Lig,Turkey,2024-2025,2024-09-15,17:00,2024-09-15T17:00:00Z,Trabzonspor,Besiktas,1:1,1:1,1,1,2,D,17,"17,39"
+turkey1,Super Lig,Turkey,2024-2025,2024-09-15,17:00,2024-09-15T17:00:00Z,Alanyaspor,Hatayspor,0:0,0:0,0,0,0,D,,
+turkey1,Super Lig,Turkey,2024-2025,2024-09-15,14:00,2024-09-15T14:00:00Z,Kasimpasa,Fenerbahce,0:2,0:2,0,2,2,A,22,"22,39"
+turkey1,Super Lig,Turkey,2024-2025,2024-09-15,14:00,2024-09-15T14:00:00Z,Kayserispor,Eyupspor,0:2,2:2,2,2,4,D,21,"21,36,64,69"
+turkey1,Super Lig,Turkey,2024-2025,2024-09-16,17:00,2024-09-16T17:00:00Z,Antalyaspor,Adana Demirspor,0:0,2:1,2,1,3,H,50,"50,84,98"
+turkey1,Super Lig,Turkey,2024-2025,2024-09-17,17:00,2024-09-17T17:00:00Z,Galatasaray,Gaziantep,2:0,3:1,3,1,4,H,11,"11,27,77,81"
+turkey1,Super Lig,Turkey,2024-2025,2024-09-18,17:00,2024-09-18T17:00:00Z,Samsunspor,Basaksehir,0:0,2:0,2,0,2,H,65,"65,73"
+turkey1,Super Lig,Turkey,2024-2025,2024-09-19,17:00,2024-09-19T17:00:00Z,Trabzonspor,Kayserispor,0:1,2:2,2,2,4,D,12,"12,63,89,98"
+turkey1,Super Lig,Turkey,2024-2025,2024-09-20,17:00,2024-09-20T17:00:00Z,Hatayspor,Bodrumspor,0:1,0:1,0,1,1,A,27,27
+turkey1,Super Lig,Turkey,2024-2025,2024-09-21,14:00,2024-09-21T14:00:00Z,Konyaspor,Sivasspor,0:0,0:0,0,0,0,D,,
+turkey1,Super Lig,Turkey,2024-2025,2024-09-21,17:00,2024-09-21T17:00:00Z,Fenerbahce,Galatasaray,0:2,1:3,1,3,4,A,20,"20,28,59,63"
+turkey1,Super Lig,Turkey,2024-2025,2024-09-22,14:00,2024-09-22T14:00:00Z,Kasimpasa,Antalyaspor,0:0,0:0,0,0,0,D,,
+turkey1,Super Lig,Turkey,2024-2025,2024-09-22,17:00,2024-09-22T17:00:00Z,Adana Demirspor,Alanyaspor,0:2,0:2,0,2,2,A,4,"4,17"
+turkey1,Super Lig,Turkey,2024-2025,2024-09-22,17:00,2024-09-22T17:00:00Z,Besiktas,Eyupspor,1:0,2:1,2,1,3,H,20,"20,64,93"
+turkey1,Super Lig,Turkey,2024-2025,2024-09-22,14:00,2024-09-22T14:00:00Z,Rizespor,Samsunspor,0:0,0:1,0,1,1,A,46,46
+turkey1,Super Lig,Turkey,2024-2025,2024-09-23,17:00,2024-09-23T17:00:00Z,Gaziantep,Trabzonspor,0:0,0:0,0,0,0,D,,
+turkey1,Super Lig,Turkey,2024-2025,2024-09-23,17:00,2024-09-23T17:00:00Z,Goztepe,Kayserispor,2:0,3:0,3,0,3,H,13,"13,48,94"
+turkey1,Super Lig,Turkey,2024-2025,2024-09-27,17:00,2024-09-27T17:00:00Z,Sivasspor,Basaksehir,0:1,1:2,1,2,3,A,43,"43,49,82"
+turkey1,Super Lig,Turkey,2024-2025,2024-09-28,13:00,2024-09-28T13:00:00Z,Samsunspor,Goztepe,1:2,4:3,4,3,7,H,13,"13,28,41,50,70,79,93"
+turkey1,Super Lig,Turkey,2024-2025,2024-09-28,16:00,2024-09-28T16:00:00Z,Alanyaspor,Rizespor,1:0,1:0,1,0,1,H,33,33
+turkey1,Super Lig,Turkey,2024-2025,2024-09-28,16:00,2024-09-28T16:00:00Z,Galatasaray,Kasimpasa,3:1,3:3,3,3,6,D,20,"20,28,34,44,83,95"
+turkey1,Super Lig,Turkey,2024-2025,2024-09-29,16:00,2024-09-29T16:00:00Z,Bodrumspor,Adana Demirspor,1:0,3:1,3,1,4,H,13,"13,54,60,82"
+turkey1,Super Lig,Turkey,2024-2025,2024-09-29,13:00,2024-09-29T13:00:00Z,Trabzonspor,Konyaspor,2:1,3:2,3,2,5,H,16,"16,24,49,54,89"
+turkey1,Super Lig,Turkey,2024-2025,2024-09-29,13:00,2024-09-29T13:00:00Z,Eyupspor,Gaziantep,1:1,3:2,3,2,5,H,15,"15,28,65,79,93"
+turkey1,Super Lig,Turkey,2024-2025,2024-09-29,16:00,2024-09-29T16:00:00Z,Antalyaspor,Fenerbahce,0:0,0:2,0,2,2,A,63,"63,81"
+turkey1,Super Lig,Turkey,2024-2025,2024-09-30,17:00,2024-09-30T17:00:00Z,Kayserispor,Besiktas,0:0,0:3,0,3,3,A,56,"56,78,91"
+turkey1,Super Lig,Turkey,2024-2025,2024-10-04,17:00,2024-10-04T17:00:00Z,Rizespor,Antalyaspor,2:0,2:1,2,1,3,H,38,"38,44,87"
+turkey1,Super Lig,Turkey,2024-2025,2024-10-05,10:30,2024-10-05T10:30:00Z,Kasimpasa,Bodrumspor,0:0,0:0,0,0,0,D,,
+turkey1,Super Lig,Turkey,2024-2025,2024-10-05,13:00,2024-10-05T13:00:00Z,Goztepe,Sivasspor,2:0,3:2,3,2,5,H,6,"6,10,55,57,94"
+turkey1,Super Lig,Turkey,2024-2025,2024-10-05,16:00,2024-10-05T16:00:00Z,Basaksehir,Kayserispor,0:1,1:1,1,1,2,D,32,"32,53"
+turkey1,Super Lig,Turkey,2024-2025,2024-10-05,16:00,2024-10-05T16:00:00Z,Hatayspor,Trabzonspor,1:0,1:1,1,1,2,D,15,"15,48"
+turkey1,Super Lig,Turkey,2024-2025,2024-10-06,10:30,2024-10-06T10:30:00Z,Konyaspor,Eyupspor,0:0,2:1,2,1,3,H,65,"65,72,97"
+turkey1,Super Lig,Turkey,2024-2025,2024-10-06,16:00,2024-10-06T16:00:00Z,Gaziantep,Besiktas,0:1,1:1,1,1,2,D,31,"31,95"
+turkey1,Super Lig,Turkey,2024-2025,2024-10-06,13:00,2024-10-06T13:00:00Z,Adana Demirspor,Samsunspor,1:0,1:3,1,3,4,A,7,"7,58,93,100"
+turkey1,Super Lig,Turkey,2024-2025,2024-10-06,16:00,2024-10-06T16:00:00Z,Galatasaray,Alanyaspor,1:0,1:0,1,0,1,H,28,28
+turkey1,Super Lig,Turkey,2024-2025,2024-10-19,16:00,2024-10-19T16:00:00Z,Eyupspor,Goztepe,1:0,1:0,1,0,1,H,19,19
+turkey1,Super Lig,Turkey,2024-2025,2024-10-19,13:00,2024-10-19T13:00:00Z,Trabzonspor,Basaksehir,0:0,1:0,1,0,1,H,92,92
+turkey1,Super Lig,Turkey,2024-2025,2024-10-19,10:30,2024-10-19T10:30:00Z,Kayserispor,Gaziantep,1:2,2:2,2,2,4,D,22,"22,23,46,56"
+turkey1,Super Lig,Turkey,2024-2025,2024-10-19,16:00,2024-10-19T16:00:00Z,Antalyaspor,Galatasaray,0:1,0:3,0,3,3,A,10,"10,52,93"
+turkey1,Super Lig,Turkey,2024-2025,2024-10-20,13:00,2024-10-20T13:00:00Z,Besiktas,Konyaspor,2:0,2:0,2,0,2,H,29,"29,46"
+turkey1,Super Lig,Turkey,2024-2025,2024-10-20,10:30,2024-10-20T10:30:00Z,Sivasspor,Hatayspor,1:1,3:2,3,2,5,H,43,"43,47,61,73,79"
+turkey1,Super Lig,Turkey,2024-2025,2024-10-20,16:00,2024-10-20T16:00:00Z,Samsunspor,Fenerbahce,0:1,2:2,2,2,4,D,24,"24,48,63,88"
+turkey1,Super Lig,Turkey,2024-2025,2024-10-20,16:00,2024-10-20T16:00:00Z,Alanyaspor,Kasimpasa,0:2,1:2,1,2,3,A,2,"2,34,66"
+turkey1,Super Lig,Turkey,2024-2025,2024-10-21,17:00,2024-10-21T17:00:00Z,Bodrumspor,Rizespor,0:0,0:1,0,1,1,A,83,83
+turkey1,Super Lig,Turkey,2024-2025,2024-10-25,17:00,2024-10-25T17:00:00Z,Adana Demirspor,Sivasspor,2:1,2:4,2,4,6,A,13,"13,16,38,61,66,88"
+turkey1,Super Lig,Turkey,2024-2025,2024-10-26,13:00,2024-10-26T13:00:00Z,Kasimpasa,Samsunspor,1:0,1:4,1,4,5,A,31,"31,67,71,77,86"
+turkey1,Super Lig,Turkey,2024-2025,2024-10-26,10:30,2024-10-26T10:30:00Z,Hatayspor,Kayserispor,0:0,0:1,0,1,1,A,76,76
+turkey1,Super Lig,Turkey,2024-2025,2024-10-26,16:00,2024-10-26T16:00:00Z,Goztepe,Trabzonspor,0:0,2:1,2,1,3,H,60,"60,64,92"
+turkey1,Super Lig,Turkey,2024-2025,2024-10-27,10:30,2024-10-27T10:30:00Z,Gaziantep,Konyaspor,1:1,3:1,3,1,4,H,13,"13,28,61,81"
+turkey1,Super Lig,Turkey,2024-2025,2024-10-27,16:00,2024-10-27T16:00:00Z,Fenerbahce,Bodrumspor,1:0,2:0,2,0,2,H,15,"15,55"
+turkey1,Super Lig,Turkey,2024-2025,2024-10-27,13:00,2024-10-27T13:00:00Z,Alanyaspor,Antalyaspor,1:0,1:2,1,2,3,A,25,"25,62,74"
+turkey1,Super Lig,Turkey,2024-2025,2024-10-28,17:00,2024-10-28T17:00:00Z,Galatasaray,Besiktas,1:0,2:1,2,1,3,H,13,"13,67,94"
+turkey1,Super Lig,Turkey,2024-2025,2024-10-28,14:00,2024-10-28T14:00:00Z,Basaksehir,Eyupspor,0:1,1:1,1,1,2,D,28,"28,59"
+turkey1,Super Lig,Turkey,2024-2025,2024-11-01,17:00,2024-11-01T17:00:00Z,Gaziantep,Goztepe,0:0,2:1,2,1,3,H,64,"64,77,82"
+turkey1,Super Lig,Turkey,2024-2025,2024-11-02,10:30,2024-11-02T10:30:00Z,Sivasspor,Rizespor,0:1,2:1,2,1,3,H,8,"8,49,61"
+turkey1,Super Lig,Turkey,2024-2025,2024-11-02,16:00,2024-11-02T16:00:00Z,Besiktas,Kasimpasa,1:0,1:3,1,3,4,A,48,"48,54,70,88"
+turkey1,Super Lig,Turkey,2024-2025,2024-11-02,13:00,2024-11-02T13:00:00Z,Kayserispor,Adana Demirspor,0:0,0:0,0,0,0,D,,
+turkey1,Super Lig,Turkey,2024-2025,2024-11-03,16:00,2024-11-03T16:00:00Z,Trabzonspor,Fenerbahce,0:1,2:3,2,3,5,A,42,"42,59,67,75,102"
+turkey1,Super Lig,Turkey,2024-2025,2024-11-03,13:00,2024-11-03T13:00:00Z,Bodrumspor,Alanyaspor,0:0,0:0,0,0,0,D,,
+turkey1,Super Lig,Turkey,2024-2025,2024-11-03,13:00,2024-11-03T13:00:00Z,Eyupspor,Hatayspor,1:0,2:0,2,0,2,H,11,"11,60"
+turkey1,Super Lig,Turkey,2024-2025,2024-11-03,10:30,2024-11-03T10:30:00Z,Konyaspor,Basaksehir,1:1,3:2,3,2,5,H,32,"32,47,50,73,93"
+turkey1,Super Lig,Turkey,2024-2025,2024-11-04,17:00,2024-11-04T17:00:00Z,Samsunspor,Antalyaspor,1:0,2:0,2,0,2,H,45,"45,49"
+turkey1,Super Lig,Turkey,2024-2025,2024-11-08,17:00,2024-11-08T17:00:00Z,Kasimpasa,Kayserispor,0:1,1:2,1,2,3,A,22,"22,49,55"
+turkey1,Super Lig,Turkey,2024-2025,2024-11-09,16:00,2024-11-09T16:00:00Z,Adana Demirspor,Eyupspor,0:1,0:1,0,1,1,A,9,9
+turkey1,Super Lig,Turkey,2024-2025,2024-11-09,10:30,2024-11-09T10:30:00Z,Antalyaspor,Bodrumspor,3:1,3:2,3,2,5,H,13,"13,24,35,47,59"
+turkey1,Super Lig,Turkey,2024-2025,2024-11-09,13:00,2024-11-09T13:00:00Z,Hatayspor,Gaziantep,2:1,3:1,3,1,4,H,12,"12,35,47,95"
+turkey1,Super Lig,Turkey,2024-2025,2024-11-09,16:00,2024-11-09T16:00:00Z,Rizespor,Trabzonspor,1:1,3:1,3,1,4,H,23,"23,54,71,80"
+turkey1,Super Lig,Turkey,2024-2025,2024-11-10,10:30,2024-11-10T10:30:00Z,Goztepe,Konyaspor,0:0,2:0,2,0,2,H,98,"98,100"
+turkey1,Super Lig,Turkey,2024-2025,2024-11-10,16:00,2024-11-10T16:00:00Z,Basaksehir,Besiktas,0:0,0:0,0,0,0,D,,
+turkey1,Super Lig,Turkey,2024-2025,2024-11-10,16:00,2024-11-10T16:00:00Z,Fenerbahce,Sivasspor,1:0,4:0,4,0,4,H,24,"24,54,82,94"
+turkey1,Super Lig,Turkey,2024-2025,2024-11-10,13:00,2024-11-10T13:00:00Z,Galatasaray,Samsunspor,1:0,3:2,3,2,5,H,3,"3,50,55,85,93"
+turkey1,Super Lig,Turkey,2024-2025,2024-11-23,10:30,2024-11-23T10:30:00Z,Eyupspor,Rizespor,1:0,1:2,1,2,3,A,27,"27,55,75"
+turkey1,Super Lig,Turkey,2024-2025,2024-11-23,16:00,2024-11-23T16:00:00Z,Bodrumspor,Galatasaray,0:0,0:1,0,1,1,A,54,54
+turkey1,Super Lig,Turkey,2024-2025,2024-11-23,13:00,2024-11-23T13:00:00Z,Gaziantep,Basaksehir,2:0,3:0,3,0,3,H,28,"28,48,75"
+turkey1,Super Lig,Turkey,2024-2025,2024-11-23,13:00,2024-11-23T13:00:00Z,Kayserispor,Fenerbahce,1:3,2:6,2,6,8,A,7,"7,15,26,43,56,63,85,88"
+turkey1,Super Lig,Turkey,2024-2025,2024-11-24,13:00,2024-11-24T13:00:00Z,Konyaspor,Hatayspor,1:0,1:1,1,1,2,D,17,"17,90"
+turkey1,Super Lig,Turkey,2024-2025,2024-11-24,16:00,2024-11-24T16:00:00Z,Besiktas,Goztepe,2:2,2:4,2,4,6,A,3,"3,9,12,32,82,91"
+turkey1,Super Lig,Turkey,2024-2025,2024-11-24,10:30,2024-11-24T10:30:00Z,Sivasspor,Kasimpasa,0:0,0:0,0,0,0,D,,
+turkey1,Super Lig,Turkey,2024-2025,2024-11-24,13:00,2024-11-24T13:00:00Z,Samsunspor,Alanyaspor,1:0,1:1,1,1,2,D,35,"35,46"
+turkey1,Super Lig,Turkey,2024-2025,2024-11-25,17:00,2024-11-25T17:00:00Z,Trabzonspor,Adana Demirspor,1:0,5:0,5,0,5,H,3,"3,50,54,78,84"
+turkey1,Super Lig,Turkey,2024-2025,2024-11-29,17:00,2024-11-29T17:00:00Z,Antalyaspor,Sivasspor,1:1,2:1,2,1,3,H,40,"40,43,66"
+turkey1,Super Lig,Turkey,2024-2025,2024-11-30,13:00,2024-11-30T13:00:00Z,Adana Demirspor,Konyaspor,0:0,0:1,0,1,1,A,78,78
+turkey1,Super Lig,Turkey,2024-2025,2024-11-30,10:30,2024-11-30T10:30:00Z,Samsunspor,Bodrumspor,1:0,4:0,4,0,4,H,6,"6,51,55,93"
+turkey1,Super Lig,Turkey,2024-2025,2024-11-30,16:00,2024-11-30T16:00:00Z,Basaksehir,Goztepe,4:0,4:1,4,1,5,H,8,"8,10,37,43,61"
+turkey1,Super Lig,Turkey,2024-2025,2024-11-30,16:00,2024-11-30T16:00:00Z,Alanyaspor,Trabzonspor,1:1,2:1,2,1,3,H,8,"8,44,50"
+turkey1,Super Lig,Turkey,2024-2025,2024-12-01,16:00,2024-12-01T16:00:00Z,Galatasaray,Eyupspor,1:1,2:2,2,2,4,D,13,"13,47,50,71"
+turkey1,Super Lig,Turkey,2024-2025,2024-12-01,13:00,2024-12-01T13:00:00Z,Rizespor,Kayserispor,1:0,3:0,3,0,3,H,41,"41,71,81"
+turkey1,Super Lig,Turkey,2024-2025,2024-12-02,17:00,2024-12-02T17:00:00Z,Hatayspor,Besiktas,1:1,1:1,1,1,2,D,29,"29,41"
+turkey1,Super Lig,Turkey,2024-2025,2024-12-02,17:00,2024-12-02T17:00:00Z,Fenerbahce,Gaziantep,1:1,3:1,3,1,4,H,3,"3,42,78,83"
+turkey1,Super Lig,Turkey,2024-2025,2024-12-06,17:00,2024-12-06T17:00:00Z,Trabzonspor,Kasimpasa,0:1,2:2,2,2,4,D,38,"38,79,81,91"
+turkey1,Super Lig,Turkey,2024-2025,2024-12-07,10:30,2024-12-07T10:30:00Z,Konyaspor,Antalyaspor,1:0,1:1,1,1,2,D,16,"16,91"
+turkey1,Super Lig,Turkey,2024-2025,2024-12-07,16:00,2024-12-07T16:00:00Z,Besiktas,Fenerbahce,0:0,1:0,1,0,1,H,73,73
+turkey1,Super Lig,Turkey,2024-2025,2024-12-07,13:00,2024-12-07T13:00:00Z,Goztepe,Adana Demirspor,2:0,3:1,3,1,4,H,39,"39,42,59,87"
+turkey1,Super Lig,Turkey,2024-2025,2024-12-08,16:00,2024-12-08T16:00:00Z,Basaksehir,Hatayspor,0:0,3:0,3,0,3,H,56,"56,83,94"
+turkey1,Super Lig,Turkey,2024-2025,2024-12-08,13:00,2024-12-08T13:00:00Z,Sivasspor,Galatasaray,1:2,2:3,2,3,5,A,25,"25,37,53,54,91"
+turkey1,Super Lig,Turkey,2024-2025,2024-12-08,13:00,2024-12-08T13:00:00Z,Kayserispor,Alanyaspor,0:0,2:0,2,0,2,H,51,"51,66"
+turkey1,Super Lig,Turkey,2024-2025,2024-12-08,10:30,2024-12-08T10:30:00Z,Eyupspor,Samsunspor,0:0,3:0,3,0,3,H,55,"55,65,69"
+turkey1,Super Lig,Turkey,2024-2025,2024-12-09,17:00,2024-12-09T17:00:00Z,Gaziantep,Rizespor,1:0,1:0,1,0,1,H,4,4
+turkey1,Super Lig,Turkey,2024-2025,2024-12-13,17:00,2024-12-13T17:00:00Z,Kasimpasa,Eyupspor,0:0,2:0,2,0,2,H,57,"57,82"
+turkey1,Super Lig,Turkey,2024-2025,2024-12-13,17:00,2024-12-13T17:00:00Z,Bodrumspor,Sivasspor,0:0,2:0,2,0,2,H,49,"49,76"
+turkey1,Super Lig,Turkey,2024-2025,2024-12-14,16:00,2024-12-14T16:00:00Z,Alanyaspor,Gaziantep,0:0,3:0,3,0,3,H,54,"54,88,90"
+turkey1,Super Lig,Turkey,2024-2025,2024-12-14,13:00,2024-12-14T13:00:00Z,Rizespor,Konyaspor,1:0,1:1,1,1,2,D,44,"44,53"
+turkey1,Super Lig,Turkey,2024-2025,2024-12-15,10:30,2024-12-15T10:30:00Z,Hatayspor,Goztepe,0:1,1:1,1,1,2,D,12,"12,52"
+turkey1,Super Lig,Turkey,2024-2025,2024-12-15,16:00,2024-12-15T16:00:00Z,Fenerbahce,Basaksehir,1:0,3:1,3,1,4,H,41,"41,59,74,90"
+turkey1,Super Lig,Turkey,2024-2025,2024-12-15,13:00,2024-12-15T13:00:00Z,Antalyaspor,Kayserispor,1:0,2:0,2,0,2,H,46,"46,75"
+turkey1,Super Lig,Turkey,2024-2025,2024-12-16,18:00,2024-12-16T18:00:00Z,Galatasaray,Trabzonspor,2:1,4:3,4,3,7,H,8,"8,17,29,51,55,63,98"
+turkey1,Super Lig,Turkey,2024-2025,2024-12-16,16:00,2024-12-16T16:00:00Z,Adana Demirspor,Besiktas,2:0,2:1,2,1,3,H,31,"31,39,72"
+turkey1,Super Lig,Turkey,2024-2025,2024-12-20,17:00,2024-12-20T17:00:00Z,Eyupspor,Fenerbahce,1:1,1:1,1,1,2,D,26,"26,49"
+turkey1,Super Lig,Turkey,2024-2025,2024-12-21,16:00,2024-12-21T16:00:00Z,Besiktas,Alanyaspor,1:1,1:1,1,1,2,D,5,"5,7"
+turkey1,Super Lig,Turkey,2024-2025,2024-12-21,13:00,2024-12-21T13:00:00Z,Sivasspor,Samsunspor,0:0,0:0,0,0,0,D,,
+turkey1,Super Lig,Turkey,2024-2025,2024-12-22,10:30,2024-12-22T10:30:00Z,Gaziantep,Antalyaspor,1:0,2:0,2,0,2,H,42,"42,66"
+turkey1,Super Lig,Turkey,2024-2025,2024-12-22,16:00,2024-12-22T16:00:00Z,Trabzonspor,Bodrumspor,0:0,1:0,1,0,1,H,86,86
+turkey1,Super Lig,Turkey,2024-2025,2024-12-22,13:00,2024-12-22T13:00:00Z,Goztepe,Rizespor,1:0,3:0,3,0,3,H,26,"26,72,78"
+turkey1,Super Lig,Turkey,2024-2025,2024-12-22,13:00,2024-12-22T13:00:00Z,Kayserispor,Galatasaray,1:2,1:5,1,5,6,A,4,"4,14,29,51,71,87"
+turkey1,Super Lig,Turkey,2024-2025,2024-12-23,17:00,2024-12-23T17:00:00Z,Basaksehir,Kasimpasa,2:1,2:2,2,2,4,D,3,"3,9,42,68"
+turkey1,Super Lig,Turkey,2024-2025,2024-12-23,17:00,2024-12-23T17:00:00Z,Hatayspor,Adana Demirspor,1:0,1:3,1,3,4,A,26,"26,61,70,75"
+turkey1,Super Lig,Turkey,2024-2025,2025-01-03,17:00,2025-01-03T17:00:00Z,Alanyaspor,Konyaspor,1:0,2:1,2,1,3,H,9,"9,54,95"
+turkey1,Super Lig,Turkey,2024-2025,2025-01-03,17:00,2025-01-03T17:00:00Z,Rizespor,Besiktas,1:1,1:1,1,1,2,D,38,"38,48"
+turkey1,Super Lig,Turkey,2024-2025,2025-01-04,13:00,2025-01-04T13:00:00Z,Antalyaspor,Eyupspor,0:3,1:4,1,4,5,A,32,"32,35,41,48,62"
+turkey1,Super Lig,Turkey,2024-2025,2025-01-04,17:00,2025-01-04T17:00:00Z,Samsunspor,Trabzonspor,1:0,2:1,2,1,3,H,30,"30,49,75"
+turkey1,Super Lig,Turkey,2024-2025,2025-01-04,10:30,2025-01-04T10:30:00Z,Adana Demirspor,Basaksehir,0:1,0:1,0,1,1,A,32,32
+turkey1,Super Lig,Turkey,2024-2025,2025-01-04,16:00,2025-01-04T16:00:00Z,Galatasaray,Goztepe,1:1,2:1,2,1,3,H,10,"10,27,61"
+turkey1,Super Lig,Turkey,2024-2025,2025-01-05,10:30,2025-01-05T10:30:00Z,Kasimpasa,Gaziantep,2:1,2:2,2,2,4,D,7,"7,9,41,83"
+turkey1,Super Lig,Turkey,2024-2025,2025-01-05,13:00,2025-01-05T13:00:00Z,Bodrumspor,Kayserispor,0:0,1:1,1,1,2,D,48,"48,76"
+turkey1,Super Lig,Turkey,2024-2025,2025-01-05,16:00,2025-01-05T16:00:00Z,Fenerbahce,Hatayspor,2:1,2:1,2,1,3,H,17,"17,33,50"
+turkey1,Super Lig,Turkey,2024-2025,2025-01-11,10:30,2025-01-11T10:30:00Z,Kayserispor,Samsunspor,0:1,0:1,0,1,1,A,1,1
+turkey1,Super Lig,Turkey,2024-2025,2025-01-11,16:00,2025-01-11T16:00:00Z,Besiktas,Bodrumspor,2:0,2:1,2,1,3,H,32,"32,40,94"
+turkey1,Super Lig,Turkey,2024-2025,2025-01-11,13:00,2025-01-11T13:00:00Z,Hatayspor,Rizespor,1:1,1:2,1,2,3,A,11,"11,23,63"
+turkey1,Super Lig,Turkey,2024-2025,2025-01-12,16:00,2025-01-12T16:00:00Z,Basaksehir,Galatasaray,0:1,1:2,1,2,3,A,42,"42,53,59"
+turkey1,Super Lig,Turkey,2024-2025,2025-01-12,13:00,2025-01-12T13:00:00Z,Trabzonspor,Antalyaspor,1:0,5:0,5,0,5,H,21,"21,52,64,70,87"
+turkey1,Super Lig,Turkey,2024-2025,2025-01-12,10:30,2025-01-12T10:30:00Z,Sivasspor,Alanyaspor,1:0,1:1,1,1,2,D,29,"29,56"
+turkey1,Super Lig,Turkey,2024-2025,2025-01-12,16:00,2025-01-12T16:00:00Z,Gaziantep,Adana Demirspor,1:0,1:0,1,0,1,H,4,4
+turkey1,Super Lig,Turkey,2024-2025,2025-01-13,17:00,2025-01-13T17:00:00Z,Konyaspor,Fenerbahce,2:2,2:3,2,3,5,A,1,"1,14,25,44,61"
+turkey1,Super Lig,Turkey,2024-2025,2025-01-13,17:00,2025-01-13T17:00:00Z,Goztepe,Kasimpasa,1:0,5:0,5,0,5,H,7,"7,52,78,86,93"
+turkey1,Super Lig,Turkey,2024-2025,2025-01-17,17:00,2025-01-17T17:00:00Z,Hatayspor,Galatasaray,1:0,1:1,1,1,2,D,28,"28,56"
+turkey1,Super Lig,Turkey,2024-2025,2025-01-18,13:00,2025-01-18T13:00:00Z,Gaziantep,Bodrumspor,0:0,0:0,0,0,0,D,,
+turkey1,Super Lig,Turkey,2024-2025,2025-01-18,10:30,2025-01-18T10:30:00Z,Basaksehir,Rizespor,1:0,2:0,2,0,2,H,21,"21,101"
+turkey1,Super Lig,Turkey,2024-2025,2025-01-18,16:00,2025-01-18T16:00:00Z,Besiktas,Samsunspor,0:0,0:0,0,0,0,D,,
+turkey1,Super Lig,Turkey,2024-2025,2025-01-19,10:30,2025-01-19T10:30:00Z,Goztepe,Antalyaspor,1:0,1:0,1,0,1,H,8,8
+turkey1,Super Lig,Turkey,2024-2025,2025-01-19,16:00,2025-01-19T16:00:00Z,Eyupspor,Alanyaspor,1:0,3:0,3,0,3,H,48,"48,65,76"
+turkey1,Super Lig,Turkey,2024-2025,2025-01-19,16:00,2025-01-19T16:00:00Z,Adana Demirspor,Fenerbahce,0:0,0:4,0,4,4,A,69,"69,71,74,91"
+turkey1,Super Lig,Turkey,2024-2025,2025-01-19,13:00,2025-01-19T13:00:00Z,Konyaspor,Kasimpasa,1:0,3:3,3,3,6,D,20,"20,53,63,70,82,87"
+turkey1,Super Lig,Turkey,2024-2025,2025-01-20,17:00,2025-01-20T17:00:00Z,Trabzonspor,Sivasspor,3:0,4:0,4,0,4,H,6,"6,13,31,85"
+turkey1,Super Lig,Turkey,2024-2025,2025-01-24,17:00,2025-01-24T17:00:00Z,Samsunspor,Gaziantep,1:0,2:1,2,1,3,H,44,"44,47,83"
+turkey1,Super Lig,Turkey,2024-2025,2025-01-25,13:00,2025-01-25T13:00:00Z,Alanyaspor,Basaksehir,2:2,5:4,5,4,9,H,13,"13,20,23,29,57,80,82,91,97"
+turkey1,Super Lig,Turkey,2024-2025,2025-01-25,10:30,2025-01-25T10:30:00Z,Sivasspor,Kayserispor,3:0,5:2,5,2,7,H,5,"5,10,46,46,77,91,92"
+turkey1,Super Lig,Turkey,2024-2025,2025-01-25,16:00,2025-01-25T16:00:00Z,Galatasaray,Konyaspor,1:0,1:0,1,0,1,H,22,22
+turkey1,Super Lig,Turkey,2024-2025,2025-01-26,13:00,2025-01-26T13:00:00Z,Bodrumspor,Eyupspor,0:1,0:1,0,1,1,A,12,12
+turkey1,Super Lig,Turkey,2024-2025,2025-01-26,10:30,2025-01-26T10:30:00Z,Rizespor,Adana Demirspor,1:0,3:2,3,2,5,H,30,"30,47,52,69,84"
+turkey1,Super Lig,Turkey,2024-2025,2025-01-26,13:00,2025-01-26T13:00:00Z,Antalyaspor,Besiktas,0:0,1:1,1,1,2,D,79,"79,85"
+turkey1,Super Lig,Turkey,2024-2025,2025-01-26,16:00,2025-01-26T16:00:00Z,Fenerbahce,Goztepe,0:1,3:2,3,2,5,H,25,"25,46,53,55,82"
+turkey1,Super Lig,Turkey,2024-2025,2025-01-27,17:00,2025-01-27T17:00:00Z,Kasimpasa,Hatayspor,2:3,5:4,5,4,9,H,15,"15,20,30,39,54,55,58,69,76"
+turkey1,Super Lig,Turkey,2024-2025,2025-01-31,17:00,2025-01-31T17:00:00Z,Eyupspor,Sivasspor,0:0,1:0,1,0,1,H,89,89
+turkey1,Super Lig,Turkey,2024-2025,2025-01-31,17:00,2025-01-31T17:00:00Z,Konyaspor,Bodrumspor,2:0,3:1,3,1,4,H,7,"7,37,56,70"
+turkey1,Super Lig,Turkey,2024-2025,2025-02-01,13:00,2025-02-01T13:00:00Z,Kayserispor,Trabzonspor,0:0,0:0,0,0,0,D,,
+turkey1,Super Lig,Turkey,2024-2025,2025-02-01,16:00,2025-02-01T16:00:00Z,Basaksehir,Samsunspor,1:0,4:0,4,0,4,H,19,"19,58,69,86"
+turkey1,Super Lig,Turkey,2024-2025,2025-02-01,10:30,2025-02-01T10:30:00Z,Hatayspor,Antalyaspor,1:2,2:3,2,3,5,A,22,"22,30,39,64,86"
+turkey1,Super Lig,Turkey,2024-2025,2025-02-02,10:30,2025-02-02T10:30:00Z,Adana Demirspor,Kasimpasa,1:1,3:5,3,5,8,A,13,"13,16,57,73,75,79,82,88"
+turkey1,Super Lig,Turkey,2024-2025,2025-02-02,13:00,2025-02-02T13:00:00Z,Goztepe,Alanyaspor,0:1,0:1,0,1,1,A,46,46
+turkey1,Super Lig,Turkey,2024-2025,2025-02-02,16:00,2025-02-02T16:00:00Z,Fenerbahce,Rizespor,1:2,3:2,3,2,5,H,6,"6,13,53,79,89"
+turkey1,Super Lig,Turkey,2024-2025,2025-02-03,17:00,2025-02-03T17:00:00Z,Gaziantep,Galatasaray,0:1,0:1,0,1,1,A,5,5
+turkey1,Super Lig,Turkey,2024-2025,2025-02-07,17:00,2025-02-07T17:00:00Z,Samsunspor,Hatayspor,2:0,2:0,2,0,2,H,3,"3,7"
+turkey1,Super Lig,Turkey,2024-2025,2025-02-08,13:00,2025-02-08T13:00:00Z,Kayserispor,Konyaspor,2:1,3:2,3,2,5,H,14,"14,23,46,55,69"
+turkey1,Super Lig,Turkey,2024-2025,2025-02-08,16:00,2025-02-08T16:00:00Z,Sivasspor,Besiktas,0:1,0:2,0,2,2,A,43,"43,94"
+turkey1,Super Lig,Turkey,2024-2025,2025-02-09,16:00,2025-02-09T16:00:00Z,Antalyaspor,Basaksehir,0:0,0:0,0,0,0,D,,
+turkey1,Super Lig,Turkey,2024-2025,2025-02-09,13:00,2025-02-09T13:00:00Z,Alanyaspor,Fenerbahce,0:2,0:2,0,2,2,A,22,"22,42"
+turkey1,Super Lig,Turkey,2024-2025,2025-02-09,10:30,2025-02-09T10:30:00Z,Kasimpasa,Rizespor,2:1,3:2,3,2,5,H,26,"26,30,53,57,80"
+turkey1,Super Lig,Turkey,2024-2025,2025-02-09,16:00,2025-02-09T16:00:00Z,Galatasaray,Adana Demirspor,,3:0,3,0,3,H,,
+turkey1,Super Lig,Turkey,2024-2025,2025-02-10,17:00,2025-02-10T17:00:00Z,Trabzonspor,Eyupspor,0:0,1:0,1,0,1,H,59,59
+turkey1,Super Lig,Turkey,2024-2025,2025-02-10,17:00,2025-02-10T17:00:00Z,Bodrumspor,Goztepe,0:0,0:0,0,0,0,D,,
+turkey1,Super Lig,Turkey,2024-2025,2025-02-14,17:00,2025-02-14T17:00:00Z,Adana Demirspor,Antalyaspor,1:1,1:1,1,1,2,D,28,"28,45"
+turkey1,Super Lig,Turkey,2024-2025,2025-02-15,10:30,2025-02-15T10:30:00Z,Gaziantep,Sivasspor,1:1,2:1,2,1,3,H,26,"26,33,91"
+turkey1,Super Lig,Turkey,2024-2025,2025-02-15,13:00,2025-02-15T13:00:00Z,Basaksehir,Bodrumspor,0:0,0:1,0,1,1,A,83,83
+turkey1,Super Lig,Turkey,2024-2025,2025-02-15,16:00,2025-02-15T16:00:00Z,Besiktas,Trabzonspor,0:1,2:1,2,1,3,H,17,"17,53,65"
+turkey1,Super Lig,Turkey,2024-2025,2025-02-16,13:00,2025-02-16T13:00:00Z,Konyaspor,Samsunspor,0:1,0:1,0,1,1,A,3,3
+turkey1,Super Lig,Turkey,2024-2025,2025-02-16,16:00,2025-02-16T16:00:00Z,Fenerbahce,Kasimpasa,1:0,3:1,3,1,4,H,20,"20,52,61,71"
+turkey1,Super Lig,Turkey,2024-2025,2025-02-16,10:30,2025-02-16T10:30:00Z,Hatayspor,Alanyaspor,0:0,1:0,1,0,1,H,56,56
+turkey1,Super Lig,Turkey,2024-2025,2025-02-16,13:00,2025-02-16T13:00:00Z,Eyupspor,Kayserispor,0:0,1:1,1,1,2,D,56,"56,92"
+turkey1,Super Lig,Turkey,2024-2025,2025-02-17,17:00,2025-02-17T17:00:00Z,Rizespor,Galatasaray,0:0,1:2,1,2,3,A,47,"47,54,86"
+turkey1,Super Lig,Turkey,2024-2025,2025-02-21,17:00,2025-02-21T17:00:00Z,Bodrumspor,Hatayspor,1:0,1:0,1,0,1,H,41,41
+turkey1,Super Lig,Turkey,2024-2025,2025-02-21,17:00,2025-02-21T17:00:00Z,Eyupspor,Besiktas,1:2,1:3,1,3,4,A,1,"1,18,47,60"
+turkey1,Super Lig,Turkey,2024-2025,2025-02-22,13:00,2025-02-22T13:00:00Z,Antalyaspor,Kasimpasa,2:0,2:1,2,1,3,H,10,"10,42,95"
+turkey1,Super Lig,Turkey,2024-2025,2025-02-22,16:00,2025-02-22T16:00:00Z,Samsunspor,Rizespor,2:0,2:3,2,3,5,A,23,"23,41,52,86,88"
+turkey1,Super Lig,Turkey,2024-2025,2025-02-22,10:30,2025-02-22T10:30:00Z,Sivasspor,Konyaspor,1:1,1:1,1,1,2,D,8,"8,13"
+turkey1,Super Lig,Turkey,2024-2025,2025-02-23,13:00,2025-02-23T13:00:00Z,Alanyaspor,Adana Demirspor,0:2,3:2,3,2,5,H,33,"33,37,63,68,90"
+turkey1,Super Lig,Turkey,2024-2025,2025-02-23,10:30,2025-02-23T10:30:00Z,Kayserispor,Goztepe,1:0,1:0,1,0,1,H,44,44
+turkey1,Super Lig,Turkey,2024-2025,2025-02-23,16:00,2025-02-23T16:00:00Z,Trabzonspor,Gaziantep,2:0,3:2,3,2,5,H,47,"47,50,58,77,85"
+turkey1,Super Lig,Turkey,2024-2025,2025-02-24,17:00,2025-02-24T17:00:00Z,Galatasaray,Fenerbahce,0:0,0:0,0,0,0,D,,
+turkey1,Super Lig,Turkey,2024-2025,2025-03-01,17:30,2025-03-01T17:30:00Z,Besiktas,Kayserispor,1:0,2:0,2,0,2,H,45,"45,95"
+turkey1,Super Lig,Turkey,2024-2025,2025-03-01,13:00,2025-03-01T13:00:00Z,Adana Demirspor,Bodrumspor,0:0,0:0,0,0,0,D,,
+turkey1,Super Lig,Turkey,2024-2025,2025-03-02,10:30,2025-03-02T10:30:00Z,Rizespor,Alanyaspor,0:0,3:1,3,1,4,H,46,"46,65,71,85"
+turkey1,Super Lig,Turkey,2024-2025,2025-03-02,13:00,2025-03-02T13:00:00Z,Kasimpasa,Galatasaray,0:1,3:3,3,3,6,D,12,"12,52,61,69,71,85"
+turkey1,Super Lig,Turkey,2024-2025,2025-03-02,17:30,2025-03-02T17:30:00Z,Fenerbahce,Antalyaspor,3:0,3:0,3,0,3,H,9,"9,26,30"
+turkey1,Super Lig,Turkey,2024-2025,2025-03-03,13:00,2025-03-03T13:00:00Z,Gaziantep,Eyupspor,0:0,3:1,3,1,4,H,52,"52,65,78,94"
+turkey1,Super Lig,Turkey,2024-2025,2025-03-03,13:00,2025-03-03T13:00:00Z,Konyaspor,Trabzonspor,0:0,1:0,1,0,1,H,100,100
+turkey1,Super Lig,Turkey,2024-2025,2025-03-03,17:30,2025-03-03T17:30:00Z,Goztepe,Samsunspor,1:0,2:2,2,2,4,D,50,"50,51,67,93"
+turkey1,Super Lig,Turkey,2024-2025,2025-03-03,17:30,2025-03-03T17:30:00Z,Basaksehir,Sivasspor,1:0,1:0,1,0,1,H,9,9
+turkey1,Super Lig,Turkey,2024-2025,2025-03-07,17:30,2025-03-07T17:30:00Z,Bodrumspor,Kasimpasa,0:0,1:0,1,0,1,H,73,73
+turkey1,Super Lig,Turkey,2024-2025,2025-03-08,10:30,2025-03-08T10:30:00Z,Kayserispor,Basaksehir,1:0,3:1,3,1,4,H,44,"44,67,72,89"
+turkey1,Super Lig,Turkey,2024-2025,2025-03-08,13:00,2025-03-08T13:00:00Z,Antalyaspor,Rizespor,0:0,2:1,2,1,3,H,58,"58,90,97"
+turkey1,Super Lig,Turkey,2024-2025,2025-03-08,17:30,2025-03-08T17:30:00Z,Trabzonspor,Hatayspor,1:1,1:2,1,2,3,A,21,"21,42,65"
+turkey1,Super Lig,Turkey,2024-2025,2025-03-09,10:30,2025-03-09T10:30:00Z,Sivasspor,Goztepe,0:1,3:1,3,1,4,H,33,"33,48,66,77"
+turkey1,Super Lig,Turkey,2024-2025,2025-03-09,13:00,2025-03-09T13:00:00Z,Samsunspor,Adana Demirspor,2:1,3:2,3,2,5,H,5,"5,11,29,62,80"
+turkey1,Super Lig,Turkey,2024-2025,2025-03-09,13:00,2025-03-09T13:00:00Z,Eyupspor,Konyaspor,1:0,2:1,2,1,3,H,15,"15,58,77"
+turkey1,Super Lig,Turkey,2024-2025,2025-03-09,17:30,2025-03-09T17:30:00Z,Alanyaspor,Galatasaray,1:0,1:2,1,2,3,A,23,"23,51,62"
+turkey1,Super Lig,Turkey,2024-2025,2025-03-10,17:30,2025-03-10T17:30:00Z,Besiktas,Gaziantep,1:0,1:2,1,2,3,A,31,"31,61,87"
+turkey1,Super Lig,Turkey,2024-2025,2025-03-14,17:30,2025-03-14T17:30:00Z,Galatasaray,Antalyaspor,3:0,4:0,4,0,4,H,30,"30,45,48,52"
+turkey1,Super Lig,Turkey,2024-2025,2025-03-15,10:30,2025-03-15T10:30:00Z,Gaziantep,Kayserispor,0:0,1:0,1,0,1,H,52,52
+turkey1,Super Lig,Turkey,2024-2025,2025-03-15,17:30,2025-03-15T17:30:00Z,Basaksehir,Trabzonspor,0:1,0:3,0,3,3,A,6,"6,62,87"
+turkey1,Super Lig,Turkey,2024-2025,2025-03-15,17:30,2025-03-15T17:30:00Z,Konyaspor,Besiktas,1:0,1:0,1,0,1,H,44,44
+turkey1,Super Lig,Turkey,2024-2025,2025-03-15,13:00,2025-03-15T13:00:00Z,Kasimpasa,Alanyaspor,2:1,2:1,2,1,3,H,30,"30,36,38"
+turkey1,Super Lig,Turkey,2024-2025,2025-03-16,13:00,2025-03-16T13:00:00Z,Hatayspor,Sivasspor,1:1,3:2,3,2,5,H,23,"23,31,55,58,65"
+turkey1,Super Lig,Turkey,2024-2025,2025-03-16,13:00,2025-03-16T13:00:00Z,Goztepe,Eyupspor,0:0,1:1,1,1,2,D,65,"65,71"
+turkey1,Super Lig,Turkey,2024-2025,2025-03-16,17:30,2025-03-16T17:30:00Z,Fenerbahce,Samsunspor,0:0,0:0,0,0,0,D,,
+turkey1,Super Lig,Turkey,2024-2025,2025-03-16,10:30,2025-03-16T10:30:00Z,Rizespor,Bodrumspor,0:1,0:2,0,2,2,A,22,"22,62"
+turkey1,Super Lig,Turkey,2024-2025,2025-03-28,17:30,2025-03-28T17:30:00Z,Bodrumspor,Fenerbahce,1:4,2:4,2,4,6,A,5,"5,31,33,36,45,85"
+turkey1,Super Lig,Turkey,2024-2025,2025-03-28,13:00,2025-03-28T13:00:00Z,Antalyaspor,Alanyaspor,1:1,2:1,2,1,3,H,22,"22,43,81"
+turkey1,Super Lig,Turkey,2024-2025,2025-03-28,13:00,2025-03-28T13:00:00Z,Kayserispor,Hatayspor,2:0,5:0,5,0,5,H,2,"2,37,59,69,89"
+turkey1,Super Lig,Turkey,2024-2025,2025-03-28,17:30,2025-03-28T17:30:00Z,Konyaspor,Gaziantep,0:0,1:0,1,0,1,H,67,67
+turkey1,Super Lig,Turkey,2024-2025,2025-03-29,13:00,2025-03-29T13:00:00Z,Trabzonspor,Goztepe,1:1,1:1,1,1,2,D,31,"31,32"
+turkey1,Super Lig,Turkey,2024-2025,2025-03-29,17:30,2025-03-29T17:30:00Z,Besiktas,Galatasaray,1:1,2:1,2,1,3,H,22,"22,45,66"
+turkey1,Super Lig,Turkey,2024-2025,2025-03-29,13:00,2025-03-29T13:00:00Z,Samsunspor,Kasimpasa,0:0,0:2,0,2,2,A,69,"69,82"
+turkey1,Super Lig,Turkey,2024-2025,2025-03-29,10:30,2025-03-29T10:30:00Z,Sivasspor,Adana Demirspor,2:1,5:1,5,1,6,H,13,"13,17,35,48,68,76"
+turkey1,Super Lig,Turkey,2024-2025,2025-03-31,17:00,2025-03-31T17:00:00Z,Eyupspor,Basaksehir,1:1,1:3,1,3,4,A,22,"22,26,74,85"
+turkey1,Super Lig,Turkey,2024-2025,2025-04-04,17:00,2025-04-04T17:00:00Z,Adana Demirspor,Kayserispor,0:1,0:2,0,2,2,A,10,"10,52"
+turkey1,Super Lig,Turkey,2024-2025,2025-04-05,10:30,2025-04-05T10:30:00Z,Rizespor,Sivasspor,0:0,1:1,1,1,2,D,70,"70,84"
+turkey1,Super Lig,Turkey,2024-2025,2025-04-05,13:00,2025-04-05T13:00:00Z,Basaksehir,Konyaspor,0:0,1:0,1,0,1,H,71,71
+turkey1,Super Lig,Turkey,2024-2025,2025-04-05,16:00,2025-04-05T16:00:00Z,Antalyaspor,Samsunspor,1:0,2:1,2,1,3,H,45,"45,52,84"
+turkey1,Super Lig,Turkey,2024-2025,2025-04-06,16:00,2025-04-06T16:00:00Z,Fenerbahce,Trabzonspor,0:1,4:1,4,1,5,H,49,"49,51,60,64,77"
+turkey1,Super Lig,Turkey,2024-2025,2025-04-06,13:00,2025-04-06T13:00:00Z,Hatayspor,Eyupspor,0:1,0:1,0,1,1,A,23,23
+turkey1,Super Lig,Turkey,2024-2025,2025-04-06,10:30,2025-04-06T10:30:00Z,Alanyaspor,Bodrumspor,0:0,0:1,0,1,1,A,81,81
+turkey1,Super Lig,Turkey,2024-2025,2025-04-07,17:00,2025-04-07T17:00:00Z,Goztepe,Gaziantep,0:0,1:1,1,1,2,D,48,"48,94"
+turkey1,Super Lig,Turkey,2024-2025,2025-04-07,17:00,2025-04-07T17:00:00Z,Kasimpasa,Besiktas,1:0,1:1,1,1,2,D,14,"14,90"
+turkey1,Super Lig,Turkey,2024-2025,2025-04-11,17:00,2025-04-11T17:00:00Z,Samsunspor,Galatasaray,0:1,0:2,0,2,2,A,14,"14,47"
+turkey1,Super Lig,Turkey,2024-2025,2025-04-12,13:00,2025-04-12T13:00:00Z,Konyaspor,Goztepe,1:0,1:0,1,0,1,H,24,24
+turkey1,Super Lig,Turkey,2024-2025,2025-04-12,16:00,2025-04-12T16:00:00Z,Besiktas,Basaksehir,0:0,0:2,0,2,2,A,62,"62,76"
+turkey1,Super Lig,Turkey,2024-2025,2025-04-12,16:00,2025-04-12T16:00:00Z,Bodrumspor,Antalyaspor,0:0,0:0,0,0,0,D,,
+turkey1,Super Lig,Turkey,2024-2025,2025-04-13,16:00,2025-04-13T16:00:00Z,Trabzonspor,Rizespor,2:0,2:0,2,0,2,H,15,"15,21"
+turkey1,Super Lig,Turkey,2024-2025,2025-04-13,13:00,2025-04-13T13:00:00Z,Gaziantep,Hatayspor,1:1,2:1,2,1,3,H,38,"38,47,59"
+turkey1,Super Lig,Turkey,2024-2025,2025-04-13,16:00,2025-04-13T16:00:00Z,Sivasspor,Fenerbahce,0:1,1:3,1,3,4,A,42,"42,47,57,90"
+turkey1,Super Lig,Turkey,2024-2025,2025-04-13,13:00,2025-04-13T13:00:00Z,Kayserispor,Kasimpasa,0:0,1:0,1,0,1,H,76,76
+turkey1,Super Lig,Turkey,2024-2025,2025-04-14,17:00,2025-04-14T17:00:00Z,Eyupspor,Adana Demirspor,3:0,6:0,6,0,6,H,10,"10,21,30,50,78,87"
+turkey1,Super Lig,Turkey,2024-2025,2025-04-18,17:00,2025-04-18T17:00:00Z,Hatayspor,Konyaspor,2:1,2:3,2,3,5,A,10,"10,28,32,71,90"
+turkey1,Super Lig,Turkey,2024-2025,2025-04-18,17:00,2025-04-18T17:00:00Z,Galatasaray,Bodrumspor,1:0,2:0,2,0,2,H,29,"29,81"
+turkey1,Super Lig,Turkey,2024-2025,2025-04-19,10:30,2025-04-19T10:30:00Z,Kasimpasa,Sivasspor,2:0,3:1,3,1,4,H,6,"6,34,84,99"
+turkey1,Super Lig,Turkey,2024-2025,2025-04-19,16:00,2025-04-19T16:00:00Z,Goztepe,Besiktas,0:1,1:1,1,1,2,D,10,"10,46"
+turkey1,Super Lig,Turkey,2024-2025,2025-04-19,13:00,2025-04-19T13:00:00Z,Adana Demirspor,Trabzonspor,0:1,0:1,0,1,1,A,45,45
+turkey1,Super Lig,Turkey,2024-2025,2025-04-20,13:00,2025-04-20T13:00:00Z,Rizespor,Eyupspor,0:0,1:0,1,0,1,H,76,76
+turkey1,Super Lig,Turkey,2024-2025,2025-04-20,16:00,2025-04-20T16:00:00Z,Fenerbahce,Kayserispor,1:1,3:3,3,3,6,D,7,"7,36,48,64,79,94"
+turkey1,Super Lig,Turkey,2024-2025,2025-04-20,10:30,2025-04-20T10:30:00Z,Basaksehir,Gaziantep,2:1,2:1,2,1,3,H,9,"9,42,49"
+turkey1,Super Lig,Turkey,2024-2025,2025-04-21,17:00,2025-04-21T17:00:00Z,Alanyaspor,Samsunspor,1:0,1:0,1,0,1,H,9,9
+turkey1,Super Lig,Turkey,2024-2025,2025-04-25,17:00,2025-04-25T17:00:00Z,Besiktas,Hatayspor,1:1,5:1,5,1,6,H,20,"20,36,52,53,59,78"
+turkey1,Super Lig,Turkey,2024-2025,2025-04-26,16:00,2025-04-26T16:00:00Z,Gaziantep,Fenerbahce,1:0,1:3,1,3,4,A,14,"14,68,69,72"
+turkey1,Super Lig,Turkey,2024-2025,2025-04-26,16:00,2025-04-26T16:00:00Z,Bodrumspor,Samsunspor,1:2,1:2,1,2,3,A,4,"4,11,38"
+turkey1,Super Lig,Turkey,2024-2025,2025-04-26,13:00,2025-04-26T13:00:00Z,Sivasspor,Antalyaspor,0:0,2:0,2,0,2,H,62,"62,75"
+turkey1,Super Lig,Turkey,2024-2025,2025-04-27,13:00,2025-04-27T13:00:00Z,Trabzonspor,Alanyaspor,4:2,4:3,4,3,7,H,7,"7,17,27,38,45,50,52"
+turkey1,Super Lig,Turkey,2024-2025,2025-04-27,13:00,2025-04-27T13:00:00Z,Konyaspor,Adana Demirspor,0:1,3:1,3,1,4,H,48,"48,69,78,94"
+turkey1,Super Lig,Turkey,2024-2025,2025-04-27,16:00,2025-04-27T16:00:00Z,Kayserispor,Rizespor,1:0,1:0,1,0,1,H,43,43
+turkey1,Super Lig,Turkey,2024-2025,2025-04-27,16:00,2025-04-27T16:00:00Z,Eyupspor,Galatasaray,0:1,1:5,1,5,6,A,29,"29,56,71,79,87,90"
+turkey1,Super Lig,Turkey,2024-2025,2025-04-28,17:00,2025-04-28T17:00:00Z,Goztepe,Basaksehir,2:0,4:1,4,1,5,H,25,"25,42,64,75,86"
+turkey1,Super Lig,Turkey,2024-2025,2025-05-02,17:00,2025-05-02T17:00:00Z,Antalyaspor,Konyaspor,0:0,1:0,1,0,1,H,62,62
+turkey1,Super Lig,Turkey,2024-2025,2025-05-03,13:00,2025-05-03T13:00:00Z,Alanyaspor,Kayserispor,1:0,1:1,1,1,2,D,30,"30,52"
+turkey1,Super Lig,Turkey,2024-2025,2025-05-03,16:00,2025-05-03T16:00:00Z,Hatayspor,Basaksehir,1:2,2:4,2,4,6,A,4,"4,9,30,56,82,91"
+turkey1,Super Lig,Turkey,2024-2025,2025-05-03,13:00,2025-05-03T13:00:00Z,Rizespor,Gaziantep,0:0,2:0,2,0,2,H,77,"77,95"
+turkey1,Super Lig,Turkey,2024-2025,2025-05-03,16:00,2025-05-03T16:00:00Z,Galatasaray,Sivasspor,4:1,4:1,4,1,5,H,9,"9,15,21,31,33"
+turkey1,Super Lig,Turkey,2024-2025,2025-05-04,16:00,2025-05-04T16:00:00Z,Adana Demirspor,Goztepe,1:2,1:2,1,2,3,A,3,"3,9,33"
+turkey1,Super Lig,Turkey,2024-2025,2025-05-04,13:00,2025-05-04T13:00:00Z,Samsunspor,Eyupspor,1:0,3:0,3,0,3,H,4,"4,61,95"
+turkey1,Super Lig,Turkey,2024-2025,2025-05-04,16:00,2025-05-04T16:00:00Z,Fenerbahce,Besiktas,0:1,0:1,0,1,1,A,44,44
+turkey1,Super Lig,Turkey,2024-2025,2025-05-05,17:00,2025-05-05T17:00:00Z,Kasimpasa,Trabzonspor,1:0,1:1,1,1,2,D,18,"18,47"
+turkey1,Super Lig,Turkey,2024-2025,2025-05-09,17:00,2025-05-09T17:00:00Z,Basaksehir,Fenerbahce,0:1,1:4,1,4,5,A,44,"44,60,86,91,93"
+turkey1,Super Lig,Turkey,2024-2025,2025-05-09,17:00,2025-05-09T17:00:00Z,Gaziantep,Alanyaspor,0:0,0:1,0,1,1,A,52,52
+turkey1,Super Lig,Turkey,2024-2025,2025-05-10,13:00,2025-05-10T13:00:00Z,Eyupspor,Kasimpasa,0:1,0:3,0,3,3,A,38,"38,64,91"
+turkey1,Super Lig,Turkey,2024-2025,2025-05-10,13:00,2025-05-10T13:00:00Z,Konyaspor,Rizespor,0:0,2:1,2,1,3,H,47,"47,71,77"
+turkey1,Super Lig,Turkey,2024-2025,2025-05-10,16:00,2025-05-10T16:00:00Z,Trabzonspor,Galatasaray,0:0,0:2,0,2,2,A,66,"66,84"
+turkey1,Super Lig,Turkey,2024-2025,2025-05-11,13:00,2025-05-11T13:00:00Z,Sivasspor,Bodrumspor,0:0,0:0,0,0,0,D,,
+turkey1,Super Lig,Turkey,2024-2025,2025-05-11,16:00,2025-05-11T16:00:00Z,Besiktas,Adana Demirspor,2:1,4:1,4,1,5,H,29,"29,44,53,62,83"
+turkey1,Super Lig,Turkey,2024-2025,2025-05-11,16:00,2025-05-11T16:00:00Z,Goztepe,Hatayspor,1:1,1:1,1,1,2,D,19,"19,27"
+turkey1,Super Lig,Turkey,2024-2025,2025-05-12,17:00,2025-05-12T17:00:00Z,Kayserispor,Antalyaspor,2:1,3:1,3,1,4,H,12,"12,26,29,63"
+turkey1,Super Lig,Turkey,2024-2025,2025-05-17,16:00,2025-05-17T16:00:00Z,Adana Demirspor,Hatayspor,0:3,0:5,0,5,5,A,10,"10,27,38,56,61"
+turkey1,Super Lig,Turkey,2024-2025,2025-05-18,16:00,2025-05-18T16:00:00Z,Bodrumspor,Trabzonspor,1:0,1:1,1,1,2,D,11,"11,75"
+turkey1,Super Lig,Turkey,2024-2025,2025-05-18,16:00,2025-05-18T16:00:00Z,Alanyaspor,Besiktas,1:0,1:1,1,1,2,D,40,"40,71"
+turkey1,Super Lig,Turkey,2024-2025,2025-05-18,16:00,2025-05-18T16:00:00Z,Kasimpasa,Basaksehir,1:1,2:3,2,3,5,A,13,"13,22,55,60,81"
+turkey1,Super Lig,Turkey,2024-2025,2025-05-18,16:00,2025-05-18T16:00:00Z,Rizespor,Goztepe,2:2,6:3,6,3,9,H,11,"11,26,32,47,50,62,78,85,87"
+turkey1,Super Lig,Turkey,2024-2025,2025-05-18,16:00,2025-05-18T16:00:00Z,Samsunspor,Sivasspor,1:0,1:0,1,0,1,H,9,9
+turkey1,Super Lig,Turkey,2024-2025,2025-05-18,16:00,2025-05-18T16:00:00Z,Galatasaray,Kayserispor,2:0,3:0,3,0,3,H,26,"26,29,89"
+turkey1,Super Lig,Turkey,2024-2025,2025-05-18,16:00,2025-05-18T16:00:00Z,Fenerbahce,Eyupspor,1:0,2:1,2,1,3,H,32,"32,83,93"
+turkey1,Super Lig,Turkey,2024-2025,2025-05-18,16:00,2025-05-18T16:00:00Z,Antalyaspor,Gaziantep,0:0,0:0,0,0,0,D,,
+turkey1,Super Lig,Turkey,2024-2025,2025-05-24,16:00,2025-05-24T16:00:00Z,Goztepe,Galatasaray,0:0,0:2,0,2,2,A,70,"70,91"
+turkey1,Super Lig,Turkey,2024-2025,2025-05-24,13:00,2025-05-24T13:00:00Z,Eyupspor,Antalyaspor,2:0,2:1,2,1,3,H,40,"40,42,87"
+turkey1,Super Lig,Turkey,2024-2025,2025-05-24,16:00,2025-05-24T16:00:00Z,Gaziantep,Kasimpasa,2:0,2:2,2,2,4,D,24,"24,50,51,68"
+turkey1,Super Lig,Turkey,2024-2025,2025-05-25,16:00,2025-05-25T16:00:00Z,Kayserispor,Bodrumspor,0:1,1:1,1,1,2,D,13,"13,62"
+turkey1,Super Lig,Turkey,2024-2025,2025-05-25,16:00,2025-05-25T16:00:00Z,Basaksehir,Adana Demirspor,2:1,2:3,2,3,5,A,20,"20,32,35,65,94"
+turkey1,Super Lig,Turkey,2024-2025,2025-05-25,16:00,2025-05-25T16:00:00Z,Trabzonspor,Samsunspor,0:1,2:2,2,2,4,D,27,"27,86,88,89"
+turkey1,Super Lig,Turkey,2024-2025,2025-05-25,16:00,2025-05-25T16:00:00Z,Konyaspor,Alanyaspor,0:2,1:2,1,2,3,A,38,"38,40,52"
+turkey1,Super Lig,Turkey,2024-2025,2025-05-25,16:00,2025-05-25T16:00:00Z,Besiktas,Rizespor,0:0,1:2,1,2,3,A,61,"61,64,91"
+turkey1,Super Lig,Turkey,2024-2025,2025-05-26,17:00,2025-05-26T17:00:00Z,Hatayspor,Fenerbahce,1:1,4:2,4,2,6,H,27,"27,44,53,63,66,94"
+turkey1,Super Lig,Turkey,2024-2025,2025-05-30,17:00,2025-05-30T17:00:00Z,Antalyaspor,Trabzonspor,0:0,0:2,0,2,2,A,55,"55,57"
+turkey1,Super Lig,Turkey,2024-2025,2025-05-30,17:00,2025-05-30T17:00:00Z,Kasimpasa,Goztepe,0:1,1:2,1,2,3,A,32,"32,46,91"
+turkey1,Super Lig,Turkey,2024-2025,2025-05-30,17:00,2025-05-30T17:00:00Z,Galatasaray,Basaksehir,1:0,2:0,2,0,2,H,17,"17,81"
+turkey1,Super Lig,Turkey,2024-2025,2025-05-31,13:00,2025-05-31T13:00:00Z,Fenerbahce,Konyaspor,0:1,2:1,2,1,3,H,4,"4,75,82"
+turkey1,Super Lig,Turkey,2024-2025,2025-05-31,13:00,2025-05-31T13:00:00Z,Rizespor,Hatayspor,1:0,5:2,5,2,7,H,43,"43,50,68,72,74,90,93"
+turkey1,Super Lig,Turkey,2024-2025,2025-05-31,16:00,2025-05-31T16:00:00Z,Alanyaspor,Sivasspor,1:0,2:0,2,0,2,H,33,"33,66"
+turkey1,Super Lig,Turkey,2024-2025,2025-05-31,16:00,2025-05-31T16:00:00Z,Adana Demirspor,Gaziantep,2:1,2:2,2,2,4,D,11,"11,32,35,64"
+turkey1,Super Lig,Turkey,2024-2025,2025-06-01,16:00,2025-06-01T16:00:00Z,Samsunspor,Kayserispor,0:0,2:1,2,1,3,H,46,"46,95,96"
+turkey1,Super Lig,Turkey,2024-2025,2025-06-01,16:00,2025-06-01T16:00:00Z,Bodrumspor,Besiktas,0:3,0:4,0,4,4,A,12,"12,27,46,71"
+turkey1,Super Lig,Turkey,2025-2026,2025-08-08,18:30,2025-08-08T18:30:00Z,Gaziantep,Galatasaray,0:3,0:3,0,3,3,A,12,"12,16,57"
+turkey1,Super Lig,Turkey,2025-2026,2025-08-09,16:00,2025-08-09T16:00:00Z,Samsunspor,Genclerbirligi,1:0,2:1,2,1,3,H,38,"38,67,88"
+turkey1,Super Lig,Turkey,2025-2026,2025-08-09,18:30,2025-08-09T18:30:00Z,Antalyaspor,Kasimpasa,2:1,2:1,2,1,3,H,19,"19,31,40"
+turkey1,Super Lig,Turkey,2025-2026,2025-08-10,16:00,2025-08-10T16:00:00Z,Rizespor,Goztepe,0:0,0:3,0,3,3,A,52,"52,93,96"
+turkey1,Super Lig,Turkey,2025-2026,2025-08-10,18:30,2025-08-10T18:30:00Z,Eyupspor,Konyaspor,0:3,1:4,1,4,5,A,5,"5,21,33,51,79"
+turkey1,Super Lig,Turkey,2025-2026,2025-08-11,18:30,2025-08-11T18:30:00Z,Trabzonspor,Kocaelispor,0:0,1:0,1,0,1,H,49,49
+turkey1,Super Lig,Turkey,2025-2026,2025-08-15,18:30,2025-08-15T18:30:00Z,Galatasaray,Karagumruk,1:0,3:0,3,0,3,H,10,"10,74,87"
+turkey1,Super Lig,Turkey,2025-2026,2025-08-16,18:30,2025-08-16T18:30:00Z,Alanyaspor,Rizespor,0:0,0:0,0,0,0,D,,
+turkey1,Super Lig,Turkey,2025-2026,2025-08-16,16:00,2025-08-16T16:00:00Z,Kocaelispor,Samsunspor,0:0,0:1,0,1,1,A,82,82
+turkey1,Super Lig,Turkey,2025-2026,2025-08-16,18:30,2025-08-16T18:30:00Z,Goztepe,Fenerbahce,0:0,0:0,0,0,0,D,,
+turkey1,Super Lig,Turkey,2025-2026,2025-08-17,16:00,2025-08-17T16:00:00Z,Genclerbirligi,Antalyaspor,0:0,0:1,0,1,1,A,81,81
+turkey1,Super Lig,Turkey,2025-2026,2025-08-17,16:00,2025-08-17T16:00:00Z,Konyaspor,Gaziantep,1:0,3:0,3,0,3,H,18,"18,50,83"
+turkey1,Super Lig,Turkey,2025-2026,2025-08-17,18:30,2025-08-17T18:30:00Z,Besiktas,Eyupspor,1:1,2:1,2,1,3,H,19,"19,29,96"
+turkey1,Super Lig,Turkey,2025-2026,2025-08-17,18:30,2025-08-17T18:30:00Z,Basaksehir,Kayserispor,1:0,1:1,1,1,2,D,41,"41,69"
+turkey1,Super Lig,Turkey,2025-2026,2025-08-18,18:30,2025-08-18T18:30:00Z,Kasimpasa,Trabzonspor,0:0,0:1,0,1,1,A,75,75
+turkey1,Super Lig,Turkey,2025-2026,2025-08-22,18:30,2025-08-22T18:30:00Z,Karagumruk,Goztepe,0:1,0:2,0,2,2,A,40,"40,65"
+turkey1,Super Lig,Turkey,2025-2026,2025-08-23,18:30,2025-08-23T18:30:00Z,Fenerbahce,Kocaelispor,1:1,3:1,3,1,4,H,5,"5,22,51,66"
+turkey1,Super Lig,Turkey,2025-2026,2025-08-23,18:30,2025-08-23T18:30:00Z,Gaziantep,Genclerbirligi,1:1,2:1,2,1,3,H,8,"8,44,95"
+turkey1,Super Lig,Turkey,2025-2026,2025-08-24,18:30,2025-08-24T18:30:00Z,Kayserispor,Galatasaray,0:1,0:4,0,4,4,A,36,"36,46,86,93"
+turkey1,Super Lig,Turkey,2025-2026,2025-08-24,16:00,2025-08-24T16:00:00Z,Trabzonspor,Antalyaspor,1:0,1:0,1,0,1,H,38,38
+turkey1,Super Lig,Turkey,2025-2026,2025-08-25,16:00,2025-08-25T16:00:00Z,Eyupspor,Alanyaspor,1:0,2:1,2,1,3,H,1,"1,67,68"
+turkey1,Super Lig,Turkey,2025-2026,2025-08-29,18:30,2025-08-29T18:30:00Z,Goztepe,Konyaspor,0:0,1:1,1,1,2,D,50,"50,85"
+turkey1,Super Lig,Turkey,2025-2026,2025-08-30,16:00,2025-08-30T16:00:00Z,Kasimpasa,Gaziantep,0:2,2:3,2,3,5,A,13,"13,30,70,74,87"
+turkey1,Super Lig,Turkey,2025-2026,2025-08-30,16:00,2025-08-30T16:00:00Z,Kocaelispor,Kayserispor,0:0,1:1,1,1,2,D,90,"90,95"
+turkey1,Super Lig,Turkey,2025-2026,2025-08-30,18:30,2025-08-30T18:30:00Z,Galatasaray,Rizespor,1:0,3:1,3,1,4,H,20,"20,65,73,92"
+turkey1,Super Lig,Turkey,2025-2026,2025-08-30,18:30,2025-08-30T18:30:00Z,Antalyaspor,Karagumruk,1:1,1:2,1,2,3,A,11,"11,42,94"
+turkey1,Super Lig,Turkey,2025-2026,2025-08-31,16:00,2025-08-31T16:00:00Z,Genclerbirligi,Fenerbahce,0:3,1:3,1,3,4,A,14,"14,35,40,64"
+turkey1,Super Lig,Turkey,2025-2026,2025-08-31,16:00,2025-08-31T16:00:00Z,Basaksehir,Eyupspor,0:0,0:0,0,0,0,D,,
+turkey1,Super Lig,Turkey,2025-2026,2025-08-31,18:30,2025-08-31T18:30:00Z,Trabzonspor,Samsunspor,1:0,1:1,1,1,2,D,16,"16,88"
+turkey1,Super Lig,Turkey,2025-2026,2025-08-31,18:30,2025-08-31T18:30:00Z,Alanyaspor,Besiktas,1:0,2:0,2,0,2,H,50,"50,76"
+turkey1,Super Lig,Turkey,2025-2026,2025-09-13,14:00,2025-09-13T14:00:00Z,Karagumruk,Kasimpasa,0:1,0:1,0,1,1,A,31,31
+turkey1,Super Lig,Turkey,2025-2026,2025-09-13,17:00,2025-09-13T17:00:00Z,Konyaspor,Alanyaspor,0:1,1:2,1,2,3,A,28,"28,51,79"
+turkey1,Super Lig,Turkey,2025-2026,2025-09-13,17:00,2025-09-13T17:00:00Z,Besiktas,Basaksehir,0:0,2:1,2,1,3,H,71,"71,74,91"
+turkey1,Super Lig,Turkey,2025-2026,2025-09-13,14:00,2025-09-13T14:00:00Z,Samsunspor,Antalyaspor,0:1,1:2,1,2,3,A,21,"21,46,51"
+turkey1,Super Lig,Turkey,2025-2026,2025-09-13,14:00,2025-09-13T14:00:00Z,Eyupspor,Galatasaray,0:0,0:2,0,2,2,A,73,"73,89"
+turkey1,Super Lig,Turkey,2025-2026,2025-09-14,16:00,2025-09-14T16:00:00Z,Gaziantep,Kocaelispor,0:0,2:0,2,0,2,H,75,"75,79"
+turkey1,Super Lig,Turkey,2025-2026,2025-09-14,16:00,2025-09-14T16:00:00Z,Fenerbahce,Trabzonspor,1:0,1:0,1,0,1,H,45,45
+turkey1,Super Lig,Turkey,2025-2026,2025-09-14,14:00,2025-09-14T14:00:00Z,Kayserispor,Goztepe,0:0,1:1,1,1,2,D,60,"60,85"
+turkey1,Super Lig,Turkey,2025-2026,2025-09-15,17:00,2025-09-15T17:00:00Z,Rizespor,Genclerbirligi,0:0,1:0,1,0,1,H,93,93
+turkey1,Super Lig,Turkey,2025-2026,2025-09-17,17:00,2025-09-17T17:00:00Z,Fenerbahce,Alanyaspor,0:1,2:2,2,2,4,D,18,"18,72,76,93"
+turkey1,Super Lig,Turkey,2025-2026,2025-09-17,17:00,2025-09-17T17:00:00Z,Karagumruk,Basaksehir,0:0,0:2,0,2,2,A,65,"65,69"
+turkey1,Super Lig,Turkey,2025-2026,2025-09-17,17:00,2025-09-17T17:00:00Z,Samsunspor,Kasimpasa,0:0,0:0,0,0,0,D,,
+turkey1,Super Lig,Turkey,2025-2026,2025-09-19,17:00,2025-09-19T17:00:00Z,Goztepe,Besiktas,2:0,3:0,3,0,3,H,4,"4,19,84"
+turkey1,Super Lig,Turkey,2025-2026,2025-09-20,17:00,2025-09-20T17:00:00Z,Antalyaspor,Kayserispor,0:0,1:1,1,1,2,D,52,"52,92"
+turkey1,Super Lig,Turkey,2025-2026,2025-09-20,17:00,2025-09-20T17:00:00Z,Trabzonspor,Gaziantep,0:1,1:1,1,1,2,D,39,"39,70"
+turkey1,Super Lig,Turkey,2025-2026,2025-09-20,14:00,2025-09-20T14:00:00Z,Genclerbirligi,Eyupspor,1:0,1:0,1,0,1,H,36,36
+turkey1,Super Lig,Turkey,2025-2026,2025-09-21,17:00,2025-09-21T17:00:00Z,Kasimpasa,Fenerbahce,0:1,1:1,1,1,2,D,3,"3,64"
+turkey1,Super Lig,Turkey,2025-2026,2025-09-21,17:00,2025-09-21T17:00:00Z,Samsunspor,Karagumruk,0:1,3:2,3,2,5,H,31,"31,52,54,81,93"
+turkey1,Super Lig,Turkey,2025-2026,2025-09-21,14:00,2025-09-21T14:00:00Z,Kocaelispor,Rizespor,1:1,1:1,1,1,2,D,46,"46,58"
+turkey1,Super Lig,Turkey,2025-2026,2025-09-21,14:00,2025-09-21T14:00:00Z,Basaksehir,Alanyaspor,1:0,1:1,1,1,2,D,29,"29,51"
+turkey1,Super Lig,Turkey,2025-2026,2025-09-22,17:00,2025-09-22T17:00:00Z,Galatasaray,Konyaspor,2:0,3:1,3,1,4,H,23,"23,46,64,79"
+turkey1,Super Lig,Turkey,2025-2026,2025-09-24,17:00,2025-09-24T17:00:00Z,Kayserispor,Besiktas,0:3,0:4,0,4,4,A,15,"15,32,46,58"
+turkey1,Super Lig,Turkey,2025-2026,2025-09-26,17:00,2025-09-26T17:00:00Z,Alanyaspor,Galatasaray,0:1,0:1,0,1,1,A,23,23
+turkey1,Super Lig,Turkey,2025-2026,2025-09-27,14:00,2025-09-27T14:00:00Z,Gaziantep,Samsunspor,1:2,2:2,2,2,4,D,4,"4,19,45,75"
+turkey1,Super Lig,Turkey,2025-2026,2025-09-27,14:00,2025-09-27T14:00:00Z,Eyupspor,Goztepe,0:0,0:0,0,0,0,D,,
+turkey1,Super Lig,Turkey,2025-2026,2025-09-27,17:00,2025-09-27T17:00:00Z,Karagumruk,Trabzonspor,1:3,3:4,3,4,7,A,19,"19,28,35,53,88,91,92"
+turkey1,Super Lig,Turkey,2025-2026,2025-09-28,17:00,2025-09-28T17:00:00Z,Kayserispor,Genclerbirligi,0:1,1:1,1,1,2,D,26,"26,91"
+turkey1,Super Lig,Turkey,2025-2026,2025-09-28,17:00,2025-09-28T17:00:00Z,Fenerbahce,Antalyaspor,0:0,2:0,2,0,2,H,65,"65,92"
+turkey1,Super Lig,Turkey,2025-2026,2025-09-28,14:00,2025-09-28T14:00:00Z,Rizespor,Kasimpasa,0:1,1:2,1,2,3,A,35,"35,60,93"
+turkey1,Super Lig,Turkey,2025-2026,2025-09-28,14:00,2025-09-28T14:00:00Z,Konyaspor,Basaksehir,2:0,2:1,2,1,3,H,16,"16,46,57"
+turkey1,Super Lig,Turkey,2025-2026,2025-09-29,17:00,2025-09-29T17:00:00Z,Besiktas,Kocaelispor,2:0,3:1,3,1,4,H,4,"4,10,50,93"
+turkey1,Super Lig,Turkey,2025-2026,2025-10-03,17:00,2025-10-03T17:00:00Z,Antalyaspor,Rizespor,1:2,2:5,2,5,7,A,4,"4,9,13,48,86,89,91"
+turkey1,Super Lig,Turkey,2025-2026,2025-10-03,17:00,2025-10-03T17:00:00Z,Trabzonspor,Kayserispor,1:0,4:0,4,0,4,H,12,"12,53,56,95"
+turkey1,Super Lig,Turkey,2025-2026,2025-10-04,11:30,2025-10-04T11:30:00Z,Genclerbirligi,Alanyaspor,0:1,2:2,2,2,4,D,14,"14,66,69,76"
+turkey1,Super Lig,Turkey,2025-2026,2025-10-04,17:00,2025-10-04T17:00:00Z,Galatasaray,Besiktas,0:1,1:1,1,1,2,D,12,"12,55"
+turkey1,Super Lig,Turkey,2025-2026,2025-10-04,14:00,2025-10-04T14:00:00Z,Kocaelispor,Eyupspor,0:0,1:0,1,0,1,H,85,85
+turkey1,Super Lig,Turkey,2025-2026,2025-10-05,14:00,2025-10-05T14:00:00Z,Karagumruk,Gaziantep,0:0,0:2,0,2,2,A,55,"55,69"
+turkey1,Super Lig,Turkey,2025-2026,2025-10-05,17:00,2025-10-05T17:00:00Z,Samsunspor,Fenerbahce,0:0,0:0,0,0,0,D,,
+turkey1,Super Lig,Turkey,2025-2026,2025-10-05,17:00,2025-10-05T17:00:00Z,Goztepe,Basaksehir,1:0,1:0,1,0,1,H,43,43
+turkey1,Super Lig,Turkey,2025-2026,2025-10-05,11:30,2025-10-05T11:30:00Z,Kasimpasa,Konyaspor,0:1,1:1,1,1,2,D,22,"22,72"
+turkey1,Super Lig,Turkey,2025-2026,2025-10-18,14:00,2025-10-18T14:00:00Z,Rizespor,Trabzonspor,1:2,1:2,1,2,3,A,2,"2,19,27"
+turkey1,Super Lig,Turkey,2025-2026,2025-10-18,14:00,2025-10-18T14:00:00Z,Besiktas,Genclerbirligi,0:0,1:2,1,2,3,A,47,"47,79,81"
+turkey1,Super Lig,Turkey,2025-2026,2025-10-18,11:30,2025-10-18T11:30:00Z,Konyaspor,Kocaelispor,0:1,2:3,2,3,5,A,44,"44,51,63,71,77"
+turkey1,Super Lig,Turkey,2025-2026,2025-10-18,17:00,2025-10-18T17:00:00Z,Basaksehir,Galatasaray,0:1,1:2,1,2,3,A,48,"48,59,61"
+turkey1,Super Lig,Turkey,2025-2026,2025-10-19,11:30,2025-10-19T11:30:00Z,Kayserispor,Samsunspor,0:1,1:3,1,3,4,A,45,"45,64,72,83"
+turkey1,Super Lig,Turkey,2025-2026,2025-10-19,14:00,2025-10-19T14:00:00Z,Gaziantep,Antalyaspor,3:0,3:2,3,2,5,H,4,"4,17,31,84,86"
+turkey1,Super Lig,Turkey,2025-2026,2025-10-19,17:00,2025-10-19T17:00:00Z,Fenerbahce,Karagumruk,2:0,2:1,2,1,3,H,23,"23,41,59"
+turkey1,Super Lig,Turkey,2025-2026,2025-10-19,14:00,2025-10-19T14:00:00Z,Alanyaspor,Goztepe,0:0,1:0,1,0,1,H,83,83
+turkey1,Super Lig,Turkey,2025-2026,2025-10-20,17:00,2025-10-20T17:00:00Z,Eyupspor,Kasimpasa,1:0,2:0,2,0,2,H,15,"15,94"
+turkey1,Super Lig,Turkey,2025-2026,2025-10-22,17:00,2025-10-22T17:00:00Z,Konyaspor,Besiktas,0:1,0:2,0,2,2,A,21,"21,73"
+turkey1,Super Lig,Turkey,2025-2026,2025-10-22,17:00,2025-10-22T17:00:00Z,Rizespor,Basaksehir,0:0,0:0,0,0,0,D,,
+turkey1,Super Lig,Turkey,2025-2026,2025-10-24,17:00,2025-10-24T17:00:00Z,Karagumruk,Kayserispor,1:0,2:2,2,2,4,D,16,"16,68,74,79"
+turkey1,Super Lig,Turkey,2025-2026,2025-10-25,14:00,2025-10-25T14:00:00Z,Kocaelispor,Alanyaspor,0:0,2:0,2,0,2,H,62,"62,88"
+turkey1,Super Lig,Turkey,2025-2026,2025-10-25,17:00,2025-10-25T17:00:00Z,Trabzonspor,Eyupspor,1:0,2:0,2,0,2,H,12,"12,51"
+turkey1,Super Lig,Turkey,2025-2026,2025-10-26,11:30,2025-10-26T11:30:00Z,Antalyaspor,Basaksehir,0:2,0:4,0,4,4,A,22,"22,49,53,88"
+turkey1,Super Lig,Turkey,2025-2026,2025-10-26,14:00,2025-10-26T14:00:00Z,Genclerbirligi,Konyaspor,1:1,1:2,1,2,3,A,28,"28,47,49"
+turkey1,Super Lig,Turkey,2025-2026,2025-10-26,17:00,2025-10-26T17:00:00Z,Kasimpasa,Besiktas,1:1,1:1,1,1,2,D,5,"5,33"
+turkey1,Super Lig,Turkey,2025-2026,2025-10-26,14:00,2025-10-26T14:00:00Z,Galatasaray,Goztepe,1:1,3:1,3,1,4,H,6,"6,19,63,66"
+turkey1,Super Lig,Turkey,2025-2026,2025-10-27,17:00,2025-10-27T17:00:00Z,Samsunspor,Rizespor,1:1,1:1,1,1,2,D,7,"7,43"
+turkey1,Super Lig,Turkey,2025-2026,2025-10-27,17:00,2025-10-27T17:00:00Z,Gaziantep,Fenerbahce,0:2,0:4,0,4,4,A,5,"5,21,81,88"
+turkey1,Super Lig,Turkey,2025-2026,2025-10-31,17:00,2025-10-31T17:00:00Z,Basaksehir,Kocaelispor,0:0,1:0,1,0,1,H,91,91
+turkey1,Super Lig,Turkey,2025-2026,2025-11-01,14:00,2025-11-01T14:00:00Z,Goztepe,Genclerbirligi,1:0,1:0,1,0,1,H,46,46
+turkey1,Super Lig,Turkey,2025-2026,2025-11-01,17:00,2025-11-01T17:00:00Z,Galatasaray,Trabzonspor,0:0,0:0,0,0,0,D,,
+turkey1,Super Lig,Turkey,2025-2026,2025-11-02,11:30,2025-11-02T11:30:00Z,Konyaspor,Samsunspor,0:2,1:3,1,3,4,A,5,"5,13,57,59"
+turkey1,Super Lig,Turkey,2025-2026,2025-11-02,17:00,2025-11-02T17:00:00Z,Besiktas,Fenerbahce,2:2,2:3,2,3,5,A,5,"5,22,32,48,83"
+turkey1,Super Lig,Turkey,2025-2026,2025-11-02,14:00,2025-11-02T14:00:00Z,Kayserispor,Kasimpasa,2:1,3:2,3,2,5,H,11,"11,19,32,67,81"
+turkey1,Super Lig,Turkey,2025-2026,2025-11-03,17:00,2025-11-03T17:00:00Z,Alanyaspor,Gaziantep,0:0,0:0,0,0,0,D,,
+turkey1,Super Lig,Turkey,2025-2026,2025-11-03,17:00,2025-11-03T17:00:00Z,Rizespor,Karagumruk,0:0,1:0,1,0,1,H,83,83
+turkey1,Super Lig,Turkey,2025-2026,2025-11-03,17:00,2025-11-03T17:00:00Z,Eyupspor,Antalyaspor,0:0,0:1,0,1,1,A,75,75
+turkey1,Super Lig,Turkey,2025-2026,2025-11-07,17:00,2025-11-07T17:00:00Z,Genclerbirligi,Basaksehir,1:0,2:1,2,1,3,H,35,"35,46,53"
+turkey1,Super Lig,Turkey,2025-2026,2025-11-08,17:00,2025-11-08T17:00:00Z,Antalyaspor,Besiktas,0:2,1:3,1,3,4,A,2,"2,27,52,81"
+turkey1,Super Lig,Turkey,2025-2026,2025-11-08,17:00,2025-11-08T17:00:00Z,Kasimpasa,Goztepe,0:0,0:2,0,2,2,A,52,"52,55"
+turkey1,Super Lig,Turkey,2025-2026,2025-11-08,14:00,2025-11-08T14:00:00Z,Trabzonspor,Alanyaspor,1:0,1:1,1,1,2,D,15,"15,73"
+turkey1,Super Lig,Turkey,2025-2026,2025-11-08,11:30,2025-11-08T11:30:00Z,Gaziantep,Rizespor,1:1,2:2,2,2,4,D,2,"2,29,59,74"
+turkey1,Super Lig,Turkey,2025-2026,2025-11-09,17:00,2025-11-09T17:00:00Z,Fenerbahce,Kayserispor,2:0,4:2,4,2,6,H,38,"38,40,50,53,63,74"
+turkey1,Super Lig,Turkey,2025-2026,2025-11-09,14:00,2025-11-09T14:00:00Z,Kocaelispor,Galatasaray,1:0,1:0,1,0,1,H,45,45
+turkey1,Super Lig,Turkey,2025-2026,2025-11-09,17:00,2025-11-09T17:00:00Z,Samsunspor,Eyupspor,0:0,1:0,1,0,1,H,85,85
+turkey1,Super Lig,Turkey,2025-2026,2025-11-09,11:30,2025-11-09T11:30:00Z,Karagumruk,Konyaspor,2:0,2:0,2,0,2,H,32,"32,45"
+turkey1,Super Lig,Turkey,2025-2026,2025-11-22,14:00,2025-11-22T14:00:00Z,Eyupspor,Karagumruk,0:0,1:1,1,1,2,D,66,"66,90"
+turkey1,Super Lig,Turkey,2025-2026,2025-11-22,17:00,2025-11-22T17:00:00Z,Galatasaray,Genclerbirligi,0:1,3:2,3,2,5,H,22,"22,55,57,66,77"
+turkey1,Super Lig,Turkey,2025-2026,2025-11-22,11:30,2025-11-22T11:30:00Z,Kayserispor,Gaziantep,0:2,0:3,0,3,3,A,39,"39,45,64"
+turkey1,Super Lig,Turkey,2025-2026,2025-11-23,11:30,2025-11-23T11:30:00Z,Goztepe,Kocaelispor,0:0,0:0,0,0,0,D,,
+turkey1,Super Lig,Turkey,2025-2026,2025-11-23,17:00,2025-11-23T17:00:00Z,Rizespor,Fenerbahce,2:0,2:5,2,5,7,A,6,"6,15,54,58,65,78,88"
+turkey1,Super Lig,Turkey,2025-2026,2025-11-23,14:00,2025-11-23T14:00:00Z,Besiktas,Samsunspor,0:0,1:1,1,1,2,D,57,"57,66"
+turkey1,Super Lig,Turkey,2025-2026,2025-11-23,14:00,2025-11-23T14:00:00Z,Alanyaspor,Kasimpasa,1:0,1:2,1,2,3,A,47,"47,48,52"
+turkey1,Super Lig,Turkey,2025-2026,2025-11-24,17:00,2025-11-24T17:00:00Z,Konyaspor,Antalyaspor,0:0,0:0,0,0,0,D,,
+turkey1,Super Lig,Turkey,2025-2026,2025-11-24,17:00,2025-11-24T17:00:00Z,Basaksehir,Trabzonspor,2:1,3:4,3,4,7,A,22,"22,37,45,76,77,91,101"
+turkey1,Super Lig,Turkey,2025-2026,2025-11-28,17:00,2025-11-28T17:00:00Z,Kocaelispor,Genclerbirligi,1:0,1:0,1,0,1,H,24,24
+turkey1,Super Lig,Turkey,2025-2026,2025-11-29,11:30,2025-11-29T11:30:00Z,Rizespor,Kayserispor,0:0,0:1,0,1,1,A,57,57
+turkey1,Super Lig,Turkey,2025-2026,2025-11-29,17:00,2025-11-29T17:00:00Z,Trabzonspor,Konyaspor,1:1,3:1,3,1,4,H,17,"17,43,50,56"
+turkey1,Super Lig,Turkey,2025-2026,2025-11-29,14:00,2025-11-29T14:00:00Z,Gaziantep,Eyupspor,0:1,1:2,1,2,3,A,10,"10,88,96"
+turkey1,Super Lig,Turkey,2025-2026,2025-11-29,17:00,2025-11-29T17:00:00Z,Kasimpasa,Basaksehir,0:2,1:3,1,3,4,A,26,"26,49,79,97"
+turkey1,Super Lig,Turkey,2025-2026,2025-11-30,14:00,2025-11-30T14:00:00Z,Antalyaspor,Goztepe,1:0,1:2,1,2,3,A,40,"40,48,52"
+turkey1,Super Lig,Turkey,2025-2026,2025-11-30,17:00,2025-11-30T17:00:00Z,Karagumruk,Besiktas,0:1,0:2,0,2,2,A,41,"41,71"
+turkey1,Super Lig,Turkey,2025-2026,2025-12-01,17:00,2025-12-01T17:00:00Z,Samsunspor,Alanyaspor,1:0,1:1,1,1,2,D,15,"15,91"
+turkey1,Super Lig,Turkey,2025-2026,2025-12-01,17:00,2025-12-01T17:00:00Z,Fenerbahce,Galatasaray,0:1,1:1,1,1,2,D,27,"27,95"
+turkey1,Super Lig,Turkey,2025-2026,2025-12-05,17:00,2025-12-05T17:00:00Z,Galatasaray,Samsunspor,2:0,3:2,3,2,5,H,8,"8,29,56,88,92"
+turkey1,Super Lig,Turkey,2025-2026,2025-12-06,14:00,2025-12-06T14:00:00Z,Konyaspor,Rizespor,0:1,1:1,1,1,2,D,46,"46,66"
+turkey1,Super Lig,Turkey,2025-2026,2025-12-06,11:30,2025-12-06T11:30:00Z,Eyupspor,Kayserispor,0:0,1:1,1,1,2,D,51,"51,70"
+turkey1,Super Lig,Turkey,2025-2026,2025-12-06,17:00,2025-12-06T17:00:00Z,Basaksehir,Fenerbahce,0:0,1:1,1,1,2,D,64,"64,81"
+turkey1,Super Lig,Turkey,2025-2026,2025-12-07,17:00,2025-12-07T17:00:00Z,Goztepe,Trabzonspor,0:0,1:2,1,2,3,A,46,"46,76,85"
+turkey1,Super Lig,Turkey,2025-2026,2025-12-07,14:00,2025-12-07T14:00:00Z,Kocaelispor,Kasimpasa,0:0,0:0,0,0,0,D,,
+turkey1,Super Lig,Turkey,2025-2026,2025-12-07,11:30,2025-12-07T11:30:00Z,Genclerbirligi,Karagumruk,1:0,3:0,3,0,3,H,29,"29,65,74"
+turkey1,Super Lig,Turkey,2025-2026,2025-12-08,17:00,2025-12-08T17:00:00Z,Alanyaspor,Antalyaspor,0:0,0:0,0,0,0,D,,
+turkey1,Super Lig,Turkey,2025-2026,2025-12-08,17:00,2025-12-08T17:00:00Z,Besiktas,Gaziantep,1:1,2:2,2,2,4,D,7,"7,35,66,70"
+turkey1,Super Lig,Turkey,2025-2026,2025-12-12,17:00,2025-12-12T17:00:00Z,Kasimpasa,Genclerbirligi,0:0,0:0,0,0,0,D,,
+turkey1,Super Lig,Turkey,2025-2026,2025-12-13,17:00,2025-12-13T17:00:00Z,Antalyaspor,Galatasaray,0:2,1:4,1,4,5,A,7,"7,11,56,69,93"
+turkey1,Super Lig,Turkey,2025-2026,2025-12-13,11:30,2025-12-13T11:30:00Z,Rizespor,Eyupspor,1:0,3:0,3,0,3,H,47,"47,52,81"
+turkey1,Super Lig,Turkey,2025-2026,2025-12-13,14:00,2025-12-13T14:00:00Z,Kayserispor,Alanyaspor,0:0,0:0,0,0,0,D,,
+turkey1,Super Lig,Turkey,2025-2026,2025-12-14,14:00,2025-12-14T14:00:00Z,Karagumruk,Kocaelispor,0:0,1:1,1,1,2,D,65,"65,93"
+turkey1,Super Lig,Turkey,2025-2026,2025-12-14,17:00,2025-12-14T17:00:00Z,Trabzonspor,Besiktas,1:3,3:3,3,3,6,D,18,"18,22,25,31,63,84"
+turkey1,Super Lig,Turkey,2025-2026,2025-12-14,17:00,2025-12-14T17:00:00Z,Samsunspor,Basaksehir,0:0,0:2,0,2,2,A,66,"66,83"
+turkey1,Super Lig,Turkey,2025-2026,2025-12-14,11:30,2025-12-14T11:30:00Z,Gaziantep,Goztepe,0:0,0:1,0,1,1,A,69,69
+turkey1,Super Lig,Turkey,2025-2026,2025-12-15,17:00,2025-12-15T17:00:00Z,Fenerbahce,Konyaspor,3:0,4:0,4,0,4,H,28,"28,30,37,87"
+turkey1,Super Lig,Turkey,2025-2026,2025-12-19,17:00,2025-12-19T17:00:00Z,Kocaelispor,Antalyaspor,2:1,2:1,2,1,3,H,24,"24,32,37"
+turkey1,Super Lig,Turkey,2025-2026,2025-12-20,14:00,2025-12-20T14:00:00Z,Eyupspor,Fenerbahce,0:2,0:3,0,3,3,A,27,"27,34,75"
+turkey1,Super Lig,Turkey,2025-2026,2025-12-20,17:00,2025-12-20T17:00:00Z,Besiktas,Rizespor,0:0,1:0,1,0,1,H,64,64
+turkey1,Super Lig,Turkey,2025-2026,2025-12-20,11:30,2025-12-20T11:30:00Z,Konyaspor,Kayserispor,0:0,1:1,1,1,2,D,63,"63,93"
+turkey1,Super Lig,Turkey,2025-2026,2025-12-21,11:30,2025-12-21T11:30:00Z,Alanyaspor,Karagumruk,1:0,2:0,2,0,2,H,13,"13,58"
+turkey1,Super Lig,Turkey,2025-2026,2025-12-21,17:00,2025-12-21T17:00:00Z,Galatasaray,Kasimpasa,1:0,3:0,3,0,3,H,10,"10,82,88"
+turkey1,Super Lig,Turkey,2025-2026,2025-12-21,17:00,2025-12-21T17:00:00Z,Goztepe,Samsunspor,1:0,2:0,2,0,2,H,23,"23,68"
+turkey1,Super Lig,Turkey,2025-2026,2025-12-22,17:00,2025-12-22T17:00:00Z,Genclerbirligi,Trabzonspor,2:1,4:3,4,3,7,H,5,"5,31,47,50,52,59,67"
+turkey1,Super Lig,Turkey,2025-2026,2025-12-22,14:00,2025-12-22T14:00:00Z,Basaksehir,Gaziantep,2:1,5:1,5,1,6,H,21,"21,26,29,53,68,84"
+turkey1,Super Lig,Turkey,2025-2026,2026-01-17,17:00,2026-01-17T17:00:00Z,Galatasaray,Gaziantep,0:0,1:1,1,1,2,D,73,"73,84"
+turkey1,Super Lig,Turkey,2025-2026,2026-01-17,14:00,2026-01-17T14:00:00Z,Basaksehir,Karagumruk,1:0,2:1,2,1,3,H,15,"15,75,87"
+turkey1,Super Lig,Turkey,2025-2026,2026-01-18,14:00,2026-01-18T14:00:00Z,Genclerbirligi,Samsunspor,0:1,1:1,1,1,2,D,38,"38,60"
+turkey1,Super Lig,Turkey,2025-2026,2026-01-18,17:00,2026-01-18T17:00:00Z,Alanyaspor,Fenerbahce,2:1,2:3,2,3,5,A,3,"3,9,27,52,78"
+turkey1,Super Lig,Turkey,2025-2026,2026-01-18,11:30,2026-01-18T11:30:00Z,Kasimpasa,Antalyaspor,0:0,0:0,0,0,0,D,,
+turkey1,Super Lig,Turkey,2025-2026,2026-01-18,14:00,2026-01-18T14:00:00Z,Kocaelispor,Trabzonspor,1:1,1:2,1,2,3,A,18,"18,44,91"
+turkey1,Super Lig,Turkey,2025-2026,2026-01-19,17:00,2026-01-19T17:00:00Z,Besiktas,Kayserispor,0:0,1:0,1,0,1,H,95,95
+turkey1,Super Lig,Turkey,2025-2026,2026-01-19,14:00,2026-01-19T14:00:00Z,Konyaspor,Eyupspor,0:0,1:1,1,1,2,D,50,"50,95"
+turkey1,Super Lig,Turkey,2025-2026,2026-01-19,17:00,2026-01-19T17:00:00Z,Goztepe,Rizespor,1:0,3:1,3,1,4,H,39,"39,60,63,82"
+turkey1,Super Lig,Turkey,2025-2026,2026-01-23,17:00,2026-01-23T17:00:00Z,Trabzonspor,Kasimpasa,0:0,2:1,2,1,3,H,51,"51,61,84"
+turkey1,Super Lig,Turkey,2025-2026,2026-01-24,11:30,2026-01-24T11:30:00Z,Kayserispor,Basaksehir,0:1,0:3,0,3,3,A,35,"35,67,86"
+turkey1,Super Lig,Turkey,2025-2026,2026-01-24,17:00,2026-01-24T17:00:00Z,Karagumruk,Galatasaray,1:1,1:3,1,3,4,A,1,"1,27,51,55"
+turkey1,Super Lig,Turkey,2025-2026,2026-01-24,14:00,2026-01-24T14:00:00Z,Samsunspor,Kocaelispor,0:0,0:0,0,0,0,D,,
+turkey1,Super Lig,Turkey,2025-2026,2026-01-25,17:00,2026-01-25T17:00:00Z,Fenerbahce,Goztepe,1:1,1:1,1,1,2,D,17,"17,24"
+turkey1,Super Lig,Turkey,2025-2026,2026-01-25,14:00,2026-01-25T14:00:00Z,Antalyaspor,Genclerbirligi,1:1,2:1,2,1,3,H,13,"13,26,63"
+turkey1,Super Lig,Turkey,2025-2026,2026-01-25,14:00,2026-01-25T14:00:00Z,Rizespor,Alanyaspor,0:0,1:1,1,1,2,D,80,"80,89"
+turkey1,Super Lig,Turkey,2025-2026,2026-01-25,11:30,2026-01-25T11:30:00Z,Gaziantep,Konyaspor,1:0,1:1,1,1,2,D,48,"48,88"
+turkey1,Super Lig,Turkey,2025-2026,2026-01-26,17:00,2026-01-26T17:00:00Z,Eyupspor,Besiktas,0:1,2:2,2,2,4,D,6,"6,57,65,76"
+turkey1,Super Lig,Turkey,2025-2026,2026-01-30,17:00,2026-01-30T17:00:00Z,Antalyaspor,Trabzonspor,1:0,1:1,1,1,2,D,43,"43,53"
+turkey1,Super Lig,Turkey,2025-2026,2026-01-30,17:00,2026-01-30T17:00:00Z,Kasimpasa,Samsunspor,0:0,0:1,0,1,1,A,92,92
+turkey1,Super Lig,Turkey,2025-2026,2026-01-31,14:00,2026-01-31T14:00:00Z,Basaksehir,Rizespor,1:1,2:2,2,2,4,D,19,"19,46,68,74"
+turkey1,Super Lig,Turkey,2025-2026,2026-01-31,17:00,2026-01-31T17:00:00Z,Goztepe,Karagumruk,2:1,2:1,2,1,3,H,13,"13,20,46"
+turkey1,Super Lig,Turkey,2025-2026,2026-01-31,17:00,2026-01-31T17:00:00Z,Besiktas,Konyaspor,1:1,2:1,2,1,3,H,23,"23,34,77"
+turkey1,Super Lig,Turkey,2025-2026,2026-01-31,11:30,2026-01-31T11:30:00Z,Alanyaspor,Eyupspor,1:0,1:3,1,3,4,A,3,"3,49,86,94"
+turkey1,Super Lig,Turkey,2025-2026,2026-02-01,14:00,2026-02-01T14:00:00Z,Genclerbirligi,Gaziantep,1:0,2:1,2,1,3,H,10,"10,63,77"
+turkey1,Super Lig,Turkey,2025-2026,2026-02-01,17:00,2026-02-01T17:00:00Z,Galatasaray,Kayserispor,2:0,4:0,4,0,4,H,7,"7,26,60,94"
+turkey1,Super Lig,Turkey,2025-2026,2026-02-02,17:00,2026-02-02T17:00:00Z,Kocaelispor,Fenerbahce,0:1,0:2,0,2,2,A,46,"46,75"
+turkey1,Super Lig,Turkey,2025-2026,2026-02-07,17:00,2026-02-07T17:00:00Z,Samsunspor,Trabzonspor,0:1,0:3,0,3,3,A,23,"23,81,91"
+turkey1,Super Lig,Turkey,2025-2026,2026-02-07,11:30,2026-02-07T11:30:00Z,Karagumruk,Antalyaspor,1:0,1:0,1,0,1,H,5,5
+turkey1,Super Lig,Turkey,2025-2026,2026-02-08,11:30,2026-02-08T11:30:00Z,Eyupspor,Basaksehir,0:1,1:2,1,2,3,A,14,"14,53,93"
+turkey1,Super Lig,Turkey,2025-2026,2026-02-08,17:00,2026-02-08T17:00:00Z,Besiktas,Alanyaspor,1:2,2:2,2,2,4,D,9,"9,16,32,54"
+turkey1,Super Lig,Turkey,2025-2026,2026-02-08,14:00,2026-02-08T14:00:00Z,Rizespor,Galatasaray,0:1,0:3,0,3,3,A,19,"19,62,73"
+turkey1,Super Lig,Turkey,2025-2026,2026-02-08,14:00,2026-02-08T14:00:00Z,Konyaspor,Goztepe,0:0,0:0,0,0,0,D,,
+turkey1,Super Lig,Turkey,2025-2026,2026-02-09,17:00,2026-02-09T17:00:00Z,Fenerbahce,Genclerbirligi,3:0,3:1,3,1,4,H,16,"16,27,33,55"
+turkey1,Super Lig,Turkey,2025-2026,2026-02-09,14:00,2026-02-09T14:00:00Z,Kayserispor,Kocaelispor,0:0,1:2,1,2,3,A,65,"65,73,81"
+turkey1,Super Lig,Turkey,2025-2026,2026-02-09,17:00,2026-02-09T17:00:00Z,Gaziantep,Kasimpasa,2:1,2:1,2,1,3,H,16,"16,24,36"
+turkey1,Super Lig,Turkey,2025-2026,2026-02-13,17:00,2026-02-13T17:00:00Z,Antalyaspor,Samsunspor,2:0,3:1,3,1,4,H,6,"6,22,72,96"
+turkey1,Super Lig,Turkey,2025-2026,2026-02-13,17:00,2026-02-13T17:00:00Z,Galatasaray,Eyupspor,2:0,5:1,5,1,6,H,2,"2,33,48,70,71,87"
+turkey1,Super Lig,Turkey,2025-2026,2026-02-14,14:00,2026-02-14T14:00:00Z,Alanyaspor,Konyaspor,1:0,2:1,2,1,3,H,37,"37,80,83"
+turkey1,Super Lig,Turkey,2025-2026,2026-02-14,11:30,2026-02-14T11:30:00Z,Genclerbirligi,Rizespor,2:0,2:2,2,2,4,D,18,"18,45,77,87"
+turkey1,Super Lig,Turkey,2025-2026,2026-02-14,17:00,2026-02-14T17:00:00Z,Trabzonspor,Fenerbahce,2:2,2:3,2,3,5,A,6,"6,15,34,43,48"
+turkey1,Super Lig,Turkey,2025-2026,2026-02-15,14:00,2026-02-15T14:00:00Z,Goztepe,Kayserispor,0:0,0:0,0,0,0,D,,
+turkey1,Super Lig,Turkey,2025-2026,2026-02-15,17:00,2026-02-15T17:00:00Z,Basaksehir,Besiktas,1:1,2:3,2,3,5,A,36,"36,43,58,88,96"
+turkey1,Super Lig,Turkey,2025-2026,2026-02-15,11:30,2026-02-15T11:30:00Z,Kocaelispor,Gaziantep,1:0,3:0,3,0,3,H,36,"36,76,81"
+turkey1,Super Lig,Turkey,2025-2026,2026-02-16,17:00,2026-02-16T17:00:00Z,Kasimpasa,Karagumruk,1:0,3:2,3,2,5,H,19,"19,62,71,80,92"
+turkey1,Super Lig,Turkey,2025-2026,2026-02-20,17:00,2026-02-20T17:00:00Z,Rizespor,Kocaelispor,1:0,2:0,2,0,2,H,13,"13,57"
+turkey1,Super Lig,Turkey,2025-2026,2026-02-21,13:00,2026-02-21T13:00:00Z,Alanyaspor,Basaksehir,0:2,1:2,1,2,3,A,14,"14,44,67"
+turkey1,Super Lig,Turkey,2025-2026,2026-02-21,17:00,2026-02-21T17:00:00Z,Konyaspor,Galatasaray,0:0,2:0,2,0,2,H,75,"75,81"
+turkey1,Super Lig,Turkey,2025-2026,2026-02-21,10:30,2026-02-21T10:30:00Z,Eyupspor,Genclerbirligi,0:0,1:0,1,0,1,H,91,91
+turkey1,Super Lig,Turkey,2025-2026,2026-02-22,13:00,2026-02-22T13:00:00Z,Gaziantep,Trabzonspor,1:2,1:2,1,2,3,A,22,"22,24,27"
+turkey1,Super Lig,Turkey,2025-2026,2026-02-22,10:30,2026-02-22T10:30:00Z,Kayserispor,Antalyaspor,0:0,1:0,1,0,1,H,89,89
+turkey1,Super Lig,Turkey,2025-2026,2026-02-22,17:00,2026-02-22T17:00:00Z,Karagumruk,Samsunspor,0:0,0:0,0,0,0,D,,
+turkey1,Super Lig,Turkey,2025-2026,2026-02-22,17:00,2026-02-22T17:00:00Z,Besiktas,Goztepe,2:0,4:0,4,0,4,H,9,"9,36,59,74"
+turkey1,Super Lig,Turkey,2025-2026,2026-02-23,17:00,2026-02-23T17:00:00Z,Fenerbahce,Kasimpasa,0:0,1:1,1,1,2,D,95,"95,101"
+turkey1,Super Lig,Turkey,2025-2026,2026-02-27,17:00,2026-02-27T17:00:00Z,Basaksehir,Konyaspor,0:0,2:0,2,0,2,H,52,"52,61"
+turkey1,Super Lig,Turkey,2025-2026,2026-02-27,17:00,2026-02-27T17:00:00Z,Trabzonspor,Karagumruk,1:1,3:1,3,1,4,H,20,"20,28,47,50"
+turkey1,Super Lig,Turkey,2025-2026,2026-02-28,17:00,2026-02-28T17:00:00Z,Galatasaray,Alanyaspor,1:0,3:1,3,1,4,H,47,"47,49,58,83"
+turkey1,Super Lig,Turkey,2025-2026,2026-02-28,17:00,2026-02-28T17:00:00Z,Goztepe,Eyupspor,0:0,0:0,0,0,0,D,,
+turkey1,Super Lig,Turkey,2025-2026,2026-02-28,13:00,2026-02-28T13:00:00Z,Kocaelispor,Besiktas,0:0,0:1,0,1,1,A,52,52
+turkey1,Super Lig,Turkey,2025-2026,2026-02-28,10:30,2026-02-28T10:30:00Z,Kasimpasa,Rizespor,0:1,0:3,0,3,3,A,25,"25,56,80"
+turkey1,Super Lig,Turkey,2025-2026,2026-03-01,17:00,2026-03-01T17:00:00Z,Samsunspor,Gaziantep,0:0,0:0,0,0,0,D,,
+turkey1,Super Lig,Turkey,2025-2026,2026-03-01,17:00,2026-03-01T17:00:00Z,Antalyaspor,Fenerbahce,1:0,2:2,2,2,4,D,43,"43,49,63,69"
+turkey1,Super Lig,Turkey,2025-2026,2026-03-01,13:00,2026-03-01T13:00:00Z,Genclerbirligi,Kayserispor,0:0,0:0,0,0,0,D,,
+turkey1,Super Lig,Turkey,2025-2026,2026-03-07,17:00,2026-03-07T17:00:00Z,Besiktas,Galatasaray,0:1,0:1,0,1,1,A,39,39
+turkey1,Super Lig,Turkey,2025-2026,2026-03-07,13:00,2026-03-07T13:00:00Z,Basaksehir,Goztepe,1:1,2:1,2,1,3,H,13,"13,39,69"
+turkey1,Super Lig,Turkey,2025-2026,2026-03-08,13:00,2026-03-08T13:00:00Z,Konyaspor,Kasimpasa,1:1,1:1,1,1,2,D,17,"17,31"
+turkey1,Super Lig,Turkey,2025-2026,2026-03-08,17:00,2026-03-08T17:00:00Z,Fenerbahce,Samsunspor,1:2,3:2,3,2,5,H,11,"11,15,23,90,95"
+turkey1,Super Lig,Turkey,2025-2026,2026-03-08,10:30,2026-03-08T10:30:00Z,Rizespor,Antalyaspor,1:0,1:0,1,0,1,H,10,10
+turkey1,Super Lig,Turkey,2025-2026,2026-03-08,10:30,2026-03-08T10:30:00Z,Gaziantep,Karagumruk,0:0,1:1,1,1,2,D,54,"54,63"
+turkey1,Super Lig,Turkey,2025-2026,2026-03-09,17:00,2026-03-09T17:00:00Z,Alanyaspor,Genclerbirligi,0:0,0:0,0,0,0,D,,
+turkey1,Super Lig,Turkey,2025-2026,2026-03-09,17:00,2026-03-09T17:00:00Z,Kayserispor,Trabzonspor,0:2,1:3,1,3,4,A,47,"47,52,53,83"
+turkey1,Super Lig,Turkey,2025-2026,2026-03-09,13:00,2026-03-09T13:00:00Z,Eyupspor,Kocaelispor,0:1,0:1,0,1,1,A,6,6
+turkey1,Super Lig,Turkey,2025-2026,2026-03-13,17:00,2026-03-13T17:00:00Z,Karagumruk,Fenerbahce,2:0,2:0,2,0,2,H,15,"15,46"
+turkey1,Super Lig,Turkey,2025-2026,2026-03-13,17:00,2026-03-13T17:00:00Z,Antalyaspor,Gaziantep,0:0,1:4,1,4,5,A,59,"59,65,76,82,93"
+turkey1,Super Lig,Turkey,2025-2026,2026-03-14,17:00,2026-03-14T17:00:00Z,Galatasaray,Basaksehir,0:0,3:0,3,0,3,H,57,"57,66,84"
+turkey1,Super Lig,Turkey,2025-2026,2026-03-14,13:00,2026-03-14T13:00:00Z,Trabzonspor,Rizespor,0:0,1:0,1,0,1,H,51,51
+turkey1,Super Lig,Turkey,2025-2026,2026-03-14,17:00,2026-03-14T17:00:00Z,Goztepe,Alanyaspor,1:1,2:2,2,2,4,D,7,"7,15,59,99"
+turkey1,Super Lig,Turkey,2025-2026,2026-03-14,10:30,2026-03-14T10:30:00Z,Kocaelispor,Konyaspor,0:0,1:2,1,2,3,A,58,"58,86,94"
+turkey1,Super Lig,Turkey,2025-2026,2026-03-15,13:00,2026-03-15T13:00:00Z,Kasimpasa,Eyupspor,1:0,1:0,1,0,1,H,33,33
+turkey1,Super Lig,Turkey,2025-2026,2026-03-15,17:00,2026-03-15T17:00:00Z,Samsunspor,Kayserispor,1:0,2:1,2,1,3,H,31,"31,46,92"
+turkey1,Super Lig,Turkey,2025-2026,2026-03-15,17:00,2026-03-15T17:00:00Z,Genclerbirligi,Besiktas,0:0,0:2,0,2,2,A,56,"56,67"
+turkey1,Super Lig,Turkey,2025-2026,2026-03-17,17:00,2026-03-17T17:00:00Z,Fenerbahce,Gaziantep,1:0,4:1,4,1,5,H,41,"41,52,59,68,79"
+turkey1,Super Lig,Turkey,2025-2026,2026-03-18,17:00,2026-03-18T17:00:00Z,Basaksehir,Antalyaspor,0:0,0:0,0,0,0,D,,
+turkey1,Super Lig,Turkey,2025-2026,2026-03-18,17:00,2026-03-18T17:00:00Z,Eyupspor,Trabzonspor,0:0,0:1,0,1,1,A,66,66
+turkey1,Super Lig,Turkey,2025-2026,2026-03-18,13:00,2026-03-18T13:00:00Z,Alanyaspor,Kocaelispor,2:0,5:0,5,0,5,H,26,"26,31,63,81,88"
+turkey1,Super Lig,Turkey,2025-2026,2026-03-19,13:00,2026-03-19T13:00:00Z,Kayserispor,Karagumruk,0:0,1:0,1,0,1,H,66,66
+turkey1,Super Lig,Turkey,2025-2026,2026-03-19,17:00,2026-03-19T17:00:00Z,Besiktas,Kasimpasa,2:0,2:1,2,1,3,H,11,"11,47,57"
+turkey1,Super Lig,Turkey,2025-2026,2026-03-19,17:00,2026-03-19T17:00:00Z,Konyaspor,Genclerbirligi,0:0,1:0,1,0,1,H,85,85
+turkey1,Super Lig,Turkey,2025-2026,2026-04-04,14:00,2026-04-04T14:00:00Z,Gaziantep,Alanyaspor,0:1,1:1,1,1,2,D,42,"42,63"
+turkey1,Super Lig,Turkey,2025-2026,2026-04-04,11:30,2026-04-04T11:30:00Z,Kasimpasa,Kayserispor,1:0,2:0,2,0,2,H,10,"10,66"
+turkey1,Super Lig,Turkey,2025-2026,2026-04-04,11:30,2026-04-04T11:30:00Z,Genclerbirligi,Goztepe,0:1,0:2,0,2,2,A,39,"39,68"
+turkey1,Super Lig,Turkey,2025-2026,2026-04-04,17:00,2026-04-04T17:00:00Z,Trabzonspor,Galatasaray,1:0,2:1,2,1,3,H,4,"4,48,62"
+turkey1,Super Lig,Turkey,2025-2026,2026-04-05,11:30,2026-04-05T11:30:00Z,Samsunspor,Konyaspor,1:1,2:2,2,2,4,D,23,"23,42,72,78"
+turkey1,Super Lig,Turkey,2025-2026,2026-04-05,17:00,2026-04-05T17:00:00Z,Fenerbahce,Besiktas,0:0,1:0,1,0,1,H,101,101
+turkey1,Super Lig,Turkey,2025-2026,2026-04-05,11:30,2026-04-05T11:30:00Z,Karagumruk,Rizespor,1:0,2:1,2,1,3,H,39,"39,70,87"
+turkey1,Super Lig,Turkey,2025-2026,2026-04-05,14:00,2026-04-05T14:00:00Z,Antalyaspor,Eyupspor,0:0,3:0,3,0,3,H,63,"63,77,83"
+turkey1,Super Lig,Turkey,2025-2026,2026-04-06,17:00,2026-04-06T17:00:00Z,Kocaelispor,Basaksehir,0:0,0:0,0,0,0,D,,
+turkey1,Super Lig,Turkey,2025-2026,2026-04-08,17:00,2026-04-08T17:00:00Z,Goztepe,Galatasaray,0:2,1:3,1,3,4,A,5,"5,19,50,75"
+turkey1,Super Lig,Turkey,2025-2026,2026-04-09,17:00,2026-04-09T17:00:00Z,Rizespor,Samsunspor,3:0,4:1,4,1,5,H,39,"39,43,48,50,93"
+turkey1,Super Lig,Turkey,2025-2026,2026-04-10,17:00,2026-04-10T17:00:00Z,Besiktas,Antalyaspor,3:1,4:2,4,2,6,H,4,"4,9,21,33,47,59"
+turkey1,Super Lig,Turkey,2025-2026,2026-04-11,11:30,2026-04-11T11:30:00Z,Basaksehir,Genclerbirligi,3:0,3:0,3,0,3,H,9,"9,40,42"
+turkey1,Super Lig,Turkey,2025-2026,2026-04-11,14:00,2026-04-11T14:00:00Z,Alanyaspor,Trabzonspor,0:0,1:1,1,1,2,D,58,"58,67"
+turkey1,Super Lig,Turkey,2025-2026,2026-04-11,17:00,2026-04-11T17:00:00Z,Kayserispor,Fenerbahce,0:1,0:4,0,4,4,A,46,"46,60,62,87"
+turkey1,Super Lig,Turkey,2025-2026,2026-04-12,11:30,2026-04-12T11:30:00Z,Konyaspor,Karagumruk,2:0,3:0,3,0,3,H,21,"21,28,91"
+turkey1,Super Lig,Turkey,2025-2026,2026-04-12,14:00,2026-04-12T14:00:00Z,Goztepe,Kasimpasa,1:1,3:3,3,3,6,D,24,"24,46,52,76,82,89"
+turkey1,Super Lig,Turkey,2025-2026,2026-04-12,17:00,2026-04-12T17:00:00Z,Galatasaray,Kocaelispor,1:0,1:1,1,1,2,D,30,"30,72"
+turkey1,Super Lig,Turkey,2025-2026,2026-04-13,17:00,2026-04-13T17:00:00Z,Rizespor,Gaziantep,0:1,2:1,2,1,3,H,23,"23,79,81"
+turkey1,Super Lig,Turkey,2025-2026,2026-04-13,17:00,2026-04-13T17:00:00Z,Eyupspor,Samsunspor,1:0,1:2,1,2,3,A,47,"47,76,94"
+turkey1,Super Lig,Turkey,2025-2026,2026-04-17,17:00,2026-04-17T17:00:00Z,Antalyaspor,Konyaspor,0:0,0:2,0,2,2,A,56,"56,96"
+turkey1,Super Lig,Turkey,2025-2026,2026-04-17,17:00,2026-04-17T17:00:00Z,Fenerbahce,Rizespor,0:0,2:2,2,2,4,D,47,"47,80,86,98"
+turkey1,Super Lig,Turkey,2025-2026,2026-04-18,14:00,2026-04-18T14:00:00Z,Kocaelispor,Goztepe,0:1,1:1,1,1,2,D,3,"3,98"
+turkey1,Super Lig,Turkey,2025-2026,2026-04-18,17:00,2026-04-18T17:00:00Z,Genclerbirligi,Galatasaray,0:2,1:2,1,2,3,A,2,"2,35,66"
+turkey1,Super Lig,Turkey,2025-2026,2026-04-18,11:30,2026-04-18T11:30:00Z,Karagumruk,Eyupspor,1:2,1:2,1,2,3,A,16,"16,39,44"
+turkey1,Super Lig,Turkey,2025-2026,2026-04-19,14:00,2026-04-19T14:00:00Z,Samsunspor,Besiktas,0:0,2:1,2,1,3,H,50,"50,56,91"
+turkey1,Super Lig,Turkey,2025-2026,2026-04-19,11:30,2026-04-19T11:30:00Z,Kasimpasa,Alanyaspor,0:0,1:0,1,0,1,H,60,60
+turkey1,Super Lig,Turkey,2025-2026,2026-04-19,17:00,2026-04-19T17:00:00Z,Trabzonspor,Basaksehir,0:0,1:1,1,1,2,D,73,"73,93"
+turkey1,Super Lig,Turkey,2025-2026,2026-04-20,17:00,2026-04-20T17:00:00Z,Gaziantep,Kayserispor,2:0,3:0,3,0,3,H,25,"25,46,80"
+turkey1,Super Lig,Turkey,2025-2026,2026-04-24,17:00,2026-04-24T17:00:00Z,Basaksehir,Kasimpasa,2:0,4:0,4,0,4,H,5,"5,22,81,87"
+turkey1,Super Lig,Turkey,2025-2026,2026-04-25,17:00,2026-04-25T17:00:00Z,Goztepe,Antalyaspor,2:0,2:0,2,0,2,H,1,"1,22"
+turkey1,Super Lig,Turkey,2025-2026,2026-04-25,14:00,2026-04-25T14:00:00Z,Kayserispor,Rizespor,0:0,2:0,2,0,2,H,79,"79,88"
+turkey1,Super Lig,Turkey,2025-2026,2026-04-25,11:30,2026-04-25T11:30:00Z,Eyupspor,Gaziantep,0:0,3:0,3,0,3,H,62,"62,65,78"
+turkey1,Super Lig,Turkey,2025-2026,2026-04-26,11:30,2026-04-26T11:30:00Z,Genclerbirligi,Kocaelispor,1:0,1:0,1,0,1,H,34,34
+turkey1,Super Lig,Turkey,2025-2026,2026-04-26,17:00,2026-04-26T17:00:00Z,Galatasaray,Fenerbahce,1:0,3:0,3,0,3,H,40,"40,67,83"
+turkey1,Super Lig,Turkey,2025-2026,2026-04-27,14:00,2026-04-27T14:00:00Z,Alanyaspor,Samsunspor,0:2,2:3,2,3,5,A,37,"37,39,91,96,97"
+turkey1,Super Lig,Turkey,2025-2026,2026-04-27,17:00,2026-04-27T17:00:00Z,Besiktas,Karagumruk,0:0,0:0,0,0,0,D,,
+turkey1,Super Lig,Turkey,2025-2026,2026-04-27,17:00,2026-04-27T17:00:00Z,Konyaspor,Trabzonspor,2:0,2:1,2,1,3,H,32,"32,39,79"
+turkey1,Super Lig,Turkey,2025-2026,2026-05-01,14:00,2026-05-01T14:00:00Z,Rizespor,Konyaspor,1:1,3:2,3,2,5,H,16,"16,18,58,65,89"
+turkey1,Super Lig,Turkey,2025-2026,2026-05-01,17:00,2026-05-01T17:00:00Z,Gaziantep,Besiktas,0:2,0:2,0,2,2,A,7,"7,22"
+turkey1,Super Lig,Turkey,2025-2026,2026-05-02,17:00,2026-05-02T17:00:00Z,Trabzonspor,Goztepe,0:1,1:1,1,1,2,D,32,"32,93"
+turkey1,Super Lig,Turkey,2025-2026,2026-05-02,17:00,2026-05-02T17:00:00Z,Fenerbahce,Basaksehir,1:1,3:1,3,1,4,H,28,"28,36,57,72"
+turkey1,Super Lig,Turkey,2025-2026,2026-05-02,17:00,2026-05-02T17:00:00Z,Samsunspor,Galatasaray,1:1,4:1,4,1,5,H,9,"9,22,57,71,82"
+turkey1,Super Lig,Turkey,2025-2026,2026-05-03,17:00,2026-05-03T17:00:00Z,Karagumruk,Genclerbirligi,1:0,1:0,1,0,1,H,17,17
+turkey1,Super Lig,Turkey,2025-2026,2026-05-03,17:00,2026-05-03T17:00:00Z,Kayserispor,Eyupspor,0:1,1:1,1,1,2,D,4,"4,60"
+turkey1,Super Lig,Turkey,2025-2026,2026-05-03,17:00,2026-05-03T17:00:00Z,Antalyaspor,Alanyaspor,0:0,0:0,0,0,0,D,,
+turkey1,Super Lig,Turkey,2025-2026,2026-05-03,17:00,2026-05-03T17:00:00Z,Kasimpasa,Kocaelispor,1:1,1:1,1,1,2,D,2,"2,23"
+turkey1,Super Lig,Turkey,2025-2026,2026-05-09,17:00,2026-05-09T17:00:00Z,Konyaspor,Fenerbahce,0:1,0:3,0,3,3,A,13,"13,57,72"
+turkey1,Super Lig,Turkey,2025-2026,2026-05-09,17:00,2026-05-09T17:00:00Z,Kocaelispor,Karagumruk,0:0,0:1,0,1,1,A,70,70
+turkey1,Super Lig,Turkey,2025-2026,2026-05-09,17:00,2026-05-09T17:00:00Z,Goztepe,Gaziantep,1:0,2:1,2,1,3,H,4,"4,56,80"
+turkey1,Super Lig,Turkey,2025-2026,2026-05-09,17:00,2026-05-09T17:00:00Z,Genclerbirligi,Kasimpasa,2:2,3:2,3,2,5,H,1,"1,12,42,49,70"
+turkey1,Super Lig,Turkey,2025-2026,2026-05-09,17:00,2026-05-09T17:00:00Z,Eyupspor,Rizespor,3:0,4:0,4,0,4,H,18,"18,29,46,88"
+turkey1,Super Lig,Turkey,2025-2026,2026-05-09,17:00,2026-05-09T17:00:00Z,Basaksehir,Samsunspor,2:0,3:0,3,0,3,H,6,"6,43,78"
+turkey1,Super Lig,Turkey,2025-2026,2026-05-09,17:00,2026-05-09T17:00:00Z,Besiktas,Trabzonspor,1:1,1:2,1,2,3,A,14,"14,15,62"
+turkey1,Super Lig,Turkey,2025-2026,2026-05-09,17:00,2026-05-09T17:00:00Z,Alanyaspor,Kayserispor,2:1,3:1,3,1,4,H,7,"7,13,40,61"
+turkey1,Super Lig,Turkey,2025-2026,2026-05-09,17:00,2026-05-09T17:00:00Z,Galatasaray,Antalyaspor,0:1,4:2,4,2,6,H,48,"48,56,62,66,88,95"
+turkey1,Super Lig,Turkey,2025-2026,2026-05-15,17:00,2026-05-15T17:00:00Z,Rizespor,Besiktas,2:0,2:2,2,2,4,D,18,"18,31,55,62"
+turkey1,Super Lig,Turkey,2025-2026,2026-05-16,17:00,2026-05-16T17:00:00Z,Gaziantep,Basaksehir,0:2,1:2,1,2,3,A,6,"6,22,59"
+turkey1,Super Lig,Turkey,2025-2026,2026-05-16,17:00,2026-05-16T17:00:00Z,Samsunspor,Goztepe,1:0,3:0,3,0,3,H,36,"36,85,89"
+turkey1,Super Lig,Turkey,2025-2026,2026-05-16,14:00,2026-05-16T14:00:00Z,Karagumruk,Alanyaspor,0:1,2:1,2,1,3,H,32,"32,48,72"
+turkey1,Super Lig,Turkey,2025-2026,2026-05-17,17:00,2026-05-17T17:00:00Z,Trabzonspor,Genclerbirligi,0:1,0:3,0,3,3,A,45,"45,88,93"
+turkey1,Super Lig,Turkey,2025-2026,2026-05-17,17:00,2026-05-17T17:00:00Z,Antalyaspor,Kocaelispor,0:0,1:0,1,0,1,H,79,79
+turkey1,Super Lig,Turkey,2025-2026,2026-05-17,17:00,2026-05-17T17:00:00Z,Fenerbahce,Eyupspor,0:2,3:3,3,3,6,D,17,"17,36,68,79,82,87"
+turkey1,Super Lig,Turkey,2025-2026,2026-05-17,17:00,2026-05-17T17:00:00Z,Kasimpasa,Galatasaray,1:0,1:0,1,0,1,H,27,27
+turkey1,Super Lig,Turkey,2025-2026,2026-05-17,14:00,2026-05-17T14:00:00Z,Kayserispor,Konyaspor,0:0,2:1,2,1,3,H,47,"47,49,74"

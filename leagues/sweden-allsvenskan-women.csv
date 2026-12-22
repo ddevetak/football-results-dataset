@@ -1,0 +1,547 @@
+league,league_name,country,season,match_date,time,kickoff_utc,home_team,away_team,ht_result,ft_result,home_goals,away_goals,total_goals,result,first_goal_time,all_goal_times
+wsweden,Allsvenskan Women,Sweden,2023,2023-03-24,17:00,2023-03-24T17:00:00Z,Rosengard W,Pitea W,0:0,1:1,1,1,2,D,50,"50,85"
+wsweden,Allsvenskan Women,Sweden,2023,2023-03-26,13:00,2023-03-26T13:00:00Z,Hacken W,Djurgarden W,0:1,0:1,0,1,1,A,16,16
+wsweden,Allsvenskan Women,Sweden,2023,2023-03-26,13:00,2023-03-26T13:00:00Z,Kristianstad W,Kalmar W,3:0,3:1,3,1,4,H,9,"9,41,45,85"
+wsweden,Allsvenskan Women,Sweden,2023,2023-03-26,13:00,2023-03-26T13:00:00Z,KIF Orebro W,Linkoping W,1:2,1:3,1,3,4,A,28,"28,36,42,47"
+wsweden,Allsvenskan Women,Sweden,2023,2023-03-26,11:00,2023-03-26T11:00:00Z,IF Brommapojkarna W,Uppsala W,2:0,2:2,2,2,4,D,8,"8,21,51,61"
+wsweden,Allsvenskan Women,Sweden,2023,2023-03-26,13:30,2023-03-26T13:30:00Z,Hammarby W,Vittsjo W,0:0,2:0,2,0,2,H,56,"56,76"
+wsweden,Allsvenskan Women,Sweden,2023,2023-03-27,17:00,2023-03-27T17:00:00Z,Norrkoping W,Vaxjo DFF W,1:0,2:1,2,1,3,H,12,"12,58,75"
+wsweden,Allsvenskan Women,Sweden,2023,2023-03-31,16:00,2023-03-31T16:00:00Z,Linkoping W,Rosengard W,3:0,4:1,4,1,5,H,11,"11,32,34,49,58"
+wsweden,Allsvenskan Women,Sweden,2023,2023-04-01,13:00,2023-04-01T13:00:00Z,Uppsala W,Hammarby W,0:1,0:2,0,2,2,A,8,"8,92"
+wsweden,Allsvenskan Women,Sweden,2023,2023-04-02,13:00,2023-04-02T13:00:00Z,Vaxjo DFF W,Hacken W,0:1,0:4,0,4,4,A,33,"33,46,73,78"
+wsweden,Allsvenskan Women,Sweden,2023,2023-04-02,13:00,2023-04-02T13:00:00Z,Vittsjo W,IF Brommapojkarna W,1:0,2:0,2,0,2,H,25,"25,68"
+wsweden,Allsvenskan Women,Sweden,2023,2023-04-02,13:00,2023-04-02T13:00:00Z,Pitea W,Kristianstad W,0:0,1:0,1,0,1,H,87,87
+wsweden,Allsvenskan Women,Sweden,2023,2023-04-02,11:00,2023-04-02T11:00:00Z,Kalmar W,Norrkoping W,0:2,0:3,0,3,3,A,37,"37,40,71"
+wsweden,Allsvenskan Women,Sweden,2023,2023-04-02,13:00,2023-04-02T13:00:00Z,Djurgarden W,KIF Orebro W,0:0,0:2,0,2,2,A,49,"49,52"
+wsweden,Allsvenskan Women,Sweden,2023,2023-04-14,16:00,2023-04-14T16:00:00Z,Djurgarden W,Rosengard W,0:0,2:1,2,1,3,H,48,"48,65,94"
+wsweden,Allsvenskan Women,Sweden,2023,2023-04-15,13:00,2023-04-15T13:00:00Z,Hammarby W,Vaxjo DFF W,2:1,6:1,6,1,7,H,18,"18,24,27,46,56,61,79"
+wsweden,Allsvenskan Women,Sweden,2023,2023-04-16,13:00,2023-04-16T13:00:00Z,Uppsala W,Norrkoping W,1:1,2:2,2,2,4,D,9,"9,23,67,79"
+wsweden,Allsvenskan Women,Sweden,2023,2023-04-16,13:00,2023-04-16T13:00:00Z,Pitea W,Linkoping W,0:0,0:0,0,0,0,D,,
+wsweden,Allsvenskan Women,Sweden,2023,2023-04-16,13:00,2023-04-16T13:00:00Z,KIF Orebro W,Kristianstad W,0:3,0:4,0,4,4,A,9,"9,26,38,53"
+wsweden,Allsvenskan Women,Sweden,2023,2023-04-16,11:00,2023-04-16T11:00:00Z,Kalmar W,IF Brommapojkarna W,0:1,1:1,1,1,2,D,8,"8,57"
+wsweden,Allsvenskan Women,Sweden,2023,2023-04-17,17:00,2023-04-17T17:00:00Z,Vittsjo W,Hacken W,0:0,0:3,0,3,3,A,68,"68,82,96"
+wsweden,Allsvenskan Women,Sweden,2023,2023-04-21,16:00,2023-04-21T16:00:00Z,Rosengard W,Vittsjo W,3:0,4:0,4,0,4,H,1,"1,33,46,81"
+wsweden,Allsvenskan Women,Sweden,2023,2023-04-23,13:00,2023-04-23T13:00:00Z,IF Brommapojkarna W,Pitea W,0:2,1:4,1,4,5,A,34,"34,40,46,61,64"
+wsweden,Allsvenskan Women,Sweden,2023,2023-04-23,13:00,2023-04-23T13:00:00Z,Vaxjo DFF W,KIF Orebro W,0:0,1:0,1,0,1,H,68,68
+wsweden,Allsvenskan Women,Sweden,2023,2023-04-23,11:00,2023-04-23T11:00:00Z,Norrkoping W,Djurgarden W,2:1,3:2,3,2,5,H,5,"5,8,16,59,73"
+wsweden,Allsvenskan Women,Sweden,2023,2023-04-23,13:00,2023-04-23T13:00:00Z,Kristianstad W,Uppsala W,2:0,4:0,4,0,4,H,14,"14,47,49,75"
+wsweden,Allsvenskan Women,Sweden,2023,2023-04-23,13:00,2023-04-23T13:00:00Z,Hacken W,Kalmar W,0:0,3:0,3,0,3,H,58,"58,73,92"
+wsweden,Allsvenskan Women,Sweden,2023,2023-04-24,17:00,2023-04-24T17:00:00Z,Linkoping W,Hammarby W,1:2,1:3,1,3,4,A,16,"16,31,44,80"
+wsweden,Allsvenskan Women,Sweden,2023,2023-04-28,16:00,2023-04-28T16:00:00Z,Kristianstad W,Linkoping W,0:0,1:0,1,0,1,H,54,54
+wsweden,Allsvenskan Women,Sweden,2023,2023-04-28,16:00,2023-04-28T16:00:00Z,Hacken W,Norrkoping W,0:0,1:0,1,0,1,H,55,55
+wsweden,Allsvenskan Women,Sweden,2023,2023-04-30,13:00,2023-04-30T13:00:00Z,Vittsjo W,KIF Orebro W,2:0,2:1,2,1,3,H,4,"4,41,62"
+wsweden,Allsvenskan Women,Sweden,2023,2023-04-30,13:00,2023-04-30T13:00:00Z,Pitea W,Uppsala W,2:1,4:1,4,1,5,H,16,"16,21,35,56,79"
+wsweden,Allsvenskan Women,Sweden,2023,2023-04-30,13:00,2023-04-30T13:00:00Z,Kalmar W,Vaxjo DFF W,0:0,0:1,0,1,1,A,57,57
+wsweden,Allsvenskan Women,Sweden,2023,2023-04-30,11:00,2023-04-30T11:00:00Z,IF Brommapojkarna W,Rosengard W,0:1,1:3,1,3,4,A,44,"44,61,71,86"
+wsweden,Allsvenskan Women,Sweden,2023,2023-05-01,17:00,2023-05-01T17:00:00Z,Djurgarden W,Hammarby W,0:1,0:1,0,1,1,A,20,20
+wsweden,Allsvenskan Women,Sweden,2023,2023-05-03,17:00,2023-05-03T17:00:00Z,Vaxjo DFF W,Vittsjo W,0:0,0:1,0,1,1,A,93,93
+wsweden,Allsvenskan Women,Sweden,2023,2023-05-04,17:00,2023-05-04T17:00:00Z,KIF Orebro W,Hacken W,0:0,0:2,0,2,2,A,51,"51,53"
+wsweden,Allsvenskan Women,Sweden,2023,2023-05-04,17:00,2023-05-04T17:00:00Z,Hammarby W,Kalmar W,4:0,8:0,8,0,8,H,6,"6,27,47,50,67,70,74,92"
+wsweden,Allsvenskan Women,Sweden,2023,2023-05-04,17:00,2023-05-04T17:00:00Z,Uppsala W,Djurgarden W,0:1,1:1,1,1,2,D,42,"42,73"
+wsweden,Allsvenskan Women,Sweden,2023,2023-05-04,17:00,2023-05-04T17:00:00Z,Linkoping W,IF Brommapojkarna W,1:0,4:0,4,0,4,H,5,"5,49,62,68"
+wsweden,Allsvenskan Women,Sweden,2023,2023-05-04,17:00,2023-05-04T17:00:00Z,Pitea W,Norrkoping W,2:1,2:1,2,1,3,H,12,"12,19,46"
+wsweden,Allsvenskan Women,Sweden,2023,2023-05-05,16:00,2023-05-05T16:00:00Z,Rosengard W,Kristianstad W,2:0,2:0,2,0,2,H,40,"40,45"
+wsweden,Allsvenskan Women,Sweden,2023,2023-05-07,13:00,2023-05-07T13:00:00Z,Vittsjo W,Uppsala W,1:0,1:0,1,0,1,H,6,6
+wsweden,Allsvenskan Women,Sweden,2023,2023-05-08,17:00,2023-05-08T17:00:00Z,Norrkoping W,Rosengard W,0:1,0:2,0,2,2,A,38,"38,50"
+wsweden,Allsvenskan Women,Sweden,2023,2023-05-08,17:00,2023-05-08T17:00:00Z,Hacken W,Hammarby W,1:0,1:0,1,0,1,H,39,39
+wsweden,Allsvenskan Women,Sweden,2023,2023-05-08,17:00,2023-05-08T17:00:00Z,Vaxjo DFF W,Linkoping W,1:2,2:4,2,4,6,A,12,"12,22,47,47,75,79"
+wsweden,Allsvenskan Women,Sweden,2023,2023-05-08,17:00,2023-05-08T17:00:00Z,Kristianstad W,IF Brommapojkarna W,1:0,4:1,4,1,5,H,14,"14,66,74,78,87"
+wsweden,Allsvenskan Women,Sweden,2023,2023-05-08,17:00,2023-05-08T17:00:00Z,Kalmar W,KIF Orebro W,0:5,0:6,0,6,6,A,8,"8,14,24,38,40,83"
+wsweden,Allsvenskan Women,Sweden,2023,2023-05-09,17:00,2023-05-09T17:00:00Z,Djurgarden W,Pitea W,0:1,0:2,0,2,2,A,14,"14,53"
+wsweden,Allsvenskan Women,Sweden,2023,2023-05-12,16:00,2023-05-12T16:00:00Z,Rosengard W,Hacken W,0:2,2:2,2,2,4,D,36,"36,42,48,90"
+wsweden,Allsvenskan Women,Sweden,2023,2023-05-14,13:00,2023-05-14T13:00:00Z,Linkoping W,Norrkoping W,1:0,1:0,1,0,1,H,18,18
+wsweden,Allsvenskan Women,Sweden,2023,2023-05-14,13:00,2023-05-14T13:00:00Z,Uppsala W,Kalmar W,1:0,4:0,4,0,4,H,8,"8,56,63,91"
+wsweden,Allsvenskan Women,Sweden,2023,2023-05-14,13:00,2023-05-14T13:00:00Z,Pitea W,Hammarby W,1:1,2:1,2,1,3,H,18,"18,31,51"
+wsweden,Allsvenskan Women,Sweden,2023,2023-05-14,11:00,2023-05-14T11:00:00Z,IF Brommapojkarna W,KIF Orebro W,0:1,1:1,1,1,2,D,17,"17,76"
+wsweden,Allsvenskan Women,Sweden,2023,2023-05-15,17:00,2023-05-15T17:00:00Z,Vittsjo W,Kristianstad W,0:1,1:1,1,1,2,D,3,"3,61"
+wsweden,Allsvenskan Women,Sweden,2023,2023-05-15,17:00,2023-05-15T17:00:00Z,Djurgarden W,Vaxjo DFF W,0:0,0:1,0,1,1,A,50,50
+wsweden,Allsvenskan Women,Sweden,2023,2023-05-19,16:00,2023-05-19T16:00:00Z,Hacken W,Linkoping W,0:0,3:0,3,0,3,H,46,"46,54,62"
+wsweden,Allsvenskan Women,Sweden,2023,2023-05-19,16:00,2023-05-19T16:00:00Z,Kristianstad W,Djurgarden W,2:0,4:1,4,1,5,H,44,"44,47,48,87,91"
+wsweden,Allsvenskan Women,Sweden,2023,2023-05-21,13:00,2023-05-21T13:00:00Z,Vaxjo DFF W,IF Brommapojkarna W,1:0,1:0,1,0,1,H,16,16
+wsweden,Allsvenskan Women,Sweden,2023,2023-05-21,11:00,2023-05-21T11:00:00Z,Norrkoping W,Vittsjo W,0:1,1:2,1,2,3,A,45,"45,55,62"
+wsweden,Allsvenskan Women,Sweden,2023,2023-05-21,13:00,2023-05-21T13:00:00Z,KIF Orebro W,Uppsala W,1:1,1:2,1,2,3,A,8,"8,16,85"
+wsweden,Allsvenskan Women,Sweden,2023,2023-05-21,11:00,2023-05-21T11:00:00Z,Kalmar W,Pitea W,0:1,0:2,0,2,2,A,17,"17,63"
+wsweden,Allsvenskan Women,Sweden,2023,2023-05-22,17:00,2023-05-22T17:00:00Z,Hammarby W,Rosengard W,2:1,2:2,2,2,4,D,7,"7,44,45,63"
+wsweden,Allsvenskan Women,Sweden,2023,2023-05-26,16:00,2023-05-26T16:00:00Z,Pitea W,Hacken W,0:2,0:3,0,3,3,A,15,"15,18,92"
+wsweden,Allsvenskan Women,Sweden,2023,2023-05-28,13:00,2023-05-28T13:00:00Z,Vaxjo DFF W,Uppsala W,2:0,2:2,2,2,4,D,22,"22,39,79,82"
+wsweden,Allsvenskan Women,Sweden,2023,2023-05-28,13:00,2023-05-28T13:00:00Z,Rosengard W,KIF Orebro W,0:0,2:1,2,1,3,H,58,"58,61,64"
+wsweden,Allsvenskan Women,Sweden,2023,2023-05-28,11:00,2023-05-28T11:00:00Z,Norrkoping W,IF Brommapojkarna W,0:0,0:1,0,1,1,A,47,47
+wsweden,Allsvenskan Women,Sweden,2023,2023-05-28,13:00,2023-05-28T13:00:00Z,Linkoping W,Kalmar W,0:1,2:1,2,1,3,H,35,"35,52,76"
+wsweden,Allsvenskan Women,Sweden,2023,2023-05-29,17:00,2023-05-29T17:00:00Z,Kristianstad W,Hammarby W,0:0,1:1,1,1,2,D,83,"83,88"
+wsweden,Allsvenskan Women,Sweden,2023,2023-05-29,17:00,2023-05-29T17:00:00Z,Djurgarden W,Vittsjo W,0:1,0:3,0,3,3,A,36,"36,56,71"
+wsweden,Allsvenskan Women,Sweden,2023,2023-06-02,16:00,2023-06-02T16:00:00Z,Hacken W,Kristianstad W,0:0,1:0,1,0,1,H,94,94
+wsweden,Allsvenskan Women,Sweden,2023,2023-06-02,17:00,2023-06-02T17:00:00Z,Hammarby W,Norrkoping W,1:1,2:1,2,1,3,H,12,"12,31,55"
+wsweden,Allsvenskan Women,Sweden,2023,2023-06-03,13:00,2023-06-03T13:00:00Z,Uppsala W,Linkoping W,0:1,1:3,1,3,4,A,40,"40,54,59,79"
+wsweden,Allsvenskan Women,Sweden,2023,2023-06-04,13:00,2023-06-04T13:00:00Z,Vittsjo W,Kalmar W,0:1,1:1,1,1,2,D,11,"11,49"
+wsweden,Allsvenskan Women,Sweden,2023,2023-06-04,13:00,2023-06-04T13:00:00Z,Rosengard W,Vaxjo DFF W,4:0,7:1,7,1,8,H,4,"4,8,30,38,48,62,79,86"
+wsweden,Allsvenskan Women,Sweden,2023,2023-06-04,13:00,2023-06-04T13:00:00Z,Pitea W,KIF Orebro W,0:0,1:0,1,0,1,H,75,75
+wsweden,Allsvenskan Women,Sweden,2023,2023-06-05,17:00,2023-06-05T17:00:00Z,IF Brommapojkarna W,Djurgarden W,0:1,1:2,1,2,3,A,5,"5,70,76"
+wsweden,Allsvenskan Women,Sweden,2023,2023-06-09,16:00,2023-06-09T16:00:00Z,Linkoping W,Vittsjo W,2:0,2:1,2,1,3,H,19,"19,41,73"
+wsweden,Allsvenskan Women,Sweden,2023,2023-06-09,16:00,2023-06-09T16:00:00Z,Uppsala W,Rosengard W,0:0,0:0,0,0,0,D,,
+wsweden,Allsvenskan Women,Sweden,2023,2023-06-09,17:00,2023-06-09T17:00:00Z,Kalmar W,Djurgarden W,0:1,0:1,0,1,1,A,10,10
+wsweden,Allsvenskan Women,Sweden,2023,2023-06-11,11:00,2023-06-11T11:00:00Z,IF Brommapojkarna W,Hacken W,0:3,0:6,0,6,6,A,11,"11,13,16,53,61,79"
+wsweden,Allsvenskan Women,Sweden,2023,2023-06-11,13:00,2023-06-11T13:00:00Z,KIF Orebro W,Hammarby W,0:1,0:3,0,3,3,A,47,"47,47,92"
+wsweden,Allsvenskan Women,Sweden,2023,2023-06-11,13:00,2023-06-11T13:00:00Z,Vaxjo DFF W,Pitea W,1:1,1:1,1,1,2,D,4,"4,20"
+wsweden,Allsvenskan Women,Sweden,2023,2023-06-12,17:00,2023-06-12T17:00:00Z,Norrkoping W,Kristianstad W,0:0,0:2,0,2,2,A,57,"57,72"
+wsweden,Allsvenskan Women,Sweden,2023,2023-06-14,16:30,2023-06-14T16:30:00Z,Kalmar W,Rosengard W,0:5,0:5,0,5,5,A,12,"12,15,19,32,46"
+wsweden,Allsvenskan Women,Sweden,2023,2023-06-14,17:00,2023-06-14T17:00:00Z,Vittsjo W,Pitea W,0:0,3:1,3,1,4,H,57,"57,69,71,80"
+wsweden,Allsvenskan Women,Sweden,2023,2023-06-15,17:00,2023-06-15T17:00:00Z,Kristianstad W,Vaxjo DFF W,1:0,3:1,3,1,4,H,19,"19,54,69,87"
+wsweden,Allsvenskan Women,Sweden,2023,2023-06-15,17:00,2023-06-15T17:00:00Z,Hacken W,Uppsala W,3:1,3:1,3,1,4,H,19,"19,31,39,40"
+wsweden,Allsvenskan Women,Sweden,2023,2023-06-15,17:00,2023-06-15T17:00:00Z,KIF Orebro W,Norrkoping W,1:0,1:0,1,0,1,H,10,10
+wsweden,Allsvenskan Women,Sweden,2023,2023-06-15,17:00,2023-06-15T17:00:00Z,Hammarby W,IF Brommapojkarna W,1:1,4:1,4,1,5,H,10,"10,20,49,72,81"
+wsweden,Allsvenskan Women,Sweden,2023,2023-06-16,16:00,2023-06-16T16:00:00Z,Djurgarden W,Linkoping W,1:4,1:4,1,4,5,A,12,"12,27,37,38,41"
+wsweden,Allsvenskan Women,Sweden,2023,2023-06-18,11:00,2023-06-18T11:00:00Z,Pitea W,Kalmar W,0:1,2:1,2,1,3,H,48,"48,75,83"
+wsweden,Allsvenskan Women,Sweden,2023,2023-06-19,17:00,2023-06-19T17:00:00Z,Hammarby W,KIF Orebro W,1:0,1:0,1,0,1,H,44,44
+wsweden,Allsvenskan Women,Sweden,2023,2023-06-19,17:00,2023-06-19T17:00:00Z,IF Brommapojkarna W,Vittsjo W,0:0,1:1,1,1,2,D,69,"69,87"
+wsweden,Allsvenskan Women,Sweden,2023,2023-06-19,17:00,2023-06-19T17:00:00Z,Kristianstad W,Hacken W,0:0,0:0,0,0,0,D,,
+wsweden,Allsvenskan Women,Sweden,2023,2023-06-19,16:00,2023-06-19T16:00:00Z,Rosengard W,Uppsala W,2:1,5:2,5,2,7,H,13,"13,27,42,60,73,75,80"
+wsweden,Allsvenskan Women,Sweden,2023,2023-06-19,17:00,2023-06-19T17:00:00Z,Vaxjo DFF W,Norrkoping W,2:1,2:3,2,3,5,A,7,"7,15,44,70,71"
+wsweden,Allsvenskan Women,Sweden,2023,2023-06-20,17:00,2023-06-20T17:00:00Z,Linkoping W,Djurgarden W,3:1,4:1,4,1,5,H,4,"4,9,39,42,59"
+wsweden,Allsvenskan Women,Sweden,2023,2023-06-25,13:00,2023-06-25T13:00:00Z,Uppsala W,Pitea W,0:0,1:2,1,2,3,A,50,"50,63,92"
+wsweden,Allsvenskan Women,Sweden,2023,2023-06-25,13:00,2023-06-25T13:00:00Z,KIF Orebro W,Rosengard W,0:1,1:1,1,1,2,D,10,"10,80"
+wsweden,Allsvenskan Women,Sweden,2023,2023-06-25,13:00,2023-06-25T13:00:00Z,Vittsjo W,Hammarby W,0:1,0:2,0,2,2,A,23,"23,46"
+wsweden,Allsvenskan Women,Sweden,2023,2023-06-25,14:00,2023-06-25T14:00:00Z,Hacken W,Vaxjo DFF W,1:0,3:0,3,0,3,H,22,"22,58,89"
+wsweden,Allsvenskan Women,Sweden,2023,2023-06-25,14:00,2023-06-25T14:00:00Z,Kalmar W,Kristianstad W,2:1,2:3,2,3,5,A,4,"4,22,40,85,95"
+wsweden,Allsvenskan Women,Sweden,2023,2023-06-26,17:00,2023-06-26T17:00:00Z,Djurgarden W,IF Brommapojkarna W,2:2,2:2,2,2,4,D,17,"17,22,26,36"
+wsweden,Allsvenskan Women,Sweden,2023,2023-06-26,17:00,2023-06-26T17:00:00Z,Norrkoping W,Linkoping W,0:0,0:0,0,0,0,D,,
+wsweden,Allsvenskan Women,Sweden,2023,2023-06-29,17:00,2023-06-29T17:00:00Z,Pitea W,Djurgarden W,3:0,4:0,4,0,4,H,7,"7,13,36,55"
+wsweden,Allsvenskan Women,Sweden,2023,2023-06-30,16:00,2023-06-30T16:00:00Z,Kristianstad W,Vittsjo W,1:1,1:6,1,6,7,A,18,"18,19,50,58,61,69,90"
+wsweden,Allsvenskan Women,Sweden,2023,2023-07-02,13:00,2023-07-02T13:00:00Z,Kalmar W,Hacken W,0:2,0:3,0,3,3,A,9,"9,30,50"
+wsweden,Allsvenskan Women,Sweden,2023,2023-07-02,13:00,2023-07-02T13:00:00Z,Rosengard W,Norrkoping W,1:1,2:1,2,1,3,H,10,"10,43,74"
+wsweden,Allsvenskan Women,Sweden,2023,2023-07-02,11:00,2023-07-02T11:00:00Z,Linkoping W,Uppsala W,3:0,4:0,4,0,4,H,13,"13,41,43,60"
+wsweden,Allsvenskan Women,Sweden,2023,2023-07-02,13:00,2023-07-02T13:00:00Z,KIF Orebro W,Vaxjo DFF W,1:2,1:2,1,2,3,A,10,"10,29,32"
+wsweden,Allsvenskan Women,Sweden,2023,2023-07-03,17:00,2023-07-03T17:00:00Z,IF Brommapojkarna W,Hammarby W,0:0,0:0,0,0,0,D,,
+wsweden,Allsvenskan Women,Sweden,2023,2023-07-07,16:00,2023-07-07T16:00:00Z,Rosengard W,Linkoping W,1:2,1:3,1,3,4,A,18,"18,37,40,60"
+wsweden,Allsvenskan Women,Sweden,2023,2023-07-07,17:00,2023-07-07T17:00:00Z,Hammarby W,Pitea W,0:0,0:0,0,0,0,D,,
+wsweden,Allsvenskan Women,Sweden,2023,2023-07-07,16:00,2023-07-07T16:00:00Z,Hacken W,KIF Orebro W,0:1,2:1,2,1,3,H,13,"13,57,75"
+wsweden,Allsvenskan Women,Sweden,2023,2023-07-08,13:00,2023-07-08T13:00:00Z,Uppsala W,Kristianstad W,1:2,2:2,2,2,4,D,32,"32,41,45,74"
+wsweden,Allsvenskan Women,Sweden,2023,2023-07-09,11:00,2023-07-09T11:00:00Z,Vittsjo W,Djurgarden W,3:0,5:1,5,1,6,H,7,"7,11,45,62,91,93"
+wsweden,Allsvenskan Women,Sweden,2023,2023-07-09,13:00,2023-07-09T13:00:00Z,Vaxjo DFF W,Kalmar W,1:0,1:1,1,1,2,D,16,"16,94"
+wsweden,Allsvenskan Women,Sweden,2023,2023-07-09,11:00,2023-07-09T11:00:00Z,IF Brommapojkarna W,Norrkoping W,0:1,0:2,0,2,2,A,41,"41,65"
+wsweden,Allsvenskan Women,Sweden,2023,2023-08-26,13:00,2023-08-26T13:00:00Z,IF Brommapojkarna W,Linkoping W,0:2,2:5,2,5,7,A,26,"26,45,55,61,62,73,75"
+wsweden,Allsvenskan Women,Sweden,2023,2023-09-01,17:00,2023-09-01T17:00:00Z,Vaxjo DFF W,Hammarby W,0:1,0:3,0,3,3,A,17,"17,60,78"
+wsweden,Allsvenskan Women,Sweden,2023,2023-09-01,16:00,2023-09-01T16:00:00Z,Pitea W,Rosengard W,0:0,1:0,1,0,1,H,66,66
+wsweden,Allsvenskan Women,Sweden,2023,2023-09-01,17:00,2023-09-01T17:00:00Z,Linkoping W,Hacken W,0:0,0:0,0,0,0,D,,
+wsweden,Allsvenskan Women,Sweden,2023,2023-09-02,13:00,2023-09-02T13:00:00Z,Norrkoping W,KIF Orebro W,0:1,0:1,0,1,1,A,35,35
+wsweden,Allsvenskan Women,Sweden,2023,2023-09-03,13:00,2023-09-03T13:00:00Z,Uppsala W,IF Brommapojkarna W,0:0,0:0,0,0,0,D,,
+wsweden,Allsvenskan Women,Sweden,2023,2023-09-04,17:00,2023-09-04T17:00:00Z,Kalmar W,Vittsjo W,0:3,0:6,0,6,6,A,12,"12,37,46,68,70,83"
+wsweden,Allsvenskan Women,Sweden,2023,2023-09-04,16:00,2023-09-04T16:00:00Z,Djurgarden W,Kristianstad W,0:0,1:1,1,1,2,D,67,"67,94"
+wsweden,Allsvenskan Women,Sweden,2023,2023-09-08,16:00,2023-09-08T16:00:00Z,Hacken W,Rosengard W,0:0,0:0,0,0,0,D,,
+wsweden,Allsvenskan Women,Sweden,2023,2023-09-09,13:00,2023-09-09T13:00:00Z,Norrkoping W,Uppsala W,1:0,2:1,2,1,3,H,28,"28,54,79"
+wsweden,Allsvenskan Women,Sweden,2023,2023-09-10,13:00,2023-09-10T13:00:00Z,KIF Orebro W,Kalmar W,0:0,4:0,4,0,4,H,55,"55,60,66,71"
+wsweden,Allsvenskan Women,Sweden,2023,2023-09-10,13:00,2023-09-10T13:00:00Z,Vittsjo W,Vaxjo DFF W,1:0,1:0,1,0,1,H,36,36
+wsweden,Allsvenskan Women,Sweden,2023,2023-09-10,13:00,2023-09-10T13:00:00Z,Kristianstad W,Pitea W,3:2,4:2,4,2,6,H,4,"4,14,21,25,27,77"
+wsweden,Allsvenskan Women,Sweden,2023,2023-09-10,13:00,2023-09-10T13:00:00Z,Hammarby W,Djurgarden W,1:0,1:0,1,0,1,H,38,38
+wsweden,Allsvenskan Women,Sweden,2023,2023-09-15,16:30,2023-09-15T16:30:00Z,Rosengard W,IF Brommapojkarna W,0:1,3:1,3,1,4,H,28,"28,72,77,86"
+wsweden,Allsvenskan Women,Sweden,2023,2023-09-16,11:00,2023-09-16T11:00:00Z,Kalmar W,Hammarby W,0:3,0:4,0,4,4,A,8,"8,35,39,84"
+wsweden,Allsvenskan Women,Sweden,2023,2023-09-17,11:00,2023-09-17T11:00:00Z,Pitea W,Vaxjo DFF W,2:0,5:2,5,2,7,H,19,"19,23,56,58,66,68,72"
+wsweden,Allsvenskan Women,Sweden,2023,2023-09-17,13:00,2023-09-17T13:00:00Z,Linkoping W,KIF Orebro W,0:0,3:0,3,0,3,H,68,"68,87,95"
+wsweden,Allsvenskan Women,Sweden,2023,2023-09-17,13:00,2023-09-17T13:00:00Z,Kristianstad W,Norrkoping W,2:0,2:1,2,1,3,H,34,"34,43,57"
+wsweden,Allsvenskan Women,Sweden,2023,2023-09-17,13:00,2023-09-17T13:00:00Z,Djurgarden W,Hacken W,0:0,1:0,1,0,1,H,75,75
+wsweden,Allsvenskan Women,Sweden,2023,2023-09-17,11:00,2023-09-17T11:00:00Z,Uppsala W,Vittsjo W,0:0,1:2,1,2,3,A,60,"60,82,91"
+wsweden,Allsvenskan Women,Sweden,2023,2023-10-01,11:00,2023-10-01T11:00:00Z,Hammarby W,Uppsala W,1:0,2:0,2,0,2,H,19,"19,67"
+wsweden,Allsvenskan Women,Sweden,2023,2023-10-01,11:00,2023-10-01T11:00:00Z,IF Brommapojkarna W,Kristianstad W,0:0,0:0,0,0,0,D,,
+wsweden,Allsvenskan Women,Sweden,2023,2023-10-01,13:00,2023-10-01T13:00:00Z,Djurgarden W,Kalmar W,3:0,4:0,4,0,4,H,3,"3,6,33,92"
+wsweden,Allsvenskan Women,Sweden,2023,2023-10-01,13:00,2023-10-01T13:00:00Z,Vittsjo W,Linkoping W,1:0,2:1,2,1,3,H,31,"31,58,65"
+wsweden,Allsvenskan Women,Sweden,2023,2023-10-01,13:00,2023-10-01T13:00:00Z,KIF Orebro W,Pitea W,0:0,1:0,1,0,1,H,90,90
+wsweden,Allsvenskan Women,Sweden,2023,2023-10-02,17:00,2023-10-02T17:00:00Z,Vaxjo DFF W,Rosengard W,0:1,1:1,1,1,2,D,39,"39,47"
+wsweden,Allsvenskan Women,Sweden,2023,2023-10-02,17:00,2023-10-02T17:00:00Z,Norrkoping W,Hacken W,0:1,0:1,0,1,1,A,39,39
+wsweden,Allsvenskan Women,Sweden,2023,2023-10-06,16:00,2023-10-06T16:00:00Z,Rosengard W,Djurgarden W,1:2,2:2,2,2,4,D,10,"10,28,30,94"
+wsweden,Allsvenskan Women,Sweden,2023,2023-10-06,16:00,2023-10-06T16:00:00Z,Linkoping W,Pitea W,3:0,3:2,3,2,5,H,5,"5,27,40,48,49"
+wsweden,Allsvenskan Women,Sweden,2023,2023-10-06,16:15,2023-10-06T16:15:00Z,Hacken W,Vittsjo W,1:0,1:1,1,1,2,D,9,"9,93"
+wsweden,Allsvenskan Women,Sweden,2023,2023-10-07,13:00,2023-10-07T13:00:00Z,KIF Orebro W,IF Brommapojkarna W,0:1,1:4,1,4,5,A,29,"29,51,54,60,84"
+wsweden,Allsvenskan Women,Sweden,2023,2023-10-07,13:00,2023-10-07T13:00:00Z,Hammarby W,Kristianstad W,0:0,1:2,1,2,3,A,58,"58,84,94"
+wsweden,Allsvenskan Women,Sweden,2023,2023-10-07,13:00,2023-10-07T13:00:00Z,Norrkoping W,Kalmar W,1:0,3:0,3,0,3,H,29,"29,77,93"
+wsweden,Allsvenskan Women,Sweden,2023,2023-10-09,17:00,2023-10-09T17:00:00Z,Uppsala W,Vaxjo DFF W,1:0,1:2,1,2,3,A,34,"34,51,74"
+wsweden,Allsvenskan Women,Sweden,2023,2023-10-13,17:00,2023-10-13T17:00:00Z,Djurgarden W,Norrkoping W,0:1,1:1,1,1,2,D,39,"39,79"
+wsweden,Allsvenskan Women,Sweden,2023,2023-10-14,13:00,2023-10-14T13:00:00Z,Hacken W,IF Brommapojkarna W,1:0,4:0,4,0,4,H,12,"12,55,75,91"
+wsweden,Allsvenskan Women,Sweden,2023,2023-10-14,13:00,2023-10-14T13:00:00Z,Rosengard W,Hammarby W,1:2,1:5,1,5,6,A,9,"9,25,45,51,72,75"
+wsweden,Allsvenskan Women,Sweden,2023,2023-10-15,13:00,2023-10-15T13:00:00Z,Linkoping W,Vaxjo DFF W,2:2,6:2,6,2,8,H,8,"8,12,41,44,53,78,87,94"
+wsweden,Allsvenskan Women,Sweden,2023,2023-10-15,13:00,2023-10-15T13:00:00Z,Kristianstad W,KIF Orebro W,0:0,2:0,2,0,2,H,68,"68,88"
+wsweden,Allsvenskan Women,Sweden,2023,2023-10-15,11:00,2023-10-15T11:00:00Z,Kalmar W,Uppsala W,1:2,1:4,1,4,5,A,26,"26,28,39,58,79"
+wsweden,Allsvenskan Women,Sweden,2023,2023-10-15,12:00,2023-10-15T12:00:00Z,Pitea W,Vittsjo W,0:0,1:0,1,0,1,H,75,75
+wsweden,Allsvenskan Women,Sweden,2023,2023-10-20,16:00,2023-10-20T16:00:00Z,Norrkoping W,Pitea W,0:1,0:1,0,1,1,A,15,15
+wsweden,Allsvenskan Women,Sweden,2023,2023-10-21,13:00,2023-10-21T13:00:00Z,Hammarby W,Linkoping W,1:0,1:1,1,1,2,D,28,"28,93"
+wsweden,Allsvenskan Women,Sweden,2023,2023-10-21,13:00,2023-10-21T13:00:00Z,KIF Orebro W,Djurgarden W,0:0,1:1,1,1,2,D,55,"55,79"
+wsweden,Allsvenskan Women,Sweden,2023,2023-10-22,13:00,2023-10-22T13:00:00Z,Vaxjo DFF W,Kristianstad W,0:0,0:0,0,0,0,D,,
+wsweden,Allsvenskan Women,Sweden,2023,2023-10-22,13:00,2023-10-22T13:00:00Z,Uppsala W,Hacken W,0:1,0:1,0,1,1,A,12,12
+wsweden,Allsvenskan Women,Sweden,2023,2023-10-22,13:00,2023-10-22T13:00:00Z,IF Brommapojkarna W,Kalmar W,4:0,7:0,7,0,7,H,4,"4,14,21,25,51,63,65"
+wsweden,Allsvenskan Women,Sweden,2023,2023-10-22,13:00,2023-10-22T13:00:00Z,Vittsjo W,Rosengard W,0:0,0:2,0,2,2,A,67,"67,96"
+wsweden,Allsvenskan Women,Sweden,2023,2023-11-03,17:00,2023-11-03T17:00:00Z,Uppsala W,KIF Orebro W,0:0,0:2,0,2,2,A,66,"66,72"
+wsweden,Allsvenskan Women,Sweden,2023,2023-11-05,14:00,2023-11-05T14:00:00Z,Vittsjo W,Norrkoping W,0:0,1:0,1,0,1,H,86,86
+wsweden,Allsvenskan Women,Sweden,2023,2023-11-05,14:00,2023-11-05T14:00:00Z,Vaxjo DFF W,Djurgarden W,0:0,2:0,2,0,2,H,52,"52,88"
+wsweden,Allsvenskan Women,Sweden,2023,2023-11-05,14:00,2023-11-05T14:00:00Z,Pitea W,IF Brommapojkarna W,2:0,3:0,3,0,3,H,26,"26,36,88"
+wsweden,Allsvenskan Women,Sweden,2023,2023-11-05,12:00,2023-11-05T12:00:00Z,Kristianstad W,Rosengard W,0:1,1:1,1,1,2,D,18,"18,87"
+wsweden,Allsvenskan Women,Sweden,2023,2023-11-05,14:00,2023-11-05T14:00:00Z,Kalmar W,Linkoping W,1:8,1:15,1,15,16,A,3,"3,11,25,32,37,38,44,46,48,48,52,72,74,81,85,87"
+wsweden,Allsvenskan Women,Sweden,2023,2023-11-05,16:00,2023-11-05T16:00:00Z,Hammarby W,Hacken W,3:1,3:2,3,2,5,H,3,"3,18,23,38,87"
+wsweden,Allsvenskan Women,Sweden,2023,2023-11-11,13:00,2023-11-11T13:00:00Z,Norrkoping W,Hammarby W,0:2,0:2,0,2,2,A,8,"8,32"
+wsweden,Allsvenskan Women,Sweden,2023,2023-11-11,13:00,2023-11-11T13:00:00Z,Linkoping W,Kristianstad W,2:2,3:3,3,3,6,D,6,"6,8,36,43,56,85"
+wsweden,Allsvenskan Women,Sweden,2023,2023-11-11,13:00,2023-11-11T13:00:00Z,KIF Orebro W,Vittsjo W,0:0,0:2,0,2,2,A,49,"49,81"
+wsweden,Allsvenskan Women,Sweden,2023,2023-11-11,13:00,2023-11-11T13:00:00Z,IF Brommapojkarna W,Vaxjo DFF W,2:2,3:2,3,2,5,H,21,"21,27,30,45,58"
+wsweden,Allsvenskan Women,Sweden,2023,2023-11-11,13:00,2023-11-11T13:00:00Z,Hacken W,Pitea W,1:0,4:0,4,0,4,H,28,"28,49,59,66"
+wsweden,Allsvenskan Women,Sweden,2023,2023-11-11,13:00,2023-11-11T13:00:00Z,Rosengard W,Kalmar W,4:0,10:0,10,0,10,H,2,"2,8,12,15,48,51,65,66,72,88"
+wsweden,Allsvenskan Women,Sweden,2023,2023-11-11,13:00,2023-11-11T13:00:00Z,Djurgarden W,Uppsala W,0:2,0:4,0,4,4,A,13,"13,29,56,93"
+wsweden,Allsvenskan Women,Sweden,2024,2024-04-13,11:00,2024-04-13T11:00:00Z,IF Brommapojkarna W,Linkoping W,0:0,0:0,0,0,0,D,,
+wsweden,Allsvenskan Women,Sweden,2024,2024-04-13,13:00,2024-04-13T13:00:00Z,Djurgarden W,Trelleborg W,1:0,2:0,2,0,2,H,29,"29,59"
+wsweden,Allsvenskan Women,Sweden,2024,2024-04-13,13:00,2024-04-13T13:00:00Z,Hacken W,Norrkoping W,1:1,4:3,4,3,7,H,27,"27,39,48,55,57,94,96"
+wsweden,Allsvenskan Women,Sweden,2024,2024-04-13,13:00,2024-04-13T13:00:00Z,KIF Orebro W,Hammarby W,0:0,0:1,0,1,1,A,95,95
+wsweden,Allsvenskan Women,Sweden,2024,2024-04-14,11:00,2024-04-14T11:00:00Z,AIK W,Kristianstad W,1:2,1:3,1,3,4,A,8,"8,34,37,80"
+wsweden,Allsvenskan Women,Sweden,2024,2024-04-14,13:00,2024-04-14T13:00:00Z,Rosengard W,Vittsjo W,3:0,5:0,5,0,5,H,25,"25,31,49,55,83"
+wsweden,Allsvenskan Women,Sweden,2024,2024-04-14,11:00,2024-04-14T11:00:00Z,Pitea W,Vaxjo DFF W,1:2,3:2,3,2,5,H,1,"1,18,28,56,85"
+wsweden,Allsvenskan Women,Sweden,2024,2024-04-19,17:00,2024-04-19T17:00:00Z,Norrkoping W,Djurgarden W,1:1,2:2,2,2,4,D,9,"9,34,50,52"
+wsweden,Allsvenskan Women,Sweden,2024,2024-04-20,13:00,2024-04-20T13:00:00Z,Vaxjo DFF W,KIF Orebro W,0:0,1:0,1,0,1,H,96,96
+wsweden,Allsvenskan Women,Sweden,2024,2024-04-20,13:00,2024-04-20T13:00:00Z,Vittsjo W,AIK W,1:0,2:0,2,0,2,H,32,"32,62"
+wsweden,Allsvenskan Women,Sweden,2024,2024-04-21,13:00,2024-04-21T13:00:00Z,Trelleborg W,Pitea W,0:0,0:0,0,0,0,D,,
+wsweden,Allsvenskan Women,Sweden,2024,2024-04-21,13:00,2024-04-21T13:00:00Z,Kristianstad W,Rosengard W,0:3,1:3,1,3,4,A,39,"39,42,43,49"
+wsweden,Allsvenskan Women,Sweden,2024,2024-04-21,11:00,2024-04-21T11:00:00Z,Hammarby W,IF Brommapojkarna W,2:0,2:1,2,1,3,H,17,"17,31,67"
+wsweden,Allsvenskan Women,Sweden,2024,2024-04-22,17:00,2024-04-22T17:00:00Z,Linkoping W,Hacken W,0:0,1:1,1,1,2,D,83,"83,90"
+wsweden,Allsvenskan Women,Sweden,2024,2024-04-27,13:00,2024-04-27T13:00:00Z,Rosengard W,AIK W,2:0,3:0,3,0,3,H,9,"9,34,65"
+wsweden,Allsvenskan Women,Sweden,2024,2024-04-27,13:00,2024-04-27T13:00:00Z,Norrkoping W,Trelleborg W,1:0,1:0,1,0,1,H,32,32
+wsweden,Allsvenskan Women,Sweden,2024,2024-04-27,13:00,2024-04-27T13:00:00Z,Kristianstad W,Hammarby W,0:2,0:2,0,2,2,A,25,"25,36"
+wsweden,Allsvenskan Women,Sweden,2024,2024-04-27,11:00,2024-04-27T11:00:00Z,IF Brommapojkarna W,Vittsjo W,3:0,4:0,4,0,4,H,25,"25,34,38,53"
+wsweden,Allsvenskan Women,Sweden,2024,2024-04-27,13:00,2024-04-27T13:00:00Z,Hacken W,Pitea W,1:1,3:1,3,1,4,H,16,"16,48,57,85"
+wsweden,Allsvenskan Women,Sweden,2024,2024-04-27,13:00,2024-04-27T13:00:00Z,Djurgarden W,KIF Orebro W,0:0,2:0,2,0,2,H,48,"48,65"
+wsweden,Allsvenskan Women,Sweden,2024,2024-04-27,13:00,2024-04-27T13:00:00Z,Vaxjo DFF W,Linkoping W,1:0,2:1,2,1,3,H,26,"26,76,81"
+wsweden,Allsvenskan Women,Sweden,2024,2024-05-04,13:00,2024-05-04T13:00:00Z,Hammarby W,Djurgarden W,2:1,4:1,4,1,5,H,21,"21,29,32,78,85"
+wsweden,Allsvenskan Women,Sweden,2024,2024-05-04,13:00,2024-05-04T13:00:00Z,Trelleborg W,Vaxjo DFF W,0:0,1:2,1,2,3,A,64,"64,83,93"
+wsweden,Allsvenskan Women,Sweden,2024,2024-05-04,11:00,2024-05-04T11:00:00Z,AIK W,Norrkoping W,1:3,2:3,2,3,5,A,2,"2,23,31,44,56"
+wsweden,Allsvenskan Women,Sweden,2024,2024-05-05,13:00,2024-05-05T13:00:00Z,KIF Orebro W,Vittsjo W,0:0,0:1,0,1,1,A,94,94
+wsweden,Allsvenskan Women,Sweden,2024,2024-05-05,13:00,2024-05-05T13:00:00Z,Hacken W,IF Brommapojkarna W,0:0,2:0,2,0,2,H,64,"64,85"
+wsweden,Allsvenskan Women,Sweden,2024,2024-05-05,13:00,2024-05-05T13:00:00Z,Pitea W,Kristianstad W,1:0,1:2,1,2,3,A,10,"10,61,63"
+wsweden,Allsvenskan Women,Sweden,2024,2024-05-05,13:00,2024-05-05T13:00:00Z,Linkoping W,Rosengard W,1:5,1:6,1,6,7,A,11,"11,14,21,24,37,43,88"
+wsweden,Allsvenskan Women,Sweden,2024,2024-05-08,17:00,2024-05-08T17:00:00Z,Vaxjo DFF W,Hacken W,0:3,0:3,0,3,3,A,12,"12,18,31"
+wsweden,Allsvenskan Women,Sweden,2024,2024-05-08,17:00,2024-05-08T17:00:00Z,Hammarby W,Norrkoping W,1:0,2:0,2,0,2,H,22,"22,83"
+wsweden,Allsvenskan Women,Sweden,2024,2024-05-09,13:00,2024-05-09T13:00:00Z,IF Brommapojkarna W,Pitea W,0:0,0:0,0,0,0,D,,
+wsweden,Allsvenskan Women,Sweden,2024,2024-05-09,13:00,2024-05-09T13:00:00Z,Vittsjo W,Linkoping W,1:1,3:1,3,1,4,H,26,"26,30,46,53"
+wsweden,Allsvenskan Women,Sweden,2024,2024-05-09,13:00,2024-05-09T13:00:00Z,Trelleborg W,AIK W,0:2,1:5,1,5,6,A,15,"15,17,48,61,63,78"
+wsweden,Allsvenskan Women,Sweden,2024,2024-05-09,13:00,2024-05-09T13:00:00Z,KIF Orebro W,Kristianstad W,1:3,2:4,2,4,6,A,4,"4,11,20,26,52,97"
+wsweden,Allsvenskan Women,Sweden,2024,2024-05-10,16:00,2024-05-10T16:00:00Z,Rosengard W,Djurgarden W,2:0,3:0,3,0,3,H,25,"25,42,52"
+wsweden,Allsvenskan Women,Sweden,2024,2024-05-12,13:00,2024-05-12T13:00:00Z,Kristianstad W,Trelleborg W,2:0,3:1,3,1,4,H,24,"24,29,53,73"
+wsweden,Allsvenskan Women,Sweden,2024,2024-05-12,11:00,2024-05-12T11:00:00Z,IF Brommapojkarna W,Vaxjo DFF W,0:2,3:2,3,2,5,H,7,"7,36,50,77,93"
+wsweden,Allsvenskan Women,Sweden,2024,2024-05-12,13:00,2024-05-12T13:00:00Z,Linkoping W,AIK W,0:0,1:0,1,0,1,H,59,59
+wsweden,Allsvenskan Women,Sweden,2024,2024-05-13,17:00,2024-05-13T17:00:00Z,Pitea W,Hammarby W,0:1,0:1,0,1,1,A,9,9
+wsweden,Allsvenskan Women,Sweden,2024,2024-05-13,17:00,2024-05-13T17:00:00Z,Norrkoping W,KIF Orebro W,2:0,2:1,2,1,3,H,28,"28,41,75"
+wsweden,Allsvenskan Women,Sweden,2024,2024-05-13,17:00,2024-05-13T17:00:00Z,Hacken W,Rosengard W,0:1,0:2,0,2,2,A,7,"7,48"
+wsweden,Allsvenskan Women,Sweden,2024,2024-05-13,17:00,2024-05-13T17:00:00Z,Djurgarden W,Vittsjo W,0:1,2:1,2,1,3,H,41,"41,67,71"
+wsweden,Allsvenskan Women,Sweden,2024,2024-05-18,13:00,2024-05-18T13:00:00Z,AIK W,Hacken W,0:0,1:2,1,2,3,A,73,"73,82,91"
+wsweden,Allsvenskan Women,Sweden,2024,2024-05-18,13:00,2024-05-18T13:00:00Z,Vittsjo W,Norrkoping W,1:1,1:2,1,2,3,A,7,"7,39,87"
+wsweden,Allsvenskan Women,Sweden,2024,2024-05-19,12:00,2024-05-19T12:00:00Z,KIF Orebro W,Pitea W,0:0,0:0,0,0,0,D,,
+wsweden,Allsvenskan Women,Sweden,2024,2024-05-19,13:00,2024-05-19T13:00:00Z,Trelleborg W,IF Brommapojkarna W,0:1,0:2,0,2,2,A,33,"33,80"
+wsweden,Allsvenskan Women,Sweden,2024,2024-05-19,13:00,2024-05-19T13:00:00Z,Linkoping W,Djurgarden W,0:1,0:2,0,2,2,A,35,"35,66"
+wsweden,Allsvenskan Women,Sweden,2024,2024-05-20,17:00,2024-05-20T17:00:00Z,Vaxjo DFF W,Kristianstad W,0:1,0:2,0,2,2,A,10,"10,78"
+wsweden,Allsvenskan Women,Sweden,2024,2024-05-20,17:00,2024-05-20T17:00:00Z,Hammarby W,Rosengard W,0:0,0:1,0,1,1,A,70,70
+wsweden,Allsvenskan Women,Sweden,2024,2024-05-25,11:00,2024-05-25T11:00:00Z,Hacken W,Hammarby W,0:0,2:0,2,0,2,H,49,"49,57"
+wsweden,Allsvenskan Women,Sweden,2024,2024-05-25,11:00,2024-05-25T11:00:00Z,AIK W,KIF Orebro W,0:0,1:0,1,0,1,H,82,82
+wsweden,Allsvenskan Women,Sweden,2024,2024-05-25,13:00,2024-05-25T13:00:00Z,Norrkoping W,Linkoping W,0:0,1:0,1,0,1,H,48,48
+wsweden,Allsvenskan Women,Sweden,2024,2024-05-25,11:00,2024-05-25T11:00:00Z,IF Brommapojkarna W,Kristianstad W,1:0,1:3,1,3,4,A,14,"14,53,72,81"
+wsweden,Allsvenskan Women,Sweden,2024,2024-05-26,13:00,2024-05-26T13:00:00Z,Vittsjo W,Trelleborg W,1:0,3:0,3,0,3,H,8,"8,74,83"
+wsweden,Allsvenskan Women,Sweden,2024,2024-05-26,13:00,2024-05-26T13:00:00Z,Rosengard W,Pitea W,1:0,4:0,4,0,4,H,43,"43,54,89,95"
+wsweden,Allsvenskan Women,Sweden,2024,2024-05-26,13:00,2024-05-26T13:00:00Z,Vaxjo DFF W,Djurgarden W,0:0,1:1,1,1,2,D,49,"49,89"
+wsweden,Allsvenskan Women,Sweden,2024,2024-06-06,13:00,2024-06-06T13:00:00Z,KIF Orebro W,IF Brommapojkarna W,2:0,4:1,4,1,5,H,34,"34,39,48,65,91"
+wsweden,Allsvenskan Women,Sweden,2024,2024-06-08,13:00,2024-06-08T13:00:00Z,Djurgarden W,AIK W,2:0,2:0,2,0,2,H,7,"7,19"
+wsweden,Allsvenskan Women,Sweden,2024,2024-06-08,13:00,2024-06-08T13:00:00Z,Trelleborg W,Linkoping W,0:1,0:3,0,3,3,A,24,"24,52,57"
+wsweden,Allsvenskan Women,Sweden,2024,2024-06-08,13:00,2024-06-08T13:00:00Z,Rosengard W,Norrkoping W,3:0,4:0,4,0,4,H,3,"3,21,30,66"
+wsweden,Allsvenskan Women,Sweden,2024,2024-06-08,13:00,2024-06-08T13:00:00Z,Hammarby W,Vaxjo DFF W,1:1,1:2,1,2,3,A,27,"27,35,57"
+wsweden,Allsvenskan Women,Sweden,2024,2024-06-09,12:00,2024-06-09T12:00:00Z,Pitea W,Vittsjo W,1:0,1:0,1,0,1,H,34,34
+wsweden,Allsvenskan Women,Sweden,2024,2024-06-09,13:00,2024-06-09T13:00:00Z,Kristianstad W,Hacken W,0:1,2:2,2,2,4,D,24,"24,49,58,91"
+wsweden,Allsvenskan Women,Sweden,2024,2024-06-12,17:00,2024-06-12T17:00:00Z,KIF Orebro W,Trelleborg W,0:0,1:1,1,1,2,D,54,"54,84"
+wsweden,Allsvenskan Women,Sweden,2024,2024-06-12,17:00,2024-06-12T17:00:00Z,IF Brommapojkarna W,AIK W,2:1,2:2,2,2,4,D,33,"33,35,38,77"
+wsweden,Allsvenskan Women,Sweden,2024,2024-06-12,17:00,2024-06-12T17:00:00Z,Vaxjo DFF W,Rosengard W,0:4,0:7,0,7,7,A,4,"4,12,19,36,69,80,85"
+wsweden,Allsvenskan Women,Sweden,2024,2024-06-13,17:00,2024-06-13T17:00:00Z,Hacken W,Djurgarden W,0:0,4:1,4,1,5,H,47,"47,67,68,75,82"
+wsweden,Allsvenskan Women,Sweden,2024,2024-06-13,17:00,2024-06-13T17:00:00Z,Vittsjo W,Hammarby W,0:1,0:2,0,2,2,A,1,"1,85"
+wsweden,Allsvenskan Women,Sweden,2024,2024-06-13,17:00,2024-06-13T17:00:00Z,Linkoping W,Pitea W,3:0,4:2,4,2,6,H,5,"5,14,23,50,53,55"
+wsweden,Allsvenskan Women,Sweden,2024,2024-06-16,11:00,2024-06-16T11:00:00Z,AIK W,Vaxjo DFF W,0:1,2:1,2,1,3,H,11,"11,60,79"
+wsweden,Allsvenskan Women,Sweden,2024,2024-06-16,13:00,2024-06-16T13:00:00Z,Norrkoping W,Pitea W,0:0,0:1,0,1,1,A,88,88
+wsweden,Allsvenskan Women,Sweden,2024,2024-06-16,13:00,2024-06-16T13:00:00Z,Linkoping W,KIF Orebro W,2:1,2:1,2,1,3,H,6,"6,7,22"
+wsweden,Allsvenskan Women,Sweden,2024,2024-06-16,11:00,2024-06-16T11:00:00Z,IF Brommapojkarna W,Rosengard W,0:4,0:7,0,7,7,A,4,"4,14,18,34,51,72,79"
+wsweden,Allsvenskan Women,Sweden,2024,2024-06-16,13:00,2024-06-16T13:00:00Z,Hammarby W,Trelleborg W,3:0,5:0,5,0,5,H,21,"21,32,44,48,73"
+wsweden,Allsvenskan Women,Sweden,2024,2024-06-16,13:00,2024-06-16T13:00:00Z,Djurgarden W,Kristianstad W,0:2,1:2,1,2,3,A,40,"40,45,57"
+wsweden,Allsvenskan Women,Sweden,2024,2024-06-17,17:00,2024-06-17T17:00:00Z,Hacken W,Vittsjo W,2:0,2:0,2,0,2,H,11,"11,17"
+wsweden,Allsvenskan Women,Sweden,2024,2024-06-20,17:00,2024-06-20T17:00:00Z,Rosengard W,KIF Orebro W,3:0,4:0,4,0,4,H,3,"3,38,45,54"
+wsweden,Allsvenskan Women,Sweden,2024,2024-06-20,17:00,2024-06-20T17:00:00Z,Trelleborg W,Hacken W,0:0,0:2,0,2,2,A,53,"53,62"
+wsweden,Allsvenskan Women,Sweden,2024,2024-06-23,13:00,2024-06-23T13:00:00Z,AIK W,Hammarby W,0:1,0:2,0,2,2,A,48,"48,81"
+wsweden,Allsvenskan Women,Sweden,2024,2024-06-23,14:00,2024-06-23T14:00:00Z,Kristianstad W,Linkoping W,2:0,3:1,3,1,4,H,4,"4,8,47,78"
+wsweden,Allsvenskan Women,Sweden,2024,2024-06-23,13:00,2024-06-23T13:00:00Z,Pitea W,Djurgarden W,0:0,1:0,1,0,1,H,57,57
+wsweden,Allsvenskan Women,Sweden,2024,2024-06-23,13:00,2024-06-23T13:00:00Z,Vittsjo W,Vaxjo DFF W,0:0,0:0,0,0,0,D,,
+wsweden,Allsvenskan Women,Sweden,2024,2024-06-24,17:00,2024-06-24T17:00:00Z,Norrkoping W,IF Brommapojkarna W,0:0,0:0,0,0,0,D,,
+wsweden,Allsvenskan Women,Sweden,2024,2024-06-26,17:00,2024-06-26T17:00:00Z,Trelleborg W,Rosengard W,0:4,1:9,1,9,10,A,10,"10,20,31,41,50,74,80,81,89,91"
+wsweden,Allsvenskan Women,Sweden,2024,2024-06-26,17:00,2024-06-26T17:00:00Z,KIF Orebro W,Hacken W,0:0,0:1,0,1,1,A,67,67
+wsweden,Allsvenskan Women,Sweden,2024,2024-06-27,17:00,2024-06-27T17:00:00Z,Pitea W,AIK W,3:1,5:3,5,3,8,H,9,"9,15,42,45,72,73,77,84"
+wsweden,Allsvenskan Women,Sweden,2024,2024-06-29,13:00,2024-06-29T13:00:00Z,Norrkoping W,Hammarby W,0:2,0:3,0,3,3,A,2,"2,41,50"
+wsweden,Allsvenskan Women,Sweden,2024,2024-06-30,11:00,2024-06-30T11:00:00Z,IF Brommapojkarna W,Djurgarden W,0:1,0:3,0,3,3,A,45,"45,58,83"
+wsweden,Allsvenskan Women,Sweden,2024,2024-06-30,13:00,2024-06-30T13:00:00Z,Hacken W,Kristianstad W,0:0,0:0,0,0,0,D,,
+wsweden,Allsvenskan Women,Sweden,2024,2024-06-30,16:00,2024-06-30T16:00:00Z,Rosengard W,Trelleborg W,6:1,8:1,8,1,9,H,17,"17,22,28,31,32,38,42,50,68"
+wsweden,Allsvenskan Women,Sweden,2024,2024-06-30,13:00,2024-06-30T13:00:00Z,Vittsjo W,KIF Orebro W,0:0,0:0,0,0,0,D,,
+wsweden,Allsvenskan Women,Sweden,2024,2024-06-30,13:00,2024-06-30T13:00:00Z,Linkoping W,Vaxjo DFF W,2:0,2:1,2,1,3,H,14,"14,33,73"
+wsweden,Allsvenskan Women,Sweden,2024,2024-07-01,16:00,2024-07-01T16:00:00Z,AIK W,Pitea W,0:0,0:0,0,0,0,D,,
+wsweden,Allsvenskan Women,Sweden,2024,2024-07-05,17:00,2024-07-05T17:00:00Z,Vittsjo W,Rosengard W,0:0,0:3,0,3,3,A,71,"71,75,94"
+wsweden,Allsvenskan Women,Sweden,2024,2024-07-05,17:00,2024-07-05T17:00:00Z,Pitea W,Linkoping W,0:0,0:2,0,2,2,A,54,"54,70"
+wsweden,Allsvenskan Women,Sweden,2024,2024-07-05,16:00,2024-07-05T16:00:00Z,Norrkoping W,Kristianstad W,0:0,2:0,2,0,2,H,62,"62,93"
+wsweden,Allsvenskan Women,Sweden,2024,2024-07-05,17:00,2024-07-05T17:00:00Z,Hammarby W,AIK W,3:0,4:0,4,0,4,H,17,"17,27,38,85"
+wsweden,Allsvenskan Women,Sweden,2024,2024-07-05,16:00,2024-07-05T16:00:00Z,Hacken W,Trelleborg W,3:0,7:0,7,0,7,H,5,"5,16,38,56,71,80,86"
+wsweden,Allsvenskan Women,Sweden,2024,2024-07-06,13:00,2024-07-06T13:00:00Z,Vaxjo DFF W,IF Brommapojkarna W,1:0,2:1,2,1,3,H,2,"2,82,83"
+wsweden,Allsvenskan Women,Sweden,2024,2024-07-06,13:00,2024-07-06T13:00:00Z,KIF Orebro W,Djurgarden W,0:0,1:0,1,0,1,H,70,70
+wsweden,Allsvenskan Women,Sweden,2024,2024-08-11,13:00,2024-08-11T13:00:00Z,Kristianstad W,Norrkoping W,0:3,1:3,1,3,4,A,4,"4,26,29,54"
+wsweden,Allsvenskan Women,Sweden,2024,2024-08-17,11:00,2024-08-17T11:00:00Z,Hammarby W,Linkoping W,1:0,3:0,3,0,3,H,5,"5,77,84"
+wsweden,Allsvenskan Women,Sweden,2024,2024-08-18,13:00,2024-08-18T13:00:00Z,Vaxjo DFF W,Norrkoping W,1:0,1:0,1,0,1,H,45,45
+wsweden,Allsvenskan Women,Sweden,2024,2024-08-18,13:00,2024-08-18T13:00:00Z,Kristianstad W,Vittsjo W,0:0,0:0,0,0,0,D,,
+wsweden,Allsvenskan Women,Sweden,2024,2024-08-19,17:00,2024-08-19T17:00:00Z,Djurgarden W,IF Brommapojkarna W,2:0,2:3,2,3,5,A,11,"11,30,56,78,92"
+wsweden,Allsvenskan Women,Sweden,2024,2024-08-21,17:00,2024-08-21T17:00:00Z,Hammarby W,Hacken W,0:0,1:2,1,2,3,A,52,"52,59,79"
+wsweden,Allsvenskan Women,Sweden,2024,2024-08-24,13:00,2024-08-24T13:00:00Z,AIK W,Vittsjo W,2:1,2:3,2,3,5,A,10,"10,26,46,81,89"
+wsweden,Allsvenskan Women,Sweden,2024,2024-08-24,13:00,2024-08-24T13:00:00Z,Linkoping W,Norrkoping W,1:0,2:2,2,2,4,D,40,"40,55,81,85"
+wsweden,Allsvenskan Women,Sweden,2024,2024-08-24,13:00,2024-08-24T13:00:00Z,Djurgarden W,Vaxjo DFF W,1:0,1:1,1,1,2,D,30,"30,86"
+wsweden,Allsvenskan Women,Sweden,2024,2024-08-25,11:00,2024-08-25T11:00:00Z,IF Brommapojkarna W,KIF Orebro W,0:0,1:0,1,0,1,H,53,53
+wsweden,Allsvenskan Women,Sweden,2024,2024-08-25,12:00,2024-08-25T12:00:00Z,Kristianstad W,Pitea W,0:0,0:1,0,1,1,A,62,62
+wsweden,Allsvenskan Women,Sweden,2024,2024-08-26,17:00,2024-08-26T17:00:00Z,Trelleborg W,Hammarby W,0:5,0:8,0,8,8,A,11,"11,25,28,36,42,56,66,81"
+wsweden,Allsvenskan Women,Sweden,2024,2024-08-26,17:00,2024-08-26T17:00:00Z,Rosengard W,Hacken W,0:0,1:0,1,0,1,H,65,65
+wsweden,Allsvenskan Women,Sweden,2024,2024-08-28,17:00,2024-08-28T17:00:00Z,KIF Orebro W,Linkoping W,0:0,2:1,2,1,3,H,58,"58,67,68"
+wsweden,Allsvenskan Women,Sweden,2024,2024-08-31,13:00,2024-08-31T13:00:00Z,Pitea W,Hacken W,0:0,0:0,0,0,0,D,,
+wsweden,Allsvenskan Women,Sweden,2024,2024-08-31,13:00,2024-08-31T13:00:00Z,Trelleborg W,Norrkoping W,0:1,1:2,1,2,3,A,27,"27,56,80"
+wsweden,Allsvenskan Women,Sweden,2024,2024-08-31,13:00,2024-08-31T13:00:00Z,Linkoping W,IF Brommapojkarna W,0:0,0:0,0,0,0,D,,
+wsweden,Allsvenskan Women,Sweden,2024,2024-08-31,11:00,2024-08-31T11:00:00Z,AIK W,Rosengard W,0:3,1:5,1,5,6,A,13,"13,19,34,57,66,78"
+wsweden,Allsvenskan Women,Sweden,2024,2024-09-01,11:00,2024-09-01T11:00:00Z,Kristianstad W,KIF Orebro W,1:0,3:1,3,1,4,H,14,"14,67,73,93"
+wsweden,Allsvenskan Women,Sweden,2024,2024-09-02,17:00,2024-09-02T17:00:00Z,Djurgarden W,Hammarby W,0:2,0:2,0,2,2,A,19,"19,22"
+wsweden,Allsvenskan Women,Sweden,2024,2024-09-02,17:00,2024-09-02T17:00:00Z,Vaxjo DFF W,Vittsjo W,0:0,0:0,0,0,0,D,,
+wsweden,Allsvenskan Women,Sweden,2024,2024-09-06,16:00,2024-09-06T16:00:00Z,Rosengard W,IF Brommapojkarna W,2:0,3:0,3,0,3,H,18,"18,46,83"
+wsweden,Allsvenskan Women,Sweden,2024,2024-09-07,13:00,2024-09-07T13:00:00Z,Norrkoping W,Vaxjo DFF W,1:0,1:0,1,0,1,H,10,10
+wsweden,Allsvenskan Women,Sweden,2024,2024-09-07,13:00,2024-09-07T13:00:00Z,Hacken W,AIK W,2:0,4:0,4,0,4,H,30,"30,39,53,76"
+wsweden,Allsvenskan Women,Sweden,2024,2024-09-08,13:00,2024-09-08T13:00:00Z,Hammarby W,Kristianstad W,1:1,1:2,1,2,3,A,14,"14,32,79"
+wsweden,Allsvenskan Women,Sweden,2024,2024-09-08,13:00,2024-09-08T13:00:00Z,Vittsjo W,Djurgarden W,0:0,0:0,0,0,0,D,,
+wsweden,Allsvenskan Women,Sweden,2024,2024-09-08,13:00,2024-09-08T13:00:00Z,Pitea W,Trelleborg W,1:0,3:1,3,1,4,H,24,"24,54,68,90"
+wsweden,Allsvenskan Women,Sweden,2024,2024-09-13,17:00,2024-09-13T17:00:00Z,IF Brommapojkarna W,Hammarby W,0:3,0:5,0,5,5,A,5,"5,9,43,73,83"
+wsweden,Allsvenskan Women,Sweden,2024,2024-09-14,11:00,2024-09-14T11:00:00Z,Kristianstad W,AIK W,2:0,4:1,4,1,5,H,18,"18,21,76,80,93"
+wsweden,Allsvenskan Women,Sweden,2024,2024-09-14,13:00,2024-09-14T13:00:00Z,Vaxjo DFF W,Pitea W,0:0,1:0,1,0,1,H,71,71
+wsweden,Allsvenskan Women,Sweden,2024,2024-09-14,13:00,2024-09-14T13:00:00Z,Norrkoping W,Hacken W,0:1,0:1,0,1,1,A,9,9
+wsweden,Allsvenskan Women,Sweden,2024,2024-09-14,13:00,2024-09-14T13:00:00Z,KIF Orebro W,Rosengard W,0:2,0:4,0,4,4,A,14,"14,41,72,93"
+wsweden,Allsvenskan Women,Sweden,2024,2024-09-15,13:00,2024-09-15T13:00:00Z,Trelleborg W,Vittsjo W,0:2,1:4,1,4,5,A,4,"4,45,54,68,76"
+wsweden,Allsvenskan Women,Sweden,2024,2024-09-17,17:00,2024-09-17T17:00:00Z,Djurgarden W,Linkoping W,3:0,5:2,5,2,7,H,19,"19,26,41,60,66,89,93"
+wsweden,Allsvenskan Women,Sweden,2024,2024-09-19,17:00,2024-09-19T17:00:00Z,Rosengard W,Vaxjo DFF W,2:0,4:0,4,0,4,H,24,"24,42,65,80"
+wsweden,Allsvenskan Women,Sweden,2024,2024-09-21,13:00,2024-09-21T13:00:00Z,Vittsjo W,Kristianstad W,0:0,0:1,0,1,1,A,92,92
+wsweden,Allsvenskan Women,Sweden,2024,2024-09-22,13:00,2024-09-22T13:00:00Z,AIK W,IF Brommapojkarna W,1:0,2:2,2,2,4,D,44,"44,52,57,64"
+wsweden,Allsvenskan Women,Sweden,2024,2024-09-22,11:00,2024-09-22T11:00:00Z,Pitea W,KIF Orebro W,0:1,0:1,0,1,1,A,20,20
+wsweden,Allsvenskan Women,Sweden,2024,2024-09-22,13:00,2024-09-22T13:00:00Z,Linkoping W,Trelleborg W,1:0,4:0,4,0,4,H,30,"30,57,63,96"
+wsweden,Allsvenskan Women,Sweden,2024,2024-09-23,17:00,2024-09-23T17:00:00Z,Djurgarden W,Norrkoping W,2:0,2:2,2,2,4,D,24,"24,29,52,94"
+wsweden,Allsvenskan Women,Sweden,2024,2024-09-28,11:00,2024-09-28T11:00:00Z,Kristianstad W,IF Brommapojkarna W,0:0,2:0,2,0,2,H,52,"52,86"
+wsweden,Allsvenskan Women,Sweden,2024,2024-09-28,13:00,2024-09-28T13:00:00Z,Trelleborg W,Djurgarden W,0:0,0:2,0,2,2,A,74,"74,78"
+wsweden,Allsvenskan Women,Sweden,2024,2024-09-28,13:00,2024-09-28T13:00:00Z,Norrkoping W,Vittsjo W,0:1,1:1,1,1,2,D,21,"21,55"
+wsweden,Allsvenskan Women,Sweden,2024,2024-09-28,13:00,2024-09-28T13:00:00Z,AIK W,Linkoping W,1:0,1:0,1,0,1,H,5,5
+wsweden,Allsvenskan Women,Sweden,2024,2024-09-30,17:00,2024-09-30T17:00:00Z,Hammarby W,KIF Orebro W,0:0,2:0,2,0,2,H,57,"57,65"
+wsweden,Allsvenskan Women,Sweden,2024,2024-09-30,17:00,2024-09-30T17:00:00Z,Pitea W,Rosengard W,0:1,0:1,0,1,1,A,29,29
+wsweden,Allsvenskan Women,Sweden,2024,2024-09-30,16:00,2024-09-30T16:00:00Z,Hacken W,Vaxjo DFF W,2:0,4:0,4,0,4,H,31,"31,35,64,84"
+wsweden,Allsvenskan Women,Sweden,2024,2024-10-04,16:00,2024-10-04T16:00:00Z,Rosengard W,Kristianstad W,1:0,2:1,2,1,3,H,19,"19,77,86"
+wsweden,Allsvenskan Women,Sweden,2024,2024-10-04,17:00,2024-10-04T17:00:00Z,Linkoping W,Hammarby W,0:0,0:0,0,0,0,D,,
+wsweden,Allsvenskan Women,Sweden,2024,2024-10-05,13:00,2024-10-05T13:00:00Z,Vittsjo W,Hacken W,0:1,1:3,1,3,4,A,17,"17,64,79,88"
+wsweden,Allsvenskan Women,Sweden,2024,2024-10-05,13:00,2024-10-05T13:00:00Z,Vaxjo DFF W,Trelleborg W,0:1,1:1,1,1,2,D,23,"23,62"
+wsweden,Allsvenskan Women,Sweden,2024,2024-10-06,11:00,2024-10-06T11:00:00Z,IF Brommapojkarna W,Norrkoping W,0:0,0:1,0,1,1,A,57,57
+wsweden,Allsvenskan Women,Sweden,2024,2024-10-06,13:00,2024-10-06T13:00:00Z,KIF Orebro W,AIK W,0:0,1:1,1,1,2,D,52,"52,88"
+wsweden,Allsvenskan Women,Sweden,2024,2024-10-06,15:00,2024-10-06T15:00:00Z,Djurgarden W,Pitea W,0:0,0:0,0,0,0,D,,
+wsweden,Allsvenskan Women,Sweden,2024,2024-10-12,13:00,2024-10-12T13:00:00Z,Hacken W,Linkoping W,2:1,8:1,8,1,9,H,9,"9,13,31,47,51,66,68,85,91"
+wsweden,Allsvenskan Women,Sweden,2024,2024-10-12,13:00,2024-10-12T13:00:00Z,Trelleborg W,KIF Orebro W,2:1,2:3,2,3,5,A,5,"5,6,35,51,89"
+wsweden,Allsvenskan Women,Sweden,2024,2024-10-12,13:00,2024-10-12T13:00:00Z,Norrkoping W,Rosengard W,0:0,0:1,0,1,1,A,53,53
+wsweden,Allsvenskan Women,Sweden,2024,2024-10-12,11:00,2024-10-12T11:00:00Z,Kristianstad W,Vaxjo DFF W,1:0,3:3,3,3,6,D,39,"39,48,50,73,83,87"
+wsweden,Allsvenskan Women,Sweden,2024,2024-10-12,13:00,2024-10-12T13:00:00Z,Hammarby W,Vittsjo W,4:0,6:0,6,0,6,H,8,"8,12,19,43,65,70"
+wsweden,Allsvenskan Women,Sweden,2024,2024-10-12,13:00,2024-10-12T13:00:00Z,AIK W,Djurgarden W,0:0,1:1,1,1,2,D,66,"66,75"
+wsweden,Allsvenskan Women,Sweden,2024,2024-10-13,13:00,2024-10-13T13:00:00Z,Pitea W,IF Brommapojkarna W,2:1,4:1,4,1,5,H,38,"38,45,46,49,71"
+wsweden,Allsvenskan Women,Sweden,2024,2024-10-19,11:00,2024-10-19T11:00:00Z,IF Brommapojkarna W,Trelleborg W,1:0,7:0,7,0,7,H,29,"29,66,68,73,82,87,94"
+wsweden,Allsvenskan Women,Sweden,2024,2024-10-19,13:00,2024-10-19T13:00:00Z,Vaxjo DFF W,AIK W,0:3,1:3,1,3,4,A,8,"8,15,33,52"
+wsweden,Allsvenskan Women,Sweden,2024,2024-10-19,13:00,2024-10-19T13:00:00Z,KIF Orebro W,Norrkoping W,0:0,0:2,0,2,2,A,64,"64,87"
+wsweden,Allsvenskan Women,Sweden,2024,2024-10-20,13:00,2024-10-20T13:00:00Z,Linkoping W,Kristianstad W,0:1,0:2,0,2,2,A,22,"22,73"
+wsweden,Allsvenskan Women,Sweden,2024,2024-10-20,12:00,2024-10-20T12:00:00Z,Vittsjo W,Pitea W,2:0,2:0,2,0,2,H,25,"25,39"
+wsweden,Allsvenskan Women,Sweden,2024,2024-10-20,13:00,2024-10-20T13:00:00Z,Rosengard W,Hammarby W,2:1,2:3,2,3,5,A,4,"4,10,26,51,79"
+wsweden,Allsvenskan Women,Sweden,2024,2024-10-20,16:00,2024-10-20T16:00:00Z,Djurgarden W,Hacken W,0:0,1:2,1,2,3,A,71,"71,73,79"
+wsweden,Allsvenskan Women,Sweden,2024,2024-11-02,14:00,2024-11-02T14:00:00Z,AIK W,Trelleborg W,2:0,4:0,4,0,4,H,33,"33,38,60,82"
+wsweden,Allsvenskan Women,Sweden,2024,2024-11-02,14:00,2024-11-02T14:00:00Z,Vittsjo W,IF Brommapojkarna W,0:1,1:2,1,2,3,A,35,"35,61,72"
+wsweden,Allsvenskan Women,Sweden,2024,2024-11-02,14:00,2024-11-02T14:00:00Z,Vaxjo DFF W,Hammarby W,1:2,1:4,1,4,5,A,16,"16,41,43,55,63"
+wsweden,Allsvenskan Women,Sweden,2024,2024-11-02,12:00,2024-11-02T12:00:00Z,Kristianstad W,Djurgarden W,0:0,3:1,3,1,4,H,53,"53,64,80,94"
+wsweden,Allsvenskan Women,Sweden,2024,2024-11-03,14:00,2024-11-03T14:00:00Z,Rosengard W,Linkoping W,1:0,4:0,4,0,4,H,35,"35,63,78,86"
+wsweden,Allsvenskan Women,Sweden,2024,2024-11-03,13:00,2024-11-03T13:00:00Z,Pitea W,Norrkoping W,1:0,1:0,1,0,1,H,2,2
+wsweden,Allsvenskan Women,Sweden,2024,2024-11-04,18:00,2024-11-04T18:00:00Z,Hacken W,KIF Orebro W,2:0,4:0,4,0,4,H,5,"5,16,64,74"
+wsweden,Allsvenskan Women,Sweden,2024,2024-11-09,13:00,2024-11-09T13:00:00Z,Trelleborg W,Kristianstad W,0:2,0:5,0,5,5,A,16,"16,17,48,74,92"
+wsweden,Allsvenskan Women,Sweden,2024,2024-11-09,13:00,2024-11-09T13:00:00Z,Djurgarden W,Rosengard W,0:1,0:3,0,3,3,A,26,"26,49,55"
+wsweden,Allsvenskan Women,Sweden,2024,2024-11-09,13:00,2024-11-09T13:00:00Z,Norrkoping W,AIK W,1:0,2:3,2,3,5,A,21,"21,70,81,82,86"
+wsweden,Allsvenskan Women,Sweden,2024,2024-11-09,13:00,2024-11-09T13:00:00Z,Linkoping W,Vittsjo W,1:0,3:2,3,2,5,H,21,"21,46,63,67,77"
+wsweden,Allsvenskan Women,Sweden,2024,2024-11-09,13:00,2024-11-09T13:00:00Z,KIF Orebro W,Vaxjo DFF W,1:0,1:2,1,2,3,A,26,"26,64,82"
+wsweden,Allsvenskan Women,Sweden,2024,2024-11-09,13:00,2024-11-09T13:00:00Z,IF Brommapojkarna W,Hacken W,0:3,1:5,1,5,6,A,4,"4,11,44,70,82,87"
+wsweden,Allsvenskan Women,Sweden,2024,2024-11-09,13:00,2024-11-09T13:00:00Z,Hammarby W,Pitea W,1:0,2:0,2,0,2,H,42,"42,59"
+wsweden,Allsvenskan Women,Sweden,2025,2025-03-22,13:00,2025-03-22T13:00:00Z,AIK W,Linkoping W,0:0,2:0,2,0,2,H,54,"54,92"
+wsweden,Allsvenskan Women,Sweden,2025,2025-03-22,13:00,2025-03-22T13:00:00Z,IF Brommapojkarna W,Alingsas W,1:0,5:1,5,1,6,H,24,"24,47,53,63,66,89"
+wsweden,Allsvenskan Women,Sweden,2025,2025-03-22,13:00,2025-03-22T13:00:00Z,Norrkoping W,Vittsjo W,0:1,1:1,1,1,2,D,42,"42,72"
+wsweden,Allsvenskan Women,Sweden,2025,2025-03-23,13:00,2025-03-23T13:00:00Z,Hammarby W,Vaxjo DFF W,3:0,4:1,4,1,5,H,29,"29,32,44,48,53"
+wsweden,Allsvenskan Women,Sweden,2025,2025-03-23,12:00,2025-03-23T12:00:00Z,Rosengard W,Pitea W,0:0,1:0,1,0,1,H,46,46
+wsweden,Allsvenskan Women,Sweden,2025,2025-03-23,13:10,2025-03-23T13:10:00Z,Hacken W,Malmo FF W,1:2,2:3,2,3,5,A,5,"5,15,36,81,82"
+wsweden,Allsvenskan Women,Sweden,2025,2025-03-23,13:00,2025-03-23T13:00:00Z,Djurgarden W,Kristianstad W,0:1,2:1,2,1,3,H,9,"9,84,89"
+wsweden,Allsvenskan Women,Sweden,2025,2025-03-29,13:00,2025-03-29T13:00:00Z,Vittsjo W,IF Brommapojkarna W,0:0,1:0,1,0,1,H,53,53
+wsweden,Allsvenskan Women,Sweden,2025,2025-03-29,13:00,2025-03-29T13:00:00Z,Alingsas W,Djurgarden W,0:0,1:4,1,4,5,A,48,"48,53,72,75,90"
+wsweden,Allsvenskan Women,Sweden,2025,2025-03-29,13:00,2025-03-29T13:00:00Z,Vaxjo DFF W,Rosengard W,0:1,0:1,0,1,1,A,45,45
+wsweden,Allsvenskan Women,Sweden,2025,2025-03-29,12:00,2025-03-29T12:00:00Z,Linkoping W,Hammarby W,0:2,0:5,0,5,5,A,15,"15,20,53,62,88"
+wsweden,Allsvenskan Women,Sweden,2025,2025-03-29,12:00,2025-03-29T12:00:00Z,Kristianstad W,Hacken W,2:0,2:0,2,0,2,H,8,"8,41"
+wsweden,Allsvenskan Women,Sweden,2025,2025-03-30,10:00,2025-03-30T10:00:00Z,Malmo FF W,Norrkoping W,0:1,0:2,0,2,2,A,5,"5,67"
+wsweden,Allsvenskan Women,Sweden,2025,2025-03-30,11:00,2025-03-30T11:00:00Z,Pitea W,AIK W,1:0,2:0,2,0,2,H,47,"47,67"
+wsweden,Allsvenskan Women,Sweden,2025,2025-04-12,11:00,2025-04-12T11:00:00Z,Vaxjo DFF W,Alingsas W,1:0,3:0,3,0,3,H,37,"37,84,95"
+wsweden,Allsvenskan Women,Sweden,2025,2025-04-12,09:15,2025-04-12T09:15:00Z,Djurgarden W,Pitea W,1:1,3:3,3,3,6,D,33,"33,37,47,50,58,86"
+wsweden,Allsvenskan Women,Sweden,2025,2025-04-12,10:00,2025-04-12T10:00:00Z,IF Brommapojkarna W,Linkoping W,2:1,3:1,3,1,4,H,19,"19,40,45,54"
+wsweden,Allsvenskan Women,Sweden,2025,2025-04-13,11:00,2025-04-13T11:00:00Z,Norrkoping W,AIK W,1:0,1:0,1,0,1,H,1,1
+wsweden,Allsvenskan Women,Sweden,2025,2025-04-13,11:00,2025-04-13T11:00:00Z,Malmo FF W,Kristianstad W,1:0,1:0,1,0,1,H,37,37
+wsweden,Allsvenskan Women,Sweden,2025,2025-04-13,11:00,2025-04-13T11:00:00Z,Hacken W,Vittsjo W,3:1,5:1,5,1,6,H,9,"9,11,17,24,77,97"
+wsweden,Allsvenskan Women,Sweden,2025,2025-04-14,15:00,2025-04-14T15:00:00Z,Hammarby W,Rosengard W,4:0,4:0,4,0,4,H,4,"4,18,41,44"
+wsweden,Allsvenskan Women,Sweden,2025,2025-04-18,11:00,2025-04-18T11:00:00Z,Pitea W,Alingsas W,0:1,2:1,2,1,3,H,1,"1,53,68"
+wsweden,Allsvenskan Women,Sweden,2025,2025-04-18,09:00,2025-04-18T09:00:00Z,Vittsjo W,Djurgarden W,0:0,1:2,1,2,3,A,51,"51,61,68"
+wsweden,Allsvenskan Women,Sweden,2025,2025-04-19,10:00,2025-04-19T10:00:00Z,IF Brommapojkarna W,Hammarby W,0:1,1:4,1,4,5,A,33,"33,62,72,77,88"
+wsweden,Allsvenskan Women,Sweden,2025,2025-04-19,11:00,2025-04-19T11:00:00Z,Hacken W,Vaxjo DFF W,2:0,3:1,3,1,4,H,12,"12,24,54,67"
+wsweden,Allsvenskan Women,Sweden,2025,2025-04-19,09:00,2025-04-19T09:00:00Z,AIK W,Malmo FF W,1:2,1:4,1,4,5,A,9,"9,19,30,48,56"
+wsweden,Allsvenskan Women,Sweden,2025,2025-04-20,10:00,2025-04-20T10:00:00Z,Linkoping W,Norrkoping W,0:0,1:1,1,1,2,D,75,"75,79"
+wsweden,Allsvenskan Women,Sweden,2025,2025-04-21,11:00,2025-04-21T11:00:00Z,Rosengard W,Kristianstad W,1:0,2:1,2,1,3,H,26,"26,48,75"
+wsweden,Allsvenskan Women,Sweden,2025,2025-04-26,11:00,2025-04-26T11:00:00Z,Vaxjo DFF W,Vittsjo W,0:1,2:2,2,2,4,D,5,"5,56,63,73"
+wsweden,Allsvenskan Women,Sweden,2025,2025-04-26,09:00,2025-04-26T09:00:00Z,AIK W,IF Brommapojkarna W,1:0,2:0,2,0,2,H,14,"14,47"
+wsweden,Allsvenskan Women,Sweden,2025,2025-04-26,11:00,2025-04-26T11:00:00Z,Norrkoping W,Hacken W,0:1,0:4,0,4,4,A,12,"12,63,74,82"
+wsweden,Allsvenskan Women,Sweden,2025,2025-04-26,11:00,2025-04-26T11:00:00Z,Malmo FF W,Hammarby W,0:0,1:1,1,1,2,D,58,"58,88"
+wsweden,Allsvenskan Women,Sweden,2025,2025-04-26,11:00,2025-04-26T11:00:00Z,Alingsas W,Linkoping W,0:1,0:1,0,1,1,A,23,23
+wsweden,Allsvenskan Women,Sweden,2025,2025-04-27,09:00,2025-04-27T09:00:00Z,Kristianstad W,Pitea W,0:1,1:1,1,1,2,D,18,"18,85"
+wsweden,Allsvenskan Women,Sweden,2025,2025-04-27,11:00,2025-04-27T11:00:00Z,Djurgarden W,Rosengard W,2:2,2:2,2,2,4,D,24,"24,27,34,37"
+wsweden,Allsvenskan Women,Sweden,2025,2025-05-03,11:00,2025-05-03T11:00:00Z,Vittsjo W,AIK W,0:0,0:0,0,0,0,D,,
+wsweden,Allsvenskan Women,Sweden,2025,2025-05-03,11:00,2025-05-03T11:00:00Z,Vaxjo DFF W,Kristianstad W,2:1,2:3,2,3,5,A,25,"25,33,50,55,82"
+wsweden,Allsvenskan Women,Sweden,2025,2025-05-03,10:00,2025-05-03T10:00:00Z,Linkoping W,Malmo FF W,0:1,1:1,1,1,2,D,6,"6,75"
+wsweden,Allsvenskan Women,Sweden,2025,2025-05-04,11:00,2025-05-04T11:00:00Z,Alingsas W,Rosengard W,1:0,1:0,1,0,1,H,45,45
+wsweden,Allsvenskan Women,Sweden,2025,2025-05-04,11:00,2025-05-04T11:00:00Z,IF Brommapojkarna W,Pitea W,1:1,3:1,3,1,4,H,24,"24,42,53,92"
+wsweden,Allsvenskan Women,Sweden,2025,2025-05-05,15:00,2025-05-05T15:00:00Z,Djurgarden W,Norrkoping W,0:1,1:1,1,1,2,D,15,"15,90"
+wsweden,Allsvenskan Women,Sweden,2025,2025-05-05,15:00,2025-05-05T15:00:00Z,Hammarby W,Hacken W,0:0,1:0,1,0,1,H,54,54
+wsweden,Allsvenskan Women,Sweden,2025,2025-05-09,15:00,2025-05-09T15:00:00Z,Malmo FF W,Alingsas W,1:0,1:0,1,0,1,H,18,18
+wsweden,Allsvenskan Women,Sweden,2025,2025-05-10,11:00,2025-05-10T11:00:00Z,Rosengard W,Norrkoping W,1:1,2:1,2,1,3,H,27,"27,50,74"
+wsweden,Allsvenskan Women,Sweden,2025,2025-05-10,11:00,2025-05-10T11:00:00Z,Kristianstad W,Vittsjo W,1:1,3:2,3,2,5,H,26,"26,45,56,66,69"
+wsweden,Allsvenskan Women,Sweden,2025,2025-05-10,11:00,2025-05-10T11:00:00Z,Linkoping W,Djurgarden W,0:1,1:2,1,2,3,A,15,"15,83,93"
+wsweden,Allsvenskan Women,Sweden,2025,2025-05-10,09:00,2025-05-10T09:00:00Z,AIK W,Hammarby W,0:0,1:0,1,0,1,H,79,79
+wsweden,Allsvenskan Women,Sweden,2025,2025-05-11,09:00,2025-05-11T09:00:00Z,Pitea W,Vaxjo DFF W,0:0,0:1,0,1,1,A,54,54
+wsweden,Allsvenskan Women,Sweden,2025,2025-05-11,11:00,2025-05-11T11:00:00Z,Hacken W,IF Brommapojkarna W,5:0,6:1,6,1,7,H,10,"10,20,25,29,38,63,92"
+wsweden,Allsvenskan Women,Sweden,2025,2025-05-16,15:00,2025-05-16T15:00:00Z,Vaxjo DFF W,Malmo FF W,0:1,2:4,2,4,6,A,43,"43,46,56,60,74,78"
+wsweden,Allsvenskan Women,Sweden,2025,2025-05-16,14:00,2025-05-16T14:00:00Z,Hacken W,Alingsas W,2:0,6:1,6,1,7,H,20,"20,44,58,60,62,63,70"
+wsweden,Allsvenskan Women,Sweden,2025,2025-05-17,09:00,2025-05-17T09:00:00Z,Hammarby W,Pitea W,1:0,2:1,2,1,3,H,41,"41,50,88"
+wsweden,Allsvenskan Women,Sweden,2025,2025-05-17,10:00,2025-05-17T10:00:00Z,IF Brommapojkarna W,Rosengard W,1:0,2:1,2,1,3,H,4,"4,52,78"
+wsweden,Allsvenskan Women,Sweden,2025,2025-05-17,11:00,2025-05-17T11:00:00Z,Norrkoping W,Kristianstad W,0:2,1:4,1,4,5,A,2,"2,39,57,91,97"
+wsweden,Allsvenskan Women,Sweden,2025,2025-05-17,11:00,2025-05-17T11:00:00Z,Vittsjo W,Linkoping W,1:0,2:1,2,1,3,H,38,"38,55,92"
+wsweden,Allsvenskan Women,Sweden,2025,2025-05-20,15:00,2025-05-20T15:00:00Z,Djurgarden W,AIK W,2:0,4:0,4,0,4,H,20,"20,34,55,71"
+wsweden,Allsvenskan Women,Sweden,2025,2025-05-24,11:00,2025-05-24T11:00:00Z,Rosengard W,Hacken W,0:0,0:1,0,1,1,A,56,56
+wsweden,Allsvenskan Women,Sweden,2025,2025-05-24,11:00,2025-05-24T11:00:00Z,Vittsjo W,Malmo FF W,2:1,3:2,3,2,5,H,7,"7,17,27,60,82"
+wsweden,Allsvenskan Women,Sweden,2025,2025-05-24,11:00,2025-05-24T11:00:00Z,Vaxjo DFF W,AIK W,0:2,0:2,0,2,2,A,19,"19,32"
+wsweden,Allsvenskan Women,Sweden,2025,2025-05-24,11:00,2025-05-24T11:00:00Z,Kristianstad W,Hammarby W,0:0,2:0,2,0,2,H,47,"47,85"
+wsweden,Allsvenskan Women,Sweden,2025,2025-05-24,11:00,2025-05-24T11:00:00Z,Alingsas W,Norrkoping W,0:0,0:0,0,0,0,D,,
+wsweden,Allsvenskan Women,Sweden,2025,2025-05-25,10:00,2025-05-25T10:00:00Z,Djurgarden W,IF Brommapojkarna W,0:0,1:0,1,0,1,H,54,54
+wsweden,Allsvenskan Women,Sweden,2025,2025-05-25,10:00,2025-05-25T10:00:00Z,Pitea W,Linkoping W,1:0,2:1,2,1,3,H,36,"36,54,86"
+wsweden,Allsvenskan Women,Sweden,2025,2025-06-07,10:00,2025-06-07T10:00:00Z,IF Brommapojkarna W,Vaxjo DFF W,1:1,2:3,2,3,5,A,16,"16,28,69,84,91"
+wsweden,Allsvenskan Women,Sweden,2025,2025-06-07,12:00,2025-06-07T12:00:00Z,Alingsas W,Kristianstad W,0:2,0:3,0,3,3,A,29,"29,43,90"
+wsweden,Allsvenskan Women,Sweden,2025,2025-06-07,09:00,2025-06-07T09:00:00Z,AIK W,Rosengard W,0:0,1:0,1,0,1,H,62,62
+wsweden,Allsvenskan Women,Sweden,2025,2025-06-07,11:00,2025-06-07T11:00:00Z,Malmo FF W,Djurgarden W,2:0,4:0,4,0,4,H,24,"24,33,61,71"
+wsweden,Allsvenskan Women,Sweden,2025,2025-06-08,11:00,2025-06-08T11:00:00Z,Hammarby W,Vittsjo W,0:1,3:2,3,2,5,H,12,"12,46,66,74,90"
+wsweden,Allsvenskan Women,Sweden,2025,2025-06-08,11:00,2025-06-08T11:00:00Z,Norrkoping W,Pitea W,0:1,1:2,1,2,3,A,23,"23,67,80"
+wsweden,Allsvenskan Women,Sweden,2025,2025-06-09,15:00,2025-06-09T15:00:00Z,Linkoping W,Hacken W,0:1,0:5,0,5,5,A,13,"13,50,55,77,94"
+wsweden,Allsvenskan Women,Sweden,2025,2025-06-14,11:00,2025-06-14T11:00:00Z,Linkoping W,Rosengard W,0:1,0:3,0,3,3,A,14,"14,60,66"
+wsweden,Allsvenskan Women,Sweden,2025,2025-06-14,11:00,2025-06-14T11:00:00Z,Hacken W,AIK W,2:0,6:0,6,0,6,H,12,"12,23,48,60,84,86"
+wsweden,Allsvenskan Women,Sweden,2025,2025-06-14,11:00,2025-06-14T11:00:00Z,Kristianstad W,IF Brommapojkarna W,1:1,2:2,2,2,4,D,1,"1,43,77,89"
+wsweden,Allsvenskan Women,Sweden,2025,2025-06-14,11:00,2025-06-14T11:00:00Z,Vittsjo W,Alingsas W,1:0,1:0,1,0,1,H,11,11
+wsweden,Allsvenskan Women,Sweden,2025,2025-06-14,11:00,2025-06-14T11:00:00Z,Vaxjo DFF W,Norrkoping W,1:1,1:1,1,1,2,D,14,"14,45"
+wsweden,Allsvenskan Women,Sweden,2025,2025-06-15,10:00,2025-06-15T10:00:00Z,Pitea W,Malmo FF W,0:0,0:3,0,3,3,A,60,"60,74,84"
+wsweden,Allsvenskan Women,Sweden,2025,2025-06-16,15:00,2025-06-16T15:00:00Z,Hammarby W,Djurgarden W,1:0,2:1,2,1,3,H,3,"3,77,90"
+wsweden,Allsvenskan Women,Sweden,2025,2025-06-19,15:00,2025-06-19T15:00:00Z,Pitea W,Hacken W,0:2,0:5,0,5,5,A,18,"18,46,67,79,84"
+wsweden,Allsvenskan Women,Sweden,2025,2025-06-19,14:00,2025-06-19T14:00:00Z,Kristianstad W,Linkoping W,0:1,3:1,3,1,4,H,12,"12,54,66,95"
+wsweden,Allsvenskan Women,Sweden,2025,2025-06-19,14:00,2025-06-19T14:00:00Z,Rosengard W,Vittsjo W,1:1,2:2,2,2,4,D,25,"25,49,69,81"
+wsweden,Allsvenskan Women,Sweden,2025,2025-06-22,12:00,2025-06-22T12:00:00Z,Norrkoping W,Hammarby W,2:1,2:2,2,2,4,D,1,"1,26,36,88"
+wsweden,Allsvenskan Women,Sweden,2025,2025-06-22,12:00,2025-06-22T12:00:00Z,Djurgarden W,Vaxjo DFF W,1:0,2:1,2,1,3,H,40,"40,75,93"
+wsweden,Allsvenskan Women,Sweden,2025,2025-06-22,12:00,2025-06-22T12:00:00Z,Alingsas W,AIK W,0:4,1:4,1,4,5,A,11,"11,14,22,46,83"
+wsweden,Allsvenskan Women,Sweden,2025,2025-06-22,12:00,2025-06-22T12:00:00Z,Malmo FF W,IF Brommapojkarna W,1:0,1:0,1,0,1,H,10,10
+wsweden,Allsvenskan Women,Sweden,2025,2025-08-08,15:00,2025-08-08T15:00:00Z,Hammarby W,Alingsas W,4:0,7:0,7,0,7,H,8,"8,27,41,46,56,74,83"
+wsweden,Allsvenskan Women,Sweden,2025,2025-08-08,15:00,2025-08-08T15:00:00Z,Linkoping W,Vaxjo DFF W,0:3,0:4,0,4,4,A,25,"25,35,44,59"
+wsweden,Allsvenskan Women,Sweden,2025,2025-08-08,14:00,2025-08-08T14:00:00Z,Rosengard W,Malmo FF W,0:0,0:1,0,1,1,A,86,86
+wsweden,Allsvenskan Women,Sweden,2025,2025-08-08,15:00,2025-08-08T15:00:00Z,IF Brommapojkarna W,Norrkoping W,0:1,1:2,1,2,3,A,5,"5,55,67"
+wsweden,Allsvenskan Women,Sweden,2025,2025-08-09,12:00,2025-08-09T12:00:00Z,Hacken W,Djurgarden W,0:0,4:1,4,1,5,H,65,"65,69,76,90,95"
+wsweden,Allsvenskan Women,Sweden,2025,2025-08-09,09:00,2025-08-09T09:00:00Z,AIK W,Kristianstad W,1:0,2:0,2,0,2,H,20,"20,89"
+wsweden,Allsvenskan Women,Sweden,2025,2025-08-10,09:00,2025-08-10T09:00:00Z,Vittsjo W,Pitea W,1:0,2:1,2,1,3,H,29,"29,74,84"
+wsweden,Allsvenskan Women,Sweden,2025,2025-08-12,15:00,2025-08-12T15:00:00Z,Rosengard W,Hammarby W,2:0,2:2,2,2,4,D,28,"28,40,47,50"
+wsweden,Allsvenskan Women,Sweden,2025,2025-08-16,11:00,2025-08-16T11:00:00Z,Kristianstad W,Rosengard W,1:0,2:1,2,1,3,H,34,"34,47,56"
+wsweden,Allsvenskan Women,Sweden,2025,2025-08-16,09:00,2025-08-16T09:00:00Z,Pitea W,Hammarby W,0:3,0:5,0,5,5,A,3,"3,21,36,69,90"
+wsweden,Allsvenskan Women,Sweden,2025,2025-08-16,10:00,2025-08-16T10:00:00Z,Alingsas W,IF Brommapojkarna W,1:2,3:2,3,2,5,H,8,"8,26,44,79,85"
+wsweden,Allsvenskan Women,Sweden,2025,2025-08-17,09:00,2025-08-17T09:00:00Z,Norrkoping W,Linkoping W,1:0,2:0,2,0,2,H,23,"23,69"
+wsweden,Allsvenskan Women,Sweden,2025,2025-08-17,12:00,2025-08-17T12:00:00Z,Malmo FF W,AIK W,2:0,2:0,2,0,2,H,15,"15,36"
+wsweden,Allsvenskan Women,Sweden,2025,2025-08-17,10:00,2025-08-17T10:00:00Z,Djurgarden W,Vittsjo W,0:0,1:1,1,1,2,D,50,"50,86"
+wsweden,Allsvenskan Women,Sweden,2025,2025-08-17,10:00,2025-08-17T10:00:00Z,Vaxjo DFF W,Hacken W,0:1,0:5,0,5,5,A,20,"20,48,61,62,71"
+wsweden,Allsvenskan Women,Sweden,2025,2025-08-22,15:00,2025-08-22T15:00:00Z,Hammarby W,Kristianstad W,1:0,1:0,1,0,1,H,10,10
+wsweden,Allsvenskan Women,Sweden,2025,2025-08-22,15:00,2025-08-22T15:00:00Z,Rosengard W,Vaxjo DFF W,0:0,2:3,2,3,5,A,60,"60,62,69,78,87"
+wsweden,Allsvenskan Women,Sweden,2025,2025-08-23,09:00,2025-08-23T09:00:00Z,IF Brommapojkarna W,Malmo FF W,0:4,2:5,2,5,7,A,10,"10,26,32,35,47,63,94"
+wsweden,Allsvenskan Women,Sweden,2025,2025-08-23,09:00,2025-08-23T09:00:00Z,AIK W,Djurgarden W,0:0,0:1,0,1,1,A,83,83
+wsweden,Allsvenskan Women,Sweden,2025,2025-08-23,12:00,2025-08-23T12:00:00Z,Hacken W,Norrkoping W,1:0,1:3,1,3,4,A,32,"32,62,65,74"
+wsweden,Allsvenskan Women,Sweden,2025,2025-08-24,09:00,2025-08-24T09:00:00Z,Alingsas W,Pitea W,1:1,1:3,1,3,4,A,37,"37,38,77,94"
+wsweden,Allsvenskan Women,Sweden,2025,2025-08-24,11:00,2025-08-24T11:00:00Z,Linkoping W,Vittsjo W,2:0,3:0,3,0,3,H,33,"33,36,75"
+wsweden,Allsvenskan Women,Sweden,2025,2025-08-30,09:00,2025-08-30T09:00:00Z,Kristianstad W,AIK W,0:2,0:3,0,3,3,A,8,"8,24,52"
+wsweden,Allsvenskan Women,Sweden,2025,2025-08-30,09:00,2025-08-30T09:00:00Z,Pitea W,Norrkoping W,1:2,1:2,1,2,3,A,26,"26,30,34"
+wsweden,Allsvenskan Women,Sweden,2025,2025-08-30,09:00,2025-08-30T09:00:00Z,Malmo FF W,Vaxjo DFF W,2:1,3:1,3,1,4,H,10,"10,35,48,61"
+wsweden,Allsvenskan Women,Sweden,2025,2025-08-31,09:00,2025-08-31T09:00:00Z,Vittsjo W,Hacken W,0:1,0:4,0,4,4,A,41,"41,48,84,97"
+wsweden,Allsvenskan Women,Sweden,2025,2025-08-31,11:00,2025-08-31T11:00:00Z,Linkoping W,Alingsas W,0:0,2:1,2,1,3,H,62,"62,77,83"
+wsweden,Allsvenskan Women,Sweden,2025,2025-08-31,10:00,2025-08-31T10:00:00Z,IF Brommapojkarna W,Djurgarden W,1:0,1:2,1,2,3,A,44,"44,78,85"
+wsweden,Allsvenskan Women,Sweden,2025,2025-09-05,14:00,2025-09-05T14:00:00Z,Vittsjo W,Rosengard W,3:1,3:2,3,2,5,H,7,"7,10,16,38,64"
+wsweden,Allsvenskan Women,Sweden,2025,2025-09-06,12:00,2025-09-06T12:00:00Z,Vaxjo DFF W,Linkoping W,0:0,2:1,2,1,3,H,80,"80,84,89"
+wsweden,Allsvenskan Women,Sweden,2025,2025-09-06,12:00,2025-09-06T12:00:00Z,Hacken W,Kristianstad W,1:1,1:1,1,1,2,D,15,"15,37"
+wsweden,Allsvenskan Women,Sweden,2025,2025-09-06,11:00,2025-09-06T11:00:00Z,Djurgarden W,Alingsas W,0:1,5:1,5,1,6,H,23,"23,48,57,64,74,76"
+wsweden,Allsvenskan Women,Sweden,2025,2025-09-06,09:00,2025-09-06T09:00:00Z,Hammarby W,Malmo FF W,2:0,2:1,2,1,3,H,10,"10,34,88"
+wsweden,Allsvenskan Women,Sweden,2025,2025-09-06,09:00,2025-09-06T09:00:00Z,AIK W,Pitea W,0:0,0:1,0,1,1,A,75,75
+wsweden,Allsvenskan Women,Sweden,2025,2025-09-07,11:00,2025-09-07T11:00:00Z,Norrkoping W,IF Brommapojkarna W,1:1,3:3,3,3,6,D,5,"5,37,52,61,63,85"
+wsweden,Allsvenskan Women,Sweden,2025,2025-09-13,09:00,2025-09-13T09:00:00Z,Alingsas W,Vittsjo W,0:0,0:1,0,1,1,A,70,70
+wsweden,Allsvenskan Women,Sweden,2025,2025-09-13,11:00,2025-09-13T11:00:00Z,Hammarby W,Linkoping W,2:0,3:0,3,0,3,H,12,"12,43,49"
+wsweden,Allsvenskan Women,Sweden,2025,2025-09-13,11:00,2025-09-13T11:00:00Z,Kristianstad W,Vaxjo DFF W,0:0,2:1,2,1,3,H,53,"53,60,66"
+wsweden,Allsvenskan Women,Sweden,2025,2025-09-14,11:00,2025-09-14T11:00:00Z,Pitea W,IF Brommapojkarna W,1:0,1:2,1,2,3,A,37,"37,60,72"
+wsweden,Allsvenskan Women,Sweden,2025,2025-09-14,09:00,2025-09-14T09:00:00Z,Rosengard W,AIK W,1:0,1:2,1,2,3,A,41,"41,49,63"
+wsweden,Allsvenskan Women,Sweden,2025,2025-09-15,15:00,2025-09-15T15:00:00Z,Norrkoping W,Djurgarden W,1:0,2:0,2,0,2,H,11,"11,47"
+wsweden,Allsvenskan Women,Sweden,2025,2025-09-19,15:00,2025-09-19T15:00:00Z,Linkoping W,Pitea W,1:1,2:2,2,2,4,D,17,"17,20,86,97"
+wsweden,Allsvenskan Women,Sweden,2025,2025-09-20,10:00,2025-09-20T10:00:00Z,IF Brommapojkarna W,Kristianstad W,1:2,1:2,1,2,3,A,38,"38,44,48"
+wsweden,Allsvenskan Women,Sweden,2025,2025-09-20,09:00,2025-09-20T09:00:00Z,AIK W,Vaxjo DFF W,0:2,1:2,1,2,3,A,20,"20,28,71"
+wsweden,Allsvenskan Women,Sweden,2025,2025-09-20,09:00,2025-09-20T09:00:00Z,Alingsas W,Malmo FF W,0:2,0:4,0,4,4,A,6,"6,14,70,73"
+wsweden,Allsvenskan Women,Sweden,2025,2025-09-20,09:00,2025-09-20T09:00:00Z,Vittsjo W,Norrkoping W,0:1,0:2,0,2,2,A,21,"21,48"
+wsweden,Allsvenskan Women,Sweden,2025,2025-09-21,12:00,2025-09-21T12:00:00Z,Hacken W,Rosengard W,0:0,3:0,3,0,3,H,68,"68,72,80"
+wsweden,Allsvenskan Women,Sweden,2025,2025-09-22,15:00,2025-09-22T15:00:00Z,Djurgarden W,Hammarby W,1:1,2:1,2,1,3,H,5,"5,34,95"
+wsweden,Allsvenskan Women,Sweden,2025,2025-09-27,11:00,2025-09-27T11:00:00Z,Norrkoping W,Alingsas W,1:0,3:0,3,0,3,H,35,"35,80,88"
+wsweden,Allsvenskan Women,Sweden,2025,2025-09-27,09:00,2025-09-27T09:00:00Z,AIK W,Hacken W,1:1,2:5,2,5,7,A,12,"12,45,56,61,69,75,84"
+wsweden,Allsvenskan Women,Sweden,2025,2025-09-27,11:00,2025-09-27T11:00:00Z,Kristianstad W,Malmo FF W,0:1,1:1,1,1,2,D,34,"34,86"
+wsweden,Allsvenskan Women,Sweden,2025,2025-09-28,09:00,2025-09-28T09:00:00Z,Rosengard W,IF Brommapojkarna W,0:2,2:5,2,5,7,A,16,"16,24,64,68,73,76,88"
+wsweden,Allsvenskan Women,Sweden,2025,2025-09-28,09:00,2025-09-28T09:00:00Z,Pitea W,Vittsjo W,0:1,2:3,2,3,5,A,42,"42,54,65,79,84"
+wsweden,Allsvenskan Women,Sweden,2025,2025-09-28,12:00,2025-09-28T12:00:00Z,Vaxjo DFF W,Hammarby W,0:2,0:7,0,7,7,A,20,"20,45,50,52,57,65,92"
+wsweden,Allsvenskan Women,Sweden,2025,2025-09-28,11:00,2025-09-28T11:00:00Z,Djurgarden W,Linkoping W,2:1,3:2,3,2,5,H,2,"2,26,31,49,75"
+wsweden,Allsvenskan Women,Sweden,2025,2025-10-01,14:30,2025-10-01T14:30:00Z,Malmo FF W,Hacken W,0:0,0:3,0,3,3,A,48,"48,62,84"
+wsweden,Allsvenskan Women,Sweden,2025,2025-10-03,15:00,2025-10-03T15:00:00Z,Hammarby W,AIK W,1:0,1:0,1,0,1,H,3,3
+wsweden,Allsvenskan Women,Sweden,2025,2025-10-04,12:00,2025-10-04T12:00:00Z,Alingsas W,Hacken W,0:1,0:2,0,2,2,A,48,"48,83"
+wsweden,Allsvenskan Women,Sweden,2025,2025-10-04,09:00,2025-10-04T09:00:00Z,Vittsjo W,Kristianstad W,1:0,1:2,1,2,3,A,41,"41,61,63"
+wsweden,Allsvenskan Women,Sweden,2025,2025-10-04,09:00,2025-10-04T09:00:00Z,Malmo FF W,Rosengard W,2:0,2:1,2,1,3,H,17,"17,32,51"
+wsweden,Allsvenskan Women,Sweden,2025,2025-10-05,11:00,2025-10-05T11:00:00Z,Norrkoping W,Vaxjo DFF W,2:0,2:0,2,0,2,H,3,"3,21"
+wsweden,Allsvenskan Women,Sweden,2025,2025-10-05,11:00,2025-10-05T11:00:00Z,Pitea W,Djurgarden W,0:0,0:0,0,0,0,D,,
+wsweden,Allsvenskan Women,Sweden,2025,2025-10-05,10:00,2025-10-05T10:00:00Z,Linkoping W,IF Brommapojkarna W,2:1,4:1,4,1,5,H,8,"8,18,45,46,57"
+wsweden,Allsvenskan Women,Sweden,2025,2025-10-11,09:00,2025-10-11T09:00:00Z,Rosengard W,Djurgarden W,0:0,1:2,1,2,3,A,48,"48,64,89"
+wsweden,Allsvenskan Women,Sweden,2025,2025-10-11,10:00,2025-10-11T10:00:00Z,IF Brommapojkarna W,Vittsjo W,0:2,2:3,2,3,5,A,19,"19,39,64,79,86"
+wsweden,Allsvenskan Women,Sweden,2025,2025-10-11,11:00,2025-10-11T11:00:00Z,Hacken W,Hammarby W,2:0,2:0,2,0,2,H,12,"12,25"
+wsweden,Allsvenskan Women,Sweden,2025,2025-10-11,12:00,2025-10-11T12:00:00Z,AIK W,Alingsas W,1:0,6:3,6,3,9,H,8,"8,49,57,64,73,80,86,89,93"
+wsweden,Allsvenskan Women,Sweden,2025,2025-10-11,11:00,2025-10-11T11:00:00Z,Kristianstad W,Norrkoping W,0:0,0:1,0,1,1,A,88,88
+wsweden,Allsvenskan Women,Sweden,2025,2025-10-11,11:00,2025-10-11T11:00:00Z,Malmo FF W,Linkoping W,2:0,2:1,2,1,3,H,12,"12,20,54"
+wsweden,Allsvenskan Women,Sweden,2025,2025-10-12,09:00,2025-10-12T09:00:00Z,Vaxjo DFF W,Pitea W,0:2,1:2,1,2,3,A,26,"26,30,92"
+wsweden,Allsvenskan Women,Sweden,2025,2025-10-17,15:00,2025-10-17T15:00:00Z,Linkoping W,AIK W,1:1,1:4,1,4,5,A,8,"8,46,51,54,78"
+wsweden,Allsvenskan Women,Sweden,2025,2025-10-18,09:00,2025-10-18T09:00:00Z,Djurgarden W,Malmo FF W,1:2,1:4,1,4,5,A,14,"14,37,44,76,85"
+wsweden,Allsvenskan Women,Sweden,2025,2025-10-18,12:00,2025-10-18T12:00:00Z,Alingsas W,Vaxjo DFF W,2:1,3:3,3,3,6,D,41,"41,42,46,66,70,80"
+wsweden,Allsvenskan Women,Sweden,2025,2025-10-19,11:00,2025-10-19T11:00:00Z,Norrkoping W,Rosengard W,1:0,1:0,1,0,1,H,7,7
+wsweden,Allsvenskan Women,Sweden,2025,2025-10-19,12:00,2025-10-19T12:00:00Z,Vittsjo W,Hammarby W,0:0,0:2,0,2,2,A,67,"67,94"
+wsweden,Allsvenskan Women,Sweden,2025,2025-10-19,10:00,2025-10-19T10:00:00Z,IF Brommapojkarna W,Hacken W,0:3,0:6,0,6,6,A,7,"7,25,41,52,58,79"
+wsweden,Allsvenskan Women,Sweden,2025,2025-10-19,10:00,2025-10-19T10:00:00Z,Pitea W,Kristianstad W,1:0,2:0,2,0,2,H,10,"10,66"
+wsweden,Allsvenskan Women,Sweden,2025,2025-11-01,11:00,2025-11-01T11:00:00Z,Vaxjo DFF W,IF Brommapojkarna W,1:0,2:0,2,0,2,H,9,"9,70"
+wsweden,Allsvenskan Women,Sweden,2025,2025-11-01,11:00,2025-11-01T11:00:00Z,AIK W,Vittsjo W,1:0,1:2,1,2,3,A,41,"41,51,59"
+wsweden,Allsvenskan Women,Sweden,2025,2025-11-01,11:00,2025-11-01T11:00:00Z,Kristianstad W,Djurgarden W,0:4,2:4,2,4,6,A,5,"5,19,31,37,85,91"
+wsweden,Allsvenskan Women,Sweden,2025,2025-11-02,14:00,2025-11-02T14:00:00Z,Hacken W,Linkoping W,2:0,4:0,4,0,4,H,4,"4,11,48,74"
+wsweden,Allsvenskan Women,Sweden,2025,2025-11-02,11:00,2025-11-02T11:00:00Z,Malmo FF W,Pitea W,1:2,1:2,1,2,3,A,3,"3,16,30"
+wsweden,Allsvenskan Women,Sweden,2025,2025-11-02,13:00,2025-11-02T13:00:00Z,Hammarby W,Norrkoping W,1:0,4:0,4,0,4,H,31,"31,54,64,72"
+wsweden,Allsvenskan Women,Sweden,2025,2025-11-02,14:00,2025-11-02T14:00:00Z,Rosengard W,Alingsas W,0:0,0:0,0,0,0,D,,
+wsweden,Allsvenskan Women,Sweden,2025,2025-11-07,17:00,2025-11-07T17:00:00Z,Alingsas W,Hammarby W,0:2,0:3,0,3,3,A,10,"10,35,69"
+wsweden,Allsvenskan Women,Sweden,2025,2025-11-08,12:00,2025-11-08T12:00:00Z,Djurgarden W,Hacken W,0:0,0:2,0,2,2,A,53,"53,79"
+wsweden,Allsvenskan Women,Sweden,2025,2025-11-08,11:00,2025-11-08T11:00:00Z,Pitea W,Rosengard W,0:0,0:1,0,1,1,A,89,89
+wsweden,Allsvenskan Women,Sweden,2025,2025-11-08,12:00,2025-11-08T12:00:00Z,IF Brommapojkarna W,AIK W,2:0,3:0,3,0,3,H,10,"10,42,71"
+wsweden,Allsvenskan Women,Sweden,2025,2025-11-08,13:00,2025-11-08T13:00:00Z,Norrkoping W,Malmo FF W,0:1,0:4,0,4,4,A,46,"46,59,72,83"
+wsweden,Allsvenskan Women,Sweden,2025,2025-11-09,11:00,2025-11-09T11:00:00Z,Vittsjo W,Vaxjo DFF W,0:1,1:2,1,2,3,A,26,"26,47,63"
+wsweden,Allsvenskan Women,Sweden,2025,2025-11-10,17:00,2025-11-10T17:00:00Z,Linkoping W,Kristianstad W,1:2,2:2,2,2,4,D,9,"9,11,29,64"
+wsweden,Allsvenskan Women,Sweden,2025,2025-11-16,12:00,2025-11-16T12:00:00Z,AIK W,Norrkoping W,1:0,1:2,1,2,3,A,30,"30,55,75"
+wsweden,Allsvenskan Women,Sweden,2025,2025-11-16,12:00,2025-11-16T12:00:00Z,Kristianstad W,Alingsas W,6:0,7:1,7,1,8,H,2,"2,16,32,35,39,42,87,90"
+wsweden,Allsvenskan Women,Sweden,2025,2025-11-16,12:00,2025-11-16T12:00:00Z,Malmo FF W,Vittsjo W,1:1,3:1,3,1,4,H,1,"1,3,53,63"
+wsweden,Allsvenskan Women,Sweden,2025,2025-11-16,12:00,2025-11-16T12:00:00Z,Rosengard W,Linkoping W,1:1,3:1,3,1,4,H,2,"2,40,48,84"
+wsweden,Allsvenskan Women,Sweden,2025,2025-11-16,12:00,2025-11-16T12:00:00Z,Hacken W,Pitea W,0:0,1:0,1,0,1,H,89,89
+wsweden,Allsvenskan Women,Sweden,2025,2025-11-16,12:00,2025-11-16T12:00:00Z,Vaxjo DFF W,Djurgarden W,0:1,0:3,0,3,3,A,12,"12,50,90"
+wsweden,Allsvenskan Women,Sweden,2025,2025-11-16,12:00,2025-11-16T12:00:00Z,Hammarby W,IF Brommapojkarna W,2:0,6:0,6,0,6,H,17,"17,35,49,61,64,82"

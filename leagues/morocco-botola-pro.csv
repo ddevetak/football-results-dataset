@@ -1,0 +1,721 @@
+league,league_name,country,season,match_date,time,kickoff_utc,home_team,away_team,ht_result,ft_result,home_goals,away_goals,total_goals,result,first_goal_time,all_goal_times
+morocco,Botola Pro,Morocco,2023-2024,2023-08-25,20:30,2023-08-25T20:30:00Z,Maghreb Fez,Moghreb Tetouan,1:1,2:1,2,1,3,H,30,"30,36,96"
+morocco,Botola Pro,Morocco,2023-2024,2023-08-26,18:15,2023-08-26T18:15:00Z,Union Touarga,Renaissance Zemamra,2:0,2:1,2,1,3,H,19,"19,21,101"
+morocco,Botola Pro,Morocco,2023-2024,2023-08-26,16:00,2023-08-26T16:00:00Z,Olympique de Safi,Hassania Agadir,0:0,1:1,1,1,2,D,82,"82,92"
+morocco,Botola Pro,Morocco,2023-2024,2023-08-27,18:15,2023-08-27T18:15:00Z,Youssoufia Berrechid,Raja Casablanca,1:1,1:3,1,3,4,A,3,"3,37,47,82"
+morocco,Botola Pro,Morocco,2023-2024,2023-08-27,16:00,2023-08-27T16:00:00Z,IR Tanger,Jeunesse Sportive Soualem,0:2,0:2,0,2,2,A,4,"4,25"
+morocco,Botola Pro,Morocco,2023-2024,2023-08-27,20:30,2023-08-27T20:30:00Z,Berkane,Mouloudia Oujda,1:0,2:0,2,0,2,H,50,"50,61"
+morocco,Botola Pro,Morocco,2023-2024,2023-08-30,18:15,2023-08-30T18:15:00Z,FAR Rabat,Chabab Mohammedia,0:0,2:0,2,0,2,H,70,"70,82"
+morocco,Botola Pro,Morocco,2023-2024,2023-08-31,20:30,2023-08-31T20:30:00Z,Wydad AC,FUS Rabat,0:1,0:2,0,2,2,A,32,"32,54"
+morocco,Botola Pro,Morocco,2023-2024,2023-09-01,20:30,2023-09-01T20:30:00Z,Jeunesse Sportive Soualem,Hassania Agadir,0:0,1:0,1,0,1,H,46,46
+morocco,Botola Pro,Morocco,2023-2024,2023-09-02,19:30,2023-09-02T19:30:00Z,Moghreb Tetouan,Olympique de Safi,0:0,0:0,0,0,0,D,,
+morocco,Botola Pro,Morocco,2023-2024,2023-09-02,18:15,2023-09-02T18:15:00Z,Renaissance Zemamra,Youssoufia Berrechid,0:0,1:0,1,0,1,H,51,51
+morocco,Botola Pro,Morocco,2023-2024,2023-09-02,19:30,2023-09-02T19:30:00Z,Mouloudia Oujda,Union Touarga,0:1,1:3,1,3,4,A,23,"23,52,74,85"
+morocco,Botola Pro,Morocco,2023-2024,2023-09-03,18:15,2023-09-03T18:15:00Z,Berkane,IR Tanger,1:1,2:1,2,1,3,H,4,"4,40,96"
+morocco,Botola Pro,Morocco,2023-2024,2023-09-03,16:00,2023-09-03T16:00:00Z,Raja Casablanca,FAR Rabat,2:1,2:2,2,2,4,D,22,"22,28,33,80"
+morocco,Botola Pro,Morocco,2023-2024,2023-09-03,18:15,2023-09-03T18:15:00Z,FUS Rabat,Maghreb Fez,0:0,0:0,0,0,0,D,,
+morocco,Botola Pro,Morocco,2023-2024,2023-09-03,20:30,2023-09-03T20:30:00Z,Chabab Mohammedia,Wydad AC,2:2,2:3,2,3,5,A,14,"14,31,40,48,68"
+morocco,Botola Pro,Morocco,2023-2024,2023-09-16,18:15,2023-09-16T18:15:00Z,Olympique de Safi,FUS Rabat,0:0,0:0,0,0,0,D,,
+morocco,Botola Pro,Morocco,2023-2024,2023-09-16,20:30,2023-09-16T20:30:00Z,Youssoufia Berrechid,Chabab Mohammedia,0:1,0:1,0,1,1,A,23,23
+morocco,Botola Pro,Morocco,2023-2024,2023-09-16,16:00,2023-09-16T16:00:00Z,Hassania Agadir,Moghreb Tetouan,0:1,0:2,0,2,2,A,37,"37,69"
+morocco,Botola Pro,Morocco,2023-2024,2023-09-17,20:30,2023-09-17T20:30:00Z,IR Tanger,Mouloudia Oujda,0:0,1:1,1,1,2,D,77,"77,88"
+morocco,Botola Pro,Morocco,2023-2024,2023-09-17,18:15,2023-09-17T18:15:00Z,Maghreb Fez,Raja Casablanca,0:0,1:1,1,1,2,D,63,"63,72"
+morocco,Botola Pro,Morocco,2023-2024,2023-09-20,18:15,2023-09-20T18:15:00Z,FAR Rabat,Renaissance Zemamra,1:0,3:1,3,1,4,H,28,"28,61,90,96"
+morocco,Botola Pro,Morocco,2023-2024,2023-09-20,16:00,2023-09-20T16:00:00Z,Union Touarga,Berkane,0:2,1:3,1,3,4,A,22,"22,33,70,76"
+morocco,Botola Pro,Morocco,2023-2024,2023-09-21,19:00,2023-09-21T19:00:00Z,Wydad AC,Jeunesse Sportive Soualem,0:0,1:0,1,0,1,H,85,85
+morocco,Botola Pro,Morocco,2023-2024,2023-09-23,20:30,2023-09-23T20:30:00Z,Chabab Mohammedia,Moghreb Tetouan,0:0,0:1,0,1,1,A,53,53
+morocco,Botola Pro,Morocco,2023-2024,2023-09-23,18:15,2023-09-23T18:15:00Z,IR Tanger,Youssoufia Berrechid,0:1,2:1,2,1,3,H,40,"40,62,68"
+morocco,Botola Pro,Morocco,2023-2024,2023-09-24,20:30,2023-09-24T20:30:00Z,Berkane,Wydad AC,0:0,0:0,0,0,0,D,,
+morocco,Botola Pro,Morocco,2023-2024,2023-09-24,18:15,2023-09-24T18:15:00Z,Raja Casablanca,Union Touarga,0:0,1:0,1,0,1,H,84,84
+morocco,Botola Pro,Morocco,2023-2024,2023-09-25,16:00,2023-09-25T16:00:00Z,Jeunesse Sportive Soualem,Olympique de Safi,0:0,0:1,0,1,1,A,57,57
+morocco,Botola Pro,Morocco,2023-2024,2023-09-25,18:15,2023-09-25T18:15:00Z,Mouloudia Oujda,FAR Rabat,0:2,0:3,0,3,3,A,28,"28,40,74"
+morocco,Botola Pro,Morocco,2023-2024,2023-09-25,20:30,2023-09-25T20:30:00Z,Renaissance Zemamra,Maghreb Fez,1:0,1:1,1,1,2,D,35,"35,52"
+morocco,Botola Pro,Morocco,2023-2024,2023-09-27,19:00,2023-09-27T19:00:00Z,FUS Rabat,Hassania Agadir,1:0,2:0,2,0,2,H,43,"43,54"
+morocco,Botola Pro,Morocco,2023-2024,2023-09-30,15:00,2023-09-30T15:00:00Z,Olympique de Safi,Chabab Mohammedia,0:0,0:0,0,0,0,D,,
+morocco,Botola Pro,Morocco,2023-2024,2023-10-01,15:00,2023-10-01T15:00:00Z,Hassania Agadir,Raja Casablanca,1:0,1:1,1,1,2,D,29,"29,56"
+morocco,Botola Pro,Morocco,2023-2024,2023-10-01,17:15,2023-10-01T17:15:00Z,Youssoufia Berrechid,Mouloudia Oujda,0:0,0:0,0,0,0,D,,
+morocco,Botola Pro,Morocco,2023-2024,2023-10-01,19:30,2023-10-01T19:30:00Z,Union Touarga,IR Tanger,0:2,2:2,2,2,4,D,33,"33,47,50,94"
+morocco,Botola Pro,Morocco,2023-2024,2023-10-01,17:15,2023-10-01T17:15:00Z,Maghreb Fez,Jeunesse Sportive Soualem,0:0,3:0,3,0,3,H,49,"49,72,97"
+morocco,Botola Pro,Morocco,2023-2024,2023-10-04,17:15,2023-10-04T17:15:00Z,Wydad AC,Renaissance Zemamra,1:1,3:1,3,1,4,H,3,"3,21,65,97"
+morocco,Botola Pro,Morocco,2023-2024,2023-10-04,19:30,2023-10-04T19:30:00Z,FAR Rabat,Berkane,0:0,0:0,0,0,0,D,,
+morocco,Botola Pro,Morocco,2023-2024,2023-10-05,19:00,2023-10-05T19:00:00Z,Moghreb Tetouan,FUS Rabat,2:0,2:1,2,1,3,H,5,"5,43,84"
+morocco,Botola Pro,Morocco,2023-2024,2023-10-06,19:30,2023-10-06T19:30:00Z,Chabab Mohammedia,Hassania Agadir,1:1,3:1,3,1,4,H,35,"35,48,52,81"
+morocco,Botola Pro,Morocco,2023-2024,2023-10-07,15:00,2023-10-07T15:00:00Z,Union Touarga,FAR Rabat,0:1,2:1,2,1,3,H,11,"11,65,98"
+morocco,Botola Pro,Morocco,2023-2024,2023-10-07,17:15,2023-10-07T17:15:00Z,Mouloudia Oujda,Maghreb Fez,0:2,1:3,1,3,4,A,44,"44,46,51,57"
+morocco,Botola Pro,Morocco,2023-2024,2023-10-07,19:30,2023-10-07T19:30:00Z,IR Tanger,Wydad AC,0:1,0:3,0,3,3,A,19,"19,65,76"
+morocco,Botola Pro,Morocco,2023-2024,2023-10-08,17:15,2023-10-08T17:15:00Z,Berkane,Youssoufia Berrechid,1:0,3:1,3,1,4,H,13,"13,51,70,75"
+morocco,Botola Pro,Morocco,2023-2024,2023-10-08,17:15,2023-10-08T17:15:00Z,Renaissance Zemamra,Olympique de Safi,2:2,3:2,3,2,5,H,10,"10,27,32,47,96"
+morocco,Botola Pro,Morocco,2023-2024,2023-10-08,19:30,2023-10-08T19:30:00Z,Raja Casablanca,Moghreb Tetouan,0:0,1:0,1,0,1,H,53,53
+morocco,Botola Pro,Morocco,2023-2024,2023-10-08,15:00,2023-10-08T15:00:00Z,Jeunesse Sportive Soualem,FUS Rabat,0:2,1:3,1,3,4,A,26,"26,42,85,91"
+morocco,Botola Pro,Morocco,2023-2024,2023-10-27,19:30,2023-10-27T19:30:00Z,FUS Rabat,Chabab Mohammedia,1:0,1:0,1,0,1,H,8,8
+morocco,Botola Pro,Morocco,2023-2024,2023-10-28,19:30,2023-10-28T19:30:00Z,Youssoufia Berrechid,Union Touarga,1:0,2:1,2,1,3,H,51,"51,69,92"
+morocco,Botola Pro,Morocco,2023-2024,2023-10-28,17:15,2023-10-28T17:15:00Z,Olympique de Safi,Raja Casablanca,0:0,2:2,2,2,4,D,48,"48,52,81,95"
+morocco,Botola Pro,Morocco,2023-2024,2023-10-28,15:00,2023-10-28T15:00:00Z,Hassania Agadir,Renaissance Zemamra,0:2,2:2,2,2,4,D,35,"35,37,60,78"
+morocco,Botola Pro,Morocco,2023-2024,2023-10-29,17:15,2023-10-29T17:15:00Z,Moghreb Tetouan,Jeunesse Sportive Soualem,2:0,4:0,4,0,4,H,12,"12,27,73,79"
+morocco,Botola Pro,Morocco,2023-2024,2023-10-29,19:30,2023-10-29T19:30:00Z,Maghreb Fez,Berkane,0:0,0:0,0,0,0,D,,
+morocco,Botola Pro,Morocco,2023-2024,2023-10-29,15:00,2023-10-29T15:00:00Z,FAR Rabat,IR Tanger,0:0,1:0,1,0,1,H,84,84
+morocco,Botola Pro,Morocco,2023-2024,2023-11-03,19:30,2023-11-03T19:30:00Z,Jeunesse Sportive Soualem,Chabab Mohammedia,1:0,2:2,2,2,4,D,44,"44,53,62,97"
+morocco,Botola Pro,Morocco,2023-2024,2023-11-04,15:00,2023-11-04T15:00:00Z,Renaissance Zemamra,Moghreb Tetouan,0:0,1:1,1,1,2,D,80,"80,94"
+morocco,Botola Pro,Morocco,2023-2024,2023-11-04,19:30,2023-11-04T19:30:00Z,FAR Rabat,Youssoufia Berrechid,2:0,4:1,4,1,5,H,2,"2,13,62,85,97"
+morocco,Botola Pro,Morocco,2023-2024,2023-11-04,17:15,2023-11-04T17:15:00Z,Berkane,Hassania Agadir,0:0,0:0,0,0,0,D,,
+morocco,Botola Pro,Morocco,2023-2024,2023-11-05,15:00,2023-11-05T15:00:00Z,IR Tanger,Maghreb Fez,1:1,2:2,2,2,4,D,36,"36,38,50,77"
+morocco,Botola Pro,Morocco,2023-2024,2023-11-05,17:15,2023-11-05T17:15:00Z,Mouloudia Oujda,Olympique de Safi,1:0,1:1,1,1,2,D,15,"15,98"
+morocco,Botola Pro,Morocco,2023-2024,2023-11-06,16:00,2023-11-06T16:00:00Z,Raja Casablanca,FUS Rabat,1:0,2:0,2,0,2,H,3,"3,64"
+morocco,Botola Pro,Morocco,2023-2024,2023-11-10,17:15,2023-11-10T17:15:00Z,Moghreb Tetouan,Mouloudia Oujda,0:1,1:1,1,1,2,D,34,"34,69"
+morocco,Botola Pro,Morocco,2023-2024,2023-11-10,15:00,2023-11-10T15:00:00Z,Maghreb Fez,Union Touarga,0:0,0:1,0,1,1,A,55,55
+morocco,Botola Pro,Morocco,2023-2024,2023-11-11,15:00,2023-11-11T15:00:00Z,FUS Rabat,Berkane,1:0,1:1,1,1,2,D,16,"16,72"
+morocco,Botola Pro,Morocco,2023-2024,2023-11-11,19:30,2023-11-11T19:30:00Z,Olympique de Safi,FAR Rabat,0:0,1:0,1,0,1,H,56,56
+morocco,Botola Pro,Morocco,2023-2024,2023-11-11,17:15,2023-11-11T17:15:00Z,Jeunesse Sportive Soualem,Raja Casablanca,0:0,0:0,0,0,0,D,,
+morocco,Botola Pro,Morocco,2023-2024,2023-11-12,19:30,2023-11-12T19:30:00Z,Hassania Agadir,IR Tanger,1:0,1:1,1,1,2,D,33,"33,86"
+morocco,Botola Pro,Morocco,2023-2024,2023-11-12,17:15,2023-11-12T17:15:00Z,Chabab Mohammedia,Renaissance Zemamra,0:0,0:2,0,2,2,A,71,"71,101"
+morocco,Botola Pro,Morocco,2023-2024,2023-11-24,19:00,2023-11-24T19:00:00Z,Union Touarga,FUS Rabat,0:0,0:0,0,0,0,D,,
+morocco,Botola Pro,Morocco,2023-2024,2023-11-25,15:00,2023-11-25T15:00:00Z,Mouloudia Oujda,Hassania Agadir,1:0,1:0,1,0,1,H,45,45
+morocco,Botola Pro,Morocco,2023-2024,2023-11-25,17:15,2023-11-25T17:15:00Z,Youssoufia Berrechid,Maghreb Fez,0:0,1:0,1,0,1,H,60,60
+morocco,Botola Pro,Morocco,2023-2024,2023-11-26,15:00,2023-11-26T15:00:00Z,Renaissance Zemamra,Jeunesse Sportive Soualem,1:0,1:0,1,0,1,H,46,46
+morocco,Botola Pro,Morocco,2023-2024,2023-11-26,15:00,2023-11-26T15:00:00Z,IR Tanger,Moghreb Tetouan,1:1,1:1,1,1,2,D,21,"21,47"
+morocco,Botola Pro,Morocco,2023-2024,2023-11-26,14:00,2023-11-26T14:00:00Z,Raja Casablanca,Chabab Mohammedia,0:0,1:0,1,0,1,H,63,63
+morocco,Botola Pro,Morocco,2023-2024,2023-11-28,17:00,2023-11-28T17:00:00Z,FAR Rabat,Wydad AC,0:1,3:1,3,1,4,H,57,"57,58,85,90"
+morocco,Botola Pro,Morocco,2023-2024,2023-12-06,17:00,2023-12-06T17:00:00Z,Wydad AC,Mouloudia Oujda,0:0,3:1,3,1,4,H,48,"48,62,66,79"
+morocco,Botola Pro,Morocco,2023-2024,2023-12-07,17:00,2023-12-07T17:00:00Z,Berkane,Olympique de Safi,0:0,3:0,3,0,3,H,56,"56,72,90"
+morocco,Botola Pro,Morocco,2023-2024,2023-12-08,17:00,2023-12-08T17:00:00Z,FUS Rabat,IR Tanger,0:0,0:0,0,0,0,D,,
+morocco,Botola Pro,Morocco,2023-2024,2023-12-08,15:00,2023-12-08T15:00:00Z,Maghreb Fez,FAR Rabat,0:0,1:3,1,3,4,A,47,"47,75,84,95"
+morocco,Botola Pro,Morocco,2023-2024,2023-12-09,17:00,2023-12-09T17:00:00Z,Jeunesse Sportive Soualem,Union Touarga,0:0,1:0,1,0,1,H,61,61
+morocco,Botola Pro,Morocco,2023-2024,2023-12-09,14:00,2023-12-09T14:00:00Z,Raja Casablanca,Renaissance Zemamra,2:1,2:1,2,1,3,H,30,"30,39,49"
+morocco,Botola Pro,Morocco,2023-2024,2023-12-10,15:00,2023-12-10T15:00:00Z,Chabab Mohammedia,Mouloudia Oujda,1:0,1:0,1,0,1,H,48,48
+morocco,Botola Pro,Morocco,2023-2024,2023-12-10,17:00,2023-12-10T17:00:00Z,Olympique de Safi,Youssoufia Berrechid,2:0,3:1,3,1,4,H,22,"22,38,48,75"
+morocco,Botola Pro,Morocco,2023-2024,2023-12-12,17:00,2023-12-12T17:00:00Z,Union Touarga,Wydad AC,0:0,0:1,0,1,1,A,94,94
+morocco,Botola Pro,Morocco,2023-2024,2023-12-13,17:00,2023-12-13T17:00:00Z,Moghreb Tetouan,Berkane,0:0,0:0,0,0,0,D,,
+morocco,Botola Pro,Morocco,2023-2024,2023-12-16,15:00,2023-12-16T15:00:00Z,Mouloudia Oujda,Jeunesse Sportive Soualem,2:1,3:2,3,2,5,H,25,"25,32,37,51,77"
+morocco,Botola Pro,Morocco,2023-2024,2023-12-16,19:00,2023-12-16T19:00:00Z,Union Touarga,Chabab Mohammedia,0:1,1:2,1,2,3,A,44,"44,51,66"
+morocco,Botola Pro,Morocco,2023-2024,2023-12-16,17:00,2023-12-16T17:00:00Z,IR Tanger,Olympique de Safi,0:0,0:0,0,0,0,D,,
+morocco,Botola Pro,Morocco,2023-2024,2023-12-17,17:00,2023-12-17T17:00:00Z,FAR Rabat,Hassania Agadir,0:0,2:1,2,1,3,H,59,"59,91,93"
+morocco,Botola Pro,Morocco,2023-2024,2023-12-17,19:00,2023-12-17T19:00:00Z,Youssoufia Berrechid,Moghreb Tetouan,0:0,0:0,0,0,0,D,,
+morocco,Botola Pro,Morocco,2023-2024,2023-12-17,15:00,2023-12-17T15:00:00Z,Renaissance Zemamra,FUS Rabat,1:1,1:2,1,2,3,A,12,"12,47,64"
+morocco,Botola Pro,Morocco,2023-2024,2023-12-23,17:00,2023-12-23T17:00:00Z,Wydad AC,Youssoufia Berrechid,1:0,1:0,1,0,1,H,17,17
+morocco,Botola Pro,Morocco,2023-2024,2023-12-24,17:00,2023-12-24T17:00:00Z,Berkane,Raja Casablanca,0:1,1:1,1,1,2,D,17,"17,87"
+morocco,Botola Pro,Morocco,2023-2024,2023-12-26,17:00,2023-12-26T17:00:00Z,Hassania Agadir,Wydad AC,0:0,0:0,0,0,0,D,,
+morocco,Botola Pro,Morocco,2023-2024,2023-12-28,15:00,2023-12-28T15:00:00Z,FUS Rabat,Youssoufia Berrechid,1:1,1:1,1,1,2,D,25,"25,30"
+morocco,Botola Pro,Morocco,2023-2024,2023-12-28,17:00,2023-12-28T17:00:00Z,Chabab Mohammedia,Berkane,0:1,1:1,1,1,2,D,49,"49,83"
+morocco,Botola Pro,Morocco,2023-2024,2023-12-28,15:00,2023-12-28T15:00:00Z,Raja Casablanca,IR Tanger,3:0,6:1,6,1,7,H,3,"3,16,28,62,69,73,88"
+morocco,Botola Pro,Morocco,2023-2024,2023-12-28,19:00,2023-12-28T19:00:00Z,Moghreb Tetouan,Union Touarga,0:1,1:1,1,1,2,D,36,"36,65"
+morocco,Botola Pro,Morocco,2023-2024,2023-12-29,19:00,2023-12-29T19:00:00Z,Jeunesse Sportive Soualem,FAR Rabat,1:1,2:2,2,2,4,D,4,"4,41,70,91"
+morocco,Botola Pro,Morocco,2023-2024,2023-12-29,17:00,2023-12-29T17:00:00Z,Hassania Agadir,Maghreb Fez,2:0,2:1,2,1,3,H,18,"18,34,96"
+morocco,Botola Pro,Morocco,2023-2024,2023-12-29,15:00,2023-12-29T15:00:00Z,Renaissance Zemamra,Mouloudia Oujda,0:0,0:1,0,1,1,A,61,61
+morocco,Botola Pro,Morocco,2023-2024,2023-12-29,17:00,2023-12-29T17:00:00Z,Olympique de Safi,Wydad AC,1:0,2:1,2,1,3,H,40,"40,57,82"
+morocco,Botola Pro,Morocco,2023-2024,2024-01-03,15:00,2024-01-03T15:00:00Z,Wydad AC,Raja Casablanca,0:0,0:2,0,2,2,A,51,"51,64"
+morocco,Botola Pro,Morocco,2023-2024,2024-01-03,19:00,2024-01-03T19:00:00Z,IR Tanger,Renaissance Zemamra,0:1,1:1,1,1,2,D,7,"7,56"
+morocco,Botola Pro,Morocco,2023-2024,2024-01-03,19:00,2024-01-03T19:00:00Z,Maghreb Fez,Chabab Mohammedia,2:1,2:1,2,1,3,H,8,"8,13,42"
+morocco,Botola Pro,Morocco,2023-2024,2024-01-03,17:00,2024-01-03T17:00:00Z,Mouloudia Oujda,FUS Rabat,0:1,2:1,2,1,3,H,36,"36,80,90"
+morocco,Botola Pro,Morocco,2023-2024,2024-01-04,17:00,2024-01-04T17:00:00Z,Youssoufia Berrechid,Hassania Agadir,1:1,1:2,1,2,3,A,7,"7,22,60"
+morocco,Botola Pro,Morocco,2023-2024,2024-01-04,15:00,2024-01-04T15:00:00Z,Union Touarga,Olympique de Safi,1:0,1:0,1,0,1,H,6,6
+morocco,Botola Pro,Morocco,2023-2024,2024-01-04,19:00,2024-01-04T19:00:00Z,FAR Rabat,Moghreb Tetouan,1:0,3:0,3,0,3,H,38,"38,54,86"
+morocco,Botola Pro,Morocco,2023-2024,2024-01-04,17:00,2024-01-04T17:00:00Z,Berkane,Jeunesse Sportive Soualem,3:1,3:1,3,1,4,H,21,"21,23,31,48"
+morocco,Botola Pro,Morocco,2023-2024,2024-01-06,17:00,2024-01-06T17:00:00Z,Raja Casablanca,Mouloudia Oujda,0:0,2:0,2,0,2,H,64,"64,90"
+morocco,Botola Pro,Morocco,2023-2024,2024-01-06,19:00,2024-01-06T19:00:00Z,Chabab Mohammedia,IR Tanger,1:0,1:0,1,0,1,H,20,20
+morocco,Botola Pro,Morocco,2023-2024,2024-01-07,17:00,2024-01-07T17:00:00Z,Moghreb Tetouan,Wydad AC,0:0,0:0,0,0,0,D,,
+morocco,Botola Pro,Morocco,2023-2024,2024-01-07,15:00,2024-01-07T15:00:00Z,Renaissance Zemamra,Berkane,2:0,2:1,2,1,3,H,3,"3,44,59"
+morocco,Botola Pro,Morocco,2023-2024,2024-01-07,19:00,2024-01-07T19:00:00Z,Olympique de Safi,Maghreb Fez,1:0,1:1,1,1,2,D,12,"12,55"
+morocco,Botola Pro,Morocco,2023-2024,2024-01-07,15:00,2024-01-07T15:00:00Z,Hassania Agadir,Union Touarga,1:1,3:2,3,2,5,H,22,"22,33,66,91,93"
+morocco,Botola Pro,Morocco,2023-2024,2024-01-08,17:00,2024-01-08T17:00:00Z,FUS Rabat,FAR Rabat,0:2,1:4,1,4,5,A,16,"16,35,55,62,87"
+morocco,Botola Pro,Morocco,2023-2024,2024-01-08,15:00,2024-01-08T15:00:00Z,Jeunesse Sportive Soualem,Youssoufia Berrechid,1:0,3:1,3,1,4,H,6,"6,66,77,83"
+morocco,Botola Pro,Morocco,2023-2024,2024-01-11,17:00,2024-01-11T17:00:00Z,Wydad AC,Maghreb Fez,1:1,1:1,1,1,2,D,19,"19,29"
+morocco,Botola Pro,Morocco,2023-2024,2024-02-07,15:00,2024-02-07T15:00:00Z,FUS Rabat,Wydad AC,0:1,2:1,2,1,3,H,29,"29,62,95"
+morocco,Botola Pro,Morocco,2023-2024,2024-02-07,15:00,2024-02-07T15:00:00Z,Renaissance Zemamra,Union Touarga,0:0,1:2,1,2,3,A,62,"62,71,91"
+morocco,Botola Pro,Morocco,2023-2024,2024-02-07,17:00,2024-02-07T17:00:00Z,Moghreb Tetouan,Maghreb Fez,0:0,0:2,0,2,2,A,52,"52,95"
+morocco,Botola Pro,Morocco,2023-2024,2024-02-07,15:00,2024-02-07T15:00:00Z,Jeunesse Sportive Soualem,IR Tanger,1:1,1:3,1,3,4,A,5,"5,39,58,95"
+morocco,Botola Pro,Morocco,2023-2024,2024-02-07,17:00,2024-02-07T17:00:00Z,Hassania Agadir,Olympique de Safi,1:1,1:1,1,1,2,D,18,"18,32"
+morocco,Botola Pro,Morocco,2023-2024,2024-02-08,15:00,2024-02-08T15:00:00Z,Raja Casablanca,Youssoufia Berrechid,1:0,2:0,2,0,2,H,10,"10,91"
+morocco,Botola Pro,Morocco,2023-2024,2024-02-08,17:00,2024-02-08T17:00:00Z,Chabab Mohammedia,FAR Rabat,0:1,0:3,0,3,3,A,26,"26,56,64"
+morocco,Botola Pro,Morocco,2023-2024,2024-02-08,17:00,2024-02-08T17:00:00Z,Mouloudia Oujda,Berkane,1:0,1:0,1,0,1,H,33,33
+morocco,Botola Pro,Morocco,2023-2024,2024-02-10,15:00,2024-02-10T15:00:00Z,Hassania Agadir,Jeunesse Sportive Soualem,1:0,2:1,2,1,3,H,20,"20,80,94"
+morocco,Botola Pro,Morocco,2023-2024,2024-02-10,17:00,2024-02-10T17:00:00Z,Olympique de Safi,Moghreb Tetouan,1:0,2:1,2,1,3,H,41,"41,65,85"
+morocco,Botola Pro,Morocco,2023-2024,2024-02-10,17:00,2024-02-10T17:00:00Z,Maghreb Fez,FUS Rabat,1:1,1:2,1,2,3,A,20,"20,41,69"
+morocco,Botola Pro,Morocco,2023-2024,2024-02-11,17:00,2024-02-11T17:00:00Z,Wydad AC,Chabab Mohammedia,2:0,5:2,5,2,7,H,8,"8,37,59,61,77,85,94"
+morocco,Botola Pro,Morocco,2023-2024,2024-02-11,15:00,2024-02-11T15:00:00Z,Youssoufia Berrechid,Renaissance Zemamra,0:0,1:0,1,0,1,H,71,71
+morocco,Botola Pro,Morocco,2023-2024,2024-02-11,17:00,2024-02-11T17:00:00Z,Union Touarga,Mouloudia Oujda,1:0,2:0,2,0,2,H,33,"33,46"
+morocco,Botola Pro,Morocco,2023-2024,2024-02-11,15:00,2024-02-11T15:00:00Z,IR Tanger,Berkane,0:0,0:1,0,1,1,A,48,48
+morocco,Botola Pro,Morocco,2023-2024,2024-02-11,15:00,2024-02-11T15:00:00Z,FAR Rabat,Raja Casablanca,0:0,1:1,1,1,2,D,53,"53,78"
+morocco,Botola Pro,Morocco,2023-2024,2024-02-13,19:00,2024-02-13T19:00:00Z,FUS Rabat,Olympique de Safi,0:0,0:0,0,0,0,D,,
+morocco,Botola Pro,Morocco,2023-2024,2024-02-13,17:00,2024-02-13T17:00:00Z,Moghreb Tetouan,Hassania Agadir,1:0,1:1,1,1,2,D,20,"20,53"
+morocco,Botola Pro,Morocco,2023-2024,2024-02-14,19:00,2024-02-14T19:00:00Z,Jeunesse Sportive Soualem,Wydad AC,1:1,3:1,3,1,4,H,21,"21,31,61,68"
+morocco,Botola Pro,Morocco,2023-2024,2024-02-14,15:00,2024-02-14T15:00:00Z,Renaissance Zemamra,FAR Rabat,0:0,0:1,0,1,1,A,64,64
+morocco,Botola Pro,Morocco,2023-2024,2024-02-14,17:00,2024-02-14T17:00:00Z,Raja Casablanca,Maghreb Fez,1:0,1:0,1,0,1,H,35,35
+morocco,Botola Pro,Morocco,2023-2024,2024-02-14,15:00,2024-02-14T15:00:00Z,Berkane,Union Touarga,0:0,0:0,0,0,0,D,,
+morocco,Botola Pro,Morocco,2023-2024,2024-02-15,17:00,2024-02-15T17:00:00Z,Mouloudia Oujda,IR Tanger,1:1,1:1,1,1,2,D,29,"29,35"
+morocco,Botola Pro,Morocco,2023-2024,2024-02-15,19:00,2024-02-15T19:00:00Z,Chabab Mohammedia,Youssoufia Berrechid,1:1,2:2,2,2,4,D,12,"12,48,93,103"
+morocco,Botola Pro,Morocco,2023-2024,2024-02-16,19:00,2024-02-16T19:00:00Z,Hassania Agadir,FUS Rabat,0:1,1:3,1,3,4,A,31,"31,60,71,97"
+morocco,Botola Pro,Morocco,2023-2024,2024-02-17,15:00,2024-02-17T15:00:00Z,Olympique de Safi,Jeunesse Sportive Soualem,0:0,1:0,1,0,1,H,69,69
+morocco,Botola Pro,Morocco,2023-2024,2024-02-17,17:00,2024-02-17T17:00:00Z,Maghreb Fez,Renaissance Zemamra,1:2,2:3,2,3,5,A,24,"24,37,51,73,91"
+morocco,Botola Pro,Morocco,2023-2024,2024-02-17,17:00,2024-02-17T17:00:00Z,Wydad AC,Berkane,0:0,1:0,1,0,1,H,55,55
+morocco,Botola Pro,Morocco,2023-2024,2024-02-17,19:00,2024-02-17T19:00:00Z,Union Touarga,Raja Casablanca,0:0,0:0,0,0,0,D,,
+morocco,Botola Pro,Morocco,2023-2024,2024-02-18,17:00,2024-02-18T17:00:00Z,FAR Rabat,Mouloudia Oujda,2:0,5:0,5,0,5,H,4,"4,40,54,74,89"
+morocco,Botola Pro,Morocco,2023-2024,2024-02-18,15:00,2024-02-18T15:00:00Z,Youssoufia Berrechid,IR Tanger,0:1,0:1,0,1,1,A,43,43
+morocco,Botola Pro,Morocco,2023-2024,2024-02-18,19:00,2024-02-18T19:00:00Z,Moghreb Tetouan,Chabab Mohammedia,0:0,1:0,1,0,1,H,93,93
+morocco,Botola Pro,Morocco,2023-2024,2024-02-20,18:00,2024-02-20T18:00:00Z,Jeunesse Sportive Soualem,Maghreb Fez,0:0,1:1,1,1,2,D,47,"47,74"
+morocco,Botola Pro,Morocco,2023-2024,2024-02-20,15:00,2024-02-20T15:00:00Z,Raja Casablanca,Hassania Agadir,1:0,2:0,2,0,2,H,46,"46,77"
+morocco,Botola Pro,Morocco,2023-2024,2024-02-21,19:00,2024-02-21T19:00:00Z,Chabab Mohammedia,Olympique de Safi,1:0,1:0,1,0,1,H,32,32
+morocco,Botola Pro,Morocco,2023-2024,2024-02-21,17:00,2024-02-21T17:00:00Z,FUS Rabat,Moghreb Tetouan,1:0,1:1,1,1,2,D,3,"3,75"
+morocco,Botola Pro,Morocco,2023-2024,2024-02-22,17:00,2024-02-22T17:00:00Z,IR Tanger,Union Touarga,0:1,2:1,2,1,3,H,3,"3,59,91"
+morocco,Botola Pro,Morocco,2023-2024,2024-02-22,19:00,2024-02-22T19:00:00Z,Mouloudia Oujda,Youssoufia Berrechid,0:0,1:1,1,1,2,D,49,"49,87"
+morocco,Botola Pro,Morocco,2023-2024,2024-02-24,17:00,2024-02-24T17:00:00Z,Moghreb Tetouan,Raja Casablanca,0:1,1:1,1,1,2,D,7,"7,85"
+morocco,Botola Pro,Morocco,2023-2024,2024-02-24,15:00,2024-02-24T15:00:00Z,FUS Rabat,Jeunesse Sportive Soualem,0:0,1:0,1,0,1,H,76,76
+morocco,Botola Pro,Morocco,2023-2024,2024-02-24,19:00,2024-02-24T19:00:00Z,Olympique de Safi,Renaissance Zemamra,2:0,2:0,2,0,2,H,20,"20,36"
+morocco,Botola Pro,Morocco,2023-2024,2024-02-25,17:00,2024-02-25T17:00:00Z,FAR Rabat,Union Touarga,0:0,3:0,3,0,3,H,63,"63,69,76"
+morocco,Botola Pro,Morocco,2023-2024,2024-02-25,15:00,2024-02-25T15:00:00Z,Hassania Agadir,Chabab Mohammedia,0:0,2:0,2,0,2,H,55,"55,66"
+morocco,Botola Pro,Morocco,2023-2024,2024-02-25,19:00,2024-02-25T19:00:00Z,Maghreb Fez,Mouloudia Oujda,1:0,1:0,1,0,1,H,35,35
+morocco,Botola Pro,Morocco,2023-2024,2024-03-01,17:00,2024-03-01T17:00:00Z,Chabab Mohammedia,FUS Rabat,0:0,0:1,0,1,1,A,68,68
+morocco,Botola Pro,Morocco,2023-2024,2024-03-01,19:00,2024-03-01T19:00:00Z,Union Touarga,Youssoufia Berrechid,2:2,3:2,3,2,5,H,15,"15,19,31,35,84"
+morocco,Botola Pro,Morocco,2023-2024,2024-03-02,19:00,2024-03-02T19:00:00Z,Renaissance Zemamra,Hassania Agadir,1:0,3:0,3,0,3,H,10,"10,49,88"
+morocco,Botola Pro,Morocco,2023-2024,2024-03-02,17:00,2024-03-02T17:00:00Z,IR Tanger,FAR Rabat,0:0,1:2,1,2,3,A,53,"53,81,99"
+morocco,Botola Pro,Morocco,2023-2024,2024-03-03,17:00,2024-03-03T17:00:00Z,Raja Casablanca,Olympique de Safi,0:0,1:0,1,0,1,H,84,84
+morocco,Botola Pro,Morocco,2023-2024,2024-03-03,15:00,2024-03-03T15:00:00Z,Jeunesse Sportive Soualem,Moghreb Tetouan,0:0,1:2,1,2,3,A,62,"62,77,82"
+morocco,Botola Pro,Morocco,2023-2024,2024-03-05,17:00,2024-03-05T17:00:00Z,Renaissance Zemamra,Wydad AC,0:0,0:0,0,0,0,D,,
+morocco,Botola Pro,Morocco,2023-2024,2024-03-06,17:00,2024-03-06T17:00:00Z,Berkane,FAR Rabat,1:2,1:2,1,2,3,A,13,"13,31,46"
+morocco,Botola Pro,Morocco,2023-2024,2024-03-08,18:00,2024-03-08T18:00:00Z,Chabab Mohammedia,Jeunesse Sportive Soualem,0:1,0:1,0,1,1,A,38,38
+morocco,Botola Pro,Morocco,2023-2024,2024-03-09,15:00,2024-03-09T15:00:00Z,Wydad AC,Union Touarga,0:0,0:0,0,0,0,D,,
+morocco,Botola Pro,Morocco,2023-2024,2024-03-09,17:00,2024-03-09T17:00:00Z,Olympique de Safi,Mouloudia Oujda,2:1,3:1,3,1,4,H,20,"20,40,46,85"
+morocco,Botola Pro,Morocco,2023-2024,2024-03-09,19:00,2024-03-09T19:00:00Z,Maghreb Fez,IR Tanger,2:1,2:1,2,1,3,H,5,"5,37,43"
+morocco,Botola Pro,Morocco,2023-2024,2024-03-10,15:00,2024-03-10T15:00:00Z,Hassania Agadir,Berkane,0:0,0:2,0,2,2,A,75,"75,96"
+morocco,Botola Pro,Morocco,2023-2024,2024-03-10,15:00,2024-03-10T15:00:00Z,Moghreb Tetouan,Renaissance Zemamra,0:0,0:1,0,1,1,A,92,92
+morocco,Botola Pro,Morocco,2023-2024,2024-03-10,19:00,2024-03-10T19:00:00Z,Youssoufia Berrechid,FAR Rabat,0:1,0:2,0,2,2,A,38,"38,89"
+morocco,Botola Pro,Morocco,2023-2024,2024-03-10,17:00,2024-03-10T17:00:00Z,FUS Rabat,Raja Casablanca,0:1,0:1,0,1,1,A,27,27
+morocco,Botola Pro,Morocco,2023-2024,2024-03-12,22:00,2024-03-12T22:00:00Z,Wydad AC,IR Tanger,0:2,0:2,0,2,2,A,11,"11,13"
+morocco,Botola Pro,Morocco,2023-2024,2024-03-13,22:00,2024-03-13T22:00:00Z,Youssoufia Berrechid,Berkane,0:0,0:0,0,0,0,D,,
+morocco,Botola Pro,Morocco,2023-2024,2024-03-15,22:00,2024-03-15T22:00:00Z,Union Touarga,Maghreb Fez,0:0,1:0,1,0,1,H,85,85
+morocco,Botola Pro,Morocco,2023-2024,2024-03-16,22:00,2024-03-16T22:00:00Z,FAR Rabat,Olympique de Safi,0:0,1:0,1,0,1,H,55,55
+morocco,Botola Pro,Morocco,2023-2024,2024-03-16,22:00,2024-03-16T22:00:00Z,Renaissance Zemamra,Chabab Mohammedia,0:0,0:0,0,0,0,D,,
+morocco,Botola Pro,Morocco,2023-2024,2024-03-16,22:00,2024-03-16T22:00:00Z,Mouloudia Oujda,Moghreb Tetouan,0:0,0:1,0,1,1,A,98,98
+morocco,Botola Pro,Morocco,2023-2024,2024-03-16,22:00,2024-03-16T22:00:00Z,Raja Casablanca,Jeunesse Sportive Soualem,1:0,3:1,3,1,4,H,44,"44,84,92,96"
+morocco,Botola Pro,Morocco,2023-2024,2024-03-17,22:00,2024-03-17T22:00:00Z,IR Tanger,Hassania Agadir,0:0,0:1,0,1,1,A,94,94
+morocco,Botola Pro,Morocco,2023-2024,2024-03-17,22:00,2024-03-17T22:00:00Z,Youssoufia Berrechid,Wydad AC,0:0,0:0,0,0,0,D,,
+morocco,Botola Pro,Morocco,2023-2024,2024-03-17,22:00,2024-03-17T22:00:00Z,Berkane,FUS Rabat,0:0,2:0,2,0,2,H,72,"72,87"
+morocco,Botola Pro,Morocco,2023-2024,2024-03-20,22:00,2024-03-20T22:00:00Z,Berkane,Maghreb Fez,1:0,2:1,2,1,3,H,17,"17,56,65"
+morocco,Botola Pro,Morocco,2023-2024,2024-03-21,22:00,2024-03-21T22:00:00Z,Mouloudia Oujda,Wydad AC,0:0,0:2,0,2,2,A,70,"70,83"
+morocco,Botola Pro,Morocco,2023-2024,2024-04-13,18:00,2024-04-13T18:00:00Z,Wydad AC,FAR Rabat,0:1,0:1,0,1,1,A,46,46
+morocco,Botola Pro,Morocco,2023-2024,2024-04-13,18:00,2024-04-13T18:00:00Z,FUS Rabat,Union Touarga,1:1,1:1,1,1,2,D,11,"11,27"
+morocco,Botola Pro,Morocco,2023-2024,2024-04-13,20:00,2024-04-13T20:00:00Z,Hassania Agadir,Mouloudia Oujda,1:1,2:2,2,2,4,D,24,"24,42,68,84"
+morocco,Botola Pro,Morocco,2023-2024,2024-04-13,16:00,2024-04-13T16:00:00Z,Maghreb Fez,Youssoufia Berrechid,0:0,0:1,0,1,1,A,70,70
+morocco,Botola Pro,Morocco,2023-2024,2024-04-14,16:00,2024-04-14T16:00:00Z,Olympique de Safi,Berkane,0:0,1:2,1,2,3,A,58,"58,70,88"
+morocco,Botola Pro,Morocco,2023-2024,2024-04-14,18:00,2024-04-14T18:00:00Z,Moghreb Tetouan,IR Tanger,0:0,1:1,1,1,2,D,73,"73,83"
+morocco,Botola Pro,Morocco,2023-2024,2024-04-14,20:00,2024-04-14T20:00:00Z,Chabab Mohammedia,Raja Casablanca,0:1,0:2,0,2,2,A,3,"3,63"
+morocco,Botola Pro,Morocco,2023-2024,2024-04-15,17:00,2024-04-15T17:00:00Z,Jeunesse Sportive Soualem,Renaissance Zemamra,0:0,1:1,1,1,2,D,66,"66,82"
+morocco,Botola Pro,Morocco,2023-2024,2024-04-19,19:00,2024-04-19T19:00:00Z,Youssoufia Berrechid,Olympique de Safi,0:1,0:1,0,1,1,A,33,33
+morocco,Botola Pro,Morocco,2023-2024,2024-04-20,16:00,2024-04-20T16:00:00Z,IR Tanger,FUS Rabat,1:1,2:1,2,1,3,H,27,"27,36,78"
+morocco,Botola Pro,Morocco,2023-2024,2024-04-20,18:00,2024-04-20T18:00:00Z,Mouloudia Oujda,Chabab Mohammedia,0:0,0:0,0,0,0,D,,
+morocco,Botola Pro,Morocco,2023-2024,2024-04-20,20:00,2024-04-20T20:00:00Z,Wydad AC,Hassania Agadir,1:0,1:0,1,0,1,H,24,24
+morocco,Botola Pro,Morocco,2023-2024,2024-04-21,18:00,2024-04-21T18:00:00Z,FAR Rabat,Maghreb Fez,1:1,3:1,3,1,4,H,38,"38,48,79,87"
+morocco,Botola Pro,Morocco,2023-2024,2024-04-21,20:00,2024-04-21T20:00:00Z,Renaissance Zemamra,Raja Casablanca,0:1,1:2,1,2,3,A,1,"1,51,76"
+morocco,Botola Pro,Morocco,2023-2024,2024-04-21,16:00,2024-04-21T16:00:00Z,Union Touarga,Jeunesse Sportive Soualem,0:1,0:1,0,1,1,A,34,34
+morocco,Botola Pro,Morocco,2023-2024,2024-04-26,18:00,2024-04-26T18:00:00Z,Jeunesse Sportive Soualem,Mouloudia Oujda,0:0,0:0,0,0,0,D,,
+morocco,Botola Pro,Morocco,2023-2024,2024-04-27,20:00,2024-04-27T20:00:00Z,Olympique de Safi,IR Tanger,0:0,1:1,1,1,2,D,92,"92,95"
+morocco,Botola Pro,Morocco,2023-2024,2024-04-27,16:00,2024-04-27T16:00:00Z,Chabab Mohammedia,Union Touarga,0:1,0:2,0,2,2,A,46,"46,86"
+morocco,Botola Pro,Morocco,2023-2024,2024-04-27,18:00,2024-04-27T18:00:00Z,Hassania Agadir,FAR Rabat,1:1,2:1,2,1,3,H,3,"3,11,65"
+morocco,Botola Pro,Morocco,2023-2024,2024-04-28,20:00,2024-04-28T20:00:00Z,Moghreb Tetouan,Youssoufia Berrechid,0:0,0:0,0,0,0,D,,
+morocco,Botola Pro,Morocco,2023-2024,2024-04-28,18:00,2024-04-28T18:00:00Z,Maghreb Fez,Wydad AC,0:1,1:1,1,1,2,D,44,"44,78"
+morocco,Botola Pro,Morocco,2023-2024,2024-04-28,16:00,2024-04-28T16:00:00Z,FUS Rabat,Renaissance Zemamra,0:0,0:2,0,2,2,A,88,"88,94"
+morocco,Botola Pro,Morocco,2023-2024,2024-05-07,19:00,2024-05-07T19:00:00Z,Berkane,Moghreb Tetouan,1:1,3:2,3,2,5,H,19,"19,38,51,79,85"
+morocco,Botola Pro,Morocco,2023-2024,2024-05-24,18:00,2024-05-24T18:00:00Z,Raja Casablanca,Berkane,1:0,3:0,3,0,3,H,31,"31,69,82"
+morocco,Botola Pro,Morocco,2023-2024,2024-05-27,19:00,2024-05-27T19:00:00Z,Union Touarga,Moghreb Tetouan,0:0,1:0,1,0,1,H,59,59
+morocco,Botola Pro,Morocco,2023-2024,2024-05-27,17:00,2024-05-27T17:00:00Z,Maghreb Fez,Hassania Agadir,1:1,2:2,2,2,4,D,8,"8,25,62,77"
+morocco,Botola Pro,Morocco,2023-2024,2024-05-28,18:00,2024-05-28T18:00:00Z,IR Tanger,Raja Casablanca,0:0,1:2,1,2,3,A,57,"57,74,85"
+morocco,Botola Pro,Morocco,2023-2024,2024-05-28,18:00,2024-05-28T18:00:00Z,Berkane,Chabab Mohammedia,0:0,2:0,2,0,2,H,59,"59,84"
+morocco,Botola Pro,Morocco,2023-2024,2024-05-28,18:00,2024-05-28T18:00:00Z,Wydad AC,Olympique de Safi,0:0,0:1,0,1,1,A,56,56
+morocco,Botola Pro,Morocco,2023-2024,2024-05-28,18:00,2024-05-28T18:00:00Z,Youssoufia Berrechid,FUS Rabat,0:1,0:5,0,5,5,A,40,"40,49,63,81,95"
+morocco,Botola Pro,Morocco,2023-2024,2024-05-28,18:00,2024-05-28T18:00:00Z,Mouloudia Oujda,Renaissance Zemamra,1:2,1:2,1,2,3,A,18,"18,23,38"
+morocco,Botola Pro,Morocco,2023-2024,2024-05-28,18:00,2024-05-28T18:00:00Z,FAR Rabat,Jeunesse Sportive Soualem,3:1,3:1,3,1,4,H,13,"13,20,47,52"
+morocco,Botola Pro,Morocco,2023-2024,2024-06-01,18:00,2024-06-01T18:00:00Z,Hassania Agadir,Youssoufia Berrechid,2:1,4:1,4,1,5,H,10,"10,19,37,63,91"
+morocco,Botola Pro,Morocco,2023-2024,2024-06-01,18:00,2024-06-01T18:00:00Z,Chabab Mohammedia,Maghreb Fez,0:1,0:2,0,2,2,A,8,"8,88"
+morocco,Botola Pro,Morocco,2023-2024,2024-06-01,18:00,2024-06-01T18:00:00Z,Renaissance Zemamra,IR Tanger,0:1,0:1,0,1,1,A,44,44
+morocco,Botola Pro,Morocco,2023-2024,2024-06-01,18:00,2024-06-01T18:00:00Z,Olympique de Safi,Union Touarga,1:0,1:3,1,3,4,A,13,"13,64,100,107"
+morocco,Botola Pro,Morocco,2023-2024,2024-06-01,18:00,2024-06-01T18:00:00Z,Jeunesse Sportive Soualem,Berkane,1:0,1:2,1,2,3,A,7,"7,78,88"
+morocco,Botola Pro,Morocco,2023-2024,2024-06-01,18:00,2024-06-01T18:00:00Z,FUS Rabat,Mouloudia Oujda,0:0,0:0,0,0,0,D,,
+morocco,Botola Pro,Morocco,2023-2024,2024-06-02,17:00,2024-06-02T17:00:00Z,Moghreb Tetouan,FAR Rabat,2:1,2:2,2,2,4,D,1,"1,27,45,75"
+morocco,Botola Pro,Morocco,2023-2024,2024-06-02,17:00,2024-06-02T17:00:00Z,Raja Casablanca,Wydad AC,0:0,1:0,1,0,1,H,92,92
+morocco,Botola Pro,Morocco,2023-2024,2024-06-13,17:00,2024-06-13T17:00:00Z,Berkane,Renaissance Zemamra,0:0,1:2,1,2,3,A,61,"61,68,95"
+morocco,Botola Pro,Morocco,2023-2024,2024-06-14,17:00,2024-06-14T17:00:00Z,Maghreb Fez,Olympique de Safi,0:1,0:1,0,1,1,A,45,45
+morocco,Botola Pro,Morocco,2023-2024,2024-06-14,17:00,2024-06-14T17:00:00Z,Wydad AC,Moghreb Tetouan,0:0,1:0,1,0,1,H,97,97
+morocco,Botola Pro,Morocco,2023-2024,2024-06-14,17:00,2024-06-14T17:00:00Z,Youssoufia Berrechid,Jeunesse Sportive Soualem,0:1,2:3,2,3,5,A,45,"45,57,60,75,86"
+morocco,Botola Pro,Morocco,2023-2024,2024-06-14,17:00,2024-06-14T17:00:00Z,Union Touarga,Hassania Agadir,1:1,3:3,3,3,6,D,15,"15,38,51,63,70,80"
+morocco,Botola Pro,Morocco,2023-2024,2024-06-14,17:00,2024-06-14T17:00:00Z,Mouloudia Oujda,Raja Casablanca,0:2,0:3,0,3,3,A,34,"34,46,64"
+morocco,Botola Pro,Morocco,2023-2024,2024-06-14,17:00,2024-06-14T17:00:00Z,IR Tanger,Chabab Mohammedia,0:0,0:0,0,0,0,D,,
+morocco,Botola Pro,Morocco,2023-2024,2024-06-14,17:00,2024-06-14T17:00:00Z,FAR Rabat,FUS Rabat,0:0,2:0,2,0,2,H,59,"59,90"
+morocco,Botola Pro,Morocco,2024-2025,2024-08-30,18:00,2024-08-30T18:00:00Z,Chabab Mohammedia,FAR Rabat,0:1,0:5,0,5,5,A,31,"31,48,67,84,88"
+morocco,Botola Pro,Morocco,2024-2025,2024-08-30,16:00,2024-08-30T16:00:00Z,Difaa El Jadidi,Jeunesse Sportive Soualem,0:1,1:1,1,1,2,D,2,"2,70"
+morocco,Botola Pro,Morocco,2024-2025,2024-08-30,20:00,2024-08-30T20:00:00Z,Union Touarga,FUS Rabat,1:1,2:2,2,2,4,D,34,"34,39,51,87"
+morocco,Botola Pro,Morocco,2024-2025,2024-08-30,20:00,2024-08-30T20:00:00Z,Maghreb Fez,Wydad AC,0:0,1:0,1,0,1,H,94,94
+morocco,Botola Pro,Morocco,2024-2025,2024-08-31,18:00,2024-08-31T18:00:00Z,COD Meknes,Renaissance Zemamra,0:1,1:1,1,1,2,D,24,"24,75"
+morocco,Botola Pro,Morocco,2024-2025,2024-08-31,16:00,2024-08-31T16:00:00Z,Raja Casablanca,Berkane,0:0,0:1,0,1,1,A,70,70
+morocco,Botola Pro,Morocco,2024-2025,2024-08-31,18:00,2024-08-31T18:00:00Z,Moghreb Tetouan,Olympique de Safi,0:0,0:0,0,0,0,D,,
+morocco,Botola Pro,Morocco,2024-2025,2024-08-31,20:00,2024-08-31T20:00:00Z,Hassania Agadir,IR Tanger,0:1,0:1,0,1,1,A,30,30
+morocco,Botola Pro,Morocco,2024-2025,2024-09-14,15:00,2024-09-14T15:00:00Z,Maghreb Fez,Union Touarga,1:1,1:2,1,2,3,A,47,"47,50,58"
+morocco,Botola Pro,Morocco,2024-2025,2024-09-14,17:00,2024-09-14T17:00:00Z,Wydad AC,Moghreb Tetouan,0:0,1:0,1,0,1,H,96,96
+morocco,Botola Pro,Morocco,2024-2025,2024-09-15,19:00,2024-09-15T19:00:00Z,FUS Rabat,Chabab Mohammedia,3:0,4:0,4,0,4,H,12,"12,19,24,57"
+morocco,Botola Pro,Morocco,2024-2025,2024-09-15,15:00,2024-09-15T15:00:00Z,Jeunesse Sportive Soualem,Hassania Agadir,0:1,0:1,0,1,1,A,22,22
+morocco,Botola Pro,Morocco,2024-2025,2024-09-15,17:00,2024-09-15T17:00:00Z,Renaissance Zemamra,Difaa El Jadidi,1:1,1:2,1,2,3,A,24,"24,39,75"
+morocco,Botola Pro,Morocco,2024-2025,2024-09-20,19:00,2024-09-20T19:00:00Z,Moghreb Tetouan,Maghreb Fez,0:0,1:1,1,1,2,D,67,"67,98"
+morocco,Botola Pro,Morocco,2024-2025,2024-09-20,17:00,2024-09-20T17:00:00Z,Union Touarga,Wydad AC,1:1,1:1,1,1,2,D,16,"16,37"
+morocco,Botola Pro,Morocco,2024-2025,2024-09-21,17:00,2024-09-21T17:00:00Z,Hassania Agadir,Renaissance Zemamra,0:0,0:1,0,1,1,A,51,51
+morocco,Botola Pro,Morocco,2024-2025,2024-09-22,17:00,2024-09-22T17:00:00Z,Chabab Mohammedia,Olympique de Safi,0:0,1:2,1,2,3,A,57,"57,63,75"
+morocco,Botola Pro,Morocco,2024-2025,2024-09-22,15:00,2024-09-22T15:00:00Z,COD Meknes,Jeunesse Sportive Soualem,0:0,0:2,0,2,2,A,49,"49,95"
+morocco,Botola Pro,Morocco,2024-2025,2024-09-25,17:00,2024-09-25T17:00:00Z,IR Tanger,Raja Casablanca,3:0,3:1,3,1,4,H,5,"5,10,44,79"
+morocco,Botola Pro,Morocco,2024-2025,2024-09-25,15:00,2024-09-25T15:00:00Z,Olympique de Safi,Berkane,0:1,0:2,0,2,2,A,37,"37,49"
+morocco,Botola Pro,Morocco,2024-2025,2024-09-25,19:00,2024-09-25T19:00:00Z,FAR Rabat,COD Meknes,3:0,4:0,4,0,4,H,27,"27,34,43,56"
+morocco,Botola Pro,Morocco,2024-2025,2024-09-27,17:00,2024-09-27T17:00:00Z,Maghreb Fez,Hassania Agadir,1:0,1:0,1,0,1,H,10,10
+morocco,Botola Pro,Morocco,2024-2025,2024-09-28,15:00,2024-09-28T15:00:00Z,Renaissance Zemamra,Chabab Mohammedia,1:0,3:0,3,0,3,H,14,"14,50,71"
+morocco,Botola Pro,Morocco,2024-2025,2024-09-28,17:00,2024-09-28T17:00:00Z,Wydad AC,Difaa El Jadidi,1:1,4:1,4,1,5,H,39,"39,47,51,70,95"
+morocco,Botola Pro,Morocco,2024-2025,2024-09-28,19:00,2024-09-28T19:00:00Z,Jeunesse Sportive Soualem,Union Touarga,0:0,0:0,0,0,0,D,,
+morocco,Botola Pro,Morocco,2024-2025,2024-09-29,15:00,2024-09-29T15:00:00Z,Moghreb Tetouan,COD Meknes,1:0,1:1,1,1,2,D,40,"40,66"
+morocco,Botola Pro,Morocco,2024-2025,2024-09-29,17:00,2024-09-29T17:00:00Z,FUS Rabat,IR Tanger,0:0,0:0,0,0,0,D,,
+morocco,Botola Pro,Morocco,2024-2025,2024-09-29,17:05,2024-09-29T17:05:00Z,FAR Rabat,Berkane,1:0,1:1,1,1,2,D,19,"19,53"
+morocco,Botola Pro,Morocco,2024-2025,2024-09-29,19:00,2024-09-29T19:00:00Z,Olympique de Safi,Raja Casablanca,2:1,2:3,2,3,5,A,21,"21,32,39,72,90"
+morocco,Botola Pro,Morocco,2024-2025,2024-10-02,19:00,2024-10-02T19:00:00Z,Berkane,IR Tanger,0:0,0:0,0,0,0,D,,
+morocco,Botola Pro,Morocco,2024-2025,2024-10-02,17:00,2024-10-02T17:00:00Z,Raja Casablanca,FUS Rabat,0:0,1:0,1,0,1,H,62,62
+morocco,Botola Pro,Morocco,2024-2025,2024-10-02,15:00,2024-10-02T15:00:00Z,Difaa El Jadidi,FAR Rabat,1:0,1:0,1,0,1,H,30,30
+morocco,Botola Pro,Morocco,2024-2025,2024-10-04,17:00,2024-10-04T17:00:00Z,Union Touarga,Moghreb Tetouan,0:0,1:0,1,0,1,H,68,68
+morocco,Botola Pro,Morocco,2024-2025,2024-10-04,19:00,2024-10-04T19:00:00Z,Chabab Mohammedia,Jeunesse Sportive Soualem,0:0,0:0,0,0,0,D,,
+morocco,Botola Pro,Morocco,2024-2025,2024-10-05,19:00,2024-10-05T19:00:00Z,Hassania Agadir,Wydad AC,0:0,1:1,1,1,2,D,51,"51,69"
+morocco,Botola Pro,Morocco,2024-2025,2024-10-05,17:00,2024-10-05T17:00:00Z,COD Meknes,Maghreb Fez,1:0,2:0,2,0,2,H,45,"45,84"
+morocco,Botola Pro,Morocco,2024-2025,2024-10-06,19:00,2024-10-06T19:00:00Z,Berkane,FUS Rabat,0:0,0:1,0,1,1,A,66,66
+morocco,Botola Pro,Morocco,2024-2025,2024-10-06,17:00,2024-10-06T17:00:00Z,Raja Casablanca,Renaissance Zemamra,0:0,2:0,2,0,2,H,54,"54,59"
+morocco,Botola Pro,Morocco,2024-2025,2024-10-06,17:00,2024-10-06T17:00:00Z,IR Tanger,FAR Rabat,1:0,1:1,1,1,2,D,4,"4,82"
+morocco,Botola Pro,Morocco,2024-2025,2024-10-06,15:00,2024-10-06T15:00:00Z,Difaa El Jadidi,Olympique de Safi,1:2,1:2,1,2,3,A,6,"6,20,42"
+morocco,Botola Pro,Morocco,2024-2025,2024-10-18,19:00,2024-10-18T19:00:00Z,Jeunesse Sportive Soualem,Raja Casablanca,0:0,2:1,2,1,3,H,50,"50,63,93"
+morocco,Botola Pro,Morocco,2024-2025,2024-10-18,17:00,2024-10-18T17:00:00Z,Renaissance Zemamra,Berkane,0:2,1:3,1,3,4,A,46,"46,49,54,59"
+morocco,Botola Pro,Morocco,2024-2025,2024-10-18,17:00,2024-10-18T17:00:00Z,FAR Rabat,FUS Rabat,0:0,1:0,1,0,1,H,51,51
+morocco,Botola Pro,Morocco,2024-2025,2024-10-19,15:00,2024-10-19T15:00:00Z,Maghreb Fez,Difaa El Jadidi,0:0,1:0,1,0,1,H,84,84
+morocco,Botola Pro,Morocco,2024-2025,2024-10-19,19:00,2024-10-19T19:00:00Z,Wydad AC,Chabab Mohammedia,1:0,3:2,3,2,5,H,22,"22,51,66,68,82"
+morocco,Botola Pro,Morocco,2024-2025,2024-10-19,15:00,2024-10-19T15:00:00Z,Union Touarga,COD Meknes,0:0,0:0,0,0,0,D,,
+morocco,Botola Pro,Morocco,2024-2025,2024-10-19,17:00,2024-10-19T17:00:00Z,Moghreb Tetouan,Hassania Agadir,0:1,0:2,0,2,2,A,49,"49,93"
+morocco,Botola Pro,Morocco,2024-2025,2024-10-20,19:00,2024-10-20T19:00:00Z,Olympique de Safi,IR Tanger,0:1,2:3,2,3,5,A,41,"41,52,58,70,93"
+morocco,Botola Pro,Morocco,2024-2025,2024-10-22,17:00,2024-10-22T17:00:00Z,Difaa El Jadidi,Moghreb Tetouan,1:0,1:0,1,0,1,H,10,10
+morocco,Botola Pro,Morocco,2024-2025,2024-10-22,15:00,2024-10-22T15:00:00Z,Hassania Agadir,Union Touarga,0:1,2:1,2,1,3,H,15,"15,58,86"
+morocco,Botola Pro,Morocco,2024-2025,2024-10-22,19:00,2024-10-22T19:00:00Z,Raja Casablanca,FAR Rabat,0:0,0:0,0,0,0,D,,
+morocco,Botola Pro,Morocco,2024-2025,2024-10-22,15:00,2024-10-22T15:00:00Z,Chabab Mohammedia,Maghreb Fez,0:0,0:1,0,1,1,A,56,56
+morocco,Botola Pro,Morocco,2024-2025,2024-10-23,15:00,2024-10-23T15:00:00Z,FUS Rabat,Olympique de Safi,1:0,3:0,3,0,3,H,45,"45,62,95"
+morocco,Botola Pro,Morocco,2024-2025,2024-10-23,17:00,2024-10-23T17:00:00Z,Berkane,Jeunesse Sportive Soualem,1:0,1:0,1,0,1,H,47,47
+morocco,Botola Pro,Morocco,2024-2025,2024-10-23,19:00,2024-10-23T19:00:00Z,IR Tanger,Renaissance Zemamra,0:0,0:1,0,1,1,A,94,94
+morocco,Botola Pro,Morocco,2024-2025,2024-10-23,15:00,2024-10-23T15:00:00Z,COD Meknes,Wydad AC,0:0,2:0,2,0,2,H,57,"57,75"
+morocco,Botola Pro,Morocco,2024-2025,2024-10-25,19:00,2024-10-25T19:00:00Z,Moghreb Tetouan,Chabab Mohammedia,1:0,3:0,3,0,3,H,35,"35,52,94"
+morocco,Botola Pro,Morocco,2024-2025,2024-10-25,17:00,2024-10-25T17:00:00Z,Maghreb Fez,Raja Casablanca,0:0,0:0,0,0,0,D,,
+morocco,Botola Pro,Morocco,2024-2025,2024-10-26,15:00,2024-10-26T15:00:00Z,Union Touarga,Difaa El Jadidi,1:1,2:2,2,2,4,D,1,"1,50,78,98"
+morocco,Botola Pro,Morocco,2024-2025,2024-10-26,19:00,2024-10-26T19:00:00Z,Wydad AC,Berkane,0:0,0:1,0,1,1,A,75,75
+morocco,Botola Pro,Morocco,2024-2025,2024-10-26,17:00,2024-10-26T17:00:00Z,FAR Rabat,Olympique de Safi,1:0,1:1,1,1,2,D,27,"27,67"
+morocco,Botola Pro,Morocco,2024-2025,2024-10-26,17:00,2024-10-26T17:00:00Z,Hassania Agadir,COD Meknes,2:0,3:0,3,0,3,H,36,"36,44,68"
+morocco,Botola Pro,Morocco,2024-2025,2024-10-27,17:00,2024-10-27T17:00:00Z,Jeunesse Sportive Soualem,IR Tanger,0:1,2:1,2,1,3,H,16,"16,55,57"
+morocco,Botola Pro,Morocco,2024-2025,2024-10-27,15:00,2024-10-27T15:00:00Z,Renaissance Zemamra,FUS Rabat,2:1,3:1,3,1,4,H,6,"6,13,37,99"
+morocco,Botola Pro,Morocco,2024-2025,2024-11-01,15:00,2024-11-01T15:00:00Z,Olympique de Safi,Jeunesse Sportive Soualem,0:0,1:0,1,0,1,H,56,56
+morocco,Botola Pro,Morocco,2024-2025,2024-11-02,19:00,2024-11-02T19:00:00Z,Difaa El Jadidi,Hassania Agadir,1:0,2:0,2,0,2,H,41,"41,98"
+morocco,Botola Pro,Morocco,2024-2025,2024-11-02,15:00,2024-11-02T15:00:00Z,Raja Casablanca,COD Meknes,0:0,0:0,0,0,0,D,,
+morocco,Botola Pro,Morocco,2024-2025,2024-11-02,17:00,2024-11-02T17:00:00Z,Chabab Mohammedia,Union Touarga,0:2,0:3,0,3,3,A,17,"17,49,71"
+morocco,Botola Pro,Morocco,2024-2025,2024-11-02,15:00,2024-11-02T15:00:00Z,Berkane,Moghreb Tetouan,1:1,2:1,2,1,3,H,12,"12,43,63"
+morocco,Botola Pro,Morocco,2024-2025,2024-11-03,19:00,2024-11-03T19:00:00Z,IR Tanger,Maghreb Fez,1:0,1:1,1,1,2,D,32,"32,80"
+morocco,Botola Pro,Morocco,2024-2025,2024-11-03,17:00,2024-11-03T17:00:00Z,FUS Rabat,Wydad AC,0:0,0:1,0,1,1,A,88,88
+morocco,Botola Pro,Morocco,2024-2025,2024-11-03,15:00,2024-11-03T15:00:00Z,FAR Rabat,Renaissance Zemamra,0:0,1:0,1,0,1,H,53,53
+morocco,Botola Pro,Morocco,2024-2025,2024-11-08,19:00,2024-11-08T19:00:00Z,COD Meknes,Difaa El Jadidi,2:0,3:0,3,0,3,H,18,"18,29,78"
+morocco,Botola Pro,Morocco,2024-2025,2024-11-08,17:00,2024-11-08T17:00:00Z,Jeunesse Sportive Soualem,FUS Rabat,1:1,1:1,1,1,2,D,5,"5,26"
+morocco,Botola Pro,Morocco,2024-2025,2024-11-09,17:00,2024-11-09T17:00:00Z,Maghreb Fez,FAR Rabat,0:0,1:0,1,0,1,H,86,86
+morocco,Botola Pro,Morocco,2024-2025,2024-11-09,19:00,2024-11-09T19:00:00Z,Wydad AC,IR Tanger,1:1,2:2,2,2,4,D,31,"31,48,53,84"
+morocco,Botola Pro,Morocco,2024-2025,2024-11-09,15:00,2024-11-09T15:00:00Z,Renaissance Zemamra,Olympique de Safi,1:1,2:1,2,1,3,H,20,"20,49,80"
+morocco,Botola Pro,Morocco,2024-2025,2024-11-09,19:00,2024-11-09T19:00:00Z,Moghreb Tetouan,Raja Casablanca,0:0,0:0,0,0,0,D,,
+morocco,Botola Pro,Morocco,2024-2025,2024-11-10,17:00,2024-11-10T17:00:00Z,Union Touarga,Berkane,0:0,0:1,0,1,1,A,92,92
+morocco,Botola Pro,Morocco,2024-2025,2024-11-10,15:00,2024-11-10T15:00:00Z,Hassania Agadir,Chabab Mohammedia,2:1,2:1,2,1,3,H,14,"14,21,30"
+morocco,Botola Pro,Morocco,2024-2025,2024-11-22,19:00,2024-11-22T19:00:00Z,Olympique de Safi,COD Meknes,0:0,3:0,3,0,3,H,50,"50,80,98"
+morocco,Botola Pro,Morocco,2024-2025,2024-11-22,17:00,2024-11-22T17:00:00Z,FAR Rabat,Union Touarga,1:1,1:1,1,1,2,D,6,"6,8"
+morocco,Botola Pro,Morocco,2024-2025,2024-11-22,17:00,2024-11-22T17:00:00Z,Raja Casablanca,Wydad AC,0:0,1:1,1,1,2,D,53,"53,78"
+morocco,Botola Pro,Morocco,2024-2025,2024-11-23,15:00,2024-11-23T15:00:00Z,IR Tanger,Moghreb Tetouan,0:2,1:2,1,2,3,A,12,"12,19,55"
+morocco,Botola Pro,Morocco,2024-2025,2024-11-23,19:00,2024-11-23T19:00:00Z,Berkane,Hassania Agadir,1:0,2:1,2,1,3,H,47,"47,50,89"
+morocco,Botola Pro,Morocco,2024-2025,2024-11-24,17:00,2024-11-24T17:00:00Z,Chabab Mohammedia,Difaa El Jadidi,0:2,1:4,1,4,5,A,8,"8,32,56,76,82"
+morocco,Botola Pro,Morocco,2024-2025,2024-11-24,15:00,2024-11-24T15:00:00Z,Renaissance Zemamra,Jeunesse Sportive Soualem,0:0,0:0,0,0,0,D,,
+morocco,Botola Pro,Morocco,2024-2025,2024-11-25,19:00,2024-11-25T19:00:00Z,FUS Rabat,Maghreb Fez,0:1,1:1,1,1,2,D,33,"33,49"
+morocco,Botola Pro,Morocco,2024-2025,2024-11-29,17:00,2024-11-29T17:00:00Z,Union Touarga,IR Tanger,1:1,3:1,3,1,4,H,28,"28,32,52,55"
+morocco,Botola Pro,Morocco,2024-2025,2024-11-29,19:00,2024-11-29T19:00:00Z,Wydad AC,Olympique de Safi,1:0,1:0,1,0,1,H,4,4
+morocco,Botola Pro,Morocco,2024-2025,2024-11-30,17:00,2024-11-30T17:00:00Z,COD Meknes,Chabab Mohammedia,1:0,1:1,1,1,2,D,34,"34,81"
+morocco,Botola Pro,Morocco,2024-2025,2024-11-30,15:00,2024-11-30T15:00:00Z,Jeunesse Sportive Soualem,FAR Rabat,0:1,0:3,0,3,3,A,6,"6,77,88"
+morocco,Botola Pro,Morocco,2024-2025,2024-11-30,19:00,2024-11-30T19:00:00Z,Moghreb Tetouan,FUS Rabat,0:0,0:2,0,2,2,A,73,"73,97"
+morocco,Botola Pro,Morocco,2024-2025,2024-12-01,17:00,2024-12-01T17:00:00Z,Difaa El Jadidi,Berkane,0:1,1:1,1,1,2,D,24,"24,52"
+morocco,Botola Pro,Morocco,2024-2025,2024-12-01,19:00,2024-12-01T19:00:00Z,Maghreb Fez,Renaissance Zemamra,0:1,0:1,0,1,1,A,1,1
+morocco,Botola Pro,Morocco,2024-2025,2024-12-01,15:00,2024-12-01T15:00:00Z,Hassania Agadir,Raja Casablanca,1:1,1:3,1,3,4,A,12,"12,34,56,90"
+morocco,Botola Pro,Morocco,2024-2025,2024-12-06,19:00,2024-12-06T19:00:00Z,FUS Rabat,Difaa El Jadidi,1:1,3:3,3,3,6,D,32,"32,46,50,76,79,89"
+morocco,Botola Pro,Morocco,2024-2025,2024-12-07,16:00,2024-12-07T16:00:00Z,Olympique de Safi,Hassania Agadir,0:0,0:0,0,0,0,D,,
+morocco,Botola Pro,Morocco,2024-2025,2024-12-08,15:00,2024-12-08T15:00:00Z,Renaissance Zemamra,Moghreb Tetouan,2:0,2:0,2,0,2,H,10,"10,44"
+morocco,Botola Pro,Morocco,2024-2025,2024-12-08,14:00,2024-12-08T14:00:00Z,IR Tanger,Chabab Mohammedia,0:1,1:1,1,1,2,D,36,"36,58"
+morocco,Botola Pro,Morocco,2024-2025,2024-12-08,17:00,2024-12-08T17:00:00Z,Jeunesse Sportive Soualem,Maghreb Fez,0:1,0:2,0,2,2,A,8,"8,68"
+morocco,Botola Pro,Morocco,2024-2025,2024-12-13,19:00,2024-12-13T19:00:00Z,Hassania Agadir,FUS Rabat,0:1,0:1,0,1,1,A,21,21
+morocco,Botola Pro,Morocco,2024-2025,2024-12-14,17:00,2024-12-14T17:00:00Z,Wydad AC,Jeunesse Sportive Soualem,2:0,3:0,3,0,3,H,5,"5,31,62"
+morocco,Botola Pro,Morocco,2024-2025,2024-12-14,15:00,2024-12-14T15:00:00Z,COD Meknes,IR Tanger,0:0,1:0,1,0,1,H,80,80
+morocco,Botola Pro,Morocco,2024-2025,2024-12-14,19:00,2024-12-14T19:00:00Z,Union Touarga,Renaissance Zemamra,0:0,0:0,0,0,0,D,,
+morocco,Botola Pro,Morocco,2024-2025,2024-12-15,15:00,2024-12-15T15:00:00Z,Maghreb Fez,Olympique de Safi,0:0,0:1,0,1,1,A,98,98
+morocco,Botola Pro,Morocco,2024-2025,2024-12-19,19:00,2024-12-19T19:00:00Z,Raja Casablanca,Union Touarga,0:1,2:1,2,1,3,H,33,"33,63,68"
+morocco,Botola Pro,Morocco,2024-2025,2024-12-19,15:00,2024-12-19T15:00:00Z,Berkane,COD Meknes,1:0,3:0,3,0,3,H,48,"48,81,83"
+morocco,Botola Pro,Morocco,2024-2025,2024-12-19,17:00,2024-12-19T17:00:00Z,FAR Rabat,Wydad AC,1:2,2:2,2,2,4,D,4,"4,14,18,49"
+morocco,Botola Pro,Morocco,2024-2025,2024-12-21,15:00,2024-12-21T15:00:00Z,IR Tanger,Difaa El Jadidi,1:0,1:1,1,1,2,D,17,"17,97"
+morocco,Botola Pro,Morocco,2024-2025,2024-12-21,15:00,2024-12-21T15:00:00Z,Jeunesse Sportive Soualem,Moghreb Tetouan,0:0,2:0,2,0,2,H,63,"63,94"
+morocco,Botola Pro,Morocco,2024-2025,2024-12-22,15:00,2024-12-22T15:00:00Z,Olympique de Safi,Union Touarga,2:0,2:1,2,1,3,H,19,"19,39,74"
+morocco,Botola Pro,Morocco,2024-2025,2024-12-22,15:00,2024-12-22T15:00:00Z,Raja Casablanca,Chabab Mohammedia,2:0,3:0,3,0,3,H,26,"26,36,60"
+morocco,Botola Pro,Morocco,2024-2025,2024-12-22,19:00,2024-12-22T19:00:00Z,FAR Rabat,Hassania Agadir,2:1,2:1,2,1,3,H,23,"23,41,43"
+morocco,Botola Pro,Morocco,2024-2025,2024-12-22,17:00,2024-12-22T17:00:00Z,Berkane,Maghreb Fez,1:0,2:0,2,0,2,H,48,"48,53"
+morocco,Botola Pro,Morocco,2024-2025,2024-12-23,17:00,2024-12-23T17:00:00Z,Renaissance Zemamra,Wydad AC,0:0,0:0,0,0,0,D,,
+morocco,Botola Pro,Morocco,2024-2025,2024-12-23,19:00,2024-12-23T19:00:00Z,FUS Rabat,COD Meknes,3:1,5:1,5,1,6,H,22,"22,25,30,35,62,95"
+morocco,Botola Pro,Morocco,2024-2025,2024-12-25,15:00,2024-12-25T15:00:00Z,Chabab Mohammedia,Berkane,0:0,0:2,0,2,2,A,79,"79,90"
+morocco,Botola Pro,Morocco,2024-2025,2024-12-25,19:00,2024-12-25T19:00:00Z,Difaa El Jadidi,Raja Casablanca,1:0,2:0,2,0,2,H,46,"46,85"
+morocco,Botola Pro,Morocco,2024-2025,2024-12-25,17:00,2024-12-25T17:00:00Z,Moghreb Tetouan,FAR Rabat,0:0,1:2,1,2,3,A,48,"48,60,63"
+morocco,Botola Pro,Morocco,2024-2025,2024-12-28,19:00,2024-12-28T19:00:00Z,Wydad AC,Maghreb Fez,1:1,1:4,1,4,5,A,21,"21,39,76,82,99"
+morocco,Botola Pro,Morocco,2024-2025,2024-12-28,15:00,2024-12-28T15:00:00Z,IR Tanger,Hassania Agadir,1:0,1:0,1,0,1,H,14,14
+morocco,Botola Pro,Morocco,2024-2025,2024-12-28,15:00,2024-12-28T15:00:00Z,Renaissance Zemamra,COD Meknes,2:1,3:2,3,2,5,H,13,"13,15,31,74,81"
+morocco,Botola Pro,Morocco,2024-2025,2024-12-28,17:00,2024-12-28T17:00:00Z,FUS Rabat,Union Touarga,1:0,2:0,2,0,2,H,20,"20,94"
+morocco,Botola Pro,Morocco,2024-2025,2024-12-29,15:00,2024-12-29T15:00:00Z,Olympique de Safi,Moghreb Tetouan,0:0,1:0,1,0,1,H,61,61
+morocco,Botola Pro,Morocco,2024-2025,2024-12-29,15:00,2024-12-29T15:00:00Z,Jeunesse Sportive Soualem,Difaa El Jadidi,0:0,2:0,2,0,2,H,69,"69,83"
+morocco,Botola Pro,Morocco,2024-2025,2024-12-29,17:00,2024-12-29T17:00:00Z,FAR Rabat,Chabab Mohammedia,2:0,2:0,2,0,2,H,31,"31,37"
+morocco,Botola Pro,Morocco,2024-2025,2024-12-29,19:00,2024-12-29T19:00:00Z,Berkane,Raja Casablanca,1:0,2:0,2,0,2,H,9,"9,79"
+morocco,Botola Pro,Morocco,2024-2025,2025-01-03,19:00,2025-01-03T19:00:00Z,Chabab Mohammedia,FUS Rabat,0:0,0:2,0,2,2,A,69,"69,81"
+morocco,Botola Pro,Morocco,2024-2025,2025-01-04,17:00,2025-01-04T17:00:00Z,Moghreb Tetouan,Wydad AC,0:2,1:2,1,2,3,A,17,"17,29,56"
+morocco,Botola Pro,Morocco,2024-2025,2025-01-04,15:00,2025-01-04T15:00:00Z,Hassania Agadir,Jeunesse Sportive Soualem,3:0,3:1,3,1,4,H,9,"9,27,34,88"
+morocco,Botola Pro,Morocco,2024-2025,2025-01-05,17:00,2025-01-05T17:00:00Z,Difaa El Jadidi,Renaissance Zemamra,0:2,0:3,0,3,3,A,43,"43,47,50"
+morocco,Botola Pro,Morocco,2024-2025,2025-01-05,15:00,2025-01-05T15:00:00Z,Union Touarga,Maghreb Fez,0:0,0:3,0,3,3,A,50,"50,54,66"
+morocco,Botola Pro,Morocco,2024-2025,2025-01-11,15:00,2025-01-11T15:00:00Z,Jeunesse Sportive Soualem,COD Meknes,0:0,1:1,1,1,2,D,87,"87,95"
+morocco,Botola Pro,Morocco,2024-2025,2025-01-11,17:00,2025-01-11T17:00:00Z,Olympique de Safi,Chabab Mohammedia,2:0,2:1,2,1,3,H,1,"1,47,50"
+morocco,Botola Pro,Morocco,2024-2025,2025-01-12,19:00,2025-01-12T19:00:00Z,Wydad AC,Union Touarga,1:1,2:1,2,1,3,H,17,"17,23,88"
+morocco,Botola Pro,Morocco,2024-2025,2025-01-12,15:00,2025-01-12T15:00:00Z,Renaissance Zemamra,Hassania Agadir,0:0,2:0,2,0,2,H,51,"51,85"
+morocco,Botola Pro,Morocco,2024-2025,2025-01-12,17:00,2025-01-12T17:00:00Z,Maghreb Fez,Moghreb Tetouan,2:1,2:1,2,1,3,H,20,"20,24,29"
+morocco,Botola Pro,Morocco,2024-2025,2025-01-17,19:00,2025-01-17T19:00:00Z,COD Meknes,Moghreb Tetouan,1:0,1:0,1,0,1,H,9,9
+morocco,Botola Pro,Morocco,2024-2025,2025-01-18,19:00,2025-01-18T19:00:00Z,Union Touarga,Jeunesse Sportive Soualem,2:0,3:1,3,1,4,H,31,"31,33,88,92"
+morocco,Botola Pro,Morocco,2024-2025,2025-01-18,15:00,2025-01-18T15:00:00Z,IR Tanger,FUS Rabat,1:0,1:0,1,0,1,H,37,37
+morocco,Botola Pro,Morocco,2024-2025,2025-01-18,17:00,2025-01-18T17:00:00Z,Chabab Mohammedia,Renaissance Zemamra,0:1,0:1,0,1,1,A,23,23
+morocco,Botola Pro,Morocco,2024-2025,2025-01-19,18:00,2025-01-19T18:00:00Z,Difaa El Jadidi,Wydad AC,0:1,0:2,0,2,2,A,37,"37,61"
+morocco,Botola Pro,Morocco,2024-2025,2025-01-19,14:00,2025-01-19T14:00:00Z,Hassania Agadir,Maghreb Fez,2:0,2:2,2,2,4,D,1,"1,46,83,96"
+morocco,Botola Pro,Morocco,2024-2025,2025-01-23,15:00,2025-01-23T15:00:00Z,COD Meknes,FAR Rabat,0:1,2:2,2,2,4,D,4,"4,60,88,92"
+morocco,Botola Pro,Morocco,2024-2025,2025-01-23,17:00,2025-01-23T17:00:00Z,Raja Casablanca,IR Tanger,0:0,1:1,1,1,2,D,72,"72,94"
+morocco,Botola Pro,Morocco,2024-2025,2025-01-23,19:00,2025-01-23T19:00:00Z,Berkane,Olympique de Safi,1:0,2:2,2,2,4,D,33,"33,73,76,92"
+morocco,Botola Pro,Morocco,2024-2025,2025-01-26,15:00,2025-01-26T15:00:00Z,IR Tanger,Berkane,0:1,1:3,1,3,4,A,18,"18,67,89,91"
+morocco,Botola Pro,Morocco,2024-2025,2025-01-26,19:00,2025-01-26T19:00:00Z,FUS Rabat,Raja Casablanca,0:1,2:1,2,1,3,H,42,"42,58,84"
+morocco,Botola Pro,Morocco,2024-2025,2025-01-26,17:00,2025-01-26T17:00:00Z,FAR Rabat,Difaa El Jadidi,0:0,1:0,1,0,1,H,90,90
+morocco,Botola Pro,Morocco,2024-2025,2025-01-30,19:00,2025-01-30T19:00:00Z,Berkane,FAR Rabat,1:0,2:0,2,0,2,H,26,"26,56"
+morocco,Botola Pro,Morocco,2024-2025,2025-01-30,17:00,2025-01-30T17:00:00Z,Raja Casablanca,Olympique de Safi,1:0,1:1,1,1,2,D,40,"40,78"
+morocco,Botola Pro,Morocco,2024-2025,2025-02-07,19:00,2025-02-07T19:00:00Z,Jeunesse Sportive Soualem,Chabab Mohammedia,1:1,1:1,1,1,2,D,1,"1,36"
+morocco,Botola Pro,Morocco,2024-2025,2025-02-07,17:00,2025-02-07T17:00:00Z,Moghreb Tetouan,Union Touarga,0:0,1:1,1,1,2,D,78,"78,84"
+morocco,Botola Pro,Morocco,2024-2025,2025-02-08,17:00,2025-02-08T17:00:00Z,FAR Rabat,IR Tanger,1:0,3:2,3,2,5,H,46,"46,49,64,84,97"
+morocco,Botola Pro,Morocco,2024-2025,2025-02-08,15:00,2025-02-08T15:00:00Z,Maghreb Fez,COD Meknes,1:1,1:3,1,3,4,A,6,"6,15,56,87"
+morocco,Botola Pro,Morocco,2024-2025,2025-02-08,19:00,2025-02-08T19:00:00Z,Olympique de Safi,Difaa El Jadidi,0:0,0:0,0,0,0,D,,
+morocco,Botola Pro,Morocco,2024-2025,2025-02-09,19:00,2025-02-09T19:00:00Z,Wydad AC,Hassania Agadir,1:0,2:0,2,0,2,H,36,"36,56"
+morocco,Botola Pro,Morocco,2024-2025,2025-02-09,17:00,2025-02-09T17:00:00Z,FUS Rabat,Berkane,0:1,0:1,0,1,1,A,11,11
+morocco,Botola Pro,Morocco,2024-2025,2025-02-09,15:00,2025-02-09T15:00:00Z,Renaissance Zemamra,Raja Casablanca,0:1,1:2,1,2,3,A,3,"3,77,96"
+morocco,Botola Pro,Morocco,2024-2025,2025-02-14,19:00,2025-02-14T19:00:00Z,COD Meknes,Union Touarga,0:0,0:0,0,0,0,D,,
+morocco,Botola Pro,Morocco,2024-2025,2025-02-14,17:00,2025-02-14T17:00:00Z,Hassania Agadir,Moghreb Tetouan,0:1,1:1,1,1,2,D,27,"27,77"
+morocco,Botola Pro,Morocco,2024-2025,2025-02-15,19:00,2025-02-15T19:00:00Z,Raja Casablanca,Jeunesse Sportive Soualem,1:0,2:0,2,0,2,H,43,"43,97"
+morocco,Botola Pro,Morocco,2024-2025,2025-02-15,17:00,2025-02-15T17:00:00Z,FUS Rabat,FAR Rabat,1:0,2:1,2,1,3,H,39,"39,60,75"
+morocco,Botola Pro,Morocco,2024-2025,2025-02-15,15:00,2025-02-15T15:00:00Z,IR Tanger,Olympique de Safi,2:1,4:2,4,2,6,H,13,"13,20,28,48,56,80"
+morocco,Botola Pro,Morocco,2024-2025,2025-02-16,17:00,2025-02-16T17:00:00Z,Chabab Mohammedia,Wydad AC,0:1,1:5,1,5,6,A,33,"33,51,59,84,89,91"
+morocco,Botola Pro,Morocco,2024-2025,2025-02-16,19:00,2025-02-16T19:00:00Z,Berkane,Renaissance Zemamra,0:0,1:0,1,0,1,H,65,65
+morocco,Botola Pro,Morocco,2024-2025,2025-02-16,15:00,2025-02-16T15:00:00Z,Difaa El Jadidi,Maghreb Fez,0:0,1:1,1,1,2,D,77,"77,79"
+morocco,Botola Pro,Morocco,2024-2025,2025-02-21,19:00,2025-02-21T19:00:00Z,Maghreb Fez,Chabab Mohammedia,0:0,1:0,1,0,1,H,69,69
+morocco,Botola Pro,Morocco,2024-2025,2025-02-21,17:00,2025-02-21T17:00:00Z,Jeunesse Sportive Soualem,Berkane,0:1,0:4,0,4,4,A,13,"13,49,51,90"
+morocco,Botola Pro,Morocco,2024-2025,2025-02-22,15:00,2025-02-22T15:00:00Z,Wydad AC,COD Meknes,0:0,0:0,0,0,0,D,,
+morocco,Botola Pro,Morocco,2024-2025,2025-02-22,19:00,2025-02-22T19:00:00Z,Olympique de Safi,FUS Rabat,0:0,0:0,0,0,0,D,,
+morocco,Botola Pro,Morocco,2024-2025,2025-02-22,17:00,2025-02-22T17:00:00Z,Moghreb Tetouan,Difaa El Jadidi,1:0,1:3,1,3,4,A,9,"9,63,68,83"
+morocco,Botola Pro,Morocco,2024-2025,2025-02-23,18:00,2025-02-23T18:00:00Z,FAR Rabat,Raja Casablanca,0:0,0:0,0,0,0,D,,
+morocco,Botola Pro,Morocco,2024-2025,2025-02-23,20:00,2025-02-23T20:00:00Z,Union Touarga,Hassania Agadir,0:0,2:1,2,1,3,H,58,"58,72,81"
+morocco,Botola Pro,Morocco,2024-2025,2025-02-23,16:00,2025-02-23T16:00:00Z,Renaissance Zemamra,IR Tanger,1:0,2:0,2,0,2,H,30,"30,78"
+morocco,Botola Pro,Morocco,2024-2025,2025-02-27,17:00,2025-02-27T17:00:00Z,Chabab Mohammedia,Moghreb Tetouan,0:0,0:2,0,2,2,A,47,"47,65"
+morocco,Botola Pro,Morocco,2024-2025,2025-02-27,19:00,2025-02-27T19:00:00Z,COD Meknes,Hassania Agadir,0:0,1:0,1,0,1,H,87,87
+morocco,Botola Pro,Morocco,2024-2025,2025-02-27,21:00,2025-02-27T21:00:00Z,Difaa El Jadidi,Union Touarga,0:0,1:0,1,0,1,H,83,83
+morocco,Botola Pro,Morocco,2024-2025,2025-02-27,15:00,2025-02-27T15:00:00Z,IR Tanger,Jeunesse Sportive Soualem,0:0,1:0,1,0,1,H,61,61
+morocco,Botola Pro,Morocco,2024-2025,2025-02-28,17:00,2025-02-28T17:00:00Z,FUS Rabat,Renaissance Zemamra,1:0,3:0,3,0,3,H,16,"16,71,103"
+morocco,Botola Pro,Morocco,2024-2025,2025-02-28,21:00,2025-02-28T21:00:00Z,Berkane,Wydad AC,0:0,0:0,0,0,0,D,,
+morocco,Botola Pro,Morocco,2024-2025,2025-02-28,19:00,2025-02-28T19:00:00Z,Olympique de Safi,FAR Rabat,0:0,1:1,1,1,2,D,51,"51,61"
+morocco,Botola Pro,Morocco,2024-2025,2025-02-28,17:00,2025-02-28T17:00:00Z,Raja Casablanca,Maghreb Fez,0:0,0:0,0,0,0,D,,
+morocco,Botola Pro,Morocco,2024-2025,2025-03-07,22:00,2025-03-07T22:00:00Z,Jeunesse Sportive Soualem,Olympique de Safi,0:0,0:1,0,1,1,A,89,89
+morocco,Botola Pro,Morocco,2024-2025,2025-03-07,22:00,2025-03-07T22:00:00Z,Union Touarga,Chabab Mohammedia,1:0,2:1,2,1,3,H,11,"11,66,68"
+morocco,Botola Pro,Morocco,2024-2025,2025-03-08,22:00,2025-03-08T22:00:00Z,Renaissance Zemamra,FAR Rabat,0:1,1:2,1,2,3,A,40,"40,51,84"
+morocco,Botola Pro,Morocco,2024-2025,2025-03-08,22:00,2025-03-08T22:00:00Z,Maghreb Fez,IR Tanger,1:0,1:1,1,1,2,D,15,"15,50"
+morocco,Botola Pro,Morocco,2024-2025,2025-03-09,22:00,2025-03-09T22:00:00Z,Wydad AC,FUS Rabat,0:1,2:2,2,2,4,D,35,"35,81,85,90"
+morocco,Botola Pro,Morocco,2024-2025,2025-03-09,22:00,2025-03-09T22:00:00Z,Moghreb Tetouan,Berkane,0:0,0:2,0,2,2,A,56,"56,69"
+morocco,Botola Pro,Morocco,2024-2025,2025-03-10,22:00,2025-03-10T22:00:00Z,COD Meknes,Raja Casablanca,0:0,1:2,1,2,3,A,46,"46,61,88"
+morocco,Botola Pro,Morocco,2024-2025,2025-03-10,22:00,2025-03-10T22:00:00Z,Hassania Agadir,Difaa El Jadidi,1:0,1:1,1,1,2,D,29,"29,73"
+morocco,Botola Pro,Morocco,2024-2025,2025-03-14,22:00,2025-03-14T22:00:00Z,Olympique de Safi,Renaissance Zemamra,0:0,2:0,2,0,2,H,64,"64,74"
+morocco,Botola Pro,Morocco,2024-2025,2025-03-14,22:00,2025-03-14T22:00:00Z,FAR Rabat,Maghreb Fez,2:1,3:1,3,1,4,H,13,"13,19,47,54"
+morocco,Botola Pro,Morocco,2024-2025,2025-03-15,22:00,2025-03-15T22:00:00Z,Berkane,Union Touarga,0:0,1:1,1,1,2,D,66,"66,83"
+morocco,Botola Pro,Morocco,2024-2025,2025-03-15,22:00,2025-03-15T22:00:00Z,FUS Rabat,Jeunesse Sportive Soualem,1:1,4:2,4,2,6,H,4,"4,16,58,67,78,89"
+morocco,Botola Pro,Morocco,2024-2025,2025-03-15,22:00,2025-03-15T22:00:00Z,IR Tanger,Wydad AC,0:1,1:1,1,1,2,D,30,"30,78"
+morocco,Botola Pro,Morocco,2024-2025,2025-03-16,22:00,2025-03-16T22:00:00Z,Chabab Mohammedia,Hassania Agadir,0:1,0:4,0,4,4,A,27,"27,55,87,94"
+morocco,Botola Pro,Morocco,2024-2025,2025-03-16,22:00,2025-03-16T22:00:00Z,Raja Casablanca,Moghreb Tetouan,1:0,1:1,1,1,2,D,17,"17,62"
+morocco,Botola Pro,Morocco,2024-2025,2025-03-16,22:00,2025-03-16T22:00:00Z,Difaa El Jadidi,COD Meknes,0:1,2:1,2,1,3,H,46,"46,94,103"
+morocco,Botola Pro,Morocco,2024-2025,2025-04-11,19:00,2025-04-11T19:00:00Z,Jeunesse Sportive Soualem,Renaissance Zemamra,0:1,0:1,0,1,1,A,23,23
+morocco,Botola Pro,Morocco,2024-2025,2025-04-11,17:00,2025-04-11T17:00:00Z,COD Meknes,Olympique de Safi,0:0,1:0,1,0,1,H,78,78
+morocco,Botola Pro,Morocco,2024-2025,2025-04-12,17:00,2025-04-12T17:00:00Z,Difaa El Jadidi,Chabab Mohammedia,1:0,1:0,1,0,1,H,33,33
+morocco,Botola Pro,Morocco,2024-2025,2025-04-12,19:00,2025-04-12T19:00:00Z,Wydad AC,Raja Casablanca,1:1,1:1,1,1,2,D,18,"18,27"
+morocco,Botola Pro,Morocco,2024-2025,2025-04-12,15:00,2025-04-12T15:00:00Z,Maghreb Fez,FUS Rabat,0:0,1:0,1,0,1,H,72,72
+morocco,Botola Pro,Morocco,2024-2025,2025-04-13,17:00,2025-04-13T17:00:00Z,Union Touarga,FAR Rabat,0:1,0:1,0,1,1,A,35,35
+morocco,Botola Pro,Morocco,2024-2025,2025-04-13,15:00,2025-04-13T15:00:00Z,Hassania Agadir,Berkane,2:0,2:0,2,0,2,H,1,"1,24"
+morocco,Botola Pro,Morocco,2024-2025,2025-04-14,17:00,2025-04-14T17:00:00Z,Moghreb Tetouan,IR Tanger,2:0,2:1,2,1,3,H,3,"3,15,50"
+morocco,Botola Pro,Morocco,2024-2025,2025-04-23,19:00,2025-04-23T19:00:00Z,Chabab Mohammedia,COD Meknes,0:0,1:2,1,2,3,A,55,"55,57,71"
+morocco,Botola Pro,Morocco,2024-2025,2025-04-23,19:00,2025-04-23T19:00:00Z,Renaissance Zemamra,Maghreb Fez,0:1,1:1,1,1,2,D,3,"3,81"
+morocco,Botola Pro,Morocco,2024-2025,2025-04-23,19:00,2025-04-23T19:00:00Z,Raja Casablanca,Hassania Agadir,0:0,1:0,1,0,1,H,73,73
+morocco,Botola Pro,Morocco,2024-2025,2025-04-23,19:00,2025-04-23T19:00:00Z,IR Tanger,Union Touarga,0:0,0:1,0,1,1,A,48,48
+morocco,Botola Pro,Morocco,2024-2025,2025-04-23,19:00,2025-04-23T19:00:00Z,FUS Rabat,Moghreb Tetouan,1:0,2:2,2,2,4,D,38,"38,58,87,91"
+morocco,Botola Pro,Morocco,2024-2025,2025-04-23,19:00,2025-04-23T19:00:00Z,FAR Rabat,Jeunesse Sportive Soualem,0:0,2:0,2,0,2,H,55,"55,72"
+morocco,Botola Pro,Morocco,2024-2025,2025-04-23,19:00,2025-04-23T19:00:00Z,Olympique de Safi,Wydad AC,0:1,1:1,1,1,2,D,3,"3,86"
+morocco,Botola Pro,Morocco,2024-2025,2025-05-01,19:00,2025-05-01T19:00:00Z,Berkane,Difaa El Jadidi,1:0,1:1,1,1,2,D,38,"38,67"
+morocco,Botola Pro,Morocco,2024-2025,2025-05-03,19:00,2025-05-03T19:00:00Z,Wydad AC,FAR Rabat,1:0,2:1,2,1,3,H,32,"32,57,67"
+morocco,Botola Pro,Morocco,2024-2025,2025-05-04,19:00,2025-05-04T19:00:00Z,COD Meknes,Berkane,0:0,0:4,0,4,4,A,59,"59,67,75,84"
+morocco,Botola Pro,Morocco,2024-2025,2025-05-04,19:00,2025-05-04T19:00:00Z,Difaa El Jadidi,FUS Rabat,0:2,0:5,0,5,5,A,7,"7,46,57,84,91"
+morocco,Botola Pro,Morocco,2024-2025,2025-05-04,19:00,2025-05-04T19:00:00Z,Hassania Agadir,Olympique de Safi,0:2,2:3,2,3,5,A,20,"20,42,55,78,81"
+morocco,Botola Pro,Morocco,2024-2025,2025-05-04,19:00,2025-05-04T19:00:00Z,Maghreb Fez,Jeunesse Sportive Soualem,0:0,2:0,2,0,2,H,52,"52,95"
+morocco,Botola Pro,Morocco,2024-2025,2025-05-04,19:00,2025-05-04T19:00:00Z,Moghreb Tetouan,Renaissance Zemamra,0:0,3:0,3,0,3,H,60,"60,62,93"
+morocco,Botola Pro,Morocco,2024-2025,2025-05-04,19:00,2025-05-04T19:00:00Z,Union Touarga,Raja Casablanca,0:0,0:0,0,0,0,D,,
+morocco,Botola Pro,Morocco,2024-2025,2025-05-04,19:00,2025-05-04T19:00:00Z,Chabab Mohammedia,IR Tanger,0:1,1:2,1,2,3,A,28,"28,70,81"
+morocco,Botola Pro,Morocco,2024-2025,2025-05-07,19:00,2025-05-07T19:00:00Z,Berkane,Chabab Mohammedia,0:0,1:0,1,0,1,H,76,76
+morocco,Botola Pro,Morocco,2024-2025,2025-05-08,19:00,2025-05-08T19:00:00Z,FAR Rabat,Moghreb Tetouan,1:0,2:1,2,1,3,H,26,"26,85,90"
+morocco,Botola Pro,Morocco,2024-2025,2025-05-08,19:00,2025-05-08T19:00:00Z,Raja Casablanca,Difaa El Jadidi,2:1,3:2,3,2,5,H,15,"15,39,51,73,75"
+morocco,Botola Pro,Morocco,2024-2025,2025-05-08,19:00,2025-05-08T19:00:00Z,Olympique de Safi,Maghreb Fez,1:1,2:2,2,2,4,D,16,"16,50,71,79"
+morocco,Botola Pro,Morocco,2024-2025,2025-05-08,19:00,2025-05-08T19:00:00Z,FUS Rabat,Hassania Agadir,1:1,2:1,2,1,3,H,13,"13,35,89"
+morocco,Botola Pro,Morocco,2024-2025,2025-05-08,19:00,2025-05-08T19:00:00Z,Jeunesse Sportive Soualem,Wydad AC,0:1,0:2,0,2,2,A,29,"29,78"
+morocco,Botola Pro,Morocco,2024-2025,2025-05-08,19:00,2025-05-08T19:00:00Z,Renaissance Zemamra,Union Touarga,1:0,3:0,3,0,3,H,5,"5,59,94"
+morocco,Botola Pro,Morocco,2024-2025,2025-05-08,19:00,2025-05-08T19:00:00Z,IR Tanger,COD Meknes,1:0,2:0,2,0,2,H,6,"6,46"
+morocco,Botola Pro,Morocco,2024-2025,2025-05-11,19:00,2025-05-11T19:00:00Z,Moghreb Tetouan,Jeunesse Sportive Soualem,0:1,0:3,0,3,3,A,20,"20,80,98"
+morocco,Botola Pro,Morocco,2024-2025,2025-05-11,19:00,2025-05-11T19:00:00Z,Wydad AC,Renaissance Zemamra,2:0,2:0,2,0,2,H,12,"12,44"
+morocco,Botola Pro,Morocco,2024-2025,2025-05-11,19:00,2025-05-11T19:00:00Z,Union Touarga,Olympique de Safi,0:0,0:2,0,2,2,A,58,"58,64"
+morocco,Botola Pro,Morocco,2024-2025,2025-05-11,19:00,2025-05-11T19:00:00Z,Maghreb Fez,Berkane,0:1,1:3,1,3,4,A,9,"9,53,66,94"
+morocco,Botola Pro,Morocco,2024-2025,2025-05-11,19:00,2025-05-11T19:00:00Z,Hassania Agadir,FAR Rabat,0:0,0:3,0,3,3,A,57,"57,60,79"
+morocco,Botola Pro,Morocco,2024-2025,2025-05-11,19:00,2025-05-11T19:00:00Z,Difaa El Jadidi,IR Tanger,0:1,2:1,2,1,3,H,35,"35,73,74"
+morocco,Botola Pro,Morocco,2024-2025,2025-05-11,19:00,2025-05-11T19:00:00Z,COD Meknes,FUS Rabat,0:1,0:3,0,3,3,A,17,"17,61,69"
+morocco,Botola Pro,Morocco,2024-2025,2025-05-12,19:00,2025-05-12T19:00:00Z,Chabab Mohammedia,Raja Casablanca,0:2,0:6,0,6,6,A,39,"39,44,52,54,63,83"
+morocco,Botola Pro,Morocco,2025-2026,2025-09-12,19:00,2025-09-12T19:00:00Z,Wydad AC,Kawkab Marrakech,1:0,1:0,1,0,1,H,36,36
+morocco,Botola Pro,Morocco,2025-2026,2025-09-12,17:00,2025-09-12T17:00:00Z,Olympique de Safi,Union Touarga,1:0,1:1,1,1,2,D,43,"43,92"
+morocco,Botola Pro,Morocco,2025-2026,2025-09-12,17:00,2025-09-12T17:00:00Z,Dcheira,Berkane,0:3,0:4,0,4,4,A,17,"17,38,40,72"
+morocco,Botola Pro,Morocco,2025-2026,2025-09-12,15:00,2025-09-12T15:00:00Z,IR Tanger,Hassania Agadir,1:1,1:1,1,1,2,D,50,"50,54"
+morocco,Botola Pro,Morocco,2025-2026,2025-09-13,17:00,2025-09-13T17:00:00Z,FUS Rabat,Raja Casablanca,0:1,0:2,0,2,2,A,47,"47,54"
+morocco,Botola Pro,Morocco,2025-2026,2025-09-13,19:00,2025-09-13T19:00:00Z,FAR Rabat,Yacoub El Mansour,0:0,2:0,2,0,2,H,57,"57,79"
+morocco,Botola Pro,Morocco,2025-2026,2025-09-14,19:00,2025-09-14T19:00:00Z,Maghreb Fez,Renaissance Zemamra,1:0,2:0,2,0,2,H,43,"43,80"
+morocco,Botola Pro,Morocco,2025-2026,2025-09-14,17:00,2025-09-14T17:00:00Z,Difaa El Jadidi,COD Meknes,0:0,0:0,0,0,0,D,,
+morocco,Botola Pro,Morocco,2025-2026,2025-09-15,16:00,2025-09-15T16:00:00Z,IR Tanger,Olympique de Safi,0:0,1:1,1,1,2,D,70,"70,84"
+morocco,Botola Pro,Morocco,2025-2026,2025-09-16,19:00,2025-09-16T19:00:00Z,Kawkab Marrakech,Berkane,0:1,1:2,1,2,3,A,3,"3,78,92"
+morocco,Botola Pro,Morocco,2025-2026,2025-09-17,19:00,2025-09-17T19:00:00Z,Raja Casablanca,FAR Rabat,0:0,0:0,0,0,0,D,,
+morocco,Botola Pro,Morocco,2025-2026,2025-09-19,19:00,2025-09-19T19:00:00Z,Yacoub El Mansour,Wydad AC,1:0,1:1,1,1,2,D,49,"49,51"
+morocco,Botola Pro,Morocco,2025-2026,2025-09-20,15:00,2025-09-20T15:00:00Z,Hassania Agadir,Maghreb Fez,0:2,0:2,0,2,2,A,5,"5,8"
+morocco,Botola Pro,Morocco,2025-2026,2025-09-20,17:00,2025-09-20T17:00:00Z,COD Meknes,FUS Rabat,0:0,2:0,2,0,2,H,52,"52,97"
+morocco,Botola Pro,Morocco,2025-2026,2025-09-21,15:00,2025-09-21T15:00:00Z,Renaissance Zemamra,Difaa El Jadidi,0:0,0:0,0,0,0,D,,
+morocco,Botola Pro,Morocco,2025-2026,2025-09-21,17:00,2025-09-21T17:00:00Z,Union Touarga,Dcheira,1:0,1:1,1,1,2,D,6,"6,63"
+morocco,Botola Pro,Morocco,2025-2026,2025-09-26,19:00,2025-09-26T19:00:00Z,FUS Rabat,Union Touarga,1:1,1:1,1,1,2,D,14,"14,19"
+morocco,Botola Pro,Morocco,2025-2026,2025-09-27,15:00,2025-09-27T15:00:00Z,Dcheira,Kawkab Marrakech,0:1,2:1,2,1,3,H,47,"47,47,71"
+morocco,Botola Pro,Morocco,2025-2026,2025-09-28,15:00,2025-09-28T15:00:00Z,Difaa El Jadidi,Raja Casablanca,0:1,0:2,0,2,2,A,15,"15,69"
+morocco,Botola Pro,Morocco,2025-2026,2025-09-28,17:00,2025-09-28T17:00:00Z,Maghreb Fez,COD Meknes,0:0,0:0,0,0,0,D,,
+morocco,Botola Pro,Morocco,2025-2026,2025-09-28,19:00,2025-09-28T19:00:00Z,Wydad AC,Renaissance Zemamra,1:0,3:1,3,1,4,H,30,"30,49,69,80"
+morocco,Botola Pro,Morocco,2025-2026,2025-10-01,19:00,2025-10-01T19:00:00Z,Berkane,Yacoub El Mansour,3:1,3:3,3,3,6,D,3,"3,5,8,38,58,65"
+morocco,Botola Pro,Morocco,2025-2026,2025-10-01,15:00,2025-10-01T15:00:00Z,Olympique de Safi,Hassania Agadir,0:0,1:0,1,0,1,H,63,63
+morocco,Botola Pro,Morocco,2025-2026,2025-10-01,17:00,2025-10-01T17:00:00Z,FAR Rabat,IR Tanger,0:1,1:1,1,1,2,D,2,"2,55"
+morocco,Botola Pro,Morocco,2025-2026,2025-10-03,19:00,2025-10-03T19:00:00Z,Raja Casablanca,Maghreb Fez,0:0,1:1,1,1,2,D,79,"79,99"
+morocco,Botola Pro,Morocco,2025-2026,2025-10-03,17:00,2025-10-03T17:00:00Z,COD Meknes,Wydad AC,1:2,1:3,1,3,4,A,5,"5,35,39,80"
+morocco,Botola Pro,Morocco,2025-2026,2025-10-04,15:00,2025-10-04T15:00:00Z,Renaissance Zemamra,Kawkab Marrakech,0:1,1:1,1,1,2,D,42,"42,88"
+morocco,Botola Pro,Morocco,2025-2026,2025-10-04,17:00,2025-10-04T17:00:00Z,IR Tanger,FUS Rabat,0:1,0:3,0,3,3,A,42,"42,74,82"
+morocco,Botola Pro,Morocco,2025-2026,2025-10-05,15:00,2025-10-05T15:00:00Z,Hassania Agadir,Difaa El Jadidi,1:1,2:1,2,1,3,H,22,"22,25,82"
+morocco,Botola Pro,Morocco,2025-2026,2025-10-05,19:00,2025-10-05T19:00:00Z,Olympique de Safi,FAR Rabat,0:1,0:3,0,3,3,A,33,"33,57,75"
+morocco,Botola Pro,Morocco,2025-2026,2025-10-05,17:00,2025-10-05T17:00:00Z,Union Touarga,Berkane,1:2,2:2,2,2,4,D,4,"4,46,51,53"
+morocco,Botola Pro,Morocco,2025-2026,2025-10-05,15:00,2025-10-05T15:00:00Z,Yacoub El Mansour,Dcheira,0:0,0:1,0,1,1,A,96,96
+morocco,Botola Pro,Morocco,2025-2026,2025-10-18,15:00,2025-10-18T15:00:00Z,Maghreb Fez,Union Touarga,1:0,1:0,1,0,1,H,5,5
+morocco,Botola Pro,Morocco,2025-2026,2025-10-18,15:00,2025-10-18T15:00:00Z,Dcheira,Renaissance Zemamra,0:1,0:1,0,1,1,A,26,26
+morocco,Botola Pro,Morocco,2025-2026,2025-10-19,17:00,2025-10-19T17:00:00Z,Difaa El Jadidi,IR Tanger,1:0,2:2,2,2,4,D,31,"31,55,68,73"
+morocco,Botola Pro,Morocco,2025-2026,2025-10-19,15:00,2025-10-19T15:00:00Z,Kawkab Marrakech,Yacoub El Mansour,2:0,2:1,2,1,3,H,18,"18,44,57"
+morocco,Botola Pro,Morocco,2025-2026,2025-10-25,17:00,2025-10-25T17:00:00Z,Raja Casablanca,Dcheira,1:0,1:0,1,0,1,H,17,17
+morocco,Botola Pro,Morocco,2025-2026,2025-10-25,15:00,2025-10-25T15:00:00Z,IR Tanger,Maghreb Fez,0:0,1:1,1,1,2,D,53,"53,93"
+morocco,Botola Pro,Morocco,2025-2026,2025-10-26,15:00,2025-10-26T15:00:00Z,Union Touarga,Yacoub El Mansour,0:0,1:1,1,1,2,D,63,"63,92"
+morocco,Botola Pro,Morocco,2025-2026,2025-10-26,17:00,2025-10-26T17:00:00Z,COD Meknes,Kawkab Marrakech,1:0,1:0,1,0,1,H,11,11
+morocco,Botola Pro,Morocco,2025-2026,2025-10-29,19:00,2025-10-29T19:00:00Z,Wydad AC,Raja Casablanca,0:0,0:0,0,0,0,D,,
+morocco,Botola Pro,Morocco,2025-2026,2025-10-29,17:00,2025-10-29T17:00:00Z,FAR Rabat,Hassania Agadir,2:0,3:0,3,0,3,H,11,"11,33,89"
+morocco,Botola Pro,Morocco,2025-2026,2025-10-30,19:00,2025-10-30T19:00:00Z,FUS Rabat,Olympique de Safi,1:0,2:1,2,1,3,H,38,"38,51,56"
+morocco,Botola Pro,Morocco,2025-2026,2025-10-31,15:00,2025-10-31T15:00:00Z,Kawkab Marrakech,Union Touarga,2:0,3:0,3,0,3,H,37,"37,47,88"
+morocco,Botola Pro,Morocco,2025-2026,2025-10-31,15:00,2025-10-31T15:00:00Z,Dcheira,COD Meknes,0:1,1:1,1,1,2,D,55,"55,83"
+morocco,Botola Pro,Morocco,2025-2026,2025-11-01,19:00,2025-11-01T19:00:00Z,Yacoub El Mansour,Renaissance Zemamra,1:0,2:0,2,0,2,H,36,"36,66"
+morocco,Botola Pro,Morocco,2025-2026,2025-11-02,15:00,2025-11-02T15:00:00Z,Maghreb Fez,Olympique de Safi,1:0,4:0,4,0,4,H,47,"47,59,85,96"
+morocco,Botola Pro,Morocco,2025-2026,2025-11-02,17:00,2025-11-02T17:00:00Z,Difaa El Jadidi,FAR Rabat,0:1,0:4,0,4,4,A,22,"22,50,93,96"
+morocco,Botola Pro,Morocco,2025-2026,2025-11-02,19:00,2025-11-02T19:00:00Z,Wydad AC,IR Tanger,2:0,2:0,2,0,2,H,7,"7,40"
+morocco,Botola Pro,Morocco,2025-2026,2025-11-02,19:00,2025-11-02T19:00:00Z,FUS Rabat,Hassania Agadir,1:0,1:2,1,2,3,A,33,"33,85,95"
+morocco,Botola Pro,Morocco,2025-2026,2025-11-04,19:00,2025-11-04T19:00:00Z,Raja Casablanca,Kawkab Marrakech,0:0,1:0,1,0,1,H,99,99
+morocco,Botola Pro,Morocco,2025-2026,2025-11-05,17:00,2025-11-05T17:00:00Z,Berkane,COD Meknes,0:0,2:0,2,0,2,H,73,"73,87"
+morocco,Botola Pro,Morocco,2025-2026,2025-11-05,17:00,2025-11-05T17:00:00Z,Olympique de Safi,Difaa El Jadidi,0:0,1:2,1,2,3,A,75,"75,78,82"
+morocco,Botola Pro,Morocco,2025-2026,2025-11-05,15:00,2025-11-05T15:00:00Z,Hassania Agadir,Wydad AC,1:2,1:2,1,2,3,A,6,"6,12,18"
+morocco,Botola Pro,Morocco,2025-2026,2025-11-06,19:00,2025-11-06T19:00:00Z,FAR Rabat,FUS Rabat,0:0,1:0,1,0,1,H,54,54
+morocco,Botola Pro,Morocco,2025-2026,2025-11-08,17:00,2025-11-08T17:00:00Z,Union Touarga,Renaissance Zemamra,1:1,1:2,1,2,3,A,34,"34,37,100"
+morocco,Botola Pro,Morocco,2025-2026,2025-11-08,15:00,2025-11-08T15:00:00Z,Hassania Agadir,Dcheira,0:2,0:3,0,3,3,A,17,"17,21,65"
+morocco,Botola Pro,Morocco,2025-2026,2025-11-08,19:00,2025-11-08T19:00:00Z,COD Meknes,Yacoub El Mansour,0:0,1:0,1,0,1,H,58,58
+morocco,Botola Pro,Morocco,2025-2026,2025-11-09,15:00,2025-11-09T15:00:00Z,Difaa El Jadidi,FUS Rabat,1:0,1:0,1,0,1,H,48,48
+morocco,Botola Pro,Morocco,2025-2026,2025-11-09,19:00,2025-11-09T19:00:00Z,FAR Rabat,Maghreb Fez,0:0,0:0,0,0,0,D,,
+morocco,Botola Pro,Morocco,2025-2026,2025-11-09,15:00,2025-11-09T15:00:00Z,Olympique de Safi,Wydad AC,0:2,1:2,1,2,3,A,26,"26,50,81"
+morocco,Botola Pro,Morocco,2025-2026,2025-11-09,17:00,2025-11-09T17:00:00Z,IR Tanger,Berkane,0:0,1:0,1,0,1,H,74,74
+morocco,Botola Pro,Morocco,2025-2026,2026-01-24,17:00,2026-01-24T17:00:00Z,Maghreb Fez,FUS Rabat,2:1,4:2,4,2,6,H,4,"4,6,10,58,75,87"
+morocco,Botola Pro,Morocco,2025-2026,2026-01-24,15:00,2026-01-24T15:00:00Z,Dcheira,Difaa El Jadidi,0:0,0:1,0,1,1,A,52,52
+morocco,Botola Pro,Morocco,2025-2026,2026-01-24,19:00,2026-01-24T19:00:00Z,Yacoub El Mansour,IR Tanger,0:1,1:2,1,2,3,A,20,"20,53,98"
+morocco,Botola Pro,Morocco,2025-2026,2026-01-25,17:00,2026-01-25T17:00:00Z,Union Touarga,Raja Casablanca,0:0,1:1,1,1,2,D,54,"54,56"
+morocco,Botola Pro,Morocco,2025-2026,2026-01-25,15:00,2026-01-25T15:00:00Z,Renaissance Zemamra,COD Meknes,0:0,1:2,1,2,3,A,47,"47,62,93"
+morocco,Botola Pro,Morocco,2025-2026,2026-01-31,17:00,2026-01-31T17:00:00Z,COD Meknes,Union Touarga,0:0,1:1,1,1,2,D,63,"63,87"
+morocco,Botola Pro,Morocco,2025-2026,2026-01-31,19:00,2026-01-31T19:00:00Z,Difaa El Jadidi,Maghreb Fez,0:0,0:0,0,0,0,D,,
+morocco,Botola Pro,Morocco,2025-2026,2026-01-31,15:00,2026-01-31T15:00:00Z,Hassania Agadir,Yacoub El Mansour,2:0,2:0,2,0,2,H,17,"17,47"
+morocco,Botola Pro,Morocco,2025-2026,2026-02-01,19:00,2026-02-01T19:00:00Z,IR Tanger,Kawkab Marrakech,0:0,0:0,0,0,0,D,,
+morocco,Botola Pro,Morocco,2025-2026,2026-02-01,17:00,2026-02-01T17:00:00Z,Raja Casablanca,Renaissance Zemamra,1:0,3:0,3,0,3,H,25,"25,70,86"
+morocco,Botola Pro,Morocco,2025-2026,2026-02-07,17:00,2026-02-07T17:00:00Z,Union Touarga,Hassania Agadir,0:0,0:2,0,2,2,A,73,"73,89"
+morocco,Botola Pro,Morocco,2025-2026,2026-02-07,15:00,2026-02-07T15:00:00Z,Dcheira,FUS Rabat,1:1,1:1,1,1,2,D,22,"22,49"
+morocco,Botola Pro,Morocco,2025-2026,2026-02-08,17:00,2026-02-08T17:00:00Z,COD Meknes,Raja Casablanca,0:0,1:0,1,0,1,H,71,71
+morocco,Botola Pro,Morocco,2025-2026,2026-02-08,15:00,2026-02-08T15:00:00Z,Renaissance Zemamra,IR Tanger,1:0,1:0,1,0,1,H,37,37
+morocco,Botola Pro,Morocco,2025-2026,2026-02-13,19:00,2026-02-13T19:00:00Z,Raja Casablanca,Yacoub El Mansour,0:0,0:0,0,0,0,D,,
+morocco,Botola Pro,Morocco,2025-2026,2026-02-14,15:00,2026-02-14T15:00:00Z,IR Tanger,Dcheira,0:0,1:2,1,2,3,A,52,"52,54,79"
+morocco,Botola Pro,Morocco,2025-2026,2026-02-14,17:00,2026-02-14T17:00:00Z,Difaa El Jadidi,Union Touarga,0:0,1:0,1,0,1,H,77,77
+morocco,Botola Pro,Morocco,2025-2026,2026-02-15,18:00,2026-02-15T18:00:00Z,FUS Rabat,Kawkab Marrakech,0:0,1:1,1,1,2,D,90,"90,97"
+morocco,Botola Pro,Morocco,2025-2026,2026-02-15,15:00,2026-02-15T15:00:00Z,Hassania Agadir,COD Meknes,0:0,0:0,0,0,0,D,,
+morocco,Botola Pro,Morocco,2025-2026,2026-02-18,17:00,2026-02-18T17:00:00Z,Renaissance Zemamra,Berkane,0:0,1:2,1,2,3,A,81,"81,90,93"
+morocco,Botola Pro,Morocco,2025-2026,2026-02-20,22:00,2026-02-20T22:00:00Z,Yacoub El Mansour,Maghreb Fez,1:1,1:2,1,2,3,A,26,"26,47,74"
+morocco,Botola Pro,Morocco,2025-2026,2026-02-20,22:00,2026-02-20T22:00:00Z,COD Meknes,Olympique de Safi,0:0,1:0,1,0,1,H,52,52
+morocco,Botola Pro,Morocco,2025-2026,2026-02-21,22:00,2026-02-21T22:00:00Z,Union Touarga,FAR Rabat,0:0,1:1,1,1,2,D,59,"59,74"
+morocco,Botola Pro,Morocco,2025-2026,2026-02-21,22:00,2026-02-21T22:00:00Z,Kawkab Marrakech,Difaa El Jadidi,0:0,0:0,0,0,0,D,,
+morocco,Botola Pro,Morocco,2025-2026,2026-02-21,22:00,2026-02-21T22:00:00Z,Dcheira,Wydad AC,0:3,0:5,0,5,5,A,24,"24,35,48,50,93"
+morocco,Botola Pro,Morocco,2025-2026,2026-02-22,22:00,2026-02-22T22:00:00Z,Raja Casablanca,IR Tanger,1:0,2:0,2,0,2,H,23,"23,96"
+morocco,Botola Pro,Morocco,2025-2026,2026-02-22,22:00,2026-02-22T22:00:00Z,Renaissance Zemamra,Hassania Agadir,0:0,0:0,0,0,0,D,,
+morocco,Botola Pro,Morocco,2025-2026,2026-02-22,22:00,2026-02-22T22:00:00Z,Berkane,FUS Rabat,0:0,1:0,1,0,1,H,69,69
+morocco,Botola Pro,Morocco,2025-2026,2026-02-25,22:00,2026-02-25T22:00:00Z,Berkane,Raja Casablanca,0:1,1:1,1,1,2,D,18,"18,70"
+morocco,Botola Pro,Morocco,2025-2026,2026-02-27,22:00,2026-02-27T22:00:00Z,FAR Rabat,COD Meknes,2:0,3:0,3,0,3,H,26,"26,50,64"
+morocco,Botola Pro,Morocco,2025-2026,2026-02-27,22:00,2026-02-27T22:00:00Z,Maghreb Fez,Kawkab Marrakech,0:0,1:1,1,1,2,D,55,"55,92"
+morocco,Botola Pro,Morocco,2025-2026,2026-02-28,22:00,2026-02-28T22:00:00Z,IR Tanger,Union Touarga,1:0,1:1,1,1,2,D,24,"24,62"
+morocco,Botola Pro,Morocco,2025-2026,2026-02-28,22:00,2026-02-28T22:00:00Z,Olympique de Safi,Dcheira,0:0,0:0,0,0,0,D,,
+morocco,Botola Pro,Morocco,2025-2026,2026-02-28,22:00,2026-02-28T22:00:00Z,Difaa El Jadidi,Yacoub El Mansour,1:1,2:1,2,1,3,H,10,"10,41,77"
+morocco,Botola Pro,Morocco,2025-2026,2026-03-01,22:00,2026-03-01T22:00:00Z,FUS Rabat,Renaissance Zemamra,2:0,3:2,3,2,5,H,17,"17,40,62,68,77"
+morocco,Botola Pro,Morocco,2025-2026,2026-03-01,22:00,2026-03-01T22:00:00Z,Wydad AC,Berkane,0:0,1:0,1,0,1,H,98,98
+morocco,Botola Pro,Morocco,2025-2026,2026-03-01,22:00,2026-03-01T22:00:00Z,Hassania Agadir,Raja Casablanca,0:1,0:1,0,1,1,A,14,14
+morocco,Botola Pro,Morocco,2025-2026,2026-03-04,22:00,2026-03-04T22:00:00Z,Wydad AC,FAR Rabat,1:1,1:2,1,2,3,A,19,"19,28,62"
+morocco,Botola Pro,Morocco,2025-2026,2026-03-04,22:00,2026-03-04T22:00:00Z,Berkane,Hassania Agadir,1:0,2:1,2,1,3,H,23,"23,64,79"
+morocco,Botola Pro,Morocco,2025-2026,2026-03-04,22:00,2026-03-04T22:00:00Z,Kawkab Marrakech,Olympique de Safi,1:0,1:1,1,1,2,D,45,"45,87"
+morocco,Botola Pro,Morocco,2025-2026,2026-03-06,22:00,2026-03-06T22:00:00Z,COD Meknes,IR Tanger,0:0,1:0,1,0,1,H,58,58
+morocco,Botola Pro,Morocco,2025-2026,2026-03-06,22:00,2026-03-06T22:00:00Z,Yacoub El Mansour,FUS Rabat,1:2,1:3,1,3,4,A,28,"28,45,46,94"
+morocco,Botola Pro,Morocco,2025-2026,2026-03-07,22:00,2026-03-07T22:00:00Z,Raja Casablanca,Olympique de Safi,1:0,2:0,2,0,2,H,11,"11,77"
+morocco,Botola Pro,Morocco,2025-2026,2026-03-07,22:00,2026-03-07T22:00:00Z,Renaissance Zemamra,FAR Rabat,0:0,0:0,0,0,0,D,,
+morocco,Botola Pro,Morocco,2025-2026,2026-03-08,22:00,2026-03-08T22:00:00Z,Dcheira,Maghreb Fez,0:1,0:2,0,2,2,A,9,"9,73"
+morocco,Botola Pro,Morocco,2025-2026,2026-03-07,22:00,2026-03-07T22:00:00Z,Kawkab Marrakech,Hassania Agadir,1:0,2:1,2,1,3,H,26,"26,77,95"
+morocco,Botola Pro,Morocco,2025-2026,2026-03-08,22:00,2026-03-08T22:00:00Z,Union Touarga,Wydad AC,2:1,3:4,3,4,7,A,14,"14,16,43,55,78,94,96"
+morocco,Botola Pro,Morocco,2025-2026,2026-03-08,22:00,2026-03-08T22:00:00Z,Berkane,Difaa El Jadidi,0:0,2:1,2,1,3,H,52,"52,82,86"
+morocco,Botola Pro,Morocco,2025-2026,2026-04-01,19:00,2026-04-01T19:00:00Z,Olympique de Safi,Berkane,0:0,1:1,1,1,2,D,68,"68,76"
+morocco,Botola Pro,Morocco,2025-2026,2026-04-02,19:00,2026-04-02T19:00:00Z,FAR Rabat,Dcheira,1:2,3:2,3,2,5,H,4,"4,7,24,62,77"
+morocco,Botola Pro,Morocco,2025-2026,2026-04-03,19:00,2026-04-03T19:00:00Z,FUS Rabat,Wydad AC,0:0,1:0,1,0,1,H,62,62
+morocco,Botola Pro,Morocco,2025-2026,2026-04-04,19:00,2026-04-04T19:00:00Z,Yacoub El Mansour,Olympique de Safi,0:3,1:3,1,3,4,A,20,"20,33,39,52"
+morocco,Botola Pro,Morocco,2025-2026,2026-04-05,17:00,2026-04-05T17:00:00Z,Berkane,Maghreb Fez,1:0,1:1,1,1,2,D,21,"21,69"
+morocco,Botola Pro,Morocco,2025-2026,2026-04-05,19:00,2026-04-05T19:00:00Z,Kawkab Marrakech,FAR Rabat,0:0,0:0,0,0,0,D,,
+morocco,Botola Pro,Morocco,2025-2026,2026-04-06,19:00,2026-04-06T19:00:00Z,Wydad AC,Difaa El Jadidi,1:0,1:1,1,1,2,D,34,"34,78"
+morocco,Botola Pro,Morocco,2025-2026,2026-04-12,17:00,2026-04-12T17:00:00Z,Maghreb Fez,Wydad AC,0:0,1:0,1,0,1,H,80,80
+morocco,Botola Pro,Morocco,2025-2026,2026-04-22,19:00,2026-04-22T19:00:00Z,FAR Rabat,Berkane,0:0,0:0,0,0,0,D,,
+morocco,Botola Pro,Morocco,2025-2026,2026-04-22,17:00,2026-04-22T17:00:00Z,Olympique de Safi,Renaissance Zemamra,0:1,1:3,1,3,4,A,18,"18,58,72,90"
+morocco,Botola Pro,Morocco,2025-2026,2026-04-25,15:00,2026-04-25T15:00:00Z,Hassania Agadir,IR Tanger,1:0,1:1,1,1,2,D,31,"31,77"
+morocco,Botola Pro,Morocco,2025-2026,2026-04-25,17:00,2026-04-25T17:00:00Z,Union Touarga,Olympique de Safi,1:1,1:1,1,1,2,D,22,"22,36"
+morocco,Botola Pro,Morocco,2025-2026,2026-04-25,17:00,2026-04-25T17:00:00Z,COD Meknes,Difaa El Jadidi,0:0,0:1,0,1,1,A,88,88
+morocco,Botola Pro,Morocco,2025-2026,2026-04-25,19:00,2026-04-25T19:00:00Z,Kawkab Marrakech,Wydad AC,0:0,0:0,0,0,0,D,,
+morocco,Botola Pro,Morocco,2025-2026,2026-04-26,17:00,2026-04-26T17:00:00Z,Yacoub El Mansour,FAR Rabat,0:1,2:2,2,2,4,D,47,"47,52,86,91"
+morocco,Botola Pro,Morocco,2025-2026,2026-04-26,19:00,2026-04-26T19:00:00Z,Berkane,Dcheira,1:1,2:1,2,1,3,H,10,"10,25,61"
+morocco,Botola Pro,Morocco,2025-2026,2026-04-26,17:00,2026-04-26T17:00:00Z,Raja Casablanca,FUS Rabat,2:0,4:1,4,1,5,H,13,"13,41,58,64,76"
+morocco,Botola Pro,Morocco,2025-2026,2026-04-26,15:00,2026-04-26T15:00:00Z,Renaissance Zemamra,Maghreb Fez,0:1,1:2,1,2,3,A,31,"31,73,93"
+morocco,Botola Pro,Morocco,2025-2026,2026-04-29,15:00,2026-04-29T15:00:00Z,FUS Rabat,COD Meknes,0:0,1:0,1,0,1,H,94,94
+morocco,Botola Pro,Morocco,2025-2026,2026-04-29,17:00,2026-04-29T17:00:00Z,Wydad AC,Yacoub El Mansour,1:0,1:2,1,2,3,A,9,"9,63,69"
+morocco,Botola Pro,Morocco,2025-2026,2026-04-29,17:00,2026-04-29T17:00:00Z,Olympique de Safi,IR Tanger,1:0,1:2,1,2,3,A,46,"46,97,99"
+morocco,Botola Pro,Morocco,2025-2026,2026-04-29,19:00,2026-04-29T19:00:00Z,Maghreb Fez,Hassania Agadir,1:0,4:0,4,0,4,H,30,"30,71,76,78"
+morocco,Botola Pro,Morocco,2025-2026,2026-04-30,15:00,2026-04-30T15:00:00Z,Difaa El Jadidi,Renaissance Zemamra,1:0,2:1,2,1,3,H,42,"42,50,95"
+morocco,Botola Pro,Morocco,2025-2026,2026-04-30,17:00,2026-04-30T17:00:00Z,FAR Rabat,Raja Casablanca,0:0,2:1,2,1,3,H,52,"52,65,78"
+morocco,Botola Pro,Morocco,2025-2026,2026-04-30,15:00,2026-04-30T15:00:00Z,Dcheira,Union Touarga,0:0,1:2,1,2,3,A,47,"47,83,95"
+morocco,Botola Pro,Morocco,2025-2026,2026-04-30,19:00,2026-04-30T19:00:00Z,Berkane,Kawkab Marrakech,0:0,0:1,0,1,1,A,60,60
+morocco,Botola Pro,Morocco,2025-2026,2026-05-02,19:00,2026-05-02T19:00:00Z,COD Meknes,Maghreb Fez,0:0,0:0,0,0,0,D,,
+morocco,Botola Pro,Morocco,2025-2026,2026-05-03,20:00,2026-05-03T20:00:00Z,IR Tanger,FAR Rabat,0:0,0:0,0,0,0,D,,
+morocco,Botola Pro,Morocco,2025-2026,2026-05-03,18:00,2026-05-03T18:00:00Z,Union Touarga,FUS Rabat,0:1,0:2,0,2,2,A,43,"43,80"
+morocco,Botola Pro,Morocco,2025-2026,2026-05-03,16:00,2026-05-03T16:00:00Z,Renaissance Zemamra,Wydad AC,0:0,1:0,1,0,1,H,70,70
+morocco,Botola Pro,Morocco,2025-2026,2026-05-03,18:00,2026-05-03T18:00:00Z,Raja Casablanca,Difaa El Jadidi,1:0,1:0,1,0,1,H,14,14
+morocco,Botola Pro,Morocco,2025-2026,2026-05-04,18:00,2026-05-04T18:00:00Z,Yacoub El Mansour,Berkane,1:0,1:1,1,1,2,D,20,"20,84"
+morocco,Botola Pro,Morocco,2025-2026,2026-05-04,20:00,2026-05-04T20:00:00Z,Kawkab Marrakech,Dcheira,1:1,2:1,2,1,3,H,6,"6,33,75"
+morocco,Botola Pro,Morocco,2025-2026,2026-05-04,16:00,2026-05-04T16:00:00Z,Hassania Agadir,Olympique de Safi,0:1,2:1,2,1,3,H,8,"8,58,61"
+morocco,Botola Pro,Morocco,2025-2026,2026-05-06,18:00,2026-05-06T18:00:00Z,Wydad AC,COD Meknes,2:0,2:0,2,0,2,H,23,"23,51"
+morocco,Botola Pro,Morocco,2025-2026,2026-05-06,20:00,2026-05-06T20:00:00Z,Maghreb Fez,Raja Casablanca,0:1,0:2,0,2,2,A,19,"19,53"
+morocco,Botola Pro,Morocco,2025-2026,2026-05-06,16:00,2026-05-06T16:00:00Z,FUS Rabat,IR Tanger,0:1,1:1,1,1,2,D,16,"16,87"
+morocco,Botola Pro,Morocco,2025-2026,2026-05-07,20:00,2026-05-07T20:00:00Z,FAR Rabat,Olympique de Safi,0:0,1:1,1,1,2,D,57,"57,70"
+morocco,Botola Pro,Morocco,2025-2026,2026-05-07,16:00,2026-05-07T16:00:00Z,Difaa El Jadidi,Hassania Agadir,1:1,2:2,2,2,4,D,21,"21,24,80,93"
+morocco,Botola Pro,Morocco,2025-2026,2026-05-07,18:00,2026-05-07T18:00:00Z,Berkane,Union Touarga,3:2,4:3,4,3,7,H,16,"16,23,25,40,44,81,88"
+morocco,Botola Pro,Morocco,2025-2026,2026-05-08,20:00,2026-05-08T20:00:00Z,Kawkab Marrakech,Renaissance Zemamra,1:0,1:2,1,2,3,A,29,"29,76,85"
+morocco,Botola Pro,Morocco,2025-2026,2026-05-08,18:00,2026-05-08T18:00:00Z,Dcheira,Yacoub El Mansour,1:0,1:1,1,1,2,D,2,"2,84"
+morocco,Botola Pro,Morocco,2025-2026,2026-05-09,19:00,2026-05-09T19:00:00Z,Raja Casablanca,Wydad AC,0:1,0:1,0,1,1,A,39,39
+morocco,Botola Pro,Morocco,2025-2026,2026-05-10,18:00,2026-05-10T18:00:00Z,COD Meknes,Berkane,0:1,0:1,0,1,1,A,15,15
+morocco,Botola Pro,Morocco,2025-2026,2026-05-10,20:00,2026-05-10T20:00:00Z,Hassania Agadir,FAR Rabat,2:2,2:3,2,3,5,A,6,"6,9,38,42,90"
+morocco,Botola Pro,Morocco,2025-2026,2026-05-10,16:00,2026-05-10T16:00:00Z,IR Tanger,Difaa El Jadidi,1:1,1:1,1,1,2,D,18,"18,31"
+morocco,Botola Pro,Morocco,2025-2026,2026-05-10,18:00,2026-05-10T18:00:00Z,Union Touarga,Maghreb Fez,0:0,0:1,0,1,1,A,68,68
+morocco,Botola Pro,Morocco,2025-2026,2026-05-11,16:00,2026-05-11T16:00:00Z,Olympique de Safi,FUS Rabat,1:0,1:1,1,1,2,D,28,"28,76"
+morocco,Botola Pro,Morocco,2025-2026,2026-05-11,20:00,2026-05-11T20:00:00Z,Renaissance Zemamra,Dcheira,0:0,0:0,0,0,0,D,,
+morocco,Botola Pro,Morocco,2025-2026,2026-05-11,18:00,2026-05-11T18:00:00Z,Yacoub El Mansour,Kawkab Marrakech,1:0,2:1,2,1,3,H,46,"46,73,76"
+morocco,Botola Pro,Morocco,2025-2026,2026-05-22,18:00,2026-05-22T18:00:00Z,Maghreb Fez,IR Tanger,0:0,0:1,0,1,1,A,52,52
+morocco,Botola Pro,Morocco,2025-2026,2026-05-22,20:00,2026-05-22T20:00:00Z,Kawkab Marrakech,COD Meknes,2:0,3:1,3,1,4,H,14,"14,39,84,92"
+morocco,Botola Pro,Morocco,2025-2026,2026-05-23,16:00,2026-05-23T16:00:00Z,Yacoub El Mansour,Union Touarga,1:2,1:2,1,2,3,A,16,"16,25,32"
+morocco,Botola Pro,Morocco,2025-2026,2026-05-23,18:00,2026-05-23T18:00:00Z,Wydad AC,Hassania Agadir,1:1,3:2,3,2,5,H,35,"35,37,59,68,87"
+morocco,Botola Pro,Morocco,2025-2026,2026-05-23,20:00,2026-05-23T20:00:00Z,Difaa El Jadidi,Olympique de Safi,1:0,1:1,1,1,2,D,28,"28,85"
+morocco,Botola Pro,Morocco,2025-2026,2026-05-24,17:00,2026-05-24T17:00:00Z,Berkane,Renaissance Zemamra,0:0,1:0,1,0,1,H,94,94
+morocco,Botola Pro,Morocco,2025-2026,2026-05-24,15:00,2026-05-24T15:00:00Z,Dcheira,Raja Casablanca,0:1,0:1,0,1,1,A,46,46
+morocco,Botola Pro,Morocco,2025-2026,2026-05-30,19:00,2026-05-30T19:00:00Z,FUS Rabat,FAR Rabat,1:1,1:1,1,1,2,D,13,"13,50"
+morocco,Botola Pro,Morocco,2025-2026,2026-06-01,16:00,2026-06-01T16:00:00Z,Union Touarga,Kawkab Marrakech,0:0,0:0,0,0,0,D,,
+morocco,Botola Pro,Morocco,2025-2026,2026-06-01,18:00,2026-06-01T18:00:00Z,Olympique de Safi,Maghreb Fez,0:1,1:2,1,2,3,A,47,"47,51,52"
+morocco,Botola Pro,Morocco,2025-2026,2026-06-01,20:00,2026-06-01T20:00:00Z,COD Meknes,Dcheira,2:0,2:1,2,1,3,H,28,"28,31,88"
+morocco,Botola Pro,Morocco,2025-2026,2026-06-03,16:00,2026-06-03T16:00:00Z,Renaissance Zemamra,Yacoub El Mansour,1:1,2:1,2,1,3,H,10,"10,21,73"
+morocco,Botola Pro,Morocco,2025-2026,2026-06-03,20:00,2026-06-03T20:00:00Z,Raja Casablanca,Berkane,0:0,0:1,0,1,1,A,76,76
+morocco,Botola Pro,Morocco,2025-2026,2026-06-03,18:00,2026-06-03T18:00:00Z,IR Tanger,Wydad AC,0:0,2:1,2,1,3,H,61,"61,74,94"
+morocco,Botola Pro,Morocco,2025-2026,2026-06-04,18:00,2026-06-04T18:00:00Z,Hassania Agadir,FUS Rabat,0:0,0:0,0,0,0,D,,
+morocco,Botola Pro,Morocco,2025-2026,2026-06-04,20:00,2026-06-04T20:00:00Z,FAR Rabat,Difaa El Jadidi,1:0,2:1,2,1,3,H,33,"33,56,70"
+morocco,Botola Pro,Morocco,2025-2026,2026-06-08,20:00,2026-06-08T20:00:00Z,Dcheira,Hassania Agadir,0:1,0:1,0,1,1,A,27,27
+morocco,Botola Pro,Morocco,2025-2026,2026-06-08,18:00,2026-06-08T18:00:00Z,Berkane,IR Tanger,1:0,1:0,1,0,1,H,53,53
+morocco,Botola Pro,Morocco,2025-2026,2026-06-08,16:00,2026-06-08T16:00:00Z,FUS Rabat,Difaa El Jadidi,0:0,0:0,0,0,0,D,,
+morocco,Botola Pro,Morocco,2025-2026,2026-06-08,18:00,2026-06-08T18:00:00Z,Wydad AC,Olympique de Safi,0:0,1:0,1,0,1,H,65,65
+morocco,Botola Pro,Morocco,2025-2026,2026-06-09,18:00,2026-06-09T18:00:00Z,Renaissance Zemamra,Union Touarga,0:1,0:1,0,1,1,A,44,44
+morocco,Botola Pro,Morocco,2025-2026,2026-06-09,16:00,2026-06-09T16:00:00Z,Yacoub El Mansour,COD Meknes,0:0,1:1,1,1,2,D,56,"56,87"
+morocco,Botola Pro,Morocco,2025-2026,2026-06-09,18:00,2026-06-09T18:00:00Z,Kawkab Marrakech,Raja Casablanca,0:0,2:0,2,0,2,H,78,"78,91"
+morocco,Botola Pro,Morocco,2025-2026,2026-06-09,20:00,2026-06-09T20:00:00Z,Maghreb Fez,FAR Rabat,0:0,0:0,0,0,0,D,,
+morocco,Botola Pro,Morocco,2025-2026,2026-06-12,17:00,2026-06-12T17:00:00Z,COD Meknes,Renaissance Zemamra,0:1,1:2,1,2,3,A,48,"48,67,83"
+morocco,Botola Pro,Morocco,2025-2026,2026-06-12,15:00,2026-06-12T15:00:00Z,FUS Rabat,Maghreb Fez,1:0,1:1,1,1,2,D,13,"13,68"
+morocco,Botola Pro,Morocco,2025-2026,2026-06-12,17:00,2026-06-12T17:00:00Z,Difaa El Jadidi,Dcheira,0:2,2:2,2,2,4,D,20,"20,45,61,94"
+morocco,Botola Pro,Morocco,2025-2026,2026-06-12,15:00,2026-06-12T15:00:00Z,Olympique de Safi,Kawkab Marrakech,1:0,1:0,1,0,1,H,43,43
+morocco,Botola Pro,Morocco,2025-2026,2026-06-14,15:00,2026-06-14T15:00:00Z,FAR Rabat,Wydad AC,1:0,2:1,2,1,3,H,37,"37,50,63"
+morocco,Botola Pro,Morocco,2025-2026,2026-06-14,15:00,2026-06-14T15:00:00Z,Hassania Agadir,Berkane,0:0,1:0,1,0,1,H,82,82
+morocco,Botola Pro,Morocco,2025-2026,2026-06-14,15:00,2026-06-14T15:00:00Z,IR Tanger,Yacoub El Mansour,1:1,2:1,2,1,3,H,26,"26,55,66"
+morocco,Botola Pro,Morocco,2025-2026,2026-06-14,15:00,2026-06-14T15:00:00Z,Raja Casablanca,Union Touarga,0:0,1:1,1,1,2,D,57,"57,83"
+morocco,Botola Pro,Morocco,2025-2026,2026-06-17,15:00,2026-06-17T15:00:00Z,Union Touarga,COD Meknes,0:0,2:0,2,0,2,H,71,"71,90"
+morocco,Botola Pro,Morocco,2025-2026,2026-06-17,15:00,2026-06-17T15:00:00Z,Kawkab Marrakech,IR Tanger,0:1,0:2,0,2,2,A,43,"43,63"
+morocco,Botola Pro,Morocco,2025-2026,2026-06-17,15:00,2026-06-17T15:00:00Z,Maghreb Fez,Difaa El Jadidi,0:1,2:1,2,1,3,H,16,"16,49,97"
+morocco,Botola Pro,Morocco,2025-2026,2026-06-17,15:00,2026-06-17T15:00:00Z,Renaissance Zemamra,Raja Casablanca,2:2,3:4,3,4,7,A,13,"13,22,27,32,65,86,92"
+morocco,Botola Pro,Morocco,2025-2026,2026-06-18,14:00,2026-06-18T14:00:00Z,Yacoub El Mansour,Hassania Agadir,0:0,2:1,2,1,3,H,53,"53,89,95"
+morocco,Botola Pro,Morocco,2025-2026,2026-06-18,14:00,2026-06-18T14:00:00Z,Berkane,Olympique de Safi,0:0,0:0,0,0,0,D,,
+morocco,Botola Pro,Morocco,2025-2026,2026-06-18,14:00,2026-06-18T14:00:00Z,Dcheira,FAR Rabat,0:1,1:1,1,1,2,D,7,"7,88"
+morocco,Botola Pro,Morocco,2025-2026,2026-06-18,14:00,2026-06-18T14:00:00Z,Wydad AC,FUS Rabat,0:1,1:2,1,2,3,A,46,"46,51,61"
+morocco,Botola Pro,Morocco,2025-2026,2026-06-21,14:00,2026-06-21T14:00:00Z,Difaa El Jadidi,Wydad AC,1:0,1:0,1,0,1,H,27,27
+morocco,Botola Pro,Morocco,2025-2026,2026-06-21,14:00,2026-06-21T14:00:00Z,FUS Rabat,Dcheira,0:1,0:2,0,2,2,A,3,"3,73"
+morocco,Botola Pro,Morocco,2025-2026,2026-06-21,14:00,2026-06-21T14:00:00Z,Hassania Agadir,Union Touarga,0:0,1:0,1,0,1,H,93,93
+morocco,Botola Pro,Morocco,2025-2026,2026-06-21,14:00,2026-06-21T14:00:00Z,IR Tanger,Renaissance Zemamra,0:0,1:0,1,0,1,H,92,92
+morocco,Botola Pro,Morocco,2025-2026,2026-06-21,14:00,2026-06-21T14:00:00Z,Maghreb Fez,Berkane,1:2,1:2,1,2,3,A,2,"2,14,35"
+morocco,Botola Pro,Morocco,2025-2026,2026-06-21,14:00,2026-06-21T14:00:00Z,Raja Casablanca,COD Meknes,1:0,2:1,2,1,3,H,43,"43,60,81"
+morocco,Botola Pro,Morocco,2025-2026,2026-06-21,14:00,2026-06-21T14:00:00Z,Olympique de Safi,Yacoub El Mansour,0:1,0:1,0,1,1,A,26,26
+morocco,Botola Pro,Morocco,2025-2026,2026-06-21,14:00,2026-06-21T14:00:00Z,FAR Rabat,Kawkab Marrakech,0:0,2:0,2,0,2,H,56,"56,95"
+morocco,Botola Pro,Morocco,2025-2026,2026-06-25,17:00,2026-06-25T17:00:00Z,Kawkab Marrakech,FUS Rabat,2:0,2:0,2,0,2,H,19,"19,44"
+morocco,Botola Pro,Morocco,2025-2026,2026-06-25,17:00,2026-06-25T17:00:00Z,COD Meknes,Hassania Agadir,0:0,0:0,0,0,0,D,,
+morocco,Botola Pro,Morocco,2025-2026,2026-06-25,17:00,2026-06-25T17:00:00Z,Dcheira,IR Tanger,2:0,2:0,2,0,2,H,35,"35,42"
+morocco,Botola Pro,Morocco,2025-2026,2026-06-25,17:00,2026-06-25T17:00:00Z,Renaissance Zemamra,Olympique de Safi,0:0,1:1,1,1,2,D,47,"47,81"
+morocco,Botola Pro,Morocco,2025-2026,2026-06-25,17:00,2026-06-25T17:00:00Z,Union Touarga,Difaa El Jadidi,0:0,1:2,1,2,3,A,51,"51,67,94"
+morocco,Botola Pro,Morocco,2025-2026,2026-06-25,17:00,2026-06-25T17:00:00Z,Wydad AC,Maghreb Fez,0:1,0:1,0,1,1,A,4,4
+morocco,Botola Pro,Morocco,2025-2026,2026-06-25,17:00,2026-06-25T17:00:00Z,Yacoub El Mansour,Raja Casablanca,1:1,2:1,2,1,3,H,11,"11,48,56"
+morocco,Botola Pro,Morocco,2025-2026,2026-06-25,17:00,2026-06-25T17:00:00Z,Berkane,FAR Rabat,1:1,2:2,2,2,4,D,36,"36,46,62,75"
+morocco,Botola Pro,Morocco,2025-2026,2026-06-28,17:00,2026-06-28T17:00:00Z,Wydad AC,Dcheira,1:2,1:3,1,3,4,A,9,"9,14,32,74"
+morocco,Botola Pro,Morocco,2025-2026,2026-06-28,17:00,2026-06-28T17:00:00Z,Maghreb Fez,Yacoub El Mansour,2:0,2:1,2,1,3,H,33,"33,44,98"
+morocco,Botola Pro,Morocco,2025-2026,2026-06-28,17:00,2026-06-28T17:00:00Z,IR Tanger,Raja Casablanca,0:1,1:1,1,1,2,D,44,"44,92"
+morocco,Botola Pro,Morocco,2025-2026,2026-06-28,17:00,2026-06-28T17:00:00Z,FUS Rabat,Berkane,1:0,2:1,2,1,3,H,39,"39,51,95"
+morocco,Botola Pro,Morocco,2025-2026,2026-06-28,17:00,2026-06-28T17:00:00Z,Difaa El Jadidi,Kawkab Marrakech,1:0,1:1,1,1,2,D,10,"10,47"
+morocco,Botola Pro,Morocco,2025-2026,2026-06-28,17:00,2026-06-28T17:00:00Z,FAR Rabat,Union Touarga,1:2,2:2,2,2,4,D,18,"18,38,48,91"
+morocco,Botola Pro,Morocco,2025-2026,2026-06-28,17:00,2026-06-28T17:00:00Z,Olympique de Safi,COD Meknes,1:0,2:2,2,2,4,D,6,"6,61,76,94"
+morocco,Botola Pro,Morocco,2025-2026,2026-06-28,17:00,2026-06-28T17:00:00Z,Hassania Agadir,Renaissance Zemamra,1:0,1:1,1,1,2,D,45,"45,75"
+morocco,Botola Pro,Morocco,2025-2026,2026-07-02,18:00,2026-07-02T18:00:00Z,Renaissance Zemamra,FUS Rabat,1:1,1:1,1,1,2,D,40,"40,43"
+morocco,Botola Pro,Morocco,2025-2026,2026-07-02,18:00,2026-07-02T18:00:00Z,Raja Casablanca,Hassania Agadir,0:0,2:0,2,0,2,H,80,"80,99"
+morocco,Botola Pro,Morocco,2025-2026,2026-07-02,18:00,2026-07-02T18:00:00Z,Dcheira,Olympique de Safi,0:1,1:1,1,1,2,D,5,"5,65"
+morocco,Botola Pro,Morocco,2025-2026,2026-07-02,18:00,2026-07-02T18:00:00Z,Berkane,Wydad AC,0:0,2:0,2,0,2,H,54,"54,77"
+morocco,Botola Pro,Morocco,2025-2026,2026-07-02,18:00,2026-07-02T18:00:00Z,Kawkab Marrakech,Maghreb Fez,0:0,0:0,0,0,0,D,,
+morocco,Botola Pro,Morocco,2025-2026,2026-07-02,18:00,2026-07-02T18:00:00Z,Yacoub El Mansour,Difaa El Jadidi,2:2,2:2,2,2,4,D,16,"16,19,27,45"
+morocco,Botola Pro,Morocco,2025-2026,2026-07-02,18:00,2026-07-02T18:00:00Z,COD Meknes,FAR Rabat,1:1,3:2,3,2,5,H,10,"10,28,59,87,93"
+morocco,Botola Pro,Morocco,2025-2026,2026-07-02,18:00,2026-07-02T18:00:00Z,Union Touarga,IR Tanger,0:0,1:0,1,0,1,H,83,83
+morocco,Botola Pro,Morocco,2025-2026,2026-07-05,17:00,2026-07-05T17:00:00Z,Maghreb Fez,Dcheira,0:0,2:0,2,0,2,H,51,"51,72"
+morocco,Botola Pro,Morocco,2025-2026,2026-07-05,17:00,2026-07-05T17:00:00Z,FAR Rabat,Renaissance Zemamra,0:0,0:0,0,0,0,D,,
+morocco,Botola Pro,Morocco,2025-2026,2026-07-05,17:00,2026-07-05T17:00:00Z,Olympique de Safi,Raja Casablanca,0:1,0:2,0,2,2,A,38,"38,64"
+morocco,Botola Pro,Morocco,2025-2026,2026-07-05,18:00,2026-07-05T18:00:00Z,Wydad AC,Union Touarga,0:1,1:2,1,2,3,A,3,"3,73,79"
+morocco,Botola Pro,Morocco,2025-2026,2026-07-05,17:00,2026-07-05T17:00:00Z,IR Tanger,COD Meknes,2:0,2:1,2,1,3,H,1,"1,8,51"
+morocco,Botola Pro,Morocco,2025-2026,2026-07-05,17:00,2026-07-05T17:00:00Z,Difaa El Jadidi,Berkane,0:3,1:3,1,3,4,A,6,"6,31,48,89"
+morocco,Botola Pro,Morocco,2025-2026,2026-07-05,17:00,2026-07-05T17:00:00Z,Hassania Agadir,Kawkab Marrakech,1:1,1:1,1,1,2,D,19,"19,26"
+morocco,Botola Pro,Morocco,2025-2026,2026-07-05,17:00,2026-07-05T17:00:00Z,FUS Rabat,Yacoub El Mansour,0:1,0:1,0,1,1,A,36,36

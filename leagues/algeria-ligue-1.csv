@@ -1,0 +1,721 @@
+league,league_name,country,season,match_date,time,kickoff_utc,home_team,away_team,ht_result,ft_result,home_goals,away_goals,total_goals,result,first_goal_time,all_goal_times
+algir1,Ligue 1,Algeria,2023-2024,2023-09-15,15:00,2023-09-15T15:00:00Z,El Bayadh,Constantine,1:0,1:0,1,0,1,H,41,41
+algir1,Ligue 1,Algeria,2023-2024,2023-09-15,18:00,2023-09-15T18:00:00Z,ASO Chlef,Oran,0:0,2:0,2,0,2,H,47,"47,62"
+algir1,Ligue 1,Algeria,2023-2024,2023-09-15,15:00,2023-09-15T15:00:00Z,Khenchela,ES Setif,0:0,1:0,1,0,1,H,61,61
+algir1,Ligue 1,Algeria,2023-2024,2023-09-16,15:00,2023-09-16T15:00:00Z,MC Alger,Ben Aknoun,2:0,4:0,4,0,4,H,11,"11,24,71,90"
+algir1,Ligue 1,Algeria,2023-2024,2023-09-16,15:00,2023-09-16T15:00:00Z,Magra,Kabylie,0:1,0:1,0,1,1,A,44,44
+algir1,Ligue 1,Algeria,2023-2024,2023-09-17,19:00,2023-09-17T19:00:00Z,Saoura,Biskra,1:0,1:0,1,0,1,H,31,31
+algir1,Ligue 1,Algeria,2023-2024,2023-09-22,18:00,2023-09-22T18:00:00Z,Kabylie,Paradou,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2023-2024,2023-09-22,15:00,2023-09-22T15:00:00Z,Constantine,MC Alger,1:1,2:1,2,1,3,H,15,"15,29,82"
+algir1,Ligue 1,Algeria,2023-2024,2023-09-22,15:00,2023-09-22T15:00:00Z,Ben Aknoun,ASO Chlef,1:1,2:2,2,2,4,D,12,"12,33,67,92"
+algir1,Ligue 1,Algeria,2023-2024,2023-09-23,18:00,2023-09-23T18:00:00Z,Oran,Saoura,1:1,1:1,1,1,2,D,5,"5,36"
+algir1,Ligue 1,Algeria,2023-2024,2023-09-23,18:00,2023-09-23T18:00:00Z,Biskra,US Souf,3:1,3:1,3,1,4,H,7,"7,10,12,32"
+algir1,Ligue 1,Algeria,2023-2024,2023-09-23,15:00,2023-09-23T15:00:00Z,CR Belouizdad,Magra,0:0,1:0,1,0,1,H,90,90
+algir1,Ligue 1,Algeria,2023-2024,2023-09-23,18:00,2023-09-23T18:00:00Z,ES Setif,El Bayadh,0:0,2:1,2,1,3,H,67,"67,78,80"
+algir1,Ligue 1,Algeria,2023-2024,2023-09-27,15:00,2023-09-27T15:00:00Z,Paradou,USM Alger,0:0,1:0,1,0,1,H,93,93
+algir1,Ligue 1,Algeria,2023-2024,2023-09-29,14:45,2023-09-29T14:45:00Z,US Souf,Oran,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2023-2024,2023-09-29,14:45,2023-09-29T14:45:00Z,Magra,Biskra,0:1,2:1,2,1,3,H,27,"27,61,83"
+algir1,Ligue 1,Algeria,2023-2024,2023-09-29,14:45,2023-09-29T14:45:00Z,Khenchela,Kabylie,0:0,2:1,2,1,3,H,55,"55,71,82"
+algir1,Ligue 1,Algeria,2023-2024,2023-09-30,18:00,2023-09-30T18:00:00Z,Saoura,Ben Aknoun,0:0,1:0,1,0,1,H,94,94
+algir1,Ligue 1,Algeria,2023-2024,2023-09-30,14:45,2023-09-30T14:45:00Z,MC Alger,El Bayadh,1:0,2:0,2,0,2,H,13,"13,73"
+algir1,Ligue 1,Algeria,2023-2024,2023-09-30,18:00,2023-09-30T18:00:00Z,ASO Chlef,Constantine,1:0,1:0,1,0,1,H,21,21
+algir1,Ligue 1,Algeria,2023-2024,2023-10-06,14:45,2023-10-06T14:45:00Z,MC Alger,ES Setif,2:2,5:3,5,3,8,H,10,"10,22,29,42,53,56,80,92"
+algir1,Ligue 1,Algeria,2023-2024,2023-10-06,14:45,2023-10-06T14:45:00Z,Constantine,Saoura,2:0,3:0,3,0,3,H,23,"23,43,60"
+algir1,Ligue 1,Algeria,2023-2024,2023-10-06,18:00,2023-10-06T18:00:00Z,Biskra,Paradou,0:3,0:5,0,5,5,A,7,"7,11,38,60,86"
+algir1,Ligue 1,Algeria,2023-2024,2023-10-06,18:00,2023-10-06T18:00:00Z,Oran,Magra,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2023-2024,2023-10-07,14:45,2023-10-07T14:45:00Z,El Bayadh,ASO Chlef,1:0,1:0,1,0,1,H,18,18
+algir1,Ligue 1,Algeria,2023-2024,2023-10-07,14:45,2023-10-07T14:45:00Z,CR Belouizdad,Khenchela,2:2,2:3,2,3,5,A,7,"7,25,43,47,90"
+algir1,Ligue 1,Algeria,2023-2024,2023-10-07,18:00,2023-10-07T18:00:00Z,Kabylie,USM Alger,0:0,1:0,1,0,1,H,64,64
+algir1,Ligue 1,Algeria,2023-2024,2023-10-07,14:45,2023-10-07T14:45:00Z,Ben Aknoun,US Souf,0:1,0:1,0,1,1,A,36,36
+algir1,Ligue 1,Algeria,2023-2024,2023-10-13,14:30,2023-10-13T14:30:00Z,US Souf,CR Belouizdad,0:3,0:3,0,3,3,A,16,"16,43,46"
+algir1,Ligue 1,Algeria,2023-2024,2023-10-14,14:30,2023-10-14T14:30:00Z,USM Alger,Khenchela,0:0,3:0,3,0,3,H,67,"67,69,93"
+algir1,Ligue 1,Algeria,2023-2024,2023-11-10,16:00,2023-11-10T16:00:00Z,USM Alger,CR Belouizdad,0:0,2:1,2,1,3,H,62,"62,64,90"
+algir1,Ligue 1,Algeria,2023-2024,2023-11-10,14:30,2023-11-10T14:30:00Z,US Souf,Constantine,1:1,3:4,3,4,7,A,16,"16,45,51,56,61,75,89"
+algir1,Ligue 1,Algeria,2023-2024,2023-11-10,14:45,2023-11-10T14:45:00Z,ES Setif,Kabylie,0:0,1:0,1,0,1,H,90,90
+algir1,Ligue 1,Algeria,2023-2024,2023-11-10,14:30,2023-11-10T14:30:00Z,Paradou,Oran,1:0,1:0,1,0,1,H,15,15
+algir1,Ligue 1,Algeria,2023-2024,2023-11-11,14:00,2023-11-11T14:00:00Z,Khenchela,Biskra,0:0,0:1,0,1,1,A,94,94
+algir1,Ligue 1,Algeria,2023-2024,2023-11-11,16:00,2023-11-11T16:00:00Z,ASO Chlef,MC Alger,0:1,0:1,0,1,1,A,3,3
+algir1,Ligue 1,Algeria,2023-2024,2023-11-11,17:00,2023-11-11T17:00:00Z,Saoura,El Bayadh,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2023-2024,2023-11-11,14:00,2023-11-11T14:00:00Z,Magra,Ben Aknoun,1:1,3:1,3,1,4,H,46,"46,50,62,87"
+algir1,Ligue 1,Algeria,2023-2024,2023-11-14,14:00,2023-11-14T14:00:00Z,Paradou,CR Belouizdad,0:1,0:1,0,1,1,A,43,43
+algir1,Ligue 1,Algeria,2023-2024,2023-11-14,18:00,2023-11-14T18:00:00Z,ES Setif,USM Alger,1:1,2:1,2,1,3,H,16,"16,28,49"
+algir1,Ligue 1,Algeria,2023-2024,2023-11-17,15:45,2023-11-17T15:45:00Z,Oran,Khenchela,1:0,1:0,1,0,1,H,19,19
+algir1,Ligue 1,Algeria,2023-2024,2023-11-17,14:30,2023-11-17T14:30:00Z,El Bayadh,US Souf,1:0,4:0,4,0,4,H,11,"11,49,81,83"
+algir1,Ligue 1,Algeria,2023-2024,2023-11-17,14:30,2023-11-17T14:30:00Z,Constantine,Magra,0:0,0:1,0,1,1,A,70,70
+algir1,Ligue 1,Algeria,2023-2024,2023-11-17,17:00,2023-11-17T17:00:00Z,MC Alger,Saoura,1:0,4:0,4,0,4,H,19,"19,53,90,95"
+algir1,Ligue 1,Algeria,2023-2024,2023-11-18,14:00,2023-11-18T14:00:00Z,Ben Aknoun,Paradou,0:0,0:1,0,1,1,A,79,79
+algir1,Ligue 1,Algeria,2023-2024,2023-11-18,17:00,2023-11-18T17:00:00Z,Biskra,USM Alger,1:0,1:0,1,0,1,H,14,14
+algir1,Ligue 1,Algeria,2023-2024,2023-11-18,16:00,2023-11-18T16:00:00Z,ASO Chlef,ES Setif,1:1,2:1,2,1,3,H,16,"16,38,51"
+algir1,Ligue 1,Algeria,2023-2024,2023-11-19,18:00,2023-11-19T18:00:00Z,CR Belouizdad,Kabylie,0:0,1:0,1,0,1,H,92,92
+algir1,Ligue 1,Algeria,2023-2024,2023-11-24,14:15,2023-11-24T14:15:00Z,Paradou,Constantine,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2023-2024,2023-11-24,14:15,2023-11-24T14:15:00Z,Magra,El Bayadh,0:0,1:1,1,1,2,D,63,"63,75"
+algir1,Ligue 1,Algeria,2023-2024,2023-11-25,14:00,2023-11-25T14:00:00Z,US Souf,MC Alger,1:3,3:4,3,4,7,A,8,"8,31,33,36,70,73,90"
+algir1,Ligue 1,Algeria,2023-2024,2023-11-25,14:00,2023-11-25T14:00:00Z,Khenchela,Ben Aknoun,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2023-2024,2023-11-25,15:45,2023-11-25T15:45:00Z,Kabylie,Biskra,1:1,1:1,1,1,2,D,24,"24,43"
+algir1,Ligue 1,Algeria,2023-2024,2023-11-25,16:45,2023-11-25T16:45:00Z,Saoura,ASO Chlef,1:2,3:2,3,2,5,H,20,"20,35,49,73,85"
+algir1,Ligue 1,Algeria,2023-2024,2023-12-01,15:45,2023-12-01T15:45:00Z,MC Alger,Magra,3:0,4:0,4,0,4,H,6,"6,23,37,81"
+algir1,Ligue 1,Algeria,2023-2024,2023-12-01,17:00,2023-12-01T17:00:00Z,Constantine,Khenchela,1:0,2:0,2,0,2,H,16,"16,62"
+algir1,Ligue 1,Algeria,2023-2024,2023-12-01,14:15,2023-12-01T14:15:00Z,El Bayadh,Paradou,0:0,1:0,1,0,1,H,90,90
+algir1,Ligue 1,Algeria,2023-2024,2023-12-02,15:45,2023-12-02T15:45:00Z,Saoura,ES Setif,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2023-2024,2023-12-02,17:00,2023-12-02T17:00:00Z,Oran,Kabylie,0:0,1:3,1,3,4,A,60,"60,62,77,95"
+algir1,Ligue 1,Algeria,2023-2024,2023-12-02,15:45,2023-12-02T15:45:00Z,ASO Chlef,US Souf,1:0,2:0,2,0,2,H,29,"29,53"
+algir1,Ligue 1,Algeria,2023-2024,2023-12-07,18:00,2023-12-07T18:00:00Z,Paradou,MC Alger,0:0,0:1,0,1,1,A,54,54
+algir1,Ligue 1,Algeria,2023-2024,2023-12-08,17:00,2023-12-08T17:00:00Z,Kabylie,Ben Aknoun,1:0,1:0,1,0,1,H,11,11
+algir1,Ligue 1,Algeria,2023-2024,2023-12-08,14:15,2023-12-08T14:15:00Z,Khenchela,El Bayadh,1:0,2:0,2,0,2,H,11,"11,93"
+algir1,Ligue 1,Algeria,2023-2024,2023-12-09,14:00,2023-12-09T14:00:00Z,Magra,ASO Chlef,1:0,1:1,1,1,2,D,11,"11,54"
+algir1,Ligue 1,Algeria,2023-2024,2023-12-09,14:00,2023-12-09T14:00:00Z,US Souf,Saoura,0:0,0:1,0,1,1,A,85,85
+algir1,Ligue 1,Algeria,2023-2024,2023-12-09,17:00,2023-12-09T17:00:00Z,ES Setif,Biskra,0:2,2:2,2,2,4,D,12,"12,28,55,70"
+algir1,Ligue 1,Algeria,2023-2024,2023-12-15,17:00,2023-12-15T17:00:00Z,ASO Chlef,Paradou,0:0,1:1,1,1,2,D,71,"71,78"
+algir1,Ligue 1,Algeria,2023-2024,2023-12-15,14:15,2023-12-15T14:15:00Z,Ben Aknoun,CR Belouizdad,0:1,1:1,1,1,2,D,39,"39,76"
+algir1,Ligue 1,Algeria,2023-2024,2023-12-15,14:15,2023-12-15T14:15:00Z,El Bayadh,USM Alger,0:0,1:1,1,1,2,D,56,"56,76"
+algir1,Ligue 1,Algeria,2023-2024,2023-12-15,15:45,2023-12-15T15:45:00Z,Constantine,Kabylie,1:0,2:0,2,0,2,H,49,"49,95"
+algir1,Ligue 1,Algeria,2023-2024,2023-12-16,14:00,2023-12-16T14:00:00Z,US Souf,ES Setif,1:1,1:3,1,3,4,A,8,"8,31,73,90"
+algir1,Ligue 1,Algeria,2023-2024,2023-12-16,16:00,2023-12-16T16:00:00Z,Saoura,Magra,1:0,2:1,2,1,3,H,41,"41,61,95"
+algir1,Ligue 1,Algeria,2023-2024,2023-12-16,18:00,2023-12-16T18:00:00Z,Oran,Biskra,0:1,0:1,0,1,1,A,14,14
+algir1,Ligue 1,Algeria,2023-2024,2023-12-16,17:00,2023-12-16T17:00:00Z,MC Alger,Khenchela,1:0,3:0,3,0,3,H,4,"4,49,80"
+algir1,Ligue 1,Algeria,2023-2024,2023-12-28,18:00,2023-12-28T18:00:00Z,CR Belouizdad,Constantine,1:0,2:1,2,1,3,H,16,"16,66,72"
+algir1,Ligue 1,Algeria,2023-2024,2023-12-29,14:15,2023-12-29T14:15:00Z,Magra,US Souf,0:0,1:0,1,0,1,H,64,64
+algir1,Ligue 1,Algeria,2023-2024,2023-12-29,17:00,2023-12-29T17:00:00Z,Biskra,Ben Aknoun,1:1,1:1,1,1,2,D,20,"20,49"
+algir1,Ligue 1,Algeria,2023-2024,2023-12-29,15:00,2023-12-29T15:00:00Z,ES Setif,Oran,0:0,1:0,1,0,1,H,64,64
+algir1,Ligue 1,Algeria,2023-2024,2023-12-29,14:15,2023-12-29T14:15:00Z,Khenchela,ASO Chlef,0:0,2:1,2,1,3,H,46,"46,48,92"
+algir1,Ligue 1,Algeria,2023-2024,2023-12-29,14:15,2023-12-29T14:15:00Z,Paradou,Saoura,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2023-2024,2023-12-29,17:00,2023-12-29T17:00:00Z,USM Alger,MC Alger,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2023-2024,2024-01-05,14:15,2024-01-05T14:15:00Z,Ben Aknoun,Oran,1:1,2:1,2,1,3,H,11,"11,24,60"
+algir1,Ligue 1,Algeria,2023-2024,2024-01-05,17:30,2024-01-05T17:30:00Z,Constantine,Biskra,1:1,1:1,1,1,2,D,34,"34,39"
+algir1,Ligue 1,Algeria,2023-2024,2024-01-05,14:45,2024-01-05T14:45:00Z,ASO Chlef,USM Alger,0:1,0:1,0,1,1,A,37,37
+algir1,Ligue 1,Algeria,2023-2024,2024-01-05,14:15,2024-01-05T14:15:00Z,US Souf,Paradou,0:2,1:4,1,4,5,A,14,"14,24,51,64,69"
+algir1,Ligue 1,Algeria,2023-2024,2024-01-05,14:15,2024-01-05T14:15:00Z,Magra,ES Setif,0:0,0:1,0,1,1,A,61,61
+algir1,Ligue 1,Algeria,2023-2024,2024-01-06,15:00,2024-01-06T15:00:00Z,Saoura,Khenchela,0:0,0:1,0,1,1,A,72,72
+algir1,Ligue 1,Algeria,2023-2024,2024-01-06,17:00,2024-01-06T17:00:00Z,MC Alger,Kabylie,1:0,1:1,1,1,2,D,38,"38,89"
+algir1,Ligue 1,Algeria,2023-2024,2024-01-09,18:00,2024-01-09T18:00:00Z,ES Setif,CR Belouizdad,0:2,1:3,1,3,4,A,5,"5,29,49,70"
+algir1,Ligue 1,Algeria,2023-2024,2024-01-11,15:45,2024-01-11T15:45:00Z,Oran,Constantine,0:1,1:4,1,4,5,A,13,"13,65,77,86,87"
+algir1,Ligue 1,Algeria,2023-2024,2024-01-11,18:00,2024-01-11T18:00:00Z,USM Alger,Saoura,0:1,2:1,2,1,3,H,28,"28,89,95"
+algir1,Ligue 1,Algeria,2023-2024,2024-01-12,14:15,2024-01-12T14:15:00Z,Paradou,Magra,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2023-2024,2024-01-13,15:00,2024-01-13T15:00:00Z,Biskra,El Bayadh,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2023-2024,2024-01-13,14:00,2024-01-13T14:00:00Z,Khenchela,US Souf,0:0,2:0,2,0,2,H,73,"73,78"
+algir1,Ligue 1,Algeria,2023-2024,2024-01-13,15:45,2024-01-13T15:45:00Z,Kabylie,ASO Chlef,1:0,2:1,2,1,3,H,34,"34,47,58"
+algir1,Ligue 1,Algeria,2023-2024,2024-01-13,17:00,2024-01-13T17:00:00Z,ES Setif,Ben Aknoun,0:1,1:1,1,1,2,D,42,"42,52"
+algir1,Ligue 1,Algeria,2023-2024,2024-01-14,18:00,2024-01-14T18:00:00Z,CR Belouizdad,MC Alger,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2023-2024,2024-01-15,17:00,2024-01-15T17:00:00Z,USM Alger,Oran,0:0,2:0,2,0,2,H,62,"62,78"
+algir1,Ligue 1,Algeria,2023-2024,2024-01-19,15:00,2024-01-19T15:00:00Z,Saoura,Kabylie,0:0,3:2,3,2,5,H,56,"56,63,68,90,93"
+algir1,Ligue 1,Algeria,2023-2024,2024-01-19,14:30,2024-01-19T14:30:00Z,Magra,Khenchela,0:0,1:1,1,1,2,D,64,"64,93"
+algir1,Ligue 1,Algeria,2023-2024,2024-01-19,14:30,2024-01-19T14:30:00Z,El Bayadh,Oran,0:0,0:1,0,1,1,A,63,63
+algir1,Ligue 1,Algeria,2023-2024,2024-01-19,14:45,2024-01-19T14:45:00Z,ASO Chlef,CR Belouizdad,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2023-2024,2024-01-19,15:45,2024-01-19T15:45:00Z,Constantine,Ben Aknoun,0:0,1:1,1,1,2,D,58,"58,93"
+algir1,Ligue 1,Algeria,2023-2024,2024-01-19,17:00,2024-01-19T17:00:00Z,MC Alger,Biskra,0:0,1:0,1,0,1,H,78,78
+algir1,Ligue 1,Algeria,2023-2024,2024-01-19,14:30,2024-01-19T14:30:00Z,Paradou,ES Setif,0:0,1:0,1,0,1,H,50,50
+algir1,Ligue 1,Algeria,2023-2024,2024-01-19,14:30,2024-01-19T14:30:00Z,US Souf,USM Alger,1:1,1:3,1,3,4,A,14,"14,26,74,94"
+algir1,Ligue 1,Algeria,2023-2024,2024-01-23,16:00,2024-01-23T16:00:00Z,Kabylie,El Bayadh,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2023-2024,2024-01-23,14:30,2024-01-23T14:30:00Z,Ben Aknoun,USM Alger,0:0,1:2,1,2,3,A,47,"47,83,89"
+algir1,Ligue 1,Algeria,2023-2024,2024-01-23,16:00,2024-01-23T16:00:00Z,Biskra,CR Belouizdad,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2023-2024,2024-01-26,15:45,2024-01-26T15:45:00Z,ES Setif,Constantine,2:1,2:1,2,1,3,H,5,"5,8,29"
+algir1,Ligue 1,Algeria,2023-2024,2024-01-26,14:30,2024-01-26T14:30:00Z,Khenchela,Paradou,1:0,1:2,1,2,3,A,29,"29,47,94"
+algir1,Ligue 1,Algeria,2023-2024,2024-01-26,16:00,2024-01-26T16:00:00Z,Oran,MC Alger,0:0,0:2,0,2,2,A,63,"63,87"
+algir1,Ligue 1,Algeria,2023-2024,2024-01-27,15:00,2024-01-27T15:00:00Z,Kabylie,US Souf,3:1,3:2,3,2,5,H,14,"14,30,35,44,49"
+algir1,Ligue 1,Algeria,2023-2024,2024-01-27,15:00,2024-01-27T15:00:00Z,Biskra,ASO Chlef,1:0,2:0,2,0,2,H,40,"40,49"
+algir1,Ligue 1,Algeria,2023-2024,2024-01-27,17:00,2024-01-27T17:00:00Z,CR Belouizdad,Saoura,1:1,3:1,3,1,4,H,18,"18,27,69,77"
+algir1,Ligue 1,Algeria,2023-2024,2024-01-27,14:30,2024-01-27T14:30:00Z,Ben Aknoun,El Bayadh,1:0,1:1,1,1,2,D,1,"1,92"
+algir1,Ligue 1,Algeria,2023-2024,2024-01-28,17:00,2024-01-28T17:00:00Z,USM Alger,Magra,1:0,3:1,3,1,4,H,33,"33,62,67,68"
+algir1,Ligue 1,Algeria,2023-2024,2024-01-30,17:00,2024-01-30T17:00:00Z,CR Belouizdad,Oran,1:0,2:0,2,0,2,H,54,"54,75"
+algir1,Ligue 1,Algeria,2023-2024,2024-01-31,18:00,2024-01-31T18:00:00Z,USM Alger,Constantine,0:0,1:2,1,2,3,A,60,"60,80,87"
+algir1,Ligue 1,Algeria,2023-2024,2024-02-04,14:30,2024-02-04T14:30:00Z,El Bayadh,CR Belouizdad,2:0,2:1,2,1,3,H,11,"11,44,70"
+algir1,Ligue 1,Algeria,2023-2024,2024-02-09,15:45,2024-02-09T15:45:00Z,ES Setif,Khenchela,1:0,2:1,2,1,3,H,6,"6,79,83"
+algir1,Ligue 1,Algeria,2023-2024,2024-02-09,14:45,2024-02-09T14:45:00Z,Oran,ASO Chlef,1:0,1:1,1,1,2,D,46,"46,69"
+algir1,Ligue 1,Algeria,2023-2024,2024-02-10,15:00,2024-02-10T15:00:00Z,Constantine,El Bayadh,0:1,2:1,2,1,3,H,24,"24,49,90"
+algir1,Ligue 1,Algeria,2023-2024,2024-02-10,15:00,2024-02-10T15:00:00Z,Biskra,Saoura,0:1,2:1,2,1,3,H,47,"47,89,98"
+algir1,Ligue 1,Algeria,2023-2024,2024-02-10,17:00,2024-02-10T17:00:00Z,CR Belouizdad,US Souf,1:0,2:0,2,0,2,H,47,"47,52"
+algir1,Ligue 1,Algeria,2023-2024,2024-02-10,15:00,2024-02-10T15:00:00Z,Kabylie,Magra,0:0,1:0,1,0,1,H,47,47
+algir1,Ligue 1,Algeria,2023-2024,2024-02-11,17:00,2024-02-11T17:00:00Z,USM Alger,Paradou,0:2,1:5,1,5,6,A,16,"16,47,72,81,82,93"
+algir1,Ligue 1,Algeria,2023-2024,2024-02-15,14:30,2024-02-15T14:30:00Z,El Bayadh,ES Setif,2:0,3:0,3,0,3,H,10,"10,27,84"
+algir1,Ligue 1,Algeria,2023-2024,2024-02-16,14:30,2024-02-16T14:30:00Z,Paradou,Kabylie,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2023-2024,2024-02-16,14:30,2024-02-16T14:30:00Z,Khenchela,USM Alger,1:0,1:0,1,0,1,H,19,19
+algir1,Ligue 1,Algeria,2023-2024,2024-02-16,15:45,2024-02-16T15:45:00Z,ASO Chlef,Ben Aknoun,1:1,2:1,2,1,3,H,25,"25,42,73"
+algir1,Ligue 1,Algeria,2023-2024,2024-02-17,17:00,2024-02-17T17:00:00Z,MC Alger,Constantine,1:0,2:0,2,0,2,H,42,"42,88"
+algir1,Ligue 1,Algeria,2023-2024,2024-02-17,15:45,2024-02-17T15:45:00Z,Saoura,Oran,0:0,1:1,1,1,2,D,83,"83,94"
+algir1,Ligue 1,Algeria,2023-2024,2024-02-17,14:30,2024-02-17T14:30:00Z,US Souf,Biskra,1:0,2:0,2,0,2,H,34,"34,51"
+algir1,Ligue 1,Algeria,2023-2024,2024-02-23,15:00,2024-02-23T15:00:00Z,Biskra,Magra,0:1,0:1,0,1,1,A,31,31
+algir1,Ligue 1,Algeria,2023-2024,2024-02-23,15:00,2024-02-23T15:00:00Z,Ben Aknoun,Saoura,1:0,2:0,2,0,2,H,29,"29,85"
+algir1,Ligue 1,Algeria,2023-2024,2024-02-24,15:45,2024-02-24T15:45:00Z,Constantine,ASO Chlef,1:1,3:1,3,1,4,H,11,"11,22,67,81"
+algir1,Ligue 1,Algeria,2023-2024,2024-02-24,15:00,2024-02-24T15:00:00Z,El Bayadh,MC Alger,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2023-2024,2024-02-24,15:00,2024-02-24T15:00:00Z,Kabylie,Khenchela,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2023-2024,2024-02-24,15:45,2024-02-24T15:45:00Z,Oran,US Souf,0:1,2:1,2,1,3,H,40,"40,49,93"
+algir1,Ligue 1,Algeria,2023-2024,2024-03-01,15:00,2024-03-01T15:00:00Z,Magra,Oran,1:0,1:1,1,1,2,D,32,"32,89"
+algir1,Ligue 1,Algeria,2023-2024,2024-03-02,15:00,2024-03-02T15:00:00Z,US Souf,Ben Aknoun,,0:3,0,3,3,A,,
+algir1,Ligue 1,Algeria,2023-2024,2024-03-02,15:45,2024-03-02T15:45:00Z,ASO Chlef,El Bayadh,1:0,2:1,2,1,3,H,31,"31,48,98"
+algir1,Ligue 1,Algeria,2023-2024,2024-03-02,16:00,2024-03-02T16:00:00Z,Saoura,Constantine,1:1,2:2,2,2,4,D,9,"9,32,74,93"
+algir1,Ligue 1,Algeria,2023-2024,2024-03-02,16:00,2024-03-02T16:00:00Z,Paradou,Biskra,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2023-2024,2024-03-02,17:00,2024-03-02T17:00:00Z,ES Setif,MC Alger,1:0,1:0,1,0,1,H,21,21
+algir1,Ligue 1,Algeria,2023-2024,2024-03-14,21:00,2024-03-14T21:00:00Z,MC Alger,ASO Chlef,1:3,6:3,6,3,9,H,13,"13,38,40,48,50,55,55,76,90"
+algir1,Ligue 1,Algeria,2023-2024,2024-03-15,21:00,2024-03-15T21:00:00Z,Constantine,US Souf,2:0,3:0,3,0,3,H,21,"21,37,85"
+algir1,Ligue 1,Algeria,2023-2024,2024-03-15,21:00,2024-03-15T21:00:00Z,CR Belouizdad,USM Alger,0:1,0:1,0,1,1,A,18,18
+algir1,Ligue 1,Algeria,2023-2024,2024-03-15,14:30,2024-03-15T14:30:00Z,Ben Aknoun,Magra,1:1,3:1,3,1,4,H,31,"31,44,68,84"
+algir1,Ligue 1,Algeria,2023-2024,2024-03-15,21:00,2024-03-15T21:00:00Z,Kabylie,ES Setif,0:1,0:1,0,1,1,A,21,21
+algir1,Ligue 1,Algeria,2023-2024,2024-03-15,21:00,2024-03-15T21:00:00Z,Oran,Paradou,1:0,2:0,2,0,2,H,16,"16,75"
+algir1,Ligue 1,Algeria,2023-2024,2024-03-16,14:30,2024-03-16T14:30:00Z,El Bayadh,Saoura,0:0,0:1,0,1,1,A,80,80
+algir1,Ligue 1,Algeria,2023-2024,2024-03-16,21:00,2024-03-16T21:00:00Z,Biskra,Khenchela,1:1,2:1,2,1,3,H,3,"3,23,68"
+algir1,Ligue 1,Algeria,2023-2024,2024-03-19,14:30,2024-03-19T14:30:00Z,Magra,CR Belouizdad,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2023-2024,2024-03-19,21:00,2024-03-19T21:00:00Z,USM Alger,ES Setif,1:0,2:0,2,0,2,H,34,"34,59"
+algir1,Ligue 1,Algeria,2023-2024,2024-03-20,14:30,2024-03-20T14:30:00Z,Ben Aknoun,MC Alger,0:1,2:3,2,3,5,A,39,"39,48,59,70,76"
+algir1,Ligue 1,Algeria,2023-2024,2024-03-23,14:30,2024-03-23T14:30:00Z,Khenchela,Oran,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2023-2024,2024-03-23,14:30,2024-03-23T14:30:00Z,US Souf,El Bayadh,0:5,4:5,4,5,9,A,1,"1,22,25,40,43,49,70,79,83"
+algir1,Ligue 1,Algeria,2023-2024,2024-03-24,21:00,2024-03-24T21:00:00Z,Kabylie,CR Belouizdad,0:0,0:1,0,1,1,A,88,88
+algir1,Ligue 1,Algeria,2023-2024,2024-03-24,21:00,2024-03-24T21:00:00Z,USM Alger,Biskra,0:0,1:0,1,0,1,H,83,83
+algir1,Ligue 1,Algeria,2023-2024,2024-03-24,14:30,2024-03-24T14:30:00Z,Magra,Constantine,1:3,2:3,2,3,5,A,16,"16,26,34,41,63"
+algir1,Ligue 1,Algeria,2023-2024,2024-03-24,21:00,2024-03-24T21:00:00Z,ES Setif,ASO Chlef,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2023-2024,2024-03-25,14:30,2024-03-25T14:30:00Z,Paradou,Ben Aknoun,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2023-2024,2024-03-25,14:30,2024-03-25T14:30:00Z,Saoura,MC Alger,0:1,0:1,0,1,1,A,29,29
+algir1,Ligue 1,Algeria,2023-2024,2024-04-04,21:00,2024-04-04T21:00:00Z,CR Belouizdad,ES Setif,0:0,2:1,2,1,3,H,52,"52,53,94"
+algir1,Ligue 1,Algeria,2023-2024,2024-04-05,21:00,2024-04-05T21:00:00Z,ASO Chlef,Saoura,0:2,1:2,1,2,3,A,33,"33,45,95"
+algir1,Ligue 1,Algeria,2023-2024,2024-04-05,21:00,2024-04-05T21:00:00Z,Biskra,Kabylie,0:0,1:0,1,0,1,H,98,98
+algir1,Ligue 1,Algeria,2023-2024,2024-04-05,14:45,2024-04-05T14:45:00Z,El Bayadh,Magra,0:0,0:2,0,2,2,A,74,"74,96"
+algir1,Ligue 1,Algeria,2023-2024,2024-04-05,21:00,2024-04-05T21:00:00Z,MC Alger,US Souf,1:0,3:0,3,0,3,H,48,"48,67,86"
+algir1,Ligue 1,Algeria,2023-2024,2024-04-06,21:00,2024-04-06T21:00:00Z,Constantine,Paradou,2:1,2:1,2,1,3,H,3,"3,18,43"
+algir1,Ligue 1,Algeria,2023-2024,2024-04-06,14:45,2024-04-06T14:45:00Z,Ben Aknoun,Khenchela,1:1,3:2,3,2,5,H,12,"12,35,46,87,92"
+algir1,Ligue 1,Algeria,2023-2024,2024-04-16,17:00,2024-04-16T17:00:00Z,CR Belouizdad,Paradou,0:0,1:1,1,1,2,D,54,"54,82"
+algir1,Ligue 1,Algeria,2023-2024,2024-04-16,17:00,2024-04-16T17:00:00Z,Kabylie,Oran,2:0,3:1,3,1,4,H,6,"6,18,59,82"
+algir1,Ligue 1,Algeria,2023-2024,2024-04-19,15:00,2024-04-19T15:00:00Z,US Souf,ASO Chlef,0:1,0:2,0,2,2,A,37,"37,84"
+algir1,Ligue 1,Algeria,2023-2024,2024-04-19,15:00,2024-04-19T15:00:00Z,Magra,MC Alger,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2023-2024,2024-04-19,15:00,2024-04-19T15:00:00Z,Khenchela,Constantine,1:1,1:2,1,2,3,A,4,"4,11,57"
+algir1,Ligue 1,Algeria,2023-2024,2024-04-19,15:00,2024-04-19T15:00:00Z,ES Setif,Saoura,1:1,2:1,2,1,3,H,9,"9,47,71"
+algir1,Ligue 1,Algeria,2023-2024,2024-04-19,17:00,2024-04-19T17:00:00Z,CR Belouizdad,Biskra,1:0,4:0,4,0,4,H,45,"45,46,60,89"
+algir1,Ligue 1,Algeria,2023-2024,2024-04-20,15:00,2024-04-20T15:00:00Z,Paradou,El Bayadh,1:0,1:0,1,0,1,H,43,43
+algir1,Ligue 1,Algeria,2023-2024,2024-04-26,15:00,2024-04-26T15:00:00Z,Biskra,ES Setif,1:2,2:2,2,2,4,D,9,"9,17,30,61"
+algir1,Ligue 1,Algeria,2023-2024,2024-04-26,15:00,2024-04-26T15:00:00Z,El Bayadh,Khenchela,1:0,1:0,1,0,1,H,21,21
+algir1,Ligue 1,Algeria,2023-2024,2024-04-26,15:00,2024-04-26T15:00:00Z,Saoura,US Souf,3:0,6:0,6,0,6,H,9,"9,24,43,51,78,86"
+algir1,Ligue 1,Algeria,2023-2024,2024-04-27,19:00,2024-04-27T19:00:00Z,MC Alger,Paradou,0:0,1:0,1,0,1,H,79,79
+algir1,Ligue 1,Algeria,2023-2024,2024-04-27,15:00,2024-04-27T15:00:00Z,ASO Chlef,Magra,2:1,2:2,2,2,4,D,13,"13,29,34,94"
+algir1,Ligue 1,Algeria,2023-2024,2024-04-27,15:00,2024-04-27T15:00:00Z,Ben Aknoun,Kabylie,1:1,2:3,2,3,5,A,20,"20,41,78,82,89"
+algir1,Ligue 1,Algeria,2023-2024,2024-04-28,18:00,2024-04-28T18:00:00Z,Oran,CR Belouizdad,0:0,1:0,1,0,1,H,84,84
+algir1,Ligue 1,Algeria,2023-2024,2024-05-04,15:00,2024-05-04T15:00:00Z,Khenchela,CR Belouizdad,0:0,2:1,2,1,3,H,47,"47,64,90"
+algir1,Ligue 1,Algeria,2023-2024,2024-05-06,18:00,2024-05-06T18:00:00Z,USM Alger,Kabylie,2:1,2:2,2,2,4,D,18,"18,20,42,73"
+algir1,Ligue 1,Algeria,2023-2024,2024-05-10,16:00,2024-05-10T16:00:00Z,USM Alger,El Bayadh,2:1,2:1,2,1,3,H,19,"19,28,48"
+algir1,Ligue 1,Algeria,2023-2024,2024-05-10,17:00,2024-05-10T17:00:00Z,ES Setif,US Souf,3:0,3:0,3,0,3,H,25,"25,33,44"
+algir1,Ligue 1,Algeria,2023-2024,2024-05-11,16:00,2024-05-11T16:00:00Z,Khenchela,MC Alger,1:1,1:1,1,1,2,D,12,"12,22"
+algir1,Ligue 1,Algeria,2023-2024,2024-05-11,16:00,2024-05-11T16:00:00Z,Kabylie,Constantine,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2023-2024,2024-05-11,16:00,2024-05-11T16:00:00Z,CR Belouizdad,Ben Aknoun,0:0,1:0,1,0,1,H,82,82
+algir1,Ligue 1,Algeria,2023-2024,2024-05-11,16:00,2024-05-11T16:00:00Z,Biskra,Oran,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2023-2024,2024-05-11,16:00,2024-05-11T16:00:00Z,Magra,Saoura,0:0,1:0,1,0,1,H,82,82
+algir1,Ligue 1,Algeria,2023-2024,2024-05-11,16:00,2024-05-11T16:00:00Z,Paradou,ASO Chlef,0:3,2:3,2,3,5,A,41,"41,45,48,59,90"
+algir1,Ligue 1,Algeria,2023-2024,2024-05-17,16:00,2024-05-17T16:00:00Z,Oran,ES Setif,1:1,4:1,4,1,5,H,5,"5,32,49,58,64"
+algir1,Ligue 1,Algeria,2023-2024,2024-05-17,16:00,2024-05-17T16:00:00Z,Saoura,Paradou,1:0,2:1,2,1,3,H,39,"39,48,92"
+algir1,Ligue 1,Algeria,2023-2024,2024-05-17,16:00,2024-05-17T16:00:00Z,Ben Aknoun,Biskra,2:0,2:1,2,1,3,H,9,"9,31,51"
+algir1,Ligue 1,Algeria,2023-2024,2024-05-17,16:00,2024-05-17T16:00:00Z,El Bayadh,Kabylie,0:0,1:1,1,1,2,D,76,"76,96"
+algir1,Ligue 1,Algeria,2023-2024,2024-05-17,16:00,2024-05-17T16:00:00Z,Constantine,CR Belouizdad,1:0,1:1,1,1,2,D,16,"16,55"
+algir1,Ligue 1,Algeria,2023-2024,2024-05-17,16:00,2024-05-17T16:00:00Z,ASO Chlef,Khenchela,2:1,4:1,4,1,5,H,8,"8,11,42,47,83"
+algir1,Ligue 1,Algeria,2023-2024,2024-05-17,17:00,2024-05-17T17:00:00Z,MC Alger,USM Alger,1:0,1:0,1,0,1,H,23,23
+algir1,Ligue 1,Algeria,2023-2024,2024-05-17,16:00,2024-05-17T16:00:00Z,US Souf,Magra,0:0,0:2,0,2,2,A,81,"81,90"
+algir1,Ligue 1,Algeria,2023-2024,2024-05-21,18:00,2024-05-21T18:00:00Z,Oran,USM Alger,1:0,1:0,1,0,1,H,39,39
+algir1,Ligue 1,Algeria,2023-2024,2024-05-25,16:00,2024-05-25T16:00:00Z,USM Alger,ASO Chlef,0:1,2:1,2,1,3,H,36,"36,64,74"
+algir1,Ligue 1,Algeria,2023-2024,2024-05-26,15:45,2024-05-26T15:45:00Z,Khenchela,Saoura,0:0,1:0,1,0,1,H,77,77
+algir1,Ligue 1,Algeria,2023-2024,2024-05-26,15:45,2024-05-26T15:45:00Z,Kabylie,MC Alger,1:0,1:1,1,1,2,D,7,"7,84"
+algir1,Ligue 1,Algeria,2023-2024,2024-05-26,15:45,2024-05-26T15:45:00Z,ES Setif,Magra,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2023-2024,2024-05-26,15:45,2024-05-26T15:45:00Z,Paradou,US Souf,3:0,6:0,6,0,6,H,20,"20,27,41,49,54,68"
+algir1,Ligue 1,Algeria,2023-2024,2024-05-26,15:45,2024-05-26T15:45:00Z,Biskra,Constantine,0:1,0:1,0,1,1,A,44,44
+algir1,Ligue 1,Algeria,2023-2024,2024-05-26,15:45,2024-05-26T15:45:00Z,CR Belouizdad,El Bayadh,0:0,1:0,1,0,1,H,73,73
+algir1,Ligue 1,Algeria,2023-2024,2024-05-26,15:45,2024-05-26T15:45:00Z,Oran,Ben Aknoun,1:0,1:0,1,0,1,H,48,48
+algir1,Ligue 1,Algeria,2023-2024,2024-05-30,16:00,2024-05-30T16:00:00Z,USM Alger,Ben Aknoun,0:1,0:2,0,2,2,A,33,"33,86"
+algir1,Ligue 1,Algeria,2023-2024,2024-06-03,17:00,2024-06-03T17:00:00Z,Constantine,USM Alger,0:0,1:1,1,1,2,D,56,"56,92"
+algir1,Ligue 1,Algeria,2023-2024,2024-06-07,15:45,2024-06-07T15:45:00Z,Constantine,Oran,1:1,1:1,1,1,2,D,15,"15,22"
+algir1,Ligue 1,Algeria,2023-2024,2024-06-07,15:45,2024-06-07T15:45:00Z,Saoura,USM Alger,1:1,2:1,2,1,3,H,12,"12,39,87"
+algir1,Ligue 1,Algeria,2023-2024,2024-06-07,15:45,2024-06-07T15:45:00Z,MC Alger,CR Belouizdad,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2023-2024,2024-06-07,15:45,2024-06-07T15:45:00Z,Magra,Paradou,2:0,2:0,2,0,2,H,18,"18,47"
+algir1,Ligue 1,Algeria,2023-2024,2024-06-07,15:45,2024-06-07T15:45:00Z,Ben Aknoun,ES Setif,0:0,1:0,1,0,1,H,82,82
+algir1,Ligue 1,Algeria,2023-2024,2024-06-07,15:45,2024-06-07T15:45:00Z,El Bayadh,Biskra,1:0,2:1,2,1,3,H,47,"47,70,79"
+algir1,Ligue 1,Algeria,2023-2024,2024-06-07,15:45,2024-06-07T15:45:00Z,ASO Chlef,Kabylie,1:0,1:1,1,1,2,D,12,"12,58"
+algir1,Ligue 1,Algeria,2023-2024,2024-06-07,15:45,2024-06-07T15:45:00Z,US Souf,Khenchela,0:3,2:5,2,5,7,A,1,"1,18,40,58,67,69,84"
+algir1,Ligue 1,Algeria,2023-2024,2024-06-11,15:45,2024-06-11T15:45:00Z,Oran,El Bayadh,1:0,2:0,2,0,2,H,19,"19,80"
+algir1,Ligue 1,Algeria,2023-2024,2024-06-11,15:45,2024-06-11T15:45:00Z,Kabylie,Saoura,1:0,1:1,1,1,2,D,48,"48,78"
+algir1,Ligue 1,Algeria,2023-2024,2024-06-11,15:45,2024-06-11T15:45:00Z,ES Setif,Paradou,0:1,2:1,2,1,3,H,46,"46,62,94"
+algir1,Ligue 1,Algeria,2023-2024,2024-06-11,15:45,2024-06-11T15:45:00Z,Ben Aknoun,Constantine,0:0,0:1,0,1,1,A,98,98
+algir1,Ligue 1,Algeria,2023-2024,2024-06-11,15:45,2024-06-11T15:45:00Z,Biskra,MC Alger,1:0,1:0,1,0,1,H,2,2
+algir1,Ligue 1,Algeria,2023-2024,2024-06-11,15:45,2024-06-11T15:45:00Z,USM Alger,US Souf,2:0,3:0,3,0,3,H,1,"1,15,88"
+algir1,Ligue 1,Algeria,2023-2024,2024-06-11,15:45,2024-06-11T15:45:00Z,CR Belouizdad,ASO Chlef,0:0,0:1,0,1,1,A,55,55
+algir1,Ligue 1,Algeria,2023-2024,2024-06-11,15:45,2024-06-11T15:45:00Z,Khenchela,Magra,1:0,2:2,2,2,4,D,9,"9,54,55,64"
+algir1,Ligue 1,Algeria,2023-2024,2024-06-14,15:45,2024-06-14T15:45:00Z,Magra,USM Alger,1:0,2:3,2,3,5,A,50,"50,71,76,81,86"
+algir1,Ligue 1,Algeria,2023-2024,2024-06-14,15:45,2024-06-14T15:45:00Z,El Bayadh,Ben Aknoun,1:0,1:0,1,0,1,H,29,29
+algir1,Ligue 1,Algeria,2023-2024,2024-06-14,15:45,2024-06-14T15:45:00Z,Constantine,ES Setif,0:0,1:2,1,2,3,A,59,"59,75,77"
+algir1,Ligue 1,Algeria,2023-2024,2024-06-14,15:45,2024-06-14T15:45:00Z,ASO Chlef,Biskra,1:0,2:1,2,1,3,H,42,"42,52,78"
+algir1,Ligue 1,Algeria,2023-2024,2024-06-14,15:45,2024-06-14T15:45:00Z,US Souf,Kabylie,0:1,0:4,0,4,4,A,47,"47,56,88,92"
+algir1,Ligue 1,Algeria,2023-2024,2024-06-14,15:45,2024-06-14T15:45:00Z,Saoura,CR Belouizdad,1:1,1:2,1,2,3,A,35,"35,42,84"
+algir1,Ligue 1,Algeria,2023-2024,2024-06-14,15:45,2024-06-14T15:45:00Z,Paradou,Khenchela,2:0,2:0,2,0,2,H,3,"3,11"
+algir1,Ligue 1,Algeria,2023-2024,2024-06-14,17:00,2024-06-14T17:00:00Z,MC Alger,Oran,1:1,3:2,3,2,5,H,4,"4,11,48,52,82"
+algir1,Ligue 1,Algeria,2024-2025,2024-09-19,17:00,2024-09-19T17:00:00Z,ES Setif,El Bayadh,1:0,1:0,1,0,1,H,11,11
+algir1,Ligue 1,Algeria,2024-2025,2024-09-20,17:00,2024-09-20T17:00:00Z,Olympique Akbou,Magra,1:0,1:0,1,0,1,H,6,6
+algir1,Ligue 1,Algeria,2024-2025,2024-09-21,15:00,2024-09-21T15:00:00Z,Paradou,ASO Chlef,1:0,2:0,2,0,2,H,24,"24,61"
+algir1,Ligue 1,Algeria,2024-2025,2024-09-24,17:00,2024-09-24T17:00:00Z,Oran,Saoura,1:0,2:0,2,0,2,H,11,"11,80"
+algir1,Ligue 1,Algeria,2024-2025,2024-09-27,17:00,2024-09-27T17:00:00Z,ASO Chlef,Constantine,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2024-2025,2024-09-27,15:00,2024-09-27T15:00:00Z,El Bayadh,Biskra,0:0,0:1,0,1,1,A,61,61
+algir1,Ligue 1,Algeria,2024-2025,2024-09-27,15:00,2024-09-27T15:00:00Z,MC Alger,Paradou,0:0,1:1,1,1,2,D,61,"61,65"
+algir1,Ligue 1,Algeria,2024-2025,2024-09-27,16:45,2024-09-27T16:45:00Z,Kabylie,Olympique Akbou,1:1,2:1,2,1,3,H,3,"3,40,64"
+algir1,Ligue 1,Algeria,2024-2025,2024-09-27,15:00,2024-09-27T15:00:00Z,CR Belouizdad,ES Setif,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2024-2025,2024-09-28,15:00,2024-09-28T15:00:00Z,Magra,USM Alger,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2024-2025,2024-09-28,15:00,2024-09-28T15:00:00Z,Saoura,Khenchela,0:1,1:1,1,1,2,D,27,"27,79"
+algir1,Ligue 1,Algeria,2024-2025,2024-09-28,17:00,2024-09-28T17:00:00Z,Mostaganem,Oran,0:1,2:1,2,1,3,H,42,"42,51,71"
+algir1,Ligue 1,Algeria,2024-2025,2024-10-01,17:00,2024-10-01T17:00:00Z,Kabylie,MC Alger,1:1,1:2,1,2,3,A,8,"8,42,68"
+algir1,Ligue 1,Algeria,2024-2025,2024-10-02,15:00,2024-10-02T15:00:00Z,Constantine,Mostaganem,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2024-2025,2024-10-02,18:00,2024-10-02T18:00:00Z,USM Alger,Biskra,0:0,2:1,2,1,3,H,72,"72,80,86"
+algir1,Ligue 1,Algeria,2024-2025,2024-10-02,15:00,2024-10-02T15:00:00Z,Khenchela,CR Belouizdad,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2024-2025,2024-10-04,17:00,2024-10-04T17:00:00Z,ES Setif,Magra,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2024-2025,2024-10-04,15:00,2024-10-04T15:00:00Z,Olympique Akbou,Saoura,0:1,2:1,2,1,3,H,46,"46,85,99"
+algir1,Ligue 1,Algeria,2024-2025,2024-10-04,19:30,2024-10-04T19:30:00Z,Oran,ASO Chlef,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2024-2025,2024-10-06,15:00,2024-10-06T15:00:00Z,Constantine,MC Alger,0:0,1:1,1,1,2,D,71,"71,83"
+algir1,Ligue 1,Algeria,2024-2025,2024-10-06,15:00,2024-10-06T15:00:00Z,Paradou,Kabylie,0:1,0:3,0,3,3,A,20,"20,80,96"
+algir1,Ligue 1,Algeria,2024-2025,2024-10-06,15:00,2024-10-06T15:00:00Z,Khenchela,Mostaganem,1:0,2:0,2,0,2,H,26,"26,78"
+algir1,Ligue 1,Algeria,2024-2025,2024-10-06,17:00,2024-10-06T17:00:00Z,USM Alger,El Bayadh,1:0,1:0,1,0,1,H,31,31
+algir1,Ligue 1,Algeria,2024-2025,2024-10-06,16:45,2024-10-06T16:45:00Z,Biskra,CR Belouizdad,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2024-2025,2024-10-11,19:30,2024-10-11T19:30:00Z,MC Alger,Oran,0:0,1:0,1,0,1,H,65,65
+algir1,Ligue 1,Algeria,2024-2025,2024-10-11,15:00,2024-10-11T15:00:00Z,Paradou,Olympique Akbou,1:2,1:3,1,3,4,A,11,"11,31,45,68"
+algir1,Ligue 1,Algeria,2024-2025,2024-10-11,15:00,2024-10-11T15:00:00Z,Saoura,ES Setif,2:1,3:2,3,2,5,H,7,"7,38,49,66,86"
+algir1,Ligue 1,Algeria,2024-2025,2024-10-12,18:00,2024-10-12T18:00:00Z,CR Belouizdad,El Bayadh,2:2,2:3,2,3,5,A,5,"5,9,33,42,48"
+algir1,Ligue 1,Algeria,2024-2025,2024-10-12,16:45,2024-10-12T16:45:00Z,Kabylie,Constantine,1:1,2:3,2,3,5,A,14,"14,38,61,64,99"
+algir1,Ligue 1,Algeria,2024-2025,2024-10-12,15:00,2024-10-12T15:00:00Z,Magra,Biskra,2:1,2:2,2,2,4,D,3,"3,8,39,89"
+algir1,Ligue 1,Algeria,2024-2025,2024-10-18,17:00,2024-10-18T17:00:00Z,ES Setif,Mostaganem,0:0,1:0,1,0,1,H,68,68
+algir1,Ligue 1,Algeria,2024-2025,2024-10-18,15:00,2024-10-18T15:00:00Z,Khenchela,MC Alger,0:1,0:1,0,1,1,A,35,35
+algir1,Ligue 1,Algeria,2024-2025,2024-10-18,18:00,2024-10-18T18:00:00Z,USM Alger,CR Belouizdad,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2024-2025,2024-10-18,15:00,2024-10-18T15:00:00Z,Olympique Akbou,ASO Chlef,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2024-2025,2024-10-19,18:00,2024-10-19T18:00:00Z,Oran,Kabylie,1:0,2:0,2,0,2,H,25,"25,82"
+algir1,Ligue 1,Algeria,2024-2025,2024-10-19,16:45,2024-10-19T16:45:00Z,Biskra,Saoura,1:1,2:1,2,1,3,H,2,"2,36,87"
+algir1,Ligue 1,Algeria,2024-2025,2024-10-19,15:00,2024-10-19T15:00:00Z,Constantine,Paradou,2:1,2:1,2,1,3,H,4,"4,12,31"
+algir1,Ligue 1,Algeria,2024-2025,2024-10-19,15:00,2024-10-19T15:00:00Z,El Bayadh,Magra,1:0,4:0,4,0,4,H,32,"32,69,83,87"
+algir1,Ligue 1,Algeria,2024-2025,2024-10-22,16:30,2024-10-22T16:30:00Z,Mostaganem,USM Alger,0:1,0:1,0,1,1,A,26,26
+algir1,Ligue 1,Algeria,2024-2025,2024-10-22,15:00,2024-10-22T15:00:00Z,ASO Chlef,Khenchela,1:0,1:1,1,1,2,D,31,"31,53"
+algir1,Ligue 1,Algeria,2024-2025,2024-10-24,19:30,2024-10-24T19:30:00Z,MC Alger,Olympique Akbou,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2024-2025,2024-10-25,18:30,2024-10-25T18:30:00Z,Paradou,Oran,1:0,2:2,2,2,4,D,43,"43,59,84,88"
+algir1,Ligue 1,Algeria,2024-2025,2024-10-25,15:00,2024-10-25T15:00:00Z,Saoura,El Bayadh,0:0,1:0,1,0,1,H,87,87
+algir1,Ligue 1,Algeria,2024-2025,2024-10-25,15:00,2024-10-25T15:00:00Z,Constantine,ES Setif,2:1,2:1,2,1,3,H,6,"6,21,40"
+algir1,Ligue 1,Algeria,2024-2025,2024-10-25,14:00,2024-10-25T14:00:00Z,Magra,CR Belouizdad,0:0,1:0,1,0,1,H,75,75
+algir1,Ligue 1,Algeria,2024-2025,2024-10-26,15:00,2024-10-26T15:00:00Z,ASO Chlef,USM Alger,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2024-2025,2024-10-26,16:45,2024-10-26T16:45:00Z,Mostaganem,Biskra,1:0,1:0,1,0,1,H,21,21
+algir1,Ligue 1,Algeria,2024-2025,2024-10-26,16:30,2024-10-26T16:30:00Z,Kabylie,Khenchela,1:0,1:0,1,0,1,H,27,27
+algir1,Ligue 1,Algeria,2024-2025,2024-11-02,14:00,2024-11-02T14:00:00Z,Khenchela,Magra,1:0,1:0,1,0,1,H,33,33
+algir1,Ligue 1,Algeria,2024-2025,2024-11-02,16:45,2024-11-02T16:45:00Z,ES Setif,ASO Chlef,1:0,1:0,1,0,1,H,17,17
+algir1,Ligue 1,Algeria,2024-2025,2024-11-02,14:00,2024-11-02T14:00:00Z,El Bayadh,Paradou,1:1,1:1,1,1,2,D,10,"10,43"
+algir1,Ligue 1,Algeria,2024-2025,2024-11-02,16:45,2024-11-02T16:45:00Z,Oran,Constantine,1:0,1:0,1,0,1,H,9,9
+algir1,Ligue 1,Algeria,2024-2025,2024-11-03,16:30,2024-11-03T16:30:00Z,Olympique Akbou,Mostaganem,0:0,1:2,1,2,3,A,59,"59,72,85"
+algir1,Ligue 1,Algeria,2024-2025,2024-11-03,15:00,2024-11-03T15:00:00Z,Biskra,Kabylie,0:0,0:1,0,1,1,A,84,84
+algir1,Ligue 1,Algeria,2024-2025,2024-11-07,18:30,2024-11-07T18:30:00Z,Oran,ES Setif,0:0,1:0,1,0,1,H,61,61
+algir1,Ligue 1,Algeria,2024-2025,2024-11-08,14:00,2024-11-08T14:00:00Z,ASO Chlef,El Bayadh,0:0,2:0,2,0,2,H,75,"75,82"
+algir1,Ligue 1,Algeria,2024-2025,2024-11-08,15:45,2024-11-08T15:45:00Z,Paradou,Khenchela,2:0,4:0,4,0,4,H,29,"29,41,68,80"
+algir1,Ligue 1,Algeria,2024-2025,2024-11-08,16:45,2024-11-08T16:45:00Z,Constantine,Olympique Akbou,0:0,2:1,2,1,3,H,46,"46,77,88"
+algir1,Ligue 1,Algeria,2024-2025,2024-11-09,16:45,2024-11-09T16:45:00Z,MC Alger,Biskra,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2024-2025,2024-11-09,15:00,2024-11-09T15:00:00Z,Saoura,Magra,0:0,1:0,1,0,1,H,85,85
+algir1,Ligue 1,Algeria,2024-2025,2024-11-09,17:00,2024-11-09T17:00:00Z,Mostaganem,CR Belouizdad,0:0,0:2,0,2,2,A,76,"76,96"
+algir1,Ligue 1,Algeria,2024-2025,2024-11-09,16:30,2024-11-09T16:30:00Z,Kabylie,USM Alger,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2024-2025,2024-11-15,14:00,2024-11-15T14:00:00Z,El Bayadh,MC Alger,0:0,0:1,0,1,1,A,46,46
+algir1,Ligue 1,Algeria,2024-2025,2024-11-15,14:00,2024-11-15T14:00:00Z,Olympique Akbou,Oran,0:0,3:1,3,1,4,H,81,"81,83,96,99"
+algir1,Ligue 1,Algeria,2024-2025,2024-11-15,14:00,2024-11-15T14:00:00Z,Khenchela,Constantine,0:0,1:0,1,0,1,H,92,92
+algir1,Ligue 1,Algeria,2024-2025,2024-11-16,16:30,2024-11-16T16:30:00Z,USM Alger,Saoura,1:0,2:0,2,0,2,H,19,"19,64"
+algir1,Ligue 1,Algeria,2024-2025,2024-11-16,14:00,2024-11-16T14:00:00Z,Magra,Mostaganem,1:0,1:0,1,0,1,H,16,16
+algir1,Ligue 1,Algeria,2024-2025,2024-11-16,16:00,2024-11-16T16:00:00Z,Biskra,ASO Chlef,1:0,1:2,1,2,3,A,20,"20,66,93"
+algir1,Ligue 1,Algeria,2024-2025,2024-11-20,19:00,2024-11-20T19:00:00Z,MC Alger,CR Belouizdad,1:1,1:3,1,3,4,A,10,"10,31,64,96"
+algir1,Ligue 1,Algeria,2024-2025,2024-11-21,19:00,2024-11-21T19:00:00Z,Constantine,USM Alger,1:0,1:0,1,0,1,H,34,34
+algir1,Ligue 1,Algeria,2024-2025,2024-11-22,16:45,2024-11-22T16:45:00Z,Oran,Khenchela,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2024-2025,2024-11-23,14:00,2024-11-23T14:00:00Z,Olympique Akbou,ES Setif,0:0,0:1,0,1,1,A,48,48
+algir1,Ligue 1,Algeria,2024-2025,2024-11-23,15:00,2024-11-23T15:00:00Z,Mostaganem,Saoura,0:1,1:1,1,1,2,D,19,"19,84"
+algir1,Ligue 1,Algeria,2024-2025,2024-11-23,14:00,2024-11-23T14:00:00Z,ASO Chlef,Magra,1:1,2:2,2,2,4,D,2,"2,16,54,92"
+algir1,Ligue 1,Algeria,2024-2025,2024-11-30,14:00,2024-11-30T14:00:00Z,Magra,Oran,0:1,2:1,2,1,3,H,46,"46,58,94"
+algir1,Ligue 1,Algeria,2024-2025,2024-11-30,14:00,2024-11-30T14:00:00Z,El Bayadh,Mostaganem,0:0,1:1,1,1,2,D,80,"80,82"
+algir1,Ligue 1,Algeria,2024-2025,2024-11-30,14:00,2024-11-30T14:00:00Z,Khenchela,Olympique Akbou,0:0,1:0,1,0,1,H,68,68
+algir1,Ligue 1,Algeria,2024-2025,2024-12-01,16:30,2024-12-01T16:30:00Z,ES Setif,MC Alger,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2024-2025,2024-12-01,16:45,2024-12-01T16:45:00Z,CR Belouizdad,ASO Chlef,1:0,2:0,2,0,2,H,47,"47,53"
+algir1,Ligue 1,Algeria,2024-2025,2024-12-02,15:00,2024-12-02T15:00:00Z,Saoura,Kabylie,1:1,1:1,1,1,2,D,2,"2,30"
+algir1,Ligue 1,Algeria,2024-2025,2024-12-02,16:30,2024-12-02T16:30:00Z,Biskra,Constantine,1:0,1:1,1,1,2,D,39,"39,89"
+algir1,Ligue 1,Algeria,2024-2025,2024-12-07,14:00,2024-12-07T14:00:00Z,ASO Chlef,Mostaganem,1:0,2:0,2,0,2,H,48,"48,97"
+algir1,Ligue 1,Algeria,2024-2025,2024-12-07,14:00,2024-12-07T14:00:00Z,Khenchela,ES Setif,1:0,2:3,2,3,5,A,46,"46,55,77,84,92"
+algir1,Ligue 1,Algeria,2024-2025,2024-12-08,19:00,2024-12-08T19:00:00Z,Oran,Biskra,0:0,1:0,1,0,1,H,78,78
+algir1,Ligue 1,Algeria,2024-2025,2024-12-08,16:45,2024-12-08T16:45:00Z,Kabylie,Magra,1:1,2:1,2,1,3,H,25,"25,44,84"
+algir1,Ligue 1,Algeria,2024-2025,2024-12-13,14:00,2024-12-13T14:00:00Z,Magra,Paradou,1:0,1:1,1,1,2,D,26,"26,85"
+algir1,Ligue 1,Algeria,2024-2025,2024-12-13,16:00,2024-12-13T16:00:00Z,ES Setif,Kabylie,1:0,2:2,2,2,4,D,48,"48,67,69,91"
+algir1,Ligue 1,Algeria,2024-2025,2024-12-13,14:00,2024-12-13T14:00:00Z,El Bayadh,Oran,1:0,1:0,1,0,1,H,24,24
+algir1,Ligue 1,Algeria,2024-2025,2024-12-13,15:00,2024-12-13T15:00:00Z,Saoura,ASO Chlef,1:0,1:1,1,1,2,D,34,"34,97"
+algir1,Ligue 1,Algeria,2024-2025,2024-12-14,16:00,2024-12-14T16:00:00Z,Biskra,Olympique Akbou,0:0,0:1,0,1,1,A,53,53
+algir1,Ligue 1,Algeria,2024-2025,2024-12-17,16:30,2024-12-17T16:30:00Z,ES Setif,Paradou,0:1,1:2,1,2,3,A,6,"6,62,71"
+algir1,Ligue 1,Algeria,2024-2025,2024-12-17,15:30,2024-12-17T15:30:00Z,CR Belouizdad,Saoura,0:0,3:0,3,0,3,H,49,"49,52,57"
+algir1,Ligue 1,Algeria,2024-2025,2024-12-17,16:30,2024-12-17T16:30:00Z,Kabylie,El Bayadh,1:0,3:0,3,0,3,H,30,"30,74,85"
+algir1,Ligue 1,Algeria,2024-2025,2024-12-20,14:00,2024-12-20T14:00:00Z,Khenchela,Biskra,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2024-2025,2024-12-20,15:30,2024-12-20T15:30:00Z,MC Alger,ASO Chlef,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2024-2025,2024-12-21,15:30,2024-12-21T15:30:00Z,Constantine,Magra,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2024-2025,2024-12-21,15:00,2024-12-21T15:00:00Z,Paradou,Saoura,0:0,2:0,2,0,2,H,87,"87,91"
+algir1,Ligue 1,Algeria,2024-2025,2024-12-21,16:00,2024-12-21T16:00:00Z,Kabylie,Mostaganem,1:0,2:1,2,1,3,H,7,"7,63,80"
+algir1,Ligue 1,Algeria,2024-2025,2024-12-21,16:00,2024-12-21T16:00:00Z,ES Setif,USM Alger,0:1,1:1,1,1,2,D,31,"31,100"
+algir1,Ligue 1,Algeria,2024-2025,2024-12-21,14:00,2024-12-21T14:00:00Z,Olympique Akbou,El Bayadh,0:0,0:1,0,1,1,A,49,49
+algir1,Ligue 1,Algeria,2024-2025,2024-12-26,18:00,2024-12-26T18:00:00Z,USM Alger,Oran,0:0,3:0,3,0,3,H,48,"48,92,95"
+algir1,Ligue 1,Algeria,2024-2025,2024-12-26,14:00,2024-12-26T14:00:00Z,Magra,MC Alger,0:0,1:2,1,2,3,A,46,"46,53,91"
+algir1,Ligue 1,Algeria,2024-2025,2024-12-26,16:00,2024-12-26T16:00:00Z,Mostaganem,Paradou,0:1,0:2,0,2,2,A,9,"9,89"
+algir1,Ligue 1,Algeria,2024-2025,2024-12-27,15:00,2024-12-27T15:00:00Z,Saoura,Constantine,1:0,2:0,2,0,2,H,22,"22,64"
+algir1,Ligue 1,Algeria,2024-2025,2024-12-27,15:00,2024-12-27T15:00:00Z,CR Belouizdad,Olympique Akbou,0:0,1:0,1,0,1,H,76,76
+algir1,Ligue 1,Algeria,2024-2025,2024-12-27,15:00,2024-12-27T15:00:00Z,Biskra,ES Setif,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2024-2025,2024-12-28,14:00,2024-12-28T14:00:00Z,El Bayadh,Khenchela,0:1,1:2,1,2,3,A,45,"45,50,52"
+algir1,Ligue 1,Algeria,2024-2025,2024-12-28,14:00,2024-12-28T14:00:00Z,ASO Chlef,Kabylie,0:0,1:0,1,0,1,H,94,94
+algir1,Ligue 1,Algeria,2024-2025,2025-01-01,15:00,2025-01-01T15:00:00Z,Paradou,Biskra,0:1,2:1,2,1,3,H,27,"27,50,64"
+algir1,Ligue 1,Algeria,2024-2025,2025-01-21,16:45,2025-01-21T16:45:00Z,CR Belouizdad,Kabylie,0:0,1:1,1,1,2,D,70,"70,86"
+algir1,Ligue 1,Algeria,2024-2025,2025-01-24,17:00,2025-01-24T17:00:00Z,USM Alger,MC Alger,0:0,0:3,0,3,3,A,49,"49,57,102"
+algir1,Ligue 1,Algeria,2024-2025,2025-01-25,15:00,2025-01-25T15:00:00Z,Constantine,El Bayadh,0:1,0:1,0,1,1,A,20,20
+algir1,Ligue 1,Algeria,2024-2025,2025-01-25,16:00,2025-01-25T16:00:00Z,Paradou,CR Belouizdad,0:1,1:2,1,2,3,A,54,"54,86,88"
+algir1,Ligue 1,Algeria,2024-2025,2025-01-28,18:00,2025-01-28T18:00:00Z,USM Alger,Paradou,0:1,1:1,1,1,2,D,54,"54,56"
+algir1,Ligue 1,Algeria,2024-2025,2025-01-29,16:00,2025-01-29T16:00:00Z,MC Alger,Saoura,1:0,1:0,1,0,1,H,47,47
+algir1,Ligue 1,Algeria,2024-2025,2025-01-30,18:00,2025-01-30T18:00:00Z,CR Belouizdad,Constantine,0:0,0:2,0,2,2,A,80,"80,86"
+algir1,Ligue 1,Algeria,2024-2025,2025-02-01,14:00,2025-02-01T14:00:00Z,Olympique Akbou,USM Alger,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2024-2025,2025-02-02,15:00,2025-02-02T15:00:00Z,Mostaganem,MC Alger,0:1,1:1,1,1,2,D,9,"9,50"
+algir1,Ligue 1,Algeria,2024-2025,2025-02-03,17:00,2025-02-03T17:00:00Z,Oran,CR Belouizdad,0:1,1:2,1,2,3,A,31,"31,46,80"
+algir1,Ligue 1,Algeria,2024-2025,2025-02-05,16:00,2025-02-05T16:00:00Z,USM Alger,Khenchela,1:0,3:0,3,0,3,H,34,"34,71,79"
+algir1,Ligue 1,Algeria,2024-2025,2025-02-11,14:00,2025-02-11T14:00:00Z,El Bayadh,ES Setif,0:0,1:0,1,0,1,H,95,95
+algir1,Ligue 1,Algeria,2024-2025,2025-02-11,14:00,2025-02-11T14:00:00Z,ASO Chlef,Paradou,2:0,2:0,2,0,2,H,10,"10,15"
+algir1,Ligue 1,Algeria,2024-2025,2025-02-12,18:00,2025-02-12T18:00:00Z,CR Belouizdad,Khenchela,1:0,3:0,3,0,3,H,28,"28,51,87"
+algir1,Ligue 1,Algeria,2024-2025,2025-02-12,15:30,2025-02-12T15:30:00Z,Saoura,Oran,0:0,2:0,2,0,2,H,79,"79,99"
+algir1,Ligue 1,Algeria,2024-2025,2025-02-13,15:00,2025-02-13T15:00:00Z,Mostaganem,Constantine,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2024-2025,2025-02-13,19:00,2025-02-13T19:00:00Z,MC Alger,Kabylie,1:0,3:2,3,2,5,H,48,"48,65,72,78,82"
+algir1,Ligue 1,Algeria,2024-2025,2025-02-14,16:00,2025-02-14T16:00:00Z,Biskra,USM Alger,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2024-2025,2025-02-14,14:00,2025-02-14T14:00:00Z,Magra,Olympique Akbou,1:0,1:1,1,1,2,D,22,"22,99"
+algir1,Ligue 1,Algeria,2024-2025,2025-02-18,19:00,2025-02-18T19:00:00Z,USM Alger,Magra,1:0,2:0,2,0,2,H,38,"38,59"
+algir1,Ligue 1,Algeria,2024-2025,2025-02-18,14:30,2025-02-18T14:30:00Z,Khenchela,Saoura,1:1,1:3,1,3,4,A,41,"41,48,76,93"
+algir1,Ligue 1,Algeria,2024-2025,2025-02-18,16:00,2025-02-18T16:00:00Z,Constantine,ASO Chlef,2:1,2:2,2,2,4,D,4,"4,11,19,92"
+algir1,Ligue 1,Algeria,2024-2025,2025-02-19,16:00,2025-02-19T16:00:00Z,Oran,Mostaganem,1:0,1:0,1,0,1,H,26,26
+algir1,Ligue 1,Algeria,2024-2025,2025-02-19,14:30,2025-02-19T14:30:00Z,Olympique Akbou,Kabylie,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2024-2025,2025-02-19,16:00,2025-02-19T16:00:00Z,Biskra,El Bayadh,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2024-2025,2025-02-20,15:45,2025-02-20T15:45:00Z,ES Setif,CR Belouizdad,1:0,1:0,1,0,1,H,22,22
+algir1,Ligue 1,Algeria,2024-2025,2025-02-23,19:00,2025-02-23T19:00:00Z,Paradou,MC Alger,1:2,1:3,1,3,4,A,10,"10,38,44,92"
+algir1,Ligue 1,Algeria,2024-2025,2025-02-25,17:00,2025-02-25T17:00:00Z,Mostaganem,Khenchela,2:0,2:0,2,0,2,H,21,"21,34"
+algir1,Ligue 1,Algeria,2024-2025,2025-02-25,14:30,2025-02-25T14:30:00Z,ASO Chlef,Oran,0:0,1:0,1,0,1,H,94,94
+algir1,Ligue 1,Algeria,2024-2025,2025-02-26,19:00,2025-02-26T19:00:00Z,CR Belouizdad,Biskra,0:0,2:0,2,0,2,H,63,"63,91"
+algir1,Ligue 1,Algeria,2024-2025,2025-02-26,14:30,2025-02-26T14:30:00Z,Magra,ES Setif,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2024-2025,2025-02-27,16:00,2025-02-27T16:00:00Z,Saoura,Olympique Akbou,0:1,2:1,2,1,3,H,24,"24,58,79"
+algir1,Ligue 1,Algeria,2024-2025,2025-02-27,14:30,2025-02-27T14:30:00Z,El Bayadh,USM Alger,1:0,2:1,2,1,3,H,32,"32,47,71"
+algir1,Ligue 1,Algeria,2024-2025,2025-02-28,15:45,2025-02-28T15:45:00Z,Kabylie,Paradou,1:0,2:1,2,1,3,H,2,"2,72,82"
+algir1,Ligue 1,Algeria,2024-2025,2025-02-28,18:00,2025-02-28T18:00:00Z,MC Alger,Constantine,1:1,2:1,2,1,3,H,5,"5,11,73"
+algir1,Ligue 1,Algeria,2024-2025,2025-03-06,21:00,2025-03-06T21:00:00Z,Olympique Akbou,Paradou,0:0,1:2,1,2,3,A,70,"70,87,101"
+algir1,Ligue 1,Algeria,2024-2025,2025-03-06,21:00,2025-03-06T21:00:00Z,Oran,MC Alger,0:1,0:2,0,2,2,A,7,"7,49"
+algir1,Ligue 1,Algeria,2024-2025,2025-03-06,21:00,2025-03-06T21:00:00Z,USM Alger,Mostaganem,1:0,1:0,1,0,1,H,32,32
+algir1,Ligue 1,Algeria,2024-2025,2025-03-06,14:30,2025-03-06T14:30:00Z,El Bayadh,CR Belouizdad,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2024-2025,2025-03-07,14:00,2025-03-07T14:00:00Z,Khenchela,ASO Chlef,1:1,3:2,3,2,5,H,15,"15,30,66,73,91"
+algir1,Ligue 1,Algeria,2024-2025,2025-03-07,21:00,2025-03-07T21:00:00Z,Biskra,Magra,1:0,1:0,1,0,1,H,5,5
+algir1,Ligue 1,Algeria,2024-2025,2025-03-07,21:00,2025-03-07T21:00:00Z,ES Setif,Saoura,0:0,1:0,1,0,1,H,96,96
+algir1,Ligue 1,Algeria,2024-2025,2025-03-08,21:00,2025-03-08T21:00:00Z,Constantine,Kabylie,0:1,1:1,1,1,2,D,16,"16,82"
+algir1,Ligue 1,Algeria,2024-2025,2025-03-14,21:00,2025-03-14T21:00:00Z,Kabylie,Oran,1:0,2:1,2,1,3,H,16,"16,54,68"
+algir1,Ligue 1,Algeria,2024-2025,2025-03-14,21:00,2025-03-14T21:00:00Z,Mostaganem,ES Setif,0:0,1:0,1,0,1,H,51,51
+algir1,Ligue 1,Algeria,2024-2025,2025-03-14,21:00,2025-03-14T21:00:00Z,Paradou,Constantine,1:0,2:0,2,0,2,H,17,"17,93"
+algir1,Ligue 1,Algeria,2024-2025,2025-03-14,21:00,2025-03-14T21:00:00Z,Saoura,Biskra,1:0,2:0,2,0,2,H,13,"13,72"
+algir1,Ligue 1,Algeria,2024-2025,2025-03-15,14:00,2025-03-15T14:00:00Z,ASO Chlef,Olympique Akbou,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2024-2025,2025-03-15,21:00,2025-03-15T21:00:00Z,MC Alger,Khenchela,0:0,2:2,2,2,4,D,55,"55,75,83,92"
+algir1,Ligue 1,Algeria,2024-2025,2025-03-16,14:00,2025-03-16T14:00:00Z,Magra,El Bayadh,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2024-2025,2025-03-16,21:00,2025-03-16T21:00:00Z,CR Belouizdad,USM Alger,0:0,1:1,1,1,2,D,66,"66,71"
+algir1,Ligue 1,Algeria,2024-2025,2025-04-04,17:00,2025-04-04T17:00:00Z,Oran,Paradou,1:0,2:0,2,0,2,H,20,"20,66"
+algir1,Ligue 1,Algeria,2024-2025,2025-04-04,15:00,2025-04-04T15:00:00Z,Khenchela,Kabylie,0:0,0:1,0,1,1,A,92,92
+algir1,Ligue 1,Algeria,2024-2025,2025-04-04,15:00,2025-04-04T15:00:00Z,Biskra,Mostaganem,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2024-2025,2025-04-05,15:00,2025-04-05T15:00:00Z,El Bayadh,Saoura,0:0,1:0,1,0,1,H,89,89
+algir1,Ligue 1,Algeria,2024-2025,2025-04-05,16:00,2025-04-05T16:00:00Z,CR Belouizdad,Magra,1:0,4:0,4,0,4,H,9,"9,57,75,88"
+algir1,Ligue 1,Algeria,2024-2025,2025-04-10,18:00,2025-04-10T18:00:00Z,Mostaganem,Olympique Akbou,0:1,1:1,1,1,2,D,34,"34,51"
+algir1,Ligue 1,Algeria,2024-2025,2025-04-10,18:00,2025-04-10T18:00:00Z,Saoura,CR Belouizdad,0:2,1:3,1,3,4,A,8,"8,12,47,83"
+algir1,Ligue 1,Algeria,2024-2025,2025-04-11,16:00,2025-04-11T16:00:00Z,Paradou,El Bayadh,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2024-2025,2025-04-11,15:00,2025-04-11T15:00:00Z,ASO Chlef,ES Setif,0:1,0:1,0,1,1,A,6,6
+algir1,Ligue 1,Algeria,2024-2025,2025-04-12,16:00,2025-04-12T16:00:00Z,Kabylie,Biskra,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2024-2025,2025-04-12,15:00,2025-04-12T15:00:00Z,Magra,Khenchela,1:0,2:0,2,0,2,H,41,"41,53"
+algir1,Ligue 1,Algeria,2024-2025,2025-04-15,15:30,2025-04-15T15:30:00Z,Olympique Akbou,MC Alger,0:0,1:0,1,0,1,H,79,79
+algir1,Ligue 1,Algeria,2024-2025,2025-04-18,17:00,2025-04-18T17:00:00Z,ES Setif,Oran,0:0,1:0,1,0,1,H,85,85
+algir1,Ligue 1,Algeria,2024-2025,2025-04-18,15:00,2025-04-18T15:00:00Z,Khenchela,Paradou,2:1,2:2,2,2,4,D,2,"2,29,38,96"
+algir1,Ligue 1,Algeria,2024-2025,2025-04-18,14:30,2025-04-18T14:30:00Z,Magra,Saoura,0:0,2:0,2,0,2,H,69,"69,94"
+algir1,Ligue 1,Algeria,2024-2025,2025-04-19,18:00,2025-04-19T18:00:00Z,USM Alger,Kabylie,0:0,0:1,0,1,1,A,93,93
+algir1,Ligue 1,Algeria,2024-2025,2025-04-19,15:30,2025-04-19T15:30:00Z,Biskra,MC Alger,0:0,0:1,0,1,1,A,49,49
+algir1,Ligue 1,Algeria,2024-2025,2025-04-19,15:00,2025-04-19T15:00:00Z,El Bayadh,ASO Chlef,2:0,2:1,2,1,3,H,3,"3,30,58"
+algir1,Ligue 1,Algeria,2024-2025,2025-04-19,16:00,2025-04-19T16:00:00Z,CR Belouizdad,Mostaganem,0:1,3:2,3,2,5,H,37,"37,79,86,89,96"
+algir1,Ligue 1,Algeria,2024-2025,2025-04-24,17:00,2025-04-24T17:00:00Z,Paradou,ES Setif,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2024-2025,2025-04-25,15:00,2025-04-25T15:00:00Z,ASO Chlef,Biskra,0:0,1:1,1,1,2,D,57,"57,96"
+algir1,Ligue 1,Algeria,2024-2025,2025-04-25,17:00,2025-04-25T17:00:00Z,Oran,Olympique Akbou,0:0,1:0,1,0,1,H,54,54
+algir1,Ligue 1,Algeria,2024-2025,2025-04-26,17:00,2025-04-26T17:00:00Z,Saoura,USM Alger,1:0,2:1,2,1,3,H,35,"35,58,67"
+algir1,Ligue 1,Algeria,2024-2025,2025-04-26,18:00,2025-04-26T18:00:00Z,Kabylie,CR Belouizdad,2:1,3:2,3,2,5,H,22,"22,25,44,69,84"
+algir1,Ligue 1,Algeria,2024-2025,2025-04-26,15:00,2025-04-26T15:00:00Z,Mostaganem,Magra,1:0,2:1,2,1,3,H,24,"24,86,95"
+algir1,Ligue 1,Algeria,2024-2025,2025-04-26,16:00,2025-04-26T16:00:00Z,MC Alger,El Bayadh,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2024-2025,2025-04-30,17:00,2025-04-30T17:00:00Z,USM Alger,ASO Chlef,0:1,1:2,1,2,3,A,2,"2,67,92"
+algir1,Ligue 1,Algeria,2024-2025,2025-05-10,17:00,2025-05-10T17:00:00Z,Saoura,Mostaganem,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2024-2025,2025-05-10,15:00,2025-05-10T15:00:00Z,Magra,ASO Chlef,1:0,2:0,2,0,2,H,43,"43,60"
+algir1,Ligue 1,Algeria,2024-2025,2025-05-10,15:00,2025-05-10T15:00:00Z,Khenchela,Oran,2:1,2:1,2,1,3,H,4,"4,33,40"
+algir1,Ligue 1,Algeria,2024-2025,2025-05-11,18:00,2025-05-11T18:00:00Z,USM Alger,Constantine,0:1,2:1,2,1,3,H,46,"46,77,88"
+algir1,Ligue 1,Algeria,2024-2025,2025-05-11,16:00,2025-05-11T16:00:00Z,ES Setif,Olympique Akbou,0:0,1:0,1,0,1,H,60,60
+algir1,Ligue 1,Algeria,2024-2025,2025-05-12,17:00,2025-05-12T17:00:00Z,Biskra,Paradou,0:1,0:1,0,1,1,A,41,41
+algir1,Ligue 1,Algeria,2024-2025,2025-05-12,16:00,2025-05-12T16:00:00Z,CR Belouizdad,MC Alger,0:0,1:1,1,1,2,D,54,"54,75"
+algir1,Ligue 1,Algeria,2024-2025,2025-05-12,16:00,2025-05-12T16:00:00Z,El Bayadh,Kabylie,0:1,1:2,1,2,3,A,45,"45,59,87"
+algir1,Ligue 1,Algeria,2024-2025,2025-05-15,17:00,2025-05-15T17:00:00Z,ES Setif,Constantine,0:0,0:1,0,1,1,A,53,53
+algir1,Ligue 1,Algeria,2024-2025,2025-05-16,15:30,2025-05-16T15:30:00Z,Oran,Magra,2:1,2:1,2,1,3,H,8,"8,15,48"
+algir1,Ligue 1,Algeria,2024-2025,2025-05-16,15:30,2025-05-16T15:30:00Z,Olympique Akbou,Khenchela,1:0,2:1,2,1,3,H,24,"24,74,88"
+algir1,Ligue 1,Algeria,2024-2025,2025-05-17,18:30,2025-05-17T18:30:00Z,Paradou,USM Alger,2:0,3:1,3,1,4,H,4,"4,19,80,96"
+algir1,Ligue 1,Algeria,2024-2025,2025-05-17,16:00,2025-05-17T16:00:00Z,Kabylie,Saoura,1:2,1:2,1,2,3,A,13,"13,38,50"
+algir1,Ligue 1,Algeria,2024-2025,2025-05-18,15:00,2025-05-18T15:00:00Z,Mostaganem,El Bayadh,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2024-2025,2025-05-18,17:00,2025-05-18T17:00:00Z,Constantine,Biskra,0:0,3:0,3,0,3,H,76,"76,79,84"
+algir1,Ligue 1,Algeria,2024-2025,2025-05-19,16:00,2025-05-19T16:00:00Z,ASO Chlef,CR Belouizdad,0:1,1:1,1,1,2,D,3,"3,51"
+algir1,Ligue 1,Algeria,2024-2025,2025-05-19,16:00,2025-05-19T16:00:00Z,MC Alger,ES Setif,1:0,4:1,4,1,5,H,21,"21,49,68,71,78"
+algir1,Ligue 1,Algeria,2024-2025,2025-05-22,17:00,2025-05-22T17:00:00Z,Constantine,Oran,2:0,2:2,2,2,4,D,9,"9,19,59,63"
+algir1,Ligue 1,Algeria,2024-2025,2025-05-23,19:00,2025-05-23T19:00:00Z,MC Alger,USM Alger,1:0,1:0,1,0,1,H,33,33
+algir1,Ligue 1,Algeria,2024-2025,2025-05-25,16:00,2025-05-25T16:00:00Z,Magra,Kabylie,1:1,1:3,1,3,4,A,23,"23,39,66,79"
+algir1,Ligue 1,Algeria,2024-2025,2025-05-25,16:00,2025-05-25T16:00:00Z,ES Setif,Khenchela,0:1,0:1,0,1,1,A,5,5
+algir1,Ligue 1,Algeria,2024-2025,2025-05-25,16:00,2025-05-25T16:00:00Z,Mostaganem,ASO Chlef,1:0,1:0,1,0,1,H,41,41
+algir1,Ligue 1,Algeria,2024-2025,2025-05-26,16:45,2025-05-26T16:45:00Z,Biskra,Oran,0:2,0:2,0,2,2,A,10,"10,39"
+algir1,Ligue 1,Algeria,2024-2025,2025-05-26,19:00,2025-05-26T19:00:00Z,USM Alger,Olympique Akbou,0:0,1:1,1,1,2,D,86,"86,92"
+algir1,Ligue 1,Algeria,2024-2025,2025-05-27,18:00,2025-05-27T18:00:00Z,CR Belouizdad,Paradou,0:1,2:1,2,1,3,H,6,"6,57,78"
+algir1,Ligue 1,Algeria,2024-2025,2025-05-27,18:00,2025-05-27T18:00:00Z,Saoura,MC Alger,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2024-2025,2025-05-27,16:00,2025-05-27T16:00:00Z,El Bayadh,Constantine,0:1,1:1,1,1,2,D,22,"22,55"
+algir1,Ligue 1,Algeria,2024-2025,2025-05-30,16:00,2025-05-30T16:00:00Z,Olympique Akbou,Constantine,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2024-2025,2025-06-03,16:00,2025-06-03T16:00:00Z,Constantine,Khenchela,1:1,2:1,2,1,3,H,23,"23,35,51"
+algir1,Ligue 1,Algeria,2024-2025,2025-06-11,16:00,2025-06-11T16:00:00Z,Khenchela,USM Alger,0:0,1:0,1,0,1,H,80,80
+algir1,Ligue 1,Algeria,2024-2025,2025-06-11,16:00,2025-06-11T16:00:00Z,ASO Chlef,Saoura,0:1,1:2,1,2,3,A,5,"5,72,91"
+algir1,Ligue 1,Algeria,2024-2025,2025-06-11,16:00,2025-06-11T16:00:00Z,Oran,El Bayadh,1:1,3:2,3,2,5,H,13,"13,46,61,87,95"
+algir1,Ligue 1,Algeria,2024-2025,2025-06-11,16:00,2025-06-11T16:00:00Z,Olympique Akbou,Biskra,2:0,2:0,2,0,2,H,31,"31,48"
+algir1,Ligue 1,Algeria,2024-2025,2025-06-12,20:00,2025-06-12T20:00:00Z,Kabylie,ES Setif,0:0,2:0,2,0,2,H,52,"52,64"
+algir1,Ligue 1,Algeria,2024-2025,2025-06-12,20:00,2025-06-12T20:00:00Z,Constantine,CR Belouizdad,0:1,0:2,0,2,2,A,21,"21,87"
+algir1,Ligue 1,Algeria,2024-2025,2025-06-12,20:00,2025-06-12T20:00:00Z,MC Alger,Mostaganem,2:1,5:2,5,2,7,H,5,"5,22,43,69,71,86,94"
+algir1,Ligue 1,Algeria,2024-2025,2025-06-12,20:00,2025-06-12T20:00:00Z,Paradou,Magra,0:0,2:0,2,0,2,H,84,"84,89"
+algir1,Ligue 1,Algeria,2024-2025,2025-06-16,19:00,2025-06-16T19:00:00Z,Biskra,Khenchela,0:0,1:2,1,2,3,A,63,"63,75,83"
+algir1,Ligue 1,Algeria,2024-2025,2025-06-16,20:00,2025-06-16T20:00:00Z,USM Alger,ES Setif,0:0,1:0,1,0,1,H,85,85
+algir1,Ligue 1,Algeria,2024-2025,2025-06-17,16:30,2025-06-17T16:30:00Z,El Bayadh,Olympique Akbou,0:1,0:1,0,1,1,A,38,38
+algir1,Ligue 1,Algeria,2024-2025,2025-06-17,16:30,2025-06-17T16:30:00Z,CR Belouizdad,Oran,1:0,2:0,2,0,2,H,46,"46,59"
+algir1,Ligue 1,Algeria,2024-2025,2025-06-17,16:30,2025-06-17T16:30:00Z,ASO Chlef,MC Alger,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2024-2025,2025-06-17,16:30,2025-06-17T16:30:00Z,Mostaganem,Kabylie,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2024-2025,2025-06-17,19:00,2025-06-17T19:00:00Z,Saoura,Paradou,0:1,3:2,3,2,5,H,52,"52,52,65,87,94"
+algir1,Ligue 1,Algeria,2024-2025,2025-06-17,16:30,2025-06-17T16:30:00Z,Magra,Constantine,2:0,2:1,2,1,3,H,7,"7,17,65"
+algir1,Ligue 1,Algeria,2024-2025,2025-06-20,17:00,2025-06-20T17:00:00Z,Oran,USM Alger,1:0,4:0,4,0,4,H,40,"40,85,91,94"
+algir1,Ligue 1,Algeria,2024-2025,2025-06-20,16:00,2025-06-20T16:00:00Z,ES Setif,Biskra,1:0,1:0,1,0,1,H,23,23
+algir1,Ligue 1,Algeria,2024-2025,2025-06-20,17:00,2025-06-20T17:00:00Z,Constantine,Saoura,1:1,2:2,2,2,4,D,38,"38,46,74,80"
+algir1,Ligue 1,Algeria,2024-2025,2025-06-21,16:45,2025-06-21T16:45:00Z,Paradou,Mostaganem,1:2,1:3,1,3,4,A,3,"3,17,48,77"
+algir1,Ligue 1,Algeria,2024-2025,2025-06-21,16:45,2025-06-21T16:45:00Z,Kabylie,ASO Chlef,1:0,1:0,1,0,1,H,17,17
+algir1,Ligue 1,Algeria,2024-2025,2025-06-21,16:00,2025-06-21T16:00:00Z,Khenchela,El Bayadh,0:0,1:0,1,0,1,H,78,78
+algir1,Ligue 1,Algeria,2024-2025,2025-06-21,16:45,2025-06-21T16:45:00Z,MC Alger,Magra,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2024-2025,2025-06-21,16:45,2025-06-21T16:45:00Z,Olympique Akbou,CR Belouizdad,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2025-2026,2025-08-21,17:00,2025-08-21T17:00:00Z,Oran,Ben Aknoun,0:0,2:1,2,1,3,H,53,"53,59,64"
+algir1,Ligue 1,Algeria,2025-2026,2025-08-21,19:00,2025-08-21T19:00:00Z,Saoura,Rouisset,0:0,1:2,1,2,3,A,48,"48,70,89"
+algir1,Ligue 1,Algeria,2025-2026,2025-08-22,16:00,2025-08-22T16:00:00Z,Olympique Akbou,Mostaganem,0:0,1:0,1,0,1,H,108,108
+algir1,Ligue 1,Algeria,2025-2026,2025-08-22,16:00,2025-08-22T16:00:00Z,El Bayadh,Constantine,0:1,0:2,0,2,2,A,27,"27,85"
+algir1,Ligue 1,Algeria,2025-2026,2025-08-23,16:00,2025-08-23T16:00:00Z,Paradou,ASO Chlef,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2025-2026,2025-08-23,16:00,2025-08-23T16:00:00Z,Khenchela,ES Setif,1:1,1:1,1,1,2,D,20,"20,41"
+algir1,Ligue 1,Algeria,2025-2026,2025-08-29,16:00,2025-08-29T16:00:00Z,Olympique Akbou,Oran,1:0,1:0,1,0,1,H,47,47
+algir1,Ligue 1,Algeria,2025-2026,2025-08-29,19:00,2025-08-29T19:00:00Z,Rouisset,El Bayadh,1:0,1:0,1,0,1,H,43,43
+algir1,Ligue 1,Algeria,2025-2026,2025-08-29,18:00,2025-08-29T18:00:00Z,ES Setif,Saoura,0:0,1:1,1,1,2,D,52,"52,65"
+algir1,Ligue 1,Algeria,2025-2026,2025-08-30,18:00,2025-08-30T18:00:00Z,ASO Chlef,Khenchela,0:1,1:2,1,2,3,A,24,"24,59,97"
+algir1,Ligue 1,Algeria,2025-2026,2025-08-30,16:00,2025-08-30T16:00:00Z,CR Belouizdad,Paradou,1:0,1:0,1,0,1,H,23,23
+algir1,Ligue 1,Algeria,2025-2026,2025-08-30,18:00,2025-08-30T18:00:00Z,Mostaganem,Constantine,1:0,2:0,2,0,2,H,22,"22,70"
+algir1,Ligue 1,Algeria,2025-2026,2025-08-31,16:00,2025-08-31T16:00:00Z,Ben Aknoun,Kabylie,1:1,1:1,1,1,2,D,37,"37,51"
+algir1,Ligue 1,Algeria,2025-2026,2025-08-31,18:00,2025-08-31T18:00:00Z,USM Alger,MC Alger,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2025-2026,2025-09-05,16:00,2025-09-05T16:00:00Z,El Bayadh,ES Setif,0:1,1:1,1,1,2,D,33,"33,46"
+algir1,Ligue 1,Algeria,2025-2026,2025-09-05,17:00,2025-09-05T17:00:00Z,Constantine,Rouisset,1:0,2:0,2,0,2,H,36,"36,92"
+algir1,Ligue 1,Algeria,2025-2026,2025-09-05,19:00,2025-09-05T19:00:00Z,Saoura,ASO Chlef,1:0,1:0,1,0,1,H,22,22
+algir1,Ligue 1,Algeria,2025-2026,2025-09-05,18:00,2025-09-05T18:00:00Z,Oran,Mostaganem,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2025-2026,2025-09-06,16:00,2025-09-06T16:00:00Z,Paradou,USM Alger,0:0,0:1,0,1,1,A,46,46
+algir1,Ligue 1,Algeria,2025-2026,2025-09-06,16:00,2025-09-06T16:00:00Z,Khenchela,CR Belouizdad,1:0,1:1,1,1,2,D,33,"33,72"
+algir1,Ligue 1,Algeria,2025-2026,2025-09-06,18:00,2025-09-06T18:00:00Z,Kabylie,Olympique Akbou,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2025-2026,2025-09-11,16:45,2025-09-11T16:45:00Z,ES Setif,Constantine,0:1,2:1,2,1,3,H,22,"22,49,69"
+algir1,Ligue 1,Algeria,2025-2026,2025-09-11,18:00,2025-09-11T18:00:00Z,Mostaganem,Rouisset,1:1,1:1,1,1,2,D,8,"8,44"
+algir1,Ligue 1,Algeria,2025-2026,2025-09-12,15:00,2025-09-12T15:00:00Z,Ben Aknoun,Paradou,1:0,1:0,1,0,1,H,21,21
+algir1,Ligue 1,Algeria,2025-2026,2025-09-12,15:00,2025-09-12T15:00:00Z,Olympique Akbou,MC Alger,0:1,0:1,0,1,1,A,8,8
+algir1,Ligue 1,Algeria,2025-2026,2025-09-12,18:00,2025-09-12T18:00:00Z,Oran,Kabylie,0:0,2:0,2,0,2,H,53,"53,89"
+algir1,Ligue 1,Algeria,2025-2026,2025-09-13,18:00,2025-09-13T18:00:00Z,CR Belouizdad,Saoura,1:1,1:2,1,2,3,A,25,"25,27,85"
+algir1,Ligue 1,Algeria,2025-2026,2025-09-13,18:00,2025-09-13T18:00:00Z,USM Alger,Khenchela,0:1,1:1,1,1,2,D,50,"50,75"
+algir1,Ligue 1,Algeria,2025-2026,2025-09-13,16:00,2025-09-13T16:00:00Z,ASO Chlef,El Bayadh,1:0,2:0,2,0,2,H,30,"30,85"
+algir1,Ligue 1,Algeria,2025-2026,2025-09-16,18:00,2025-09-16T18:00:00Z,MC Alger,Oran,2:1,3:2,3,2,5,H,15,"15,32,37,68,93"
+algir1,Ligue 1,Algeria,2025-2026,2025-09-19,16:45,2025-09-19T16:45:00Z,Constantine,ASO Chlef,0:1,2:2,2,2,4,D,33,"33,66,68,77"
+algir1,Ligue 1,Algeria,2025-2026,2025-09-19,19:00,2025-09-19T19:00:00Z,Rouisset,ES Setif,1:0,3:0,3,0,3,H,5,"5,71,87"
+algir1,Ligue 1,Algeria,2025-2026,2025-09-19,15:00,2025-09-19T15:00:00Z,Paradou,Olympique Akbou,0:2,1:2,1,2,3,A,39,"39,46,52"
+algir1,Ligue 1,Algeria,2025-2026,2025-09-20,15:00,2025-09-20T15:00:00Z,Khenchela,Ben Aknoun,0:0,1:1,1,1,2,D,61,"61,84"
+algir1,Ligue 1,Algeria,2025-2026,2025-09-20,16:30,2025-09-20T16:30:00Z,Saoura,USM Alger,1:0,1:0,1,0,1,H,7,7
+algir1,Ligue 1,Algeria,2025-2026,2025-09-20,15:00,2025-09-20T15:00:00Z,El Bayadh,CR Belouizdad,0:0,1:1,1,1,2,D,52,"52,84"
+algir1,Ligue 1,Algeria,2025-2026,2025-09-24,18:00,2025-09-24T18:00:00Z,Kabylie,Mostaganem,1:0,1:0,1,0,1,H,20,20
+algir1,Ligue 1,Algeria,2025-2026,2025-09-27,16:45,2025-09-27T16:45:00Z,Oran,Paradou,0:1,3:1,3,1,4,H,30,"30,46,61,63"
+algir1,Ligue 1,Algeria,2025-2026,2025-09-27,15:00,2025-09-27T15:00:00Z,Ben Aknoun,Saoura,1:1,1:1,1,1,2,D,26,"26,39"
+algir1,Ligue 1,Algeria,2025-2026,2025-09-27,16:00,2025-09-27T16:00:00Z,ASO Chlef,Rouisset,1:0,1:1,1,1,2,D,12,"12,91"
+algir1,Ligue 1,Algeria,2025-2026,2025-09-28,15:00,2025-09-28T15:00:00Z,CR Belouizdad,Constantine,1:1,2:2,2,2,4,D,27,"27,51,58,88"
+algir1,Ligue 1,Algeria,2025-2026,2025-09-28,15:00,2025-09-28T15:00:00Z,Olympique Akbou,Khenchela,1:1,1:1,1,1,2,D,28,"28,32"
+algir1,Ligue 1,Algeria,2025-2026,2025-09-29,15:00,2025-09-29T15:00:00Z,USM Alger,El Bayadh,0:0,1:1,1,1,2,D,94,"94,97"
+algir1,Ligue 1,Algeria,2025-2026,2025-09-29,17:00,2025-09-29T17:00:00Z,Mostaganem,ES Setif,1:0,1:0,1,0,1,H,17,17
+algir1,Ligue 1,Algeria,2025-2026,2025-10-03,14:30,2025-10-03T14:30:00Z,Paradou,Kabylie,1:1,1:2,1,2,3,A,20,"20,44,66"
+algir1,Ligue 1,Algeria,2025-2026,2025-10-03,17:00,2025-10-03T17:00:00Z,Rouisset,CR Belouizdad,0:0,1:1,1,1,2,D,59,"59,67"
+algir1,Ligue 1,Algeria,2025-2026,2025-10-04,16:00,2025-10-04T16:00:00Z,Saoura,Olympique Akbou,1:1,3:2,3,2,5,H,15,"15,45,47,56,92"
+algir1,Ligue 1,Algeria,2025-2026,2025-10-04,14:00,2025-10-04T14:00:00Z,Khenchela,Oran,0:0,2:0,2,0,2,H,58,"58,66"
+algir1,Ligue 1,Algeria,2025-2026,2025-10-04,17:00,2025-10-04T17:00:00Z,MC Alger,Mostaganem,0:0,1:0,1,0,1,H,51,51
+algir1,Ligue 1,Algeria,2025-2026,2025-10-04,16:45,2025-10-04T16:45:00Z,Constantine,USM Alger,1:1,1:1,1,1,2,D,7,"7,43"
+algir1,Ligue 1,Algeria,2025-2026,2025-10-04,14:00,2025-10-04T14:00:00Z,El Bayadh,Ben Aknoun,0:1,1:2,1,2,3,A,13,"13,58,81"
+algir1,Ligue 1,Algeria,2025-2026,2025-10-04,15:00,2025-10-04T15:00:00Z,ES Setif,ASO Chlef,0:0,1:1,1,1,2,D,51,"51,52"
+algir1,Ligue 1,Algeria,2025-2026,2025-10-17,14:00,2025-10-17T14:00:00Z,Olympique Akbou,El Bayadh,0:0,1:0,1,0,1,H,78,78
+algir1,Ligue 1,Algeria,2025-2026,2025-10-17,17:00,2025-10-17T17:00:00Z,Mostaganem,ASO Chlef,0:0,0:1,0,1,1,A,64,64
+algir1,Ligue 1,Algeria,2025-2026,2025-10-18,14:00,2025-10-18T14:00:00Z,Ben Aknoun,Constantine,0:0,1:0,1,0,1,H,76,76
+algir1,Ligue 1,Algeria,2025-2026,2025-10-18,17:00,2025-10-18T17:00:00Z,Oran,Saoura,1:0,1:1,1,1,2,D,18,"18,103"
+algir1,Ligue 1,Algeria,2025-2026,2025-10-21,18:00,2025-10-21T18:00:00Z,Kabylie,Khenchela,0:0,1:0,1,0,1,H,87,87
+algir1,Ligue 1,Algeria,2025-2026,2025-10-22,19:00,2025-10-22T19:00:00Z,MC Alger,Paradou,1:0,2:1,2,1,3,H,11,"11,72,92"
+algir1,Ligue 1,Algeria,2025-2026,2025-10-25,14:00,2025-10-25T14:00:00Z,El Bayadh,Oran,0:1,0:2,0,2,2,A,35,"35,51"
+algir1,Ligue 1,Algeria,2025-2026,2025-10-25,17:00,2025-10-25T17:00:00Z,Rouisset,Ben Aknoun,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2025-2026,2025-10-25,16:00,2025-10-25T16:00:00Z,Constantine,Olympique Akbou,1:0,2:1,2,1,3,H,11,"11,53,77"
+algir1,Ligue 1,Algeria,2025-2026,2025-10-26,14:00,2025-10-26T14:00:00Z,Paradou,Mostaganem,0:0,1:0,1,0,1,H,75,75
+algir1,Ligue 1,Algeria,2025-2026,2025-10-29,16:00,2025-10-29T16:00:00Z,ASO Chlef,CR Belouizdad,0:1,0:1,0,1,1,A,7,7
+algir1,Ligue 1,Algeria,2025-2026,2025-10-29,15:00,2025-10-29T15:00:00Z,Saoura,Kabylie,0:0,2:2,2,2,4,D,47,"47,57,67,81"
+algir1,Ligue 1,Algeria,2025-2026,2025-10-29,17:00,2025-10-29T17:00:00Z,ES Setif,USM Alger,0:2,1:3,1,3,4,A,19,"19,22,62,82"
+algir1,Ligue 1,Algeria,2025-2026,2025-10-30,14:00,2025-10-30T14:00:00Z,Khenchela,MC Alger,0:0,0:1,0,1,1,A,84,84
+algir1,Ligue 1,Algeria,2025-2026,2025-11-01,17:00,2025-11-01T17:00:00Z,Oran,Constantine,0:0,1:0,1,0,1,H,56,56
+algir1,Ligue 1,Algeria,2025-2026,2025-11-01,13:30,2025-11-01T13:30:00Z,Olympique Akbou,Rouisset,1:0,2:1,2,1,3,H,21,"21,76,89"
+algir1,Ligue 1,Algeria,2025-2026,2025-11-02,18:00,2025-11-02T18:00:00Z,USM Alger,ASO Chlef,1:0,1:0,1,0,1,H,30,30
+algir1,Ligue 1,Algeria,2025-2026,2025-11-02,16:00,2025-11-02T16:00:00Z,Mostaganem,CR Belouizdad,0:1,0:2,0,2,2,A,23,"23,84"
+algir1,Ligue 1,Algeria,2025-2026,2025-11-02,13:30,2025-11-02T13:30:00Z,Ben Aknoun,ES Setif,0:0,0:1,0,1,1,A,96,96
+algir1,Ligue 1,Algeria,2025-2026,2025-11-03,16:45,2025-11-03T16:45:00Z,Kabylie,El Bayadh,1:0,4:1,4,1,5,H,29,"29,49,63,76,82"
+algir1,Ligue 1,Algeria,2025-2026,2025-11-03,19:00,2025-11-03T19:00:00Z,MC Alger,Saoura,0:0,1:0,1,0,1,H,66,66
+algir1,Ligue 1,Algeria,2025-2026,2025-11-03,13:30,2025-11-03T13:30:00Z,Paradou,Khenchela,2:0,2:0,2,0,2,H,11,"11,42"
+algir1,Ligue 1,Algeria,2025-2026,2025-11-08,16:00,2025-11-08T16:00:00Z,Rouisset,Oran,1:1,1:3,1,3,4,A,17,"17,43,71,76"
+algir1,Ligue 1,Algeria,2025-2026,2025-11-08,17:00,2025-11-08T17:00:00Z,ES Setif,Olympique Akbou,0:0,1:1,1,1,2,D,47,"47,85"
+algir1,Ligue 1,Algeria,2025-2026,2025-11-08,13:30,2025-11-08T13:30:00Z,Khenchela,Mostaganem,1:0,1:0,1,0,1,H,15,15
+algir1,Ligue 1,Algeria,2025-2026,2025-11-08,13:30,2025-11-08T13:30:00Z,CR Belouizdad,USM Alger,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2025-2026,2025-11-09,16:45,2025-11-09T16:45:00Z,ASO Chlef,Ben Aknoun,0:1,1:2,1,2,3,A,26,"26,49,97"
+algir1,Ligue 1,Algeria,2025-2026,2025-11-09,13:30,2025-11-09T13:30:00Z,El Bayadh,MC Alger,0:0,0:1,0,1,1,A,75,75
+algir1,Ligue 1,Algeria,2025-2026,2025-11-09,16:45,2025-11-09T16:45:00Z,Constantine,Kabylie,0:0,1:0,1,0,1,H,63,63
+algir1,Ligue 1,Algeria,2025-2026,2025-11-09,17:00,2025-11-09T17:00:00Z,Saoura,Paradou,0:2,1:2,1,2,3,A,1,"1,39,55"
+algir1,Ligue 1,Algeria,2025-2026,2025-11-17,15:00,2025-11-17T15:00:00Z,Mostaganem,USM Alger,1:1,2:2,2,2,4,D,7,"7,26,48,75"
+algir1,Ligue 1,Algeria,2025-2026,2025-11-20,18:00,2025-11-20T18:00:00Z,Oran,ES Setif,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2025-2026,2025-11-20,13:00,2025-11-20T13:00:00Z,Paradou,El Bayadh,1:0,2:0,2,0,2,H,25,"25,47"
+algir1,Ligue 1,Algeria,2025-2026,2025-11-21,13:45,2025-11-21T13:45:00Z,Olympique Akbou,ASO Chlef,1:0,2:1,2,1,3,H,42,"42,46,87"
+algir1,Ligue 1,Algeria,2025-2026,2025-11-22,13:00,2025-11-22T13:00:00Z,Khenchela,Saoura,1:0,3:0,3,0,3,H,34,"34,77,79"
+algir1,Ligue 1,Algeria,2025-2026,2025-12-08,19:00,2025-12-08T19:00:00Z,MC Alger,CR Belouizdad,1:1,2:1,2,1,3,H,18,"18,23,81"
+algir1,Ligue 1,Algeria,2025-2026,2025-12-08,16:45,2025-12-08T16:45:00Z,Kabylie,USM Alger,0:1,1:2,1,2,3,A,43,"43,61,80"
+algir1,Ligue 1,Algeria,2025-2026,2025-12-18,16:00,2025-12-18T16:00:00Z,ASO Chlef,Oran,1:0,1:0,1,0,1,H,48,48
+algir1,Ligue 1,Algeria,2025-2026,2025-12-18,16:00,2025-12-18T16:00:00Z,Rouisset,MC Alger,1:0,1:0,1,0,1,H,26,26
+algir1,Ligue 1,Algeria,2025-2026,2025-12-18,19:00,2025-12-18T19:00:00Z,USM Alger,Ben Aknoun,2:1,2:2,2,2,4,D,19,"19,27,47,69"
+algir1,Ligue 1,Algeria,2025-2026,2025-12-19,17:00,2025-12-19T17:00:00Z,ES Setif,Kabylie,0:0,1:0,1,0,1,H,73,73
+algir1,Ligue 1,Algeria,2025-2026,2025-12-19,16:00,2025-12-19T16:00:00Z,Constantine,Paradou,0:0,2:0,2,0,2,H,80,"80,93"
+algir1,Ligue 1,Algeria,2025-2026,2025-12-19,13:30,2025-12-19T13:30:00Z,El Bayadh,Khenchela,0:1,1:2,1,2,3,A,41,"41,71,87"
+algir1,Ligue 1,Algeria,2025-2026,2025-12-20,17:00,2025-12-20T17:00:00Z,CR Belouizdad,Olympique Akbou,1:1,3:2,3,2,5,H,8,"8,25,68,89,93"
+algir1,Ligue 1,Algeria,2025-2026,2025-12-20,14:00,2025-12-20T14:00:00Z,Saoura,Mostaganem,3:0,3:2,3,2,5,H,5,"5,31,46,58,85"
+algir1,Ligue 1,Algeria,2025-2026,2025-12-22,18:30,2025-12-22T18:30:00Z,USM Alger,Rouisset,1:0,2:0,2,0,2,H,17,"17,77"
+algir1,Ligue 1,Algeria,2025-2026,2025-12-23,18:30,2025-12-23T18:30:00Z,MC Alger,Ben Aknoun,0:0,1:0,1,0,1,H,56,56
+algir1,Ligue 1,Algeria,2025-2026,2025-12-25,18:30,2025-12-25T18:30:00Z,CR Belouizdad,ES Setif,0:0,3:1,3,1,4,H,63,"63,76,85,93"
+algir1,Ligue 1,Algeria,2025-2026,2025-12-26,18:00,2025-12-26T18:00:00Z,Saoura,El Bayadh,2:0,2:1,2,1,3,H,7,"7,30,57"
+algir1,Ligue 1,Algeria,2025-2026,2025-12-26,18:00,2025-12-26T18:00:00Z,Khenchela,Constantine,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2025-2026,2025-12-27,16:00,2025-12-27T16:00:00Z,Kabylie,ASO Chlef,1:1,2:1,2,1,3,H,15,"15,18,52"
+algir1,Ligue 1,Algeria,2025-2026,2025-12-27,13:00,2025-12-27T13:00:00Z,Olympique Akbou,USM Alger,0:0,1:1,1,1,2,D,69,"69,78"
+algir1,Ligue 1,Algeria,2025-2026,2025-12-27,13:00,2025-12-27T13:00:00Z,Paradou,Rouisset,1:0,1:0,1,0,1,H,10,10
+algir1,Ligue 1,Algeria,2025-2026,2025-12-29,18:30,2025-12-29T18:30:00Z,MC Alger,ES Setif,0:0,2:0,2,0,2,H,47,"47,57"
+algir1,Ligue 1,Algeria,2025-2026,2025-12-29,16:00,2025-12-29T16:00:00Z,Oran,CR Belouizdad,0:0,1:1,1,1,2,D,53,"53,70"
+algir1,Ligue 1,Algeria,2025-2026,2025-12-29,13:00,2025-12-29T13:00:00Z,Mostaganem,Ben Aknoun,0:0,0:1,0,1,1,A,88,88
+algir1,Ligue 1,Algeria,2025-2026,2026-01-02,16:00,2026-01-02T16:00:00Z,Kabylie,MC Alger,0:0,1:1,1,1,2,D,62,"62,82"
+algir1,Ligue 1,Algeria,2025-2026,2026-01-03,13:00,2026-01-03T13:00:00Z,Ben Aknoun,CR Belouizdad,0:0,0:2,0,2,2,A,80,"80,89"
+algir1,Ligue 1,Algeria,2025-2026,2026-01-05,19:00,2026-01-05T19:00:00Z,MC Alger,Constantine,0:0,1:0,1,0,1,H,95,95
+algir1,Ligue 1,Algeria,2025-2026,2026-01-05,16:45,2026-01-05T16:45:00Z,Kabylie,Rouisset,0:0,1:1,1,1,2,D,63,"63,89"
+algir1,Ligue 1,Algeria,2025-2026,2026-01-08,13:00,2026-01-08T13:00:00Z,Ben Aknoun,Olympique Akbou,1:1,2:2,2,2,4,D,32,"32,52,52,82"
+algir1,Ligue 1,Algeria,2025-2026,2026-01-08,13:00,2026-01-08T13:00:00Z,El Bayadh,Mostaganem,0:0,1:0,1,0,1,H,81,81
+algir1,Ligue 1,Algeria,2025-2026,2026-01-08,16:45,2026-01-08T16:45:00Z,ES Setif,Paradou,1:0,2:2,2,2,4,D,9,"9,50,60,85"
+algir1,Ligue 1,Algeria,2025-2026,2026-01-08,19:00,2026-01-08T19:00:00Z,USM Alger,Oran,0:0,1:1,1,1,2,D,51,"51,94"
+algir1,Ligue 1,Algeria,2025-2026,2026-01-09,15:00,2026-01-09T15:00:00Z,Constantine,Saoura,0:0,1:0,1,0,1,H,89,89
+algir1,Ligue 1,Algeria,2025-2026,2026-01-09,15:00,2026-01-09T15:00:00Z,Rouisset,Khenchela,2:0,2:0,2,0,2,H,37,"37,49"
+algir1,Ligue 1,Algeria,2025-2026,2026-01-09,17:00,2026-01-09T17:00:00Z,CR Belouizdad,Kabylie,0:0,0:1,0,1,1,A,71,71
+algir1,Ligue 1,Algeria,2025-2026,2026-01-09,15:00,2026-01-09T15:00:00Z,ASO Chlef,MC Alger,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2025-2026,2026-01-23,15:00,2026-01-23T15:00:00Z,ASO Chlef,Paradou,1:0,2:0,2,0,2,H,29,"29,59"
+algir1,Ligue 1,Algeria,2025-2026,2026-01-23,17:00,2026-01-23T17:00:00Z,ES Setif,Khenchela,3:0,4:1,4,1,5,H,2,"2,8,41,50,62"
+algir1,Ligue 1,Algeria,2025-2026,2026-01-23,14:00,2026-01-23T14:00:00Z,Mostaganem,Olympique Akbou,0:0,1:0,1,0,1,H,81,81
+algir1,Ligue 1,Algeria,2025-2026,2026-01-24,13:00,2026-01-24T13:00:00Z,Rouisset,Saoura,1:0,1:0,1,0,1,H,34,34
+algir1,Ligue 1,Algeria,2025-2026,2026-01-24,16:00,2026-01-24T16:00:00Z,Constantine,El Bayadh,1:0,1:1,1,1,2,D,8,"8,59"
+algir1,Ligue 1,Algeria,2025-2026,2026-01-24,13:00,2026-01-24T13:00:00Z,Ben Aknoun,Oran,1:1,2:1,2,1,3,H,12,"12,41,72"
+algir1,Ligue 1,Algeria,2025-2026,2026-02-03,16:00,2026-02-03T16:00:00Z,Constantine,Mostaganem,1:0,2:1,2,1,3,H,24,"24,55,89"
+algir1,Ligue 1,Algeria,2025-2026,2026-02-03,16:00,2026-02-03T16:00:00Z,Oran,Olympique Akbou,0:0,0:1,0,1,1,A,82,82
+algir1,Ligue 1,Algeria,2025-2026,2026-02-04,14:00,2026-02-04T14:00:00Z,El Bayadh,Rouisset,1:0,2:0,2,0,2,H,1,"1,73"
+algir1,Ligue 1,Algeria,2025-2026,2026-02-04,14:00,2026-02-04T14:00:00Z,Khenchela,ASO Chlef,1:1,2:2,2,2,4,D,10,"10,20,55,62"
+algir1,Ligue 1,Algeria,2025-2026,2026-02-04,15:00,2026-02-04T15:00:00Z,Saoura,ES Setif,0:0,1:0,1,0,1,H,76,76
+algir1,Ligue 1,Algeria,2025-2026,2026-02-07,14:00,2026-02-07T14:00:00Z,Mostaganem,Oran,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2025-2026,2026-02-08,14:00,2026-02-08T14:00:00Z,Rouisset,Constantine,0:1,1:2,1,2,3,A,15,"15,62,90"
+algir1,Ligue 1,Algeria,2025-2026,2026-02-08,19:00,2026-02-08T19:00:00Z,ES Setif,El Bayadh,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2025-2026,2026-02-08,15:00,2026-02-08T15:00:00Z,ASO Chlef,Saoura,0:1,0:1,0,1,1,A,30,30
+algir1,Ligue 1,Algeria,2025-2026,2026-02-13,16:00,2026-02-13T16:00:00Z,Constantine,ES Setif,0:0,2:0,2,0,2,H,70,"70,76"
+algir1,Ligue 1,Algeria,2025-2026,2026-02-13,14:00,2026-02-13T14:00:00Z,El Bayadh,ASO Chlef,0:0,0:1,0,1,1,A,92,92
+algir1,Ligue 1,Algeria,2025-2026,2026-02-14,14:00,2026-02-14T14:00:00Z,Rouisset,Mostaganem,1:0,1:0,1,0,1,H,27,27
+algir1,Ligue 1,Algeria,2025-2026,2026-02-14,14:00,2026-02-14T14:00:00Z,Paradou,Ben Aknoun,1:3,3:5,3,5,8,A,11,"11,40,43,47,47,51,79,90"
+algir1,Ligue 1,Algeria,2025-2026,2026-02-20,21:00,2026-02-20T21:00:00Z,CR Belouizdad,El Bayadh,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2025-2026,2026-02-20,21:00,2026-02-20T21:00:00Z,ASO Chlef,Constantine,0:1,0:2,0,2,2,A,17,"17,60"
+algir1,Ligue 1,Algeria,2025-2026,2026-02-20,21:00,2026-02-20T21:00:00Z,ES Setif,Rouisset,1:1,2:1,2,1,3,H,10,"10,44,67"
+algir1,Ligue 1,Algeria,2025-2026,2026-02-20,21:00,2026-02-20T21:00:00Z,Oran,MC Alger,1:1,2:1,2,1,3,H,24,"24,41,94"
+algir1,Ligue 1,Algeria,2025-2026,2026-02-21,21:00,2026-02-21T21:00:00Z,USM Alger,Saoura,0:2,1:2,1,2,3,A,8,"8,39,60"
+algir1,Ligue 1,Algeria,2025-2026,2026-02-21,13:30,2026-02-21T13:30:00Z,Mostaganem,Kabylie,0:0,2:2,2,2,4,D,51,"51,68,81,95"
+algir1,Ligue 1,Algeria,2025-2026,2026-02-21,13:30,2026-02-21T13:30:00Z,Olympique Akbou,Paradou,1:2,4:3,4,3,7,H,10,"10,12,19,62,67,71,85"
+algir1,Ligue 1,Algeria,2025-2026,2026-02-21,13:30,2026-02-21T13:30:00Z,Ben Aknoun,Khenchela,0:0,2:3,2,3,5,A,56,"56,59,90,94,96"
+algir1,Ligue 1,Algeria,2025-2026,2026-02-26,21:00,2026-02-26T21:00:00Z,Constantine,CR Belouizdad,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2025-2026,2026-02-26,21:00,2026-02-26T21:00:00Z,MC Alger,Kabylie,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2025-2026,2026-02-27,13:30,2026-02-27T13:30:00Z,Paradou,Oran,0:1,1:2,1,2,3,A,12,"12,79,97"
+algir1,Ligue 1,Algeria,2025-2026,2026-02-27,13:30,2026-02-27T13:30:00Z,El Bayadh,USM Alger,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2025-2026,2026-02-27,21:00,2026-02-27T21:00:00Z,Saoura,Ben Aknoun,0:0,1:0,1,0,1,H,66,66
+algir1,Ligue 1,Algeria,2025-2026,2026-02-28,21:00,2026-02-28T21:00:00Z,Rouisset,ASO Chlef,1:0,1:1,1,1,2,D,45,"45,51"
+algir1,Ligue 1,Algeria,2025-2026,2026-02-28,21:00,2026-02-28T21:00:00Z,ES Setif,Mostaganem,0:0,3:0,3,0,3,H,61,"61,68,94"
+algir1,Ligue 1,Algeria,2025-2026,2026-02-28,13:30,2026-02-28T13:30:00Z,Khenchela,Olympique Akbou,0:0,0:1,0,1,1,A,53,53
+algir1,Ligue 1,Algeria,2025-2026,2026-03-06,21:00,2026-03-06T21:00:00Z,Kabylie,Paradou,2:1,3:2,3,2,5,H,8,"8,21,26,87,92"
+algir1,Ligue 1,Algeria,2025-2026,2026-03-06,21:00,2026-03-06T21:00:00Z,ASO Chlef,ES Setif,0:0,1:0,1,0,1,H,78,78
+algir1,Ligue 1,Algeria,2025-2026,2026-03-06,21:00,2026-03-06T21:00:00Z,Oran,Khenchela,0:1,2:1,2,1,3,H,27,"27,86,92"
+algir1,Ligue 1,Algeria,2025-2026,2026-03-07,14:00,2026-03-07T14:00:00Z,Mostaganem,MC Alger,0:0,0:5,0,5,5,A,48,"48,55,71,74,87"
+algir1,Ligue 1,Algeria,2025-2026,2026-03-07,21:00,2026-03-07T21:00:00Z,CR Belouizdad,Rouisset,2:0,3:1,3,1,4,H,8,"8,29,70,78"
+algir1,Ligue 1,Algeria,2025-2026,2026-03-07,14:00,2026-03-07T14:00:00Z,Ben Aknoun,El Bayadh,1:0,1:0,1,0,1,H,18,18
+algir1,Ligue 1,Algeria,2025-2026,2026-03-08,14:00,2026-03-08T14:00:00Z,Olympique Akbou,Saoura,1:0,1:0,1,0,1,H,22,22
+algir1,Ligue 1,Algeria,2025-2026,2026-03-08,21:00,2026-03-08T21:00:00Z,USM Alger,Constantine,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2025-2026,2026-03-13,14:15,2026-03-13T14:15:00Z,Khenchela,Kabylie,1:1,2:1,2,1,3,H,44,"44,48,73"
+algir1,Ligue 1,Algeria,2025-2026,2026-03-13,21:00,2026-03-13T21:00:00Z,Saoura,Oran,1:0,2:0,2,0,2,H,32,"32,96"
+algir1,Ligue 1,Algeria,2025-2026,2026-03-13,21:00,2026-03-13T21:00:00Z,Constantine,Ben Aknoun,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2025-2026,2026-03-13,21:00,2026-03-13T21:00:00Z,El Bayadh,Olympique Akbou,1:1,2:2,2,2,4,D,16,"16,40,75,79"
+algir1,Ligue 1,Algeria,2025-2026,2026-03-13,14:15,2026-03-13T14:15:00Z,Paradou,MC Alger,0:2,0:2,0,2,2,A,29,"29,38"
+algir1,Ligue 1,Algeria,2025-2026,2026-03-13,21:00,2026-03-13T21:00:00Z,ASO Chlef,Mostaganem,0:0,1:0,1,0,1,H,81,81
+algir1,Ligue 1,Algeria,2025-2026,2026-03-17,14:00,2026-03-17T14:00:00Z,Mostaganem,Paradou,2:1,3:2,3,2,5,H,8,"8,30,45,72,94"
+algir1,Ligue 1,Algeria,2025-2026,2026-03-17,14:00,2026-03-17T14:00:00Z,Olympique Akbou,Constantine,1:0,1:0,1,0,1,H,25,25
+algir1,Ligue 1,Algeria,2025-2026,2026-03-17,21:00,2026-03-17T21:00:00Z,MC Alger,Khenchela,0:1,2:1,2,1,3,H,47,"47,87,99"
+algir1,Ligue 1,Algeria,2025-2026,2026-03-17,21:00,2026-03-17T21:00:00Z,Oran,El Bayadh,0:0,2:0,2,0,2,H,75,"75,78"
+algir1,Ligue 1,Algeria,2025-2026,2026-03-18,14:00,2026-03-18T14:00:00Z,Ben Aknoun,Rouisset,2:0,3:2,3,2,5,H,13,"13,31,58,68,83"
+algir1,Ligue 1,Algeria,2025-2026,2026-03-18,21:00,2026-03-18T21:00:00Z,USM Alger,ES Setif,2:0,2:0,2,0,2,H,10,"10,33"
+algir1,Ligue 1,Algeria,2025-2026,2026-03-18,21:00,2026-03-18T21:00:00Z,Kabylie,Saoura,0:1,0:1,0,1,1,A,39,39
+algir1,Ligue 1,Algeria,2025-2026,2026-03-18,21:00,2026-03-18T21:00:00Z,CR Belouizdad,ASO Chlef,1:1,2:1,2,1,3,H,19,"19,24,62"
+algir1,Ligue 1,Algeria,2025-2026,2026-03-25,19:00,2026-03-25T19:00:00Z,USM Alger,Kabylie,0:1,0:1,0,1,1,A,11,11
+algir1,Ligue 1,Algeria,2025-2026,2026-03-25,16:45,2026-03-25T16:45:00Z,CR Belouizdad,MC Alger,0:1,0:1,0,1,1,A,3,3
+algir1,Ligue 1,Algeria,2025-2026,2026-04-01,15:00,2026-04-01T15:00:00Z,MC Alger,USM Alger,1:0,1:0,1,0,1,H,14,14
+algir1,Ligue 1,Algeria,2025-2026,2026-04-01,15:00,2026-04-01T15:00:00Z,Kabylie,Ben Aknoun,2:1,3:1,3,1,4,H,14,"14,23,25,87"
+algir1,Ligue 1,Algeria,2025-2026,2026-04-01,14:00,2026-04-01T14:00:00Z,Paradou,CR Belouizdad,0:2,0:3,0,3,3,A,27,"27,46,78"
+algir1,Ligue 1,Algeria,2025-2026,2026-04-03,17:00,2026-04-03T17:00:00Z,Constantine,Oran,0:1,0:1,0,1,1,A,20,20
+algir1,Ligue 1,Algeria,2025-2026,2026-04-03,15:00,2026-04-03T15:00:00Z,Rouisset,Olympique Akbou,0:0,1:1,1,1,2,D,77,"77,101"
+algir1,Ligue 1,Algeria,2025-2026,2026-04-05,16:45,2026-04-05T16:45:00Z,ASO Chlef,USM Alger,1:1,2:1,2,1,3,H,27,"27,36,67"
+algir1,Ligue 1,Algeria,2025-2026,2026-04-05,17:00,2026-04-05T17:00:00Z,El Bayadh,Kabylie,1:1,1:1,1,1,2,D,31,"31,39"
+algir1,Ligue 1,Algeria,2025-2026,2026-04-05,16:45,2026-04-05T16:45:00Z,CR Belouizdad,Mostaganem,4:0,7:0,7,0,7,H,11,"11,24,33,35,46,61,79"
+algir1,Ligue 1,Algeria,2025-2026,2026-04-05,19:00,2026-04-05T19:00:00Z,Saoura,MC Alger,1:1,2:1,2,1,3,H,16,"16,45,81"
+algir1,Ligue 1,Algeria,2025-2026,2026-04-05,16:45,2026-04-05T16:45:00Z,ES Setif,Ben Aknoun,1:1,1:1,1,1,2,D,12,"12,14"
+algir1,Ligue 1,Algeria,2025-2026,2026-04-05,15:00,2026-04-05T15:00:00Z,Khenchela,Paradou,1:0,1:0,1,0,1,H,41,41
+algir1,Ligue 1,Algeria,2025-2026,2026-04-09,19:00,2026-04-09T19:00:00Z,MC Alger,El Bayadh,3:0,3:0,3,0,3,H,15,"15,18,41"
+algir1,Ligue 1,Algeria,2025-2026,2026-04-09,16:45,2026-04-09T16:45:00Z,Oran,Rouisset,0:1,2:1,2,1,3,H,45,"45,50,57"
+algir1,Ligue 1,Algeria,2025-2026,2026-04-10,15:00,2026-04-10T15:00:00Z,Ben Aknoun,ASO Chlef,2:0,2:1,2,1,3,H,1,"1,47,65"
+algir1,Ligue 1,Algeria,2025-2026,2026-04-10,15:00,2026-04-10T15:00:00Z,Mostaganem,Khenchela,0:2,0:3,0,3,3,A,22,"22,39,51"
+algir1,Ligue 1,Algeria,2025-2026,2026-04-10,16:45,2026-04-10T16:45:00Z,Kabylie,Constantine,1:0,2:2,2,2,4,D,19,"19,55,89,92"
+algir1,Ligue 1,Algeria,2025-2026,2026-04-11,14:00,2026-04-11T14:00:00Z,Olympique Akbou,ES Setif,0:0,1:0,1,0,1,H,81,81
+algir1,Ligue 1,Algeria,2025-2026,2026-04-11,14:00,2026-04-11T14:00:00Z,Paradou,Saoura,0:1,1:1,1,1,2,D,33,"33,75"
+algir1,Ligue 1,Algeria,2025-2026,2026-04-16,17:00,2026-04-16T17:00:00Z,Constantine,MC Alger,0:0,2:0,2,0,2,H,61,"61,83"
+algir1,Ligue 1,Algeria,2025-2026,2026-04-17,16:45,2026-04-17T16:45:00Z,ASO Chlef,Olympique Akbou,1:0,1:0,1,0,1,H,18,18
+algir1,Ligue 1,Algeria,2025-2026,2026-04-17,15:00,2026-04-17T15:00:00Z,Rouisset,Kabylie,1:0,1:1,1,1,2,D,35,"35,53"
+algir1,Ligue 1,Algeria,2025-2026,2026-04-17,16:45,2026-04-17T16:45:00Z,ES Setif,Oran,1:0,3:0,3,0,3,H,49,"49,57,70"
+algir1,Ligue 1,Algeria,2025-2026,2026-04-17,16:45,2026-04-17T16:45:00Z,Saoura,Khenchela,1:0,3:0,3,0,3,H,45,"45,54,85"
+algir1,Ligue 1,Algeria,2025-2026,2026-04-17,16:45,2026-04-17T16:45:00Z,El Bayadh,Paradou,0:0,0:1,0,1,1,A,68,68
+algir1,Ligue 1,Algeria,2025-2026,2026-04-21,15:00,2026-04-21T15:00:00Z,Ben Aknoun,MC Alger,1:0,2:3,2,3,5,A,14,"14,51,57,91,95"
+algir1,Ligue 1,Algeria,2025-2026,2026-04-22,15:00,2026-04-22T15:00:00Z,Olympique Akbou,Kabylie,0:0,1:1,1,1,2,D,47,"47,89"
+algir1,Ligue 1,Algeria,2025-2026,2026-04-28,19:00,2026-04-28T19:00:00Z,MC Alger,Olympique Akbou,1:0,2:1,2,1,3,H,26,"26,54,95"
+algir1,Ligue 1,Algeria,2025-2026,2026-04-29,16:45,2026-04-29T16:45:00Z,Kabylie,Oran,1:0,1:2,1,2,3,A,55,"55,58,92"
+algir1,Ligue 1,Algeria,2025-2026,2026-05-04,16:45,2026-05-04T16:45:00Z,CR Belouizdad,Khenchela,2:1,3:1,3,1,4,H,24,"24,35,42,49"
+algir1,Ligue 1,Algeria,2025-2026,2026-05-07,15:00,2026-05-07T15:00:00Z,Mostaganem,Saoura,0:3,0:4,0,4,4,A,21,"21,26,27,50"
+algir1,Ligue 1,Algeria,2025-2026,2026-05-07,15:00,2026-05-07T15:00:00Z,Paradou,Constantine,2:1,5:3,5,3,8,H,18,"18,30,42,46,65,85,87,93"
+algir1,Ligue 1,Algeria,2025-2026,2026-05-07,19:00,2026-05-07T19:00:00Z,Oran,ASO Chlef,0:0,1:0,1,0,1,H,58,58
+algir1,Ligue 1,Algeria,2025-2026,2026-05-08,17:00,2026-05-08T17:00:00Z,MC Alger,Rouisset,1:0,1:1,1,1,2,D,23,"23,93"
+algir1,Ligue 1,Algeria,2025-2026,2026-05-08,15:00,2026-05-08T15:00:00Z,Khenchela,El Bayadh,1:0,2:1,2,1,3,H,32,"32,54,92"
+algir1,Ligue 1,Algeria,2025-2026,2026-05-08,16:45,2026-05-08T16:45:00Z,Kabylie,ES Setif,2:0,5:1,5,1,6,H,27,"27,43,62,68,81,90"
+algir1,Ligue 1,Algeria,2025-2026,2026-05-08,15:00,2026-05-08T15:00:00Z,Olympique Akbou,CR Belouizdad,0:1,0:1,0,1,1,A,27,27
+algir1,Ligue 1,Algeria,2025-2026,2026-05-12,18:00,2026-05-12T18:00:00Z,USM Alger,Mostaganem,1:1,1:1,1,1,2,D,9,"9,22"
+algir1,Ligue 1,Algeria,2025-2026,2026-05-12,19:00,2026-05-12T19:00:00Z,Saoura,CR Belouizdad,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2025-2026,2026-05-16,17:00,2026-05-16T17:00:00Z,ES Setif,CR Belouizdad,3:1,3:1,3,1,4,H,11,"11,18,26,43"
+algir1,Ligue 1,Algeria,2025-2026,2026-05-19,16:45,2026-05-19T16:45:00Z,Constantine,Khenchela,2:2,2:2,2,2,4,D,7,"7,14,22,23"
+algir1,Ligue 1,Algeria,2025-2026,2026-05-19,19:00,2026-05-19T19:00:00Z,USM Alger,Olympique Akbou,1:0,1:0,1,0,1,H,1,1
+algir1,Ligue 1,Algeria,2025-2026,2026-05-19,15:00,2026-05-19T15:00:00Z,Ben Aknoun,Mostaganem,2:0,3:0,3,0,3,H,4,"4,32,46"
+algir1,Ligue 1,Algeria,2025-2026,2026-05-19,15:00,2026-05-19T15:00:00Z,Rouisset,Paradou,2:0,2:1,2,1,3,H,34,"34,43,70"
+algir1,Ligue 1,Algeria,2025-2026,2026-05-20,16:45,2026-05-20T16:45:00Z,ASO Chlef,Kabylie,1:1,1:2,1,2,3,A,19,"19,30,72"
+algir1,Ligue 1,Algeria,2025-2026,2026-05-20,16:45,2026-05-20T16:45:00Z,ES Setif,MC Alger,1:0,1:0,1,0,1,H,44,44
+algir1,Ligue 1,Algeria,2025-2026,2026-05-20,16:45,2026-05-20T16:45:00Z,El Bayadh,Saoura,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2025-2026,2026-05-20,19:00,2026-05-20T19:00:00Z,CR Belouizdad,Oran,1:0,3:1,3,1,4,H,33,"33,74,84,86"
+algir1,Ligue 1,Algeria,2025-2026,2026-05-22,17:00,2026-05-22T17:00:00Z,USM Alger,Paradou,1:1,4:2,4,2,6,H,23,"23,45,49,58,81,93"
+algir1,Ligue 1,Algeria,2025-2026,2026-05-24,19:00,2026-05-24T19:00:00Z,CR Belouizdad,Ben Aknoun,3:1,3:1,3,1,4,H,11,"11,25,34,41"
+algir1,Ligue 1,Algeria,2025-2026,2026-05-25,15:00,2026-05-25T15:00:00Z,Khenchela,USM Alger,2:1,2:1,2,1,3,H,9,"9,39,42"
+algir1,Ligue 1,Algeria,2025-2026,2026-05-30,15:00,2026-05-30T15:00:00Z,Rouisset,USM Alger,0:0,1:0,1,0,1,H,66,66
+algir1,Ligue 1,Algeria,2025-2026,2026-06-02,19:00,2026-06-02T19:00:00Z,USM Alger,CR Belouizdad,1:1,1:1,1,1,2,D,4,"4,41"
+algir1,Ligue 1,Algeria,2025-2026,2026-06-04,16:00,2026-06-04T16:00:00Z,Ben Aknoun,USM Alger,0:1,2:2,2,2,4,D,29,"29,52,83,88"
+algir1,Ligue 1,Algeria,2025-2026,2026-06-05,17:30,2026-06-05T17:30:00Z,MC Alger,ASO Chlef,1:0,2:0,2,0,2,H,18,"18,87"
+algir1,Ligue 1,Algeria,2025-2026,2026-06-05,19:00,2026-06-05T19:00:00Z,Kabylie,CR Belouizdad,0:0,0:0,0,0,0,D,,
+algir1,Ligue 1,Algeria,2025-2026,2026-06-05,19:00,2026-06-05T19:00:00Z,Saoura,Constantine,2:1,3:1,3,1,4,H,14,"14,23,46,58"
+algir1,Ligue 1,Algeria,2025-2026,2026-06-05,16:00,2026-06-05T16:00:00Z,Paradou,ES Setif,0:1,0:2,0,2,2,A,2,"2,51"
+algir1,Ligue 1,Algeria,2025-2026,2026-06-05,16:00,2026-06-05T16:00:00Z,Mostaganem,El Bayadh,2:1,2:2,2,2,4,D,7,"7,8,46,74"
+algir1,Ligue 1,Algeria,2025-2026,2026-06-05,16:00,2026-06-05T16:00:00Z,Khenchela,Rouisset,0:0,1:0,1,0,1,H,75,75
+algir1,Ligue 1,Algeria,2025-2026,2026-06-06,17:00,2026-06-06T17:00:00Z,Oran,USM Alger,0:2,2:2,2,2,4,D,25,"25,27,77,78"
+algir1,Ligue 1,Algeria,2025-2026,2026-06-06,16:00,2026-06-06T16:00:00Z,Olympique Akbou,Ben Aknoun,0:0,1:1,1,1,2,D,59,"59,77"

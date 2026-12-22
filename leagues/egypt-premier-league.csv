@@ -1,0 +1,782 @@
+league,league_name,country,season,match_date,time,kickoff_utc,home_team,away_team,ht_result,ft_result,home_goals,away_goals,total_goals,result,first_goal_time,all_goal_times
+egypt,Premier League,Egypt,2023-2024,2023-09-18,16:00,2023-09-18T16:00:00Z,El Gaish,National Bank Egypt,0:0,2:0,2,0,2,H,63,"63,88"
+egypt,Premier League,Egypt,2023-2024,2023-09-19,13:00,2023-09-19T13:00:00Z,ZED,El Ismaily,1:0,1:0,1,0,1,H,25,25
+egypt,Premier League,Egypt,2023-2024,2023-09-19,16:00,2023-09-19T16:00:00Z,Al Ahly,Al Masry,1:0,4:0,4,0,4,H,44,"44,69,74,88"
+egypt,Premier League,Egypt,2023-2024,2023-09-20,16:00,2023-09-20T16:00:00Z,Arab Contractors,Baladiyat El Mahalla,0:1,0:2,0,2,2,A,16,"16,75"
+egypt,Premier League,Egypt,2023-2024,2023-09-20,16:00,2023-09-20T16:00:00Z,Smouha,El Gouna,1:0,1:1,1,1,2,D,4,"4,94"
+egypt,Premier League,Egypt,2023-2024,2023-09-20,13:00,2023-09-20T13:00:00Z,El Daklyeh,Enppi,1:0,1:0,1,0,1,H,36,36
+egypt,Premier League,Egypt,2023-2024,2023-09-21,13:00,2023-09-21T13:00:00Z,Pharco,Modern Sport,0:1,0:2,0,2,2,A,47,"47,69"
+egypt,Premier League,Egypt,2023-2024,2023-09-21,16:00,2023-09-21T16:00:00Z,Pyramids,Zamalek,1:0,2:2,2,2,4,D,24,"24,57,62,77"
+egypt,Premier League,Egypt,2023-2024,2023-09-21,16:00,2023-09-21T16:00:00Z,Al Ittihad,Ceramica Cleopatra,1:0,1:0,1,0,1,H,31,31
+egypt,Premier League,Egypt,2023-2024,2023-09-25,16:00,2023-09-25T16:00:00Z,Zamalek,Arab Contractors,0:0,1:1,1,1,2,D,83,"83,99"
+egypt,Premier League,Egypt,2023-2024,2023-09-25,13:00,2023-09-25T13:00:00Z,National Bank Egypt,Pyramids,0:0,0:1,0,1,1,A,69,69
+egypt,Premier League,Egypt,2023-2024,2023-09-26,16:00,2023-09-26T16:00:00Z,Modern Sport,El Daklyeh,0:1,2:1,2,1,3,H,42,"42,66,73"
+egypt,Premier League,Egypt,2023-2024,2023-09-26,13:00,2023-09-26T13:00:00Z,Baladiyat El Mahalla,Smouha,0:1,0:2,0,2,2,A,43,"43,56"
+egypt,Premier League,Egypt,2023-2024,2023-09-27,16:00,2023-09-27T16:00:00Z,El Gouna,ZED,0:0,0:1,0,1,1,A,83,83
+egypt,Premier League,Egypt,2023-2024,2023-09-27,13:00,2023-09-27T13:00:00Z,Enppi,El Gaish,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2023-2024,2023-09-28,16:00,2023-09-28T16:00:00Z,El Ismaily,Al Ittihad,2:1,3:1,3,1,4,H,7,"7,30,38,51"
+egypt,Premier League,Egypt,2023-2024,2023-09-28,13:00,2023-09-28T13:00:00Z,Al Masry,Pharco,0:0,1:0,1,0,1,H,54,54
+egypt,Premier League,Egypt,2023-2024,2023-10-05,13:00,2023-10-05T13:00:00Z,ZED,Baladiyat El Mahalla,3:2,3:3,3,3,6,D,11,"11,13,24,26,44,62"
+egypt,Premier League,Egypt,2023-2024,2023-10-05,16:00,2023-10-05T16:00:00Z,Smouha,Arab Contractors,2:1,2:1,2,1,3,H,17,"17,28,39"
+egypt,Premier League,Egypt,2023-2024,2023-10-06,13:00,2023-10-06T13:00:00Z,Al Ittihad,El Gouna,0:1,2:2,2,2,4,D,13,"13,50,70,99"
+egypt,Premier League,Egypt,2023-2024,2023-10-06,16:00,2023-10-06T16:00:00Z,Pharco,Ceramica Cleopatra,2:2,2:2,2,2,4,D,10,"10,19,41,44"
+egypt,Premier League,Egypt,2023-2024,2023-10-07,16:00,2023-10-07T16:00:00Z,El Gaish,Modern Sport,0:1,0:2,0,2,2,A,44,"44,86"
+egypt,Premier League,Egypt,2023-2024,2023-10-07,16:00,2023-10-07T16:00:00Z,National Bank Egypt,Zamalek,1:0,1:2,1,2,3,A,54,"54,54,90"
+egypt,Premier League,Egypt,2023-2024,2023-10-07,13:00,2023-10-07T13:00:00Z,El Daklyeh,Al Masry,0:1,1:3,1,3,4,A,8,"8,49,66,81"
+egypt,Premier League,Egypt,2023-2024,2023-10-08,16:00,2023-10-08T16:00:00Z,Pyramids,Enppi,1:0,1:0,1,0,1,H,13,13
+egypt,Premier League,Egypt,2023-2024,2023-10-08,16:00,2023-10-08T16:00:00Z,Al Ahly,El Ismaily,2:0,3:1,3,1,4,H,23,"23,38,65,90"
+egypt,Premier League,Egypt,2023-2024,2023-10-20,17:00,2023-10-20T17:00:00Z,Ceramica Cleopatra,El Daklyeh,4:0,4:0,4,0,4,H,8,"8,22,34,36"
+egypt,Premier League,Egypt,2023-2024,2023-10-20,13:00,2023-10-20T13:00:00Z,Al Masry,El Gaish,0:0,1:0,1,0,1,H,72,72
+egypt,Premier League,Egypt,2023-2024,2023-10-21,16:00,2023-10-21T16:00:00Z,Zamalek,Smouha,3:0,5:1,5,1,6,H,3,"3,13,50,67,81,89"
+egypt,Premier League,Egypt,2023-2024,2023-10-21,13:00,2023-10-21T13:00:00Z,Baladiyat El Mahalla,Al Ittihad,2:1,2:2,2,2,4,D,13,"13,39,46,81"
+egypt,Premier League,Egypt,2023-2024,2023-10-21,16:00,2023-10-21T16:00:00Z,Enppi,National Bank Egypt,1:0,3:1,3,1,4,H,29,"29,48,79,96"
+egypt,Premier League,Egypt,2023-2024,2023-10-22,16:00,2023-10-22T16:00:00Z,El Ismaily,Pharco,0:0,0:1,0,1,1,A,91,91
+egypt,Premier League,Egypt,2023-2024,2023-10-22,16:00,2023-10-22T16:00:00Z,Modern Sport,Pyramids,0:0,0:1,0,1,1,A,57,57
+egypt,Premier League,Egypt,2023-2024,2023-10-22,13:00,2023-10-22T13:00:00Z,Arab Contractors,ZED,2:1,3:3,3,3,6,D,5,"5,17,49,81,97,101"
+egypt,Premier League,Egypt,2023-2024,2023-10-27,17:00,2023-10-27T17:00:00Z,Enppi,Zamalek,1:1,2:1,2,1,3,H,22,"22,30,68"
+egypt,Premier League,Egypt,2023-2024,2023-10-27,14:00,2023-10-27T14:00:00Z,Pyramids,Al Masry,1:0,3:2,3,2,5,H,47,"47,48,82,85,88"
+egypt,Premier League,Egypt,2023-2024,2023-10-28,17:00,2023-10-28T17:00:00Z,ZED,Smouha,0:0,1:1,1,1,2,D,60,"60,71"
+egypt,Premier League,Egypt,2023-2024,2023-10-28,17:00,2023-10-28T17:00:00Z,Al Ittihad,Arab Contractors,2:2,3:2,3,2,5,H,3,"3,8,21,27,87"
+egypt,Premier League,Egypt,2023-2024,2023-10-28,14:00,2023-10-28T14:00:00Z,Pharco,El Gouna,0:1,0:1,0,1,1,A,19,19
+egypt,Premier League,Egypt,2023-2024,2023-10-29,17:00,2023-10-29T17:00:00Z,El Gaish,Ceramica Cleopatra,1:0,1:0,1,0,1,H,40,40
+egypt,Premier League,Egypt,2023-2024,2023-10-30,14:00,2023-10-30T14:00:00Z,El Daklyeh,El Ismaily,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2023-2024,2023-10-30,17:00,2023-10-30T17:00:00Z,National Bank Egypt,Modern Sport,1:1,1:2,1,2,3,A,4,"4,42,87"
+egypt,Premier League,Egypt,2023-2024,2023-11-03,14:00,2023-11-03T14:00:00Z,Smouha,Al Ittihad,0:0,0:1,0,1,1,A,60,60
+egypt,Premier League,Egypt,2023-2024,2023-11-03,17:00,2023-11-03T17:00:00Z,Ceramica Cleopatra,Pyramids,1:0,2:0,2,0,2,H,21,"21,92"
+egypt,Premier League,Egypt,2023-2024,2023-11-03,17:00,2023-11-03T17:00:00Z,Zamalek,ZED,1:1,1:2,1,2,3,A,3,"3,32,81"
+egypt,Premier League,Egypt,2023-2024,2023-11-04,14:00,2023-11-04T14:00:00Z,El Gouna,El Daklyeh,2:0,2:0,2,0,2,H,21,"21,23"
+egypt,Premier League,Egypt,2023-2024,2023-11-04,17:00,2023-11-04T17:00:00Z,Baladiyat El Mahalla,Pharco,3:0,3:2,3,2,5,H,29,"29,34,48,58,76"
+egypt,Premier League,Egypt,2023-2024,2023-11-04,17:00,2023-11-04T17:00:00Z,Arab Contractors,Al Ahly,0:1,1:2,1,2,3,A,49,"49,84,89"
+egypt,Premier League,Egypt,2023-2024,2023-11-05,14:00,2023-11-05T14:00:00Z,El Ismaily,El Gaish,1:1,2:3,2,3,5,A,40,"40,45,52,75,96"
+egypt,Premier League,Egypt,2023-2024,2023-11-05,14:00,2023-11-05T14:00:00Z,Modern Sport,Enppi,0:1,0:1,0,1,1,A,43,43
+egypt,Premier League,Egypt,2023-2024,2023-11-05,17:00,2023-11-05T17:00:00Z,Al Masry,National Bank Egypt,0:2,0:4,0,4,4,A,1,"1,15,54,62"
+egypt,Premier League,Egypt,2023-2024,2023-11-08,14:00,2023-11-08T14:00:00Z,Ceramica Cleopatra,Al Ahly,0:1,1:2,1,2,3,A,33,"33,58,91"
+egypt,Premier League,Egypt,2023-2024,2023-11-11,15:00,2023-11-11T15:00:00Z,El Gouna,Al Ahly,1:1,1:1,1,1,2,D,36,"36,47"
+egypt,Premier League,Egypt,2023-2024,2023-11-28,17:00,2023-11-28T17:00:00Z,Al Ahly,Smouha,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2023-2024,2023-11-28,14:00,2023-11-28T14:00:00Z,Pyramids,El Ismaily,0:1,2:1,2,1,3,H,12,"12,66,86"
+egypt,Premier League,Egypt,2023-2024,2023-11-29,17:00,2023-11-29T17:00:00Z,Modern Sport,Zamalek,0:2,0:2,0,2,2,A,39,"39,48"
+egypt,Premier League,Egypt,2023-2024,2023-11-30,17:00,2023-11-30T17:00:00Z,Pharco,Arab Contractors,1:0,1:1,1,1,2,D,33,"33,65"
+egypt,Premier League,Egypt,2023-2024,2023-11-30,17:00,2023-11-30T17:00:00Z,El Gaish,El Gouna,0:1,1:1,1,1,2,D,43,"43,95"
+egypt,Premier League,Egypt,2023-2024,2023-11-30,14:00,2023-11-30T14:00:00Z,Al Ittihad,ZED,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2023-2024,2023-12-01,17:00,2023-12-01T17:00:00Z,National Bank Egypt,Ceramica Cleopatra,0:0,0:1,0,1,1,A,55,55
+egypt,Premier League,Egypt,2023-2024,2023-12-01,14:00,2023-12-01T14:00:00Z,El Daklyeh,Baladiyat El Mahalla,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2023-2024,2023-12-01,14:00,2023-12-01T14:00:00Z,Enppi,Al Masry,0:1,1:2,1,2,3,A,36,"36,50,93"
+egypt,Premier League,Egypt,2023-2024,2023-12-04,17:00,2023-12-04T17:00:00Z,Smouha,Pharco,0:1,2:1,2,1,3,H,48,"48,53,59"
+egypt,Premier League,Egypt,2023-2024,2023-12-05,17:00,2023-12-05T17:00:00Z,Ceramica Cleopatra,Enppi,1:0,4:2,4,2,6,H,41,"41,73,76,87,88,91"
+egypt,Premier League,Egypt,2023-2024,2023-12-05,17:00,2023-12-05T17:00:00Z,El Ismaily,National Bank Egypt,1:0,2:1,2,1,3,H,16,"16,48,67"
+egypt,Premier League,Egypt,2023-2024,2023-12-05,14:00,2023-12-05T14:00:00Z,Baladiyat El Mahalla,El Gaish,0:2,0:2,0,2,2,A,22,"22,27"
+egypt,Premier League,Egypt,2023-2024,2023-12-06,17:00,2023-12-06T17:00:00Z,Arab Contractors,El Daklyeh,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2023-2024,2023-12-14,17:00,2023-12-14T17:00:00Z,Al Masry,Zamalek,1:0,1:0,1,0,1,H,51,51
+egypt,Premier League,Egypt,2023-2024,2023-12-14,14:00,2023-12-14T14:00:00Z,National Bank Egypt,El Gouna,0:0,2:3,2,3,5,A,46,"46,52,58,62,64"
+egypt,Premier League,Egypt,2023-2024,2023-12-14,17:00,2023-12-14T17:00:00Z,Pyramids,Baladiyat El Mahalla,1:1,2:2,2,2,4,D,22,"22,32,46,75"
+egypt,Premier League,Egypt,2023-2024,2023-12-14,14:00,2023-12-14T14:00:00Z,Modern Sport,Ceramica Cleopatra,1:0,1:1,1,1,2,D,17,"17,94"
+egypt,Premier League,Egypt,2023-2024,2023-12-15,14:00,2023-12-15T14:00:00Z,El Daklyeh,Smouha,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2023-2024,2023-12-15,16:00,2023-12-15T16:00:00Z,El Gaish,Arab Contractors,1:1,1:2,1,2,3,A,2,"2,48,62"
+egypt,Premier League,Egypt,2023-2024,2023-12-15,16:00,2023-12-15T16:00:00Z,Pharco,ZED,1:0,1:2,1,2,3,A,2,"2,60,66"
+egypt,Premier League,Egypt,2023-2024,2023-12-16,17:00,2023-12-16T17:00:00Z,Enppi,El Ismaily,1:0,1:0,1,0,1,H,14,14
+egypt,Premier League,Egypt,2023-2024,2023-12-25,14:00,2023-12-25T14:00:00Z,El Gouna,Enppi,0:1,1:2,1,2,3,A,8,"8,78,85"
+egypt,Premier League,Egypt,2023-2024,2023-12-25,17:00,2023-12-25T17:00:00Z,Baladiyat El Mahalla,National Bank Egypt,0:0,0:2,0,2,2,A,68,"68,84"
+egypt,Premier League,Egypt,2023-2024,2023-12-26,17:00,2023-12-26T17:00:00Z,Al Ittihad,Pharco,2:0,3:1,3,1,4,H,14,"14,23,51,84"
+egypt,Premier League,Egypt,2023-2024,2023-12-27,17:00,2023-12-27T17:00:00Z,Smouha,El Gaish,1:0,1:0,1,0,1,H,31,31
+egypt,Premier League,Egypt,2023-2024,2023-12-27,14:00,2023-12-27T14:00:00Z,ZED,El Daklyeh,1:0,3:1,3,1,4,H,51,"51,67,73,88"
+egypt,Premier League,Egypt,2023-2024,2023-12-30,17:00,2023-12-30T17:00:00Z,Enppi,Baladiyat El Mahalla,3:0,3:0,3,0,3,H,10,"10,19,44"
+egypt,Premier League,Egypt,2023-2024,2023-12-30,17:00,2023-12-30T17:00:00Z,El Gaish,ZED,0:0,1:0,1,0,1,H,95,95
+egypt,Premier League,Egypt,2023-2024,2023-12-30,14:00,2023-12-30T14:00:00Z,National Bank Egypt,Arab Contractors,0:1,3:1,3,1,4,H,14,"14,58,62,95"
+egypt,Premier League,Egypt,2023-2024,2024-01-01,17:00,2024-01-01T17:00:00Z,Al Masry,El Ismaily,0:0,1:1,1,1,2,D,49,"49,85"
+egypt,Premier League,Egypt,2023-2024,2024-01-01,14:00,2024-01-01T14:00:00Z,El Daklyeh,Al Ittihad,0:1,0:1,0,1,1,A,20,20
+egypt,Premier League,Egypt,2023-2024,2024-02-13,17:00,2024-02-13T17:00:00Z,Smouha,National Bank Egypt,0:1,1:1,1,1,2,D,35,"35,85"
+egypt,Premier League,Egypt,2023-2024,2024-02-13,14:00,2024-02-13T14:00:00Z,El Gouna,Al Masry,1:0,2:2,2,2,4,D,41,"41,49,53,92"
+egypt,Premier League,Egypt,2023-2024,2024-02-14,17:00,2024-02-14T17:00:00Z,ZED,Pyramids,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2023-2024,2024-02-14,14:00,2024-02-14T14:00:00Z,Arab Contractors,Enppi,0:0,0:1,0,1,1,A,49,49
+egypt,Premier League,Egypt,2023-2024,2024-02-14,14:00,2024-02-14T14:00:00Z,Al Ittihad,El Gaish,2:1,2:2,2,2,4,D,7,"7,17,36,83"
+egypt,Premier League,Egypt,2023-2024,2024-02-15,17:00,2024-02-15T17:00:00Z,El Ismaily,Ceramica Cleopatra,2:0,2:1,2,1,3,H,15,"15,27,48"
+egypt,Premier League,Egypt,2023-2024,2024-02-15,14:00,2024-02-15T14:00:00Z,Baladiyat El Mahalla,Modern Sport,1:0,1:0,1,0,1,H,38,38
+egypt,Premier League,Egypt,2023-2024,2024-02-18,14:00,2024-02-18T14:00:00Z,National Bank Egypt,ZED,0:1,1:1,1,1,2,D,43,"43,91"
+egypt,Premier League,Egypt,2023-2024,2024-02-18,17:00,2024-02-18T17:00:00Z,Pyramids,Al Ittihad,0:0,1:0,1,0,1,H,75,75
+egypt,Premier League,Egypt,2023-2024,2024-02-18,14:00,2024-02-18T14:00:00Z,Enppi,Smouha,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2023-2024,2024-02-19,17:00,2024-02-19T17:00:00Z,El Ismaily,Zamalek,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2023-2024,2024-02-19,14:00,2024-02-19T14:00:00Z,Modern Sport,Arab Contractors,2:2,2:2,2,2,4,D,12,"12,33,36,54"
+egypt,Premier League,Egypt,2023-2024,2024-02-20,14:00,2024-02-20T14:00:00Z,Ceramica Cleopatra,El Gouna,0:0,1:1,1,1,2,D,58,"58,94"
+egypt,Premier League,Egypt,2023-2024,2024-02-20,17:00,2024-02-20T17:00:00Z,El Daklyeh,Pharco,0:1,1:1,1,1,2,D,45,"45,61"
+egypt,Premier League,Egypt,2023-2024,2024-02-20,17:00,2024-02-20T17:00:00Z,Al Masry,Baladiyat El Mahalla,2:0,3:0,3,0,3,H,14,"14,34,87"
+egypt,Premier League,Egypt,2023-2024,2024-02-23,17:00,2024-02-23T17:00:00Z,Baladiyat El Mahalla,Ceramica Cleopatra,1:2,3:5,3,5,8,A,10,"10,18,34,61,70,72,94,96"
+egypt,Premier League,Egypt,2023-2024,2024-02-25,17:00,2024-02-25T17:00:00Z,Al Ittihad,National Bank Egypt,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2023-2024,2024-02-25,14:00,2024-02-25T14:00:00Z,Pharco,El Gaish,1:1,1:1,1,1,2,D,24,"24,43"
+egypt,Premier League,Egypt,2023-2024,2024-02-26,14:00,2024-02-26T14:00:00Z,El Gouna,El Ismaily,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2023-2024,2024-02-26,17:00,2024-02-26T17:00:00Z,Arab Contractors,Al Masry,0:0,0:1,0,1,1,A,70,70
+egypt,Premier League,Egypt,2023-2024,2024-02-26,14:00,2024-02-26T14:00:00Z,ZED,Enppi,0:0,0:1,0,1,1,A,91,91
+egypt,Premier League,Egypt,2023-2024,2024-02-27,17:00,2024-02-27T17:00:00Z,Al Ahly,Baladiyat El Mahalla,3:0,5:1,5,1,6,H,5,"5,14,41,49,73,86"
+egypt,Premier League,Egypt,2023-2024,2024-02-29,17:00,2024-02-29T17:00:00Z,Smouha,Modern Sport,1:1,1:1,1,1,2,D,28,"28,54"
+egypt,Premier League,Egypt,2023-2024,2024-02-29,17:00,2024-02-29T17:00:00Z,Zamalek,El Daklyeh,0:0,1:0,1,0,1,H,83,83
+egypt,Premier League,Egypt,2023-2024,2024-03-01,14:00,2024-03-01T14:00:00Z,Pharco,National Bank Egypt,0:0,2:1,2,1,3,H,61,"61,63,91"
+egypt,Premier League,Egypt,2023-2024,2024-03-01,17:00,2024-03-01T17:00:00Z,Ceramica Cleopatra,Arab Contractors,1:0,2:0,2,0,2,H,39,"39,65"
+egypt,Premier League,Egypt,2023-2024,2024-03-02,17:00,2024-03-02T17:00:00Z,El Ismaily,Baladiyat El Mahalla,0:0,0:1,0,1,1,A,54,54
+egypt,Premier League,Egypt,2023-2024,2024-03-03,17:00,2024-03-03T17:00:00Z,Enppi,Al Ittihad,1:1,1:2,1,2,3,A,18,"18,27,94"
+egypt,Premier League,Egypt,2023-2024,2024-03-05,17:00,2024-03-05T17:00:00Z,Al Masry,Smouha,1:0,2:0,2,0,2,H,9,"9,76"
+egypt,Premier League,Egypt,2023-2024,2024-03-05,14:00,2024-03-05T14:00:00Z,El Gaish,El Daklyeh,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2023-2024,2024-03-06,17:00,2024-03-06T17:00:00Z,Pyramids,Pharco,0:1,1:1,1,1,2,D,30,"30,53"
+egypt,Premier League,Egypt,2023-2024,2024-03-07,17:00,2024-03-07T17:00:00Z,Modern Sport,ZED,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2023-2024,2024-03-08,14:00,2024-03-08T14:00:00Z,Baladiyat El Mahalla,El Gouna,1:1,1:2,1,2,3,A,47,"47,54,60"
+egypt,Premier League,Egypt,2023-2024,2024-03-09,14:00,2024-03-09T14:00:00Z,Arab Contractors,El Ismaily,0:0,1:1,1,1,2,D,49,"49,76"
+egypt,Premier League,Egypt,2023-2024,2024-03-10,14:00,2024-03-10T14:00:00Z,Smouha,Ceramica Cleopatra,1:0,1:0,1,0,1,H,23,23
+egypt,Premier League,Egypt,2023-2024,2024-03-10,14:00,2024-03-10T14:00:00Z,El Daklyeh,Pyramids,0:1,0:2,0,2,2,A,45,"45,84"
+egypt,Premier League,Egypt,2023-2024,2024-03-11,19:30,2024-03-11T19:30:00Z,Al Ittihad,Modern Sport,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2023-2024,2024-03-12,19:30,2024-03-12T19:30:00Z,El Gouna,Zamalek,1:0,3:2,3,2,5,H,30,"30,51,56,74,81"
+egypt,Premier League,Egypt,2023-2024,2024-03-12,19:30,2024-03-12T19:30:00Z,National Bank Egypt,Al Ahly,1:2,4:3,4,3,7,H,4,"4,7,28,63,72,84,94"
+egypt,Premier League,Egypt,2023-2024,2024-03-12,19:30,2024-03-12T19:30:00Z,ZED,Al Masry,1:0,2:2,2,2,4,D,21,"21,54,80,98"
+egypt,Premier League,Egypt,2023-2024,2024-04-03,20:00,2024-04-03T20:00:00Z,El Gouna,Arab Contractors,1:1,1:2,1,2,3,A,20,"20,31,69"
+egypt,Premier League,Egypt,2023-2024,2024-04-03,20:00,2024-04-03T20:00:00Z,El Ismaily,Smouha,0:1,2:1,2,1,3,H,43,"43,86,95"
+egypt,Premier League,Egypt,2023-2024,2024-04-03,20:00,2024-04-03T20:00:00Z,Ceramica Cleopatra,ZED,1:0,1:1,1,1,2,D,38,"38,46"
+egypt,Premier League,Egypt,2023-2024,2024-04-04,20:00,2024-04-04T20:00:00Z,National Bank Egypt,El Daklyeh,1:0,1:0,1,0,1,H,41,41
+egypt,Premier League,Egypt,2023-2024,2024-04-04,20:00,2024-04-04T20:00:00Z,Enppi,Pharco,0:0,1:1,1,1,2,D,54,"54,97"
+egypt,Premier League,Egypt,2023-2024,2024-04-04,20:00,2024-04-04T20:00:00Z,Al Masry,Al Ittihad,0:1,2:3,2,3,5,A,2,"2,54,61,74,91"
+egypt,Premier League,Egypt,2023-2024,2024-04-05,20:00,2024-04-05T20:00:00Z,Pyramids,El Gaish,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2023-2024,2024-04-08,20:00,2024-04-08T20:00:00Z,Al Ahly,Enppi,1:0,2:2,2,2,4,D,44,"44,60,73,93"
+egypt,Premier League,Egypt,2023-2024,2024-04-09,20:00,2024-04-09T20:00:00Z,El Gouna,Pyramids,0:1,0:4,0,4,4,A,18,"18,56,70,87"
+egypt,Premier League,Egypt,2023-2024,2024-04-11,17:00,2024-04-11T17:00:00Z,Zamalek,Al Ittihad,2:0,3:0,3,0,3,H,14,"14,34,89"
+egypt,Premier League,Egypt,2023-2024,2024-04-11,17:00,2024-04-11T17:00:00Z,ZED,Al Ahly,0:0,0:1,0,1,1,A,89,89
+egypt,Premier League,Egypt,2023-2024,2024-04-11,14:00,2024-04-11T14:00:00Z,Al Masry,Modern Sport,0:1,1:2,1,2,3,A,22,"22,69,87"
+egypt,Premier League,Egypt,2023-2024,2024-04-14,14:00,2024-04-14T14:00:00Z,Ceramica Cleopatra,Al Masry,0:0,1:1,1,1,2,D,56,"56,86"
+egypt,Premier League,Egypt,2023-2024,2024-04-14,17:00,2024-04-14T17:00:00Z,El Ismaily,Modern Sport,0:1,1:1,1,1,2,D,28,"28,84"
+egypt,Premier League,Egypt,2023-2024,2024-04-15,14:00,2024-04-15T14:00:00Z,Arab Contractors,Pyramids,0:1,0:2,0,2,2,A,8,"8,73"
+egypt,Premier League,Egypt,2023-2024,2024-04-15,17:00,2024-04-15T17:00:00Z,Zamalek,Al Ahly,1:0,2:1,2,1,3,H,44,"44,73,86"
+egypt,Premier League,Egypt,2023-2024,2024-04-17,14:00,2024-04-17T14:00:00Z,El Gouna,Smouha,1:0,1:0,1,0,1,H,35,35
+egypt,Premier League,Egypt,2023-2024,2024-04-17,17:00,2024-04-17T17:00:00Z,Enppi,El Daklyeh,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2023-2024,2024-04-17,17:00,2024-04-17T17:00:00Z,National Bank Egypt,El Gaish,0:0,0:1,0,1,1,A,74,74
+egypt,Premier League,Egypt,2023-2024,2024-04-18,14:00,2024-04-18T14:00:00Z,Ceramica Cleopatra,Al Ittihad,1:1,1:1,1,1,2,D,30,"30,32"
+egypt,Premier League,Egypt,2023-2024,2024-04-18,17:00,2024-04-18T17:00:00Z,El Ismaily,ZED,0:2,1:2,1,2,3,A,19,"19,44,72"
+egypt,Premier League,Egypt,2023-2024,2024-04-18,17:00,2024-04-18T17:00:00Z,Modern Sport,Pharco,2:0,2:0,2,0,2,H,2,"2,36"
+egypt,Premier League,Egypt,2023-2024,2024-04-19,14:00,2024-04-19T14:00:00Z,Baladiyat El Mahalla,Arab Contractors,0:0,2:0,2,0,2,H,53,"53,74"
+egypt,Premier League,Egypt,2023-2024,2024-04-22,17:00,2024-04-22T17:00:00Z,El Daklyeh,Modern Sport,1:0,1:1,1,1,2,D,34,"34,72"
+egypt,Premier League,Egypt,2023-2024,2024-04-22,14:00,2024-04-22T14:00:00Z,ZED,El Gouna,3:0,3:0,3,0,3,H,8,"8,22,34"
+egypt,Premier League,Egypt,2023-2024,2024-04-22,17:00,2024-04-22T17:00:00Z,Al Ittihad,El Ismaily,1:1,1:1,1,1,2,D,21,"21,39"
+egypt,Premier League,Egypt,2023-2024,2024-04-23,17:00,2024-04-23T17:00:00Z,Pharco,Al Masry,0:1,1:2,1,2,3,A,4,"4,54,95"
+egypt,Premier League,Egypt,2023-2024,2024-04-23,14:00,2024-04-23T14:00:00Z,Smouha,Baladiyat El Mahalla,2:0,4:0,4,0,4,H,33,"33,42,49,82"
+egypt,Premier League,Egypt,2023-2024,2024-04-24,17:00,2024-04-24T17:00:00Z,Pyramids,National Bank Egypt,1:0,3:2,3,2,5,H,49,"49,50,52,55,74"
+egypt,Premier League,Egypt,2023-2024,2024-04-24,14:00,2024-04-24T14:00:00Z,El Gaish,Enppi,0:0,1:0,1,0,1,H,97,97
+egypt,Premier League,Egypt,2023-2024,2024-04-27,16:00,2024-04-27T16:00:00Z,El Gouna,Al Ittihad,0:0,2:1,2,1,3,H,61,"61,74,94"
+egypt,Premier League,Egypt,2023-2024,2024-04-27,13:00,2024-04-27T13:00:00Z,Baladiyat El Mahalla,ZED,0:1,0:3,0,3,3,A,19,"19,67,74"
+egypt,Premier League,Egypt,2023-2024,2024-04-28,16:00,2024-04-28T16:00:00Z,Arab Contractors,Smouha,0:1,0:1,0,1,1,A,43,43
+egypt,Premier League,Egypt,2023-2024,2024-04-28,13:00,2024-04-28T13:00:00Z,Al Masry,El Daklyeh,0:0,1:0,1,0,1,H,95,95
+egypt,Premier League,Egypt,2023-2024,2024-04-29,16:00,2024-04-29T16:00:00Z,Ceramica Cleopatra,Pharco,1:0,1:1,1,1,2,D,37,"37,67"
+egypt,Premier League,Egypt,2023-2024,2024-05-01,16:00,2024-05-01T16:00:00Z,Enppi,Pyramids,0:0,0:1,0,1,1,A,63,63
+egypt,Premier League,Egypt,2023-2024,2024-05-01,16:00,2024-05-01T16:00:00Z,El Ismaily,Al Ahly,0:1,1:2,1,2,3,A,33,"33,57,75"
+egypt,Premier League,Egypt,2023-2024,2024-05-02,16:00,2024-05-02T16:00:00Z,Modern Sport,El Gaish,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2023-2024,2024-05-02,16:00,2024-05-02T16:00:00Z,Zamalek,National Bank Egypt,1:0,1:0,1,0,1,H,51,51
+egypt,Premier League,Egypt,2023-2024,2024-05-03,16:00,2024-05-03T16:00:00Z,Al Ittihad,Baladiyat El Mahalla,1:0,2:1,2,1,3,H,42,"42,63,76"
+egypt,Premier League,Egypt,2023-2024,2024-05-03,16:00,2024-05-03T16:00:00Z,ZED,Arab Contractors,0:1,0:1,0,1,1,A,16,16
+egypt,Premier League,Egypt,2023-2024,2024-05-04,13:00,2024-05-04T13:00:00Z,Pharco,El Ismaily,0:1,0:2,0,2,2,A,22,"22,76"
+egypt,Premier League,Egypt,2023-2024,2024-05-04,16:00,2024-05-04T16:00:00Z,El Daklyeh,Ceramica Cleopatra,0:1,1:3,1,3,4,A,45,"45,47,66,82"
+egypt,Premier League,Egypt,2023-2024,2024-05-04,16:00,2024-05-04T16:00:00Z,Al Ahly,El Gouna,1:0,3:0,3,0,3,H,37,"37,62,80"
+egypt,Premier League,Egypt,2023-2024,2024-05-05,16:00,2024-05-05T16:00:00Z,National Bank Egypt,Enppi,1:1,1:5,1,5,6,A,26,"26,52,55,74,88,96"
+egypt,Premier League,Egypt,2023-2024,2024-05-05,16:00,2024-05-05T16:00:00Z,Smouha,Zamalek,0:0,1:0,1,0,1,H,53,53
+egypt,Premier League,Egypt,2023-2024,2024-05-06,16:00,2024-05-06T16:00:00Z,El Gaish,Al Masry,0:0,0:2,0,2,2,A,49,"49,69"
+egypt,Premier League,Egypt,2023-2024,2024-05-06,16:00,2024-05-06T16:00:00Z,Pyramids,Modern Sport,0:1,2:1,2,1,3,H,20,"20,76,92"
+egypt,Premier League,Egypt,2023-2024,2024-05-07,16:00,2024-05-07T16:00:00Z,Al Ahly,Al Ittihad,3:0,4:1,4,1,5,H,28,"28,32,42,58,65"
+egypt,Premier League,Egypt,2023-2024,2024-05-09,13:00,2024-05-09T13:00:00Z,El Ismaily,El Daklyeh,0:0,1:0,1,0,1,H,98,98
+egypt,Premier League,Egypt,2023-2024,2024-05-09,16:00,2024-05-09T16:00:00Z,Smouha,ZED,0:1,1:2,1,2,3,A,15,"15,61,95"
+egypt,Premier League,Egypt,2023-2024,2024-05-10,16:00,2024-05-10T16:00:00Z,Modern Sport,National Bank Egypt,1:1,1:1,1,1,2,D,3,"3,7"
+egypt,Premier League,Egypt,2023-2024,2024-05-10,13:00,2024-05-10T13:00:00Z,Ceramica Cleopatra,El Gaish,2:1,2:1,2,1,3,H,4,"4,37,40"
+egypt,Premier League,Egypt,2023-2024,2024-05-10,16:00,2024-05-10T16:00:00Z,El Gouna,Pharco,1:2,1:2,1,2,3,A,40,"40,44,51"
+egypt,Premier League,Egypt,2023-2024,2024-05-11,16:00,2024-05-11T16:00:00Z,Baladiyat El Mahalla,Al Ahly,0:0,1:2,1,2,3,A,57,"57,79,98"
+egypt,Premier League,Egypt,2023-2024,2024-05-11,16:00,2024-05-11T16:00:00Z,Al Masry,Pyramids,0:0,0:1,0,1,1,A,87,87
+egypt,Premier League,Egypt,2023-2024,2024-05-11,13:00,2024-05-11T13:00:00Z,Arab Contractors,Al Ittihad,0:0,0:1,0,1,1,A,60,60
+egypt,Premier League,Egypt,2023-2024,2024-05-14,13:00,2024-05-14T13:00:00Z,Al Ittihad,Smouha,0:1,0:2,0,2,2,A,34,"34,86"
+egypt,Premier League,Egypt,2023-2024,2024-05-14,16:00,2024-05-14T16:00:00Z,El Gaish,El Ismaily,0:0,1:1,1,1,2,D,62,"62,72"
+egypt,Premier League,Egypt,2023-2024,2024-05-15,16:00,2024-05-15T16:00:00Z,Pharco,Baladiyat El Mahalla,0:0,1:0,1,0,1,H,54,54
+egypt,Premier League,Egypt,2023-2024,2024-05-15,13:00,2024-05-15T13:00:00Z,El Daklyeh,El Gouna,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2023-2024,2024-05-15,16:00,2024-05-15T16:00:00Z,Pyramids,Ceramica Cleopatra,2:1,2:1,2,1,3,H,31,"31,49,51"
+egypt,Premier League,Egypt,2023-2024,2024-05-16,16:00,2024-05-16T16:00:00Z,National Bank Egypt,Al Masry,2:0,5:2,5,2,7,H,43,"43,49,59,62,75,80,93"
+egypt,Premier League,Egypt,2023-2024,2024-05-16,16:00,2024-05-16T16:00:00Z,Enppi,Modern Sport,0:0,0:1,0,1,1,A,90,90
+egypt,Premier League,Egypt,2023-2024,2024-05-19,15:00,2024-05-19T15:00:00Z,El Ismaily,Pyramids,0:0,0:2,0,2,2,A,51,"51,74"
+egypt,Premier League,Egypt,2023-2024,2024-05-20,13:00,2024-05-20T13:00:00Z,Al Masry,Enppi,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2023-2024,2024-05-20,16:00,2024-05-20T16:00:00Z,ZED,Al Ittihad,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2023-2024,2024-05-20,16:00,2024-05-20T16:00:00Z,Arab Contractors,Pharco,1:0,1:1,1,1,2,D,41,"41,86"
+egypt,Premier League,Egypt,2023-2024,2024-05-21,13:00,2024-05-21T13:00:00Z,Baladiyat El Mahalla,El Daklyeh,1:0,1:0,1,0,1,H,34,34
+egypt,Premier League,Egypt,2023-2024,2024-05-21,16:00,2024-05-21T16:00:00Z,El Gouna,El Gaish,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2023-2024,2024-05-21,16:00,2024-05-21T16:00:00Z,Ceramica Cleopatra,National Bank Egypt,0:0,1:0,1,0,1,H,48,48
+egypt,Premier League,Egypt,2023-2024,2024-05-23,16:00,2024-05-23T16:00:00Z,Zamalek,Modern Sport,1:1,1:1,1,1,2,D,34,"34,40"
+egypt,Premier League,Egypt,2023-2024,2024-05-24,16:00,2024-05-24T16:00:00Z,Pharco,Smouha,1:1,1:1,1,1,2,D,22,"22,41"
+egypt,Premier League,Egypt,2023-2024,2024-05-24,16:00,2024-05-24T16:00:00Z,Enppi,Ceramica Cleopatra,0:2,3:2,3,2,5,H,5,"5,47,69,74,96"
+egypt,Premier League,Egypt,2023-2024,2024-05-25,15:00,2024-05-25T15:00:00Z,El Daklyeh,Arab Contractors,1:0,3:0,3,0,3,H,43,"43,78,98"
+egypt,Premier League,Egypt,2023-2024,2024-05-26,16:00,2024-05-26T16:00:00Z,El Gaish,Baladiyat El Mahalla,0:0,1:0,1,0,1,H,93,93
+egypt,Premier League,Egypt,2023-2024,2024-05-26,13:00,2024-05-26T13:00:00Z,National Bank Egypt,El Ismaily,1:0,2:2,2,2,4,D,47,"47,75,80,96"
+egypt,Premier League,Egypt,2023-2024,2024-05-26,16:00,2024-05-26T16:00:00Z,Modern Sport,Al Masry,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2023-2024,2024-05-27,16:00,2024-05-27T16:00:00Z,Al Ittihad,Zamalek,0:1,0:2,0,2,2,A,28,"28,57"
+egypt,Premier League,Egypt,2023-2024,2024-05-27,13:00,2024-05-27T13:00:00Z,Pyramids,El Gouna,1:0,1:0,1,0,1,H,27,27
+egypt,Premier League,Egypt,2023-2024,2024-06-13,16:00,2024-06-13T16:00:00Z,Modern Sport,El Gouna,1:1,3:1,3,1,4,H,18,"18,22,63,93"
+egypt,Premier League,Egypt,2023-2024,2024-06-13,16:00,2024-06-13T16:00:00Z,Pyramids,Smouha,2:0,3:0,3,0,3,H,18,"18,24,68"
+egypt,Premier League,Egypt,2023-2024,2024-06-14,16:00,2024-06-14T16:00:00Z,Pharco,Al Ahly,1:2,1:2,1,2,3,A,30,"30,35,49"
+egypt,Premier League,Egypt,2023-2024,2024-06-14,16:00,2024-06-14T16:00:00Z,Ceramica Cleopatra,Zamalek,1:0,1:2,1,2,3,A,26,"26,80,89"
+egypt,Premier League,Egypt,2023-2024,2024-06-16,16:00,2024-06-16T16:00:00Z,Arab Contractors,El Gaish,0:0,3:1,3,1,4,H,56,"56,70,74,87"
+egypt,Premier League,Egypt,2023-2024,2024-06-17,16:00,2024-06-17T16:00:00Z,Zamalek,Al Masry,0:1,1:2,1,2,3,A,20,"20,86,96"
+egypt,Premier League,Egypt,2023-2024,2024-06-17,16:00,2024-06-17T16:00:00Z,El Ismaily,Enppi,1:1,2:2,2,2,4,D,29,"29,50,69,95"
+egypt,Premier League,Egypt,2023-2024,2024-06-17,13:00,2024-06-17T13:00:00Z,El Gouna,National Bank Egypt,1:0,1:1,1,1,2,D,31,"31,52"
+egypt,Premier League,Egypt,2023-2024,2024-06-18,16:00,2024-06-18T16:00:00Z,Al Ittihad,Al Ahly,0:0,0:1,0,1,1,A,68,68
+egypt,Premier League,Egypt,2023-2024,2024-06-18,16:00,2024-06-18T16:00:00Z,ZED,Pharco,1:0,2:2,2,2,4,D,34,"34,49,74,103"
+egypt,Premier League,Egypt,2023-2024,2024-06-18,13:00,2024-06-18T13:00:00Z,Smouha,El Daklyeh,1:1,3:2,3,2,5,H,13,"13,47,48,91,99"
+egypt,Premier League,Egypt,2023-2024,2024-06-19,16:00,2024-06-19T16:00:00Z,Ceramica Cleopatra,Modern Sport,0:1,0:1,0,1,1,A,12,12
+egypt,Premier League,Egypt,2023-2024,2024-06-19,16:00,2024-06-19T16:00:00Z,Baladiyat El Mahalla,Pyramids,0:1,0:2,0,2,2,A,24,"24,74"
+egypt,Premier League,Egypt,2023-2024,2024-06-21,16:00,2024-06-21T16:00:00Z,Zamalek,Pharco,1:0,2:0,2,0,2,H,15,"15,51"
+egypt,Premier League,Egypt,2023-2024,2024-06-21,16:00,2024-06-21T16:00:00Z,El Daklyeh,Al Ahly,1:1,1:2,1,2,3,A,19,"19,44,84"
+egypt,Premier League,Egypt,2023-2024,2024-06-22,16:00,2024-06-22T16:00:00Z,Enppi,El Gouna,0:0,1:0,1,0,1,H,49,49
+egypt,Premier League,Egypt,2023-2024,2024-06-22,16:00,2024-06-22T16:00:00Z,El Gaish,Smouha,1:1,2:2,2,2,4,D,11,"11,36,48,70"
+egypt,Premier League,Egypt,2023-2024,2024-06-23,16:00,2024-06-23T16:00:00Z,Al Masry,Ceramica Cleopatra,0:1,0:2,0,2,2,A,14,"14,86"
+egypt,Premier League,Egypt,2023-2024,2024-06-23,16:00,2024-06-23T16:00:00Z,Pyramids,Arab Contractors,0:1,3:1,3,1,4,H,19,"19,59,63,68"
+egypt,Premier League,Egypt,2023-2024,2024-06-23,13:00,2024-06-23T13:00:00Z,Modern Sport,El Ismaily,0:1,0:1,0,1,1,A,14,14
+egypt,Premier League,Egypt,2023-2024,2024-06-24,16:00,2024-06-24T16:00:00Z,El Daklyeh,ZED,0:0,1:0,1,0,1,H,57,57
+egypt,Premier League,Egypt,2023-2024,2024-06-24,16:00,2024-06-24T16:00:00Z,Pharco,Al Ittihad,1:0,1:0,1,0,1,H,14,14
+egypt,Premier League,Egypt,2023-2024,2024-06-24,13:00,2024-06-24T13:00:00Z,National Bank Egypt,Baladiyat El Mahalla,1:0,5:0,5,0,5,H,19,"19,53,72,86,91"
+egypt,Premier League,Egypt,2023-2024,2024-06-25,16:00,2024-06-25T16:00:00Z,Al Ahly,Zamalek,,2:0,2,0,2,H,,
+egypt,Premier League,Egypt,2023-2024,2024-06-27,16:00,2024-06-27T16:00:00Z,El Ismaily,Al Masry,0:1,0:1,0,1,1,A,13,13
+egypt,Premier League,Egypt,2023-2024,2024-06-27,13:00,2024-06-27T13:00:00Z,El Gouna,Modern Sport,0:2,0:2,0,2,2,A,38,"38,56"
+egypt,Premier League,Egypt,2023-2024,2024-06-27,16:00,2024-06-27T16:00:00Z,ZED,El Gaish,2:0,4:1,4,1,5,H,10,"10,29,50,62,79"
+egypt,Premier League,Egypt,2023-2024,2024-06-28,16:00,2024-06-28T16:00:00Z,Al Ahly,Pharco,1:0,2:1,2,1,3,H,39,"39,57,59"
+egypt,Premier League,Egypt,2023-2024,2024-06-28,13:00,2024-06-28T13:00:00Z,Arab Contractors,National Bank Egypt,0:2,1:4,1,4,5,A,1,"1,14,51,69,82"
+egypt,Premier League,Egypt,2023-2024,2024-06-29,14:30,2024-06-29T14:30:00Z,Al Ittihad,El Daklyeh,0:0,1:1,1,1,2,D,52,"52,67"
+egypt,Premier League,Egypt,2023-2024,2024-06-29,16:00,2024-06-29T16:00:00Z,Zamalek,Ceramica Cleopatra,2:1,4:2,4,2,6,H,4,"4,21,41,72,89,91"
+egypt,Premier League,Egypt,2023-2024,2024-06-29,13:00,2024-06-29T13:00:00Z,Baladiyat El Mahalla,Enppi,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2023-2024,2024-07-01,16:00,2024-07-01T16:00:00Z,Al Masry,El Gouna,1:1,2:1,2,1,3,H,19,"19,39,54"
+egypt,Premier League,Egypt,2023-2024,2024-07-01,16:00,2024-07-01T16:00:00Z,El Gaish,Al Ahly,0:3,0:4,0,4,4,A,12,"12,34,38,93"
+egypt,Premier League,Egypt,2023-2024,2024-07-02,17:00,2024-07-02T17:00:00Z,Smouha,Pyramids,1:1,2:3,2,3,5,A,15,"15,47,72,79,91"
+egypt,Premier League,Egypt,2023-2024,2024-07-02,16:00,2024-07-02T16:00:00Z,Enppi,Arab Contractors,1:1,2:2,2,2,4,D,10,"10,38,46,106"
+egypt,Premier League,Egypt,2023-2024,2024-07-03,16:00,2024-07-03T16:00:00Z,Pharco,Zamalek,1:1,1:1,1,1,2,D,28,"28,39"
+egypt,Premier League,Egypt,2023-2024,2024-07-03,13:00,2024-07-03T13:00:00Z,Modern Sport,Baladiyat El Mahalla,0:0,1:0,1,0,1,H,85,85
+egypt,Premier League,Egypt,2023-2024,2024-07-03,16:00,2024-07-03T16:00:00Z,Ceramica Cleopatra,El Ismaily,0:0,1:0,1,0,1,H,69,69
+egypt,Premier League,Egypt,2023-2024,2024-07-04,16:00,2024-07-04T16:00:00Z,El Gaish,Al Ittihad,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2023-2024,2024-07-04,16:00,2024-07-04T16:00:00Z,Al Ahly,El Daklyeh,2:0,4:1,4,1,5,H,35,"35,41,59,90,92"
+egypt,Premier League,Egypt,2023-2024,2024-07-06,14:30,2024-07-06T14:30:00Z,Smouha,Enppi,0:0,2:0,2,0,2,H,70,"70,90"
+egypt,Premier League,Egypt,2023-2024,2024-07-06,16:00,2024-07-06T16:00:00Z,ZED,National Bank Egypt,0:0,0:1,0,1,1,A,72,72
+egypt,Premier League,Egypt,2023-2024,2024-07-07,16:00,2024-07-07T16:00:00Z,Zamalek,El Ismaily,0:0,2:1,2,1,3,H,69,"69,77,82"
+egypt,Premier League,Egypt,2023-2024,2024-07-07,16:00,2024-07-07T16:00:00Z,El Gouna,Ceramica Cleopatra,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2023-2024,2024-07-07,13:00,2024-07-07T13:00:00Z,Baladiyat El Mahalla,Al Masry,0:1,0:1,0,1,1,A,49,49
+egypt,Premier League,Egypt,2023-2024,2024-07-08,13:00,2024-07-08T13:00:00Z,Pharco,El Daklyeh,0:0,2:0,2,0,2,H,86,"86,93"
+egypt,Premier League,Egypt,2023-2024,2024-07-08,14:30,2024-07-08T14:30:00Z,Al Ittihad,Pyramids,0:1,0:4,0,4,4,A,28,"28,48,58,70"
+egypt,Premier League,Egypt,2023-2024,2024-07-08,16:00,2024-07-08T16:00:00Z,Al Ahly,El Gaish,0:0,2:0,2,0,2,H,50,"50,54"
+egypt,Premier League,Egypt,2023-2024,2024-07-11,18:00,2024-07-11T18:00:00Z,Arab Contractors,Modern Sport,0:2,1:2,1,2,3,A,21,"21,45,73"
+egypt,Premier League,Egypt,2023-2024,2024-07-11,18:00,2024-07-11T18:00:00Z,El Gaish,Zamalek,0:1,1:2,1,2,3,A,43,"43,54,69"
+egypt,Premier League,Egypt,2023-2024,2024-07-12,18:00,2024-07-12T18:00:00Z,Al Ahly,Pyramids,1:1,3:2,3,2,5,H,17,"17,25,51,63,86"
+egypt,Premier League,Egypt,2023-2024,2024-07-13,18:00,2024-07-13T18:00:00Z,National Bank Egypt,Smouha,1:1,1:2,1,2,3,A,22,"22,28,56"
+egypt,Premier League,Egypt,2023-2024,2024-07-15,18:00,2024-07-15T18:00:00Z,Zamalek,Baladiyat El Mahalla,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2023-2024,2024-07-16,18:00,2024-07-16T18:00:00Z,Modern Sport,Al Ahly,1:1,1:2,1,2,3,A,26,"26,45,62"
+egypt,Premier League,Egypt,2023-2024,2024-07-20,14:30,2024-07-20T14:30:00Z,El Gaish,Pharco,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2023-2024,2024-07-20,18:00,2024-07-20T18:00:00Z,Ceramica Cleopatra,Baladiyat El Mahalla,3:0,4:0,4,0,4,H,3,"3,17,42,78"
+egypt,Premier League,Egypt,2023-2024,2024-07-20,18:00,2024-07-20T18:00:00Z,National Bank Egypt,Al Ittihad,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2023-2024,2024-07-21,14:30,2024-07-21T14:30:00Z,Al Masry,Arab Contractors,1:1,1:1,1,1,2,D,20,"20,29"
+egypt,Premier League,Egypt,2023-2024,2024-07-21,18:00,2024-07-21T18:00:00Z,Enppi,ZED,0:3,1:4,1,4,5,A,17,"17,38,43,57,63"
+egypt,Premier League,Egypt,2023-2024,2024-07-21,18:00,2024-07-21T18:00:00Z,El Daklyeh,Zamalek,0:1,1:2,1,2,3,A,19,"19,55,65"
+egypt,Premier League,Egypt,2023-2024,2024-07-22,18:00,2024-07-22T18:00:00Z,Pyramids,Al Ahly,0:1,0:1,0,1,1,A,28,28
+egypt,Premier League,Egypt,2023-2024,2024-07-22,18:00,2024-07-22T18:00:00Z,Modern Sport,Smouha,2:0,3:0,3,0,3,H,3,"3,29,52"
+egypt,Premier League,Egypt,2023-2024,2024-07-22,14:30,2024-07-22T14:30:00Z,El Ismaily,El Gouna,1:0,1:1,1,1,2,D,29,"29,84"
+egypt,Premier League,Egypt,2023-2024,2024-07-26,18:00,2024-07-26T18:00:00Z,Zamalek,Pyramids,1:0,1:1,1,1,2,D,36,"36,74"
+egypt,Premier League,Egypt,2023-2024,2024-07-26,18:00,2024-07-26T18:00:00Z,Al Masry,Al Ahly,0:0,0:1,0,1,1,A,62,62
+egypt,Premier League,Egypt,2023-2024,2024-07-29,18:00,2024-07-29T18:00:00Z,Al Ahly,Ceramica Cleopatra,1:0,4:1,4,1,5,H,37,"37,50,64,95,97"
+egypt,Premier League,Egypt,2023-2024,2024-07-29,18:00,2024-07-29T18:00:00Z,Arab Contractors,Zamalek,1:0,2:1,2,1,3,H,30,"30,53,61"
+egypt,Premier League,Egypt,2023-2024,2024-07-30,18:00,2024-07-30T18:00:00Z,Pharco,Pyramids,2:2,2:2,2,2,4,D,1,"1,22,39,48"
+egypt,Premier League,Egypt,2023-2024,2024-07-30,14:30,2024-07-30T14:30:00Z,El Daklyeh,El Gaish,0:0,0:1,0,1,1,A,83,83
+egypt,Premier League,Egypt,2023-2024,2024-07-30,18:00,2024-07-30T18:00:00Z,Baladiyat El Mahalla,El Ismaily,1:1,4:2,4,2,6,H,14,"14,19,52,79,95,97"
+egypt,Premier League,Egypt,2023-2024,2024-07-31,18:00,2024-07-31T18:00:00Z,ZED,Modern Sport,1:0,3:2,3,2,5,H,46,"46,54,59,79,92"
+egypt,Premier League,Egypt,2023-2024,2024-07-31,14:30,2024-07-31T14:30:00Z,Al Ittihad,Enppi,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2023-2024,2024-08-01,14:30,2024-08-01T14:30:00Z,Arab Contractors,Ceramica Cleopatra,0:1,1:1,1,1,2,D,42,"42,46"
+egypt,Premier League,Egypt,2023-2024,2024-08-01,18:00,2024-08-01T18:00:00Z,Smouha,Al Masry,0:0,1:0,1,0,1,H,56,56
+egypt,Premier League,Egypt,2023-2024,2024-08-01,18:00,2024-08-01T18:00:00Z,Al Ahly,National Bank Egypt,1:0,1:0,1,0,1,H,8,8
+egypt,Premier League,Egypt,2023-2024,2024-08-02,18:00,2024-08-02T18:00:00Z,Zamalek,El Gouna,1:0,1:0,1,0,1,H,15,15
+egypt,Premier League,Egypt,2023-2024,2024-08-04,18:00,2024-08-04T18:00:00Z,Al Ahly,Arab Contractors,2:0,4:0,4,0,4,H,14,"14,35,65,77"
+egypt,Premier League,Egypt,2023-2024,2024-08-04,18:00,2024-08-04T18:00:00Z,Pyramids,ZED,1:0,2:1,2,1,3,H,47,"47,50,86"
+egypt,Premier League,Egypt,2023-2024,2024-08-05,18:00,2024-08-05T18:00:00Z,Zamalek,Enppi,2:0,4:2,4,2,6,H,7,"7,14,60,63,66,92"
+egypt,Premier League,Egypt,2023-2024,2024-08-08,18:00,2024-08-08T18:00:00Z,Smouha,Al Ahly,0:0,0:1,0,1,1,A,95,95
+egypt,Premier League,Egypt,2023-2024,2024-08-08,18:00,2024-08-08T18:00:00Z,ZED,Zamalek,0:0,0:1,0,1,1,A,91,91
+egypt,Premier League,Egypt,2023-2024,2024-08-11,18:00,2024-08-11T18:00:00Z,Al Ahly,ZED,1:0,2:1,2,1,3,H,48,"48,65,87"
+egypt,Premier League,Egypt,2023-2024,2024-08-11,18:00,2024-08-11T18:00:00Z,El Gaish,Pyramids,1:3,2:5,2,5,7,A,7,"7,8,39,48,58,65,72"
+egypt,Premier League,Egypt,2023-2024,2024-08-12,18:00,2024-08-12T18:00:00Z,Modern Sport,Al Ittihad,1:0,1:1,1,1,2,D,12,"12,88"
+egypt,Premier League,Egypt,2023-2024,2024-08-12,18:00,2024-08-12T18:00:00Z,Ceramica Cleopatra,Smouha,0:0,0:1,0,1,1,A,84,84
+egypt,Premier League,Egypt,2023-2024,2024-08-13,18:00,2024-08-13T18:00:00Z,El Ismaily,Arab Contractors,0:0,1:1,1,1,2,D,73,"73,82"
+egypt,Premier League,Egypt,2023-2024,2024-08-13,18:00,2024-08-13T18:00:00Z,National Bank Egypt,Pharco,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2023-2024,2024-08-13,18:00,2024-08-13T18:00:00Z,El Gouna,Baladiyat El Mahalla,1:0,2:1,2,1,3,H,14,"14,52,99"
+egypt,Premier League,Egypt,2023-2024,2024-08-14,18:00,2024-08-14T18:00:00Z,Enppi,Al Ahly,1:1,1:1,1,1,2,D,21,"21,46"
+egypt,Premier League,Egypt,2023-2024,2024-08-14,14:30,2024-08-14T14:30:00Z,Zamalek,El Gaish,1:2,1:3,1,3,4,A,25,"25,35,40,74"
+egypt,Premier League,Egypt,2023-2024,2024-08-14,18:00,2024-08-14T18:00:00Z,Pyramids,El Daklyeh,0:0,1:0,1,0,1,H,95,95
+egypt,Premier League,Egypt,2023-2024,2024-08-14,14:30,2024-08-14T14:30:00Z,Al Masry,ZED,0:0,0:1,0,1,1,A,62,62
+egypt,Premier League,Egypt,2023-2024,2024-08-16,18:00,2024-08-16T18:00:00Z,Smouha,El Ismaily,0:0,2:0,2,0,2,H,47,"47,52"
+egypt,Premier League,Egypt,2023-2024,2024-08-17,18:00,2024-08-17T18:00:00Z,Al Ahly,Modern Sport,0:0,1:2,1,2,3,A,53,"53,84,90"
+egypt,Premier League,Egypt,2023-2024,2024-08-17,14:30,2024-08-17T14:30:00Z,Pharco,Enppi,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2023-2024,2024-08-17,18:00,2024-08-17T18:00:00Z,Baladiyat El Mahalla,Zamalek,0:0,2:2,2,2,4,D,59,"59,70,75,90"
+egypt,Premier League,Egypt,2023-2024,2024-08-18,14:30,2024-08-18T14:30:00Z,El Daklyeh,National Bank Egypt,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2023-2024,2024-08-18,14:30,2024-08-18T14:30:00Z,Arab Contractors,El Gouna,0:0,0:1,0,1,1,A,68,68
+egypt,Premier League,Egypt,2023-2024,2024-08-18,18:00,2024-08-18T18:00:00Z,Al Ittihad,Al Masry,0:2,0:2,0,2,2,A,35,"35,47"
+egypt,Premier League,Egypt,2023-2024,2024-08-18,18:00,2024-08-18T18:00:00Z,ZED,Ceramica Cleopatra,2:1,2:2,2,2,4,D,23,"23,38,47,50"
+egypt,Premier League,Egypt,2024-2025,2024-10-30,17:00,2024-10-30T17:00:00Z,El Gaish,Al Masry,0:0,0:2,0,2,2,A,52,"52,87"
+egypt,Premier League,Egypt,2024-2025,2024-10-30,14:00,2024-10-30T14:00:00Z,Haras El Hodood,Smouha,1:2,1:3,1,3,4,A,34,"34,46,46,49"
+egypt,Premier League,Egypt,2024-2025,2024-10-31,17:00,2024-10-31T17:00:00Z,Modern Sport,Enppi,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2024-2025,2024-10-31,14:00,2024-10-31T14:00:00Z,El Gouna,ZED,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2024-2025,2024-11-01,15:00,2024-11-01T15:00:00Z,Pyramids,Petrojet,1:1,1:1,1,1,2,D,3,"3,6"
+egypt,Premier League,Egypt,2024-2025,2024-11-01,18:00,2024-11-01T18:00:00Z,Zamalek,National Bank Egypt,1:0,3:2,3,2,5,H,38,"38,50,53,76,98"
+egypt,Premier League,Egypt,2024-2025,2024-11-01,15:00,2024-11-01T15:00:00Z,Pharco,Al Ittihad,0:0,0:1,0,1,1,A,66,66
+egypt,Premier League,Egypt,2024-2025,2024-11-02,15:00,2024-11-02T15:00:00Z,El Ismaily,Ghazl El Mahallah,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2024-2025,2024-11-02,18:00,2024-11-02T18:00:00Z,Al Ahly,Ceramica Cleopatra,2:1,5:2,5,2,7,H,4,"4,24,46,49,60,70,79"
+egypt,Premier League,Egypt,2024-2025,2024-11-07,15:00,2024-11-07T15:00:00Z,Ghazl El Mahallah,El Gaish,0:1,2:3,2,3,5,A,14,"14,70,79,88,95"
+egypt,Premier League,Egypt,2024-2025,2024-11-07,18:00,2024-11-07T18:00:00Z,ZED,Al Ahly,0:1,0:1,0,1,1,A,11,11
+egypt,Premier League,Egypt,2024-2025,2024-11-07,15:00,2024-11-07T15:00:00Z,Al Ittihad,Haras El Hodood,0:0,1:0,1,0,1,H,51,51
+egypt,Premier League,Egypt,2024-2025,2024-11-08,18:00,2024-11-08T18:00:00Z,Enppi,Pyramids,1:2,1:2,1,2,3,A,3,"3,35,47"
+egypt,Premier League,Egypt,2024-2025,2024-11-08,15:00,2024-11-08T15:00:00Z,Petrojet,Modern Sport,0:0,1:1,1,1,2,D,48,"48,57"
+egypt,Premier League,Egypt,2024-2025,2024-11-08,15:00,2024-11-08T15:00:00Z,Smouha,Zamalek,0:1,0:2,0,2,2,A,3,"3,85"
+egypt,Premier League,Egypt,2024-2025,2024-11-09,15:00,2024-11-09T15:00:00Z,Al Masry,El Gouna,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2024-2025,2024-11-09,15:00,2024-11-09T15:00:00Z,National Bank Egypt,Pharco,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2024-2025,2024-11-09,18:00,2024-11-09T18:00:00Z,Ceramica Cleopatra,El Ismaily,1:0,1:0,1,0,1,H,43,43
+egypt,Premier League,Egypt,2024-2025,2024-11-22,18:00,2024-11-22T18:00:00Z,Al Ahly,Al Ittihad,0:0,1:1,1,1,2,D,67,"67,87"
+egypt,Premier League,Egypt,2024-2025,2024-11-22,15:00,2024-11-22T15:00:00Z,Pyramids,National Bank Egypt,0:1,3:1,3,1,4,H,45,"45,49,52,73"
+egypt,Premier League,Egypt,2024-2025,2024-11-22,15:00,2024-11-22T15:00:00Z,Pharco,Enppi,2:1,4:3,4,3,7,H,15,"15,35,44,81,85,89,101"
+egypt,Premier League,Egypt,2024-2025,2024-11-23,15:00,2024-11-23T15:00:00Z,El Gaish,Smouha,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2024-2025,2024-11-23,15:00,2024-11-23T15:00:00Z,El Gouna,Ghazl El Mahallah,0:1,0:1,0,1,1,A,25,25
+egypt,Premier League,Egypt,2024-2025,2024-11-23,18:00,2024-11-23T18:00:00Z,Zamalek,Al Masry,0:1,0:1,0,1,1,A,48,48
+egypt,Premier League,Egypt,2024-2025,2024-11-24,18:00,2024-11-24T18:00:00Z,Haras El Hodood,Ceramica Cleopatra,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2024-2025,2024-11-24,18:00,2024-11-24T18:00:00Z,Modern Sport,ZED,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2024-2025,2024-11-24,15:00,2024-11-24T15:00:00Z,El Ismaily,Petrojet,0:0,1:0,1,0,1,H,90,90
+egypt,Premier League,Egypt,2024-2025,2024-11-30,18:00,2024-11-30T18:00:00Z,Al Ittihad,El Gaish,0:0,0:1,0,1,1,A,95,95
+egypt,Premier League,Egypt,2024-2025,2024-11-30,15:00,2024-11-30T15:00:00Z,ZED,Haras El Hodood,2:0,2:0,2,0,2,H,18,"18,42"
+egypt,Premier League,Egypt,2024-2025,2024-11-30,15:00,2024-11-30T15:00:00Z,Ceramica Cleopatra,Modern Sport,1:0,4:1,4,1,5,H,3,"3,56,57,62,81"
+egypt,Premier League,Egypt,2024-2025,2024-12-01,15:00,2024-12-01T15:00:00Z,National Bank Egypt,Al Ahly,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2024-2025,2024-12-01,18:00,2024-12-01T18:00:00Z,Smouha,El Gouna,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2024-2025,2024-12-01,18:00,2024-12-01T18:00:00Z,Enppi,El Ismaily,0:0,1:0,1,0,1,H,67,67
+egypt,Premier League,Egypt,2024-2025,2024-12-02,15:00,2024-12-02T15:00:00Z,Petrojet,Pharco,0:2,1:2,1,2,3,A,23,"23,41,73"
+egypt,Premier League,Egypt,2024-2025,2024-12-02,15:00,2024-12-02T15:00:00Z,Al Masry,Pyramids,0:0,1:0,1,0,1,H,55,55
+egypt,Premier League,Egypt,2024-2025,2024-12-02,18:00,2024-12-02T18:00:00Z,Ghazl El Mahallah,Zamalek,0:2,0:4,0,4,4,A,18,"18,22,72,79"
+egypt,Premier League,Egypt,2024-2025,2024-12-19,18:00,2024-12-19T18:00:00Z,Zamalek,Ceramica Cleopatra,1:1,1:1,1,1,2,D,13,"13,20"
+egypt,Premier League,Egypt,2024-2025,2024-12-19,15:00,2024-12-19T15:00:00Z,El Gaish,Petrojet,0:1,0:1,0,1,1,A,32,32
+egypt,Premier League,Egypt,2024-2025,2024-12-19,15:00,2024-12-19T15:00:00Z,Haras El Hodood,Al Masry,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2024-2025,2024-12-20,18:00,2024-12-20T18:00:00Z,Pharco,ZED,1:1,1:2,1,2,3,A,8,"8,35,71"
+egypt,Premier League,Egypt,2024-2025,2024-12-20,15:00,2024-12-20T15:00:00Z,El Gouna,Enppi,0:0,1:0,1,0,1,H,85,85
+egypt,Premier League,Egypt,2024-2025,2024-12-20,15:00,2024-12-20T15:00:00Z,Modern Sport,National Bank Egypt,0:1,0:1,0,1,1,A,45,45
+egypt,Premier League,Egypt,2024-2025,2024-12-21,15:00,2024-12-21T15:00:00Z,Ghazl El Mahallah,Al Ittihad,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2024-2025,2024-12-21,18:00,2024-12-21T18:00:00Z,El Ismaily,Pyramids,1:1,1:1,1,1,2,D,29,"29,45"
+egypt,Premier League,Egypt,2024-2025,2024-12-24,18:00,2024-12-24T18:00:00Z,El Gaish,Zamalek,1:2,2:2,2,2,4,D,35,"35,43,49,55"
+egypt,Premier League,Egypt,2024-2025,2024-12-24,15:00,2024-12-24T15:00:00Z,ZED,Enppi,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2024-2025,2024-12-25,15:00,2024-12-25T15:00:00Z,Al Ittihad,Modern Sport,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2024-2025,2024-12-25,15:00,2024-12-25T15:00:00Z,El Ismaily,Haras El Hodood,0:1,2:2,2,2,4,D,25,"25,47,53,64"
+egypt,Premier League,Egypt,2024-2025,2024-12-25,18:00,2024-12-25T18:00:00Z,Pyramids,Pharco,1:0,3:0,3,0,3,H,22,"22,53,68"
+egypt,Premier League,Egypt,2024-2025,2024-12-26,18:00,2024-12-26T18:00:00Z,Al Masry,Al Ahly,0:1,0:2,0,2,2,A,39,"39,96"
+egypt,Premier League,Egypt,2024-2025,2024-12-26,18:00,2024-12-26T18:00:00Z,Petrojet,El Gouna,0:0,1:0,1,0,1,H,95,95
+egypt,Premier League,Egypt,2024-2025,2024-12-26,15:00,2024-12-26T15:00:00Z,Smouha,Ghazl El Mahallah,1:1,2:4,2,4,6,A,20,"20,32,53,56,75,88"
+egypt,Premier League,Egypt,2024-2025,2024-12-26,15:00,2024-12-26T15:00:00Z,National Bank Egypt,Ceramica Cleopatra,1:0,1:2,1,2,3,A,42,"42,76,78"
+egypt,Premier League,Egypt,2024-2025,2024-12-29,15:00,2024-12-29T15:00:00Z,Haras El Hodood,El Gaish,1:0,3:0,3,0,3,H,23,"23,57,82"
+egypt,Premier League,Egypt,2024-2025,2024-12-29,18:00,2024-12-29T18:00:00Z,Zamalek,Al Ittihad,0:0,2:0,2,0,2,H,66,"66,72"
+egypt,Premier League,Egypt,2024-2025,2024-12-30,15:00,2024-12-30T15:00:00Z,Enppi,Al Ahly,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2024-2025,2024-12-30,15:00,2024-12-30T15:00:00Z,El Gouna,Pyramids,0:0,0:1,0,1,1,A,99,99
+egypt,Premier League,Egypt,2024-2025,2024-12-30,18:00,2024-12-30T18:00:00Z,ZED,Petrojet,0:0,1:1,1,1,2,D,89,"89,96"
+egypt,Premier League,Egypt,2024-2025,2024-12-30,18:00,2024-12-30T18:00:00Z,Pharco,Smouha,0:1,2:1,2,1,3,H,20,"20,55,81"
+egypt,Premier League,Egypt,2024-2025,2024-12-31,13:00,2024-12-31T13:00:00Z,Ceramica Cleopatra,Al Masry,0:0,1:1,1,1,2,D,54,"54,81"
+egypt,Premier League,Egypt,2024-2025,2025-01-01,18:00,2025-01-01T18:00:00Z,Ghazl El Mahallah,National Bank Egypt,0:1,0:1,0,1,1,A,7,7
+egypt,Premier League,Egypt,2024-2025,2025-01-01,15:00,2025-01-01T15:00:00Z,Modern Sport,El Ismaily,,0:3,0,3,3,A,,
+egypt,Premier League,Egypt,2024-2025,2025-01-07,14:00,2025-01-07T14:00:00Z,Al Ahly,Smouha,1:0,2:0,2,0,2,H,48,"48,49"
+egypt,Premier League,Egypt,2024-2025,2025-01-10,14:00,2025-01-10T14:00:00Z,Petrojet,Enppi,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2024-2025,2025-01-10,17:00,2025-01-10T17:00:00Z,El Gaish,Ceramica Cleopatra,0:0,0:1,0,1,1,A,66,66
+egypt,Premier League,Egypt,2024-2025,2025-01-11,17:00,2025-01-11T17:00:00Z,Al Ittihad,ZED,0:1,0:1,0,1,1,A,33,33
+egypt,Premier League,Egypt,2024-2025,2025-01-11,14:00,2025-01-11T14:00:00Z,National Bank Egypt,El Ismaily,0:0,1:0,1,0,1,H,49,49
+egypt,Premier League,Egypt,2024-2025,2025-01-12,17:00,2025-01-12T17:00:00Z,Smouha,Modern Sport,1:0,1:0,1,0,1,H,42,42
+egypt,Premier League,Egypt,2024-2025,2025-01-15,14:00,2025-01-15T14:00:00Z,Pyramids,Ghazl El Mahallah,1:0,3:0,3,0,3,H,34,"34,51,84"
+egypt,Premier League,Egypt,2024-2025,2025-01-15,17:00,2025-01-15T17:00:00Z,Al Ahly,El Gouna,0:0,2:0,2,0,2,H,63,"63,91"
+egypt,Premier League,Egypt,2024-2025,2025-01-16,14:00,2025-01-16T14:00:00Z,Zamalek,Haras El Hodood,3:1,3:2,3,2,5,H,12,"12,25,36,51,86"
+egypt,Premier League,Egypt,2024-2025,2025-01-16,17:00,2025-01-16T17:00:00Z,Al Masry,Pharco,1:0,1:0,1,0,1,H,20,20
+egypt,Premier League,Egypt,2024-2025,2025-01-21,17:00,2025-01-21T17:00:00Z,Enppi,El Gaish,0:0,0:1,0,1,1,A,60,60
+egypt,Premier League,Egypt,2024-2025,2025-01-21,14:00,2025-01-21T14:00:00Z,Ghazl El Mahallah,Haras El Hodood,0:0,0:1,0,1,1,A,82,82
+egypt,Premier League,Egypt,2024-2025,2025-01-21,14:00,2025-01-21T14:00:00Z,El Gouna,National Bank Egypt,1:1,1:2,1,2,3,A,12,"12,35,59"
+egypt,Premier League,Egypt,2024-2025,2025-01-21,17:00,2025-01-21T17:00:00Z,El Ismaily,Smouha,0:0,1:0,1,0,1,H,68,68
+egypt,Premier League,Egypt,2024-2025,2025-01-22,17:00,2025-01-22T17:00:00Z,ZED,Pyramids,0:0,0:1,0,1,1,A,80,80
+egypt,Premier League,Egypt,2024-2025,2025-01-22,14:00,2025-01-22T14:00:00Z,Pharco,Al Ahly,1:1,1:1,1,1,2,D,23,"23,56"
+egypt,Premier League,Egypt,2024-2025,2025-01-22,17:00,2025-01-22T17:00:00Z,Ceramica Cleopatra,Al Ittihad,0:0,1:1,1,1,2,D,71,"71,83"
+egypt,Premier League,Egypt,2024-2025,2025-01-23,17:00,2025-01-23T17:00:00Z,Modern Sport,Zamalek,0:0,1:0,1,0,1,H,87,87
+egypt,Premier League,Egypt,2024-2025,2025-01-23,14:00,2025-01-23T14:00:00Z,Petrojet,Al Masry,2:0,2:1,2,1,3,H,17,"17,37,51"
+egypt,Premier League,Egypt,2024-2025,2025-01-26,17:00,2025-01-26T17:00:00Z,Ghazl El Mahallah,Ceramica Cleopatra,0:0,0:1,0,1,1,A,86,86
+egypt,Premier League,Egypt,2024-2025,2025-01-26,17:00,2025-01-26T17:00:00Z,Al Ahly,Pyramids,0:1,2:2,2,2,4,D,18,"18,51,52,54"
+egypt,Premier League,Egypt,2024-2025,2025-01-26,14:00,2025-01-26T14:00:00Z,Al Ittihad,El Ismaily,1:0,1:0,1,0,1,H,29,29
+egypt,Premier League,Egypt,2024-2025,2025-01-26,14:00,2025-01-26T14:00:00Z,El Gaish,Pharco,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2024-2025,2025-01-27,14:00,2025-01-27T14:00:00Z,Zamalek,El Gouna,1:1,4:1,4,1,5,H,7,"7,37,64,73,95"
+egypt,Premier League,Egypt,2024-2025,2025-01-27,17:00,2025-01-27T17:00:00Z,Haras El Hodood,Modern Sport,0:0,1:0,1,0,1,H,83,83
+egypt,Premier League,Egypt,2024-2025,2025-01-27,17:00,2025-01-27T17:00:00Z,Al Masry,Enppi,1:1,2:1,2,1,3,H,22,"22,28,54"
+egypt,Premier League,Egypt,2024-2025,2025-01-28,17:00,2025-01-28T17:00:00Z,Smouha,ZED,1:1,2:1,2,1,3,H,39,"39,51,86"
+egypt,Premier League,Egypt,2024-2025,2025-01-28,14:00,2025-01-28T14:00:00Z,National Bank Egypt,Petrojet,0:1,0:2,0,2,2,A,10,"10,61"
+egypt,Premier League,Egypt,2024-2025,2025-01-31,14:00,2025-01-31T14:00:00Z,El Ismaily,El Gaish,1:0,1:2,1,2,3,A,6,"6,53,88"
+egypt,Premier League,Egypt,2024-2025,2025-01-31,17:00,2025-01-31T17:00:00Z,Pyramids,Zamalek,0:0,3:0,3,0,3,H,58,"58,64,70"
+egypt,Premier League,Egypt,2024-2025,2025-01-31,14:00,2025-01-31T14:00:00Z,El Gouna,Haras El Hodood,0:1,0:1,0,1,1,A,49,49
+egypt,Premier League,Egypt,2024-2025,2025-02-01,17:00,2025-02-01T17:00:00Z,Petrojet,Al Ittihad,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2024-2025,2025-02-01,14:00,2025-02-01T14:00:00Z,ZED,Al Masry,0:1,1:1,1,1,2,D,43,"43,55"
+egypt,Premier League,Egypt,2024-2025,2025-02-01,14:00,2025-02-01T14:00:00Z,Enppi,National Bank Egypt,0:0,0:1,0,1,1,A,56,56
+egypt,Premier League,Egypt,2024-2025,2025-02-01,17:00,2025-02-01T17:00:00Z,Pharco,Ghazl El Mahallah,1:1,3:2,3,2,5,H,14,"14,30,83,89,93"
+egypt,Premier League,Egypt,2024-2025,2025-02-02,17:00,2025-02-02T17:00:00Z,Modern Sport,Al Ahly,0:3,1:3,1,3,4,A,13,"13,29,39,75"
+egypt,Premier League,Egypt,2024-2025,2025-02-02,14:00,2025-02-02T14:00:00Z,Ceramica Cleopatra,Smouha,0:0,0:1,0,1,1,A,63,63
+egypt,Premier League,Egypt,2024-2025,2025-02-06,14:00,2025-02-06T14:00:00Z,Ghazl El Mahallah,Modern Sport,1:1,2:1,2,1,3,H,11,"11,40,82"
+egypt,Premier League,Egypt,2024-2025,2025-02-06,17:00,2025-02-06T17:00:00Z,Al Ahly,Petrojet,1:0,2:1,2,1,3,H,15,"15,67,95"
+egypt,Premier League,Egypt,2024-2025,2025-02-06,14:00,2025-02-06T14:00:00Z,Ceramica Cleopatra,Pharco,1:1,1:2,1,2,3,A,23,"23,28,52"
+egypt,Premier League,Egypt,2024-2025,2025-02-07,14:00,2025-02-07T14:00:00Z,Smouha,Pyramids,0:0,0:1,0,1,1,A,101,101
+egypt,Premier League,Egypt,2024-2025,2025-02-07,17:00,2025-02-07T17:00:00Z,Zamalek,El Ismaily,1:0,2:0,2,0,2,H,18,"18,98"
+egypt,Premier League,Egypt,2024-2025,2025-02-07,14:00,2025-02-07T14:00:00Z,Haras El Hodood,Enppi,0:0,1:0,1,0,1,H,87,87
+egypt,Premier League,Egypt,2024-2025,2025-02-07,17:00,2025-02-07T17:00:00Z,El Gaish,El Gouna,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2024-2025,2025-02-08,14:00,2025-02-08T14:00:00Z,Al Ittihad,Al Masry,0:1,1:2,1,2,3,A,20,"20,73,96"
+egypt,Premier League,Egypt,2024-2025,2025-02-08,17:00,2025-02-08T17:00:00Z,National Bank Egypt,ZED,0:0,1:1,1,1,2,D,72,"72,94"
+egypt,Premier League,Egypt,2024-2025,2025-02-11,14:00,2025-02-11T14:00:00Z,Pharco,Zamalek,0:1,0:1,0,1,1,A,40,40
+egypt,Premier League,Egypt,2024-2025,2025-02-11,17:00,2025-02-11T17:00:00Z,Al Ahly,Ghazl El Mahallah,0:0,1:0,1,0,1,H,56,56
+egypt,Premier League,Egypt,2024-2025,2025-02-11,14:00,2025-02-11T14:00:00Z,Petrojet,Smouha,0:1,0:1,0,1,1,A,4,4
+egypt,Premier League,Egypt,2024-2025,2025-02-12,17:00,2025-02-12T17:00:00Z,Al Masry,National Bank Egypt,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2024-2025,2025-02-12,17:00,2025-02-12T17:00:00Z,Pyramids,Haras El Hodood,1:0,3:0,3,0,3,H,8,"8,83,98"
+egypt,Premier League,Egypt,2024-2025,2025-02-12,14:00,2025-02-12T14:00:00Z,ZED,Ceramica Cleopatra,0:0,1:1,1,1,2,D,69,"69,87"
+egypt,Premier League,Egypt,2024-2025,2025-02-12,14:00,2025-02-12T14:00:00Z,El Gouna,El Ismaily,0:0,2:0,2,0,2,H,47,"47,87"
+egypt,Premier League,Egypt,2024-2025,2025-02-13,17:00,2025-02-13T17:00:00Z,Enppi,Al Ittihad,0:0,1:1,1,1,2,D,52,"52,103"
+egypt,Premier League,Egypt,2024-2025,2025-02-13,14:00,2025-02-13T14:00:00Z,Modern Sport,El Gaish,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2024-2025,2025-02-16,14:00,2025-02-16T14:00:00Z,Zamalek,Petrojet,0:0,1:1,1,1,2,D,94,"94,95"
+egypt,Premier League,Egypt,2024-2025,2025-02-16,17:00,2025-02-16T17:00:00Z,El Ismaily,Al Ahly,0:1,0:4,0,4,4,A,9,"9,51,83,87"
+egypt,Premier League,Egypt,2024-2025,2025-02-16,16:30,2025-02-16T16:30:00Z,Haras El Hodood,Pharco,1:0,2:0,2,0,2,H,23,"23,74"
+egypt,Premier League,Egypt,2024-2025,2025-02-16,14:00,2025-02-16T14:00:00Z,Smouha,National Bank Egypt,0:1,1:4,1,4,5,A,21,"21,47,62,75,87"
+egypt,Premier League,Egypt,2024-2025,2025-02-17,14:00,2025-02-17T14:00:00Z,Ceramica Cleopatra,Enppi,2:1,2:2,2,2,4,D,22,"22,28,33,60"
+egypt,Premier League,Egypt,2024-2025,2025-02-17,17:00,2025-02-17T17:00:00Z,Modern Sport,Pyramids,0:1,0:1,0,1,1,A,48,48
+egypt,Premier League,Egypt,2024-2025,2025-02-17,17:00,2025-02-17T17:00:00Z,Al Ittihad,El Gouna,0:0,1:0,1,0,1,H,87,87
+egypt,Premier League,Egypt,2024-2025,2025-02-18,14:00,2025-02-18T14:00:00Z,El Gaish,ZED,0:0,1:0,1,0,1,H,63,63
+egypt,Premier League,Egypt,2024-2025,2025-02-18,17:00,2025-02-18T17:00:00Z,Ghazl El Mahallah,Al Masry,0:0,1:0,1,0,1,H,54,54
+egypt,Premier League,Egypt,2024-2025,2025-02-21,14:00,2025-02-21T14:00:00Z,Pharco,Modern Sport,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2024-2025,2025-02-21,14:00,2025-02-21T14:00:00Z,Enppi,Smouha,0:0,1:0,1,0,1,H,55,55
+egypt,Premier League,Egypt,2024-2025,2025-02-21,17:00,2025-02-21T17:00:00Z,Petrojet,Haras El Hodood,1:1,2:2,2,2,4,D,9,"9,45,87,91"
+egypt,Premier League,Egypt,2024-2025,2025-02-21,17:00,2025-02-21T17:00:00Z,National Bank Egypt,Al Ittihad,2:1,3:2,3,2,5,H,3,"3,5,33,51,59"
+egypt,Premier League,Egypt,2024-2025,2025-02-22,17:00,2025-02-22T17:00:00Z,Al Ahly,Zamalek,0:0,1:1,1,1,2,D,72,"72,84"
+egypt,Premier League,Egypt,2024-2025,2025-02-22,14:00,2025-02-22T14:00:00Z,El Gouna,Ceramica Cleopatra,1:0,2:0,2,0,2,H,27,"27,86"
+egypt,Premier League,Egypt,2024-2025,2025-02-22,14:00,2025-02-22T14:00:00Z,Al Masry,El Ismaily,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2024-2025,2025-02-23,17:00,2025-02-23T17:00:00Z,Pyramids,El Gaish,1:0,2:1,2,1,3,H,27,"27,85,94"
+egypt,Premier League,Egypt,2024-2025,2025-02-23,14:00,2025-02-23T14:00:00Z,ZED,Ghazl El Mahallah,1:0,2:0,2,0,2,H,27,"27,91"
+egypt,Premier League,Egypt,2024-2025,2025-02-26,17:00,2025-02-26T17:00:00Z,El Ismaily,Pharco,0:0,0:2,0,2,2,A,65,"65,68"
+egypt,Premier League,Egypt,2024-2025,2025-02-26,14:00,2025-02-26T14:00:00Z,Haras El Hodood,Al Ahly,0:0,0:1,0,1,1,A,93,93
+egypt,Premier League,Egypt,2024-2025,2025-02-26,14:00,2025-02-26T14:00:00Z,Modern Sport,El Gouna,0:2,2:3,2,3,5,A,13,"13,22,49,70,83"
+egypt,Premier League,Egypt,2024-2025,2025-02-27,17:00,2025-02-27T17:00:00Z,Zamalek,ZED,1:1,1:1,1,1,2,D,25,"25,50"
+egypt,Premier League,Egypt,2024-2025,2025-02-27,14:00,2025-02-27T14:00:00Z,El Gaish,National Bank Egypt,1:0,2:2,2,2,4,D,27,"27,58,84,101"
+egypt,Premier League,Egypt,2024-2025,2025-02-27,14:00,2025-02-27T14:00:00Z,Smouha,Al Masry,0:2,0:3,0,3,3,A,5,"5,46,91"
+egypt,Premier League,Egypt,2024-2025,2025-02-28,14:00,2025-02-28T14:00:00Z,Ghazl El Mahallah,Enppi,2:0,3:0,3,0,3,H,22,"22,47,80"
+egypt,Premier League,Egypt,2024-2025,2025-02-28,17:00,2025-02-28T17:00:00Z,Ceramica Cleopatra,Petrojet,3:1,4:1,4,1,5,H,8,"8,11,36,40,82"
+egypt,Premier League,Egypt,2024-2025,2025-02-28,17:00,2025-02-28T17:00:00Z,Al Ittihad,Pyramids,0:1,1:3,1,3,4,A,46,"46,57,77,79"
+egypt,Premier League,Egypt,2024-2025,2025-03-03,19:00,2025-03-03T19:00:00Z,National Bank Egypt,Haras El Hodood,0:0,2:1,2,1,3,H,51,"51,72,76"
+egypt,Premier League,Egypt,2024-2025,2025-03-03,19:00,2025-03-03T19:00:00Z,Pharco,El Gouna,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2024-2025,2025-03-03,19:00,2025-03-03T19:00:00Z,Al Masry,Modern Sport,2:1,4:2,4,2,6,H,10,"10,16,35,68,73,82"
+egypt,Premier League,Egypt,2024-2025,2025-03-04,19:00,2025-03-04T19:00:00Z,Enppi,Zamalek,0:0,0:3,0,3,3,A,51,"51,66,94"
+egypt,Premier League,Egypt,2024-2025,2025-03-04,19:00,2025-03-04T19:00:00Z,Al Ittihad,Smouha,0:0,0:1,0,1,1,A,67,67
+egypt,Premier League,Egypt,2024-2025,2025-03-04,19:00,2025-03-04T19:00:00Z,ZED,El Ismaily,1:2,2:2,2,2,4,D,28,"28,34,40,79"
+egypt,Premier League,Egypt,2024-2025,2025-03-05,19:00,2025-03-05T19:00:00Z,Al Ahly,El Gaish,0:0,2:0,2,0,2,H,46,"46,97"
+egypt,Premier League,Egypt,2024-2025,2025-03-05,19:00,2025-03-05T19:00:00Z,Petrojet,Ghazl El Mahallah,0:0,2:1,2,1,3,H,47,"47,69,98"
+egypt,Premier League,Egypt,2024-2025,2025-03-05,19:00,2025-03-05T19:00:00Z,Pyramids,Ceramica Cleopatra,1:0,2:1,2,1,3,H,39,"39,53,71"
+egypt,Premier League,Egypt,2025-2026,2025-08-08,18:00,2025-08-08T18:00:00Z,Al Masry,Al Ittihad,1:0,3:1,3,1,4,H,16,"16,48,69,97"
+egypt,Premier League,Egypt,2025-2026,2025-08-08,18:00,2025-08-08T18:00:00Z,Ceramica Cleopatra,Zamalek,0:0,0:2,0,2,2,A,84,"84,98"
+egypt,Premier League,Egypt,2025-2026,2025-08-08,15:00,2025-08-08T15:00:00Z,Wadi Degla,Pyramids,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2025-2026,2025-08-09,18:00,2025-08-09T18:00:00Z,El Ismaily,Petrojet,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2025-2026,2025-08-09,15:00,2025-08-09T15:00:00Z,Arab Contractors,ZED,0:1,0:2,0,2,2,A,8,"8,61"
+egypt,Premier League,Egypt,2025-2026,2025-08-09,15:00,2025-08-09T15:00:00Z,Smouha,El Gaish,1:0,1:1,1,1,2,D,40,"40,51"
+egypt,Premier League,Egypt,2025-2026,2025-08-09,18:00,2025-08-09T18:00:00Z,Modern Sport,Al Ahly,0:0,2:2,2,2,4,D,50,"50,58,74,79"
+egypt,Premier League,Egypt,2025-2026,2025-08-10,18:00,2025-08-10T18:00:00Z,Pharco,Enppi,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2025-2026,2025-08-10,15:00,2025-08-10T15:00:00Z,Kahrabaa Ismailia,El Gouna,0:0,0:1,0,1,1,A,78,78
+egypt,Premier League,Egypt,2025-2026,2025-08-10,18:00,2025-08-10T18:00:00Z,National Bank Egypt,Ghazl El Mahallah,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2025-2026,2025-08-14,15:00,2025-08-14T15:00:00Z,ZED,Ceramica Cleopatra,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2025-2026,2025-08-14,18:30,2025-08-14T18:30:00Z,El Gaish,Al Masry,0:1,0:3,0,3,3,A,12,"12,52,87"
+egypt,Premier League,Egypt,2025-2026,2025-08-14,18:00,2025-08-14T18:00:00Z,Pyramids,El Ismaily,0:0,1:0,1,0,1,H,83,83
+egypt,Premier League,Egypt,2025-2026,2025-08-14,15:00,2025-08-14T15:00:00Z,Al Ittihad,Modern Sport,0:2,1:2,1,2,3,A,5,"5,51,91"
+egypt,Premier League,Egypt,2025-2026,2025-08-15,18:00,2025-08-15T18:00:00Z,Al Ahly,Pharco,2:0,4:1,4,1,5,H,10,"10,21,59,70,81"
+egypt,Premier League,Egypt,2025-2026,2025-08-15,18:00,2025-08-15T18:00:00Z,Haras El Hodood,National Bank Egypt,1:0,1:0,1,0,1,H,25,25
+egypt,Premier League,Egypt,2025-2026,2025-08-15,15:00,2025-08-15T15:00:00Z,Petrojet,Kahrabaa Ismailia,2:0,2:2,2,2,4,D,8,"8,22,54,57"
+egypt,Premier League,Egypt,2025-2026,2025-08-16,18:00,2025-08-16T18:00:00Z,Zamalek,Arab Contractors,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2025-2026,2025-08-16,18:00,2025-08-16T18:00:00Z,Ghazl El Mahallah,Smouha,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2025-2026,2025-08-16,15:00,2025-08-16T15:00:00Z,Enppi,Wadi Degla,0:0,1:0,1,0,1,H,54,54
+egypt,Premier League,Egypt,2025-2026,2025-08-19,18:00,2025-08-19T18:00:00Z,Al Masry,Pyramids,0:1,2:2,2,2,4,D,36,"36,49,65,83"
+egypt,Premier League,Egypt,2025-2026,2025-08-19,15:00,2025-08-19T15:00:00Z,National Bank Egypt,Kahrabaa Ismailia,0:0,1:1,1,1,2,D,95,"95,97"
+egypt,Premier League,Egypt,2025-2026,2025-08-19,15:00,2025-08-19T15:00:00Z,Pharco,El Gaish,0:0,0:1,0,1,1,A,65,65
+egypt,Premier League,Egypt,2025-2026,2025-08-19,18:00,2025-08-19T18:00:00Z,El Ismaily,Al Ittihad,0:0,0:1,0,1,1,A,66,66
+egypt,Premier League,Egypt,2025-2026,2025-08-20,15:00,2025-08-20T15:00:00Z,Ceramica Cleopatra,Enppi,0:0,2:0,2,0,2,H,53,"53,62"
+egypt,Premier League,Egypt,2025-2026,2025-08-20,18:00,2025-08-20T18:00:00Z,Wadi Degla,Petrojet,0:1,0:1,0,1,1,A,46,46
+egypt,Premier League,Egypt,2025-2026,2025-08-20,18:00,2025-08-20T18:00:00Z,El Gouna,Ghazl El Mahallah,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2025-2026,2025-08-21,15:00,2025-08-21T15:00:00Z,Arab Contractors,Haras El Hodood,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2025-2026,2025-08-21,18:00,2025-08-21T18:00:00Z,Smouha,ZED,1:1,1:1,1,1,2,D,10,"10,27"
+egypt,Premier League,Egypt,2025-2026,2025-08-21,18:00,2025-08-21T18:00:00Z,Modern Sport,Zamalek,0:1,1:2,1,2,3,A,12,"12,48,58"
+egypt,Premier League,Egypt,2025-2026,2025-08-24,15:00,2025-08-24T15:00:00Z,Al Ittihad,National Bank Egypt,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2025-2026,2025-08-24,18:00,2025-08-24T18:00:00Z,El Gaish,El Ismaily,0:1,0:1,0,1,1,A,14,14
+egypt,Premier League,Egypt,2025-2026,2025-08-24,18:00,2025-08-24T18:00:00Z,Enppi,El Gouna,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2025-2026,2025-08-25,15:00,2025-08-25T15:00:00Z,Ghazl El Mahallah,Al Ahly,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2025-2026,2025-08-25,15:00,2025-08-25T15:00:00Z,ZED,Wadi Degla,1:1,1:2,1,2,3,A,38,"38,48,61"
+egypt,Premier League,Egypt,2025-2026,2025-08-25,18:00,2025-08-25T18:00:00Z,Pyramids,Modern Sport,0:1,1:2,1,2,3,A,10,"10,59,97"
+egypt,Premier League,Egypt,2025-2026,2025-08-25,18:00,2025-08-25T18:00:00Z,Petrojet,Arab Contractors,0:0,1:0,1,0,1,H,79,79
+egypt,Premier League,Egypt,2025-2026,2025-08-26,18:00,2025-08-26T18:00:00Z,Zamalek,Pharco,0:0,1:0,1,0,1,H,48,48
+egypt,Premier League,Egypt,2025-2026,2025-08-26,15:00,2025-08-26T15:00:00Z,Kahrabaa Ismailia,Smouha,0:1,1:2,1,2,3,A,8,"8,52,91"
+egypt,Premier League,Egypt,2025-2026,2025-08-26,18:00,2025-08-26T18:00:00Z,Haras El Hodood,Al Masry,0:1,1:1,1,1,2,D,18,"18,92"
+egypt,Premier League,Egypt,2025-2026,2025-08-29,15:00,2025-08-29T15:00:00Z,Arab Contractors,Ceramica Cleopatra,0:1,0:1,0,1,1,A,3,3
+egypt,Premier League,Egypt,2025-2026,2025-08-29,18:00,2025-08-29T18:00:00Z,Al Ittihad,Enppi,0:1,0:3,0,3,3,A,33,"33,73,84"
+egypt,Premier League,Egypt,2025-2026,2025-08-29,18:00,2025-08-29T18:00:00Z,National Bank Egypt,El Gaish,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2025-2026,2025-08-30,18:00,2025-08-30T18:00:00Z,El Ismaily,Ghazl El Mahallah,0:1,0:3,0,3,3,A,38,"38,63,88"
+egypt,Premier League,Egypt,2025-2026,2025-08-30,18:00,2025-08-30T18:00:00Z,Al Ahly,Pyramids,0:1,0:2,0,2,2,A,5,"5,68"
+egypt,Premier League,Egypt,2025-2026,2025-08-30,15:00,2025-08-30T15:00:00Z,El Gouna,ZED,0:0,1:1,1,1,2,D,83,"83,95"
+egypt,Premier League,Egypt,2025-2026,2025-08-31,15:00,2025-08-31T15:00:00Z,Al Masry,Kahrabaa Ismailia,0:0,4:0,4,0,4,H,68,"68,74,79,89"
+egypt,Premier League,Egypt,2025-2026,2025-08-31,18:00,2025-08-31T18:00:00Z,Wadi Degla,Zamalek,0:1,2:1,2,1,3,H,10,"10,60,66"
+egypt,Premier League,Egypt,2025-2026,2025-08-31,18:00,2025-08-31T18:00:00Z,Smouha,Petrojet,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2025-2026,2025-08-31,15:00,2025-08-31T15:00:00Z,Modern Sport,Haras El Hodood,1:0,1:0,1,0,1,H,21,21
+egypt,Premier League,Egypt,2025-2026,2025-09-12,17:00,2025-09-12T17:00:00Z,Pharco,Al Ittihad,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2025-2026,2025-09-12,17:00,2025-09-12T17:00:00Z,ZED,El Ismaily,0:0,1:0,1,0,1,H,52,52
+egypt,Premier League,Egypt,2025-2026,2025-09-12,14:00,2025-09-12T14:00:00Z,Petrojet,National Bank Egypt,0:0,0:3,0,3,3,A,56,"56,79,84"
+egypt,Premier League,Egypt,2025-2026,2025-09-13,14:00,2025-09-13T14:00:00Z,Haras El Hodood,El Gouna,1:1,2:1,2,1,3,H,4,"4,36,47"
+egypt,Premier League,Egypt,2025-2026,2025-09-13,17:00,2025-09-13T17:00:00Z,Zamalek,Al Masry,1:0,3:0,3,0,3,H,29,"29,64,90"
+egypt,Premier League,Egypt,2025-2026,2025-09-13,17:00,2025-09-13T17:00:00Z,Ceramica Cleopatra,Smouha,0:0,1:0,1,0,1,H,75,75
+egypt,Premier League,Egypt,2025-2026,2025-09-13,14:00,2025-09-13T14:00:00Z,Ghazl El Mahallah,Arab Contractors,0:0,1:1,1,1,2,D,61,"61,97"
+egypt,Premier League,Egypt,2025-2026,2025-09-14,14:00,2025-09-14T14:00:00Z,El Gaish,Modern Sport,1:0,1:0,1,0,1,H,32,32
+egypt,Premier League,Egypt,2025-2026,2025-09-14,17:00,2025-09-14T17:00:00Z,Enppi,Al Ahly,0:1,1:1,1,1,2,D,34,"34,65"
+egypt,Premier League,Egypt,2025-2026,2025-09-14,17:00,2025-09-14T17:00:00Z,Kahrabaa Ismailia,Wadi Degla,1:0,1:4,1,4,5,A,25,"25,62,71,74,88"
+egypt,Premier League,Egypt,2025-2026,2025-09-17,17:00,2025-09-17T17:00:00Z,Al Masry,Ghazl El Mahallah,1:1,2:1,2,1,3,H,4,"4,51,51"
+egypt,Premier League,Egypt,2025-2026,2025-09-17,17:00,2025-09-17T17:00:00Z,El Gouna,Petrojet,0:0,1:1,1,1,2,D,51,"51,74"
+egypt,Premier League,Egypt,2025-2026,2025-09-17,14:00,2025-09-17T14:00:00Z,Arab Contractors,Pharco,1:0,1:1,1,1,2,D,48,"48,79"
+egypt,Premier League,Egypt,2025-2026,2025-09-18,14:00,2025-09-18T14:00:00Z,El Ismaily,Zamalek,0:1,0:2,0,2,2,A,7,"7,56"
+egypt,Premier League,Egypt,2025-2026,2025-09-18,17:00,2025-09-18T17:00:00Z,Pyramids,ZED,0:0,1:0,1,0,1,H,73,73
+egypt,Premier League,Egypt,2025-2026,2025-09-18,14:00,2025-09-18T14:00:00Z,Modern Sport,Enppi,0:1,2:2,2,2,4,D,39,"39,53,79,95"
+egypt,Premier League,Egypt,2025-2026,2025-09-18,17:00,2025-09-18T17:00:00Z,Al Ittihad,Kahrabaa Ismailia,0:0,0:1,0,1,1,A,71,71
+egypt,Premier League,Egypt,2025-2026,2025-09-19,14:00,2025-09-19T14:00:00Z,Wadi Degla,El Gaish,0:0,1:0,1,0,1,H,86,86
+egypt,Premier League,Egypt,2025-2026,2025-09-19,17:00,2025-09-19T17:00:00Z,Smouha,Haras El Hodood,1:0,1:0,1,0,1,H,29,29
+egypt,Premier League,Egypt,2025-2026,2025-09-19,17:00,2025-09-19T17:00:00Z,Al Ahly,Ceramica Cleopatra,1:0,1:0,1,0,1,H,27,27
+egypt,Premier League,Egypt,2025-2026,2025-09-22,17:00,2025-09-22T17:00:00Z,Petrojet,Ghazl El Mahallah,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2025-2026,2025-09-22,14:00,2025-09-22T14:00:00Z,Pharco,Al Masry,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2025-2026,2025-09-22,17:00,2025-09-22T17:00:00Z,ZED,Al Ittihad,1:0,1:0,1,0,1,H,13,13
+egypt,Premier League,Egypt,2025-2026,2025-09-23,17:00,2025-09-23T17:00:00Z,El Gaish,Arab Contractors,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2025-2026,2025-09-23,17:00,2025-09-23T17:00:00Z,Zamalek,El Gouna,1:0,1:1,1,1,2,D,27,"27,86"
+egypt,Premier League,Egypt,2025-2026,2025-09-23,14:00,2025-09-23T14:00:00Z,Haras El Hodood,Al Ahly,1:2,2:3,2,3,5,A,3,"3,8,48,53,79"
+egypt,Premier League,Egypt,2025-2026,2025-09-24,17:00,2025-09-24T17:00:00Z,National Bank Egypt,Wadi Degla,0:0,1:1,1,1,2,D,62,"62,83"
+egypt,Premier League,Egypt,2025-2026,2025-09-24,17:00,2025-09-24T17:00:00Z,Ceramica Cleopatra,Modern Sport,0:0,2:0,2,0,2,H,66,"66,71"
+egypt,Premier League,Egypt,2025-2026,2025-09-24,14:00,2025-09-24T14:00:00Z,Enppi,El Ismaily,0:0,1:0,1,0,1,H,80,80
+egypt,Premier League,Egypt,2025-2026,2025-09-27,17:00,2025-09-27T17:00:00Z,Al Masry,Petrojet,0:1,2:3,2,3,5,A,28,"28,62,66,75,88"
+egypt,Premier League,Egypt,2025-2026,2025-09-27,14:00,2025-09-27T14:00:00Z,ZED,Haras El Hodood,0:1,0:1,0,1,1,A,39,39
+egypt,Premier League,Egypt,2025-2026,2025-09-27,17:00,2025-09-27T17:00:00Z,Pyramids,El Gaish,2:0,4:0,4,0,4,H,42,"42,46,66,70"
+egypt,Premier League,Egypt,2025-2026,2025-09-27,14:00,2025-09-27T14:00:00Z,Arab Contractors,Kahrabaa Ismailia,0:0,0:1,0,1,1,A,47,47
+egypt,Premier League,Egypt,2025-2026,2025-09-28,17:00,2025-09-28T17:00:00Z,Ghazl El Mahallah,Enppi,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2025-2026,2025-09-28,17:00,2025-09-28T17:00:00Z,Wadi Degla,Smouha,0:0,1:1,1,1,2,D,50,"50,58"
+egypt,Premier League,Egypt,2025-2026,2025-09-28,14:00,2025-09-28T14:00:00Z,Modern Sport,Pharco,0:0,1:1,1,1,2,D,55,"55,98"
+egypt,Premier League,Egypt,2025-2026,2025-09-29,14:00,2025-09-29T14:00:00Z,El Gouna,Ceramica Cleopatra,0:0,1:1,1,1,2,D,54,"54,76"
+egypt,Premier League,Egypt,2025-2026,2025-09-29,17:00,2025-09-29T17:00:00Z,Al Ahly,Zamalek,0:1,2:1,2,1,3,H,32,"32,71,78"
+egypt,Premier League,Egypt,2025-2026,2025-09-29,14:00,2025-09-29T14:00:00Z,El Ismaily,National Bank Egypt,0:2,1:2,1,2,3,A,20,"20,27,76"
+egypt,Premier League,Egypt,2025-2026,2025-10-03,17:00,2025-10-03T17:00:00Z,National Bank Egypt,Al Masry,0:0,0:1,0,1,1,A,46,46
+egypt,Premier League,Egypt,2025-2026,2025-10-03,14:00,2025-10-03T14:00:00Z,Smouha,El Ismaily,0:0,2:0,2,0,2,H,49,"49,56"
+egypt,Premier League,Egypt,2025-2026,2025-10-03,17:00,2025-10-03T17:00:00Z,Al Ittihad,Arab Contractors,1:0,2:1,2,1,3,H,39,"39,61,78"
+egypt,Premier League,Egypt,2025-2026,2025-10-04,17:00,2025-10-04T17:00:00Z,Haras El Hodood,Ceramica Cleopatra,0:2,0:3,0,3,3,A,34,"34,48,50"
+egypt,Premier League,Egypt,2025-2026,2025-10-04,14:00,2025-10-04T14:00:00Z,Zamalek,Ghazl El Mahallah,1:0,1:1,1,1,2,D,39,"39,65"
+egypt,Premier League,Egypt,2025-2026,2025-10-04,17:00,2025-10-04T17:00:00Z,Kahrabaa Ismailia,Al Ahly,0:2,2:4,2,4,6,A,17,"17,36,50,57,68,73"
+egypt,Premier League,Egypt,2025-2026,2025-10-04,14:00,2025-10-04T14:00:00Z,El Gaish,El Gouna,0:0,0:1,0,1,1,A,56,56
+egypt,Premier League,Egypt,2025-2026,2025-10-05,17:00,2025-10-05T17:00:00Z,Pharco,Wadi Degla,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2025-2026,2025-10-05,14:00,2025-10-05T14:00:00Z,Enppi,ZED,1:0,1:0,1,0,1,H,11,11
+egypt,Premier League,Egypt,2025-2026,2025-10-17,17:00,2025-10-17T17:00:00Z,Ghazl El Mahallah,Kahrabaa Ismailia,0:0,1:0,1,0,1,H,50,50
+egypt,Premier League,Egypt,2025-2026,2025-10-17,14:00,2025-10-17T14:00:00Z,Wadi Degla,Modern Sport,0:1,1:2,1,2,3,A,16,"16,72,82"
+egypt,Premier League,Egypt,2025-2026,2025-10-17,17:00,2025-10-17T17:00:00Z,Arab Contractors,Enppi,1:1,1:1,1,1,2,D,3,"3,27"
+egypt,Premier League,Egypt,2025-2026,2025-10-18,17:00,2025-10-18T17:00:00Z,El Ismaily,Haras El Hodood,1:1,3:1,3,1,4,H,16,"16,45,73,92"
+egypt,Premier League,Egypt,2025-2026,2025-10-18,14:00,2025-10-18T14:00:00Z,El Gouna,National Bank Egypt,0:1,0:3,0,3,3,A,41,"41,61,69"
+egypt,Premier League,Egypt,2025-2026,2025-10-19,17:00,2025-10-19T17:00:00Z,Ceramica Cleopatra,El Gaish,1:0,2:0,2,0,2,H,24,"24,58"
+egypt,Premier League,Egypt,2025-2026,2025-10-19,14:00,2025-10-19T14:00:00Z,ZED,Petrojet,1:1,2:1,2,1,3,H,28,"28,44,56"
+egypt,Premier League,Egypt,2025-2026,2025-10-21,14:00,2025-10-21T14:00:00Z,Pyramids,Pharco,1:0,2:0,2,0,2,H,23,"23,57"
+egypt,Premier League,Egypt,2025-2026,2025-10-22,17:00,2025-10-22T17:00:00Z,Al Masry,Smouha,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2025-2026,2025-10-22,14:00,2025-10-22T14:00:00Z,Al Ahly,Al Ittihad,1:0,2:1,2,1,3,H,15,"15,62,68"
+egypt,Premier League,Egypt,2025-2026,2025-10-25,14:00,2025-10-25T14:00:00Z,Haras El Hodood,Ghazl El Mahallah,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2025-2026,2025-10-25,17:00,2025-10-25T17:00:00Z,Modern Sport,Arab Contractors,0:0,1:2,1,2,3,A,50,"50,74,87"
+egypt,Premier League,Egypt,2025-2026,2025-10-26,14:00,2025-10-26T14:00:00Z,Kahrabaa Ismailia,Ceramica Cleopatra,0:0,0:1,0,1,1,A,58,58
+egypt,Premier League,Egypt,2025-2026,2025-10-26,17:00,2025-10-26T17:00:00Z,Pharco,El Ismaily,1:0,1:0,1,0,1,H,45,45
+egypt,Premier League,Egypt,2025-2026,2025-10-26,17:00,2025-10-26T17:00:00Z,El Gaish,ZED,2:1,2:2,2,2,4,D,8,"8,35,37,94"
+egypt,Premier League,Egypt,2025-2026,2025-10-27,14:00,2025-10-27T14:00:00Z,Smouha,El Gouna,0:0,0:1,0,1,1,A,80,80
+egypt,Premier League,Egypt,2025-2026,2025-10-27,17:00,2025-10-27T17:00:00Z,Al Ittihad,Wadi Degla,0:1,1:2,1,2,3,A,27,"27,66,83"
+egypt,Premier League,Egypt,2025-2026,2025-10-29,17:00,2025-10-29T17:00:00Z,Petrojet,Al Ahly,1:0,1:1,1,1,2,D,11,"11,61"
+egypt,Premier League,Egypt,2025-2026,2025-10-30,17:00,2025-10-30T17:00:00Z,National Bank Egypt,Zamalek,1:1,1:1,1,1,2,D,30,"30,33"
+egypt,Premier League,Egypt,2025-2026,2025-11-01,18:00,2025-11-01T18:00:00Z,El Gouna,Pharco,0:1,0:1,0,1,1,A,13,13
+egypt,Premier League,Egypt,2025-2026,2025-11-01,15:00,2025-11-01T15:00:00Z,Ghazl El Mahallah,Modern Sport,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2025-2026,2025-11-01,18:00,2025-11-01T18:00:00Z,El Ismaily,Kahrabaa Ismailia,1:0,2:1,2,1,3,H,42,"42,68,82"
+egypt,Premier League,Egypt,2025-2026,2025-11-02,15:00,2025-11-02T15:00:00Z,Pyramids,Al Ittihad,1:0,2:1,2,1,3,H,12,"12,80,86"
+egypt,Premier League,Egypt,2025-2026,2025-11-02,18:00,2025-11-02T18:00:00Z,Ceramica Cleopatra,Petrojet,0:1,2:1,2,1,3,H,18,"18,92,99"
+egypt,Premier League,Egypt,2025-2026,2025-11-02,15:00,2025-11-02T15:00:00Z,Zamalek,El Gaish,1:0,3:1,3,1,4,H,5,"5,49,61,80"
+egypt,Premier League,Egypt,2025-2026,2025-11-02,18:00,2025-11-02T18:00:00Z,Al Ahly,Al Masry,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2025-2026,2025-11-04,18:00,2025-11-04T18:00:00Z,Arab Contractors,Smouha,1:1,1:1,1,1,2,D,25,"25,47"
+egypt,Premier League,Egypt,2025-2026,2025-11-04,15:00,2025-11-04T15:00:00Z,Wadi Degla,Haras El Hodood,1:1,1:1,1,1,2,D,19,"19,42"
+egypt,Premier League,Egypt,2025-2026,2025-11-04,18:00,2025-11-04T18:00:00Z,ZED,National Bank Egypt,1:1,1:1,1,1,2,D,11,"11,48"
+egypt,Premier League,Egypt,2025-2026,2025-11-22,15:00,2025-11-22T15:00:00Z,Pharco,Ceramica Cleopatra,0:0,0:2,0,2,2,A,75,"75,82"
+egypt,Premier League,Egypt,2025-2026,2025-11-22,18:00,2025-11-22T18:00:00Z,El Gaish,Enppi,0:1,1:1,1,1,2,D,33,"33,82"
+egypt,Premier League,Egypt,2025-2026,2025-11-22,18:00,2025-11-22T18:00:00Z,Modern Sport,National Bank Egypt,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2025-2026,2025-11-23,18:00,2025-11-23T18:00:00Z,Kahrabaa Ismailia,ZED,0:1,1:2,1,2,3,A,42,"42,66,94"
+egypt,Premier League,Egypt,2025-2026,2025-11-23,15:00,2025-11-23T15:00:00Z,Al Ittihad,El Gouna,0:1,0:2,0,2,2,A,52,"52,96"
+egypt,Premier League,Egypt,2025-2026,2025-11-23,18:00,2025-11-23T18:00:00Z,Petrojet,Haras El Hodood,1:0,3:1,3,1,4,H,16,"16,60,91,93"
+egypt,Premier League,Egypt,2025-2026,2025-11-25,15:00,2025-11-25T15:00:00Z,Pyramids,Arab Contractors,1:0,2:0,2,0,2,H,9,"9,82"
+egypt,Premier League,Egypt,2025-2026,2025-12-03,18:00,2025-12-03T18:00:00Z,Kahrabaa Ismailia,Pyramids,0:0,1:2,1,2,3,A,56,"56,65,93"
+egypt,Premier League,Egypt,2025-2026,2025-12-06,18:00,2025-12-06T18:00:00Z,Petrojet,Pyramids,1:1,2:2,2,2,4,D,39,"39,41,49,69"
+egypt,Premier League,Egypt,2025-2026,2026-01-21,18:00,2026-01-21T18:00:00Z,Smouha,Pharco,1:0,2:0,2,0,2,H,52,"52,69"
+egypt,Premier League,Egypt,2025-2026,2026-01-21,15:00,2026-01-21T15:00:00Z,Ceramica Cleopatra,Al Ittihad,2:1,3:1,3,1,4,H,16,"16,33,38,80"
+egypt,Premier League,Egypt,2025-2026,2026-01-22,15:00,2026-01-22T15:00:00Z,Wadi Degla,Ghazl El Mahallah,3:2,3:2,3,2,5,H,1,"1,8,20,26,51"
+egypt,Premier League,Egypt,2025-2026,2026-01-22,18:00,2026-01-22T18:00:00Z,El Ismaily,Arab Contractors,0:0,1:2,1,2,3,A,55,"55,62,68"
+egypt,Premier League,Egypt,2025-2026,2026-01-22,15:00,2026-01-22T15:00:00Z,Haras El Hodood,Kahrabaa Ismailia,1:2,1:2,1,2,3,A,7,"7,10,17"
+egypt,Premier League,Egypt,2025-2026,2026-01-27,15:00,2026-01-27T15:00:00Z,Al Ahly,Wadi Degla,2:0,3:1,3,1,4,H,25,"25,46,67,94"
+egypt,Premier League,Egypt,2025-2026,2026-01-28,18:00,2026-01-28T18:00:00Z,Al Masry,Ceramica Cleopatra,2:1,3:2,3,2,5,H,35,"35,46,52,68,94"
+egypt,Premier League,Egypt,2025-2026,2026-01-28,18:00,2026-01-28T18:00:00Z,Pyramids,El Gouna,1:1,1:1,1,1,2,D,37,"37,45"
+egypt,Premier League,Egypt,2025-2026,2026-01-28,15:00,2026-01-28T15:00:00Z,Zamalek,Petrojet,2:0,2:0,2,0,2,H,22,"22,37"
+egypt,Premier League,Egypt,2025-2026,2026-01-29,15:00,2026-01-29T15:00:00Z,Enppi,Smouha,1:1,1:2,1,2,3,A,19,"19,24,92"
+egypt,Premier League,Egypt,2025-2026,2026-01-29,18:00,2026-01-29T18:00:00Z,Modern Sport,El Ismaily,0:0,1:0,1,0,1,H,53,53
+egypt,Premier League,Egypt,2025-2026,2026-01-29,18:00,2026-01-29T18:00:00Z,Ghazl El Mahallah,El Gaish,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2025-2026,2026-01-30,15:00,2026-01-30T15:00:00Z,Pharco,ZED,0:1,0:2,0,2,2,A,24,"24,87"
+egypt,Premier League,Egypt,2025-2026,2026-01-30,18:00,2026-01-30T18:00:00Z,Al Ittihad,Haras El Hodood,2:0,2:0,2,0,2,H,37,"37,41"
+egypt,Premier League,Egypt,2025-2026,2026-01-30,18:00,2026-01-30T18:00:00Z,Arab Contractors,National Bank Egypt,0:0,0:1,0,1,1,A,90,90
+egypt,Premier League,Egypt,2025-2026,2026-02-03,18:00,2026-02-03T18:00:00Z,National Bank Egypt,Al Ahly,1:0,1:1,1,1,2,D,11,"11,80"
+egypt,Premier League,Egypt,2025-2026,2026-02-04,15:00,2026-02-04T15:00:00Z,Smouha,Pyramids,1:1,2:1,2,1,3,H,3,"3,26,88"
+egypt,Premier League,Egypt,2025-2026,2026-02-04,18:00,2026-02-04T18:00:00Z,Kahrabaa Ismailia,Zamalek,1:2,2:5,2,5,7,A,38,"38,42,45,52,62,73,87"
+egypt,Premier League,Egypt,2025-2026,2026-02-04,15:00,2026-02-04T15:00:00Z,ZED,Al Masry,1:0,1:1,1,1,2,D,42,"42,61"
+egypt,Premier League,Egypt,2025-2026,2026-02-05,15:00,2026-02-05T15:00:00Z,Haras El Hodood,Pharco,1:1,2:2,2,2,4,D,8,"8,43,57,71"
+egypt,Premier League,Egypt,2025-2026,2026-02-05,18:00,2026-02-05T18:00:00Z,Wadi Degla,Arab Contractors,0:1,0:1,0,1,1,A,14,14
+egypt,Premier League,Egypt,2025-2026,2026-02-05,18:00,2026-02-05T18:00:00Z,Ceramica Cleopatra,Ghazl El Mahallah,2:1,3:2,3,2,5,H,16,"16,28,32,91,93"
+egypt,Premier League,Egypt,2025-2026,2026-02-06,15:00,2026-02-06T15:00:00Z,El Gouna,Modern Sport,0:0,1:1,1,1,2,D,78,"78,90"
+egypt,Premier League,Egypt,2025-2026,2026-02-06,18:00,2026-02-06T18:00:00Z,El Gaish,Al Ittihad,0:0,0:1,0,1,1,A,96,96
+egypt,Premier League,Egypt,2025-2026,2026-02-06,18:00,2026-02-06T18:00:00Z,Petrojet,Enppi,1:0,1:1,1,1,2,D,47,"47,57"
+egypt,Premier League,Egypt,2025-2026,2026-02-11,15:00,2026-02-11T15:00:00Z,Al Ahly,El Ismaily,2:0,2:0,2,0,2,H,31,"31,43"
+egypt,Premier League,Egypt,2025-2026,2026-02-11,15:00,2026-02-11T15:00:00Z,Enppi,Pyramids,0:1,1:2,1,2,3,A,24,"24,47,72"
+egypt,Premier League,Egypt,2025-2026,2026-02-11,18:00,2026-02-11T18:00:00Z,Al Masry,Wadi Degla,0:0,1:1,1,1,2,D,48,"48,68"
+egypt,Premier League,Egypt,2025-2026,2026-02-11,18:00,2026-02-11T18:00:00Z,Zamalek,Smouha,0:0,1:0,1,0,1,H,77,77
+egypt,Premier League,Egypt,2025-2026,2026-02-16,15:00,2026-02-16T15:00:00Z,Modern Sport,Kahrabaa Ismailia,0:0,1:1,1,1,2,D,64,"64,74"
+egypt,Premier League,Egypt,2025-2026,2026-02-16,15:00,2026-02-16T15:00:00Z,Al Ittihad,Smouha,0:0,1:0,1,0,1,H,76,76
+egypt,Premier League,Egypt,2025-2026,2026-02-16,18:00,2026-02-16T18:00:00Z,Enppi,National Bank Egypt,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2025-2026,2026-02-19,19:30,2026-02-19T19:30:00Z,Pharco,Petrojet,1:0,1:1,1,1,2,D,8,"8,82"
+egypt,Premier League,Egypt,2025-2026,2026-02-19,19:30,2026-02-19T19:30:00Z,Arab Contractors,Al Masry,0:0,1:1,1,1,2,D,84,"84,96"
+egypt,Premier League,Egypt,2025-2026,2026-02-19,19:30,2026-02-19T19:30:00Z,Al Ahly,El Gouna,1:0,1:0,1,0,1,H,35,35
+egypt,Premier League,Egypt,2025-2026,2026-02-20,19:30,2026-02-20T19:30:00Z,Zamalek,Haras El Hodood,0:0,2:0,2,0,2,H,84,"84,90"
+egypt,Premier League,Egypt,2025-2026,2026-02-20,19:30,2026-02-20T19:30:00Z,El Ismaily,Wadi Degla,0:1,1:2,1,2,3,A,48,"48,61,83"
+egypt,Premier League,Egypt,2025-2026,2026-02-20,19:30,2026-02-20T19:30:00Z,Ghazl El Mahallah,ZED,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2025-2026,2026-02-20,19:30,2026-02-20T19:30:00Z,Pyramids,Ceramica Cleopatra,0:0,1:0,1,0,1,H,47,47
+egypt,Premier League,Egypt,2025-2026,2026-02-23,19:30,2026-02-23T19:30:00Z,Kahrabaa Ismailia,El Gaish,1:0,2:2,2,2,4,D,48,"48,51,82,92"
+egypt,Premier League,Egypt,2025-2026,2026-02-23,19:30,2026-02-23T19:30:00Z,El Gouna,Arab Contractors,0:1,1:1,1,1,2,D,19,"19,73"
+egypt,Premier League,Egypt,2025-2026,2026-02-23,19:30,2026-02-23T19:30:00Z,Smouha,Al Ahly,0:1,0:1,0,1,1,A,30,30
+egypt,Premier League,Egypt,2025-2026,2026-02-24,19:30,2026-02-24T19:30:00Z,ZED,Zamalek,0:1,1:2,1,2,3,A,22,"22,74,82"
+egypt,Premier League,Egypt,2025-2026,2026-02-24,19:30,2026-02-24T19:30:00Z,Ceramica Cleopatra,El Ismaily,1:0,1:1,1,1,2,D,3,"3,97"
+egypt,Premier League,Egypt,2025-2026,2026-02-24,19:30,2026-02-24T19:30:00Z,Haras El Hodood,Enppi,1:0,1:0,1,0,1,H,37,37
+egypt,Premier League,Egypt,2025-2026,2026-02-24,19:30,2026-02-24T19:30:00Z,Ghazl El Mahallah,Pyramids,1:2,1:3,1,3,4,A,25,"25,29,44,91"
+egypt,Premier League,Egypt,2025-2026,2026-02-25,19:30,2026-02-25T19:30:00Z,Al Masry,Modern Sport,0:0,1:0,1,0,1,H,69,69
+egypt,Premier League,Egypt,2025-2026,2026-02-25,19:30,2026-02-25T19:30:00Z,Petrojet,Al Ittihad,0:0,1:0,1,0,1,H,86,86
+egypt,Premier League,Egypt,2025-2026,2026-02-25,19:30,2026-02-25T19:30:00Z,National Bank Egypt,Pharco,0:0,1:0,1,0,1,H,82,82
+egypt,Premier League,Egypt,2025-2026,2026-02-28,19:30,2026-02-28T19:30:00Z,Al Ahly,ZED,0:1,1:1,1,1,2,D,10,"10,89"
+egypt,Premier League,Egypt,2025-2026,2026-02-28,19:30,2026-02-28T19:30:00Z,El Gaish,Haras El Hodood,1:0,1:0,1,0,1,H,4,4
+egypt,Premier League,Egypt,2025-2026,2026-02-28,19:30,2026-02-28T19:30:00Z,El Ismaily,El Gouna,1:0,1:2,1,2,3,A,20,"20,88,94"
+egypt,Premier League,Egypt,2025-2026,2026-02-28,19:30,2026-02-28T19:30:00Z,Wadi Degla,Ceramica Cleopatra,0:0,1:1,1,1,2,D,60,"60,92"
+egypt,Premier League,Egypt,2025-2026,2026-03-01,19:30,2026-03-01T19:30:00Z,Modern Sport,Petrojet,1:0,1:1,1,1,2,D,3,"3,95"
+egypt,Premier League,Egypt,2025-2026,2026-03-01,19:30,2026-03-01T19:30:00Z,Enppi,Al Masry,1:2,3:2,3,2,5,H,17,"17,34,43,53,104"
+egypt,Premier League,Egypt,2025-2026,2026-03-01,19:30,2026-03-01T19:30:00Z,Pyramids,Zamalek,0:0,0:1,0,1,1,A,60,60
+egypt,Premier League,Egypt,2025-2026,2026-03-01,19:30,2026-03-01T19:30:00Z,National Bank Egypt,Smouha,1:2,1:3,1,3,4,A,11,"11,40,47,51"
+egypt,Premier League,Egypt,2025-2026,2026-03-02,19:30,2026-03-02T19:30:00Z,Pharco,Kahrabaa Ismailia,0:1,0:2,0,2,2,A,19,"19,91"
+egypt,Premier League,Egypt,2025-2026,2026-03-02,19:30,2026-03-02T19:30:00Z,Al Ittihad,Ghazl El Mahallah,0:0,2:0,2,0,2,H,56,"56,88"
+egypt,Premier League,Egypt,2025-2026,2026-03-05,19:30,2026-03-05T19:30:00Z,Ceramica Cleopatra,National Bank Egypt,0:1,2:2,2,2,4,D,11,"11,56,60,76"
+egypt,Premier League,Egypt,2025-2026,2026-03-05,19:30,2026-03-05T19:30:00Z,Haras El Hodood,Pyramids,0:1,1:3,1,3,4,A,42,"42,62,70,87"
+egypt,Premier League,Egypt,2025-2026,2026-03-05,19:30,2026-03-05T19:30:00Z,Petrojet,El Gaish,0:0,1:2,1,2,3,A,56,"56,82,92"
+egypt,Premier League,Egypt,2025-2026,2026-03-05,19:30,2026-03-05T19:30:00Z,Arab Contractors,Al Ahly,0:1,1:3,1,3,4,A,35,"35,71,85,95"
+egypt,Premier League,Egypt,2025-2026,2026-03-06,19:30,2026-03-06T19:30:00Z,Zamalek,Al Ittihad,1:0,1:0,1,0,1,H,11,11
+egypt,Premier League,Egypt,2025-2026,2026-03-06,19:30,2026-03-06T19:30:00Z,Al Masry,El Ismaily,1:0,2:0,2,0,2,H,48,"48,96"
+egypt,Premier League,Egypt,2025-2026,2026-03-06,19:30,2026-03-06T19:30:00Z,El Gouna,Wadi Degla,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2025-2026,2026-03-07,19:30,2026-03-07T19:30:00Z,Kahrabaa Ismailia,Enppi,0:1,1:2,1,2,3,A,15,"15,83,87"
+egypt,Premier League,Egypt,2025-2026,2026-03-07,19:30,2026-03-07T19:30:00Z,Ghazl El Mahallah,Pharco,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2025-2026,2026-03-07,19:30,2026-03-07T19:30:00Z,Smouha,Modern Sport,2:0,3:0,3,0,3,H,22,"22,36,53"
+egypt,Premier League,Egypt,2025-2026,2026-03-09,19:30,2026-03-09T19:30:00Z,National Bank Egypt,Pyramids,0:0,0:1,0,1,1,A,61,61
+egypt,Premier League,Egypt,2025-2026,2026-03-09,19:30,2026-03-09T19:30:00Z,El Gaish,Al Ahly,1:1,2:1,2,1,3,H,3,"3,21,61"
+egypt,Premier League,Egypt,2025-2026,2026-03-10,19:30,2026-03-10T19:30:00Z,El Gouna,Al Masry,0:0,1:0,1,0,1,H,51,51
+egypt,Premier League,Egypt,2025-2026,2026-03-11,19:30,2026-03-11T19:30:00Z,Enppi,Zamalek,1:0,1:0,1,0,1,H,18,18
+egypt,Premier League,Egypt,2025-2026,2026-03-11,19:30,2026-03-11T19:30:00Z,ZED,Modern Sport,0:0,2:0,2,0,2,H,61,"61,64"
+egypt,Premier League,Egypt,2025-2026,2026-03-20,15:00,2026-03-20T15:00:00Z,Haras El Hodood,El Ismaily,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2025-2026,2026-03-20,18:00,2026-03-20T18:00:00Z,Wadi Degla,El Gouna,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2025-2026,2026-03-21,18:00,2026-03-21T18:00:00Z,Ghazl El Mahallah,National Bank Egypt,1:0,1:1,1,1,2,D,21,"21,73"
+egypt,Premier League,Egypt,2025-2026,2026-03-21,15:00,2026-03-21T15:00:00Z,Arab Contractors,Petrojet,2:0,2:2,2,2,4,D,9,"9,36,50,89"
+egypt,Premier League,Egypt,2025-2026,2026-03-22,18:00,2026-03-22T18:00:00Z,Al Ittihad,Pharco,0:0,1:1,1,1,2,D,95,"95,97"
+egypt,Premier League,Egypt,2025-2026,2026-03-22,18:00,2026-03-22T18:00:00Z,Kahrabaa Ismailia,Modern Sport,0:0,1:1,1,1,2,D,48,"48,76"
+egypt,Premier League,Egypt,2025-2026,2026-03-22,15:00,2026-03-22T15:00:00Z,ZED,El Gaish,0:0,1:0,1,0,1,H,69,69
+egypt,Premier League,Egypt,2025-2026,2026-04-04,18:00,2026-04-04T18:00:00Z,El Gouna,Al Ittihad,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2025-2026,2026-04-04,15:00,2026-04-04T15:00:00Z,Pharco,Ghazl El Mahallah,1:0,1:1,1,1,2,D,6,"6,52"
+egypt,Premier League,Egypt,2025-2026,2026-04-04,18:00,2026-04-04T18:00:00Z,Modern Sport,Wadi Degla,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2025-2026,2026-04-05,18:00,2026-04-05T18:00:00Z,El Ismaily,El Gaish,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2025-2026,2026-04-05,18:00,2026-04-05T18:00:00Z,Al Masry,Zamalek,1:2,1:4,1,4,5,A,13,"13,30,44,75,86"
+egypt,Premier League,Egypt,2025-2026,2026-04-05,15:00,2026-04-05T15:00:00Z,National Bank Egypt,Haras El Hodood,1:1,4:2,4,2,6,H,7,"7,33,48,58,74,88"
+egypt,Premier League,Egypt,2025-2026,2026-04-06,18:00,2026-04-06T18:00:00Z,ZED,Arab Contractors,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2025-2026,2026-04-06,15:00,2026-04-06T15:00:00Z,Kahrabaa Ismailia,Petrojet,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2025-2026,2026-04-07,18:00,2026-04-07T18:00:00Z,Ceramica Cleopatra,Al Ahly,1:0,1:1,1,1,2,D,39,"39,82"
+egypt,Premier League,Egypt,2025-2026,2026-04-07,15:00,2026-04-07T15:00:00Z,Smouha,Enppi,0:0,0:2,0,2,2,A,63,"63,81"
+egypt,Premier League,Egypt,2025-2026,2026-04-08,18:00,2026-04-08T18:00:00Z,Haras El Hodood,Modern Sport,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2025-2026,2026-04-08,18:00,2026-04-08T18:00:00Z,Ghazl El Mahallah,El Gouna,0:0,1:0,1,0,1,H,76,76
+egypt,Premier League,Egypt,2025-2026,2026-04-08,15:00,2026-04-08T15:00:00Z,Wadi Degla,Pharco,2:0,2:0,2,0,2,H,10,"10,22"
+egypt,Premier League,Egypt,2025-2026,2026-04-09,18:00,2026-04-09T18:00:00Z,Petrojet,ZED,0:0,2:1,2,1,3,H,50,"50,56,64"
+egypt,Premier League,Egypt,2025-2026,2026-04-09,18:00,2026-04-09T18:00:00Z,Arab Contractors,El Ismaily,1:0,1:0,1,0,1,H,8,8
+egypt,Premier League,Egypt,2025-2026,2026-04-09,15:00,2026-04-09T15:00:00Z,Kahrabaa Ismailia,Al Ittihad,0:0,1:1,1,1,2,D,47,"47,58"
+egypt,Premier League,Egypt,2025-2026,2026-04-09,15:00,2026-04-09T15:00:00Z,El Gaish,National Bank Egypt,1:0,1:0,1,0,1,H,41,41
+egypt,Premier League,Egypt,2025-2026,2026-04-11,18:00,2026-04-11T18:00:00Z,Enppi,Ceramica Cleopatra,0:1,1:1,1,1,2,D,23,"23,85"
+egypt,Premier League,Egypt,2025-2026,2026-04-11,18:00,2026-04-11T18:00:00Z,Al Ahly,Smouha,1:1,2:1,2,1,3,H,24,"24,48,92"
+egypt,Premier League,Egypt,2025-2026,2026-04-11,15:00,2026-04-11T15:00:00Z,Pyramids,Al Masry,0:0,1:1,1,1,2,D,77,"77,94"
+egypt,Premier League,Egypt,2025-2026,2026-04-13,18:00,2026-04-13T18:00:00Z,National Bank Egypt,Arab Contractors,0:1,2:1,2,1,3,H,5,"5,67,78"
+egypt,Premier League,Egypt,2025-2026,2026-04-13,18:00,2026-04-13T18:00:00Z,El Gaish,Petrojet,2:0,2:0,2,0,2,H,15,"15,40"
+egypt,Premier League,Egypt,2025-2026,2026-04-13,15:00,2026-04-13T15:00:00Z,Ghazl El Mahallah,Wadi Degla,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2025-2026,2026-04-13,15:00,2026-04-13T15:00:00Z,Pharco,Haras El Hodood,0:1,2:1,2,1,3,H,5,"5,79,86"
+egypt,Premier League,Egypt,2025-2026,2026-04-14,18:00,2026-04-14T18:00:00Z,Al Ittihad,ZED,1:1,2:1,2,1,3,H,37,"37,44,91"
+egypt,Premier League,Egypt,2025-2026,2026-04-14,18:00,2026-04-14T18:00:00Z,Kahrabaa Ismailia,El Ismaily,0:0,1:1,1,1,2,D,55,"55,89"
+egypt,Premier League,Egypt,2025-2026,2026-04-14,15:00,2026-04-14T15:00:00Z,Modern Sport,El Gouna,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2025-2026,2026-04-18,15:00,2026-04-18T15:00:00Z,Petrojet,Pharco,1:0,1:0,1,0,1,H,50,50
+egypt,Premier League,Egypt,2025-2026,2026-04-18,18:00,2026-04-18T18:00:00Z,Arab Contractors,El Gaish,1:0,2:0,2,0,2,H,44,"44,78"
+egypt,Premier League,Egypt,2025-2026,2026-04-18,18:00,2026-04-18T18:00:00Z,Wadi Degla,National Bank Egypt,1:0,2:0,2,0,2,H,19,"19,89"
+egypt,Premier League,Egypt,2025-2026,2026-04-19,15:00,2026-04-19T15:00:00Z,El Gouna,El Ismaily,1:0,1:0,1,0,1,H,2,2
+egypt,Premier League,Egypt,2025-2026,2026-04-19,18:00,2026-04-19T18:00:00Z,Modern Sport,ZED,0:2,1:3,1,3,4,A,3,"3,7,68,85"
+egypt,Premier League,Egypt,2025-2026,2026-04-19,18:00,2026-04-19T18:00:00Z,Kahrabaa Ismailia,Ghazl El Mahallah,1:2,1:3,1,3,4,A,24,"24,37,44,84"
+egypt,Premier League,Egypt,2025-2026,2026-04-19,15:00,2026-04-19T15:00:00Z,Haras El Hodood,Al Ittihad,1:2,2:2,2,2,4,D,12,"12,23,40,75"
+egypt,Premier League,Egypt,2025-2026,2026-04-22,15:00,2026-04-22T15:00:00Z,Al Masry,Enppi,1:2,2:2,2,2,4,D,4,"4,41,42,76"
+egypt,Premier League,Egypt,2025-2026,2026-04-22,18:00,2026-04-22T18:00:00Z,Smouha,Ceramica Cleopatra,0:1,0:2,0,2,2,A,1,"1,92"
+egypt,Premier League,Egypt,2025-2026,2026-04-23,18:00,2026-04-23T18:00:00Z,Zamalek,Pyramids,0:0,1:0,1,0,1,H,84,84
+egypt,Premier League,Egypt,2025-2026,2026-04-23,15:00,2026-04-23T15:00:00Z,Arab Contractors,Al Ittihad,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2025-2026,2026-04-23,18:00,2026-04-23T18:00:00Z,Ghazl El Mahallah,Petrojet,0:1,1:1,1,1,2,D,23,"23,80"
+egypt,Premier League,Egypt,2025-2026,2026-04-24,14:00,2026-04-24T14:00:00Z,National Bank Egypt,ZED,1:0,2:1,2,1,3,H,3,"3,48,65"
+egypt,Premier League,Egypt,2025-2026,2026-04-24,14:00,2026-04-24T14:00:00Z,Pharco,El Gouna,0:0,0:1,0,1,1,A,70,70
+egypt,Premier League,Egypt,2025-2026,2026-04-24,17:00,2026-04-24T17:00:00Z,El Gaish,Kahrabaa Ismailia,0:1,1:2,1,2,3,A,38,"38,95,103"
+egypt,Premier League,Egypt,2025-2026,2026-04-24,17:00,2026-04-24T17:00:00Z,El Ismaily,Modern Sport,0:1,0:2,0,2,2,A,14,"14,91"
+egypt,Premier League,Egypt,2025-2026,2026-04-25,14:00,2026-04-25T14:00:00Z,Haras El Hodood,Wadi Degla,0:0,0:1,0,1,1,A,95,95
+egypt,Premier League,Egypt,2025-2026,2026-04-27,17:00,2026-04-27T17:00:00Z,Pyramids,Al Ahly,0:0,3:0,3,0,3,H,70,"70,77,94"
+egypt,Premier League,Egypt,2025-2026,2026-04-27,14:00,2026-04-27T14:00:00Z,Smouha,Al Masry,0:1,0:1,0,1,1,A,2,2
+egypt,Premier League,Egypt,2025-2026,2026-04-27,14:00,2026-04-27T14:00:00Z,Zamalek,Enppi,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2025-2026,2026-04-28,14:00,2026-04-28T14:00:00Z,Petrojet,El Ismaily,0:0,0:1,0,1,1,A,96,96
+egypt,Premier League,Egypt,2025-2026,2026-04-28,14:00,2026-04-28T14:00:00Z,ZED,Pharco,0:0,1:0,1,0,1,H,53,53
+egypt,Premier League,Egypt,2025-2026,2026-04-28,17:00,2026-04-28T17:00:00Z,Kahrabaa Ismailia,National Bank Egypt,0:0,1:3,1,3,4,A,56,"56,65,85,94"
+egypt,Premier League,Egypt,2025-2026,2026-04-28,17:00,2026-04-28T17:00:00Z,Arab Contractors,Ghazl El Mahallah,0:0,1:1,1,1,2,D,53,"53,93"
+egypt,Premier League,Egypt,2025-2026,2026-04-29,17:00,2026-04-29T17:00:00Z,Wadi Degla,Al Ittihad,2:0,4:1,4,1,5,H,6,"6,12,81,84,89"
+egypt,Premier League,Egypt,2025-2026,2026-04-29,17:00,2026-04-29T17:00:00Z,Modern Sport,El Gaish,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2025-2026,2026-04-29,14:00,2026-04-29T14:00:00Z,El Gouna,Haras El Hodood,1:0,1:1,1,1,2,D,42,"42,96"
+egypt,Premier League,Egypt,2025-2026,2026-05-01,17:00,2026-05-01T17:00:00Z,Zamalek,Al Ahly,0:2,0:3,0,3,3,A,18,"18,32,74"
+egypt,Premier League,Egypt,2025-2026,2026-05-01,14:00,2026-05-01T14:00:00Z,Pyramids,Enppi,3:2,3:2,3,2,5,H,10,"10,17,27,38,47"
+egypt,Premier League,Egypt,2025-2026,2026-05-01,14:00,2026-05-01T14:00:00Z,Ceramica Cleopatra,Al Masry,0:0,0:1,0,1,1,A,75,75
+egypt,Premier League,Egypt,2025-2026,2026-05-03,14:00,2026-05-03T14:00:00Z,Haras El Hodood,El Gaish,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2025-2026,2026-05-03,17:00,2026-05-03T17:00:00Z,National Bank Egypt,Modern Sport,0:1,2:1,2,1,3,H,26,"26,76,93"
+egypt,Premier League,Egypt,2025-2026,2026-05-03,14:00,2026-05-03T14:00:00Z,ZED,El Gouna,1:2,2:2,2,2,4,D,30,"30,33,47,65"
+egypt,Premier League,Egypt,2025-2026,2026-05-03,17:00,2026-05-03T17:00:00Z,Ghazl El Mahallah,El Ismaily,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2025-2026,2026-05-04,17:00,2026-05-04T17:00:00Z,Wadi Degla,Kahrabaa Ismailia,1:0,1:2,1,2,3,A,28,"28,62,67"
+egypt,Premier League,Egypt,2025-2026,2026-05-04,14:00,2026-05-04T14:00:00Z,Pharco,Arab Contractors,0:1,1:1,1,1,2,D,33,"33,75"
+egypt,Premier League,Egypt,2025-2026,2026-05-04,17:00,2026-05-04T17:00:00Z,Al Ittihad,Petrojet,0:1,1:2,1,2,3,A,9,"9,64,84"
+egypt,Premier League,Egypt,2025-2026,2026-05-05,17:00,2026-05-05T17:00:00Z,Ceramica Cleopatra,Pyramids,1:1,1:1,1,1,2,D,30,"30,36"
+egypt,Premier League,Egypt,2025-2026,2026-05-05,17:00,2026-05-05T17:00:00Z,Al Ahly,Enppi,2:0,3:0,3,0,3,H,7,"7,21,47"
+egypt,Premier League,Egypt,2025-2026,2026-05-05,17:00,2026-05-05T17:00:00Z,Smouha,Zamalek,0:0,0:1,0,1,1,A,62,62
+egypt,Premier League,Egypt,2025-2026,2026-05-07,17:00,2026-05-07T17:00:00Z,Haras El Hodood,ZED,1:2,1:2,1,2,3,A,18,"18,25,49"
+egypt,Premier League,Egypt,2025-2026,2026-05-07,17:00,2026-05-07T17:00:00Z,National Bank Egypt,El Ismaily,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2025-2026,2026-05-07,14:00,2026-05-07T14:00:00Z,El Gaish,Ghazl El Mahallah,1:0,1:0,1,0,1,H,45,45
+egypt,Premier League,Egypt,2025-2026,2026-05-08,14:00,2026-05-08T14:00:00Z,Petrojet,Wadi Degla,1:1,2:2,2,2,4,D,10,"10,47,49,65"
+egypt,Premier League,Egypt,2025-2026,2026-05-08,14:00,2026-05-08T14:00:00Z,Arab Contractors,El Gouna,0:0,1:0,1,0,1,H,82,82
+egypt,Premier League,Egypt,2025-2026,2026-05-08,17:00,2026-05-08T17:00:00Z,Kahrabaa Ismailia,Pharco,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2025-2026,2026-05-08,17:00,2026-05-08T17:00:00Z,Modern Sport,Al Ittihad,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2025-2026,2026-05-12,14:00,2026-05-12T14:00:00Z,El Gouna,Kahrabaa Ismailia,0:0,0:1,0,1,1,A,65,65
+egypt,Premier League,Egypt,2025-2026,2026-05-12,17:00,2026-05-12T17:00:00Z,Wadi Degla,El Ismaily,1:0,2:1,2,1,3,H,22,"22,62,72"
+egypt,Premier League,Egypt,2025-2026,2026-05-12,14:00,2026-05-12T14:00:00Z,Pharco,Modern Sport,0:0,0:1,0,1,1,A,69,69
+egypt,Premier League,Egypt,2025-2026,2026-05-13,17:00,2026-05-13T17:00:00Z,National Bank Egypt,Petrojet,0:1,2:3,2,3,5,A,36,"36,46,58,64,73"
+egypt,Premier League,Egypt,2025-2026,2026-05-13,17:00,2026-05-13T17:00:00Z,Al Ittihad,El Gaish,1:0,1:0,1,0,1,H,36,36
+egypt,Premier League,Egypt,2025-2026,2026-05-13,14:00,2026-05-13T14:00:00Z,Haras El Hodood,Arab Contractors,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2025-2026,2026-05-13,14:00,2026-05-13T14:00:00Z,ZED,Ghazl El Mahallah,1:1,3:2,3,2,5,H,26,"26,34,55,59,93"
+egypt,Premier League,Egypt,2025-2026,2026-05-17,14:00,2026-05-17T14:00:00Z,National Bank Egypt,El Gouna,0:1,1:1,1,1,2,D,39,"39,92"
+egypt,Premier League,Egypt,2025-2026,2026-05-17,17:00,2026-05-17T17:00:00Z,El Ismaily,ZED,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2025-2026,2026-05-17,17:00,2026-05-17T17:00:00Z,Petrojet,Modern Sport,1:0,1:1,1,1,2,D,16,"16,93"
+egypt,Premier League,Egypt,2025-2026,2026-05-18,17:00,2026-05-18T17:00:00Z,Arab Contractors,Wadi Degla,0:1,1:1,1,1,2,D,9,"9,81"
+egypt,Premier League,Egypt,2025-2026,2026-05-18,14:00,2026-05-18T14:00:00Z,El Gaish,Pharco,1:0,1:0,1,0,1,H,43,43
+egypt,Premier League,Egypt,2025-2026,2026-05-18,14:00,2026-05-18T14:00:00Z,Kahrabaa Ismailia,Haras El Hodood,0:1,0:2,0,2,2,A,50,"50,65"
+egypt,Premier League,Egypt,2025-2026,2026-05-18,17:00,2026-05-18T17:00:00Z,Ghazl El Mahallah,Al Ittihad,0:0,1:0,1,0,1,H,91,91
+egypt,Premier League,Egypt,2025-2026,2026-05-20,17:00,2026-05-20T17:00:00Z,Zamalek,Ceramica Cleopatra,1:0,1:0,1,0,1,H,8,8
+egypt,Premier League,Egypt,2025-2026,2026-05-20,17:00,2026-05-20T17:00:00Z,Pyramids,Smouha,1:1,2:1,2,1,3,H,23,"23,47,68"
+egypt,Premier League,Egypt,2025-2026,2026-05-20,17:00,2026-05-20T17:00:00Z,Al Masry,Al Ahly,0:1,0:2,0,2,2,A,2,"2,89"
+egypt,Premier League,Egypt,2025-2026,2026-05-21,17:00,2026-05-21T17:00:00Z,Wadi Degla,ZED,0:1,2:2,2,2,4,D,40,"40,48,54,91"
+egypt,Premier League,Egypt,2025-2026,2026-05-22,17:00,2026-05-22T17:00:00Z,Pharco,National Bank Egypt,0:0,0:1,0,1,1,A,70,70
+egypt,Premier League,Egypt,2025-2026,2026-05-22,14:00,2026-05-22T14:00:00Z,El Gouna,El Gaish,0:1,2:1,2,1,3,H,38,"38,84,91"
+egypt,Premier League,Egypt,2025-2026,2026-05-23,17:00,2026-05-23T17:00:00Z,Al Ittihad,El Ismaily,1:0,3:0,3,0,3,H,45,"45,68,81"
+egypt,Premier League,Egypt,2025-2026,2026-05-23,17:00,2026-05-23T17:00:00Z,Haras El Hodood,Petrojet,0:2,0:3,0,3,3,A,7,"7,16,56"
+egypt,Premier League,Egypt,2025-2026,2026-05-23,17:00,2026-05-23T17:00:00Z,Modern Sport,Ghazl El Mahallah,0:0,0:0,0,0,0,D,,
+egypt,Premier League,Egypt,2025-2026,2026-05-23,17:00,2026-05-23T17:00:00Z,Kahrabaa Ismailia,Arab Contractors,1:2,2:2,2,2,4,D,9,"9,19,36,92"
+egypt,Premier League,Egypt,2025-2026,2026-05-28,17:00,2026-05-28T17:00:00Z,El Gaish,Wadi Degla,0:1,0:2,0,2,2,A,48,"48,81"
+egypt,Premier League,Egypt,2025-2026,2026-05-28,17:00,2026-05-28T17:00:00Z,El Ismaily,Pharco,0:2,1:2,1,2,3,A,20,"20,29,70"
+egypt,Premier League,Egypt,2025-2026,2026-05-28,14:00,2026-05-28T14:00:00Z,Petrojet,El Gouna,1:0,1:2,1,2,3,A,34,"34,80,84"
+egypt,Premier League,Egypt,2025-2026,2026-05-29,17:00,2026-05-29T17:00:00Z,Ghazl El Mahallah,Haras El Hodood,2:1,4:2,4,2,6,H,3,"3,14,41,53,63,89"
+egypt,Premier League,Egypt,2025-2026,2026-05-29,14:00,2026-05-29T14:00:00Z,Arab Contractors,Modern Sport,2:0,3:1,3,1,4,H,7,"7,14,82,88"
+egypt,Premier League,Egypt,2025-2026,2026-05-29,17:00,2026-05-29T17:00:00Z,National Bank Egypt,Al Ittihad,1:2,2:2,2,2,4,D,27,"27,33,44,62"
+egypt,Premier League,Egypt,2025-2026,2026-05-29,14:00,2026-05-29T14:00:00Z,ZED,Kahrabaa Ismailia,0:0,1:1,1,1,2,D,48,"48,94"

@@ -1,0 +1,919 @@
+league,league_name,country,season,match_date,time,kickoff_utc,home_team,away_team,ht_result,ft_result,home_goals,away_goals,total_goals,result,first_goal_time,all_goal_times
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-09-02,17:00,2023-09-02T17:00:00Z,Penya Indep.,Sant Andreu,0:0,0:1,0,1,1,A,72,72
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-09-02,16:00,2023-09-02T16:00:00Z,Saguntino,Manresa,0:1,0:2,0,2,2,A,25,"25,52"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-09-03,10:00,2023-09-03T10:00:00Z,Valencia B,Andratx,1:0,1:1,1,1,2,D,23,"23,83"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-09-03,10:00,2023-09-03T10:00:00Z,CE Europa,Formentera,1:1,2:1,2,1,3,H,24,"24,44,85"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-09-03,09:30,2023-09-03T09:30:00Z,Alzira,Pena Deportiva,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-09-03,15:00,2023-09-03T15:00:00Z,Cerdanyola,Torrent,1:1,1:1,1,1,2,D,5,"5,6"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-09-03,18:00,2023-09-03T18:00:00Z,Hercules,Espanyol B,1:0,1:0,1,0,1,H,18,18
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-09-03,18:00,2023-09-03T18:00:00Z,La Nucia,Lleida,0:1,0:1,0,1,1,A,24,24
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-09-03,17:00,2023-09-03T17:00:00Z,Terrassa,Som Maresme,1:2,1:4,1,4,5,A,9,"9,25,31,53,62"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-09-09,17:00,2023-09-09T17:00:00Z,Manresa,Valencia B,0:1,0:1,0,1,1,A,13,13
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-09-10,17:00,2023-09-10T17:00:00Z,Torrent,CE Europa,1:0,2:1,2,1,3,H,31,"31,60,78"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-09-10,09:00,2023-09-10T09:00:00Z,Formentera,Hercules,1:2,1:2,1,2,3,A,18,"18,20,27"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-09-10,16:30,2023-09-10T16:30:00Z,Som Maresme,Alzira,0:0,1:0,1,0,1,H,50,50
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-09-10,17:00,2023-09-10T17:00:00Z,Sant Andreu,Cerdanyola,1:1,3:4,3,4,7,A,20,"20,31,52,69,92,94,98"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-09-10,10:00,2023-09-10T10:00:00Z,Pena Deportiva,Saguntino,1:0,2:2,2,2,4,D,44,"44,58,85,95"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-09-10,16:00,2023-09-10T16:00:00Z,Lleida,Terrassa,1:1,3:2,3,2,5,H,13,"13,31,69,84,87"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-09-10,17:00,2023-09-10T17:00:00Z,Espanyol B,La Nucia,1:1,1:2,1,2,3,A,1,"1,12,61"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-09-10,15:00,2023-09-10T15:00:00Z,Andratx,Penya Indep.,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-09-16,16:30,2023-09-16T16:30:00Z,Saguntino,Som Maresme,0:1,1:1,1,1,2,D,11,"11,92"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-09-17,15:30,2023-09-17T15:30:00Z,Alzira,Lleida,0:1,0:2,0,2,2,A,26,"26,71"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-09-17,16:00,2023-09-17T16:00:00Z,CE Europa,Sant Andreu,1:0,3:0,3,0,3,H,29,"29,62,70"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-09-17,15:00,2023-09-17T15:00:00Z,Cerdanyola,Andratx,1:1,1:2,1,2,3,A,21,"21,38,75"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-09-17,17:00,2023-09-17T17:00:00Z,Hercules,Torrent,1:0,2:0,2,0,2,H,32,"32,58"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-09-17,17:00,2023-09-17T17:00:00Z,Terrassa,Espanyol B,0:0,1:1,1,1,2,D,74,"74,87"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-09-17,10:00,2023-09-17T10:00:00Z,Valencia B,Penya Indep.,0:0,1:1,1,1,2,D,63,"63,87"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-09-19,16:00,2023-09-19T16:00:00Z,Manresa,Pena Deportiva,1:1,1:1,1,1,2,D,17,"17,26"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-09-23,16:00,2023-09-23T16:00:00Z,Andratx,CE Europa,0:0,1:1,1,1,2,D,79,"79,89"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-09-23,16:00,2023-09-23T16:00:00Z,Espanyol B,Alzira,1:0,1:2,1,2,3,A,31,"31,76,86"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-09-24,09:00,2023-09-24T09:00:00Z,Formentera,Terrassa,0:1,1:1,1,1,2,D,23,"23,60"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-09-24,15:00,2023-09-24T15:00:00Z,Lleida,Saguntino,0:0,1:0,1,0,1,H,75,75
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-09-24,10:00,2023-09-24T10:00:00Z,Pena Deportiva,Valencia B,1:1,2:1,2,1,3,H,8,"8,42,90"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-09-24,10:00,2023-09-24T10:00:00Z,Penya Indep.,Cerdanyola,1:1,1:3,1,3,4,A,21,"21,29,71,89"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-09-24,16:30,2023-09-24T16:30:00Z,Som Maresme,Manresa,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-09-24,10:00,2023-09-24T10:00:00Z,Sant Andreu,Hercules,0:0,3:1,3,1,4,H,48,"48,79,82,85"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-09-24,17:00,2023-09-24T17:00:00Z,Torrent,La Nucia,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-09-30,18:30,2023-09-30T18:30:00Z,Hercules,Andratx,1:0,1:0,1,0,1,H,32,32
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-09-30,16:00,2023-09-30T16:00:00Z,Valencia B,Cerdanyola,1:1,3:1,3,1,4,H,31,"31,45,49,60"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-10-01,10:00,2023-10-01T10:00:00Z,Saguntino,Espanyol B,0:1,3:1,3,1,4,H,22,"22,55,61,81"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-10-01,15:00,2023-10-01T15:00:00Z,Terrassa,Torrent,0:0,0:1,0,1,1,A,85,85
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-10-01,10:00,2023-10-01T10:00:00Z,Pena Deportiva,Som Maresme,0:2,1:3,1,3,4,A,9,"9,25,51,79"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-10-01,17:00,2023-10-01T17:00:00Z,La Nucia,Sant Andreu,0:1,0:2,0,2,2,A,45,"45,96"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-10-01,10:00,2023-10-01T10:00:00Z,Manresa,Lleida,1:0,1:0,1,0,1,H,32,32
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-10-01,10:00,2023-10-01T10:00:00Z,CE Europa,Penya Indep.,1:1,2:1,2,1,3,H,20,"20,21,99"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-10-01,09:30,2023-10-01T09:30:00Z,Alzira,Formentera,1:0,2:2,2,2,4,D,23,"23,66,72,74"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-10-07,16:00,2023-10-07T16:00:00Z,Espanyol B,Manresa,1:0,2:0,2,0,2,H,40,"40,85"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-10-08,16:30,2023-10-08T16:30:00Z,Som Maresme,Valencia B,1:1,2:1,2,1,3,H,10,"10,35,57"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-10-08,10:00,2023-10-08T10:00:00Z,Andratx,La Nucia,1:0,4:1,4,1,5,H,40,"40,47,79,84,87"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-10-08,16:00,2023-10-08T16:00:00Z,Cerdanyola,CE Europa,0:2,1:2,1,2,3,A,2,"2,32,90"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-10-08,09:00,2023-10-08T09:00:00Z,Formentera,Saguntino,0:0,1:1,1,1,2,D,72,"72,76"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-10-08,10:00,2023-10-08T10:00:00Z,Lleida,Pena Deportiva,1:1,3:2,3,2,5,H,17,"17,38,87,91,96"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-10-08,10:00,2023-10-08T10:00:00Z,Penya Indep.,Hercules,1:1,1:2,1,2,3,A,17,"17,33,74"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-10-08,10:00,2023-10-08T10:00:00Z,Torrent,Alzira,2:1,3:1,3,1,4,H,15,"15,35,45,98"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-10-08,16:00,2023-10-08T16:00:00Z,Sant Andreu,Terrassa,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-10-14,16:00,2023-10-14T16:00:00Z,Saguntino,Torrent,0:1,0:2,0,2,2,A,41,"41,80"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-10-14,16:00,2023-10-14T16:00:00Z,Valencia B,CE Europa,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-10-14,18:30,2023-10-14T18:30:00Z,Hercules,Cerdanyola,3:0,3:0,3,0,3,H,16,"16,21,36"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-10-15,10:00,2023-10-15T10:00:00Z,Pena Deportiva,Espanyol B,1:0,1:1,1,1,2,D,44,"44,56"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-10-15,15:00,2023-10-15T15:00:00Z,Alzira,Sant Andreu,0:0,1:1,1,1,2,D,79,"79,91"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-10-15,10:00,2023-10-15T10:00:00Z,La Nucia,Penya Indep.,0:1,0:1,0,1,1,A,29,29
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-10-15,10:00,2023-10-15T10:00:00Z,Manresa,Formentera,1:0,3:0,3,0,3,H,11,"11,56,79"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-10-15,16:30,2023-10-15T16:30:00Z,Som Maresme,Lleida,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-10-15,10:00,2023-10-15T10:00:00Z,Terrassa,Andratx,0:0,1:0,1,0,1,H,77,77
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-10-21,16:30,2023-10-21T16:30:00Z,Espanyol B,Som Maresme,1:0,1:0,1,0,1,H,17,17
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-10-22,15:00,2023-10-22T15:00:00Z,Lleida,Valencia B,0:2,3:2,3,2,5,H,6,"6,34,60,62,70"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-10-22,10:00,2023-10-22T10:00:00Z,Torrent,Manresa,0:0,1:0,1,0,1,H,78,78
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-10-22,16:00,2023-10-22T16:00:00Z,Sant Andreu,Saguntino,1:0,3:1,3,1,4,H,12,"12,64,75,82"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-10-22,10:00,2023-10-22T10:00:00Z,Penya Indep.,Terrassa,0:2,1:3,1,3,4,A,12,"12,20,72,74"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-10-22,09:00,2023-10-22T09:00:00Z,Formentera,Pena Deportiva,1:1,1:2,1,2,3,A,3,"3,20,73"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-10-22,15:00,2023-10-22T15:00:00Z,Cerdanyola,La Nucia,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-10-22,10:00,2023-10-22T10:00:00Z,CE Europa,Hercules,0:0,1:0,1,0,1,H,84,84
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-10-22,10:00,2023-10-22T10:00:00Z,Andratx,Alzira,1:0,1:0,1,0,1,H,13,13
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-10-25,17:30,2023-10-25T17:30:00Z,La Nucia,Formentera,0:0,0:2,0,2,2,A,61,"61,74"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-10-28,16:30,2023-10-28T16:30:00Z,Saguntino,Andratx,0:0,1:0,1,0,1,H,85,85
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-10-28,17:00,2023-10-28T17:00:00Z,Valencia B,Hercules,1:1,1:2,1,2,3,A,11,"11,42,67"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-10-28,16:30,2023-10-28T16:30:00Z,Terrassa,Cerdanyola,1:0,1:1,1,1,2,D,1,"1,57"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-10-28,17:00,2023-10-28T17:00:00Z,Manresa,Sant Andreu,0:0,1:1,1,1,2,D,76,"76,94"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-10-29,11:00,2023-10-29T11:00:00Z,Alzira,Penya Indep.,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-10-29,11:00,2023-10-29T11:00:00Z,Pena Deportiva,Torrent,1:0,2:1,2,1,3,H,16,"16,64,85"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-10-29,16:00,2023-10-29T16:00:00Z,Lleida,Espanyol B,1:0,1:0,1,0,1,H,23,23
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-10-29,11:00,2023-10-29T11:00:00Z,La Nucia,CE Europa,0:0,1:1,1,1,2,D,46,"46,70"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-10-29,11:00,2023-10-29T11:00:00Z,Som Maresme,Formentera,0:0,1:0,1,0,1,H,73,73
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-11-05,11:00,2023-11-05T11:00:00Z,Espanyol B,Valencia B,0:0,1:1,1,1,2,D,77,"77,85"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-11-05,11:30,2023-11-05T11:30:00Z,CE Europa,Terrassa,1:0,2:0,2,0,2,H,36,"36,84"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-11-05,17:00,2023-11-05T17:00:00Z,Hercules,La Nucia,0:0,1:0,1,0,1,H,55,55
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-11-05,11:00,2023-11-05T11:00:00Z,Andratx,Manresa,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-11-05,16:00,2023-11-05T16:00:00Z,Cerdanyola,Alzira,1:0,2:2,2,2,4,D,15,"15,48,59,60"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-11-05,11:00,2023-11-05T11:00:00Z,Torrent,Som Maresme,1:1,1:3,1,3,4,A,20,"20,29,47,65"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-11-05,11:00,2023-11-05T11:00:00Z,Sant Andreu,Pena Deportiva,1:1,2:2,2,2,4,D,27,"27,35,48,63"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-11-05,11:00,2023-11-05T11:00:00Z,Penya Indep.,Saguntino,0:1,0:1,0,1,1,A,13,13
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-11-05,10:00,2023-11-05T10:00:00Z,Formentera,Lleida,0:0,1:0,1,0,1,H,50,50
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-11-11,16:30,2023-11-11T16:30:00Z,Saguntino,Cerdanyola,0:0,0:1,0,1,1,A,63,63
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-11-12,11:00,2023-11-12T11:00:00Z,Manresa,Penya Indep.,0:0,1:1,1,1,2,D,53,"53,54"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-11-12,16:00,2023-11-12T16:00:00Z,Valencia B,La Nucia,2:1,3:2,3,2,5,H,12,"12,16,22,51,92"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-11-12,11:00,2023-11-12T11:00:00Z,Espanyol B,Formentera,0:0,0:1,0,1,1,A,51,51
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-11-12,16:00,2023-11-12T16:00:00Z,Alzira,CE Europa,1:0,1:0,1,0,1,H,27,27
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-11-12,17:00,2023-11-12T17:00:00Z,Terrassa,Hercules,2:0,2:2,2,2,4,D,19,"19,43,60,63"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-11-12,17:30,2023-11-12T17:30:00Z,Som Maresme,Sant Andreu,0:0,1:0,1,0,1,H,52,52
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-11-12,11:00,2023-11-12T11:00:00Z,Pena Deportiva,Andratx,2:1,2:1,2,1,3,H,15,"15,26,30"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-11-12,16:00,2023-11-12T16:00:00Z,Lleida,Torrent,3:0,4:1,4,1,5,H,10,"10,18,47,80,85"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-11-18,16:00,2023-11-18T16:00:00Z,Andratx,Som Maresme,0:1,2:1,2,1,3,H,20,"20,69,79"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-11-18,17:00,2023-11-18T17:00:00Z,Penya Indep.,Pena Deportiva,1:1,3:1,3,1,4,H,7,"7,15,78,80"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-11-19,17:00,2023-11-19T17:00:00Z,Hercules,Alzira,1:1,1:1,1,1,2,D,11,"11,40"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-11-19,11:00,2023-11-19T11:00:00Z,Formentera,Valencia B,0:1,1:3,1,3,4,A,18,"18,48,59,90"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-11-19,11:00,2023-11-19T11:00:00Z,CE Europa,Saguntino,1:0,4:0,4,0,4,H,9,"9,60,69,94"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-11-19,16:00,2023-11-19T16:00:00Z,Cerdanyola,Manresa,1:0,3:0,3,0,3,H,11,"11,66,81"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-11-19,11:00,2023-11-19T11:00:00Z,Torrent,Espanyol B,1:1,1:1,1,1,2,D,18,"18,41"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-11-19,16:00,2023-11-19T16:00:00Z,Sant Andreu,Lleida,0:0,1:1,1,1,2,D,49,"49,65"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-11-19,11:00,2023-11-19T11:00:00Z,La Nucia,Terrassa,0:0,2:1,2,1,3,H,56,"56,67,74"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-11-25,18:30,2023-11-25T18:30:00Z,Espanyol B,Sant Andreu,1:0,1:0,1,0,1,H,34,34
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-11-26,11:00,2023-11-26T11:00:00Z,Manresa,CE Europa,1:1,3:1,3,1,4,H,9,"9,28,50,93"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-11-26,11:00,2023-11-26T11:00:00Z,Valencia B,Terrassa,0:0,0:1,0,1,1,A,59,59
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-11-26,11:00,2023-11-26T11:00:00Z,Som Maresme,Penya Indep.,0:1,1:1,1,1,2,D,42,"42,75"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-11-26,11:00,2023-11-26T11:00:00Z,Pena Deportiva,Cerdanyola,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-11-26,11:00,2023-11-26T11:00:00Z,Lleida,Andratx,1:0,3:0,3,0,3,H,46,"46,57,90"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-11-26,10:00,2023-11-26T10:00:00Z,Formentera,Torrent,1:0,1:0,1,0,1,H,40,40
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-11-26,11:00,2023-11-26T11:00:00Z,Saguntino,Hercules,1:0,3:1,3,1,4,H,32,"32,61,63,76"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-11-26,16:00,2023-11-26T16:00:00Z,Alzira,La Nucia,2:0,3:0,3,0,3,H,24,"24,42,85"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-12-02,17:00,2023-12-02T17:00:00Z,Terrassa,Alzira,1:0,2:2,2,2,4,D,13,"13,62,68,72"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-12-03,11:00,2023-12-03T11:00:00Z,Penya Indep.,Lleida,0:0,0:1,0,1,1,A,65,65
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-12-03,11:00,2023-12-03T11:00:00Z,Andratx,Espanyol B,1:1,2:1,2,1,3,H,12,"12,42,78"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-12-03,17:00,2023-12-03T17:00:00Z,Hercules,Manresa,0:0,1:0,1,0,1,H,57,57
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-12-03,16:00,2023-12-03T16:00:00Z,Cerdanyola,Som Maresme,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-12-03,11:00,2023-12-03T11:00:00Z,CE Europa,Pena Deportiva,4:0,6:0,6,0,6,H,12,"12,19,21,33,49,88"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-12-03,11:00,2023-12-03T11:00:00Z,Torrent,Valencia B,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-12-03,11:00,2023-12-03T11:00:00Z,Sant Andreu,Formentera,0:0,1:0,1,0,1,H,82,82
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-12-03,11:00,2023-12-03T11:00:00Z,La Nucia,Saguntino,2:1,2:2,2,2,4,D,7,"7,22,27,61"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-12-09,16:00,2023-12-09T16:00:00Z,Espanyol B,Penya Indep.,0:1,2:1,2,1,3,H,17,"17,60,82"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-12-09,17:00,2023-12-09T17:00:00Z,Valencia B,Alzira,0:0,1:2,1,2,3,A,51,"51,53,96"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-12-09,16:15,2023-12-09T16:15:00Z,Saguntino,Terrassa,0:0,1:0,1,0,1,H,72,72
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-12-10,16:00,2023-12-10T16:00:00Z,Lleida,Cerdanyola,1:0,3:0,3,0,3,H,38,"38,62,64"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-12-10,11:00,2023-12-10T11:00:00Z,Manresa,La Nucia,1:0,2:0,2,0,2,H,46,"46,90"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-12-10,11:00,2023-12-10T11:00:00Z,Torrent,Sant Andreu,1:0,1:2,1,2,3,A,17,"17,50,96"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-12-10,11:30,2023-12-10T11:30:00Z,Som Maresme,CE Europa,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-12-10,11:00,2023-12-10T11:00:00Z,Pena Deportiva,Hercules,1:0,1:5,1,5,6,A,33,"33,48,60,63,89,94"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-12-10,10:00,2023-12-10T10:00:00Z,Formentera,Andratx,2:2,2:3,2,3,5,A,33,"33,37,40,45,66"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-12-16,16:00,2023-12-16T16:00:00Z,Penya Indep.,Formentera,0:2,1:3,1,3,4,A,42,"42,47,63,92"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-12-16,16:30,2023-12-16T16:30:00Z,Alzira,Saguntino,2:1,2:1,2,1,3,H,9,"9,19,26"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-12-17,11:00,2023-12-17T11:00:00Z,Valencia B,Sant Andreu,0:0,0:1,0,1,1,A,55,55
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-12-17,11:00,2023-12-17T11:00:00Z,La Nucia,Pena Deportiva,0:0,0:2,0,2,2,A,47,"47,57"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-12-17,16:00,2023-12-17T16:00:00Z,Terrassa,Manresa,2:1,2:2,2,2,4,D,17,"17,34,38,86"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-12-17,11:00,2023-12-17T11:00:00Z,Andratx,Torrent,1:0,1:1,1,1,2,D,34,"34,88"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-12-17,11:30,2023-12-17T11:30:00Z,CE Europa,Lleida,0:0,3:0,3,0,3,H,62,"62,77,80"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-12-17,16:00,2023-12-17T16:00:00Z,Cerdanyola,Espanyol B,2:3,2:3,2,3,5,A,11,"11,16,28,37,41"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2023-12-17,17:00,2023-12-17T17:00:00Z,Hercules,Som Maresme,1:2,2:2,2,2,4,D,16,"16,32,36,86"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-01-07,16:00,2024-01-07T16:00:00Z,Lleida,Hercules,0:0,0:1,0,1,1,A,58,58
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-01-07,11:00,2024-01-07T11:00:00Z,Pena Deportiva,Terrassa,0:0,0:1,0,1,1,A,73,73
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-01-07,11:00,2024-01-07T11:00:00Z,Sant Andreu,Andratx,0:0,4:1,4,1,5,H,64,"64,71,81,84,95"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-01-07,16:00,2024-01-07T16:00:00Z,Som Maresme,La Nucia,0:0,1:0,1,0,1,H,64,64
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-01-07,11:00,2024-01-07T11:00:00Z,Torrent,Penya Indep.,1:0,2:0,2,0,2,H,36,"36,54"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-01-07,16:00,2024-01-07T16:00:00Z,Espanyol B,CE Europa,1:0,1:1,1,1,2,D,39,"39,49"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-01-07,11:00,2024-01-07T11:00:00Z,Saguntino,Valencia B,2:0,3:1,3,1,4,H,26,"26,31,49,74"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-01-07,11:00,2024-01-07T11:00:00Z,Manresa,Alzira,0:0,0:1,0,1,1,A,55,55
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-01-07,10:00,2024-01-07T10:00:00Z,Formentera,Cerdanyola,1:0,3:0,3,0,3,H,32,"32,48,61"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-01-14,17:00,2024-01-14T17:00:00Z,Espanyol B,Hercules,0:1,2:1,2,1,3,H,11,"11,51,58"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-01-14,16:00,2024-01-14T16:00:00Z,Lleida,La Nucia,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-01-14,11:00,2024-01-14T11:00:00Z,Pena Deportiva,Alzira,0:0,3:1,3,1,4,H,49,"49,55,57,68"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-01-14,11:00,2024-01-14T11:00:00Z,Sant Andreu,Penya Indep.,1:0,4:0,4,0,4,H,3,"3,54,77,82"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-01-14,16:00,2024-01-14T16:00:00Z,Som Maresme,Terrassa,0:1,1:1,1,1,2,D,17,"17,78"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-01-14,11:00,2024-01-14T11:00:00Z,Torrent,Cerdanyola,0:0,1:0,1,0,1,H,46,46
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-01-14,10:00,2024-01-14T10:00:00Z,Formentera,CE Europa,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-01-14,11:00,2024-01-14T11:00:00Z,Andratx,Valencia B,1:1,1:1,1,1,2,D,12,"12,41"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-01-14,11:00,2024-01-14T11:00:00Z,Manresa,Saguntino,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-01-20,16:00,2024-01-20T16:00:00Z,Penya Indep.,Andratx,0:1,2:1,2,1,3,H,44,"44,70,85"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-01-21,11:00,2024-01-21T11:00:00Z,Saguntino,Pena Deportiva,0:1,0:1,0,1,1,A,42,42
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-01-21,16:00,2024-01-21T16:00:00Z,Alzira,Som Maresme,1:1,1:1,1,1,2,D,42,"42,47"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-01-21,11:00,2024-01-21T11:00:00Z,CE Europa,Torrent,0:0,1:0,1,0,1,H,57,57
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-01-21,16:00,2024-01-21T16:00:00Z,Cerdanyola,Sant Andreu,0:1,2:1,2,1,3,H,6,"6,56,59"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-01-21,11:00,2024-01-21T11:00:00Z,Hercules,Formentera,0:0,0:1,0,1,1,A,95,95
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-01-21,17:00,2024-01-21T17:00:00Z,La Nucia,Espanyol B,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-01-21,11:00,2024-01-21T11:00:00Z,Valencia B,Manresa,2:0,3:0,3,0,3,H,12,"12,35,51"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-01-21,16:00,2024-01-21T16:00:00Z,Terrassa,Lleida,0:0,1:0,1,0,1,H,50,50
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-01-27,17:00,2024-01-27T17:00:00Z,Som Maresme,Saguntino,0:0,2:1,2,1,3,H,60,"60,65,75"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-01-28,16:00,2024-01-28T16:00:00Z,Lleida,Alzira,3:0,3:1,3,1,4,H,33,"33,42,46,68"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-01-28,11:00,2024-01-28T11:00:00Z,Pena Deportiva,Manresa,1:0,2:1,2,1,3,H,8,"8,59,83"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-01-28,11:00,2024-01-28T11:00:00Z,Penya Indep.,Valencia B,0:2,0:3,0,3,3,A,26,"26,50,56"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-01-28,17:00,2024-01-28T17:00:00Z,Sant Andreu,CE Europa,1:1,2:3,2,3,5,A,16,"16,39,56,64,91"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-01-28,17:00,2024-01-28T17:00:00Z,Espanyol B,Terrassa,1:1,2:2,2,2,4,D,24,"24,44,65,91"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-01-28,11:00,2024-01-28T11:00:00Z,Andratx,Cerdanyola,2:1,3:2,3,2,5,H,3,"3,6,38,53,94"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-01-28,10:00,2024-01-28T10:00:00Z,Formentera,La Nucia,2:0,2:2,2,2,4,D,28,"28,38,85,90"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-01-28,11:00,2024-01-28T11:00:00Z,Torrent,Hercules,1:0,2:1,2,1,3,H,44,"44,71,94"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-02-04,11:00,2024-02-04T11:00:00Z,Terrassa,Formentera,1:0,2:1,2,1,3,H,25,"25,71,84"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-02-04,17:00,2024-02-04T17:00:00Z,Hercules,Sant Andreu,1:0,3:1,3,1,4,H,6,"6,62,66,70"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-02-04,11:00,2024-02-04T11:00:00Z,Cerdanyola,Penya Indep.,1:0,1:1,1,1,2,D,14,"14,75"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-02-04,11:00,2024-02-04T11:00:00Z,Manresa,Som Maresme,0:1,1:2,1,2,3,A,22,"22,54,81"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-02-04,11:00,2024-02-04T11:00:00Z,CE Europa,Andratx,2:0,2:2,2,2,4,D,7,"7,18,69,81"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-02-04,11:00,2024-02-04T11:00:00Z,Saguntino,Lleida,1:0,1:0,1,0,1,H,6,6
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-02-04,16:00,2024-02-04T16:00:00Z,Alzira,Espanyol B,2:2,2:2,2,2,4,D,3,"3,17,30,40"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-02-04,17:00,2024-02-04T17:00:00Z,La Nucia,Torrent,0:0,1:0,1,0,1,H,93,93
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-02-04,11:00,2024-02-04T11:00:00Z,Valencia B,Pena Deportiva,1:0,1:0,1,0,1,H,28,28
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-02-10,16:00,2024-02-10T16:00:00Z,Andratx,Hercules,0:0,0:2,0,2,2,A,63,"63,78"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-02-11,11:00,2024-02-11T11:00:00Z,Torrent,Terrassa,1:1,2:1,2,1,3,H,8,"8,33,49"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-02-11,10:00,2024-02-11T10:00:00Z,Formentera,Alzira,0:0,0:2,0,2,2,A,69,"69,88"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-02-11,11:00,2024-02-11T11:00:00Z,Som Maresme,Pena Deportiva,2:1,2:1,2,1,3,H,2,"2,9,33"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-02-11,16:00,2024-02-11T16:00:00Z,Sant Andreu,La Nucia,2:0,4:1,4,1,5,H,36,"36,39,49,77,80"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-02-11,11:00,2024-02-11T11:00:00Z,Penya Indep.,CE Europa,0:0,1:1,1,1,2,D,80,"80,86"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-02-11,16:00,2024-02-11T16:00:00Z,Lleida,Manresa,0:0,1:0,1,0,1,H,50,50
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-02-11,17:00,2024-02-11T17:00:00Z,Espanyol B,Saguntino,0:1,2:1,2,1,3,H,12,"12,60,81"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-02-11,11:00,2024-02-11T11:00:00Z,Cerdanyola,Valencia B,0:0,0:1,0,1,1,A,67,67
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-02-18,11:00,2024-02-18T11:00:00Z,La Nucia,Andratx,1:1,2:3,2,3,5,A,20,"20,47,48,58,89"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-02-18,11:00,2024-02-18T11:00:00Z,Hercules,Penya Indep.,0:1,2:3,2,3,5,A,16,"16,51,64,78,99"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-02-18,11:00,2024-02-18T11:00:00Z,Manresa,Espanyol B,0:0,0:1,0,1,1,A,89,89
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-02-18,11:00,2024-02-18T11:00:00Z,CE Europa,Cerdanyola,2:0,2:1,2,1,3,H,9,"9,20,93"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-02-18,11:00,2024-02-18T11:00:00Z,Saguntino,Formentera,0:0,1:0,1,0,1,H,88,88
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-02-18,16:00,2024-02-18T16:00:00Z,Alzira,Torrent,0:1,1:1,1,1,2,D,25,"25,82"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-02-18,11:00,2024-02-18T11:00:00Z,Pena Deportiva,Lleida,1:3,1:3,1,3,4,A,4,"4,16,44,46"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-02-18,16:00,2024-02-18T16:00:00Z,Terrassa,Sant Andreu,0:0,0:1,0,1,1,A,48,48
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-02-18,17:00,2024-02-18T17:00:00Z,Valencia B,Som Maresme,0:0,0:2,0,2,2,A,85,"85,96"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-02-24,16:00,2024-02-24T16:00:00Z,Penya Indep.,La Nucia,1:0,3:0,3,0,3,H,29,"29,79,87"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-02-24,14:00,2024-02-24T14:00:00Z,Formentera,Manresa,3:0,3:1,3,1,4,H,1,"1,34,44,76"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-02-25,11:00,2024-02-25T11:00:00Z,Andratx,Terrassa,0:0,0:2,0,2,2,A,75,"75,79"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-02-25,16:00,2024-02-25T16:00:00Z,Lleida,Som Maresme,0:0,0:1,0,1,1,A,61,61
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-02-25,11:00,2024-02-25T11:00:00Z,Espanyol B,Pena Deportiva,1:0,2:1,2,1,3,H,10,"10,65,76"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-02-25,16:00,2024-02-25T16:00:00Z,Cerdanyola,Hercules,0:0,1:1,1,1,2,D,64,"64,82"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-02-25,16:00,2024-02-25T16:00:00Z,Sant Andreu,Alzira,1:0,3:0,3,0,3,H,26,"26,83,84"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-02-27,18:30,2024-02-27T18:30:00Z,Torrent,Saguntino,1:1,1:1,1,1,2,D,6,"6,33"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-03-02,17:00,2024-03-02T17:00:00Z,Som Maresme,Espanyol B,1:0,1:0,1,0,1,H,9,9
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-03-03,11:00,2024-03-03T11:00:00Z,Manresa,Torrent,1:1,1:2,1,2,3,A,12,"12,24,80"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-03-03,17:00,2024-03-03T17:00:00Z,Valencia B,Lleida,0:1,0:1,0,1,1,A,7,7
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-03-03,18:00,2024-03-03T18:00:00Z,Terrassa,Penya Indep.,1:0,1:0,1,0,1,H,38,38
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-03-03,11:00,2024-03-03T11:00:00Z,Pena Deportiva,Formentera,0:0,0:1,0,1,1,A,74,74
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-03-03,17:00,2024-03-03T17:00:00Z,La Nucia,Cerdanyola,0:0,0:2,0,2,2,A,47,"47,65"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-03-03,17:00,2024-03-03T17:00:00Z,Hercules,CE Europa,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-03-03,11:00,2024-03-03T11:00:00Z,Saguntino,Sant Andreu,0:0,0:2,0,2,2,A,67,"67,88"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-03-03,11:00,2024-03-03T11:00:00Z,Alzira,Andratx,2:0,2:2,2,2,4,D,28,"28,32,56,69"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-03-09,17:00,2024-03-09T17:00:00Z,CE Europa,La Nucia,3:0,4:2,4,2,6,H,5,"5,37,50,52,65,73"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-03-09,17:00,2024-03-09T17:00:00Z,Espanyol B,Lleida,2:0,3:1,3,1,4,H,9,"9,15,64,88"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-03-10,16:00,2024-03-10T16:00:00Z,Cerdanyola,Terrassa,1:0,2:0,2,0,2,H,23,"23,50"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-03-10,11:00,2024-03-10T11:00:00Z,Andratx,Saguntino,0:0,1:1,1,1,2,D,53,"53,89"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-03-10,17:00,2024-03-10T17:00:00Z,Hercules,Valencia B,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-03-10,10:00,2024-03-10T10:00:00Z,Formentera,Som Maresme,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-03-10,11:00,2024-03-10T11:00:00Z,Penya Indep.,Alzira,1:0,2:1,2,1,3,H,5,"5,52,65"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-03-10,16:00,2024-03-10T16:00:00Z,Sant Andreu,Manresa,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-03-10,11:00,2024-03-10T11:00:00Z,Torrent,Pena Deportiva,1:0,2:3,2,3,5,A,23,"23,50,53,69,78"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-03-13,19:30,2024-03-13T19:30:00Z,CE Europa,Valencia B,2:1,3:3,3,3,6,D,3,"3,5,35,66,78,88"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-03-16,17:00,2024-03-16T17:00:00Z,Alzira,Cerdanyola,0:0,1:0,1,0,1,H,90,90
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-03-16,17:00,2024-03-16T17:00:00Z,La Nucia,Hercules,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-03-16,17:00,2024-03-16T17:00:00Z,Som Maresme,Torrent,0:1,3:1,3,1,4,H,25,"25,63,71,77"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-03-17,16:00,2024-03-17T16:00:00Z,Terrassa,CE Europa,0:1,4:1,4,1,5,H,35,"35,49,51,76,81"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-03-17,11:00,2024-03-17T11:00:00Z,Pena Deportiva,Sant Andreu,1:1,1:3,1,3,4,A,31,"31,36,48,64"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-03-17,11:00,2024-03-17T11:00:00Z,Manresa,Andratx,1:0,1:2,1,2,3,A,22,"22,51,78"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-03-17,11:00,2024-03-17T11:00:00Z,Saguntino,Penya Indep.,0:0,2:1,2,1,3,H,46,"46,68,90"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-03-17,11:00,2024-03-17T11:00:00Z,Lleida,Formentera,2:0,3:0,3,0,3,H,34,"34,42,96"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-03-17,11:00,2024-03-17T11:00:00Z,Valencia B,Espanyol B,1:0,3:2,3,2,5,H,30,"30,53,66,72,78"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-03-23,15:30,2024-03-23T15:30:00Z,Andratx,Pena Deportiva,0:1,0:2,0,2,2,A,20,"20,85"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-03-24,16:00,2024-03-24T16:00:00Z,Cerdanyola,Saguntino,0:0,1:0,1,0,1,H,60,60
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-03-24,11:00,2024-03-24T11:00:00Z,CE Europa,Alzira,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-03-24,11:00,2024-03-24T11:00:00Z,Formentera,Espanyol B,0:1,1:1,1,1,2,D,45,"45,63"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-03-24,11:00,2024-03-24T11:00:00Z,Penya Indep.,Manresa,1:0,1:0,1,0,1,H,33,33
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-03-24,16:00,2024-03-24T16:00:00Z,Sant Andreu,Som Maresme,0:1,1:1,1,1,2,D,33,"33,92"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-03-24,11:00,2024-03-24T11:00:00Z,Torrent,Lleida,0:0,2:0,2,0,2,H,77,"77,83"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-03-24,17:00,2024-03-24T17:00:00Z,La Nucia,Valencia B,0:3,0:6,0,6,6,A,18,"18,31,43,55,75,88"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-03-24,18:00,2024-03-24T18:00:00Z,Hercules,Terrassa,0:0,1:1,1,1,2,D,60,"60,87"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-03-30,16:00,2024-03-30T16:00:00Z,Alzira,Hercules,0:0,0:1,0,1,1,A,95,95
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-03-30,16:00,2024-03-30T16:00:00Z,Som Maresme,Andratx,0:0,0:1,0,1,1,A,80,80
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-03-31,10:00,2024-03-31T10:00:00Z,Pena Deportiva,Penya Indep.,1:1,4:1,4,1,5,H,28,"28,41,66,91,93"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-03-31,17:00,2024-03-31T17:00:00Z,Terrassa,La Nucia,1:0,3:1,3,1,4,H,17,"17,60,78,89"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-03-31,15:30,2024-03-31T15:30:00Z,Saguntino,CE Europa,1:0,2:1,2,1,3,H,9,"9,48,71"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-03-31,09:00,2024-03-31T09:00:00Z,Valencia B,Formentera,3:1,4:2,4,2,6,H,31,"31,41,42,45,47,82"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-03-31,10:00,2024-03-31T10:00:00Z,Espanyol B,Torrent,0:0,1:0,1,0,1,H,81,81
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-03-31,10:00,2024-03-31T10:00:00Z,Manresa,Cerdanyola,1:0,1:0,1,0,1,H,4,4
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-03-31,17:00,2024-03-31T17:00:00Z,Lleida,Sant Andreu,0:0,0:1,0,1,1,A,66,66
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-04-06,15:00,2024-04-06T15:00:00Z,Andratx,Lleida,0:1,2:3,2,3,5,A,1,"1,50,54,71,73"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-04-06,16:00,2024-04-06T16:00:00Z,La Nucia,Alzira,0:1,1:2,1,2,3,A,35,"35,90,93"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-04-07,17:00,2024-04-07T17:00:00Z,Hercules,Saguntino,1:0,3:0,3,0,3,H,41,"41,58,83"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-04-07,10:00,2024-04-07T10:00:00Z,Torrent,Formentera,1:0,3:0,3,0,3,H,41,"41,60,94"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-04-07,15:00,2024-04-07T15:00:00Z,Terrassa,Valencia B,1:0,1:0,1,0,1,H,1,1
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-04-07,16:00,2024-04-07T16:00:00Z,Sant Andreu,Espanyol B,1:0,1:1,1,1,2,D,32,"32,56"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-04-07,10:00,2024-04-07T10:00:00Z,Penya Indep.,Som Maresme,0:0,1:0,1,0,1,H,58,58
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-04-07,10:00,2024-04-07T10:00:00Z,Cerdanyola,Pena Deportiva,0:0,1:1,1,1,2,D,61,"61,84"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-04-07,10:00,2024-04-07T10:00:00Z,CE Europa,Manresa,2:0,4:0,4,0,4,H,16,"16,47,47,76"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-04-13,17:30,2024-04-13T17:30:00Z,Som Maresme,Cerdanyola,0:0,0:1,0,1,1,A,61,61
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-04-14,10:00,2024-04-14T10:00:00Z,Valencia B,Torrent,2:0,2:2,2,2,4,D,22,"22,24,63,88"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-04-14,10:30,2024-04-14T10:30:00Z,Manresa,Hercules,0:0,0:1,0,1,1,A,85,85
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-04-14,10:00,2024-04-14T10:00:00Z,Espanyol B,Andratx,0:0,0:2,0,2,2,A,76,"76,78"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-04-14,09:00,2024-04-14T09:00:00Z,Formentera,Sant Andreu,1:0,3:1,3,1,4,H,37,"37,61,74,85"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-04-14,10:00,2024-04-14T10:00:00Z,Lleida,Penya Indep.,1:1,3:1,3,1,4,H,41,"41,44,49,52"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-04-14,10:00,2024-04-14T10:00:00Z,Pena Deportiva,CE Europa,2:0,2:2,2,2,4,D,8,"8,51,59,94"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-04-14,10:00,2024-04-14T10:00:00Z,Saguntino,La Nucia,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-04-14,16:00,2024-04-14T16:00:00Z,Alzira,Terrassa,1:1,1:3,1,3,4,A,9,"9,40,57,66"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-04-20,16:00,2024-04-20T16:00:00Z,La Nucia,Manresa,1:0,2:0,2,0,2,H,22,"22,67"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-04-20,18:00,2024-04-20T18:00:00Z,Alzira,Valencia B,1:0,2:1,2,1,3,H,24,"24,49,55"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-04-20,13:30,2024-04-20T13:30:00Z,Andratx,Formentera,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-04-21,16:00,2024-04-21T16:00:00Z,Terrassa,Saguntino,1:1,1:2,1,2,3,A,47,"47,49,94"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-04-21,10:00,2024-04-21T10:00:00Z,CE Europa,Som Maresme,1:1,2:1,2,1,3,H,17,"17,47,55"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-04-21,10:00,2024-04-21T10:00:00Z,Penya Indep.,Espanyol B,0:0,1:0,1,0,1,H,94,94
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-04-21,10:00,2024-04-21T10:00:00Z,Hercules,Pena Deportiva,3:0,5:1,5,1,6,H,2,"2,24,45,72,84,90"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-04-21,16:00,2024-04-21T16:00:00Z,Sant Andreu,Torrent,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-04-21,15:00,2024-04-21T15:00:00Z,Cerdanyola,Lleida,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-04-28,10:00,2024-04-28T10:00:00Z,Formentera,Penya Indep.,1:0,3:0,3,0,3,H,40,"40,60,79"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-04-28,10:00,2024-04-28T10:00:00Z,Torrent,Andratx,0:1,1:1,1,1,2,D,26,"26,63"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-04-28,10:00,2024-04-28T10:00:00Z,Som Maresme,Hercules,1:1,1:2,1,2,3,A,9,"9,22,80"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-04-28,10:00,2024-04-28T10:00:00Z,Sant Andreu,Valencia B,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-04-28,10:00,2024-04-28T10:00:00Z,Pena Deportiva,La Nucia,2:0,4:1,4,1,5,H,3,"3,8,50,65,86"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-04-28,10:00,2024-04-28T10:00:00Z,Lleida,CE Europa,0:0,0:1,0,1,1,A,59,59
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-04-28,10:00,2024-04-28T10:00:00Z,Espanyol B,Cerdanyola,1:1,3:1,3,1,4,H,9,"9,12,74,95"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-04-28,10:00,2024-04-28T10:00:00Z,Manresa,Terrassa,0:1,1:2,1,2,3,A,28,"28,46,80"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-04-28,10:00,2024-04-28T10:00:00Z,Saguntino,Alzira,0:2,0:2,0,2,2,A,8,"8,41"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-05-05,10:00,2024-05-05T10:00:00Z,Valencia B,Saguntino,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-05-05,10:00,2024-05-05T10:00:00Z,Cerdanyola,Formentera,0:1,0:2,0,2,2,A,20,"20,52"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-05-05,10:00,2024-05-05T10:00:00Z,Terrassa,Pena Deportiva,0:1,1:1,1,1,2,D,20,"20,56"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-05-05,10:00,2024-05-05T10:00:00Z,Hercules,Lleida,1:0,2:1,2,1,3,H,29,"29,52,62"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-05-05,10:00,2024-05-05T10:00:00Z,Penya Indep.,Torrent,1:1,1:2,1,2,3,A,18,"18,43,87"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-05-05,10:00,2024-05-05T10:00:00Z,La Nucia,Som Maresme,0:1,0:3,0,3,3,A,43,"43,59,69"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-05-05,10:00,2024-05-05T10:00:00Z,CE Europa,Espanyol B,2:0,6:0,6,0,6,H,32,"32,37,55,70,74,84"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-05-05,10:00,2024-05-05T10:00:00Z,Andratx,Sant Andreu,0:1,0:3,0,3,3,A,36,"36,64,92"
+segunda3,Segunda Division B - Group 3,Spain,2023-2024,2024-05-05,10:00,2024-05-05T10:00:00Z,Alzira,Manresa,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-08-31,16:00,2024-08-31T16:00:00Z,Andratx,Cornella,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-08-31,17:00,2024-08-31T17:00:00Z,Baleares,CE Europa,1:1,3:1,3,1,4,H,2,"2,48,67,76"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-09-01,17:00,2024-09-01T17:00:00Z,Terrassa,Ilicitano,0:0,1:1,1,1,2,D,63,"63,79"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-09-01,10:00,2024-09-01T10:00:00Z,SD Ibiza,Lleida,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-09-01,10:00,2024-09-01T10:00:00Z,Pena Deportiva,Mallorca B,1:0,2:1,2,1,3,H,35,"35,80,85"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-09-01,17:00,2024-09-01T17:00:00Z,Espanyol B,Sant Andreu,1:0,1:2,1,2,3,A,13,"13,62,90"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-09-01,17:00,2024-09-01T17:00:00Z,Valencia B,Olot,0:0,1:0,1,0,1,H,79,79
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-09-01,17:00,2024-09-01T17:00:00Z,Torrent,Sabadell,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-09-01,17:00,2024-09-01T17:00:00Z,Som Maresme,Alzira,0:1,1:1,1,1,2,D,41,"41,55"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-09-07,18:00,2024-09-07T18:00:00Z,Sant Andreu,Andratx,2:1,3:2,3,2,5,H,28,"28,32,36,67,72"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-09-07,17:30,2024-09-07T17:30:00Z,Lleida,Baleares,0:2,2:2,2,2,4,D,16,"16,45,51,83"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-09-07,14:00,2024-09-07T14:00:00Z,Ilicitano,Som Maresme,0:1,3:1,3,1,4,H,35,"35,47,58,68"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-09-08,17:00,2024-09-08T17:00:00Z,Sabadell,Espanyol B,0:0,2:0,2,0,2,H,60,"60,76"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-09-08,15:00,2024-09-08T15:00:00Z,Olot,Torrent,0:0,0:1,0,1,1,A,69,69
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-09-08,10:00,2024-09-08T10:00:00Z,Mallorca B,Terrassa,0:0,1:3,1,3,4,A,54,"54,63,70,96"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-09-08,17:00,2024-09-08T17:00:00Z,Alzira,Valencia B,0:0,0:1,0,1,1,A,65,65
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-09-08,10:00,2024-09-08T10:00:00Z,CE Europa,Pena Deportiva,0:0,1:1,1,1,2,D,77,"77,90"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-09-08,10:00,2024-09-08T10:00:00Z,Cornella,SD Ibiza,0:0,1:1,1,1,2,D,52,"52,94"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-09-14,16:00,2024-09-14T16:00:00Z,Lleida,Cornella,1:0,1:0,1,0,1,H,8,8
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-09-15,17:00,2024-09-15T17:00:00Z,Espanyol B,Olot,0:0,1:0,1,0,1,H,47,47
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-09-15,10:00,2024-09-15T10:00:00Z,Andratx,Sabadell,2:2,3:5,3,5,8,A,14,"14,36,38,45,55,59,74,87"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-09-15,17:00,2024-09-15T17:00:00Z,Valencia B,Ilicitano,0:1,0:1,0,1,1,A,41,41
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-09-15,17:00,2024-09-15T17:00:00Z,Torrent,Alzira,0:0,0:1,0,1,1,A,61,61
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-09-15,16:00,2024-09-15T16:00:00Z,Terrassa,CE Europa,0:0,0:1,0,1,1,A,62,62
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-09-15,10:00,2024-09-15T10:00:00Z,Som Maresme,Mallorca B,0:0,1:0,1,0,1,H,62,62
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-09-15,10:00,2024-09-15T10:00:00Z,SD Ibiza,Sant Andreu,0:1,0:1,0,1,1,A,39,39
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-09-15,10:00,2024-09-15T10:00:00Z,Baleares,Pena Deportiva,2:1,3:1,3,1,4,H,35,"35,37,40,51"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-09-21,17:00,2024-09-21T17:00:00Z,Olot,Andratx,0:0,1:0,1,0,1,H,83,83
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-09-21,14:00,2024-09-21T14:00:00Z,Ilicitano,Torrent,1:1,2:2,2,2,4,D,8,"8,23,60,82"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-09-22,10:00,2024-09-22T10:00:00Z,Cornella,Baleares,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-09-22,10:00,2024-09-22T10:00:00Z,CE Europa,Som Maresme,1:1,5:1,5,1,6,H,13,"13,21,52,71,83,90"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-09-22,16:30,2024-09-22T16:30:00Z,Alzira,Espanyol B,1:1,1:2,1,2,3,A,9,"9,44,64"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-09-22,16:00,2024-09-22T16:00:00Z,Sant Andreu,Lleida,0:1,0:2,0,2,2,A,35,"35,72"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-09-22,10:00,2024-09-22T10:00:00Z,Pena Deportiva,Terrassa,1:0,2:0,2,0,2,H,27,"27,77"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-09-22,10:00,2024-09-22T10:00:00Z,Sabadell,SD Ibiza,1:1,1:1,1,1,2,D,30,"30,41"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-09-22,10:00,2024-09-22T10:00:00Z,Mallorca B,Valencia B,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-09-29,16:00,2024-09-29T16:00:00Z,Lleida,Sabadell,0:1,0:1,0,1,1,A,11,11
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-09-29,10:00,2024-09-29T10:00:00Z,Baleares,Terrassa,2:0,2:2,2,2,4,D,38,"38,41,61,65"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-09-29,10:00,2024-09-29T10:00:00Z,Andratx,Alzira,2:1,2:3,2,3,5,A,11,"11,21,31,58,64"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-09-29,10:00,2024-09-29T10:00:00Z,Espanyol B,Ilicitano,1:1,2:2,2,2,4,D,13,"13,26,63,74"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-09-29,16:00,2024-09-29T16:00:00Z,Cornella,Sant Andreu,2:0,4:1,4,1,5,H,37,"37,45,52,59,64"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-09-29,17:00,2024-09-29T17:00:00Z,Valencia B,CE Europa,0:0,2:1,2,1,3,H,49,"49,53,86"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-09-29,10:00,2024-09-29T10:00:00Z,Torrent,Mallorca B,1:0,2:0,2,0,2,H,39,"39,63"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-09-29,10:00,2024-09-29T10:00:00Z,Som Maresme,Pena Deportiva,0:0,2:0,2,0,2,H,50,"50,71"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-09-29,10:00,2024-09-29T10:00:00Z,SD Ibiza,Olot,0:1,0:1,0,1,1,A,33,33
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-10-05,15:00,2024-10-05T15:00:00Z,Ilicitano,Andratx,1:1,1:1,1,1,2,D,8,"8,35"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-10-06,15:00,2024-10-06T15:00:00Z,Olot,Lleida,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-10-06,10:00,2024-10-06T10:00:00Z,Alzira,SD Ibiza,0:2,1:2,1,2,3,A,8,"8,20,54"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-10-06,10:00,2024-10-06T10:00:00Z,CE Europa,Torrent,0:1,2:1,2,1,3,H,18,"18,61,83"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-10-06,10:00,2024-10-06T10:00:00Z,Mallorca B,Espanyol B,0:1,1:3,1,3,4,A,28,"28,55,71,87"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-10-06,16:10,2024-10-06T16:10:00Z,Terrassa,Som Maresme,1:0,1:0,1,0,1,H,37,37
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-10-06,10:00,2024-10-06T10:00:00Z,Sant Andreu,Baleares,0:0,1:0,1,0,1,H,84,84
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-10-06,15:00,2024-10-06T15:00:00Z,Sabadell,Cornella,1:0,1:0,1,0,1,H,26,26
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-10-06,10:00,2024-10-06T10:00:00Z,Pena Deportiva,Valencia B,1:0,3:0,3,0,3,H,45,"45,53,90"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-10-12,16:00,2024-10-12T16:00:00Z,Valencia B,Terrassa,0:0,1:2,1,2,3,A,48,"48,80,94"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-10-13,16:00,2024-10-13T16:00:00Z,Espanyol B,CE Europa,0:1,1:1,1,1,2,D,12,"12,78"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-10-13,10:00,2024-10-13T10:00:00Z,Torrent,Pena Deportiva,1:0,1:1,1,1,2,D,21,"21,63"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-10-13,16:00,2024-10-13T16:00:00Z,Sant Andreu,Sabadell,2:1,2:1,2,1,3,H,7,"7,14,45"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-10-13,15:00,2024-10-13T15:00:00Z,Lleida,Alzira,0:0,0:2,0,2,2,A,51,"51,97"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-10-13,10:30,2024-10-13T10:30:00Z,Cornella,Olot,1:1,1:2,1,2,3,A,25,"25,33,88"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-10-13,10:00,2024-10-13T10:00:00Z,Baleares,Som Maresme,0:0,1:0,1,0,1,H,90,90
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-10-13,10:00,2024-10-13T10:00:00Z,Andratx,Mallorca B,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-10-13,10:00,2024-10-13T10:00:00Z,SD Ibiza,Ilicitano,1:0,1:2,1,2,3,A,19,"19,56,69"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-10-19,10:00,2024-10-19T10:00:00Z,Ilicitano,Lleida,0:0,0:1,0,1,1,A,75,75
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-10-20,15:00,2024-10-20T15:00:00Z,Terrassa,Torrent,1:0,2:2,2,2,4,D,24,"24,59,61,64"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-10-20,15:00,2024-10-20T15:00:00Z,Alzira,Cornella,0:0,1:0,1,0,1,H,87,87
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-10-20,10:00,2024-10-20T10:00:00Z,CE Europa,Andratx,3:0,3:0,3,0,3,H,13,"13,17,46"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-10-20,15:00,2024-10-20T15:00:00Z,Olot,Sant Andreu,0:1,1:1,1,1,2,D,22,"22,93"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-10-20,09:00,2024-10-20T09:00:00Z,Mallorca B,SD Ibiza,0:1,0:1,0,1,1,A,46,46
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-10-20,10:00,2024-10-20T10:00:00Z,Som Maresme,Valencia B,0:2,0:3,0,3,3,A,13,"13,23,89"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-10-20,10:00,2024-10-20T10:00:00Z,Sabadell,Baleares,0:0,3:2,3,2,5,H,76,"76,88,97,100,106"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-10-20,10:00,2024-10-20T10:00:00Z,Pena Deportiva,Espanyol B,0:1,0:2,0,2,2,A,30,"30,84"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-10-26,15:30,2024-10-26T15:30:00Z,Espanyol B,Terrassa,1:0,1:1,1,1,2,D,27,"27,57"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-10-26,15:00,2024-10-26T15:00:00Z,Sant Andreu,Alzira,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-10-27,11:30,2024-10-27T11:30:00Z,Cornella,Ilicitano,1:0,1:1,1,1,2,D,42,"42,92"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-10-27,11:00,2024-10-27T11:00:00Z,Andratx,Pena Deportiva,0:0,0:1,0,1,1,A,89,89
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-10-27,11:00,2024-10-27T11:00:00Z,Torrent,Som Maresme,1:0,2:0,2,0,2,H,21,"21,86"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-10-27,11:00,2024-10-27T11:00:00Z,SD Ibiza,CE Europa,2:0,2:1,2,1,3,H,28,"28,44,47"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-10-27,17:00,2024-10-27T17:00:00Z,Sabadell,Olot,0:0,1:2,1,2,3,A,49,"49,64,85"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-10-27,11:00,2024-10-27T11:00:00Z,Lleida,Mallorca B,1:1,3:1,3,1,4,H,9,"9,39,82,90"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-10-27,11:00,2024-10-27T11:00:00Z,Baleares,Valencia B,0:1,0:1,0,1,1,A,36,36
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-11-03,11:00,2024-11-03T11:00:00Z,Olot,Baleares,0:1,0:2,0,2,2,A,23,"23,96"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-11-03,11:30,2024-11-03T11:30:00Z,CE Europa,Lleida,0:0,0:3,0,3,3,A,67,"67,75,76"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-11-03,16:00,2024-11-03T16:00:00Z,Terrassa,Andratx,0:1,1:2,1,2,3,A,20,"20,71,97"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-11-03,11:30,2024-11-03T11:30:00Z,Som Maresme,Espanyol B,0:1,1:1,1,1,2,D,4,"4,53"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-11-03,11:00,2024-11-03T11:00:00Z,Pena Deportiva,SD Ibiza,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-11-03,11:00,2024-11-03T11:00:00Z,Mallorca B,Cornella,1:1,1:1,1,1,2,D,3,"3,25"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-11-10,17:00,2024-11-10T17:00:00Z,Cornella,CE Europa,0:1,2:3,2,3,5,A,22,"22,46,65,66,78"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-11-10,11:00,2024-11-10T11:00:00Z,Baleares,Torrent,0:0,2:0,2,0,2,H,75,"75,80"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-11-10,16:00,2024-11-10T16:00:00Z,Olot,Alzira,1:1,3:3,3,3,6,D,4,"4,45,60,63,67,71"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-11-10,11:00,2024-11-10T11:00:00Z,SD Ibiza,Terrassa,1:1,1:2,1,2,3,A,11,"11,14,92"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-11-10,10:15,2024-11-10T10:15:00Z,Sant Andreu,Mallorca B,0:0,0:1,0,1,1,A,51,51
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-11-10,11:00,2024-11-10T11:00:00Z,Andratx,Som Maresme,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-11-10,17:00,2024-11-10T17:00:00Z,Sabadell,Ilicitano,0:0,3:0,3,0,3,H,67,"67,85,95"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-11-10,11:00,2024-11-10T11:00:00Z,Lleida,Pena Deportiva,3:0,3:0,3,0,3,H,8,"8,22,37"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-11-16,11:00,2024-11-16T11:00:00Z,Valencia B,Andratx,0:1,0:1,0,1,1,A,25,25
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-11-16,15:00,2024-11-16T15:00:00Z,Ilicitano,Olot,1:0,1:0,1,0,1,H,29,29
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-11-17,11:00,2024-11-17T11:00:00Z,Alzira,Baleares,0:0,1:0,1,0,1,H,90,90
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-11-17,11:00,2024-11-17T11:00:00Z,Mallorca B,Sabadell,0:1,0:2,0,2,2,A,20,"20,61"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-11-17,11:00,2024-11-17T11:00:00Z,Pena Deportiva,Cornella,2:0,4:1,4,1,5,H,12,"12,36,63,71,81"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-11-17,11:00,2024-11-17T11:00:00Z,Som Maresme,SD Ibiza,0:1,0:1,0,1,1,A,17,17
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-11-17,16:00,2024-11-17T16:00:00Z,Terrassa,Lleida,1:1,1:1,1,1,2,D,12,"12,21"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-11-20,19:00,2024-11-20T19:00:00Z,Valencia B,Torrent,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-11-20,15:00,2024-11-20T15:00:00Z,Ilicitano,Sant Andreu,1:0,1:1,1,1,2,D,37,"37,62"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-11-23,16:00,2024-11-23T16:00:00Z,Alzira,Ilicitano,1:0,1:1,1,1,2,D,12,"12,48"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-11-24,11:00,2024-11-24T11:00:00Z,SD Ibiza,Valencia B,2:0,3:0,3,0,3,H,37,"37,42,95"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-11-24,11:00,2024-11-24T11:00:00Z,Sant Andreu,Pena Deportiva,0:2,0:2,0,2,2,A,14,"14,39"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-11-24,16:00,2024-11-24T16:00:00Z,Sabadell,CE Europa,0:0,1:1,1,1,2,D,66,"66,68"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-11-24,11:00,2024-11-24T11:00:00Z,Olot,Mallorca B,0:0,1:1,1,1,2,D,54,"54,85"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-11-24,17:00,2024-11-24T17:00:00Z,Cornella,Terrassa,0:0,0:1,0,1,1,A,65,65
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-11-24,16:00,2024-11-24T16:00:00Z,Lleida,Som Maresme,0:0,1:1,1,1,2,D,64,"64,74"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-11-24,11:00,2024-11-24T11:00:00Z,Andratx,Torrent,0:1,0:1,0,1,1,A,30,30
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-11-24,11:00,2024-11-24T11:00:00Z,Baleares,Espanyol B,0:0,1:0,1,0,1,H,46,46
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-11-27,18:30,2024-11-27T18:30:00Z,Alzira,Sabadell,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-11-28,18:00,2024-11-28T18:00:00Z,Espanyol B,Valencia B,0:0,0:3,0,3,3,A,50,"50,60,87"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-11-30,17:00,2024-11-30T17:00:00Z,CE Europa,Olot,1:0,2:0,2,0,2,H,21,"21,87"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-11-30,18:00,2024-11-30T18:00:00Z,Torrent,SD Ibiza,1:1,4:2,4,2,6,H,5,"5,18,47,58,84,90"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-12-01,11:00,2024-12-01T11:00:00Z,Mallorca B,Alzira,0:0,1:1,1,1,2,D,46,"46,51"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-12-01,16:00,2024-12-01T16:00:00Z,Valencia B,Lleida,0:1,1:1,1,1,2,D,23,"23,71"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-12-01,17:00,2024-12-01T17:00:00Z,Terrassa,Sant Andreu,0:0,0:1,0,1,1,A,87,87
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-12-01,11:00,2024-12-01T11:00:00Z,Som Maresme,Cornella,1:2,2:3,2,3,5,A,12,"12,15,23,78,81"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-12-01,11:00,2024-12-01T11:00:00Z,Pena Deportiva,Sabadell,1:0,1:1,1,1,2,D,10,"10,86"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-12-01,11:00,2024-12-01T11:00:00Z,Ilicitano,Baleares,2:2,2:3,2,3,5,A,7,"7,14,30,35,84"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-12-01,11:00,2024-12-01T11:00:00Z,Espanyol B,Andratx,1:0,1:0,1,0,1,H,36,36
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-12-08,11:00,2024-12-08T11:00:00Z,Baleares,Andratx,0:0,0:1,0,1,1,A,64,64
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-12-08,16:00,2024-12-08T16:00:00Z,Sabadell,Terrassa,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-12-08,11:00,2024-12-08T11:00:00Z,Olot,Pena Deportiva,2:0,2:0,2,0,2,H,27,"27,41"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-12-08,16:00,2024-12-08T16:00:00Z,Lleida,Torrent,1:0,1:1,1,1,2,D,24,"24,72"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-12-08,11:00,2024-12-08T11:00:00Z,Ilicitano,Mallorca B,1:0,3:0,3,0,3,H,30,"30,48,60"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-12-08,10:30,2024-12-08T10:30:00Z,Cornella,Valencia B,1:0,1:1,1,1,2,D,8,"8,64"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-12-08,16:30,2024-12-08T16:30:00Z,Alzira,CE Europa,0:0,1:0,1,0,1,H,93,93
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-12-08,11:00,2024-12-08T11:00:00Z,SD Ibiza,Espanyol B,1:1,1:1,1,1,2,D,15,"15,36"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-12-08,17:00,2024-12-08T17:00:00Z,Sant Andreu,Som Maresme,1:0,3:0,3,0,3,H,11,"11,52,80"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-12-11,18:30,2024-12-11T18:30:00Z,Torrent,Espanyol B,0:1,1:2,1,2,3,A,5,"5,90,93"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-12-11,19:30,2024-12-11T19:30:00Z,CE Europa,Sant Andreu,3:4,4:6,4,6,10,A,3,"3,7,9,24,33,40,47,50,58,72"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-12-14,18:30,2024-12-14T18:30:00Z,Baleares,Mallorca B,2:0,3:0,3,0,3,H,2,"2,17,65"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-12-14,17:00,2024-12-14T17:00:00Z,Valencia B,Sant Andreu,1:2,2:3,2,3,5,A,4,"4,39,41,55,93"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-12-14,17:00,2024-12-14T17:00:00Z,Terrassa,Olot,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-12-14,17:30,2024-12-14T17:30:00Z,CE Europa,Ilicitano,2:1,2:1,2,1,3,H,11,"11,27,42"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-12-15,11:00,2024-12-15T11:00:00Z,Andratx,SD Ibiza,2:0,2:0,2,0,2,H,38,"38,42"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-12-15,16:00,2024-12-15T16:00:00Z,Espanyol B,Lleida,1:0,1:0,1,0,1,H,3,3
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-12-15,16:00,2024-12-15T16:00:00Z,Torrent,Cornella,0:0,0:1,0,1,1,A,93,93
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-12-15,17:00,2024-12-15T17:00:00Z,Som Maresme,Sabadell,1:1,1:1,1,1,2,D,1,"1,14"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-12-15,11:00,2024-12-15T11:00:00Z,Pena Deportiva,Alzira,0:0,0:1,0,1,1,A,94,94
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-12-21,11:00,2024-12-21T11:00:00Z,Ilicitano,Pena Deportiva,1:0,2:1,2,1,3,H,19,"19,48,56"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-12-21,11:00,2024-12-21T11:00:00Z,Mallorca B,CE Europa,0:2,0:2,0,2,2,A,37,"37,48"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-12-21,16:30,2024-12-21T16:30:00Z,Alzira,Terrassa,0:1,0:2,0,2,2,A,42,"42,66"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-12-22,11:00,2024-12-22T11:00:00Z,SD Ibiza,Baleares,0:1,0:1,0,1,1,A,16,16
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-12-22,16:00,2024-12-22T16:00:00Z,Olot,Som Maresme,1:2,2:2,2,2,4,D,23,"23,44,48,70"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-12-22,11:00,2024-12-22T11:00:00Z,Lleida,Andratx,1:0,3:0,3,0,3,H,28,"28,49,69"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-12-22,18:45,2024-12-22T18:45:00Z,Cornella,Espanyol B,0:0,0:1,0,1,1,A,81,81
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-12-22,16:00,2024-12-22T16:00:00Z,Sabadell,Valencia B,1:1,1:1,1,1,2,D,28,"28,47"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2024-12-22,16:00,2024-12-22T16:00:00Z,Sant Andreu,Torrent,2:0,4:0,4,0,4,H,28,"28,42,47,68"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-01-11,11:00,2025-01-11T11:00:00Z,Ilicitano,Terrassa,0:0,0:1,0,1,1,A,90,90
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-01-12,16:00,2025-01-12T16:00:00Z,Sabadell,Torrent,0:1,0:1,0,1,1,A,24,24
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-01-12,16:00,2025-01-12T16:00:00Z,Olot,Valencia B,0:1,0:1,0,1,1,A,5,5
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-01-12,11:00,2025-01-12T11:00:00Z,Mallorca B,Pena Deportiva,1:0,1:0,1,0,1,H,18,18
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-01-12,11:00,2025-01-12T11:00:00Z,Lleida,SD Ibiza,2:1,2:2,2,2,4,D,23,"23,39,45,81"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-01-12,11:30,2025-01-12T11:30:00Z,Cornella,Andratx,1:1,2:1,2,1,3,H,33,"33,36,53"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-01-12,11:00,2025-01-12T11:00:00Z,CE Europa,Baleares,1:0,3:1,3,1,4,H,38,"38,68,80,90"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-01-12,16:00,2025-01-12T16:00:00Z,Alzira,Som Maresme,1:1,1:1,1,1,2,D,17,"17,31"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-01-12,16:00,2025-01-12T16:00:00Z,Sant Andreu,Espanyol B,1:0,1:2,1,2,3,A,19,"19,60,70"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-01-18,17:00,2025-01-18T17:00:00Z,Baleares,Lleida,0:0,1:1,1,1,2,D,56,"56,95"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-01-18,16:00,2025-01-18T16:00:00Z,Valencia B,Alzira,1:2,4:2,4,2,6,H,7,"7,15,17,65,70,96"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-01-19,11:00,2025-01-19T11:00:00Z,Torrent,Olot,1:0,2:1,2,1,3,H,25,"25,46,61"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-01-19,16:00,2025-01-19T16:00:00Z,Som Maresme,Ilicitano,0:0,0:1,0,1,1,A,91,91
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-01-19,11:00,2025-01-19T11:00:00Z,SD Ibiza,Cornella,0:0,0:1,0,1,1,A,51,51
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-01-19,11:00,2025-01-19T11:00:00Z,Pena Deportiva,CE Europa,1:0,1:2,1,2,3,A,31,"31,58,66"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-01-19,15:00,2025-01-19T15:00:00Z,Espanyol B,Sabadell,1:1,1:2,1,2,3,A,2,"2,19,73"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-01-19,11:00,2025-01-19T11:00:00Z,Andratx,Sant Andreu,1:1,1:1,1,1,2,D,1,"1,36"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-01-19,11:00,2025-01-19T11:00:00Z,Terrassa,Mallorca B,2:0,2:0,2,0,2,H,6,"6,23"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-01-25,15:00,2025-01-25T15:00:00Z,Ilicitano,Valencia B,1:0,2:0,2,0,2,H,2,"2,47"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-01-26,11:00,2025-01-26T11:00:00Z,Mallorca B,Som Maresme,0:1,0:1,0,1,1,A,31,31
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-01-26,11:00,2025-01-26T11:00:00Z,Sant Andreu,SD Ibiza,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-01-26,11:00,2025-01-26T11:00:00Z,Sabadell,Andratx,1:0,1:1,1,1,2,D,20,"20,60"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-01-26,11:00,2025-01-26T11:00:00Z,Pena Deportiva,Baleares,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-01-26,16:00,2025-01-26T16:00:00Z,Olot,Espanyol B,0:0,2:2,2,2,4,D,48,"48,61,67,69"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-01-26,17:00,2025-01-26T17:00:00Z,Cornella,Lleida,0:0,1:1,1,1,2,D,47,"47,70"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-01-26,16:00,2025-01-26T16:00:00Z,CE Europa,Terrassa,1:0,1:0,1,0,1,H,11,11
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-01-26,16:00,2025-01-26T16:00:00Z,Alzira,Torrent,0:1,0:1,0,1,1,A,10,10
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-02-02,11:00,2025-02-02T11:00:00Z,SD Ibiza,Sabadell,1:0,1:0,1,0,1,H,35,35
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-02-02,11:00,2025-02-02T11:00:00Z,Torrent,Ilicitano,0:0,2:0,2,0,2,H,57,"57,60"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-02-02,16:00,2025-02-02T16:00:00Z,Espanyol B,Alzira,4:0,4:1,4,1,5,H,1,"1,9,18,38,77"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-02-02,10:00,2025-02-02T10:00:00Z,Valencia B,Mallorca B,2:0,2:0,2,0,2,H,30,"30,44"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-02-02,11:00,2025-02-02T11:00:00Z,Baleares,Cornella,0:1,1:1,1,1,2,D,26,"26,50"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-02-02,11:00,2025-02-02T11:00:00Z,Andratx,Olot,0:1,0:1,0,1,1,A,39,39
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-02-02,16:00,2025-02-02T16:00:00Z,Lleida,Sant Andreu,0:2,2:2,2,2,4,D,30,"30,40,52,73"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-02-02,11:00,2025-02-02T11:00:00Z,Terrassa,Pena Deportiva,0:0,1:0,1,0,1,H,80,80
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-02-02,11:30,2025-02-02T11:30:00Z,Som Maresme,CE Europa,0:1,0:2,0,2,2,A,39,"39,68"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-02-08,15:00,2025-02-08T15:00:00Z,Ilicitano,Espanyol B,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-02-09,11:00,2025-02-09T11:00:00Z,Olot,SD Ibiza,1:0,1:1,1,1,2,D,44,"44,72"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-02-09,11:00,2025-02-09T11:00:00Z,Terrassa,Baleares,1:0,1:1,1,1,2,D,43,"43,91"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-02-09,17:00,2025-02-09T17:00:00Z,Sabadell,Lleida,1:1,1:1,1,1,2,D,24,"24,27"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-02-09,17:00,2025-02-09T17:00:00Z,Sant Andreu,Cornella,2:0,4:0,4,0,4,H,28,"28,44,69,82"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-02-09,11:00,2025-02-09T11:00:00Z,Alzira,Andratx,0:0,1:2,1,2,3,A,49,"49,64,95"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-02-09,11:00,2025-02-09T11:00:00Z,Pena Deportiva,Som Maresme,1:1,3:1,3,1,4,H,37,"37,45,51,58"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-02-09,11:00,2025-02-09T11:00:00Z,Mallorca B,Torrent,1:1,2:3,2,3,5,A,14,"14,37,50,70,91"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-02-09,11:00,2025-02-09T11:00:00Z,CE Europa,Valencia B,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-02-16,10:30,2025-02-16T10:30:00Z,Valencia B,Pena Deportiva,1:0,2:0,2,0,2,H,19,"19,84"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-02-16,17:00,2025-02-16T17:00:00Z,Lleida,Olot,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-02-16,10:00,2025-02-16T10:00:00Z,Espanyol B,Mallorca B,1:0,2:1,2,1,3,H,18,"18,66,84"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-02-16,17:00,2025-02-16T17:00:00Z,Cornella,Sabadell,1:0,2:2,2,2,4,D,36,"36,66,85,97"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-02-16,11:00,2025-02-16T11:00:00Z,Baleares,Sant Andreu,1:0,1:1,1,1,2,D,36,"36,73"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-02-16,11:00,2025-02-16T11:00:00Z,Andratx,Ilicitano,0:2,0:5,0,5,5,A,24,"24,48,52,73,83"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-02-16,10:30,2025-02-16T10:30:00Z,SD Ibiza,Alzira,1:2,3:3,3,3,6,D,12,"12,19,47,48,52,88"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-02-16,16:00,2025-02-16T16:00:00Z,Som Maresme,Terrassa,0:0,0:1,0,1,1,A,54,54
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-02-16,11:00,2025-02-16T11:00:00Z,Torrent,CE Europa,0:1,1:1,1,1,2,D,25,"25,72"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-02-22,11:00,2025-02-22T11:00:00Z,Mallorca B,Andratx,0:1,0:1,0,1,1,A,17,17
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-02-23,11:00,2025-02-23T11:00:00Z,Terrassa,Valencia B,0:1,1:2,1,2,3,A,35,"35,55,62"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-02-23,11:00,2025-02-23T11:00:00Z,Som Maresme,Baleares,0:1,0:2,0,2,2,A,41,"41,84"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-02-23,15:30,2025-02-23T15:30:00Z,Olot,Cornella,1:0,1:0,1,0,1,H,35,35
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-02-23,11:00,2025-02-23T11:00:00Z,Ilicitano,SD Ibiza,0:0,0:1,0,1,1,A,75,75
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-02-23,17:00,2025-02-23T17:00:00Z,Sabadell,Sant Andreu,0:1,0:4,0,4,4,A,36,"36,51,68,72"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-02-23,11:30,2025-02-23T11:30:00Z,CE Europa,Espanyol B,2:1,2:1,2,1,3,H,3,"3,24,41"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-02-23,11:00,2025-02-23T11:00:00Z,Pena Deportiva,Torrent,0:0,1:1,1,1,2,D,62,"62,90"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-02-23,16:00,2025-02-23T16:00:00Z,Alzira,Lleida,1:0,1:4,1,4,5,A,23,"23,48,68,71,92"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-03-01,15:00,2025-03-01T15:00:00Z,Andratx,CE Europa,1:0,2:1,2,1,3,H,18,"18,93,95"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-03-01,16:00,2025-03-01T16:00:00Z,Valencia B,Som Maresme,0:0,2:0,2,0,2,H,66,"66,80"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-03-02,11:00,2025-03-02T11:00:00Z,Torrent,Terrassa,0:0,1:0,1,0,1,H,89,89
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-03-02,10:30,2025-03-02T10:30:00Z,Espanyol B,Pena Deportiva,0:1,1:1,1,1,2,D,30,"30,88"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-03-02,16:00,2025-03-02T16:00:00Z,Lleida,Ilicitano,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-03-02,11:00,2025-03-02T11:00:00Z,SD Ibiza,Mallorca B,2:1,2:1,2,1,3,H,8,"8,17,34"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-03-02,11:00,2025-03-02T11:00:00Z,Baleares,Sabadell,0:0,1:0,1,0,1,H,57,57
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-03-02,17:00,2025-03-02T17:00:00Z,Sant Andreu,Olot,2:0,3:0,3,0,3,H,8,"8,19,78"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-03-02,11:30,2025-03-02T11:30:00Z,Cornella,Alzira,1:1,1:1,1,1,2,D,12,"12,30"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-03-08,11:00,2025-03-08T11:00:00Z,Valencia B,Baleares,0:0,0:1,0,1,1,A,56,56
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-03-09,16:00,2025-03-09T16:00:00Z,Alzira,Sant Andreu,0:0,0:1,0,1,1,A,52,52
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-03-09,11:00,2025-03-09T11:00:00Z,Mallorca B,Lleida,1:0,1:1,1,1,2,D,8,"8,79"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-03-09,17:00,2025-03-09T17:00:00Z,Olot,Sabadell,0:1,0:1,0,1,1,A,12,12
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-03-09,11:00,2025-03-09T11:00:00Z,Pena Deportiva,Andratx,1:1,1:3,1,3,4,A,9,"9,38,81,95"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-03-09,16:00,2025-03-09T16:00:00Z,Som Maresme,Torrent,0:0,1:1,1,1,2,D,65,"65,92"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-03-09,11:00,2025-03-09T11:00:00Z,Terrassa,Espanyol B,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-03-09,11:00,2025-03-09T11:00:00Z,Ilicitano,Cornella,2:2,4:3,4,3,7,H,2,"2,11,13,30,47,60,92"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-03-09,11:00,2025-03-09T11:00:00Z,CE Europa,SD Ibiza,0:1,2:1,2,1,3,H,25,"25,65,93"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-03-15,17:00,2025-03-15T17:00:00Z,Torrent,Valencia B,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-03-15,17:30,2025-03-15T17:30:00Z,Espanyol B,Som Maresme,1:0,3:1,3,1,4,H,18,"18,51,80,89"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-03-16,11:00,2025-03-16T11:00:00Z,Andratx,Terrassa,0:0,1:0,1,0,1,H,76,76
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-03-16,11:00,2025-03-16T11:00:00Z,SD Ibiza,Pena Deportiva,1:1,2:1,2,1,3,H,8,"8,32,70"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-03-16,17:00,2025-03-16T17:00:00Z,Sant Andreu,Ilicitano,0:2,1:2,1,2,3,A,15,"15,33,65"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-03-16,16:00,2025-03-16T16:00:00Z,Sabadell,Alzira,3:0,4:0,4,0,4,H,11,"11,17,37,58"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-03-16,16:00,2025-03-16T16:00:00Z,Lleida,CE Europa,0:1,0:1,0,1,1,A,9,9
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-03-16,10:30,2025-03-16T10:30:00Z,Cornella,Mallorca B,2:0,3:2,3,2,5,H,11,"11,19,61,63,67"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-03-16,11:00,2025-03-16T11:00:00Z,Baleares,Olot,1:0,2:2,2,2,4,D,40,"40,51,73,90"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-03-22,11:00,2025-03-22T11:00:00Z,Ilicitano,Sabadell,2:2,2:3,2,3,5,A,15,"15,24,33,48,55"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-03-22,17:00,2025-03-22T17:00:00Z,Valencia B,Espanyol B,0:1,2:1,2,1,3,H,46,"46,57,77"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-03-23,11:00,2025-03-23T11:00:00Z,Terrassa,SD Ibiza,0:0,0:2,0,2,2,A,68,"68,87"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-03-23,11:00,2025-03-23T11:00:00Z,Torrent,Baleares,0:0,0:1,0,1,1,A,81,81
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-03-23,11:00,2025-03-23T11:00:00Z,Pena Deportiva,Lleida,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-03-23,11:00,2025-03-23T11:00:00Z,Mallorca B,Sant Andreu,0:0,1:3,1,3,4,A,48,"48,55,59,70"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-03-23,11:00,2025-03-23T11:00:00Z,CE Europa,Cornella,0:0,1:0,1,0,1,H,70,70
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-03-23,11:00,2025-03-23T11:00:00Z,Som Maresme,Andratx,0:1,0:2,0,2,2,A,34,"34,96"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-03-23,16:00,2025-03-23T16:00:00Z,Alzira,Olot,1:1,1:2,1,2,3,A,34,"34,42,52"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-03-30,15:00,2025-03-30T15:00:00Z,Espanyol B,Torrent,3:1,3:2,3,2,5,H,2,"2,18,39,42,68"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-03-30,10:00,2025-03-30T10:00:00Z,SD Ibiza,Som Maresme,1:0,3:0,3,0,3,H,21,"21,55,70"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-03-30,17:15,2025-03-30T17:15:00Z,Sant Andreu,CE Europa,0:1,1:1,1,1,2,D,27,"27,62"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-03-30,10:00,2025-03-30T10:00:00Z,Sabadell,Mallorca B,1:0,4:0,4,0,4,H,15,"15,61,64,77"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-03-30,10:00,2025-03-30T10:00:00Z,Olot,Ilicitano,0:0,1:0,1,0,1,H,83,83
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-03-30,16:00,2025-03-30T16:00:00Z,Lleida,Terrassa,0:1,0:3,0,3,3,A,23,"23,81,87"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-03-30,09:45,2025-03-30T09:45:00Z,Cornella,Pena Deportiva,1:1,4:2,4,2,6,H,8,"8,35,71,85,86,89"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-03-30,10:00,2025-03-30T10:00:00Z,Baleares,Alzira,2:0,3:0,3,0,3,H,31,"31,42,77"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-03-30,10:00,2025-03-30T10:00:00Z,Andratx,Valencia B,1:0,1:0,1,0,1,H,18,18
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-04-05,14:00,2025-04-05T14:00:00Z,Ilicitano,Alzira,0:0,1:0,1,0,1,H,60,60
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-04-06,10:00,2025-04-06T10:00:00Z,Torrent,Andratx,2:0,3:1,3,1,4,H,6,"6,8,66,75"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-04-06,15:00,2025-04-06T15:00:00Z,Terrassa,Cornella,0:0,1:0,1,0,1,H,54,54
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-04-06,15:00,2025-04-06T15:00:00Z,Som Maresme,Lleida,0:0,0:1,0,1,1,A,72,72
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-04-06,10:00,2025-04-06T10:00:00Z,Mallorca B,Olot,0:0,0:1,0,1,1,A,53,53
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-04-06,10:00,2025-04-06T10:00:00Z,Espanyol B,Baleares,0:1,0:1,0,1,1,A,1,1
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-04-06,10:00,2025-04-06T10:00:00Z,Pena Deportiva,Sant Andreu,0:0,2:2,2,2,4,D,48,"48,54,71,96"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-04-06,10:00,2025-04-06T10:00:00Z,Valencia B,SD Ibiza,0:1,1:2,1,2,3,A,30,"30,69,78"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-04-06,10:30,2025-04-06T10:30:00Z,CE Europa,Sabadell,1:0,2:1,2,1,3,H,33,"33,51,85"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-04-13,10:00,2025-04-13T10:00:00Z,Sabadell,Pena Deportiva,1:0,1:0,1,0,1,H,4,4
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-04-13,15:00,2025-04-13T15:00:00Z,Olot,CE Europa,0:0,0:1,0,1,1,A,84,84
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-04-13,16:00,2025-04-13T16:00:00Z,Lleida,Valencia B,0:0,2:2,2,2,4,D,47,"47,61,75,87"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-04-13,10:30,2025-04-13T10:30:00Z,Cornella,Som Maresme,2:1,2:1,2,1,3,H,16,"16,24,49"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-04-13,11:00,2025-04-13T11:00:00Z,Baleares,Ilicitano,0:1,1:1,1,1,2,D,51,"51,72"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-04-13,10:00,2025-04-13T10:00:00Z,Andratx,Espanyol B,1:0,1:0,1,0,1,H,34,34
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-04-13,10:00,2025-04-13T10:00:00Z,Alzira,Mallorca B,0:1,0:3,0,3,3,A,6,"6,66,75"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-04-13,16:00,2025-04-13T16:00:00Z,Sant Andreu,Terrassa,0:0,3:1,3,1,4,H,67,"67,77,82,90"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-04-13,10:00,2025-04-13T10:00:00Z,SD Ibiza,Torrent,1:2,1:3,1,3,4,A,16,"16,41,43,97"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-04-19,14:00,2025-04-19T14:00:00Z,Andratx,Baleares,1:0,2:2,2,2,4,D,20,"20,55,68,96"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-04-19,18:00,2025-04-19T18:00:00Z,CE Europa,Alzira,2:0,4:0,4,0,4,H,37,"37,44,87,89"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-04-20,10:00,2025-04-20T10:00:00Z,Pena Deportiva,Olot,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-04-20,16:00,2025-04-20T16:00:00Z,Som Maresme,Sant Andreu,0:3,1:5,1,5,6,A,7,"7,13,18,49,89,90"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-04-20,10:00,2025-04-20T10:00:00Z,Espanyol B,SD Ibiza,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-04-20,10:00,2025-04-20T10:00:00Z,Torrent,Lleida,0:0,1:0,1,0,1,H,86,86
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-04-20,15:00,2025-04-20T15:00:00Z,Valencia B,Cornella,1:0,3:1,3,1,4,H,46,"46,74,85,91"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-04-20,16:30,2025-04-20T16:30:00Z,Terrassa,Sabadell,1:0,2:0,2,0,2,H,48,"48,64"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-04-20,11:00,2025-04-20T11:00:00Z,Mallorca B,Ilicitano,0:0,2:0,2,0,2,H,63,"63,93"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-04-27,10:00,2025-04-27T10:00:00Z,Cornella,Torrent,0:0,2:1,2,1,3,H,65,"65,68,85"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-04-27,10:00,2025-04-27T10:00:00Z,SD Ibiza,Andratx,0:1,0:2,0,2,2,A,23,"23,61"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-04-27,10:00,2025-04-27T10:00:00Z,Sant Andreu,Valencia B,1:2,2:3,2,3,5,A,21,"21,27,39,71,86"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-04-27,10:00,2025-04-27T10:00:00Z,Sabadell,Som Maresme,3:0,5:0,5,0,5,H,23,"23,25,34,55,63"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-04-27,10:00,2025-04-27T10:00:00Z,Olot,Terrassa,2:2,5:2,5,2,7,H,24,"24,32,40,42,66,78,88"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-04-27,10:00,2025-04-27T10:00:00Z,Mallorca B,Baleares,0:1,0:3,0,3,3,A,28,"28,48,79"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-04-27,10:00,2025-04-27T10:00:00Z,Lleida,Espanyol B,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-04-27,10:00,2025-04-27T10:00:00Z,Ilicitano,CE Europa,0:1,0:1,0,1,1,A,9,9
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-04-27,10:00,2025-04-27T10:00:00Z,Alzira,Pena Deportiva,0:1,0:2,0,2,2,A,34,"34,58"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-05-04,10:00,2025-05-04T10:00:00Z,Terrassa,Alzira,0:0,3:0,3,0,3,H,54,"54,57,90"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-05-04,10:00,2025-05-04T10:00:00Z,Andratx,Lleida,2:0,3:1,3,1,4,H,22,"22,24,74,90"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-05-04,10:00,2025-05-04T10:00:00Z,Torrent,Sant Andreu,2:1,2:1,2,1,3,H,3,"3,17,48"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-05-04,10:00,2025-05-04T10:00:00Z,CE Europa,Mallorca B,2:0,5:0,5,0,5,H,26,"26,28,51,73,82"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-05-04,10:00,2025-05-04T10:00:00Z,Baleares,SD Ibiza,1:0,2:0,2,0,2,H,20,"20,72"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-05-04,10:00,2025-05-04T10:00:00Z,Valencia B,Sabadell,0:1,0:3,0,3,3,A,3,"3,58,93"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-05-04,10:00,2025-05-04T10:00:00Z,Pena Deportiva,Ilicitano,0:1,1:1,1,1,2,D,13,"13,92"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-05-04,10:00,2025-05-04T10:00:00Z,Som Maresme,Olot,1:1,2:3,2,3,5,A,22,"22,37,52,86,89"
+segunda3,Segunda Division B - Group 3,Spain,2024-2025,2025-05-04,10:00,2025-05-04T10:00:00Z,Espanyol B,Cornella,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-09-06,16:30,2025-09-06T16:30:00Z,Barbastro,Olot,1:0,1:1,1,1,2,D,43,"43,90"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-09-06,18:00,2025-09-06T18:00:00Z,Baleares,Castellon B,3:0,3:0,3,0,3,H,21,"21,33,47"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-09-06,15:00,2025-09-06T15:00:00Z,Poblense,Espanyol B,0:0,1:0,1,0,1,H,68,68
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-09-06,16:00,2025-09-06T16:00:00Z,Andratx,Sant Andreu,0:0,1:0,1,0,1,H,55,55
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-09-07,16:45,2025-09-07T16:45:00Z,Reus FCR,Girona B,0:0,1:0,1,0,1,H,56,56
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-09-07,10:00,2025-09-07T10:00:00Z,Barcelona B,Porreres,0:0,2:0,2,0,2,H,91,"91,94"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-09-07,17:00,2025-09-07T17:00:00Z,Alcoyano,Valencia B,0:1,2:2,2,2,4,D,32,"32,57,65,68"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-09-07,10:00,2025-09-07T10:00:00Z,SD Ibiza,Terrassa,1:0,1:0,1,0,1,H,4,4
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-09-07,16:00,2025-09-07T16:00:00Z,Atletic Lleida,Torrent,1:1,2:2,2,2,4,D,7,"7,45,84,96"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-09-13,16:00,2025-09-13T16:00:00Z,Andratx,Barcelona B,2:1,2:1,2,1,3,H,3,"3,11,16"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-09-13,14:00,2025-09-13T14:00:00Z,Castellon B,Reus FCR,1:0,3:1,3,1,4,H,16,"16,46,49,94"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-09-14,10:00,2025-09-14T10:00:00Z,Valencia B,Baleares,0:2,0:2,0,2,2,A,30,"30,35"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-09-14,15:00,2025-09-14T15:00:00Z,Sant Andreu,Alcoyano,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-09-14,10:00,2025-09-14T10:00:00Z,Girona B,Poblense,0:0,1:0,1,0,1,H,82,82
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-09-14,10:00,2025-09-14T10:00:00Z,Olot,SD Ibiza,1:0,1:0,1,0,1,H,19,19
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-09-14,16:00,2025-09-14T16:00:00Z,Terrassa,Torrent,0:0,1:0,1,0,1,H,75,75
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-09-14,10:00,2025-09-14T10:00:00Z,Porreres,Atletic Lleida,0:0,1:1,1,1,2,D,68,"68,74"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-09-14,15:00,2025-09-14T15:00:00Z,Espanyol B,Barbastro,0:0,1:1,1,1,2,D,53,"53,84"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-09-20,16:30,2025-09-20T16:30:00Z,Barbastro,Valencia B,1:1,2:1,2,1,3,H,11,"11,38,55"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-09-20,16:30,2025-09-20T16:30:00Z,Baleares,Sant Andreu,1:2,2:4,2,4,6,A,13,"13,15,49,50,86,94"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-09-21,16:00,2025-09-21T16:00:00Z,Atletic Lleida,Terrassa,1:1,2:2,2,2,4,D,19,"19,45,47,89"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-09-21,10:00,2025-09-21T10:00:00Z,Alcoyano,Andratx,0:0,1:0,1,0,1,H,80,80
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-09-21,10:00,2025-09-21T10:00:00Z,Poblense,Olot,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-09-21,10:00,2025-09-21T10:00:00Z,Torrent,Girona B,1:0,1:1,1,1,2,D,1,"1,73"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-09-21,10:00,2025-09-21T10:00:00Z,SD Ibiza,Porreres,0:1,1:1,1,1,2,D,32,"32,94"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-09-21,16:30,2025-09-21T16:30:00Z,Reus FCR,Espanyol B,0:0,3:2,3,2,5,H,61,"61,64,66,78,84"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-09-22,17:00,2025-09-22T17:00:00Z,Barcelona B,Castellon B,2:0,4:0,4,0,4,H,10,"10,34,62,91"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-09-28,10:00,2025-09-28T10:00:00Z,Porreres,Torrent,0:0,1:0,1,0,1,H,82,82
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-09-28,10:00,2025-09-28T10:00:00Z,Andratx,Poblense,1:2,1:3,1,3,4,A,18,"18,20,24,94"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-09-28,10:00,2025-09-28T10:00:00Z,Castellon B,Alcoyano,1:1,4:1,4,1,5,H,20,"20,30,62,75,90"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-09-28,10:00,2025-09-28T10:00:00Z,Valencia B,Reus FCR,0:2,1:3,1,3,4,A,1,"1,48,53,66"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-09-28,11:00,2025-09-28T11:00:00Z,Barbastro,Baleares,0:0,0:2,0,2,2,A,55,"55,90"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-09-28,18:45,2025-09-28T18:45:00Z,Sant Andreu,Barcelona B,0:0,0:1,0,1,1,A,83,83
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-09-28,10:00,2025-09-28T10:00:00Z,Espanyol B,SD Ibiza,2:1,2:2,2,2,4,D,17,"17,41,46,94"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-09-28,16:00,2025-09-28T16:00:00Z,Olot,Atletic Lleida,0:0,2:1,2,1,3,H,60,"60,72,80"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-09-28,10:00,2025-09-28T10:00:00Z,Girona B,Terrassa,1:1,4:2,4,2,6,H,11,"11,17,46,73,86,90"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-10-04,15:00,2025-10-04T15:00:00Z,Torrent,Espanyol B,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-10-04,18:00,2025-10-04T18:00:00Z,Reus FCR,Andratx,1:0,2:1,2,1,3,H,33,"33,53,71"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-10-05,10:00,2025-10-05T10:00:00Z,Poblense,Sant Andreu,0:0,1:0,1,0,1,H,72,72
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-10-05,15:30,2025-10-05T15:30:00Z,Alcoyano,Barbastro,1:0,1:0,1,0,1,H,30,30
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-10-05,10:00,2025-10-05T10:00:00Z,Valencia B,Castellon B,1:2,3:3,3,3,6,D,17,"17,25,38,60,64,94"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-10-05,10:00,2025-10-05T10:00:00Z,Terrassa,Porreres,1:0,2:1,2,1,3,H,19,"19,48,64"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-10-05,16:30,2025-10-05T16:30:00Z,Baleares,SD Ibiza,0:0,1:0,1,0,1,H,65,65
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-10-05,16:00,2025-10-05T16:00:00Z,Atletic Lleida,Girona B,0:0,1:1,1,1,2,D,58,"58,74"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-10-05,10:00,2025-10-05T10:00:00Z,Barcelona B,Olot,1:0,2:0,2,0,2,H,3,"3,82"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-10-11,15:00,2025-10-11T15:00:00Z,Barbastro,Torrent,0:1,2:1,2,1,3,H,36,"36,88,90"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-10-11,16:00,2025-10-11T16:00:00Z,Barcelona B,Reus FCR,2:0,4:2,4,2,6,H,12,"12,42,46,60,78,95"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-10-12,10:00,2025-10-12T10:00:00Z,Girona B,Porreres,0:0,1:0,1,0,1,H,53,53
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-10-12,16:00,2025-10-12T16:00:00Z,Sant Andreu,Valencia B,2:1,3:2,3,2,5,H,23,"23,26,32,58,63"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-10-12,09:30,2025-10-12T09:30:00Z,Alcoyano,Poblense,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-10-12,10:00,2025-10-12T10:00:00Z,Andratx,Baleares,0:0,1:0,1,0,1,H,55,55
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-10-12,16:00,2025-10-12T16:00:00Z,Espanyol B,Atletic Lleida,0:0,1:0,1,0,1,H,58,58
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-10-12,10:00,2025-10-12T10:00:00Z,Castellon B,SD Ibiza,2:1,2:1,2,1,3,H,10,"10,26,34"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-10-12,16:00,2025-10-12T16:00:00Z,Olot,Terrassa,1:0,1:1,1,1,2,D,38,"38,64"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-10-19,15:00,2025-10-19T15:00:00Z,Atletic Lleida,Barcelona B,1:1,3:2,3,2,5,H,7,"7,37,48,51,60"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-10-19,10:00,2025-10-19T10:00:00Z,Porreres,Barbastro,0:0,0:1,0,1,1,A,74,74
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-10-19,15:00,2025-10-19T15:00:00Z,Reus FCR,Sant Andreu,0:0,1:2,1,2,3,A,62,"62,80,93"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-10-19,10:00,2025-10-19T10:00:00Z,Torrent,Olot,1:0,1:0,1,0,1,H,34,34
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-10-19,10:00,2025-10-19T10:00:00Z,Girona B,Andratx,1:0,1:0,1,0,1,H,44,44
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-10-19,10:00,2025-10-19T10:00:00Z,SD Ibiza,Valencia B,1:0,1:2,1,2,3,A,7,"7,67,71"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-10-19,10:00,2025-10-19T10:00:00Z,Poblense,Castellon B,3:1,3:2,3,2,5,H,8,"8,19,28,30,81"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-10-19,16:00,2025-10-19T16:00:00Z,Terrassa,Espanyol B,1:2,1:4,1,4,5,A,7,"7,15,21,62,85"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-10-19,10:00,2025-10-19T10:00:00Z,Baleares,Alcoyano,0:1,1:1,1,1,2,D,23,"23,93"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-10-25,17:00,2025-10-25T17:00:00Z,Sant Andreu,Torrent,2:1,3:2,3,2,5,H,14,"14,24,38,88,90"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-10-25,14:00,2025-10-25T14:00:00Z,Castellon B,Terrassa,0:2,3:3,3,3,6,D,10,"10,45,52,68,84,93"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-10-26,11:00,2025-10-26T11:00:00Z,Alcoyano,Reus FCR,0:0,0:1,0,1,1,A,88,88
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-10-26,11:00,2025-10-26T11:00:00Z,Barcelona B,Poblense,1:2,2:2,2,2,4,D,5,"5,10,42,81"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-10-26,11:00,2025-10-26T11:00:00Z,Olot,Girona B,0:0,2:1,2,1,3,H,51,"51,55,78"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-10-26,11:00,2025-10-26T11:00:00Z,Valencia B,Porreres,0:1,1:1,1,1,2,D,25,"25,46"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-10-26,11:00,2025-10-26T11:00:00Z,Barbastro,Atletic Lleida,0:0,1:1,1,1,2,D,74,"74,102"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-10-26,11:00,2025-10-26T11:00:00Z,Baleares,Espanyol B,1:0,1:1,1,1,2,D,45,"45,62"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-10-26,11:00,2025-10-26T11:00:00Z,Andratx,SD Ibiza,1:0,2:0,2,0,2,H,4,"4,59"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-11-02,11:00,2025-11-02T11:00:00Z,SD Ibiza,Alcoyano,1:0,1:0,1,0,1,H,26,26
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-11-02,11:00,2025-11-02T11:00:00Z,Poblense,Barbastro,1:0,1:0,1,0,1,H,33,33
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-11-02,11:00,2025-11-02T11:00:00Z,Girona B,Barcelona B,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-11-02,11:30,2025-11-02T11:30:00Z,Espanyol B,Olot,0:0,1:0,1,0,1,H,88,88
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-11-02,16:00,2025-11-02T16:00:00Z,Atletic Lleida,Castellon B,1:2,2:4,2,4,6,A,9,"9,16,45,48,68,81"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-11-02,11:00,2025-11-02T11:00:00Z,Torrent,Valencia B,1:2,2:2,2,2,4,D,27,"27,29,44,76"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-11-02,11:00,2025-11-02T11:00:00Z,Terrassa,Andratx,1:1,2:1,2,1,3,H,14,"14,36,53"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-11-02,11:00,2025-11-02T11:00:00Z,Reus FCR,Baleares,1:0,4:0,4,0,4,H,22,"22,54,79,90"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-11-02,11:00,2025-11-02T11:00:00Z,Porreres,Sant Andreu,1:0,1:0,1,0,1,H,31,31
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-11-08,15:00,2025-11-08T15:00:00Z,Castellon B,Espanyol B,0:1,1:1,1,1,2,D,42,"42,89"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-11-09,11:00,2025-11-09T11:00:00Z,Valencia B,Andratx,2:0,2:2,2,2,4,D,18,"18,21,63,87"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-11-09,11:00,2025-11-09T11:00:00Z,Baleares,Girona B,2:1,2:2,2,2,4,D,11,"11,31,33,71"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-11-09,11:00,2025-11-09T11:00:00Z,Sant Andreu,SD Ibiza,0:1,2:1,2,1,3,H,25,"25,66,86"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-11-09,11:00,2025-11-09T11:00:00Z,Olot,Porreres,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-11-09,17:00,2025-11-09T17:00:00Z,Barcelona B,Torrent,1:0,4:1,4,1,5,H,29,"29,48,50,75,84"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-11-09,10:30,2025-11-09T10:30:00Z,Reus FCR,Poblense,0:1,1:2,1,2,3,A,47,"47,47,87"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-11-09,16:00,2025-11-09T16:00:00Z,Alcoyano,Atletic Lleida,1:1,2:1,2,1,3,H,27,"27,37,53"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-11-09,11:00,2025-11-09T11:00:00Z,Barbastro,Terrassa,0:0,0:1,0,1,1,A,60,60
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-11-15,16:00,2025-11-15T16:00:00Z,Atletic Lleida,Andratx,1:2,3:2,3,2,5,H,1,"1,14,19,55,75"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-11-16,17:00,2025-11-16T17:00:00Z,Terrassa,Sant Andreu,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-11-16,16:00,2025-11-16T16:00:00Z,Olot,Alcoyano,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-11-16,11:00,2025-11-16T11:00:00Z,Porreres,Castellon B,0:1,2:3,2,3,5,A,35,"35,48,56,85,90"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-11-16,11:00,2025-11-16T11:00:00Z,Torrent,Baleares,0:1,1:2,1,2,3,A,10,"10,53,85"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-11-16,10:30,2025-11-16T10:30:00Z,SD Ibiza,Reus FCR,0:0,1:0,1,0,1,H,88,88
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-11-16,16:00,2025-11-16T16:00:00Z,Espanyol B,Barcelona B,0:0,1:0,1,0,1,H,70,70
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-11-16,11:00,2025-11-16T11:00:00Z,Girona B,Barbastro,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-11-16,11:00,2025-11-16T11:00:00Z,Poblense,Valencia B,0:0,1:0,1,0,1,H,67,67
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-11-22,15:00,2025-11-22T15:00:00Z,Valencia B,Atletic Lleida,1:0,1:0,1,0,1,H,7,7
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-11-22,18:00,2025-11-22T18:00:00Z,Barcelona B,Terrassa,1:0,1:1,1,1,2,D,40,"40,91"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-11-23,11:00,2025-11-23T11:00:00Z,Andratx,Espanyol B,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-11-23,11:00,2025-11-23T11:00:00Z,Baleares,Poblense,1:0,2:1,2,1,3,H,26,"26,69,84"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-11-23,11:00,2025-11-23T11:00:00Z,SD Ibiza,Girona B,0:0,1:0,1,0,1,H,48,48
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-11-23,11:00,2025-11-23T11:00:00Z,Alcoyano,Porreres,1:0,2:0,2,0,2,H,3,"3,60"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-11-23,11:00,2025-11-23T11:00:00Z,Castellon B,Torrent,0:2,0:2,0,2,2,A,12,"12,41"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-11-23,16:00,2025-11-23T16:00:00Z,Reus FCR,Barbastro,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-11-23,17:00,2025-11-23T17:00:00Z,Sant Andreu,Olot,0:1,1:1,1,1,2,D,32,"32,80"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-11-29,18:00,2025-11-29T18:00:00Z,Atletic Lleida,Baleares,0:0,0:1,0,1,1,A,50,50
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-11-30,16:00,2025-11-30T16:00:00Z,Olot,Castellon B,2:0,2:0,2,0,2,H,15,"15,44"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-11-30,11:00,2025-11-30T11:00:00Z,Girona B,Sant Andreu,2:0,2:1,2,1,3,H,25,"25,48,96"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-11-30,11:00,2025-11-30T11:00:00Z,Poblense,SD Ibiza,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-11-30,11:00,2025-11-30T11:00:00Z,Barbastro,Barcelona B,0:0,0:2,0,2,2,A,61,"61,91"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-11-30,11:00,2025-11-30T11:00:00Z,Espanyol B,Valencia B,0:1,1:1,1,1,2,D,1,"1,85"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-11-30,11:00,2025-11-30T11:00:00Z,Torrent,Andratx,0:0,2:2,2,2,4,D,49,"49,55,61,95"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-11-30,16:00,2025-11-30T16:00:00Z,Terrassa,Alcoyano,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-11-30,11:00,2025-11-30T11:00:00Z,Porreres,Reus FCR,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-12-06,15:00,2025-12-06T15:00:00Z,Castellon B,Barbastro,0:1,1:3,1,3,4,A,6,"6,51,58,68"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-12-06,16:00,2025-12-06T16:00:00Z,Alcoyano,Barcelona B,1:0,3:2,3,2,5,H,36,"36,64,70,82,93"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-12-06,15:30,2025-12-06T15:30:00Z,Poblense,Atletic Lleida,2:0,3:0,3,0,3,H,39,"39,44,79"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-12-07,10:00,2025-12-07T10:00:00Z,Valencia B,Girona B,0:0,1:0,1,0,1,H,53,53
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-12-07,16:00,2025-12-07T16:00:00Z,Reus FCR,Terrassa,2:0,3:0,3,0,3,H,9,"9,42,67"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-12-07,11:00,2025-12-07T11:00:00Z,Baleares,Porreres,0:0,1:0,1,0,1,H,88,88
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-12-07,11:00,2025-12-07T11:00:00Z,SD Ibiza,Torrent,1:0,1:0,1,0,1,H,3,3
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-12-07,11:00,2025-12-07T11:00:00Z,Andratx,Olot,1:0,2:0,2,0,2,H,24,"24,50"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-12-07,17:00,2025-12-07T17:00:00Z,Sant Andreu,Espanyol B,0:1,2:1,2,1,3,H,25,"25,52,83"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-12-13,16:00,2025-12-13T16:00:00Z,Espanyol B,Alcoyano,1:1,1:2,1,2,3,A,5,"5,41,78"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-12-13,17:10,2025-12-13T17:10:00Z,Atletic Lleida,Sant Andreu,0:0,1:1,1,1,2,D,85,"85,98"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-12-14,11:00,2025-12-14T11:00:00Z,Porreres,Andratx,1:0,2:0,2,0,2,H,29,"29,92"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-12-14,16:00,2025-12-14T16:00:00Z,Girona B,Castellon B,6:2,7:3,7,3,10,H,6,"6,8,11,20,31,37,40,48,49,57"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-12-14,11:00,2025-12-14T11:00:00Z,Barbastro,SD Ibiza,1:0,1:2,1,2,3,A,29,"29,50,90"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-12-14,16:00,2025-12-14T16:00:00Z,Olot,Reus FCR,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-12-14,11:00,2025-12-14T11:00:00Z,Terrassa,Baleares,1:0,3:1,3,1,4,H,29,"29,47,59,84"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-12-20,16:00,2025-12-20T16:00:00Z,Poblense,Terrassa,0:1,1:1,1,1,2,D,22,"22,63"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-12-20,18:00,2025-12-20T18:00:00Z,Reus FCR,Torrent,1:1,4:2,4,2,6,H,4,"4,13,54,61,63,69"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-12-20,11:00,2025-12-20T11:00:00Z,Valencia B,Olot,1:0,3:2,3,2,5,H,20,"20,65,69,85,90"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-12-20,17:00,2025-12-20T17:00:00Z,Andratx,Barbastro,0:0,1:1,1,1,2,D,53,"53,91"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-12-21,11:00,2025-12-21T11:00:00Z,Baleares,Barcelona B,3:0,4:4,4,4,8,D,2,"2,10,20,50,68,76,86,90"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-12-21,11:00,2025-12-21T11:00:00Z,SD Ibiza,Atletic Lleida,0:0,1:1,1,1,2,D,56,"56,84"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-12-21,16:00,2025-12-21T16:00:00Z,Alcoyano,Girona B,0:0,2:0,2,0,2,H,50,"50,83"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-12-21,11:00,2025-12-21T11:00:00Z,Espanyol B,Porreres,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2025-12-21,16:00,2025-12-21T16:00:00Z,Sant Andreu,Castellon B,1:0,3:0,3,0,3,H,39,"39,82,88"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-01-03,16:00,2026-01-03T16:00:00Z,Torrent,Alcoyano,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-01-04,11:00,2026-01-04T11:00:00Z,Olot,Baleares,0:1,1:1,1,1,2,D,3,"3,93"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-01-04,11:00,2026-01-04T11:00:00Z,Porreres,Poblense,0:2,0:3,0,3,3,A,4,"4,19,72"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-01-04,11:00,2026-01-04T11:00:00Z,Barbastro,Sant Andreu,0:1,1:2,1,2,3,A,40,"40,54,56"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-01-04,11:00,2026-01-04T11:00:00Z,Barcelona B,SD Ibiza,2:0,4:0,4,0,4,H,43,"43,47,56,64"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-01-04,11:00,2026-01-04T11:00:00Z,Girona B,Espanyol B,0:1,0:1,0,1,1,A,42,42
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-01-04,15:45,2026-01-04T15:45:00Z,Terrassa,Valencia B,2:0,2:0,2,0,2,H,19,"19,44"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-01-04,18:00,2026-01-04T18:00:00Z,Atletic Lleida,Reus FCR,0:0,1:2,1,2,3,A,59,"59,89,90"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-01-04,11:00,2026-01-04T11:00:00Z,Castellon B,Andratx,0:0,1:1,1,1,2,D,51,"51,72"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-01-07,17:00,2026-01-07T17:00:00Z,Barcelona B,Valencia B,2:1,2:2,2,2,4,D,17,"17,33,41,95"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-01-07,16:00,2026-01-07T16:00:00Z,Torrent,Poblense,0:1,1:1,1,1,2,D,15,"15,65"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-01-11,11:00,2026-01-11T11:00:00Z,Sant Andreu,Porreres,0:0,1:0,1,0,1,H,61,61
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-01-11,11:00,2026-01-11T11:00:00Z,Andratx,Terrassa,0:1,0:2,0,2,2,A,47,"47,85"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-01-11,11:00,2026-01-11T11:00:00Z,SD Ibiza,Olot,1:0,2:1,2,1,3,H,25,"25,82,96"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-01-11,11:00,2026-01-11T11:00:00Z,Baleares,Barbastro,1:0,1:0,1,0,1,H,13,13
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-01-11,11:00,2026-01-11T11:00:00Z,Poblense,Girona B,1:0,1:0,1,0,1,H,46,46
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-01-11,11:00,2026-01-11T11:00:00Z,Valencia B,Torrent,2:0,2:1,2,1,3,H,5,"5,39,57"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-01-11,16:00,2026-01-11T16:00:00Z,Reus FCR,Barcelona B,1:0,4:1,4,1,5,H,5,"5,48,52,80,95"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-01-11,16:00,2026-01-11T16:00:00Z,Alcoyano,Castellon B,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-01-11,17:00,2026-01-11T17:00:00Z,Atletic Lleida,Espanyol B,1:1,1:1,1,1,2,D,27,"27,33"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-01-17,15:00,2026-01-17T15:00:00Z,Castellon B,Atletic Lleida,0:1,2:2,2,2,4,D,24,"24,46,59,67"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-01-17,17:15,2026-01-17T17:15:00Z,Barcelona B,Andratx,2:0,4:0,4,0,4,H,25,"25,44,54,79"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-01-18,11:00,2026-01-18T11:00:00Z,Porreres,Valencia B,1:1,1:1,1,1,2,D,22,"22,38"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-01-18,11:00,2026-01-18T11:00:00Z,Barbastro,Alcoyano,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-01-18,11:00,2026-01-18T11:00:00Z,Torrent,Sant Andreu,1:0,1:2,1,2,3,A,5,"5,71,99"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-01-18,11:00,2026-01-18T11:00:00Z,Terrassa,SD Ibiza,1:0,1:1,1,1,2,D,30,"30,63"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-01-18,15:15,2026-01-18T15:15:00Z,Espanyol B,Reus FCR,0:0,2:0,2,0,2,H,75,"75,95"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-01-18,11:00,2026-01-18T11:00:00Z,Girona B,Baleares,1:1,1:1,1,1,2,D,27,"27,39"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-01-18,11:00,2026-01-18T11:00:00Z,Olot,Poblense,1:0,1:0,1,0,1,H,17,17
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-01-24,16:00,2026-01-24T16:00:00Z,Poblense,Barcelona B,0:0,1:0,1,0,1,H,59,59
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-01-25,11:00,2026-01-25T11:00:00Z,Baleares,Torrent,2:0,5:1,5,1,6,H,19,"19,25,59,63,83,89"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-01-25,11:00,2026-01-25T11:00:00Z,Valencia B,Barbastro,0:0,1:1,1,1,2,D,67,"67,71"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-01-25,11:00,2026-01-25T11:00:00Z,Sant Andreu,Terrassa,0:1,1:1,1,1,2,D,44,"44,84"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-01-25,11:00,2026-01-25T11:00:00Z,Andratx,Girona B,0:2,0:3,0,3,3,A,30,"30,33,47"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-01-25,11:00,2026-01-25T11:00:00Z,Atletic Lleida,Porreres,1:0,2:0,2,0,2,H,5,"5,72"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-01-25,16:00,2026-01-25T16:00:00Z,Reus FCR,Castellon B,1:1,2:3,2,3,5,A,4,"4,27,53,79,85"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-01-25,10:30,2026-01-25T10:30:00Z,SD Ibiza,Espanyol B,0:0,0:1,0,1,1,A,47,47
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-01-25,16:00,2026-01-25T16:00:00Z,Alcoyano,Olot,0:0,0:2,0,2,2,A,72,"72,91"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-01-31,15:00,2026-01-31T15:00:00Z,Valencia B,Alcoyano,0:0,1:0,1,0,1,H,64,64
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-02-01,16:00,2026-02-01T16:00:00Z,Girona B,Reus FCR,0:0,1:1,1,1,2,D,82,"82,94"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-02-01,17:00,2026-02-01T17:00:00Z,Terrassa,Barcelona B,0:0,0:2,0,2,2,A,72,"72,95"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-02-01,11:00,2026-02-01T11:00:00Z,Torrent,Atletic Lleida,0:1,0:1,0,1,1,A,46,46
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-02-01,17:00,2026-02-01T17:00:00Z,Olot,Sant Andreu,1:0,2:2,2,2,4,D,4,"4,60,71,82"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-02-01,11:00,2026-02-01T11:00:00Z,Espanyol B,Andratx,2:0,2:1,2,1,3,H,6,"6,19,61"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-02-01,11:00,2026-02-01T11:00:00Z,Castellon B,Baleares,1:1,2:1,2,1,3,H,27,"27,35,48"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-02-01,10:30,2026-02-01T10:30:00Z,Barbastro,Poblense,0:1,0:2,0,2,2,A,1,"1,83"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-02-01,11:00,2026-02-01T11:00:00Z,Porreres,SD Ibiza,0:0,1:1,1,1,2,D,78,"78,90"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-02-07,17:00,2026-02-07T17:00:00Z,Espanyol B,Terrassa,1:1,1:1,1,1,2,D,1,"1,22"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-02-08,11:00,2026-02-08T11:00:00Z,Reus FCR,Porreres,0:0,2:0,2,0,2,H,57,"57,69"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-02-08,10:30,2026-02-08T10:30:00Z,SD Ibiza,Castellon B,1:0,3:1,3,1,4,H,2,"2,59,64,73"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-02-08,11:00,2026-02-08T11:00:00Z,Poblense,Alcoyano,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-02-08,17:00,2026-02-08T17:00:00Z,Barcelona B,Barbastro,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-02-08,17:00,2026-02-08T17:00:00Z,Sant Andreu,Girona B,2:0,2:1,2,1,3,H,6,"6,38,54"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-02-08,11:00,2026-02-08T11:00:00Z,Baleares,Valencia B,0:0,1:0,1,0,1,H,75,75
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-02-08,11:00,2026-02-08T11:00:00Z,Andratx,Torrent,0:0,1:0,1,0,1,H,90,90
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-02-08,11:30,2026-02-08T11:30:00Z,Atletic Lleida,Olot,0:0,0:1,0,1,1,A,74,74
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-02-15,11:00,2026-02-15T11:00:00Z,Alcoyano,Baleares,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-02-15,11:00,2026-02-15T11:00:00Z,Sant Andreu,Andratx,0:0,3:0,3,0,3,H,68,"68,72,90"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-02-15,16:00,2026-02-15T16:00:00Z,Olot,Espanyol B,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-02-15,11:00,2026-02-15T11:00:00Z,Porreres,Girona B,0:2,1:2,1,2,3,A,6,"6,44,63"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-02-15,11:00,2026-02-15T11:00:00Z,Barbastro,Reus FCR,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-02-15,11:00,2026-02-15T11:00:00Z,Torrent,SD Ibiza,0:0,1:1,1,1,2,D,56,"56,87"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-02-15,10:30,2026-02-15T10:30:00Z,Valencia B,Poblense,2:1,2:2,2,2,4,D,2,"2,6,38,74"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-02-15,17:00,2026-02-15T17:00:00Z,Terrassa,Atletic Lleida,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-02-21,17:45,2026-02-21T17:45:00Z,Barcelona B,Alcoyano,0:1,1:1,1,1,2,D,16,"16,48"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-02-22,11:00,2026-02-22T11:00:00Z,Atletic Lleida,Barbastro,2:1,3:3,3,3,6,D,8,"8,37,45,66,90,94"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-02-22,11:00,2026-02-22T11:00:00Z,Andratx,Porreres,0:1,1:2,1,2,3,A,32,"32,70,85"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-02-22,11:00,2026-02-22T11:00:00Z,SD Ibiza,Sant Andreu,0:3,1:3,1,3,4,A,10,"10,26,30,71"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-02-22,11:00,2026-02-22T11:00:00Z,Poblense,Baleares,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-02-22,16:00,2026-02-22T16:00:00Z,Espanyol B,Torrent,0:0,1:2,1,2,3,A,66,"66,71,72"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-02-22,11:30,2026-02-22T11:30:00Z,Girona B,Olot,0:1,4:1,4,1,5,H,20,"20,57,79,83,89"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-02-22,16:00,2026-02-22T16:00:00Z,Terrassa,Castellon B,0:2,1:4,1,4,5,A,16,"16,21,56,75,93"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-02-22,16:00,2026-02-22T16:00:00Z,Reus FCR,Valencia B,0:0,1:1,1,1,2,D,61,"61,72"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-02-25,16:30,2026-02-25T16:30:00Z,Castellon B,Barcelona B,2:1,2:2,2,2,4,D,7,"7,18,40,86"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-02-28,15:00,2026-02-28T15:00:00Z,Valencia B,Barcelona B,0:0,0:2,0,2,2,A,85,"85,92"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-02-28,15:00,2026-02-28T15:00:00Z,Castellon B,Poblense,1:0,2:0,2,0,2,H,20,"20,89"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-03-01,11:00,2026-03-01T11:00:00Z,Barbastro,Girona B,1:1,1:1,1,1,2,D,4,"4,11"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-03-01,11:00,2026-03-01T11:00:00Z,Torrent,Terrassa,0:1,0:1,0,1,1,A,1,1
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-03-01,17:00,2026-03-01T17:00:00Z,Sant Andreu,Atletic Lleida,1:0,1:0,1,0,1,H,39,39
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-03-01,10:30,2026-03-01T10:30:00Z,Alcoyano,SD Ibiza,1:0,1:0,1,0,1,H,19,19
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-03-01,11:00,2026-03-01T11:00:00Z,Baleares,Reus FCR,1:1,2:1,2,1,3,H,30,"30,32,49"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-03-01,11:00,2026-03-01T11:00:00Z,Olot,Andratx,2:0,3:0,3,0,3,H,2,"2,19,70"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-03-01,11:00,2026-03-01T11:00:00Z,Porreres,Espanyol B,0:1,0:1,0,1,1,A,28,28
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-03-08,11:00,2026-03-08T11:00:00Z,Torrent,Porreres,0:0,1:0,1,0,1,H,93,93
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-03-08,11:30,2026-03-08T11:30:00Z,Terrassa,Olot,1:0,1:0,1,0,1,H,27,27
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-03-08,11:00,2026-03-08T11:00:00Z,Barcelona B,Baleares,0:0,1:1,1,1,2,D,65,"65,92"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-03-08,11:00,2026-03-08T11:00:00Z,Andratx,Castellon B,1:0,1:1,1,1,2,D,50,"50,93"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-03-08,10:30,2026-03-08T10:30:00Z,Atletic Lleida,Poblense,0:2,1:2,1,2,3,A,7,"7,24,65"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-03-08,11:00,2026-03-08T11:00:00Z,Girona B,Valencia B,0:0,1:1,1,1,2,D,46,"46,71"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-03-08,11:00,2026-03-08T11:00:00Z,SD Ibiza,Barbastro,1:0,1:2,1,2,3,A,3,"3,62,92"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-03-08,16:00,2026-03-08T16:00:00Z,Reus FCR,Alcoyano,0:1,0:1,0,1,1,A,13,13
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-03-08,17:00,2026-03-08T17:00:00Z,Espanyol B,Sant Andreu,1:0,1:2,1,2,3,A,22,"22,63,65"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-03-14,11:00,2026-03-14T11:00:00Z,Castellon B,Sant Andreu,1:1,1:2,1,2,3,A,15,"15,44,92"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-03-14,15:30,2026-03-14T15:30:00Z,Barcelona B,Girona B,0:0,0:1,0,1,1,A,73,73
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-03-14,17:00,2026-03-14T17:00:00Z,Olot,Torrent,0:0,1:2,1,2,3,A,52,"52,66,70"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-03-15,11:00,2026-03-15T11:00:00Z,Valencia B,SD Ibiza,0:0,1:1,1,1,2,D,50,"50,89"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-03-15,16:00,2026-03-15T16:00:00Z,Alcoyano,Espanyol B,1:1,1:1,1,1,2,D,3,"3,13"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-03-15,11:00,2026-03-15T11:00:00Z,Baleares,Atletic Lleida,0:0,1:0,1,0,1,H,55,55
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-03-15,11:00,2026-03-15T11:00:00Z,Barbastro,Andratx,0:0,3:0,3,0,3,H,52,"52,75,93"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-03-15,11:00,2026-03-15T11:00:00Z,Porreres,Terrassa,0:1,0:1,0,1,1,A,36,36
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-03-15,11:00,2026-03-15T11:00:00Z,Poblense,Reus FCR,1:2,1:2,1,2,3,A,11,"11,33,38"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-03-21,16:00,2026-03-21T16:00:00Z,Andratx,Reus FCR,0:1,1:2,1,2,3,A,10,"10,67,89"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-03-22,11:00,2026-03-22T11:00:00Z,Espanyol B,Poblense,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-03-22,11:00,2026-03-22T11:00:00Z,Porreres,Olot,0:0,2:1,2,1,3,H,52,"52,92,95"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-03-22,11:00,2026-03-22T11:00:00Z,Sant Andreu,Baleares,1:0,2:0,2,0,2,H,26,"26,66"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-03-22,11:00,2026-03-22T11:00:00Z,SD Ibiza,Barcelona B,0:0,1:0,1,0,1,H,61,61
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-03-22,18:00,2026-03-22T18:00:00Z,Terrassa,Barbastro,0:0,1:0,1,0,1,H,49,49
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-03-22,11:00,2026-03-22T11:00:00Z,Atletic Lleida,Valencia B,0:0,1:1,1,1,2,D,47,"47,93"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-03-22,11:00,2026-03-22T11:00:00Z,Girona B,Alcoyano,0:0,0:1,0,1,1,A,73,73
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-03-28,11:00,2026-03-28T11:00:00Z,Valencia B,Terrassa,1:1,5:1,5,1,6,H,2,"2,35,49,55,64,71"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-03-28,18:30,2026-03-28T18:30:00Z,Barcelona B,Sant Andreu,0:0,0:1,0,1,1,A,62,62
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-03-29,16:00,2026-03-29T16:00:00Z,Reus FCR,Atletic Lleida,0:0,0:1,0,1,1,A,73,73
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-03-29,16:00,2026-03-29T16:00:00Z,Alcoyano,Torrent,2:0,4:1,4,1,5,H,3,"3,35,51,54,86"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-03-29,10:00,2026-03-29T10:00:00Z,Barbastro,Espanyol B,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-03-29,10:00,2026-03-29T10:00:00Z,Baleares,Olot,0:0,1:0,1,0,1,H,99,99
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-03-29,10:00,2026-03-29T10:00:00Z,Poblense,Andratx,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-03-29,09:30,2026-03-29T09:30:00Z,Castellon B,Porreres,1:3,1:3,1,3,4,A,9,"9,11,22,29"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-03-29,10:00,2026-03-29T10:00:00Z,Girona B,SD Ibiza,0:1,2:2,2,2,4,D,12,"12,75,86,91"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-04-01,18:00,2026-04-01T18:00:00Z,Torrent,Castellon B,1:0,1:0,1,0,1,H,44,44
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-04-03,10:00,2026-04-03T10:00:00Z,Terrassa,Girona B,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-04-04,14:00,2026-04-04T14:00:00Z,Espanyol B,Castellon B,1:1,2:4,2,4,6,A,27,"27,44,49,58,77,86"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-04-05,10:00,2026-04-05T10:00:00Z,Sant Andreu,Poblense,1:0,2:0,2,0,2,H,13,"13,70"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-04-05,10:00,2026-04-05T10:00:00Z,Porreres,Barcelona B,1:3,1:5,1,5,6,A,18,"18,20,30,41,72,92"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-04-05,10:00,2026-04-05T10:00:00Z,Atletic Lleida,Alcoyano,0:2,1:2,1,2,3,A,32,"32,35,70"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-04-05,10:00,2026-04-05T10:00:00Z,Andratx,Valencia B,3:1,5:3,5,3,8,H,5,"5,36,43,45,51,72,76,90"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-04-05,15:00,2026-04-05T15:00:00Z,Olot,Barbastro,1:0,1:0,1,0,1,H,10,10
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-04-05,10:00,2026-04-05T10:00:00Z,Torrent,Reus FCR,1:0,2:2,2,2,4,D,31,"31,49,51,90"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-04-05,10:00,2026-04-05T10:00:00Z,SD Ibiza,Baleares,1:1,1:3,1,3,4,A,32,"32,41,73,90"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-04-12,10:00,2026-04-12T10:00:00Z,Castellon B,Olot,1:1,1:1,1,1,2,D,18,"18,35"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-04-12,10:00,2026-04-12T10:00:00Z,Barcelona B,Espanyol B,1:0,3:1,3,1,4,H,8,"8,59,67,89"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-04-12,10:00,2026-04-12T10:00:00Z,Baleares,Andratx,3:1,5:1,5,1,6,H,17,"17,21,31,48,56,68"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-04-12,16:00,2026-04-12T16:00:00Z,Valencia B,Sant Andreu,1:0,3:1,3,1,4,H,22,"22,55,81,92"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-04-12,16:00,2026-04-12T16:00:00Z,Alcoyano,Terrassa,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-04-12,10:30,2026-04-12T10:30:00Z,Girona B,Atletic Lleida,1:1,3:1,3,1,4,H,10,"10,31,54,63"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-04-12,10:00,2026-04-12T10:00:00Z,Poblense,Torrent,1:1,2:1,2,1,3,H,6,"6,31,65"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-04-12,09:30,2026-04-12T09:30:00Z,Barbastro,Porreres,1:0,2:0,2,0,2,H,12,"12,92"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-04-12,10:00,2026-04-12T10:00:00Z,Reus FCR,SD Ibiza,0:0,2:1,2,1,3,H,58,"58,72,95"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-04-18,14:00,2026-04-18T14:00:00Z,Castellon B,Valencia B,0:2,0:4,0,4,4,A,2,"2,14,75,80"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-04-19,10:00,2026-04-19T10:00:00Z,Andratx,Alcoyano,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-04-19,10:00,2026-04-19T10:00:00Z,Torrent,Barbastro,1:1,1:2,1,2,3,A,23,"23,36,69"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-04-19,16:00,2026-04-19T16:00:00Z,Sant Andreu,Reus FCR,0:0,2:1,2,1,3,H,68,"68,74,79"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-04-19,10:00,2026-04-19T10:00:00Z,Porreres,Baleares,0:0,0:1,0,1,1,A,74,74
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-04-19,16:00,2026-04-19T16:00:00Z,Olot,Barcelona B,0:1,1:1,1,1,2,D,14,"14,78"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-04-19,16:30,2026-04-19T16:30:00Z,Espanyol B,Girona B,1:0,2:1,2,1,3,H,40,"40,56,91"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-04-19,10:00,2026-04-19T10:00:00Z,Atletic Lleida,SD Ibiza,0:0,2:0,2,0,2,H,96,"96,98"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-04-19,10:00,2026-04-19T10:00:00Z,Terrassa,Poblense,2:1,2:3,2,3,5,A,11,"11,22,45,79,95"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-04-26,10:00,2026-04-26T10:00:00Z,Alcoyano,Sant Andreu,2:0,2:0,2,0,2,H,3,"3,18"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-04-26,10:00,2026-04-26T10:00:00Z,Poblense,Porreres,1:1,3:1,3,1,4,H,11,"11,38,57,81"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-04-26,10:00,2026-04-26T10:00:00Z,Valencia B,Espanyol B,2:0,3:0,3,0,3,H,26,"26,31,92"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-04-26,10:00,2026-04-26T10:00:00Z,Barbastro,Castellon B,2:0,3:1,3,1,4,H,3,"3,44,86,94"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-04-26,10:00,2026-04-26T10:00:00Z,SD Ibiza,Andratx,0:1,2:2,2,2,4,D,36,"36,49,54,59"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-04-26,10:00,2026-04-26T10:00:00Z,Reus FCR,Olot,1:0,1:0,1,0,1,H,23,23
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-04-26,10:00,2026-04-26T10:00:00Z,Girona B,Torrent,0:0,1:0,1,0,1,H,89,89
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-04-26,10:00,2026-04-26T10:00:00Z,Barcelona B,Atletic Lleida,0:1,2:1,2,1,3,H,25,"25,92,96"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-04-26,10:00,2026-04-26T10:00:00Z,Baleares,Terrassa,2:1,3:1,3,1,4,H,12,"12,14,17,62"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-05-02,16:30,2026-05-02T16:30:00Z,Espanyol B,Baleares,0:0,0:1,0,1,1,A,82,82
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-05-03,10:00,2026-05-03T10:00:00Z,Castellon B,Girona B,3:0,4:2,4,2,6,H,11,"11,36,44,47,50,84"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-05-03,10:00,2026-05-03T10:00:00Z,Olot,Valencia B,1:0,2:0,2,0,2,H,6,"6,70"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-05-03,10:00,2026-05-03T10:00:00Z,Porreres,Alcoyano,0:0,0:0,0,0,0,D,,
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-05-03,10:00,2026-05-03T10:00:00Z,Sant Andreu,Barbastro,0:0,0:1,0,1,1,A,87,87
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-05-03,10:00,2026-05-03T10:00:00Z,SD Ibiza,Poblense,2:1,3:1,3,1,4,H,5,"5,14,44,87"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-05-03,10:00,2026-05-03T10:00:00Z,Terrassa,Reus FCR,0:0,0:1,0,1,1,A,76,76
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-05-03,10:00,2026-05-03T10:00:00Z,Torrent,Barcelona B,1:1,3:1,3,1,4,H,37,"37,40,74,77"
+segunda3,Segunda Division B - Group 3,Spain,2025-2026,2026-05-03,10:00,2026-05-03T10:00:00Z,Andratx,Atletic Lleida,0:0,3:0,3,0,3,H,66,"66,73,79"

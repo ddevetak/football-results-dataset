@@ -1,0 +1,1223 @@
+league,league_name,country,season,match_date,time,kickoff_utc,home_team,away_team,ht_result,ft_result,home_goals,away_goals,total_goals,result,first_goal_time,all_goal_times
+japan2,J2 League,Japan,2023,2023-02-18,05:00,2023-02-18T05:00:00Z,Iwata,Okayama,0:2,2:3,2,3,5,A,26,"26,31,53,89,92"
+japan2,J2 League,Japan,2023,2023-02-18,05:00,2023-02-18T05:00:00Z,Shimizu S-Pulse,Mito,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2023,2023-02-18,05:00,2023-02-18T05:00:00Z,V-Varen Nagasaki,Chiba,0:0,0:1,0,1,1,A,52,52
+japan2,J2 League,Japan,2023,2023-02-18,05:00,2023-02-18T05:00:00Z,Kusatsu,Blaublitz,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2023,2023-02-18,05:00,2023-02-18T05:00:00Z,Iwaki,Fujieda MYFC,0:3,2:3,2,3,5,A,35,"35,37,45,49,60"
+japan2,J2 League,Japan,2023,2023-02-18,04:05,2023-02-18T04:05:00Z,Kofu,Montedio Yamagata,0:1,1:2,1,2,3,A,9,"9,70,77"
+japan2,J2 League,Japan,2023,2023-02-18,05:00,2023-02-18T05:00:00Z,Renofa Yamaguchi,Omiya Ardija,0:0,1:0,1,0,1,H,72,72
+japan2,J2 League,Japan,2023,2023-02-19,05:00,2023-02-19T05:00:00Z,Machida,Vegalta Sendai,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2023,2023-02-19,07:00,2023-02-19T07:00:00Z,Tochigi SC,Kumamoto,0:0,1:1,1,1,2,D,68,"68,91"
+japan2,J2 League,Japan,2023,2023-02-19,05:00,2023-02-19T05:00:00Z,Verdy,Kanazawa,0:0,1:0,1,0,1,H,68,68
+japan2,J2 League,Japan,2023,2023-02-19,05:00,2023-02-19T05:00:00Z,Tokushima,Oita Trinita,0:0,1:2,1,2,3,A,50,"50,89,93"
+japan2,J2 League,Japan,2023,2023-02-25,05:00,2023-02-25T05:00:00Z,Omiya Ardija,Kanazawa,1:0,2:0,2,0,2,H,44,"44,95"
+japan2,J2 League,Japan,2023,2023-02-25,04:00,2023-02-25T04:00:00Z,Kofu,Tokushima,1:0,1:1,1,1,2,D,46,"46,49"
+japan2,J2 League,Japan,2023,2023-02-25,05:00,2023-02-25T05:00:00Z,Fujieda MYFC,V-Varen Nagasaki,0:0,2:0,2,0,2,H,55,"55,80"
+japan2,J2 League,Japan,2023,2023-02-25,05:00,2023-02-25T05:00:00Z,Chiba,Montedio Yamagata,1:1,1:3,1,3,4,A,19,"19,45,62,83"
+japan2,J2 League,Japan,2023,2023-02-26,06:00,2023-02-26T06:00:00Z,Mito,Iwaki,0:0,2:2,2,2,4,D,54,"54,59,68,74"
+japan2,J2 League,Japan,2023,2023-02-26,04:05,2023-02-26T04:05:00Z,Vegalta Sendai,Tochigi SC,0:0,1:0,1,0,1,H,90,90
+japan2,J2 League,Japan,2023,2023-02-26,04:15,2023-02-26T04:15:00Z,Renofa Yamaguchi,Iwata,0:1,1:1,1,1,2,D,47,"47,85"
+japan2,J2 League,Japan,2023,2023-02-26,04:00,2023-02-26T04:00:00Z,Okayama,Shimizu S-Pulse,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2023,2023-02-26,04:10,2023-02-26T04:10:00Z,Oita Trinita,Verdy,0:0,1:0,1,0,1,H,54,54
+japan2,J2 League,Japan,2023,2023-02-26,05:00,2023-02-26T05:00:00Z,Machida,Kusatsu,1:0,2:0,2,0,2,H,38,"38,84"
+japan2,J2 League,Japan,2023,2023-02-26,04:00,2023-02-26T04:00:00Z,Kumamoto,Blaublitz,0:0,0:1,0,1,1,A,53,53
+japan2,J2 League,Japan,2023,2023-03-04,05:00,2023-03-04T05:00:00Z,Tokushima,Vegalta Sendai,0:0,1:1,1,1,2,D,52,"52,90"
+japan2,J2 League,Japan,2023,2023-03-04,05:00,2023-03-04T05:00:00Z,Iwata,Montedio Yamagata,1:0,2:1,2,1,3,H,38,"38,74,79"
+japan2,J2 League,Japan,2023,2023-03-04,05:00,2023-03-04T05:00:00Z,Fujieda MYFC,Blaublitz,0:1,0:1,0,1,1,A,16,16
+japan2,J2 League,Japan,2023,2023-03-04,05:00,2023-03-04T05:00:00Z,V-Varen Nagasaki,Shimizu S-Pulse,1:0,1:1,1,1,2,D,39,"39,94"
+japan2,J2 League,Japan,2023,2023-03-05,04:00,2023-03-05T04:00:00Z,Iwaki,Renofa Yamaguchi,0:0,0:1,0,1,1,A,65,65
+japan2,J2 League,Japan,2023,2023-03-05,05:00,2023-03-05T05:00:00Z,Kanazawa,Machida,0:1,1:2,1,2,3,A,11,"11,91,99"
+japan2,J2 League,Japan,2023,2023-03-05,06:00,2023-03-05T06:00:00Z,Mito,Okayama,0:1,1:1,1,1,2,D,42,"42,50"
+japan2,J2 League,Japan,2023,2023-03-05,05:00,2023-03-05T05:00:00Z,Verdy,Kofu,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2023,2023-03-05,04:00,2023-03-05T04:00:00Z,Kumamoto,Omiya Ardija,2:0,3:0,3,0,3,H,29,"29,33,94"
+japan2,J2 League,Japan,2023,2023-03-05,05:00,2023-03-05T05:00:00Z,Oita Trinita,Tochigi SC,0:0,1:0,1,0,1,H,81,81
+japan2,J2 League,Japan,2023,2023-03-05,05:00,2023-03-05T05:00:00Z,Chiba,Kusatsu,1:2,2:2,2,2,4,D,4,"4,36,48,62"
+japan2,J2 League,Japan,2023,2023-03-11,05:00,2023-03-11T05:00:00Z,Omiya Ardija,Iwata,0:0,1:0,1,0,1,H,94,94
+japan2,J2 League,Japan,2023,2023-03-11,04:00,2023-03-11T04:00:00Z,Kofu,Fujieda MYFC,1:0,2:1,2,1,3,H,37,"37,63,71"
+japan2,J2 League,Japan,2023,2023-03-11,05:00,2023-03-11T05:00:00Z,Renofa Yamaguchi,Kumamoto,0:1,1:3,1,3,4,A,35,"35,58,75,79"
+japan2,J2 League,Japan,2023,2023-03-12,05:00,2023-03-12T05:00:00Z,Blaublitz,Chiba,0:0,1:0,1,0,1,H,53,53
+japan2,J2 League,Japan,2023,2023-03-12,05:00,2023-03-12T05:00:00Z,Tochigi SC,V-Varen Nagasaki,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2023,2023-03-12,08:00,2023-03-12T08:00:00Z,Kusatsu,Montedio Yamagata,1:0,1:0,1,0,1,H,5,5
+japan2,J2 League,Japan,2023,2023-03-12,05:00,2023-03-12T05:00:00Z,Machida,Mito,1:0,3:0,3,0,3,H,14,"14,64,76"
+japan2,J2 League,Japan,2023,2023-03-12,05:00,2023-03-12T05:00:00Z,Vegalta Sendai,Iwaki,0:1,0:1,0,1,1,A,20,20
+japan2,J2 League,Japan,2023,2023-03-12,05:00,2023-03-12T05:00:00Z,Tokushima,Verdy,0:0,0:2,0,2,2,A,51,"51,77"
+japan2,J2 League,Japan,2023,2023-03-12,05:00,2023-03-12T05:00:00Z,Okayama,Kanazawa,1:0,3:0,3,0,3,H,46,"46,64,85"
+japan2,J2 League,Japan,2023,2023-03-12,05:00,2023-03-12T05:00:00Z,Shimizu S-Pulse,Oita Trinita,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2023,2023-03-18,05:00,2023-03-18T05:00:00Z,Iwata,Shimizu S-Pulse,1:1,2:2,2,2,4,D,2,"2,42,66,87"
+japan2,J2 League,Japan,2023,2023-03-19,05:00,2023-03-19T05:00:00Z,Kumamoto,V-Varen Nagasaki,0:1,0:2,0,2,2,A,18,"18,51"
+japan2,J2 League,Japan,2023,2023-03-19,05:00,2023-03-19T05:00:00Z,Blaublitz,Mito,1:0,1:1,1,1,2,D,33,"33,92"
+japan2,J2 League,Japan,2023,2023-03-19,05:00,2023-03-19T05:00:00Z,Fujieda MYFC,Verdy,0:3,0:5,0,5,5,A,1,"1,13,18,63,74"
+japan2,J2 League,Japan,2023,2023-03-19,05:00,2023-03-19T05:00:00Z,Kanazawa,Renofa Yamaguchi,2:1,5:2,5,2,7,H,18,"18,20,40,68,75,83,94"
+japan2,J2 League,Japan,2023,2023-03-19,05:00,2023-03-19T05:00:00Z,Montedio Yamagata,Machida,0:1,0:3,0,3,3,A,24,"24,52,82"
+japan2,J2 League,Japan,2023,2023-03-19,05:00,2023-03-19T05:00:00Z,Oita Trinita,Chiba,1:0,2:1,2,1,3,H,13,"13,72,94"
+japan2,J2 League,Japan,2023,2023-03-19,05:00,2023-03-19T05:00:00Z,Okayama,Kofu,2:3,2:3,2,3,5,A,3,"3,26,32,45,49"
+japan2,J2 League,Japan,2023,2023-03-19,05:00,2023-03-19T05:00:00Z,Tochigi SC,Omiya Ardija,0:0,2:1,2,1,3,H,70,"70,79,81"
+japan2,J2 League,Japan,2023,2023-03-19,05:00,2023-03-19T05:00:00Z,Iwaki,Tokushima,0:0,1:0,1,0,1,H,71,71
+japan2,J2 League,Japan,2023,2023-03-19,05:00,2023-03-19T05:00:00Z,Kusatsu,Vegalta Sendai,0:1,1:2,1,2,3,A,34,"34,57,73"
+japan2,J2 League,Japan,2023,2023-03-25,05:00,2023-03-25T05:00:00Z,V-Varen Nagasaki,Montedio Yamagata,0:1,3:2,3,2,5,H,36,"36,65,74,82,93"
+japan2,J2 League,Japan,2023,2023-03-25,05:00,2023-03-25T05:00:00Z,Chiba,Okayama,0:0,1:1,1,1,2,D,55,"55,77"
+japan2,J2 League,Japan,2023,2023-03-25,05:00,2023-03-25T05:00:00Z,Omiya Ardija,Oita Trinita,1:0,3:0,3,0,3,H,3,"3,46,52"
+japan2,J2 League,Japan,2023,2023-03-25,05:00,2023-03-25T05:00:00Z,Tokushima,Blaublitz,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2023,2023-03-25,05:00,2023-03-25T05:00:00Z,Vegalta Sendai,Kanazawa,1:3,2:3,2,3,5,A,9,"9,18,23,41,95"
+japan2,J2 League,Japan,2023,2023-03-25,06:00,2023-03-25T06:00:00Z,Verdy,Kumamoto,1:0,3:0,3,0,3,H,16,"16,73,82"
+japan2,J2 League,Japan,2023,2023-03-26,05:00,2023-03-26T05:00:00Z,Iwaki,Machida,0:0,0:1,0,1,1,A,87,87
+japan2,J2 League,Japan,2023,2023-03-26,05:00,2023-03-26T05:00:00Z,Renofa Yamaguchi,Fujieda MYFC,0:2,0:3,0,3,3,A,7,"7,32,86"
+japan2,J2 League,Japan,2023,2023-03-26,06:00,2023-03-26T06:00:00Z,Mito,Kofu,1:1,2:4,2,4,6,A,32,"32,39,48,49,77,91"
+japan2,J2 League,Japan,2023,2023-03-29,10:00,2023-03-29T10:00:00Z,Iwata,Tochigi SC,1:0,2:0,2,0,2,H,16,"16,65"
+japan2,J2 League,Japan,2023,2023-03-29,10:00,2023-03-29T10:00:00Z,Shimizu S-Pulse,Kusatsu,1:2,1:3,1,3,4,A,25,"25,29,32,53"
+japan2,J2 League,Japan,2023,2023-04-01,04:00,2023-04-01T04:00:00Z,Kofu,Shimizu S-Pulse,0:0,1:0,1,0,1,H,82,82
+japan2,J2 League,Japan,2023,2023-04-01,05:00,2023-04-01T05:00:00Z,Oita Trinita,Iwata,1:0,2:1,2,1,3,H,39,"39,59,84"
+japan2,J2 League,Japan,2023,2023-04-01,05:00,2023-04-01T05:00:00Z,Vegalta Sendai,V-Varen Nagasaki,0:0,0:1,0,1,1,A,50,50
+japan2,J2 League,Japan,2023,2023-04-01,06:00,2023-04-01T06:00:00Z,Verdy,Omiya Ardija,0:0,1:0,1,0,1,H,65,65
+japan2,J2 League,Japan,2023,2023-04-01,05:00,2023-04-01T05:00:00Z,Blaublitz,Renofa Yamaguchi,0:0,0:1,0,1,1,A,64,64
+japan2,J2 League,Japan,2023,2023-04-02,04:00,2023-04-02T04:00:00Z,Kumamoto,Tokushima,0:0,1:1,1,1,2,D,54,"54,56"
+japan2,J2 League,Japan,2023,2023-04-02,05:00,2023-04-02T05:00:00Z,Tochigi SC,Kusatsu,0:0,1:2,1,2,3,A,69,"69,77,87"
+japan2,J2 League,Japan,2023,2023-04-02,05:00,2023-04-02T05:00:00Z,Okayama,Iwaki,0:1,1:1,1,1,2,D,10,"10,94"
+japan2,J2 League,Japan,2023,2023-04-02,05:00,2023-04-02T05:00:00Z,Montedio Yamagata,Mito,0:1,0:1,0,1,1,A,36,36
+japan2,J2 League,Japan,2023,2023-04-02,05:00,2023-04-02T05:00:00Z,Machida,Fujieda MYFC,1:0,1:0,1,0,1,H,5,5
+japan2,J2 League,Japan,2023,2023-04-02,05:00,2023-04-02T05:00:00Z,Kanazawa,Chiba,1:0,2:0,2,0,2,H,21,"21,54"
+japan2,J2 League,Japan,2023,2023-04-08,05:00,2023-04-08T05:00:00Z,Shimizu S-Pulse,Verdy,1:1,2:1,2,1,3,H,6,"6,47,90"
+japan2,J2 League,Japan,2023,2023-04-08,05:00,2023-04-08T05:00:00Z,Omiya Ardija,Montedio Yamagata,1:1,2:1,2,1,3,H,7,"7,39,81"
+japan2,J2 League,Japan,2023,2023-04-08,05:00,2023-04-08T05:00:00Z,Fujieda MYFC,Okayama,0:1,2:2,2,2,4,D,22,"22,75,77,91"
+japan2,J2 League,Japan,2023,2023-04-08,05:00,2023-04-08T05:00:00Z,Iwaki,Oita Trinita,0:1,1:3,1,3,4,A,7,"7,65,68,81"
+japan2,J2 League,Japan,2023,2023-04-08,05:00,2023-04-08T05:00:00Z,Machida,Blaublitz,0:0,0:1,0,1,1,A,84,84
+japan2,J2 League,Japan,2023,2023-04-08,05:00,2023-04-08T05:00:00Z,Kusatsu,V-Varen Nagasaki,1:0,1:0,1,0,1,H,35,35
+japan2,J2 League,Japan,2023,2023-04-08,05:00,2023-04-08T05:00:00Z,Renofa Yamaguchi,Tochigi SC,0:1,1:1,1,1,2,D,40,"40,94"
+japan2,J2 League,Japan,2023,2023-04-08,08:00,2023-04-08T08:00:00Z,Mito,Iwata,0:3,1:5,1,5,6,A,8,"8,16,35,58,59,70"
+japan2,J2 League,Japan,2023,2023-04-08,04:00,2023-04-08T04:00:00Z,Kofu,Vegalta Sendai,0:2,0:3,0,3,3,A,25,"25,47,51"
+japan2,J2 League,Japan,2023,2023-04-08,05:00,2023-04-08T05:00:00Z,Chiba,Tokushima,1:1,2:2,2,2,4,D,12,"12,36,52,79"
+japan2,J2 League,Japan,2023,2023-04-09,06:00,2023-04-09T06:00:00Z,Kumamoto,Kanazawa,1:1,3:1,3,1,4,H,42,"42,45,60,62"
+japan2,J2 League,Japan,2023,2023-04-12,10:00,2023-04-12T10:00:00Z,Tokushima,Mito,0:0,0:2,0,2,2,A,58,"58,69"
+japan2,J2 League,Japan,2023,2023-04-12,10:00,2023-04-12T10:00:00Z,Shimizu S-Pulse,Vegalta Sendai,1:0,1:1,1,1,2,D,45,"45,78"
+japan2,J2 League,Japan,2023,2023-04-12,10:00,2023-04-12T10:00:00Z,Verdy,Blaublitz,0:0,2:1,2,1,3,H,51,"51,64,89"
+japan2,J2 League,Japan,2023,2023-04-12,10:00,2023-04-12T10:00:00Z,V-Varen Nagasaki,Kofu,0:1,2:1,2,1,3,H,19,"19,68,82"
+japan2,J2 League,Japan,2023,2023-04-12,10:00,2023-04-12T10:00:00Z,Iwata,Machida,1:1,1:1,1,1,2,D,11,"11,47"
+japan2,J2 League,Japan,2023,2023-04-12,10:00,2023-04-12T10:00:00Z,Fujieda MYFC,Chiba,2:0,3:1,3,1,4,H,12,"12,40,57,92"
+japan2,J2 League,Japan,2023,2023-04-12,10:00,2023-04-12T10:00:00Z,Tochigi SC,Montedio Yamagata,1:0,2:1,2,1,3,H,9,"9,54,73"
+japan2,J2 League,Japan,2023,2023-04-12,10:00,2023-04-12T10:00:00Z,Omiya Ardija,Kusatsu,0:0,0:1,0,1,1,A,46,46
+japan2,J2 League,Japan,2023,2023-04-12,10:00,2023-04-12T10:00:00Z,Okayama,Kumamoto,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2023,2023-04-12,10:00,2023-04-12T10:00:00Z,Oita Trinita,Renofa Yamaguchi,2:0,3:1,3,1,4,H,44,"44,47,68,72"
+japan2,J2 League,Japan,2023,2023-04-12,10:00,2023-04-12T10:00:00Z,Kanazawa,Iwaki,3:0,3:0,3,0,3,H,6,"6,14,37"
+japan2,J2 League,Japan,2023,2023-04-16,05:00,2023-04-16T05:00:00Z,Montedio Yamagata,Kanazawa,0:0,0:1,0,1,1,A,62,62
+japan2,J2 League,Japan,2023,2023-04-16,07:00,2023-04-16T07:00:00Z,Iwata,Kumamoto,0:1,1:1,1,1,2,D,12,"12,53"
+japan2,J2 League,Japan,2023,2023-04-16,05:00,2023-04-16T05:00:00Z,Renofa Yamaguchi,Shimizu S-Pulse,0:2,0:6,0,6,6,A,15,"15,19,65,71,85,88"
+japan2,J2 League,Japan,2023,2023-04-16,05:00,2023-04-16T05:00:00Z,Vegalta Sendai,Okayama,1:0,1:1,1,1,2,D,11,"11,48"
+japan2,J2 League,Japan,2023,2023-04-16,05:00,2023-04-16T05:00:00Z,Tokushima,V-Varen Nagasaki,0:1,0:4,0,4,4,A,26,"26,55,88,90"
+japan2,J2 League,Japan,2023,2023-04-16,06:00,2023-04-16T06:00:00Z,Mito,Fujieda MYFC,0:2,1:4,1,4,5,A,15,"15,43,67,73,78"
+japan2,J2 League,Japan,2023,2023-04-16,05:00,2023-04-16T05:00:00Z,Machida,Oita Trinita,3:0,3:1,3,1,4,H,23,"23,33,39,76"
+japan2,J2 League,Japan,2023,2023-04-16,04:00,2023-04-16T04:00:00Z,Kofu,Tochigi SC,0:0,1:0,1,0,1,H,78,78
+japan2,J2 League,Japan,2023,2023-04-16,05:00,2023-04-16T05:00:00Z,Iwaki,Kusatsu,1:0,2:1,2,1,3,H,6,"6,49,64"
+japan2,J2 League,Japan,2023,2023-04-16,05:00,2023-04-16T05:00:00Z,Chiba,Verdy,1:0,1:0,1,0,1,H,29,29
+japan2,J2 League,Japan,2023,2023-04-16,05:00,2023-04-16T05:00:00Z,Blaublitz,Omiya Ardija,0:1,2:1,2,1,3,H,36,"36,61,84"
+japan2,J2 League,Japan,2023,2023-04-21,10:00,2023-04-21T10:00:00Z,Kumamoto,Chiba,0:1,2:2,2,2,4,D,40,"40,61,70,99"
+japan2,J2 League,Japan,2023,2023-04-22,06:00,2023-04-22T06:00:00Z,Verdy,Montedio Yamagata,0:1,1:2,1,2,3,A,3,"3,69,81"
+japan2,J2 League,Japan,2023,2023-04-22,05:00,2023-04-22T05:00:00Z,Omiya Ardija,Shimizu S-Pulse,0:1,0:3,0,3,3,A,20,"20,56,87"
+japan2,J2 League,Japan,2023,2023-04-22,05:00,2023-04-22T05:00:00Z,Kofu,Machida,1:0,1:0,1,0,1,H,41,41
+japan2,J2 League,Japan,2023,2023-04-22,05:00,2023-04-22T05:00:00Z,V-Varen Nagasaki,Blaublitz,4:1,4:2,4,2,6,H,2,"2,31,36,47,48,87"
+japan2,J2 League,Japan,2023,2023-04-22,05:00,2023-04-22T05:00:00Z,Okayama,Renofa Yamaguchi,1:1,1:1,1,1,2,D,11,"11,17"
+japan2,J2 League,Japan,2023,2023-04-23,05:00,2023-04-23T05:00:00Z,Fujieda MYFC,Vegalta Sendai,1:0,3:2,3,2,5,H,45,"45,63,65,86,93"
+japan2,J2 League,Japan,2023,2023-04-23,05:00,2023-04-23T05:00:00Z,Tochigi SC,Iwaki,1:0,1:0,1,0,1,H,2,2
+japan2,J2 League,Japan,2023,2023-04-23,05:00,2023-04-23T05:00:00Z,Kusatsu,Tokushima,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2023,2023-04-23,05:00,2023-04-23T05:00:00Z,Oita Trinita,Mito,0:0,0:1,0,1,1,A,55,55
+japan2,J2 League,Japan,2023,2023-04-23,05:00,2023-04-23T05:00:00Z,Kanazawa,Iwata,0:2,1:2,1,2,3,A,11,"11,46,50"
+japan2,J2 League,Japan,2023,2023-04-29,05:00,2023-04-29T05:00:00Z,Vegalta Sendai,Oita Trinita,1:0,1:0,1,0,1,H,15,15
+japan2,J2 League,Japan,2023,2023-04-29,05:00,2023-04-29T05:00:00Z,Montedio Yamagata,Renofa Yamaguchi,1:1,1:1,1,1,2,D,3,"3,13"
+japan2,J2 League,Japan,2023,2023-04-29,06:00,2023-04-29T06:00:00Z,Chiba,Omiya Ardija,0:0,1:0,1,0,1,H,53,53
+japan2,J2 League,Japan,2023,2023-04-29,08:00,2023-04-29T08:00:00Z,Mito,Verdy,0:0,0:2,0,2,2,A,79,"79,83"
+japan2,J2 League,Japan,2023,2023-04-29,05:00,2023-04-29T05:00:00Z,Shimizu S-Pulse,Tochigi SC,2:0,2:0,2,0,2,H,39,"39,44"
+japan2,J2 League,Japan,2023,2023-04-29,05:00,2023-04-29T05:00:00Z,Blaublitz,Okayama,0:0,0:1,0,1,1,A,87,87
+japan2,J2 League,Japan,2023,2023-04-29,05:00,2023-04-29T05:00:00Z,Iwaki,V-Varen Nagasaki,0:0,0:1,0,1,1,A,72,72
+japan2,J2 League,Japan,2023,2023-04-29,05:00,2023-04-29T05:00:00Z,Iwata,Tokushima,0:2,2:3,2,3,5,A,2,"2,20,53,60,86"
+japan2,J2 League,Japan,2023,2023-04-29,05:00,2023-04-29T05:00:00Z,Machida,Kumamoto,1:0,2:1,2,1,3,H,8,"8,63,88"
+japan2,J2 League,Japan,2023,2023-04-29,05:00,2023-04-29T05:00:00Z,Kusatsu,Kofu,0:0,2:1,2,1,3,H,47,"47,59,76"
+japan2,J2 League,Japan,2023,2023-04-30,05:00,2023-04-30T05:00:00Z,Kanazawa,Fujieda MYFC,1:1,1:1,1,1,2,D,10,"10,21"
+japan2,J2 League,Japan,2023,2023-05-03,07:00,2023-05-03T07:00:00Z,Tochigi SC,Kanazawa,1:0,4:0,4,0,4,H,5,"5,47,49,82"
+japan2,J2 League,Japan,2023,2023-05-03,05:00,2023-05-03T05:00:00Z,Fujieda MYFC,Oita Trinita,0:1,0:2,0,2,2,A,28,"28,85"
+japan2,J2 League,Japan,2023,2023-05-03,05:00,2023-05-03T05:00:00Z,V-Varen Nagasaki,Mito,2:0,4:0,4,0,4,H,39,"39,45,66,78"
+japan2,J2 League,Japan,2023,2023-05-03,08:00,2023-05-03T08:00:00Z,Verdy,Iwata,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2023,2023-05-03,05:00,2023-05-03T05:00:00Z,Vegalta Sendai,Blaublitz,1:1,2:2,2,2,4,D,8,"8,39,82,93"
+japan2,J2 League,Japan,2023,2023-05-03,05:00,2023-05-03T05:00:00Z,Tokushima,Shimizu S-Pulse,1:0,1:1,1,1,2,D,40,"40,93"
+japan2,J2 League,Japan,2023,2023-05-03,05:00,2023-05-03T05:00:00Z,Renofa Yamaguchi,Chiba,0:0,1:1,1,1,2,D,71,"71,90"
+japan2,J2 League,Japan,2023,2023-05-03,05:00,2023-05-03T05:00:00Z,Omiya Ardija,Machida,0:1,0:1,0,1,1,A,16,16
+japan2,J2 League,Japan,2023,2023-05-03,05:00,2023-05-03T05:00:00Z,Okayama,Montedio Yamagata,0:0,2:0,2,0,2,H,49,"49,51"
+japan2,J2 League,Japan,2023,2023-05-03,04:50,2023-05-03T04:50:00Z,Kumamoto,Kusatsu,1:0,2:0,2,0,2,H,44,"44,93"
+japan2,J2 League,Japan,2023,2023-05-03,05:00,2023-05-03T05:00:00Z,Kofu,Iwaki,1:0,1:0,1,0,1,H,39,39
+japan2,J2 League,Japan,2023,2023-05-07,06:00,2023-05-07T06:00:00Z,Mito,Vegalta Sendai,0:0,1:0,1,0,1,H,50,50
+japan2,J2 League,Japan,2023,2023-05-07,05:00,2023-05-07T05:00:00Z,V-Varen Nagasaki,Verdy,0:0,1:2,1,2,3,A,60,"60,69,70"
+japan2,J2 League,Japan,2023,2023-05-07,04:00,2023-05-07T04:00:00Z,Kumamoto,Kofu,1:0,2:0,2,0,2,H,35,"35,87"
+japan2,J2 League,Japan,2023,2023-05-07,10:00,2023-05-07T10:00:00Z,Chiba,Iwata,0:0,0:1,0,1,1,A,70,70
+japan2,J2 League,Japan,2023,2023-05-07,05:00,2023-05-07T05:00:00Z,Blaublitz,Tochigi SC,1:0,2:1,2,1,3,H,7,"7,55,63"
+japan2,J2 League,Japan,2023,2023-05-07,05:00,2023-05-07T05:00:00Z,Shimizu S-Pulse,Iwaki,3:0,9:1,9,1,10,H,2,"2,16,47,51,52,57,71,85,94,98"
+japan2,J2 League,Japan,2023,2023-05-07,05:00,2023-05-07T05:00:00Z,Machida,Okayama,0:1,1:1,1,1,2,D,16,"16,55"
+japan2,J2 League,Japan,2023,2023-05-07,05:00,2023-05-07T05:00:00Z,Kusatsu,Renofa Yamaguchi,1:0,2:1,2,1,3,H,15,"15,61,76"
+japan2,J2 League,Japan,2023,2023-05-07,05:00,2023-05-07T05:00:00Z,Omiya Ardija,Tokushima,0:2,1:3,1,3,4,A,12,"12,21,76,81"
+japan2,J2 League,Japan,2023,2023-05-07,05:00,2023-05-07T05:00:00Z,Oita Trinita,Kanazawa,3:2,4:3,4,3,7,H,10,"10,18,32,38,41,55,58"
+japan2,J2 League,Japan,2023,2023-05-07,05:00,2023-05-07T05:00:00Z,Montedio Yamagata,Fujieda MYFC,0:2,3:2,3,2,5,H,2,"2,43,69,80,83"
+japan2,J2 League,Japan,2023,2023-05-13,06:00,2023-05-13T06:00:00Z,Verdy,Machida,0:1,0:1,0,1,1,A,46,46
+japan2,J2 League,Japan,2023,2023-05-13,05:00,2023-05-13T05:00:00Z,Kofu,Chiba,0:1,0:1,0,1,1,A,29,29
+japan2,J2 League,Japan,2023,2023-05-13,05:00,2023-05-13T05:00:00Z,Vegalta Sendai,Montedio Yamagata,1:0,2:1,2,1,3,H,32,"32,85,96"
+japan2,J2 League,Japan,2023,2023-05-13,04:15,2023-05-13T04:15:00Z,Renofa Yamaguchi,Tokushima,0:2,2:2,2,2,4,D,27,"27,40,61,88"
+japan2,J2 League,Japan,2023,2023-05-13,04:00,2023-05-13T04:00:00Z,Okayama,Omiya Ardija,0:0,1:1,1,1,2,D,74,"74,95"
+japan2,J2 League,Japan,2023,2023-05-13,06:00,2023-05-13T06:00:00Z,Oita Trinita,Kumamoto,0:1,1:1,1,1,2,D,12,"12,57"
+japan2,J2 League,Japan,2023,2023-05-13,08:00,2023-05-13T08:00:00Z,Mito,Tochigi SC,0:1,2:2,2,2,4,D,14,"14,59,67,81"
+japan2,J2 League,Japan,2023,2023-05-13,05:00,2023-05-13T05:00:00Z,Kanazawa,V-Varen Nagasaki,1:0,2:0,2,0,2,H,20,"20,52"
+japan2,J2 League,Japan,2023,2023-05-13,05:00,2023-05-13T05:00:00Z,Iwata,Kusatsu,2:0,4:2,4,2,6,H,10,"10,13,47,56,71,77"
+japan2,J2 League,Japan,2023,2023-05-13,05:00,2023-05-13T05:00:00Z,Shimizu S-Pulse,Fujieda MYFC,4:0,5:0,5,0,5,H,3,"3,14,16,27,72"
+japan2,J2 League,Japan,2023,2023-05-14,04:30,2023-05-14T04:30:00Z,Iwaki,Blaublitz,0:0,0:1,0,1,1,A,80,80
+japan2,J2 League,Japan,2023,2023-05-17,10:00,2023-05-17T10:00:00Z,Tokushima,Kanazawa,1:0,2:0,2,0,2,H,40,"40,65"
+japan2,J2 League,Japan,2023,2023-05-17,10:00,2023-05-17T10:00:00Z,V-Varen Nagasaki,Okayama,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2023,2023-05-17,10:00,2023-05-17T10:00:00Z,Fujieda MYFC,Iwata,0:0,0:1,0,1,1,A,67,67
+japan2,J2 League,Japan,2023,2023-05-17,10:00,2023-05-17T10:00:00Z,Iwaki,Omiya Ardija,1:1,2:1,2,1,3,H,16,"16,22,59"
+japan2,J2 League,Japan,2023,2023-05-17,10:00,2023-05-17T10:00:00Z,Kumamoto,Vegalta Sendai,0:0,0:1,0,1,1,A,47,47
+japan2,J2 League,Japan,2023,2023-05-17,10:00,2023-05-17T10:00:00Z,Blaublitz,Kofu,0:0,0:1,0,1,1,A,93,93
+japan2,J2 League,Japan,2023,2023-05-17,10:00,2023-05-17T10:00:00Z,Machida,Renofa Yamaguchi,1:0,2:0,2,0,2,H,14,"14,83"
+japan2,J2 League,Japan,2023,2023-05-17,04:30,2023-05-17T04:30:00Z,Montedio Yamagata,Oita Trinita,2:0,5:0,5,0,5,H,19,"19,46,65,82,85"
+japan2,J2 League,Japan,2023,2023-05-17,10:00,2023-05-17T10:00:00Z,Kusatsu,Mito,0:1,2:1,2,1,3,H,6,"6,64,75"
+japan2,J2 League,Japan,2023,2023-05-17,10:00,2023-05-17T10:00:00Z,Tochigi SC,Verdy,0:0,0:2,0,2,2,A,64,"64,86"
+japan2,J2 League,Japan,2023,2023-05-17,10:00,2023-05-17T10:00:00Z,Chiba,Shimizu S-Pulse,0:0,1:0,1,0,1,H,87,87
+japan2,J2 League,Japan,2023,2023-05-21,05:00,2023-05-21T05:00:00Z,Kanazawa,Kofu,0:0,0:1,0,1,1,A,74,74
+japan2,J2 League,Japan,2023,2023-05-21,05:00,2023-05-21T05:00:00Z,Chiba,Tochigi SC,0:0,1:0,1,0,1,H,77,77
+japan2,J2 League,Japan,2023,2023-05-21,05:00,2023-05-21T05:00:00Z,Fujieda MYFC,Tokushima,1:0,3:0,3,0,3,H,39,"39,58,89"
+japan2,J2 League,Japan,2023,2023-05-21,07:00,2023-05-21T07:00:00Z,Iwata,Iwaki,0:0,1:1,1,1,2,D,81,"81,90"
+japan2,J2 League,Japan,2023,2023-05-21,05:00,2023-05-21T05:00:00Z,Machida,Shimizu S-Pulse,1:1,2:1,2,1,3,H,31,"31,42,96"
+japan2,J2 League,Japan,2023,2023-05-21,06:00,2023-05-21T06:00:00Z,Mito,Kumamoto,0:1,0:3,0,3,3,A,7,"7,54,76"
+japan2,J2 League,Japan,2023,2023-05-21,05:00,2023-05-21T05:00:00Z,Montedio Yamagata,Blaublitz,2:0,2:1,2,1,3,H,32,"32,39,54"
+japan2,J2 League,Japan,2023,2023-05-21,05:00,2023-05-21T05:00:00Z,Oita Trinita,V-Varen Nagasaki,1:0,1:1,1,1,2,D,39,"39,75"
+japan2,J2 League,Japan,2023,2023-05-21,05:00,2023-05-21T05:00:00Z,Omiya Ardija,Vegalta Sendai,0:1,1:1,1,1,2,D,32,"32,89"
+japan2,J2 League,Japan,2023,2023-05-21,05:00,2023-05-21T05:00:00Z,Renofa Yamaguchi,Verdy,0:2,0:2,0,2,2,A,7,"7,17"
+japan2,J2 League,Japan,2023,2023-05-21,10:00,2023-05-21T10:00:00Z,Okayama,Kusatsu,1:0,2:1,2,1,3,H,3,"3,49,85"
+japan2,J2 League,Japan,2023,2023-05-27,05:00,2023-05-27T05:00:00Z,Kofu,Omiya Ardija,1:0,5:1,5,1,6,H,8,"8,47,59,73,77,88"
+japan2,J2 League,Japan,2023,2023-05-27,05:00,2023-05-27T05:00:00Z,V-Varen Nagasaki,Iwata,0:0,2:1,2,1,3,H,71,"71,76,95"
+japan2,J2 League,Japan,2023,2023-05-28,05:00,2023-05-28T05:00:00Z,Verdy,Iwaki,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2023,2023-05-28,05:00,2023-05-28T05:00:00Z,Kumamoto,Montedio Yamagata,0:0,0:3,0,3,3,A,48,"48,83,96"
+japan2,J2 League,Japan,2023,2023-05-28,05:00,2023-05-28T05:00:00Z,Tokushima,Machida,0:1,2:1,2,1,3,H,43,"43,74,80"
+japan2,J2 League,Japan,2023,2023-05-28,05:00,2023-05-28T05:00:00Z,Vegalta Sendai,Chiba,2:1,2:1,2,1,3,H,19,"19,33,38"
+japan2,J2 League,Japan,2023,2023-05-28,05:00,2023-05-28T05:00:00Z,Tochigi SC,Okayama,1:0,2:1,2,1,3,H,34,"34,54,67"
+japan2,J2 League,Japan,2023,2023-05-28,05:00,2023-05-28T05:00:00Z,Kusatsu,Fujieda MYFC,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2023,2023-05-28,06:00,2023-05-28T06:00:00Z,Mito,Renofa Yamaguchi,0:0,0:1,0,1,1,A,61,61
+japan2,J2 League,Japan,2023,2023-05-28,05:00,2023-05-28T05:00:00Z,Blaublitz,Oita Trinita,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2023,2023-05-28,05:00,2023-05-28T05:00:00Z,Shimizu S-Pulse,Kanazawa,2:0,3:0,3,0,3,H,33,"33,41,79"
+japan2,J2 League,Japan,2023,2023-06-03,05:00,2023-06-03T05:00:00Z,Renofa Yamaguchi,V-Varen Nagasaki,1:1,1:1,1,1,2,D,11,"11,27"
+japan2,J2 League,Japan,2023,2023-06-03,07:00,2023-06-03T07:00:00Z,Iwata,Blaublitz,0:0,2:0,2,0,2,H,66,"66,74"
+japan2,J2 League,Japan,2023,2023-06-03,10:00,2023-06-03T10:00:00Z,Okayama,Tokushima,0:0,2:0,2,0,2,H,71,"71,91"
+japan2,J2 League,Japan,2023,2023-06-03,05:00,2023-06-03T05:00:00Z,Omiya Ardija,Mito,1:1,1:2,1,2,3,A,27,"27,38,84"
+japan2,J2 League,Japan,2023,2023-06-03,05:00,2023-06-03T05:00:00Z,Kanazawa,Kusatsu,1:1,1:1,1,1,2,D,19,"19,24"
+japan2,J2 League,Japan,2023,2023-06-03,08:00,2023-06-03T08:00:00Z,Fujieda MYFC,Tochigi SC,0:1,1:1,1,1,2,D,41,"41,94"
+japan2,J2 League,Japan,2023,2023-06-03,09:00,2023-06-03T09:00:00Z,Chiba,Machida,0:0,0:2,0,2,2,A,91,"91,96"
+japan2,J2 League,Japan,2023,2023-06-03,04:00,2023-06-03T04:00:00Z,Iwaki,Kumamoto,0:2,0:4,0,4,4,A,16,"16,22,58,63"
+japan2,J2 League,Japan,2023,2023-06-03,05:00,2023-06-03T05:00:00Z,Montedio Yamagata,Shimizu S-Pulse,1:0,2:1,2,1,3,H,42,"42,48,78"
+japan2,J2 League,Japan,2023,2023-06-04,05:00,2023-06-04T05:00:00Z,Oita Trinita,Kofu,1:1,2:1,2,1,3,H,21,"21,31,74"
+japan2,J2 League,Japan,2023,2023-06-04,05:00,2023-06-04T05:00:00Z,Verdy,Vegalta Sendai,0:1,0:2,0,2,2,A,17,"17,67"
+japan2,J2 League,Japan,2023,2023-06-11,05:00,2023-06-11T05:00:00Z,Montedio Yamagata,Iwaki,0:0,3:0,3,0,3,H,48,"48,79,91"
+japan2,J2 League,Japan,2023,2023-06-11,10:00,2023-06-11T10:00:00Z,Okayama,Verdy,0:0,1:2,1,2,3,A,57,"57,65,97"
+japan2,J2 League,Japan,2023,2023-06-11,05:00,2023-06-11T05:00:00Z,Machida,V-Varen Nagasaki,2:0,4:1,4,1,5,H,30,"30,43,58,64,84"
+japan2,J2 League,Japan,2023,2023-06-11,05:00,2023-06-11T05:00:00Z,Blaublitz,Kanazawa,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2023,2023-06-11,07:00,2023-06-11T07:00:00Z,Kofu,Renofa Yamaguchi,0:0,4:0,4,0,4,H,64,"64,67,79,93"
+japan2,J2 League,Japan,2023,2023-06-11,10:00,2023-06-11T10:00:00Z,Kumamoto,Shimizu S-Pulse,0:0,0:1,0,1,1,A,82,82
+japan2,J2 League,Japan,2023,2023-06-11,07:00,2023-06-11T07:00:00Z,Mito,Chiba,1:1,4:1,4,1,5,H,16,"16,34,66,79,87"
+japan2,J2 League,Japan,2023,2023-06-11,09:00,2023-06-11T09:00:00Z,Omiya Ardija,Fujieda MYFC,1:3,2:3,2,3,5,A,18,"18,24,31,41,47"
+japan2,J2 League,Japan,2023,2023-06-11,09:00,2023-06-11T09:00:00Z,Kusatsu,Oita Trinita,0:0,0:1,0,1,1,A,73,73
+japan2,J2 League,Japan,2023,2023-06-11,07:00,2023-06-11T07:00:00Z,Tokushima,Tochigi SC,1:0,1:0,1,0,1,H,26,26
+japan2,J2 League,Japan,2023,2023-06-11,04:05,2023-06-11T04:05:00Z,Vegalta Sendai,Iwata,1:2,2:3,2,3,5,A,2,"2,8,14,76,90"
+japan2,J2 League,Japan,2023,2023-06-17,10:00,2023-06-17T10:00:00Z,V-Varen Nagasaki,Omiya Ardija,1:0,2:0,2,0,2,H,44,"44,48"
+japan2,J2 League,Japan,2023,2023-06-17,10:00,2023-06-17T10:00:00Z,Tokushima,Montedio Yamagata,0:0,1:1,1,1,2,D,61,"61,78"
+japan2,J2 League,Japan,2023,2023-06-17,10:00,2023-06-17T10:00:00Z,Oita Trinita,Okayama,0:0,1:0,1,0,1,H,80,80
+japan2,J2 League,Japan,2023,2023-06-17,09:00,2023-06-17T09:00:00Z,Kanazawa,Mito,1:0,2:1,2,1,3,H,41,"41,49,78"
+japan2,J2 League,Japan,2023,2023-06-17,05:00,2023-06-17T05:00:00Z,Fujieda MYFC,Kumamoto,0:4,0:4,0,4,4,A,16,"16,17,40,46"
+japan2,J2 League,Japan,2023,2023-06-18,09:00,2023-06-18T09:00:00Z,Verdy,Kusatsu,2:1,2:2,2,2,4,D,29,"29,39,44,52"
+japan2,J2 League,Japan,2023,2023-06-18,09:00,2023-06-18T09:00:00Z,Tochigi SC,Machida,1:0,1:1,1,1,2,D,27,"27,78"
+japan2,J2 League,Japan,2023,2023-06-18,07:00,2023-06-18T07:00:00Z,Iwaki,Chiba,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2023,2023-06-18,05:00,2023-06-18T05:00:00Z,Renofa Yamaguchi,Vegalta Sendai,1:0,2:0,2,0,2,H,23,"23,69"
+japan2,J2 League,Japan,2023,2023-06-24,10:00,2023-06-24T10:00:00Z,Chiba,Oita Trinita,0:0,1:1,1,1,2,D,60,"60,89"
+japan2,J2 League,Japan,2023,2023-06-24,10:00,2023-06-24T10:00:00Z,V-Varen Nagasaki,Kanazawa,2:0,5:1,5,1,6,H,13,"13,28,47,48,60,84"
+japan2,J2 League,Japan,2023,2023-06-24,10:00,2023-06-24T10:00:00Z,Montedio Yamagata,Verdy,0:1,0:2,0,2,2,A,6,"6,61"
+japan2,J2 League,Japan,2023,2023-06-24,09:00,2023-06-24T09:00:00Z,Omiya Ardija,Iwaki,0:3,1:5,1,5,6,A,7,"7,25,39,55,75,83"
+japan2,J2 League,Japan,2023,2023-06-24,09:00,2023-06-24T09:00:00Z,Tochigi SC,Renofa Yamaguchi,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2023,2023-06-24,09:00,2023-06-24T09:00:00Z,Mito,Machida,0:0,1:1,1,1,2,D,47,"47,65"
+japan2,J2 League,Japan,2023,2023-06-24,09:00,2023-06-24T09:00:00Z,Kofu,Okayama,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2023,2023-06-24,05:00,2023-06-24T05:00:00Z,Blaublitz,Fujieda MYFC,1:2,1:3,1,3,4,A,4,"4,11,34,47"
+japan2,J2 League,Japan,2023,2023-06-25,10:00,2023-06-25T10:00:00Z,Kumamoto,Iwata,0:2,0:2,0,2,2,A,4,"4,8"
+japan2,J2 League,Japan,2023,2023-06-25,09:00,2023-06-25T09:00:00Z,Vegalta Sendai,Tokushima,1:0,1:1,1,1,2,D,28,"28,55"
+japan2,J2 League,Japan,2023,2023-06-25,10:30,2023-06-25T10:30:00Z,Kusatsu,Shimizu S-Pulse,1:1,1:1,1,1,2,D,10,"10,26"
+japan2,J2 League,Japan,2023,2023-06-28,10:00,2023-06-28T10:00:00Z,Iwata,Kofu,0:1,1:1,1,1,2,D,32,"32,47"
+japan2,J2 League,Japan,2023,2023-06-28,10:00,2023-06-28T10:00:00Z,Shimizu S-Pulse,Blaublitz,0:0,0:1,0,1,1,A,49,49
+japan2,J2 League,Japan,2023,2023-07-01,10:00,2023-07-01T10:00:00Z,Chiba,Kofu,1:1,2:1,2,1,3,H,28,"28,31,91"
+japan2,J2 League,Japan,2023,2023-07-01,10:00,2023-07-01T10:00:00Z,Okayama,Mito,1:0,1:0,1,0,1,H,24,24
+japan2,J2 League,Japan,2023,2023-07-01,10:30,2023-07-01T10:30:00Z,Montedio Yamagata,Vegalta Sendai,2:0,4:1,4,1,5,H,5,"5,40,47,54,58"
+japan2,J2 League,Japan,2023,2023-07-01,10:00,2023-07-01T10:00:00Z,Kanazawa,Tochigi SC,0:1,0:1,0,1,1,A,10,10
+japan2,J2 League,Japan,2023,2023-07-01,09:00,2023-07-01T09:00:00Z,Machida,Omiya Ardija,1:2,3:2,3,2,5,H,7,"7,36,39,79,88"
+japan2,J2 League,Japan,2023,2023-07-01,10:00,2023-07-01T10:00:00Z,Fujieda MYFC,Renofa Yamaguchi,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2023,2023-07-01,09:00,2023-07-01T09:00:00Z,Shimizu S-Pulse,V-Varen Nagasaki,2:0,3:2,3,2,5,H,14,"14,28,61,68,91"
+japan2,J2 League,Japan,2023,2023-07-01,10:00,2023-07-01T10:00:00Z,Tokushima,Kusatsu,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2023,2023-07-01,10:00,2023-07-01T10:00:00Z,Iwata,Oita Trinita,0:1,1:1,1,1,2,D,42,"42,64"
+japan2,J2 League,Japan,2023,2023-07-02,10:00,2023-07-02T10:00:00Z,Kumamoto,Verdy,0:1,0:1,0,1,1,A,2,2
+japan2,J2 League,Japan,2023,2023-07-02,09:00,2023-07-02T09:00:00Z,Blaublitz,Iwaki,0:0,1:1,1,1,2,D,78,"78,92"
+japan2,J2 League,Japan,2023,2023-07-05,10:00,2023-07-05T10:00:00Z,Iwata,Kanazawa,1:0,2:1,2,1,3,H,7,"7,54,82"
+japan2,J2 League,Japan,2023,2023-07-05,10:00,2023-07-05T10:00:00Z,Renofa Yamaguchi,Montedio Yamagata,0:0,1:0,1,0,1,H,61,61
+japan2,J2 League,Japan,2023,2023-07-05,10:00,2023-07-05T10:00:00Z,Mito,Tokushima,0:1,3:1,3,1,4,H,7,"7,52,70,73"
+japan2,J2 League,Japan,2023,2023-07-05,10:00,2023-07-05T10:00:00Z,Verdy,V-Varen Nagasaki,0:1,1:2,1,2,3,A,29,"29,68,89"
+japan2,J2 League,Japan,2023,2023-07-05,10:00,2023-07-05T10:00:00Z,Vegalta Sendai,Shimizu S-Pulse,0:2,0:3,0,3,3,A,11,"11,19,54"
+japan2,J2 League,Japan,2023,2023-07-05,10:00,2023-07-05T10:00:00Z,Kusatsu,Kumamoto,1:0,1:1,1,1,2,D,29,"29,89"
+japan2,J2 League,Japan,2023,2023-07-05,10:00,2023-07-05T10:00:00Z,Omiya Ardija,Chiba,1:0,2:1,2,1,3,H,23,"23,80,90"
+japan2,J2 League,Japan,2023,2023-07-05,10:00,2023-07-05T10:00:00Z,Okayama,Fujieda MYFC,0:1,2:3,2,3,5,A,30,"30,56,84,88,95"
+japan2,J2 League,Japan,2023,2023-07-05,10:00,2023-07-05T10:00:00Z,Oita Trinita,Machida,0:1,0:3,0,3,3,A,38,"38,63,87"
+japan2,J2 League,Japan,2023,2023-07-05,10:00,2023-07-05T10:00:00Z,Iwaki,Tochigi SC,0:0,1:0,1,0,1,H,71,71
+japan2,J2 League,Japan,2023,2023-07-05,10:00,2023-07-05T10:00:00Z,Kofu,Blaublitz,3:0,5:1,5,1,6,H,9,"9,22,28,51,87,91"
+japan2,J2 League,Japan,2023,2023-07-09,09:00,2023-07-09T09:00:00Z,V-Varen Nagasaki,Renofa Yamaguchi,0:1,0:1,0,1,1,A,15,15
+japan2,J2 League,Japan,2023,2023-07-09,10:00,2023-07-09T10:00:00Z,Tokushima,Okayama,0:0,1:1,1,1,2,D,78,"78,89"
+japan2,J2 League,Japan,2023,2023-07-09,10:00,2023-07-09T10:00:00Z,Kusatsu,Omiya Ardija,2:0,2:0,2,0,2,H,18,"18,40"
+japan2,J2 League,Japan,2023,2023-07-09,10:00,2023-07-09T10:00:00Z,Oita Trinita,Shimizu S-Pulse,0:1,1:2,1,2,3,A,10,"10,50,63"
+japan2,J2 League,Japan,2023,2023-07-09,09:00,2023-07-09T09:00:00Z,Iwaki,Mito,1:2,4:3,4,3,7,H,5,"5,29,46,60,65,67,88"
+japan2,J2 League,Japan,2023,2023-07-09,10:00,2023-07-09T10:00:00Z,Montedio Yamagata,Iwata,0:1,1:3,1,3,4,A,28,"28,55,61,82"
+japan2,J2 League,Japan,2023,2023-07-09,09:00,2023-07-09T09:00:00Z,Fujieda MYFC,Kofu,0:1,1:4,1,4,5,A,44,"44,63,70,74,95"
+japan2,J2 League,Japan,2023,2023-07-09,10:00,2023-07-09T10:00:00Z,Chiba,Kanazawa,0:0,1:0,1,0,1,H,82,82
+japan2,J2 League,Japan,2023,2023-07-09,09:00,2023-07-09T09:00:00Z,Blaublitz,Kumamoto,0:1,1:1,1,1,2,D,7,"7,89"
+japan2,J2 League,Japan,2023,2023-07-09,09:00,2023-07-09T09:00:00Z,Tochigi SC,Vegalta Sendai,1:0,2:2,2,2,4,D,31,"31,58,61,74"
+japan2,J2 League,Japan,2023,2023-07-09,09:00,2023-07-09T09:00:00Z,Machida,Verdy,2:0,2:2,2,2,4,D,2,"2,38,73,83"
+japan2,J2 League,Japan,2023,2023-07-15,10:00,2023-07-15T10:00:00Z,Renofa Yamaguchi,Iwaki,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2023,2023-07-15,09:00,2023-07-15T09:00:00Z,Verdy,Tokushima,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2023,2023-07-16,09:00,2023-07-16T09:00:00Z,Okayama,V-Varen Nagasaki,1:2,2:2,2,2,4,D,37,"37,40,44,61"
+japan2,J2 League,Japan,2023,2023-07-16,10:00,2023-07-16T10:00:00Z,Omiya Ardija,Tochigi SC,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2023,2023-07-16,09:00,2023-07-16T09:00:00Z,Mito,Montedio Yamagata,1:1,3:1,3,1,4,H,12,"12,44,51,91"
+japan2,J2 League,Japan,2023,2023-07-16,10:00,2023-07-16T10:00:00Z,Kumamoto,Oita Trinita,1:1,1:3,1,3,4,A,36,"36,41,53,73"
+japan2,J2 League,Japan,2023,2023-07-16,09:00,2023-07-16T09:00:00Z,Kofu,Kusatsu,0:1,0:3,0,3,3,A,9,"9,62,96"
+japan2,J2 League,Japan,2023,2023-07-16,10:00,2023-07-16T10:00:00Z,Kanazawa,Vegalta Sendai,1:0,2:1,2,1,3,H,7,"7,66,78"
+japan2,J2 League,Japan,2023,2023-07-16,10:00,2023-07-16T10:00:00Z,Iwata,Fujieda MYFC,2:1,4:1,4,1,5,H,6,"6,20,48,48,86"
+japan2,J2 League,Japan,2023,2023-07-16,09:00,2023-07-16T09:00:00Z,Shimizu S-Pulse,Chiba,1:1,2:2,2,2,4,D,15,"15,17,47,66"
+japan2,J2 League,Japan,2023,2023-07-22,09:00,2023-07-22T09:00:00Z,Tochigi SC,Shimizu S-Pulse,0:1,1:1,1,1,2,D,31,"31,67"
+japan2,J2 League,Japan,2023,2023-07-22,10:00,2023-07-22T10:00:00Z,Renofa Yamaguchi,Blaublitz,0:0,1:2,1,2,3,A,83,"83,86,90"
+japan2,J2 League,Japan,2023,2023-07-22,10:00,2023-07-22T10:00:00Z,Oita Trinita,Iwaki,0:1,1:2,1,2,3,A,50,"50,58,84"
+japan2,J2 League,Japan,2023,2023-07-22,09:00,2023-07-22T09:00:00Z,Machida,Chiba,0:2,1:3,1,3,4,A,10,"10,28,72,73"
+japan2,J2 League,Japan,2023,2023-07-22,10:00,2023-07-22T10:00:00Z,Fujieda MYFC,Kanazawa,1:0,1:1,1,1,2,D,5,"5,88"
+japan2,J2 League,Japan,2023,2023-07-22,10:00,2023-07-22T10:00:00Z,Montedio Yamagata,V-Varen Nagasaki,2:0,5:1,5,1,6,H,4,"4,23,49,62,78,91"
+japan2,J2 League,Japan,2023,2023-07-22,10:00,2023-07-22T10:00:00Z,Tokushima,Kofu,0:0,1:2,1,2,3,A,59,"59,80,93"
+japan2,J2 League,Japan,2023,2023-07-23,09:00,2023-07-23T09:00:00Z,Mito,Omiya Ardija,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2023,2023-07-23,10:00,2023-07-23T10:00:00Z,Vegalta Sendai,Verdy,2:3,3:4,3,4,7,A,6,"6,22,33,42,46,46,71"
+japan2,J2 League,Japan,2023,2023-07-23,10:00,2023-07-23T10:00:00Z,Kusatsu,Iwata,1:0,1:1,1,1,2,D,12,"12,48"
+japan2,J2 League,Japan,2023,2023-07-24,10:00,2023-07-24T10:00:00Z,Kumamoto,Okayama,1:1,1:2,1,2,3,A,25,"25,41,92"
+japan2,J2 League,Japan,2023,2023-07-29,09:00,2023-07-29T09:00:00Z,Blaublitz,Kusatsu,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2023,2023-07-29,10:00,2023-07-29T10:00:00Z,Chiba,Renofa Yamaguchi,3:0,4:0,4,0,4,H,23,"23,33,45,81"
+japan2,J2 League,Japan,2023,2023-07-29,09:00,2023-07-29T09:00:00Z,Iwaki,Iwata,0:0,0:1,0,1,1,A,85,85
+japan2,J2 League,Japan,2023,2023-07-29,09:00,2023-07-29T09:00:00Z,Machida,Tokushima,1:1,2:1,2,1,3,H,32,"32,35,68"
+japan2,J2 League,Japan,2023,2023-07-29,10:00,2023-07-29T10:00:00Z,Oita Trinita,Montedio Yamagata,0:0,0:1,0,1,1,A,85,85
+japan2,J2 League,Japan,2023,2023-07-29,09:00,2023-07-29T09:00:00Z,Tochigi SC,Kofu,1:0,3:0,3,0,3,H,38,"38,63,92"
+japan2,J2 League,Japan,2023,2023-07-29,09:00,2023-07-29T09:00:00Z,Verdy,Mito,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2023,2023-07-29,10:00,2023-07-29T10:00:00Z,V-Varen Nagasaki,Kumamoto,2:0,4:1,4,1,5,H,1,"1,5,68,82,87"
+japan2,J2 League,Japan,2023,2023-07-29,10:00,2023-07-29T10:00:00Z,Vegalta Sendai,Fujieda MYFC,1:0,1:1,1,1,2,D,41,"41,69"
+japan2,J2 League,Japan,2023,2023-07-29,09:00,2023-07-29T09:00:00Z,Shimizu S-Pulse,Okayama,0:0,1:0,1,0,1,H,59,59
+japan2,J2 League,Japan,2023,2023-07-30,10:00,2023-07-30T10:00:00Z,Kanazawa,Omiya Ardija,0:2,1:2,1,2,3,A,35,"35,37,90"
+japan2,J2 League,Japan,2023,2023-08-05,10:00,2023-08-05T10:00:00Z,Fujieda MYFC,Montedio Yamagata,0:1,1:2,1,2,3,A,3,"3,46,92"
+japan2,J2 League,Japan,2023,2023-08-05,10:00,2023-08-05T10:00:00Z,Okayama,Machida,1:1,1:3,1,3,4,A,6,"6,39,47,71"
+japan2,J2 League,Japan,2023,2023-08-06,10:00,2023-08-06T10:00:00Z,Kusatsu,Tochigi SC,0:0,1:0,1,0,1,H,47,47
+japan2,J2 League,Japan,2023,2023-08-06,10:00,2023-08-06T10:00:00Z,Tokushima,Chiba,2:1,3:3,3,3,6,D,11,"11,17,37,56,86,94"
+japan2,J2 League,Japan,2023,2023-08-06,09:00,2023-08-06T09:00:00Z,Verdy,Shimizu S-Pulse,0:1,0:1,0,1,1,A,35,35
+japan2,J2 League,Japan,2023,2023-08-06,09:00,2023-08-06T09:00:00Z,V-Varen Nagasaki,Iwaki,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2023,2023-08-06,09:00,2023-08-06T09:00:00Z,Kofu,Kanazawa,0:2,0:2,0,2,2,A,15,"15,42"
+japan2,J2 League,Japan,2023,2023-08-06,10:00,2023-08-06T10:00:00Z,Kumamoto,Mito,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2023,2023-08-06,10:00,2023-08-06T10:00:00Z,Iwata,Vegalta Sendai,2:0,4:1,4,1,5,H,21,"21,41,69,80,88"
+japan2,J2 League,Japan,2023,2023-08-06,10:00,2023-08-06T10:00:00Z,Omiya Ardija,Blaublitz,0:0,1:0,1,0,1,H,90,90
+japan2,J2 League,Japan,2023,2023-08-06,10:00,2023-08-06T10:00:00Z,Renofa Yamaguchi,Oita Trinita,2:1,2:2,2,2,4,D,10,"10,29,43,96"
+japan2,J2 League,Japan,2023,2023-08-12,09:00,2023-08-12T09:00:00Z,Shimizu S-Pulse,Renofa Yamaguchi,0:0,1:0,1,0,1,H,79,79
+japan2,J2 League,Japan,2023,2023-08-12,10:00,2023-08-12T10:00:00Z,Oita Trinita,Fujieda MYFC,1:0,1:0,1,0,1,H,33,33
+japan2,J2 League,Japan,2023,2023-08-12,10:00,2023-08-12T10:00:00Z,Montedio Yamagata,Chiba,0:0,1:0,1,0,1,H,82,82
+japan2,J2 League,Japan,2023,2023-08-12,09:00,2023-08-12T09:00:00Z,Mito,V-Varen Nagasaki,2:1,3:3,3,3,6,D,7,"7,12,28,69,79,83"
+japan2,J2 League,Japan,2023,2023-08-12,09:00,2023-08-12T09:00:00Z,Machida,Iwata,1:0,2:1,2,1,3,H,45,"45,56,94"
+japan2,J2 League,Japan,2023,2023-08-12,10:00,2023-08-12T10:00:00Z,Kanazawa,Kumamoto,1:1,1:1,1,1,2,D,17,"17,32"
+japan2,J2 League,Japan,2023,2023-08-13,09:00,2023-08-13T09:00:00Z,Blaublitz,Verdy,0:0,0:1,0,1,1,A,94,94
+japan2,J2 League,Japan,2023,2023-08-13,10:00,2023-08-13T10:00:00Z,Tochigi SC,Tokushima,1:1,2:2,2,2,4,D,10,"10,18,89,91"
+japan2,J2 League,Japan,2023,2023-08-13,10:00,2023-08-13T10:00:00Z,Vegalta Sendai,Kusatsu,0:0,0:2,0,2,2,A,54,"54,74"
+japan2,J2 League,Japan,2023,2023-08-13,10:00,2023-08-13T10:00:00Z,Omiya Ardija,Okayama,0:0,1:1,1,1,2,D,88,"88,95"
+japan2,J2 League,Japan,2023,2023-08-13,09:00,2023-08-13T09:00:00Z,Iwaki,Kofu,1:1,1:1,1,1,2,D,11,"11,44"
+japan2,J2 League,Japan,2023,2023-08-19,09:00,2023-08-19T09:00:00Z,Mito,Blaublitz,1:0,1:1,1,1,2,D,49,"49,87"
+japan2,J2 League,Japan,2023,2023-08-19,09:00,2023-08-19T09:00:00Z,Kofu,Iwata,0:1,0:1,0,1,1,A,43,43
+japan2,J2 League,Japan,2023,2023-08-19,10:00,2023-08-19T10:00:00Z,Okayama,Oita Trinita,0:0,1:0,1,0,1,H,57,57
+japan2,J2 League,Japan,2023,2023-08-19,10:00,2023-08-19T10:00:00Z,Montedio Yamagata,Kumamoto,2:0,2:0,2,0,2,H,4,"4,33"
+japan2,J2 League,Japan,2023,2023-08-19,10:00,2023-08-19T10:00:00Z,Chiba,Fujieda MYFC,3:0,3:2,3,2,5,H,18,"18,36,45,69,81"
+japan2,J2 League,Japan,2023,2023-08-19,09:00,2023-08-19T09:00:00Z,Shimizu S-Pulse,Machida,1:2,3:2,3,2,5,H,4,"4,23,44,61,84"
+japan2,J2 League,Japan,2023,2023-08-19,09:00,2023-08-19T09:00:00Z,Iwaki,Verdy,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2023,2023-08-19,10:00,2023-08-19T10:00:00Z,Vegalta Sendai,Omiya Ardija,0:0,1:0,1,0,1,H,95,95
+japan2,J2 League,Japan,2023,2023-08-19,10:00,2023-08-19T10:00:00Z,V-Varen Nagasaki,Tochigi SC,1:0,1:2,1,2,3,A,29,"29,68,89"
+japan2,J2 League,Japan,2023,2023-08-20,10:00,2023-08-20T10:00:00Z,Tokushima,Renofa Yamaguchi,2:0,2:0,2,0,2,H,6,"6,26"
+japan2,J2 League,Japan,2023,2023-08-26,10:00,2023-08-26T10:00:00Z,Kanazawa,Tokushima,0:1,0:1,0,1,1,A,39,39
+japan2,J2 League,Japan,2023,2023-08-26,09:00,2023-08-26T09:00:00Z,Machida,Montedio Yamagata,3:0,5:0,5,0,5,H,19,"19,31,37,74,84"
+japan2,J2 League,Japan,2023,2023-08-26,10:00,2023-08-26T10:00:00Z,Renofa Yamaguchi,Kofu,1:1,3:2,3,2,5,H,5,"5,31,54,62,90"
+japan2,J2 League,Japan,2023,2023-08-26,10:00,2023-08-26T10:00:00Z,Omiya Ardija,V-Varen Nagasaki,0:1,0:4,0,4,4,A,21,"21,49,54,93"
+japan2,J2 League,Japan,2023,2023-08-26,10:00,2023-08-26T10:00:00Z,Oita Trinita,Vegalta Sendai,1:1,2:3,2,3,5,A,31,"31,49,67,72,76"
+japan2,J2 League,Japan,2023,2023-08-26,10:00,2023-08-26T10:00:00Z,Iwata,Chiba,0:3,2:3,2,3,5,A,1,"1,17,44,61,79"
+japan2,J2 League,Japan,2023,2023-08-26,09:00,2023-08-26T09:00:00Z,Verdy,Okayama,0:0,2:3,2,3,5,A,50,"50,73,76,79,91"
+japan2,J2 League,Japan,2023,2023-08-26,09:00,2023-08-26T09:00:00Z,Tochigi SC,Mito,1:1,2:2,2,2,4,D,8,"8,46,76,95"
+japan2,J2 League,Japan,2023,2023-08-27,09:00,2023-08-27T09:00:00Z,Blaublitz,Shimizu S-Pulse,0:0,1:1,1,1,2,D,48,"48,73"
+japan2,J2 League,Japan,2023,2023-08-27,10:00,2023-08-27T10:00:00Z,Kumamoto,Iwaki,2:1,2:4,2,4,6,A,9,"9,23,30,61,68,72"
+japan2,J2 League,Japan,2023,2023-09-02,10:00,2023-09-02T10:00:00Z,Kanazawa,Verdy,0:2,0:3,0,3,3,A,38,"38,48,88"
+japan2,J2 League,Japan,2023,2023-09-02,10:00,2023-09-02T10:00:00Z,Blaublitz,Iwata,0:0,1:1,1,1,2,D,60,"60,87"
+japan2,J2 League,Japan,2023,2023-09-03,08:00,2023-09-03T08:00:00Z,V-Varen Nagasaki,Oita Trinita,1:0,2:2,2,2,4,D,21,"21,66,70,79"
+japan2,J2 League,Japan,2023,2023-09-03,09:00,2023-09-03T09:00:00Z,Shimizu S-Pulse,Tokushima,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2023,2023-09-03,10:00,2023-09-03T10:00:00Z,Renofa Yamaguchi,Mito,1:2,1:2,1,2,3,A,3,"3,21,27"
+japan2,J2 League,Japan,2023,2023-09-03,10:00,2023-09-03T10:00:00Z,Montedio Yamagata,Omiya Ardija,0:0,1:1,1,1,2,D,53,"53,61"
+japan2,J2 League,Japan,2023,2023-09-03,09:00,2023-09-03T09:00:00Z,Iwaki,Okayama,0:0,1:2,1,2,3,A,50,"50,66,90"
+japan2,J2 League,Japan,2023,2023-09-03,10:00,2023-09-03T10:00:00Z,Chiba,Kumamoto,0:0,1:0,1,0,1,H,86,86
+japan2,J2 League,Japan,2023,2023-09-03,10:00,2023-09-03T10:00:00Z,Vegalta Sendai,Kofu,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2023,2023-09-03,10:00,2023-09-03T10:00:00Z,Kusatsu,Machida,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2023,2023-09-03,10:00,2023-09-03T10:00:00Z,Tochigi SC,Fujieda MYFC,2:0,2:0,2,0,2,H,15,"15,20"
+japan2,J2 League,Japan,2023,2023-09-09,10:00,2023-09-09T10:00:00Z,Iwata,Omiya Ardija,1:1,3:2,3,2,5,H,18,"18,25,63,77,95"
+japan2,J2 League,Japan,2023,2023-09-09,10:00,2023-09-09T10:00:00Z,Chiba,Blaublitz,1:1,2:1,2,1,3,H,3,"3,40,58"
+japan2,J2 League,Japan,2023,2023-09-09,09:00,2023-09-09T09:00:00Z,Shimizu S-Pulse,Montedio Yamagata,3:0,3:0,3,0,3,H,15,"15,30,45"
+japan2,J2 League,Japan,2023,2023-09-09,10:00,2023-09-09T10:00:00Z,Okayama,Vegalta Sendai,0:0,1:0,1,0,1,H,94,94
+japan2,J2 League,Japan,2023,2023-09-09,10:00,2023-09-09T10:00:00Z,V-Varen Nagasaki,Kusatsu,0:0,2:1,2,1,3,H,48,"48,64,81"
+japan2,J2 League,Japan,2023,2023-09-09,09:00,2023-09-09T09:00:00Z,Verdy,Renofa Yamaguchi,2:0,2:0,2,0,2,H,10,"10,25"
+japan2,J2 League,Japan,2023,2023-09-09,09:00,2023-09-09T09:00:00Z,Mito,Kanazawa,3:0,3:0,3,0,3,H,11,"11,33,44"
+japan2,J2 League,Japan,2023,2023-09-09,09:00,2023-09-09T09:00:00Z,Machida,Tochigi SC,0:0,0:1,0,1,1,A,54,54
+japan2,J2 League,Japan,2023,2023-09-09,09:00,2023-09-09T09:00:00Z,Kofu,Oita Trinita,0:2,3:2,3,2,5,H,15,"15,29,52,70,84"
+japan2,J2 League,Japan,2023,2023-09-10,10:00,2023-09-10T10:00:00Z,Tokushima,Iwaki,1:0,2:0,2,0,2,H,23,"23,90"
+japan2,J2 League,Japan,2023,2023-09-10,09:00,2023-09-10T09:00:00Z,Kumamoto,Fujieda MYFC,0:0,0:2,0,2,2,A,69,"69,76"
+japan2,J2 League,Japan,2023,2023-09-15,10:00,2023-09-15T10:00:00Z,Kofu,Verdy,1:0,1:1,1,1,2,D,32,"32,52"
+japan2,J2 League,Japan,2023,2023-09-16,10:00,2023-09-16T10:00:00Z,Tochigi SC,Chiba,0:0,0:1,0,1,1,A,95,95
+japan2,J2 League,Japan,2023,2023-09-16,05:00,2023-09-16T05:00:00Z,Blaublitz,V-Varen Nagasaki,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2023,2023-09-16,10:00,2023-09-16T10:00:00Z,Oita Trinita,Tokushima,1:1,3:3,3,3,6,D,10,"10,19,69,71,78,86"
+japan2,J2 League,Japan,2023,2023-09-16,09:00,2023-09-16T09:00:00Z,Montedio Yamagata,Okayama,1:0,2:0,2,0,2,H,1,"1,85"
+japan2,J2 League,Japan,2023,2023-09-16,10:00,2023-09-16T10:00:00Z,Iwata,Renofa Yamaguchi,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2023,2023-09-16,09:00,2023-09-16T09:00:00Z,Vegalta Sendai,Mito,0:0,0:1,0,1,1,A,84,84
+japan2,J2 League,Japan,2023,2023-09-16,09:00,2023-09-16T09:00:00Z,Omiya Ardija,Kumamoto,0:0,0:3,0,3,3,A,52,"52,75,84"
+japan2,J2 League,Japan,2023,2023-09-17,09:00,2023-09-17T09:00:00Z,Fujieda MYFC,Machida,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2023,2023-09-17,10:00,2023-09-17T10:00:00Z,Kusatsu,Iwaki,1:0,1:0,1,0,1,H,30,30
+japan2,J2 League,Japan,2023,2023-09-17,09:00,2023-09-17T09:00:00Z,Kanazawa,Shimizu S-Pulse,0:2,0:3,0,3,3,A,8,"8,35,69"
+japan2,J2 League,Japan,2023,2023-09-23,10:00,2023-09-23T10:00:00Z,Renofa Yamaguchi,Kusatsu,0:0,1:0,1,0,1,H,69,69
+japan2,J2 League,Japan,2023,2023-09-23,05:00,2023-09-23T05:00:00Z,Blaublitz,Montedio Yamagata,0:1,1:1,1,1,2,D,4,"4,51"
+japan2,J2 League,Japan,2023,2023-09-23,08:00,2023-09-23T08:00:00Z,V-Varen Nagasaki,Machida,0:2,0:6,0,6,6,A,36,"36,51,73,78,85,88"
+japan2,J2 League,Japan,2023,2023-09-23,05:00,2023-09-23T05:00:00Z,Mito,Oita Trinita,0:0,0:1,0,1,1,A,58,58
+japan2,J2 League,Japan,2023,2023-09-23,09:00,2023-09-23T09:00:00Z,Chiba,Vegalta Sendai,1:0,3:1,3,1,4,H,41,"41,56,85,93"
+japan2,J2 League,Japan,2023,2023-09-23,09:00,2023-09-23T09:00:00Z,Iwaki,Kanazawa,0:0,1:0,1,0,1,H,86,86
+japan2,J2 League,Japan,2023,2023-09-24,04:00,2023-09-24T04:00:00Z,Shimizu S-Pulse,Kofu,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2023,2023-09-24,07:00,2023-09-24T07:00:00Z,Verdy,Fujieda MYFC,1:1,2:2,2,2,4,D,17,"17,19,47,68"
+japan2,J2 League,Japan,2023,2023-09-24,04:00,2023-09-24T04:00:00Z,Okayama,Iwata,1:1,2:1,2,1,3,H,7,"7,37,76"
+japan2,J2 League,Japan,2023,2023-09-24,10:00,2023-09-24T10:00:00Z,Kumamoto,Tochigi SC,2:0,3:0,3,0,3,H,22,"22,33,59"
+japan2,J2 League,Japan,2023,2023-09-24,07:00,2023-09-24T07:00:00Z,Tokushima,Omiya Ardija,0:1,0:1,0,1,1,A,6,6
+japan2,J2 League,Japan,2023,2023-09-27,10:00,2023-09-27T10:00:00Z,Kusatsu,Kanazawa,0:1,1:1,1,1,2,D,33,"33,53"
+japan2,J2 League,Japan,2023,2023-09-27,10:00,2023-09-27T10:00:00Z,Tokushima,Kumamoto,0:0,0:1,0,1,1,A,56,56
+japan2,J2 League,Japan,2023,2023-09-30,09:00,2023-09-30T09:00:00Z,Oita Trinita,Omiya Ardija,0:0,0:1,0,1,1,A,92,92
+japan2,J2 League,Japan,2023,2023-09-30,04:00,2023-09-30T04:00:00Z,Vegalta Sendai,Kumamoto,1:0,1:0,1,0,1,H,34,34
+japan2,J2 League,Japan,2023,2023-09-30,05:00,2023-09-30T05:00:00Z,Kofu,Mito,1:1,2:1,2,1,3,H,23,"23,41,70"
+japan2,J2 League,Japan,2023,2023-09-30,04:00,2023-09-30T04:00:00Z,Fujieda MYFC,Shimizu S-Pulse,0:0,2:0,2,0,2,H,54,"54,70"
+japan2,J2 League,Japan,2023,2023-10-01,05:00,2023-10-01T05:00:00Z,Tochigi SC,Blaublitz,1:0,1:2,1,2,3,A,17,"17,66,71"
+japan2,J2 League,Japan,2023,2023-10-01,05:00,2023-10-01T05:00:00Z,Okayama,Chiba,0:3,0:5,0,5,5,A,4,"4,20,31,49,68"
+japan2,J2 League,Japan,2023,2023-10-01,05:00,2023-10-01T05:00:00Z,Renofa Yamaguchi,Kanazawa,2:0,3:2,3,2,5,H,16,"16,22,46,53,77"
+japan2,J2 League,Japan,2023,2023-10-01,05:00,2023-10-01T05:00:00Z,Montedio Yamagata,Tokushima,0:1,0:1,0,1,1,A,34,34
+japan2,J2 League,Japan,2023,2023-10-01,08:00,2023-10-01T08:00:00Z,Kusatsu,Verdy,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2023,2023-10-01,05:00,2023-10-01T05:00:00Z,Machida,Iwaki,0:2,2:3,2,3,5,A,31,"31,41,46,51,85"
+japan2,J2 League,Japan,2023,2023-10-01,05:00,2023-10-01T05:00:00Z,Iwata,V-Varen Nagasaki,1:0,1:0,1,0,1,H,34,34
+japan2,J2 League,Japan,2023,2023-10-07,06:00,2023-10-07T06:00:00Z,Verdy,Oita Trinita,1:0,1:0,1,0,1,H,16,16
+japan2,J2 League,Japan,2023,2023-10-07,05:00,2023-10-07T05:00:00Z,Omiya Ardija,Renofa Yamaguchi,1:0,2:1,2,1,3,H,15,"15,56,88"
+japan2,J2 League,Japan,2023,2023-10-07,08:00,2023-10-07T08:00:00Z,V-Varen Nagasaki,Fujieda MYFC,2:0,5:1,5,1,6,H,26,"26,41,60,80,86,88"
+japan2,J2 League,Japan,2023,2023-10-07,05:00,2023-10-07T05:00:00Z,Shimizu S-Pulse,Iwata,1:0,1:0,1,0,1,H,41,41
+japan2,J2 League,Japan,2023,2023-10-08,05:00,2023-10-08T05:00:00Z,Machida,Kofu,2:1,3:3,3,3,6,D,26,"26,37,41,82,92,97"
+japan2,J2 League,Japan,2023,2023-10-08,05:00,2023-10-08T05:00:00Z,Kanazawa,Blaublitz,0:1,0:2,0,2,2,A,41,"41,84"
+japan2,J2 League,Japan,2023,2023-10-08,05:00,2023-10-08T05:00:00Z,Iwaki,Vegalta Sendai,1:1,2:2,2,2,4,D,18,"18,33,57,68"
+japan2,J2 League,Japan,2023,2023-10-08,05:00,2023-10-08T05:00:00Z,Chiba,Mito,1:1,1:1,1,1,2,D,23,"23,39"
+japan2,J2 League,Japan,2023,2023-10-08,10:00,2023-10-08T10:00:00Z,Kusatsu,Okayama,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2023,2023-10-08,05:00,2023-10-08T05:00:00Z,Montedio Yamagata,Tochigi SC,1:0,2:0,2,0,2,H,31,"31,53"
+japan2,J2 League,Japan,2023,2023-10-14,08:00,2023-10-14T08:00:00Z,Fujieda MYFC,Kusatsu,1:0,5:1,5,1,6,H,22,"22,54,70,91,92,95"
+japan2,J2 League,Japan,2023,2023-10-14,05:00,2023-10-14T05:00:00Z,Blaublitz,Machida,1:2,1:2,1,2,3,A,11,"11,41,51"
+japan2,J2 League,Japan,2023,2023-10-20,10:05,2023-10-20T10:05:00Z,Kofu,V-Varen Nagasaki,0:1,1:1,1,1,2,D,36,"36,57"
+japan2,J2 League,Japan,2023,2023-10-21,04:00,2023-10-21T04:00:00Z,Iwaki,Shimizu S-Pulse,1:3,1:7,1,7,8,A,11,"11,30,32,41,59,62,75,92"
+japan2,J2 League,Japan,2023,2023-10-22,03:30,2023-10-22T03:30:00Z,Renofa Yamaguchi,Okayama,1:0,2:2,2,2,4,D,28,"28,61,84,97"
+japan2,J2 League,Japan,2023,2023-10-22,05:00,2023-10-22T05:00:00Z,Tochigi SC,Oita Trinita,0:1,1:1,1,1,2,D,39,"39,85"
+japan2,J2 League,Japan,2023,2023-10-22,05:00,2023-10-22T05:00:00Z,Tokushima,Iwata,0:2,0:3,0,3,3,A,7,"7,13,47"
+japan2,J2 League,Japan,2023,2023-10-22,05:00,2023-10-22T05:00:00Z,Verdy,Chiba,0:2,3:2,3,2,5,H,19,"19,22,79,90,92"
+japan2,J2 League,Japan,2023,2023-10-22,04:00,2023-10-22T04:00:00Z,Kumamoto,Machida,0:1,0:3,0,3,3,A,44,"44,52,61"
+japan2,J2 League,Japan,2023,2023-10-22,05:00,2023-10-22T05:00:00Z,Blaublitz,Vegalta Sendai,0:1,0:1,0,1,1,A,29,29
+japan2,J2 League,Japan,2023,2023-10-22,05:00,2023-10-22T05:00:00Z,Fujieda MYFC,Omiya Ardija,1:0,2:3,2,3,5,A,21,"21,58,68,89,96"
+japan2,J2 League,Japan,2023,2023-10-22,05:00,2023-10-22T05:00:00Z,Kanazawa,Montedio Yamagata,0:1,0:1,0,1,1,A,14,14
+japan2,J2 League,Japan,2023,2023-10-22,05:00,2023-10-22T05:00:00Z,Mito,Kusatsu,1:1,1:2,1,2,3,A,20,"20,42,73"
+japan2,J2 League,Japan,2023,2023-10-28,04:00,2023-10-28T04:00:00Z,Shimizu S-Pulse,Kumamoto,1:1,1:3,1,3,4,A,26,"26,47,56,67"
+japan2,J2 League,Japan,2023,2023-10-28,05:00,2023-10-28T05:00:00Z,V-Varen Nagasaki,Tokushima,1:1,1:2,1,2,3,A,11,"11,35,69"
+japan2,J2 League,Japan,2023,2023-10-28,05:00,2023-10-28T05:00:00Z,Fujieda MYFC,Mito,1:0,1:0,1,0,1,H,32,32
+japan2,J2 League,Japan,2023,2023-10-28,05:00,2023-10-28T05:00:00Z,Iwata,Verdy,0:0,1:1,1,1,2,D,51,"51,69"
+japan2,J2 League,Japan,2023,2023-10-28,05:00,2023-10-28T05:00:00Z,Vegalta Sendai,Renofa Yamaguchi,1:0,1:1,1,1,2,D,19,"19,78"
+japan2,J2 League,Japan,2023,2023-10-29,05:00,2023-10-29T05:00:00Z,Montedio Yamagata,Kusatsu,0:0,2:1,2,1,3,H,49,"49,69,91"
+japan2,J2 League,Japan,2023,2023-10-29,05:00,2023-10-29T05:00:00Z,Omiya Ardija,Kofu,0:0,0:2,0,2,2,A,74,"74,78"
+japan2,J2 League,Japan,2023,2023-10-29,05:00,2023-10-29T05:00:00Z,Okayama,Tochigi SC,0:0,1:1,1,1,2,D,55,"55,82"
+japan2,J2 League,Japan,2023,2023-10-29,04:00,2023-10-29T04:00:00Z,Oita Trinita,Blaublitz,1:1,2:1,2,1,3,H,6,"6,19,93"
+japan2,J2 League,Japan,2023,2023-10-29,05:00,2023-10-29T05:00:00Z,Chiba,Iwaki,0:0,1:0,1,0,1,H,86,86
+japan2,J2 League,Japan,2023,2023-10-29,05:00,2023-10-29T05:00:00Z,Machida,Kanazawa,1:0,1:0,1,0,1,H,3,3
+japan2,J2 League,Japan,2023,2023-11-03,04:05,2023-11-03T04:05:00Z,Kofu,Kumamoto,0:0,2:0,2,0,2,H,58,"58,75"
+japan2,J2 League,Japan,2023,2023-11-04,05:00,2023-11-04T05:00:00Z,Shimizu S-Pulse,Omiya Ardija,2:0,4:0,4,0,4,H,2,"2,51,63,68"
+japan2,J2 League,Japan,2023,2023-11-04,05:00,2023-11-04T05:00:00Z,Iwaki,Montedio Yamagata,0:0,1:3,1,3,4,A,56,"56,62,69,80"
+japan2,J2 League,Japan,2023,2023-11-04,05:00,2023-11-04T05:00:00Z,Iwata,Mito,3:0,5:0,5,0,5,H,15,"15,35,45,46,91"
+japan2,J2 League,Japan,2023,2023-11-04,05:00,2023-11-04T05:00:00Z,Tokushima,Fujieda MYFC,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2023,2023-11-04,05:00,2023-11-04T05:00:00Z,V-Varen Nagasaki,Vegalta Sendai,1:0,2:1,2,1,3,H,16,"16,61,91"
+japan2,J2 League,Japan,2023,2023-11-04,04:55,2023-11-04T04:55:00Z,Kanazawa,Oita Trinita,1:2,2:2,2,2,4,D,29,"29,42,44,57"
+japan2,J2 League,Japan,2023,2023-11-05,05:00,2023-11-05T05:00:00Z,Verdy,Tochigi SC,0:0,1:0,1,0,1,H,82,82
+japan2,J2 League,Japan,2023,2023-11-05,05:00,2023-11-05T05:00:00Z,Kusatsu,Chiba,0:0,1:2,1,2,3,A,64,"64,77,89"
+japan2,J2 League,Japan,2023,2023-11-05,04:05,2023-11-05T04:05:00Z,Renofa Yamaguchi,Machida,0:0,0:2,0,2,2,A,54,"54,68"
+japan2,J2 League,Japan,2023,2023-11-05,05:00,2023-11-05T05:00:00Z,Okayama,Blaublitz,0:1,0:2,0,2,2,A,47,"47,54"
+japan2,J2 League,Japan,2023,2023-11-12,04:00,2023-11-12T04:00:00Z,Omiya Ardija,Verdy,0:0,0:2,0,2,2,A,63,"63,78"
+japan2,J2 League,Japan,2023,2023-11-12,04:00,2023-11-12T04:00:00Z,Oita Trinita,Kusatsu,2:0,2:1,2,1,3,H,24,"24,37,65"
+japan2,J2 League,Japan,2023,2023-11-12,04:00,2023-11-12T04:00:00Z,Kumamoto,Renofa Yamaguchi,2:1,3:1,3,1,4,H,6,"6,8,17,83"
+japan2,J2 League,Japan,2023,2023-11-12,04:00,2023-11-12T04:00:00Z,Mito,Shimizu S-Pulse,0:0,1:1,1,1,2,D,62,"62,81"
+japan2,J2 League,Japan,2023,2023-11-12,04:00,2023-11-12T04:00:00Z,Blaublitz,Tokushima,0:0,1:1,1,1,2,D,48,"48,94"
+japan2,J2 League,Japan,2023,2023-11-12,04:00,2023-11-12T04:00:00Z,Montedio Yamagata,Kofu,0:0,2:1,2,1,3,H,63,"63,82,92"
+japan2,J2 League,Japan,2023,2023-11-12,04:00,2023-11-12T04:00:00Z,Tochigi SC,Iwata,1:1,1:2,1,2,3,A,24,"24,41,61"
+japan2,J2 League,Japan,2023,2023-11-12,04:00,2023-11-12T04:00:00Z,Vegalta Sendai,Machida,0:0,1:3,1,3,4,A,47,"47,55,66,88"
+japan2,J2 League,Japan,2023,2023-11-12,04:00,2023-11-12T04:00:00Z,Kanazawa,Okayama,1:1,1:1,1,1,2,D,12,"12,28"
+japan2,J2 League,Japan,2023,2023-11-12,04:00,2023-11-12T04:00:00Z,Fujieda MYFC,Iwaki,0:1,2:4,2,4,6,A,13,"13,52,59,80,83,91"
+japan2,J2 League,Japan,2023,2023-11-12,04:00,2023-11-12T04:00:00Z,Chiba,V-Varen Nagasaki,1:1,1:3,1,3,4,A,12,"12,21,66,82"
+japan2,J2 League,Japan,2024,2024-02-24,05:00,2024-02-24T05:00:00Z,Fujieda MYFC,V-Varen Nagasaki,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2024,2024-02-24,05:00,2024-02-24T05:00:00Z,Mito,Iwaki,1:0,1:0,1,0,1,H,25,25
+japan2,J2 League,Japan,2024,2024-02-24,05:00,2024-02-24T05:00:00Z,Yokohama FC,Renofa Yamaguchi,0:0,1:1,1,1,2,D,52,"52,59"
+japan2,J2 League,Japan,2024,2024-02-25,04:00,2024-02-25T04:00:00Z,Okayama,Tochigi SC,1:0,3:0,3,0,3,H,36,"36,54,97"
+japan2,J2 League,Japan,2024,2024-02-25,03:50,2024-02-25T03:50:00Z,Ehime,Blaublitz,1:0,1:0,1,0,1,H,29,29
+japan2,J2 League,Japan,2024,2024-02-25,04:00,2024-02-25T04:00:00Z,Chiba,Montedio Yamagata,1:0,2:3,2,3,5,A,11,"11,54,60,92,95"
+japan2,J2 League,Japan,2024,2024-02-25,05:00,2024-02-25T05:00:00Z,Tokushima,Kofu,0:2,1:5,1,5,6,A,8,"8,19,57,62,78,86"
+japan2,J2 League,Japan,2024,2024-02-25,05:00,2024-02-25T05:00:00Z,Kusatsu,Kagoshima Utd,0:0,1:1,1,1,2,D,66,"66,81"
+japan2,J2 League,Japan,2024,2024-02-25,04:00,2024-02-25T04:00:00Z,Kumamoto,Shimizu S-Pulse,1:0,1:2,1,2,3,A,39,"39,60,88"
+japan2,J2 League,Japan,2024,2024-02-25,05:00,2024-02-25T05:00:00Z,Oita Trinita,Vegalta Sendai,0:1,1:1,1,1,2,D,40,"40,83"
+japan2,J2 League,Japan,2024,2024-03-02,04:00,2024-03-02T04:00:00Z,V-Varen Nagasaki,Vegalta Sendai,0:1,1:2,1,2,3,A,48,"48,78,86"
+japan2,J2 League,Japan,2024,2024-03-02,05:00,2024-03-02T05:00:00Z,Shimizu S-Pulse,Ehime,0:0,2:0,2,0,2,H,58,"58,89"
+japan2,J2 League,Japan,2024,2024-03-02,05:00,2024-03-02T05:00:00Z,Chiba,Fujieda MYFC,2:0,4:0,4,0,4,H,14,"14,31,52,65"
+japan2,J2 League,Japan,2024,2024-03-02,06:05,2024-03-02T06:05:00Z,Kagoshima Utd,Tokushima,0:0,2:1,2,1,3,H,54,"54,76,92"
+japan2,J2 League,Japan,2024,2024-03-02,05:00,2024-03-02T05:00:00Z,Mito,Kofu,0:0,1:2,1,2,3,A,61,"61,69,83"
+japan2,J2 League,Japan,2024,2024-03-02,05:00,2024-03-02T05:00:00Z,Oita Trinita,Yokohama FC,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2024,2024-03-03,04:00,2024-03-03T04:00:00Z,Renofa Yamaguchi,Blaublitz,1:0,2:0,2,0,2,H,7,"7,89"
+japan2,J2 League,Japan,2024,2024-03-03,04:00,2024-03-03T04:00:00Z,Iwaki,Okayama,0:1,1:1,1,1,2,D,46,"46,97"
+japan2,J2 League,Japan,2024,2024-03-03,04:00,2024-03-03T04:00:00Z,Kumamoto,Kusatsu,1:0,1:1,1,1,2,D,36,"36,93"
+japan2,J2 League,Japan,2024,2024-03-03,05:00,2024-03-03T05:00:00Z,Tochigi SC,Montedio Yamagata,1:3,1:3,1,3,4,A,6,"6,21,31,36"
+japan2,J2 League,Japan,2024,2024-03-09,05:00,2024-03-09T05:00:00Z,Iwaki,Kagoshima Utd,1:0,3:1,3,1,4,H,33,"33,46,61,77"
+japan2,J2 League,Japan,2024,2024-03-09,05:00,2024-03-09T05:00:00Z,Kofu,Tochigi SC,1:1,1:2,1,2,3,A,11,"11,40,76"
+japan2,J2 League,Japan,2024,2024-03-09,05:00,2024-03-09T05:00:00Z,Tokushima,Blaublitz,1:0,1:2,1,2,3,A,6,"6,68,84"
+japan2,J2 League,Japan,2024,2024-03-09,05:00,2024-03-09T05:00:00Z,Yokohama FC,Montedio Yamagata,1:0,2:0,2,0,2,H,25,"25,93"
+japan2,J2 League,Japan,2024,2024-03-10,05:00,2024-03-10T05:00:00Z,V-Varen Nagasaki,Shimizu S-Pulse,2:0,4:1,4,1,5,H,25,"25,30,55,66,85"
+japan2,J2 League,Japan,2024,2024-03-10,08:00,2024-03-10T08:00:00Z,Kusatsu,Chiba,0:2,1:3,1,3,4,A,29,"29,38,47,84"
+japan2,J2 League,Japan,2024,2024-03-10,06:00,2024-03-10T06:00:00Z,Ehime,Kumamoto,1:1,2:3,2,3,5,A,12,"12,38,73,87,91"
+japan2,J2 League,Japan,2024,2024-03-10,05:00,2024-03-10T05:00:00Z,Fujieda MYFC,Oita Trinita,0:0,0:1,0,1,1,A,46,46
+japan2,J2 League,Japan,2024,2024-03-10,05:00,2024-03-10T05:00:00Z,Okayama,Renofa Yamaguchi,0:0,1:0,1,0,1,H,84,84
+japan2,J2 League,Japan,2024,2024-03-10,04:00,2024-03-10T04:00:00Z,Vegalta Sendai,Mito,0:0,1:0,1,0,1,H,76,76
+japan2,J2 League,Japan,2024,2024-03-16,05:00,2024-03-16T05:00:00Z,Kusatsu,Ehime,0:1,0:1,0,1,1,A,17,17
+japan2,J2 League,Japan,2024,2024-03-16,05:00,2024-03-16T05:00:00Z,Montedio Yamagata,Kofu,0:0,0:1,0,1,1,A,60,60
+japan2,J2 League,Japan,2024,2024-03-16,05:00,2024-03-16T05:00:00Z,Mito,Tokushima,0:1,1:2,1,2,3,A,9,"9,54,96"
+japan2,J2 League,Japan,2024,2024-03-16,05:00,2024-03-16T05:00:00Z,Blaublitz,Vegalta Sendai,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2024,2024-03-16,06:00,2024-03-16T06:00:00Z,Kagoshima Utd,Chiba,3:1,4:2,4,2,6,H,10,"10,21,25,29,76,79"
+japan2,J2 League,Japan,2024,2024-03-16,05:00,2024-03-16T05:00:00Z,Fujieda MYFC,Okayama,0:0,0:1,0,1,1,A,92,92
+japan2,J2 League,Japan,2024,2024-03-16,05:00,2024-03-16T05:00:00Z,Shimizu S-Pulse,Oita Trinita,1:0,2:0,2,0,2,H,26,"26,73"
+japan2,J2 League,Japan,2024,2024-03-16,05:00,2024-03-16T05:00:00Z,Tochigi SC,Yokohama FC,1:0,1:0,1,0,1,H,35,35
+japan2,J2 League,Japan,2024,2024-03-17,04:15,2024-03-17T04:15:00Z,Renofa Yamaguchi,V-Varen Nagasaki,0:1,0:1,0,1,1,A,32,32
+japan2,J2 League,Japan,2024,2024-03-17,04:00,2024-03-17T04:00:00Z,Kumamoto,Iwaki,0:2,0:6,0,6,6,A,9,"9,28,50,70,75,80"
+japan2,J2 League,Japan,2024,2024-03-20,06:00,2024-03-20T06:00:00Z,Ehime,V-Varen Nagasaki,0:1,1:2,1,2,3,A,27,"27,71,75"
+japan2,J2 League,Japan,2024,2024-03-20,05:00,2024-03-20T05:00:00Z,Kofu,Iwaki,1:1,1:1,1,1,2,D,13,"13,25"
+japan2,J2 League,Japan,2024,2024-03-20,05:00,2024-03-20T05:00:00Z,Oita Trinita,Kagoshima Utd,3:0,3:0,3,0,3,H,7,"7,10,35"
+japan2,J2 League,Japan,2024,2024-03-20,05:00,2024-03-20T05:00:00Z,Okayama,Mito,1:0,1:0,1,0,1,H,40,40
+japan2,J2 League,Japan,2024,2024-03-20,06:50,2024-03-20T06:50:00Z,Tokushima,Renofa Yamaguchi,0:0,1:2,1,2,3,A,51,"51,56,81"
+japan2,J2 League,Japan,2024,2024-03-20,05:00,2024-03-20T05:00:00Z,Vegalta Sendai,Kumamoto,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2024,2024-03-20,05:00,2024-03-20T05:00:00Z,Yokohama FC,Kusatsu,1:0,1:0,1,0,1,H,11,11
+japan2,J2 League,Japan,2024,2024-03-20,05:00,2024-03-20T05:00:00Z,Montedio Yamagata,Fujieda MYFC,0:0,0:1,0,1,1,A,67,67
+japan2,J2 League,Japan,2024,2024-03-20,05:00,2024-03-20T05:00:00Z,Blaublitz,Tochigi SC,0:0,3:0,3,0,3,H,49,"49,62,71"
+japan2,J2 League,Japan,2024,2024-03-20,05:00,2024-03-20T05:00:00Z,Chiba,Shimizu S-Pulse,1:1,1:3,1,3,4,A,44,"44,46,80,91"
+japan2,J2 League,Japan,2024,2024-03-24,05:00,2024-03-24T05:00:00Z,Kagoshima Utd,Yokohama FC,0:3,0:4,0,4,4,A,3,"3,33,42,76"
+japan2,J2 League,Japan,2024,2024-03-24,05:00,2024-03-24T05:00:00Z,Tochigi SC,Oita Trinita,0:0,2:1,2,1,3,H,55,"55,90,96"
+japan2,J2 League,Japan,2024,2024-03-24,05:00,2024-03-24T05:00:00Z,Mito,Chiba,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2024,2024-03-24,05:00,2024-03-24T05:00:00Z,Renofa Yamaguchi,Ehime,0:1,1:1,1,1,2,D,39,"39,90"
+japan2,J2 League,Japan,2024,2024-03-24,08:00,2024-03-24T08:00:00Z,Kusatsu,Okayama,0:0,1:2,1,2,3,A,48,"48,53,94"
+japan2,J2 League,Japan,2024,2024-03-24,05:00,2024-03-24T05:00:00Z,Vegalta Sendai,Tokushima,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2024,2024-03-24,05:00,2024-03-24T05:00:00Z,V-Varen Nagasaki,Kofu,0:1,1:1,1,1,2,D,24,"24,71"
+japan2,J2 League,Japan,2024,2024-03-24,05:00,2024-03-24T05:00:00Z,Fujieda MYFC,Kumamoto,1:0,2:1,2,1,3,H,10,"10,63,74"
+japan2,J2 League,Japan,2024,2024-03-24,05:00,2024-03-24T05:00:00Z,Iwaki,Montedio Yamagata,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2024,2024-03-24,05:00,2024-03-24T05:00:00Z,Shimizu S-Pulse,Blaublitz,1:0,1:0,1,0,1,H,26,26
+japan2,J2 League,Japan,2024,2024-03-30,05:00,2024-03-30T05:00:00Z,Montedio Yamagata,Shimizu S-Pulse,1:0,2:0,2,0,2,H,34,"34,88"
+japan2,J2 League,Japan,2024,2024-03-30,05:00,2024-03-30T05:00:00Z,Blaublitz,Iwaki,1:0,1:0,1,0,1,H,16,16
+japan2,J2 League,Japan,2024,2024-03-30,05:00,2024-03-30T05:00:00Z,Yokohama FC,Vegalta Sendai,1:0,1:2,1,2,3,A,38,"38,57,62"
+japan2,J2 League,Japan,2024,2024-03-30,05:00,2024-03-30T05:00:00Z,Tokushima,Kusatsu,0:0,0:1,0,1,1,A,76,76
+japan2,J2 League,Japan,2024,2024-03-30,09:00,2024-03-30T09:00:00Z,Tochigi SC,V-Varen Nagasaki,0:1,1:1,1,1,2,D,43,"43,90"
+japan2,J2 League,Japan,2024,2024-03-30,05:00,2024-03-30T05:00:00Z,Oita Trinita,Okayama,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2024,2024-03-30,05:00,2024-03-30T05:00:00Z,Mito,Kagoshima Utd,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2024,2024-03-30,06:00,2024-03-30T06:00:00Z,Kumamoto,Chiba,0:0,1:0,1,0,1,H,86,86
+japan2,J2 League,Japan,2024,2024-03-30,04:00,2024-03-30T04:00:00Z,Kofu,Renofa Yamaguchi,0:0,0:2,0,2,2,A,50,"50,79"
+japan2,J2 League,Japan,2024,2024-03-30,07:00,2024-03-30T07:00:00Z,Ehime,Fujieda MYFC,0:0,3:0,3,0,3,H,47,"47,72,88"
+japan2,J2 League,Japan,2024,2024-04-03,10:00,2024-04-03T10:00:00Z,Blaublitz,Mito,0:1,1:1,1,1,2,D,19,"19,69"
+japan2,J2 League,Japan,2024,2024-04-03,10:00,2024-04-03T10:00:00Z,Shimizu S-Pulse,Tokushima,1:0,1:1,1,1,2,D,5,"5,92"
+japan2,J2 League,Japan,2024,2024-04-03,10:00,2024-04-03T10:00:00Z,Renofa Yamaguchi,Kumamoto,0:0,1:2,1,2,3,A,53,"53,82,89"
+japan2,J2 League,Japan,2024,2024-04-03,10:00,2024-04-03T10:00:00Z,Kusatsu,Oita Trinita,0:1,0:2,0,2,2,A,24,"24,92"
+japan2,J2 League,Japan,2024,2024-04-03,10:00,2024-04-03T10:00:00Z,V-Varen Nagasaki,Montedio Yamagata,1:0,2:0,2,0,2,H,27,"27,70"
+japan2,J2 League,Japan,2024,2024-04-03,10:00,2024-04-03T10:00:00Z,Vegalta Sendai,Ehime,1:0,1:2,1,2,3,A,40,"40,67,79"
+japan2,J2 League,Japan,2024,2024-04-03,10:00,2024-04-03T10:00:00Z,Okayama,Yokohama FC,0:3,1:3,1,3,4,A,10,"10,31,43,72"
+japan2,J2 League,Japan,2024,2024-04-03,10:00,2024-04-03T10:00:00Z,Kagoshima Utd,Kofu,0:0,0:1,0,1,1,A,48,48
+japan2,J2 League,Japan,2024,2024-04-03,10:00,2024-04-03T10:00:00Z,Iwaki,Fujieda MYFC,1:0,3:0,3,0,3,H,29,"29,66,78"
+japan2,J2 League,Japan,2024,2024-04-03,10:00,2024-04-03T10:00:00Z,Chiba,Tochigi SC,3:0,8:0,8,0,8,H,3,"3,35,43,50,56,59,75,76"
+japan2,J2 League,Japan,2024,2024-04-07,05:00,2024-04-07T05:00:00Z,Tokushima,Chiba,0:1,0:1,0,1,1,A,10,10
+japan2,J2 League,Japan,2024,2024-04-07,05:00,2024-04-07T05:00:00Z,Tochigi SC,Renofa Yamaguchi,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2024,2024-04-07,05:00,2024-04-07T05:00:00Z,Kusatsu,Mito,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2024,2024-04-07,05:00,2024-04-07T05:00:00Z,Oita Trinita,Blaublitz,1:2,1:3,1,3,4,A,4,"4,13,40,91"
+japan2,J2 League,Japan,2024,2024-04-07,05:00,2024-04-07T05:00:00Z,Montedio Yamagata,Kagoshima Utd,1:0,2:0,2,0,2,H,11,"11,90"
+japan2,J2 League,Japan,2024,2024-04-07,06:00,2024-04-07T06:00:00Z,Ehime,Okayama,1:0,2:2,2,2,4,D,12,"12,68,70,92"
+japan2,J2 League,Japan,2024,2024-04-07,04:00,2024-04-07T04:00:00Z,Kumamoto,V-Varen Nagasaki,0:3,3:4,3,4,7,A,13,"13,32,40,48,51,71,92"
+japan2,J2 League,Japan,2024,2024-04-07,05:00,2024-04-07T05:00:00Z,Yokohama FC,Iwaki,1:1,2:2,2,2,4,D,16,"16,17,49,53"
+japan2,J2 League,Japan,2024,2024-04-07,05:00,2024-04-07T05:00:00Z,Fujieda MYFC,Vegalta Sendai,1:0,1:1,1,1,2,D,26,"26,51"
+japan2,J2 League,Japan,2024,2024-04-07,05:00,2024-04-07T05:00:00Z,Kofu,Shimizu S-Pulse,0:0,0:1,0,1,1,A,90,90
+japan2,J2 League,Japan,2024,2024-04-13,05:00,2024-04-13T05:00:00Z,Vegalta Sendai,Montedio Yamagata,2:0,2:0,2,0,2,H,10,"10,38"
+japan2,J2 League,Japan,2024,2024-04-13,05:00,2024-04-13T05:00:00Z,V-Varen Nagasaki,Tokushima,2:0,6:1,6,1,7,H,4,"4,12,47,55,65,87,90"
+japan2,J2 League,Japan,2024,2024-04-13,05:00,2024-04-13T05:00:00Z,Mito,Tochigi SC,1:1,2:2,2,2,4,D,33,"33,42,73,77"
+japan2,J2 League,Japan,2024,2024-04-13,07:00,2024-04-13T07:00:00Z,Iwaki,Shimizu S-Pulse,1:2,2:3,2,3,5,A,7,"7,9,22,68,80"
+japan2,J2 League,Japan,2024,2024-04-13,07:00,2024-04-13T07:00:00Z,Ehime,Kagoshima Utd,1:0,2:2,2,2,4,D,25,"25,49,60,97"
+japan2,J2 League,Japan,2024,2024-04-13,05:00,2024-04-13T05:00:00Z,Chiba,Oita Trinita,1:0,1:1,1,1,2,D,5,"5,51"
+japan2,J2 League,Japan,2024,2024-04-14,05:00,2024-04-14T05:00:00Z,Kumamoto,Kofu,2:3,3:3,3,3,6,D,5,"5,11,12,42,53,79"
+japan2,J2 League,Japan,2024,2024-04-14,05:00,2024-04-14T05:00:00Z,Yokohama FC,Fujieda MYFC,1:0,2:0,2,0,2,H,10,"10,85"
+japan2,J2 League,Japan,2024,2024-04-14,05:00,2024-04-14T05:00:00Z,Renofa Yamaguchi,Kusatsu,1:0,4:0,4,0,4,H,4,"4,55,66,93"
+japan2,J2 League,Japan,2024,2024-04-14,05:00,2024-04-14T05:00:00Z,Blaublitz,Okayama,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2024,2024-04-20,05:00,2024-04-20T05:00:00Z,Kofu,Kusatsu,3:0,4:1,4,1,5,H,6,"6,10,19,62,95"
+japan2,J2 League,Japan,2024,2024-04-20,05:00,2024-04-20T05:00:00Z,Montedio Yamagata,Ehime,1:0,2:1,2,1,3,H,23,"23,68,93"
+japan2,J2 League,Japan,2024,2024-04-20,05:00,2024-04-20T05:00:00Z,Okayama,Kumamoto,2:0,2:0,2,0,2,H,30,"30,46"
+japan2,J2 League,Japan,2024,2024-04-20,05:00,2024-04-20T05:00:00Z,Fujieda MYFC,Tokushima,0:1,0:1,0,1,1,A,38,38
+japan2,J2 League,Japan,2024,2024-04-20,05:00,2024-04-20T05:00:00Z,Shimizu S-Pulse,Vegalta Sendai,1:0,3:2,3,2,5,H,16,"16,54,65,83,94"
+japan2,J2 League,Japan,2024,2024-04-21,05:00,2024-04-21T05:00:00Z,Chiba,Blaublitz,0:0,1:2,1,2,3,A,66,"66,90,97"
+japan2,J2 League,Japan,2024,2024-04-21,05:00,2024-04-21T05:00:00Z,Renofa Yamaguchi,Mito,1:2,1:2,1,2,3,A,11,"11,14,30"
+japan2,J2 League,Japan,2024,2024-04-21,05:00,2024-04-21T05:00:00Z,V-Varen Nagasaki,Yokohama FC,1:0,1:0,1,0,1,H,37,37
+japan2,J2 League,Japan,2024,2024-04-21,05:00,2024-04-21T05:00:00Z,Oita Trinita,Iwaki,0:0,0:2,0,2,2,A,59,"59,74"
+japan2,J2 League,Japan,2024,2024-04-21,05:00,2024-04-21T05:00:00Z,Kagoshima Utd,Tochigi SC,1:0,2:1,2,1,3,H,27,"27,50,83"
+japan2,J2 League,Japan,2024,2024-04-27,05:00,2024-04-27T05:00:00Z,Vegalta Sendai,Chiba,0:1,0:2,0,2,2,A,35,"35,79"
+japan2,J2 League,Japan,2024,2024-04-27,05:55,2024-04-27T05:55:00Z,Ehime,Kofu,1:1,2:1,2,1,3,H,13,"13,47,48"
+japan2,J2 League,Japan,2024,2024-04-27,05:00,2024-04-27T05:00:00Z,Mito,Fujieda MYFC,1:0,2:3,2,3,5,A,14,"14,52,63,83,87"
+japan2,J2 League,Japan,2024,2024-04-27,05:00,2024-04-27T05:00:00Z,Kusatsu,V-Varen Nagasaki,1:2,1:2,1,2,3,A,6,"6,9,28"
+japan2,J2 League,Japan,2024,2024-04-28,05:00,2024-04-28T05:00:00Z,Kagoshima Utd,Renofa Yamaguchi,0:1,0:1,0,1,1,A,37,37
+japan2,J2 League,Japan,2024,2024-04-28,05:00,2024-04-28T05:00:00Z,Tokushima,Montedio Yamagata,0:1,2:1,2,1,3,H,46,"46,74,95"
+japan2,J2 League,Japan,2024,2024-04-28,05:00,2024-04-28T05:00:00Z,Blaublitz,Yokohama FC,0:1,0:2,0,2,2,A,22,"22,76"
+japan2,J2 League,Japan,2024,2024-04-28,05:00,2024-04-28T05:00:00Z,Tochigi SC,Iwaki,0:1,0:1,0,1,1,A,28,28
+japan2,J2 League,Japan,2024,2024-04-28,04:00,2024-04-28T04:00:00Z,Okayama,Shimizu S-Pulse,0:1,0:1,0,1,1,A,35,35
+japan2,J2 League,Japan,2024,2024-04-28,04:00,2024-04-28T04:00:00Z,Kumamoto,Oita Trinita,1:1,1:2,1,2,3,A,24,"24,31,91"
+japan2,J2 League,Japan,2024,2024-05-03,05:00,2024-05-03T05:00:00Z,Vegalta Sendai,Renofa Yamaguchi,1:1,2:1,2,1,3,H,20,"20,47,94"
+japan2,J2 League,Japan,2024,2024-05-03,05:00,2024-05-03T05:00:00Z,Shimizu S-Pulse,Tochigi SC,2:1,4:1,4,1,5,H,5,"5,8,24,79,87"
+japan2,J2 League,Japan,2024,2024-05-03,05:00,2024-05-03T05:00:00Z,Yokohama FC,Mito,0:0,2:0,2,0,2,H,52,"52,67"
+japan2,J2 League,Japan,2024,2024-05-03,05:00,2024-05-03T05:00:00Z,V-Varen Nagasaki,Blaublitz,0:1,2:2,2,2,4,D,25,"25,73,76,81"
+japan2,J2 League,Japan,2024,2024-05-03,04:10,2024-05-03T04:10:00Z,Tokushima,Ehime,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2024,2024-05-03,05:00,2024-05-03T05:00:00Z,Montedio Yamagata,Okayama,0:0,2:2,2,2,4,D,51,"51,58,73,94"
+japan2,J2 League,Japan,2024,2024-05-03,05:00,2024-05-03T05:00:00Z,Kumamoto,Kagoshima Utd,1:0,2:2,2,2,4,D,2,"2,59,79,94"
+japan2,J2 League,Japan,2024,2024-05-03,05:00,2024-05-03T05:00:00Z,Kofu,Oita Trinita,0:0,1:2,1,2,3,A,58,"58,74,81"
+japan2,J2 League,Japan,2024,2024-05-03,07:00,2024-05-03T07:00:00Z,Iwaki,Chiba,0:0,1:0,1,0,1,H,70,70
+japan2,J2 League,Japan,2024,2024-05-03,05:00,2024-05-03T05:00:00Z,Fujieda MYFC,Kusatsu,0:0,2:1,2,1,3,H,52,"52,58,98"
+japan2,J2 League,Japan,2024,2024-05-06,05:00,2024-05-06T05:00:00Z,Mito,Kumamoto,0:0,2:0,2,0,2,H,51,"51,81"
+japan2,J2 League,Japan,2024,2024-05-06,05:00,2024-05-06T05:00:00Z,Kagoshima Utd,Vegalta Sendai,0:1,0:1,0,1,1,A,15,15
+japan2,J2 League,Japan,2024,2024-05-06,06:00,2024-05-06T06:00:00Z,Ehime,Iwaki,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2024,2024-05-06,10:00,2024-05-06T10:00:00Z,Chiba,Yokohama FC,1:0,1:0,1,0,1,H,29,29
+japan2,J2 League,Japan,2024,2024-05-06,05:00,2024-05-06T05:00:00Z,Blaublitz,Kofu,1:1,2:3,2,3,5,A,18,"18,28,54,77,78"
+japan2,J2 League,Japan,2024,2024-05-06,05:00,2024-05-06T05:00:00Z,Okayama,Tokushima,1:1,1:2,1,2,3,A,42,"42,49,49"
+japan2,J2 League,Japan,2024,2024-05-06,05:00,2024-05-06T05:00:00Z,Oita Trinita,V-Varen Nagasaki,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2024,2024-05-06,05:00,2024-05-06T05:00:00Z,Renofa Yamaguchi,Montedio Yamagata,2:0,2:0,2,0,2,H,33,"33,39"
+japan2,J2 League,Japan,2024,2024-05-06,05:00,2024-05-06T05:00:00Z,Tochigi SC,Fujieda MYFC,0:0,0:1,0,1,1,A,76,76
+japan2,J2 League,Japan,2024,2024-05-06,05:00,2024-05-06T05:00:00Z,Kusatsu,Shimizu S-Pulse,0:1,0:3,0,3,3,A,11,"11,56,90"
+japan2,J2 League,Japan,2024,2024-05-11,05:00,2024-05-11T05:00:00Z,Shimizu S-Pulse,Kagoshima Utd,2:0,4:0,4,0,4,H,1,"1,43,68,82"
+japan2,J2 League,Japan,2024,2024-05-11,05:00,2024-05-11T05:00:00Z,Vegalta Sendai,Kusatsu,2:0,2:1,2,1,3,H,8,"8,29,62"
+japan2,J2 League,Japan,2024,2024-05-12,05:00,2024-05-12T05:00:00Z,Oita Trinita,Ehime,1:0,2:2,2,2,4,D,12,"12,54,80,83"
+japan2,J2 League,Japan,2024,2024-05-12,04:00,2024-05-12T04:00:00Z,Kumamoto,Yokohama FC,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2024,2024-05-12,07:00,2024-05-12T07:00:00Z,Kofu,Chiba,1:0,2:2,2,2,4,D,35,"35,58,66,94"
+japan2,J2 League,Japan,2024,2024-05-12,04:00,2024-05-12T04:00:00Z,Iwaki,Renofa Yamaguchi,1:1,1:2,1,2,3,A,7,"7,24,65"
+japan2,J2 League,Japan,2024,2024-05-12,05:00,2024-05-12T05:00:00Z,Fujieda MYFC,Blaublitz,0:0,1:0,1,0,1,H,91,91
+japan2,J2 League,Japan,2024,2024-05-12,05:00,2024-05-12T05:00:00Z,V-Varen Nagasaki,Okayama,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2024,2024-05-12,05:00,2024-05-12T05:00:00Z,Tokushima,Tochigi SC,1:0,1:0,1,0,1,H,41,41
+japan2,J2 League,Japan,2024,2024-05-12,05:00,2024-05-12T05:00:00Z,Montedio Yamagata,Mito,0:1,0:1,0,1,1,A,42,42
+japan2,J2 League,Japan,2024,2024-05-18,05:00,2024-05-18T05:00:00Z,Kusatsu,Iwaki,0:0,0:1,0,1,1,A,61,61
+japan2,J2 League,Japan,2024,2024-05-18,05:00,2024-05-18T05:00:00Z,Chiba,Ehime,5:0,7:1,7,1,8,H,1,"1,15,23,42,46,72,80,82"
+japan2,J2 League,Japan,2024,2024-05-18,06:00,2024-05-18T06:00:00Z,Kagoshima Utd,V-Varen Nagasaki,0:1,0:3,0,3,3,A,10,"10,58,85"
+japan2,J2 League,Japan,2024,2024-05-18,05:00,2024-05-18T05:00:00Z,Mito,Oita Trinita,0:1,1:1,1,1,2,D,13,"13,54"
+japan2,J2 League,Japan,2024,2024-05-18,05:00,2024-05-18T05:00:00Z,Tokushima,Kumamoto,0:1,1:2,1,2,3,A,26,"26,47,74"
+japan2,J2 League,Japan,2024,2024-05-18,05:00,2024-05-18T05:00:00Z,Yokohama FC,Shimizu S-Pulse,1:0,2:0,2,0,2,H,17,"17,96"
+japan2,J2 League,Japan,2024,2024-05-18,05:00,2024-05-18T05:00:00Z,Montedio Yamagata,Blaublitz,0:2,0:2,0,2,2,A,16,"16,30"
+japan2,J2 League,Japan,2024,2024-05-19,05:00,2024-05-19T05:00:00Z,Renofa Yamaguchi,Fujieda MYFC,1:0,2:1,2,1,3,H,23,"23,63,93"
+japan2,J2 League,Japan,2024,2024-05-19,08:00,2024-05-19T08:00:00Z,Tochigi SC,Vegalta Sendai,1:1,1:2,1,2,3,A,9,"9,16,59"
+japan2,J2 League,Japan,2024,2024-05-19,05:00,2024-05-19T05:00:00Z,Okayama,Kofu,1:0,2:0,2,0,2,H,11,"11,82"
+japan2,J2 League,Japan,2024,2024-05-25,05:00,2024-05-25T05:00:00Z,Fujieda MYFC,Kagoshima Utd,0:0,1:1,1,1,2,D,83,"83,95"
+japan2,J2 League,Japan,2024,2024-05-25,07:00,2024-05-25T07:00:00Z,Kofu,Yokohama FC,1:1,1:2,1,2,3,A,10,"10,13,58"
+japan2,J2 League,Japan,2024,2024-05-25,05:00,2024-05-25T05:00:00Z,V-Varen Nagasaki,Chiba,1:0,1:0,1,0,1,H,49,49
+japan2,J2 League,Japan,2024,2024-05-25,04:55,2024-05-25T04:55:00Z,Ehime,Tochigi SC,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2024,2024-05-26,05:00,2024-05-26T05:00:00Z,Oita Trinita,Renofa Yamaguchi,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2024,2024-05-26,05:00,2024-05-26T05:00:00Z,Vegalta Sendai,Okayama,1:1,1:4,1,4,5,A,10,"10,21,46,69,76"
+japan2,J2 League,Japan,2024,2024-05-26,05:00,2024-05-26T05:00:00Z,Blaublitz,Kusatsu,1:0,1:1,1,1,2,D,20,"20,73"
+japan2,J2 League,Japan,2024,2024-05-26,05:00,2024-05-26T05:00:00Z,Kumamoto,Montedio Yamagata,0:0,0:1,0,1,1,A,94,94
+japan2,J2 League,Japan,2024,2024-05-26,05:00,2024-05-26T05:00:00Z,Shimizu S-Pulse,Mito,1:1,2:1,2,1,3,H,24,"24,27,53"
+japan2,J2 League,Japan,2024,2024-05-26,05:00,2024-05-26T05:00:00Z,Iwaki,Tokushima,1:1,1:1,1,1,2,D,22,"22,48"
+japan2,J2 League,Japan,2024,2024-06-01,05:00,2024-06-01T05:00:00Z,Fujieda MYFC,Kofu,1:1,2:1,2,1,3,H,4,"4,34,70"
+japan2,J2 League,Japan,2024,2024-06-01,09:00,2024-06-01T09:00:00Z,Chiba,Okayama,1:0,2:1,2,1,3,H,18,"18,56,67"
+japan2,J2 League,Japan,2024,2024-06-01,05:00,2024-06-01T05:00:00Z,Oita Trinita,Tokushima,0:1,1:2,1,2,3,A,22,"22,54,58"
+japan2,J2 League,Japan,2024,2024-06-01,09:00,2024-06-01T09:00:00Z,Yokohama FC,Ehime,0:1,2:1,2,1,3,H,36,"36,56,96"
+japan2,J2 League,Japan,2024,2024-06-02,04:00,2024-06-02T04:00:00Z,Iwaki,Vegalta Sendai,0:1,1:2,1,2,3,A,6,"6,46,52"
+japan2,J2 League,Japan,2024,2024-06-02,05:00,2024-06-02T05:00:00Z,Mito,V-Varen Nagasaki,0:1,2:3,2,3,5,A,3,"3,47,61,63,103"
+japan2,J2 League,Japan,2024,2024-06-02,05:00,2024-06-02T05:00:00Z,Renofa Yamaguchi,Shimizu S-Pulse,2:0,2:0,2,0,2,H,14,"14,27"
+japan2,J2 League,Japan,2024,2024-06-02,05:00,2024-06-02T05:00:00Z,Kagoshima Utd,Blaublitz,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2024,2024-06-02,08:00,2024-06-02T08:00:00Z,Tochigi SC,Kumamoto,1:0,1:3,1,3,4,A,36,"36,47,55,77"
+japan2,J2 League,Japan,2024,2024-06-02,05:00,2024-06-02T05:00:00Z,Kusatsu,Montedio Yamagata,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2024,2024-06-08,10:00,2024-06-08T10:00:00Z,Tochigi SC,Kusatsu,0:1,1:1,1,1,2,D,47,"47,47"
+japan2,J2 League,Japan,2024,2024-06-08,09:00,2024-06-08T09:00:00Z,Shimizu S-Pulse,Fujieda MYFC,0:0,1:0,1,0,1,H,67,67
+japan2,J2 League,Japan,2024,2024-06-08,09:00,2024-06-08T09:00:00Z,Kofu,Vegalta Sendai,1:1,1:1,1,1,2,D,18,"18,30"
+japan2,J2 League,Japan,2024,2024-06-08,09:00,2024-06-08T09:00:00Z,Ehime,Mito,1:0,1:0,1,0,1,H,16,16
+japan2,J2 League,Japan,2024,2024-06-08,06:00,2024-06-08T06:00:00Z,Blaublitz,Kumamoto,0:1,1:1,1,1,2,D,14,"14,74"
+japan2,J2 League,Japan,2024,2024-06-08,10:00,2024-06-08T10:00:00Z,Renofa Yamaguchi,Chiba,0:1,1:2,1,2,3,A,49,"49,79,80"
+japan2,J2 League,Japan,2024,2024-06-08,09:00,2024-06-08T09:00:00Z,Tokushima,Yokohama FC,0:1,0:1,0,1,1,A,43,43
+japan2,J2 League,Japan,2024,2024-06-09,10:00,2024-06-09T10:00:00Z,Okayama,Kagoshima Utd,0:0,1:1,1,1,2,D,55,"55,70"
+japan2,J2 League,Japan,2024,2024-06-09,05:00,2024-06-09T05:00:00Z,Montedio Yamagata,Oita Trinita,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2024,2024-06-15,10:00,2024-06-15T10:00:00Z,Kagoshima Utd,Montedio Yamagata,0:1,2:1,2,1,3,H,26,"26,80,93"
+japan2,J2 League,Japan,2024,2024-06-15,09:00,2024-06-15T09:00:00Z,Fujieda MYFC,Yokohama FC,0:2,1:3,1,3,4,A,20,"20,24,51,85"
+japan2,J2 League,Japan,2024,2024-06-16,07:00,2024-06-16T07:00:00Z,Iwaki,Kofu,1:0,1:1,1,1,2,D,19,"19,64"
+japan2,J2 League,Japan,2024,2024-06-16,09:30,2024-06-16T09:30:00Z,Kusatsu,Renofa Yamaguchi,0:1,0:1,0,1,1,A,26,26
+japan2,J2 League,Japan,2024,2024-06-16,09:00,2024-06-16T09:00:00Z,Oita Trinita,Tochigi SC,0:0,0:2,0,2,2,A,52,"52,91"
+japan2,J2 League,Japan,2024,2024-06-16,08:00,2024-06-16T08:00:00Z,Mito,Blaublitz,0:0,1:0,1,0,1,H,94,94
+japan2,J2 League,Japan,2024,2024-06-16,09:00,2024-06-16T09:00:00Z,Ehime,Shimizu S-Pulse,1:0,3:0,3,0,3,H,8,"8,59,90"
+japan2,J2 League,Japan,2024,2024-06-16,10:00,2024-06-16T10:00:00Z,Chiba,Tokushima,0:0,1:0,1,0,1,H,66,66
+japan2,J2 League,Japan,2024,2024-06-16,09:00,2024-06-16T09:00:00Z,Kumamoto,Okayama,0:0,0:1,0,1,1,A,94,94
+japan2,J2 League,Japan,2024,2024-06-16,09:00,2024-06-16T09:00:00Z,Vegalta Sendai,V-Varen Nagasaki,0:1,2:2,2,2,4,D,15,"15,55,93,96"
+japan2,J2 League,Japan,2024,2024-06-22,10:00,2024-06-22T10:00:00Z,Renofa Yamaguchi,Iwaki,0:0,0:3,0,3,3,A,56,"56,59,66"
+japan2,J2 League,Japan,2024,2024-06-22,09:00,2024-06-22T09:00:00Z,Kofu,Ehime,1:0,1:2,1,2,3,A,1,"1,46,57"
+japan2,J2 League,Japan,2024,2024-06-22,10:00,2024-06-22T10:00:00Z,Kagoshima Utd,Oita Trinita,1:0,3:0,3,0,3,H,38,"38,69,84"
+japan2,J2 League,Japan,2024,2024-06-22,10:00,2024-06-22T10:00:00Z,V-Varen Nagasaki,Fujieda MYFC,2:0,2:0,2,0,2,H,8,"8,26"
+japan2,J2 League,Japan,2024,2024-06-22,10:00,2024-06-22T10:00:00Z,Tochigi SC,Chiba,1:1,2:1,2,1,3,H,14,"14,33,70"
+japan2,J2 League,Japan,2024,2024-06-22,10:00,2024-06-22T10:00:00Z,Okayama,Kusatsu,0:0,1:0,1,0,1,H,86,86
+japan2,J2 League,Japan,2024,2024-06-22,08:00,2024-06-22T08:00:00Z,Montedio Yamagata,Vegalta Sendai,1:1,1:1,1,1,2,D,32,"32,40"
+japan2,J2 League,Japan,2024,2024-06-22,09:00,2024-06-22T09:00:00Z,Yokohama FC,Kumamoto,3:0,5:0,5,0,5,H,4,"4,14,38,67,79"
+japan2,J2 League,Japan,2024,2024-06-23,10:00,2024-06-23T10:00:00Z,Tokushima,Mito,0:0,1:0,1,0,1,H,84,84
+japan2,J2 League,Japan,2024,2024-06-23,05:00,2024-06-23T05:00:00Z,Blaublitz,Shimizu S-Pulse,2:0,3:1,3,1,4,H,13,"13,42,50,70"
+japan2,J2 League,Japan,2024,2024-06-26,10:00,2024-06-26T10:00:00Z,V-Varen Nagasaki,Iwaki,0:0,3:1,3,1,4,H,49,"49,57,66,84"
+japan2,J2 League,Japan,2024,2024-06-29,09:00,2024-06-29T09:00:00Z,Mito,Renofa Yamaguchi,1:0,1:1,1,1,2,D,38,"38,88"
+japan2,J2 League,Japan,2024,2024-06-29,10:00,2024-06-29T10:00:00Z,Kusatsu,Fujieda MYFC,1:0,1:2,1,2,3,A,20,"20,63,85"
+japan2,J2 League,Japan,2024,2024-06-29,10:00,2024-06-29T10:00:00Z,Vegalta Sendai,Tochigi SC,3:1,3:2,3,2,5,H,12,"12,27,29,33,50"
+japan2,J2 League,Japan,2024,2024-06-29,10:00,2024-06-29T10:00:00Z,Tokushima,V-Varen Nagasaki,0:1,2:2,2,2,4,D,29,"29,49,52,89"
+japan2,J2 League,Japan,2024,2024-06-29,10:00,2024-06-29T10:00:00Z,Oita Trinita,Kofu,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2024,2024-06-29,09:00,2024-06-29T09:00:00Z,Kumamoto,Ehime,2:0,4:0,4,0,4,H,28,"28,31,69,84"
+japan2,J2 League,Japan,2024,2024-06-29,09:00,2024-06-29T09:00:00Z,Iwaki,Yokohama FC,0:1,0:4,0,4,4,A,31,"31,62,66,92"
+japan2,J2 League,Japan,2024,2024-06-30,04:00,2024-06-30T04:00:00Z,Blaublitz,Montedio Yamagata,0:1,0:3,0,3,3,A,14,"14,70,73"
+japan2,J2 League,Japan,2024,2024-06-30,09:00,2024-06-30T09:00:00Z,Shimizu S-Pulse,Okayama,1:1,3:1,3,1,4,H,20,"20,42,49,79"
+japan2,J2 League,Japan,2024,2024-06-30,10:00,2024-06-30T10:00:00Z,Chiba,Kagoshima Utd,1:1,2:1,2,1,3,H,16,"16,37,67"
+japan2,J2 League,Japan,2024,2024-07-06,09:00,2024-07-06T09:00:00Z,Iwaki,Oita Trinita,0:0,0:1,0,1,1,A,92,92
+japan2,J2 League,Japan,2024,2024-07-06,09:00,2024-07-06T09:00:00Z,Kofu,Tokushima,1:0,1:3,1,3,4,A,39,"39,57,67,98"
+japan2,J2 League,Japan,2024,2024-07-06,10:00,2024-07-06T10:00:00Z,Montedio Yamagata,Tochigi SC,0:0,1:0,1,0,1,H,77,77
+japan2,J2 League,Japan,2024,2024-07-06,10:00,2024-07-06T10:00:00Z,Renofa Yamaguchi,Kagoshima Utd,0:0,1:0,1,0,1,H,81,81
+japan2,J2 League,Japan,2024,2024-07-06,09:30,2024-07-06T09:30:00Z,Shimizu S-Pulse,Chiba,2:0,2:0,2,0,2,H,7,"7,30"
+japan2,J2 League,Japan,2024,2024-07-06,09:00,2024-07-06T09:00:00Z,Fujieda MYFC,Mito,2:0,3:1,3,1,4,H,36,"36,41,48,92"
+japan2,J2 League,Japan,2024,2024-07-06,10:00,2024-07-06T10:00:00Z,Okayama,Vegalta Sendai,1:0,2:0,2,0,2,H,32,"32,73"
+japan2,J2 League,Japan,2024,2024-07-06,09:00,2024-07-06T09:00:00Z,Yokohama FC,Blaublitz,0:0,1:0,1,0,1,H,72,72
+japan2,J2 League,Japan,2024,2024-07-06,10:00,2024-07-06T10:00:00Z,V-Varen Nagasaki,Kumamoto,2:0,2:0,2,0,2,H,16,"16,22"
+japan2,J2 League,Japan,2024,2024-07-07,10:00,2024-07-07T10:00:00Z,Ehime,Kusatsu,0:2,0:4,0,4,4,A,36,"36,46,57,76"
+japan2,J2 League,Japan,2024,2024-07-13,10:00,2024-07-13T10:00:00Z,Fujieda MYFC,Ehime,0:0,0:1,0,1,1,A,69,69
+japan2,J2 League,Japan,2024,2024-07-13,10:00,2024-07-13T10:00:00Z,Kagoshima Utd,Kusatsu,0:0,1:1,1,1,2,D,90,"90,97"
+japan2,J2 League,Japan,2024,2024-07-14,09:00,2024-07-14T09:00:00Z,Blaublitz,Renofa Yamaguchi,0:0,1:0,1,0,1,H,87,87
+japan2,J2 League,Japan,2024,2024-07-14,10:00,2024-07-14T10:00:00Z,Chiba,Kumamoto,0:0,0:2,0,2,2,A,55,"55,74"
+japan2,J2 League,Japan,2024,2024-07-14,09:00,2024-07-14T09:00:00Z,Kofu,V-Varen Nagasaki,0:1,2:2,2,2,4,D,46,"46,47,58,99"
+japan2,J2 League,Japan,2024,2024-07-14,09:00,2024-07-14T09:00:00Z,Mito,Yokohama FC,0:0,2:2,2,2,4,D,57,"57,66,76,87"
+japan2,J2 League,Japan,2024,2024-07-14,10:00,2024-07-14T10:00:00Z,Montedio Yamagata,Iwaki,0:1,1:2,1,2,3,A,42,"42,56,93"
+japan2,J2 League,Japan,2024,2024-07-14,10:00,2024-07-14T10:00:00Z,Oita Trinita,Shimizu S-Pulse,0:1,0:2,0,2,2,A,33,"33,89"
+japan2,J2 League,Japan,2024,2024-07-14,10:00,2024-07-14T10:00:00Z,Tochigi SC,Okayama,1:1,1:1,1,1,2,D,32,"32,34"
+japan2,J2 League,Japan,2024,2024-07-14,10:00,2024-07-14T10:00:00Z,Tokushima,Vegalta Sendai,1:0,2:0,2,0,2,H,27,"27,63"
+japan2,J2 League,Japan,2024,2024-08-03,10:00,2024-08-03T10:00:00Z,V-Varen Nagasaki,Mito,1:1,1:2,1,2,3,A,17,"17,47,49"
+japan2,J2 League,Japan,2024,2024-08-03,09:00,2024-08-03T09:00:00Z,Yokohama FC,Chiba,0:1,2:1,2,1,3,H,42,"42,91,92"
+japan2,J2 League,Japan,2024,2024-08-03,10:00,2024-08-03T10:00:00Z,Vegalta Sendai,Shimizu S-Pulse,1:1,2:1,2,1,3,H,4,"4,38,52"
+japan2,J2 League,Japan,2024,2024-08-03,10:00,2024-08-03T10:00:00Z,Kusatsu,Kofu,0:0,0:1,0,1,1,A,83,83
+japan2,J2 League,Japan,2024,2024-08-03,10:00,2024-08-03T10:00:00Z,Okayama,Montedio Yamagata,0:0,1:1,1,1,2,D,53,"53,57"
+japan2,J2 League,Japan,2024,2024-08-03,10:00,2024-08-03T10:00:00Z,Kumamoto,Tochigi SC,0:1,0:2,0,2,2,A,12,"12,62"
+japan2,J2 League,Japan,2024,2024-08-03,10:00,2024-08-03T10:00:00Z,Kagoshima Utd,Fujieda MYFC,1:2,2:3,2,3,5,A,28,"28,35,45,58,80"
+japan2,J2 League,Japan,2024,2024-08-03,10:00,2024-08-03T10:00:00Z,Ehime,Tokushima,0:1,0:1,0,1,1,A,23,23
+japan2,J2 League,Japan,2024,2024-08-03,10:00,2024-08-03T10:00:00Z,Renofa Yamaguchi,Oita Trinita,1:0,2:0,2,0,2,H,38,"38,80"
+japan2,J2 League,Japan,2024,2024-08-04,09:00,2024-08-04T09:00:00Z,Iwaki,Blaublitz,1:0,2:0,2,0,2,H,4,"4,69"
+japan2,J2 League,Japan,2024,2024-08-10,09:00,2024-08-10T09:00:00Z,Iwaki,Ehime,1:1,2:1,2,1,3,H,21,"21,39,82"
+japan2,J2 League,Japan,2024,2024-08-10,09:00,2024-08-10T09:00:00Z,Mito,Vegalta Sendai,0:0,0:1,0,1,1,A,51,51
+japan2,J2 League,Japan,2024,2024-08-10,10:00,2024-08-10T10:00:00Z,Renofa Yamaguchi,Tochigi SC,2:2,4:3,4,3,7,H,17,"17,26,44,46,70,84,95"
+japan2,J2 League,Japan,2024,2024-08-10,10:00,2024-08-10T10:00:00Z,Okayama,Chiba,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2024,2024-08-10,09:00,2024-08-10T09:00:00Z,Kofu,Fujieda MYFC,2:0,3:0,3,0,3,H,8,"8,46,63"
+japan2,J2 League,Japan,2024,2024-08-10,09:00,2024-08-10T09:00:00Z,Yokohama FC,V-Varen Nagasaki,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2024,2024-08-10,09:30,2024-08-10T09:30:00Z,Shimizu S-Pulse,Kusatsu,3:0,4:0,4,0,4,H,20,"20,27,46,75"
+japan2,J2 League,Japan,2024,2024-08-11,10:00,2024-08-11T10:00:00Z,Montedio Yamagata,Tokushima,0:0,1:0,1,0,1,H,71,71
+japan2,J2 League,Japan,2024,2024-08-11,09:00,2024-08-11T09:00:00Z,Blaublitz,Kagoshima Utd,0:0,2:0,2,0,2,H,46,"46,58"
+japan2,J2 League,Japan,2024,2024-08-11,10:00,2024-08-11T10:00:00Z,Oita Trinita,Kumamoto,0:0,2:1,2,1,3,H,69,"69,87,94"
+japan2,J2 League,Japan,2024,2024-08-17,10:00,2024-08-17T10:00:00Z,Tochigi SC,Blaublitz,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2024,2024-08-17,10:00,2024-08-17T10:00:00Z,Montedio Yamagata,V-Varen Nagasaki,2:0,4:2,4,2,6,H,17,"17,43,65,72,78,85"
+japan2,J2 League,Japan,2024,2024-08-17,10:00,2024-08-17T10:00:00Z,Kumamoto,Mito,0:0,0:1,0,1,1,A,49,49
+japan2,J2 League,Japan,2024,2024-08-17,10:00,2024-08-17T10:00:00Z,Chiba,Iwaki,0:0,0:3,0,3,3,A,64,"64,72,74"
+japan2,J2 League,Japan,2024,2024-08-17,10:00,2024-08-17T10:00:00Z,Tokushima,Okayama,1:1,1:1,1,1,2,D,6,"6,16"
+japan2,J2 League,Japan,2024,2024-08-17,10:00,2024-08-17T10:00:00Z,Vegalta Sendai,Kagoshima Utd,1:0,1:0,1,0,1,H,15,15
+japan2,J2 League,Japan,2024,2024-08-17,09:30,2024-08-17T09:30:00Z,Shimizu S-Pulse,Kofu,1:0,3:0,3,0,3,H,32,"32,57,90"
+japan2,J2 League,Japan,2024,2024-08-17,10:00,2024-08-17T10:00:00Z,Fujieda MYFC,Renofa Yamaguchi,3:0,3:0,3,0,3,H,9,"9,13,25"
+japan2,J2 League,Japan,2024,2024-08-17,10:00,2024-08-17T10:00:00Z,Kusatsu,Yokohama FC,1:1,1:2,1,2,3,A,10,"10,45,59"
+japan2,J2 League,Japan,2024,2024-08-18,10:00,2024-08-18T10:00:00Z,Ehime,Oita Trinita,1:2,3:2,3,2,5,H,2,"2,10,35,46,85"
+japan2,J2 League,Japan,2024,2024-08-24,09:00,2024-08-24T09:00:00Z,Yokohama FC,Tokushima,1:0,2:0,2,0,2,H,5,"5,70"
+japan2,J2 League,Japan,2024,2024-08-24,10:00,2024-08-24T10:00:00Z,Fujieda MYFC,Montedio Yamagata,0:0,0:1,0,1,1,A,60,60
+japan2,J2 League,Japan,2024,2024-08-24,10:00,2024-08-24T10:00:00Z,Kagoshima Utd,Shimizu S-Pulse,0:0,0:1,0,1,1,A,88,88
+japan2,J2 League,Japan,2024,2024-08-24,10:00,2024-08-24T10:00:00Z,Okayama,Oita Trinita,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2024,2024-08-24,10:00,2024-08-24T10:00:00Z,V-Varen Nagasaki,Renofa Yamaguchi,1:0,1:2,1,2,3,A,14,"14,48,55"
+japan2,J2 League,Japan,2024,2024-08-25,10:00,2024-08-25T10:00:00Z,Chiba,Vegalta Sendai,1:1,4:2,4,2,6,H,28,"28,52,54,65,76,85"
+japan2,J2 League,Japan,2024,2024-08-25,09:00,2024-08-25T09:00:00Z,Mito,Kusatsu,2:0,2:1,2,1,3,H,14,"14,46,82"
+japan2,J2 League,Japan,2024,2024-08-25,10:00,2024-08-25T10:00:00Z,Tochigi SC,Kofu,0:1,1:2,1,2,3,A,16,"16,77,90"
+japan2,J2 League,Japan,2024,2024-08-25,09:00,2024-08-25T09:00:00Z,Iwaki,Kumamoto,1:2,3:4,3,4,7,A,13,"13,25,36,49,52,68,74"
+japan2,J2 League,Japan,2024,2024-08-25,09:00,2024-08-25T09:00:00Z,Blaublitz,Ehime,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2024,2024-08-31,09:00,2024-08-31T09:00:00Z,Kofu,Kagoshima Utd,1:0,1:0,1,0,1,H,23,23
+japan2,J2 League,Japan,2024,2024-08-31,10:00,2024-08-31T10:00:00Z,V-Varen Nagasaki,Tochigi SC,1:0,1:1,1,1,2,D,34,"34,93"
+japan2,J2 League,Japan,2024,2024-08-31,10:00,2024-08-31T10:00:00Z,Renofa Yamaguchi,Okayama,0:0,0:2,0,2,2,A,72,"72,77"
+japan2,J2 League,Japan,2024,2024-08-31,10:00,2024-08-31T10:00:00Z,Montedio Yamagata,Yokohama FC,1:0,1:2,1,2,3,A,9,"9,56,80"
+japan2,J2 League,Japan,2024,2024-08-31,09:00,2024-08-31T09:00:00Z,Mito,Ehime,2:1,3:1,3,1,4,H,6,"6,10,18,63"
+japan2,J2 League,Japan,2024,2024-08-31,10:00,2024-08-31T10:00:00Z,Vegalta Sendai,Iwaki,1:0,2:0,2,0,2,H,8,"8,73"
+japan2,J2 League,Japan,2024,2024-09-01,10:00,2024-09-01T10:00:00Z,Kusatsu,Blaublitz,0:0,1:0,1,0,1,H,75,75
+japan2,J2 League,Japan,2024,2024-09-01,10:00,2024-09-01T10:00:00Z,Oita Trinita,Chiba,0:1,0:2,0,2,2,A,39,"39,65"
+japan2,J2 League,Japan,2024,2024-09-01,10:00,2024-09-01T10:00:00Z,Kumamoto,Fujieda MYFC,0:1,1:2,1,2,3,A,40,"40,60,80"
+japan2,J2 League,Japan,2024,2024-09-07,10:00,2024-09-07T10:00:00Z,Kagoshima Utd,Iwaki,0:2,1:3,1,3,4,A,30,"30,39,58,92"
+japan2,J2 League,Japan,2024,2024-09-07,10:00,2024-09-07T10:00:00Z,Kusatsu,Vegalta Sendai,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2024,2024-09-07,09:30,2024-09-07T09:30:00Z,Shimizu S-Pulse,V-Varen Nagasaki,0:1,1:1,1,1,2,D,24,"24,50"
+japan2,J2 League,Japan,2024,2024-09-07,10:00,2024-09-07T10:00:00Z,Renofa Yamaguchi,Tokushima,0:1,1:2,1,2,3,A,28,"28,53,82"
+japan2,J2 League,Japan,2024,2024-09-07,10:00,2024-09-07T10:00:00Z,Oita Trinita,Montedio Yamagata,0:1,0:3,0,3,3,A,28,"28,62,87"
+japan2,J2 League,Japan,2024,2024-09-07,10:00,2024-09-07T10:00:00Z,Ehime,Yokohama FC,1:1,1:4,1,4,5,A,20,"20,31,70,79,95"
+japan2,J2 League,Japan,2024,2024-09-07,10:00,2024-09-07T10:00:00Z,Chiba,Mito,1:0,4:0,4,0,4,H,20,"20,56,76,81"
+japan2,J2 League,Japan,2024,2024-09-07,10:00,2024-09-07T10:00:00Z,Fujieda MYFC,Tochigi SC,0:0,1:0,1,0,1,H,77,77
+japan2,J2 League,Japan,2024,2024-09-08,09:00,2024-09-08T09:00:00Z,Okayama,Blaublitz,0:1,0:1,0,1,1,A,29,29
+japan2,J2 League,Japan,2024,2024-09-14,10:00,2024-09-14T10:00:00Z,Tokushima,Oita Trinita,3:0,3:1,3,1,4,H,1,"1,3,23,48"
+japan2,J2 League,Japan,2024,2024-09-14,10:00,2024-09-14T10:00:00Z,Montedio Yamagata,Kusatsu,2:0,4:1,4,1,5,H,10,"10,36,54,67,69"
+japan2,J2 League,Japan,2024,2024-09-14,10:00,2024-09-14T10:00:00Z,Blaublitz,Chiba,0:0,1:0,1,0,1,H,54,54
+japan2,J2 League,Japan,2024,2024-09-14,09:00,2024-09-14T09:00:00Z,Vegalta Sendai,Fujieda MYFC,1:2,2:3,2,3,5,A,4,"4,30,43,55,91"
+japan2,J2 League,Japan,2024,2024-09-14,09:30,2024-09-14T09:30:00Z,Shimizu S-Pulse,Renofa Yamaguchi,1:0,4:1,4,1,5,H,27,"27,65,72,86,89"
+japan2,J2 League,Japan,2024,2024-09-14,10:00,2024-09-14T10:00:00Z,Okayama,Ehime,1:0,3:0,3,0,3,H,8,"8,72,82"
+japan2,J2 League,Japan,2024,2024-09-15,10:00,2024-09-15T10:00:00Z,Tochigi SC,Mito,2:1,2:3,2,3,5,A,6,"6,17,29,58,73"
+japan2,J2 League,Japan,2024,2024-09-15,09:00,2024-09-15T09:00:00Z,Kagoshima Utd,Kumamoto,0:1,0:2,0,2,2,A,37,"37,57"
+japan2,J2 League,Japan,2024,2024-09-15,09:00,2024-09-15T09:00:00Z,Yokohama FC,Kofu,0:0,1:0,1,0,1,H,83,83
+japan2,J2 League,Japan,2024,2024-09-15,07:00,2024-09-15T07:00:00Z,Iwaki,V-Varen Nagasaki,0:1,0:2,0,2,2,A,38,"38,73"
+japan2,J2 League,Japan,2024,2024-09-18,10:00,2024-09-18T10:00:00Z,Tokushima,Shimizu S-Pulse,0:0,1:2,1,2,3,A,63,"63,71,77"
+japan2,J2 League,Japan,2024,2024-09-21,09:00,2024-09-21T09:00:00Z,Vegalta Sendai,Kofu,1:0,2:2,2,2,4,D,13,"13,47,68,98"
+japan2,J2 League,Japan,2024,2024-09-21,10:00,2024-09-21T10:00:00Z,Chiba,Renofa Yamaguchi,1:0,4:1,4,1,5,H,43,"43,51,86,93,97"
+japan2,J2 League,Japan,2024,2024-09-21,09:00,2024-09-21T09:00:00Z,Kumamoto,Blaublitz,1:0,3:1,3,1,4,H,22,"22,72,82,94"
+japan2,J2 League,Japan,2024,2024-09-21,09:00,2024-09-21T09:00:00Z,Ehime,Montedio Yamagata,1:1,1:3,1,3,4,A,24,"24,27,61,83"
+japan2,J2 League,Japan,2024,2024-09-21,09:00,2024-09-21T09:00:00Z,Yokohama FC,Oita Trinita,1:0,1:1,1,1,2,D,32,"32,64"
+japan2,J2 League,Japan,2024,2024-09-22,05:00,2024-09-22T05:00:00Z,V-Varen Nagasaki,Kusatsu,0:0,2:0,2,0,2,H,47,"47,75"
+japan2,J2 League,Japan,2024,2024-09-22,05:00,2024-09-22T05:00:00Z,Mito,Okayama,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2024,2024-09-22,10:00,2024-09-22T10:00:00Z,Tochigi SC,Kagoshima Utd,0:1,2:1,2,1,3,H,2,"2,81,93"
+japan2,J2 League,Japan,2024,2024-09-22,09:00,2024-09-22T09:00:00Z,Tokushima,Iwaki,0:0,0:1,0,1,1,A,51,51
+japan2,J2 League,Japan,2024,2024-09-22,05:30,2024-09-22T05:30:00Z,Fujieda MYFC,Shimizu S-Pulse,1:0,2:3,2,3,5,A,28,"28,52,58,60,94"
+japan2,J2 League,Japan,2024,2024-09-25,10:00,2024-09-25T10:00:00Z,Kofu,Kumamoto,0:4,2:4,2,4,6,A,10,"10,19,41,48,67,79"
+japan2,J2 League,Japan,2024,2024-09-28,09:00,2024-09-28T09:00:00Z,Kagoshima Utd,Mito,1:0,3:0,3,0,3,H,43,"43,47,93"
+japan2,J2 League,Japan,2024,2024-09-28,10:00,2024-09-28T10:00:00Z,Oita Trinita,Fujieda MYFC,1:0,2:0,2,0,2,H,44,"44,85"
+japan2,J2 League,Japan,2024,2024-09-28,09:00,2024-09-28T09:00:00Z,Shimizu S-Pulse,Yokohama FC,0:0,1:1,1,1,2,D,56,"56,74"
+japan2,J2 League,Japan,2024,2024-09-28,07:00,2024-09-28T07:00:00Z,Kofu,Montedio Yamagata,1:1,1:2,1,2,3,A,21,"21,45,76"
+japan2,J2 League,Japan,2024,2024-09-29,05:00,2024-09-29T05:00:00Z,Blaublitz,Tokushima,1:0,2:0,2,0,2,H,33,"33,62"
+japan2,J2 League,Japan,2024,2024-09-29,05:00,2024-09-29T05:00:00Z,Renofa Yamaguchi,Vegalta Sendai,0:0,0:1,0,1,1,A,75,75
+japan2,J2 League,Japan,2024,2024-09-29,05:00,2024-09-29T05:00:00Z,Okayama,V-Varen Nagasaki,0:0,1:0,1,0,1,H,78,78
+japan2,J2 League,Japan,2024,2024-09-29,06:30,2024-09-29T06:30:00Z,Iwaki,Tochigi SC,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2024,2024-09-29,09:00,2024-09-29T09:00:00Z,Kusatsu,Kumamoto,1:2,2:3,2,3,5,A,29,"29,33,43,62,92"
+japan2,J2 League,Japan,2024,2024-09-29,09:00,2024-09-29T09:00:00Z,Ehime,Chiba,0:1,1:2,1,2,3,A,24,"24,73,75"
+japan2,J2 League,Japan,2024,2024-10-05,05:00,2024-10-05T05:00:00Z,Kofu,Okayama,0:0,3:1,3,1,4,H,56,"56,58,73,78"
+japan2,J2 League,Japan,2024,2024-10-05,05:00,2024-10-05T05:00:00Z,Chiba,Kusatsu,1:0,1:0,1,0,1,H,33,33
+japan2,J2 League,Japan,2024,2024-10-05,08:00,2024-10-05T08:00:00Z,Fujieda MYFC,Iwaki,1:0,1:1,1,1,2,D,16,"16,88"
+japan2,J2 League,Japan,2024,2024-10-06,05:00,2024-10-06T05:00:00Z,V-Varen Nagasaki,Oita Trinita,2:0,4:1,4,1,5,H,24,"24,33,49,89,93"
+japan2,J2 League,Japan,2024,2024-10-06,05:00,2024-10-06T05:00:00Z,Kumamoto,Tokushima,1:1,1:2,1,2,3,A,25,"25,37,90"
+japan2,J2 League,Japan,2024,2024-10-06,05:00,2024-10-06T05:00:00Z,Mito,Shimizu S-Pulse,2:0,2:2,2,2,4,D,23,"23,38,47,82"
+japan2,J2 League,Japan,2024,2024-10-06,05:00,2024-10-06T05:00:00Z,Montedio Yamagata,Renofa Yamaguchi,2:0,2:0,2,0,2,H,2,"2,12"
+japan2,J2 League,Japan,2024,2024-10-06,05:00,2024-10-06T05:00:00Z,Tochigi SC,Ehime,0:0,1:1,1,1,2,D,55,"55,74"
+japan2,J2 League,Japan,2024,2024-10-06,06:00,2024-10-06T06:00:00Z,Vegalta Sendai,Blaublitz,0:1,0:1,0,1,1,A,7,7
+japan2,J2 League,Japan,2024,2024-10-06,05:00,2024-10-06T05:00:00Z,Yokohama FC,Kagoshima Utd,1:0,1:0,1,0,1,H,16,16
+japan2,J2 League,Japan,2024,2024-10-19,04:55,2024-10-19T04:55:00Z,Kagoshima Utd,Ehime,1:0,4:0,4,0,4,H,12,"12,52,73,89"
+japan2,J2 League,Japan,2024,2024-10-19,05:00,2024-10-19T05:00:00Z,Chiba,Kofu,0:0,2:1,2,1,3,H,68,"68,76,86"
+japan2,J2 League,Japan,2024,2024-10-19,05:00,2024-10-19T05:00:00Z,Vegalta Sendai,Yokohama FC,2:0,3:0,3,0,3,H,6,"6,33,86"
+japan2,J2 League,Japan,2024,2024-10-20,05:00,2024-10-20T05:00:00Z,Oita Trinita,Mito,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2024,2024-10-20,05:00,2024-10-20T05:00:00Z,Kusatsu,Tochigi SC,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2024,2024-10-20,05:00,2024-10-20T05:00:00Z,Okayama,Iwaki,2:0,2:1,2,1,3,H,14,"14,21,56"
+japan2,J2 League,Japan,2024,2024-10-20,04:00,2024-10-20T04:00:00Z,Blaublitz,V-Varen Nagasaki,1:2,1:2,1,2,3,A,22,"22,34,48"
+japan2,J2 League,Japan,2024,2024-10-20,04:10,2024-10-20T04:10:00Z,Shimizu S-Pulse,Montedio Yamagata,0:0,1:2,1,2,3,A,75,"75,80,87"
+japan2,J2 League,Japan,2024,2024-10-20,06:00,2024-10-20T06:00:00Z,Kumamoto,Renofa Yamaguchi,1:1,1:1,1,1,2,D,14,"14,20"
+japan2,J2 League,Japan,2024,2024-10-20,05:00,2024-10-20T05:00:00Z,Tokushima,Fujieda MYFC,1:0,3:0,3,0,3,H,28,"28,47,71"
+japan2,J2 League,Japan,2024,2024-10-26,05:00,2024-10-26T05:00:00Z,Fujieda MYFC,Chiba,2:1,2:3,2,3,5,A,10,"10,25,41,65,78"
+japan2,J2 League,Japan,2024,2024-10-26,04:50,2024-10-26T04:50:00Z,Iwaki,Mito,0:0,1:2,1,2,3,A,50,"50,75,79"
+japan2,J2 League,Japan,2024,2024-10-27,05:00,2024-10-27T05:00:00Z,Montedio Yamagata,Kumamoto,1:0,1:0,1,0,1,H,10,10
+japan2,J2 League,Japan,2024,2024-10-27,07:00,2024-10-27T07:00:00Z,Ehime,Vegalta Sendai,0:1,0:2,0,2,2,A,49,"49,50"
+japan2,J2 League,Japan,2024,2024-10-27,05:00,2024-10-27T05:00:00Z,Renofa Yamaguchi,Kofu,0:0,2:0,2,0,2,H,48,"48,99"
+japan2,J2 League,Japan,2024,2024-10-27,05:00,2024-10-27T05:00:00Z,Kusatsu,Tokushima,0:1,0:2,0,2,2,A,31,"31,46"
+japan2,J2 League,Japan,2024,2024-10-27,05:00,2024-10-27T05:00:00Z,Tochigi SC,Shimizu S-Pulse,0:0,0:1,0,1,1,A,50,50
+japan2,J2 League,Japan,2024,2024-10-27,04:00,2024-10-27T04:00:00Z,V-Varen Nagasaki,Kagoshima Utd,2:0,4:1,4,1,5,H,14,"14,43,57,61,81"
+japan2,J2 League,Japan,2024,2024-10-27,05:00,2024-10-27T05:00:00Z,Yokohama FC,Okayama,0:2,2:4,2,4,6,A,18,"18,47,48,55,61,69"
+japan2,J2 League,Japan,2024,2024-10-27,05:00,2024-10-27T05:00:00Z,Blaublitz,Oita Trinita,0:2,0:2,0,2,2,A,30,"30,35"
+japan2,J2 League,Japan,2024,2024-11-03,05:00,2024-11-03T05:00:00Z,Yokohama FC,Tochigi SC,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2024,2024-11-03,05:00,2024-11-03T05:00:00Z,Tokushima,Kagoshima Utd,1:0,1:0,1,0,1,H,10,10
+japan2,J2 League,Japan,2024,2024-11-03,04:00,2024-11-03T04:00:00Z,Okayama,Fujieda MYFC,0:0,2:0,2,0,2,H,67,"67,70"
+japan2,J2 League,Japan,2024,2024-11-03,05:00,2024-11-03T05:00:00Z,Oita Trinita,Kusatsu,0:0,2:1,2,1,3,H,51,"51,62,79"
+japan2,J2 League,Japan,2024,2024-11-03,05:00,2024-11-03T05:00:00Z,Mito,Montedio Yamagata,0:1,1:3,1,3,4,A,22,"22,58,64,78"
+japan2,J2 League,Japan,2024,2024-11-03,05:00,2024-11-03T05:00:00Z,Kofu,Blaublitz,0:1,1:2,1,2,3,A,6,"6,56,87"
+japan2,J2 League,Japan,2024,2024-11-03,07:00,2024-11-03T07:00:00Z,Ehime,Renofa Yamaguchi,0:1,1:1,1,1,2,D,11,"11,53"
+japan2,J2 League,Japan,2024,2024-11-03,05:00,2024-11-03T05:00:00Z,Chiba,V-Varen Nagasaki,1:1,1:2,1,2,3,A,4,"4,25,84"
+japan2,J2 League,Japan,2024,2024-11-03,05:00,2024-11-03T05:00:00Z,Shimizu S-Pulse,Iwaki,0:0,1:0,1,0,1,H,81,81
+japan2,J2 League,Japan,2024,2024-11-04,05:00,2024-11-04T05:00:00Z,Kumamoto,Vegalta Sendai,1:1,3:1,3,1,4,H,2,"2,16,61,78"
+japan2,J2 League,Japan,2024,2024-11-10,05:00,2024-11-10T05:00:00Z,Renofa Yamaguchi,Yokohama FC,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2024,2024-11-10,05:00,2024-11-10T05:00:00Z,Vegalta Sendai,Oita Trinita,1:0,2:1,2,1,3,H,16,"16,51,93"
+japan2,J2 League,Japan,2024,2024-11-10,05:00,2024-11-10T05:00:00Z,Shimizu S-Pulse,Kumamoto,0:0,1:0,1,0,1,H,61,61
+japan2,J2 League,Japan,2024,2024-11-10,05:00,2024-11-10T05:00:00Z,Kofu,Mito,1:1,3:1,3,1,4,H,6,"6,24,47,54"
+japan2,J2 League,Japan,2024,2024-11-10,05:00,2024-11-10T05:00:00Z,Kagoshima Utd,Okayama,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2024,2024-11-10,05:00,2024-11-10T05:00:00Z,Iwaki,Kusatsu,1:0,3:0,3,0,3,H,13,"13,78,89"
+japan2,J2 League,Japan,2024,2024-11-10,05:00,2024-11-10T05:00:00Z,Tochigi SC,Tokushima,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2024,2024-11-10,05:00,2024-11-10T05:00:00Z,V-Varen Nagasaki,Ehime,2:1,5:2,5,2,7,H,14,"14,34,46,50,72,75,86"
+japan2,J2 League,Japan,2024,2024-11-10,05:00,2024-11-10T05:00:00Z,Montedio Yamagata,Chiba,3:0,4:0,4,0,4,H,2,"2,27,31,80"
+japan2,J2 League,Japan,2024,2024-11-10,05:00,2024-11-10T05:00:00Z,Blaublitz,Fujieda MYFC,0:0,1:0,1,0,1,H,64,64
+japan2,J2 League,Japan,2025,2025-02-15,04:00,2025-02-15T04:00:00Z,Fujieda MYFC,Tokushima,0:0,0:2,0,2,2,A,53,"53,75"
+japan2,J2 League,Japan,2025,2025-02-15,04:00,2025-02-15T04:00:00Z,Sagan Tosu,Vegalta Sendai,0:0,0:1,0,1,1,A,71,71
+japan2,J2 League,Japan,2025,2025-02-15,04:00,2025-02-15T04:00:00Z,Iwata,Mito,0:0,3:2,3,2,5,H,53,"53,68,77,79,95"
+japan2,J2 League,Japan,2025,2025-02-15,04:00,2025-02-15T04:00:00Z,Iwaki,Chiba,0:1,0:2,0,2,2,A,31,"31,60"
+japan2,J2 League,Japan,2025,2025-02-15,09:00,2025-02-15T09:00:00Z,V-Varen Nagasaki,Kumamoto,0:1,3:2,3,2,5,H,10,"10,62,64,67,89"
+japan2,J2 League,Japan,2025,2025-02-15,04:00,2025-02-15T04:00:00Z,Kofu,Renofa Yamaguchi,0:0,1:0,1,0,1,H,51,51
+japan2,J2 League,Japan,2025,2025-02-15,04:00,2025-02-15T04:00:00Z,Omiya Ardija,Montedio Yamagata,0:0,2:1,2,1,3,H,52,"52,66,97"
+japan2,J2 League,Japan,2025,2025-02-16,03:10,2025-02-16T03:10:00Z,Imabari,Blaublitz,0:1,0:1,0,1,1,A,40,40
+japan2,J2 League,Japan,2025,2025-02-16,02:50,2025-02-16T02:50:00Z,Ehime,Toyama,0:0,0:1,0,1,1,A,67,67
+japan2,J2 League,Japan,2025,2025-02-16,04:00,2025-02-16T04:00:00Z,Oita Trinita,Hokkaido Consadole Sapporo,0:0,2:0,2,0,2,H,73,"73,84"
+japan2,J2 League,Japan,2025,2025-02-22,04:00,2025-02-22T04:00:00Z,Chiba,Toyama,1:0,2:0,2,0,2,H,35,"35,50"
+japan2,J2 League,Japan,2025,2025-02-22,04:00,2025-02-22T04:00:00Z,Omiya Ardija,Kofu,1:0,1:0,1,0,1,H,13,13
+japan2,J2 League,Japan,2025,2025-02-22,04:00,2025-02-22T04:00:00Z,Iwata,Sagan Tosu,0:0,1:0,1,0,1,H,82,82
+japan2,J2 League,Japan,2025,2025-02-23,04:00,2025-02-23T04:00:00Z,Mito,Montedio Yamagata,1:0,1:0,1,0,1,H,28,28
+japan2,J2 League,Japan,2025,2025-02-23,03:00,2025-02-23T03:00:00Z,Kumamoto,Hokkaido Consadole Sapporo,1:0,3:0,3,0,3,H,28,"28,49,91"
+japan2,J2 League,Japan,2025,2025-02-23,03:00,2025-02-23T03:00:00Z,Renofa Yamaguchi,V-Varen Nagasaki,1:0,2:2,2,2,4,D,35,"35,60,87,93"
+japan2,J2 League,Japan,2025,2025-02-23,05:00,2025-02-23T05:00:00Z,Ehime,Blaublitz,0:1,1:2,1,2,3,A,17,"17,54,68"
+japan2,J2 League,Japan,2025,2025-02-23,03:55,2025-02-23T03:55:00Z,Tokushima,Vegalta Sendai,0:0,1:0,1,0,1,H,52,52
+japan2,J2 League,Japan,2025,2025-02-23,04:00,2025-02-23T04:00:00Z,Oita Trinita,Iwaki,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2025,2025-02-23,04:00,2025-02-23T04:00:00Z,Imabari,Fujieda MYFC,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2025,2025-03-01,03:00,2025-03-01T03:00:00Z,Vegalta Sendai,Oita Trinita,2:0,2:0,2,0,2,H,8,"8,23"
+japan2,J2 League,Japan,2025,2025-03-01,04:00,2025-03-01T04:00:00Z,Fujieda MYFC,Blaublitz,1:1,2:1,2,1,3,H,27,"27,47,88"
+japan2,J2 League,Japan,2025,2025-03-01,04:00,2025-03-01T04:00:00Z,V-Varen Nagasaki,Iwata,0:0,1:0,1,0,1,H,63,63
+japan2,J2 League,Japan,2025,2025-03-01,04:00,2025-03-01T04:00:00Z,Chiba,Montedio Yamagata,2:2,3:2,3,2,5,H,13,"13,23,37,39,64"
+japan2,J2 League,Japan,2025,2025-03-01,04:00,2025-03-01T04:00:00Z,Sagan Tosu,Imabari,0:3,1:4,1,4,5,A,22,"22,35,48,77,83"
+japan2,J2 League,Japan,2025,2025-03-02,03:00,2025-03-02T03:00:00Z,Kumamoto,Omiya Ardija,0:0,0:4,0,4,4,A,55,"55,57,62,95"
+japan2,J2 League,Japan,2025,2025-03-02,04:00,2025-03-02T04:00:00Z,Renofa Yamaguchi,Hokkaido Consadole Sapporo,1:0,2:0,2,0,2,H,39,"39,79"
+japan2,J2 League,Japan,2025,2025-03-02,04:00,2025-03-02T04:00:00Z,Mito,Ehime,0:1,1:1,1,1,2,D,3,"3,64"
+japan2,J2 League,Japan,2025,2025-03-02,04:00,2025-03-02T04:00:00Z,Toyama,Kofu,1:0,2:0,2,0,2,H,21,"21,74"
+japan2,J2 League,Japan,2025,2025-03-02,04:00,2025-03-02T04:00:00Z,Iwaki,Tokushima,1:0,1:1,1,1,2,D,12,"12,71"
+japan2,J2 League,Japan,2025,2025-03-08,03:00,2025-03-08T03:00:00Z,Vegalta Sendai,V-Varen Nagasaki,1:1,1:1,1,1,2,D,24,"24,26"
+japan2,J2 League,Japan,2025,2025-03-08,08:10,2025-03-08T08:10:00Z,Ehime,Imabari,1:0,2:3,2,3,5,A,35,"35,48,69,82,87"
+japan2,J2 League,Japan,2025,2025-03-08,04:00,2025-03-08T04:00:00Z,Omiya Ardija,Renofa Yamaguchi,0:0,2:1,2,1,3,H,50,"50,53,79"
+japan2,J2 League,Japan,2025,2025-03-09,03:05,2025-03-09T03:05:00Z,Hokkaido Consadole Sapporo,Chiba,1:2,1:3,1,3,4,A,11,"11,32,38,92"
+japan2,J2 League,Japan,2025,2025-03-09,04:00,2025-03-09T04:00:00Z,Oita Trinita,Mito,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2025,2025-03-09,04:00,2025-03-09T04:00:00Z,Montedio Yamagata,Blaublitz,2:1,4:2,4,2,6,H,12,"12,14,30,56,65,85"
+japan2,J2 League,Japan,2025,2025-03-09,04:00,2025-03-09T04:00:00Z,Tokushima,Kumamoto,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2025,2025-03-09,04:00,2025-03-09T04:00:00Z,Toyama,Iwata,1:0,3:1,3,1,4,H,33,"33,71,75,81"
+japan2,J2 League,Japan,2025,2025-03-09,04:00,2025-03-09T04:00:00Z,Kofu,Fujieda MYFC,2:2,3:3,3,3,6,D,22,"22,27,39,41,54,96"
+japan2,J2 League,Japan,2025,2025-03-09,04:00,2025-03-09T04:00:00Z,Iwaki,Sagan Tosu,0:1,1:1,1,1,2,D,38,"38,51"
+japan2,J2 League,Japan,2025,2025-03-15,06:03,2025-03-15T06:03:00Z,V-Varen Nagasaki,Tokushima,0:0,1:0,1,0,1,H,70,70
+japan2,J2 League,Japan,2025,2025-03-15,04:00,2025-03-15T04:00:00Z,Fujieda MYFC,Iwaki,2:0,2:0,2,0,2,H,16,"16,40"
+japan2,J2 League,Japan,2025,2025-03-15,03:00,2025-03-15T03:00:00Z,Blaublitz,Hokkaido Consadole Sapporo,0:2,1:3,1,3,4,A,15,"15,23,48,51"
+japan2,J2 League,Japan,2025,2025-03-15,04:00,2025-03-15T04:00:00Z,Sagan Tosu,Omiya Ardija,1:0,1:0,1,0,1,H,38,38
+japan2,J2 League,Japan,2025,2025-03-15,04:00,2025-03-15T04:00:00Z,Iwata,Kofu,1:0,2:1,2,1,3,H,43,"43,66,75"
+japan2,J2 League,Japan,2025,2025-03-16,04:03,2025-03-16T04:03:00Z,Mito,Vegalta Sendai,0:0,2:2,2,2,4,D,56,"56,60,72,93"
+japan2,J2 League,Japan,2025,2025-03-16,04:03,2025-03-16T04:03:00Z,Renofa Yamaguchi,Oita Trinita,1:0,1:1,1,1,2,D,38,"38,56"
+japan2,J2 League,Japan,2025,2025-03-16,04:03,2025-03-16T04:03:00Z,Chiba,Ehime,1:1,5:1,5,1,6,H,8,"8,21,50,56,72,89"
+japan2,J2 League,Japan,2025,2025-03-16,03:00,2025-03-16T03:00:00Z,Kumamoto,Montedio Yamagata,0:1,1:3,1,3,4,A,33,"33,77,82,90"
+japan2,J2 League,Japan,2025,2025-03-16,04:03,2025-03-16T04:03:00Z,Imabari,Toyama,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2025,2025-03-23,04:00,2025-03-23T04:00:00Z,Omiya Ardija,Mito,0:0,2:0,2,0,2,H,80,"80,83"
+japan2,J2 League,Japan,2025,2025-03-23,04:00,2025-03-23T04:00:00Z,Oita Trinita,Fujieda MYFC,0:0,1:1,1,1,2,D,88,"88,94"
+japan2,J2 League,Japan,2025,2025-03-23,04:00,2025-03-23T04:00:00Z,Kofu,Chiba,1:0,1:2,1,2,3,A,1,"1,58,94"
+japan2,J2 League,Japan,2025,2025-03-23,03:00,2025-03-23T03:00:00Z,Vegalta Sendai,Iwata,0:2,2:3,2,3,5,A,23,"23,38,67,87,88"
+japan2,J2 League,Japan,2025,2025-03-23,04:00,2025-03-23T04:00:00Z,Montedio Yamagata,Tokushima,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2025,2025-03-23,03:15,2025-03-23T03:15:00Z,Renofa Yamaguchi,Kumamoto,0:1,0:1,0,1,1,A,43,43
+japan2,J2 League,Japan,2025,2025-03-23,04:00,2025-03-23T04:00:00Z,Iwaki,Imabari,0:0,0:1,0,1,1,A,82,82
+japan2,J2 League,Japan,2025,2025-03-23,04:00,2025-03-23T04:00:00Z,Sagan Tosu,Toyama,1:0,1:0,1,0,1,H,16,16
+japan2,J2 League,Japan,2025,2025-03-23,04:00,2025-03-23T04:00:00Z,Ehime,Hokkaido Consadole Sapporo,1:1,1:2,1,2,3,A,9,"9,36,82"
+japan2,J2 League,Japan,2025,2025-03-23,04:00,2025-03-23T04:00:00Z,V-Varen Nagasaki,Blaublitz,1:0,5:1,5,1,6,H,19,"19,52,62,64,89,94"
+japan2,J2 League,Japan,2025,2025-03-29,04:00,2025-03-29T04:00:00Z,Hokkaido Consadole Sapporo,Kofu,0:1,0:1,0,1,1,A,7,7
+japan2,J2 League,Japan,2025,2025-03-30,04:00,2025-03-30T04:00:00Z,Iwata,Chiba,1:0,1:0,1,0,1,H,6,6
+japan2,J2 League,Japan,2025,2025-03-30,03:00,2025-03-30T03:00:00Z,Toyama,Vegalta Sendai,0:1,0:1,0,1,1,A,29,29
+japan2,J2 League,Japan,2025,2025-03-30,03:00,2025-03-30T03:00:00Z,Blaublitz,Renofa Yamaguchi,0:0,1:0,1,0,1,H,65,65
+japan2,J2 League,Japan,2025,2025-03-30,03:00,2025-03-30T03:00:00Z,Fujieda MYFC,V-Varen Nagasaki,2:0,3:2,3,2,5,H,19,"19,42,53,54,61"
+japan2,J2 League,Japan,2025,2025-03-30,03:00,2025-03-30T03:00:00Z,Imabari,Montedio Yamagata,0:2,2:2,2,2,4,D,11,"11,17,58,97"
+japan2,J2 League,Japan,2025,2025-03-30,05:03,2025-03-30T05:03:00Z,Tokushima,Omiya Ardija,0:0,1:0,1,0,1,H,57,57
+japan2,J2 League,Japan,2025,2025-03-30,02:00,2025-03-30T02:00:00Z,Kumamoto,Sagan Tosu,2:0,3:1,3,1,4,H,23,"23,36,52,92"
+japan2,J2 League,Japan,2025,2025-03-30,04:00,2025-03-30T04:00:00Z,Ehime,Oita Trinita,0:1,0:1,0,1,1,A,12,12
+japan2,J2 League,Japan,2025,2025-03-30,03:00,2025-03-30T03:00:00Z,Mito,Iwaki,2:1,4:1,4,1,5,H,2,"2,17,31,58,88"
+japan2,J2 League,Japan,2025,2025-04-05,02:00,2025-04-05T02:00:00Z,Vegalta Sendai,Blaublitz,1:0,1:0,1,0,1,H,10,10
+japan2,J2 League,Japan,2025,2025-04-05,03:00,2025-04-05T03:00:00Z,Sagan Tosu,Fujieda MYFC,0:0,1:0,1,0,1,H,57,57
+japan2,J2 League,Japan,2025,2025-04-05,03:00,2025-04-05T03:00:00Z,Hokkaido Consadole Sapporo,Tokushima,0:0,1:0,1,0,1,H,95,95
+japan2,J2 League,Japan,2025,2025-04-05,03:00,2025-04-05T03:00:00Z,Montedio Yamagata,Iwata,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2025,2025-04-05,02:30,2025-04-05T02:30:00Z,Kofu,Iwaki,0:0,1:0,1,0,1,H,58,58
+japan2,J2 League,Japan,2025,2025-04-05,03:00,2025-04-05T03:00:00Z,Chiba,Mito,1:0,2:1,2,1,3,H,24,"24,52,76"
+japan2,J2 League,Japan,2025,2025-04-05,03:00,2025-04-05T03:00:00Z,Omiya Ardija,Oita Trinita,1:1,2:2,2,2,4,D,20,"20,21,53,94"
+japan2,J2 League,Japan,2025,2025-04-05,03:00,2025-04-05T03:00:00Z,Renofa Yamaguchi,Ehime,1:0,1:1,1,1,2,D,3,"3,93"
+japan2,J2 League,Japan,2025,2025-04-06,02:00,2025-04-06T02:00:00Z,Kumamoto,Toyama,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2025,2025-04-06,02:30,2025-04-06T02:30:00Z,Imabari,V-Varen Nagasaki,1:1,4:1,4,1,5,H,6,"6,36,51,53,65"
+japan2,J2 League,Japan,2025,2025-04-12,02:00,2025-04-12T02:00:00Z,Vegalta Sendai,Imabari,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2025,2025-04-12,03:00,2025-04-12T03:00:00Z,Iwaki,Montedio Yamagata,0:1,0:1,0,1,1,A,44,44
+japan2,J2 League,Japan,2025,2025-04-12,03:00,2025-04-12T03:00:00Z,Mito,Hokkaido Consadole Sapporo,2:1,3:1,3,1,4,H,4,"4,23,48,66"
+japan2,J2 League,Japan,2025,2025-04-13,05:03,2025-04-13T05:03:00Z,Ehime,Kofu,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2025,2025-04-13,03:00,2025-04-13T03:00:00Z,Fujieda MYFC,Chiba,2:3,2:3,2,3,5,A,4,"4,16,26,34,40"
+japan2,J2 League,Japan,2025,2025-04-13,03:00,2025-04-13T03:00:00Z,Blaublitz,Omiya Ardija,0:1,1:2,1,2,3,A,23,"23,47,80"
+japan2,J2 League,Japan,2025,2025-04-13,04:00,2025-04-13T04:00:00Z,Iwata,Kumamoto,0:1,1:1,1,1,2,D,3,"3,72"
+japan2,J2 League,Japan,2025,2025-04-13,03:00,2025-04-13T03:00:00Z,Oita Trinita,Tokushima,0:1,1:1,1,1,2,D,12,"12,67"
+japan2,J2 League,Japan,2025,2025-04-13,03:00,2025-04-13T03:00:00Z,V-Varen Nagasaki,Sagan Tosu,0:1,0:2,0,2,2,A,31,"31,73"
+japan2,J2 League,Japan,2025,2025-04-13,03:00,2025-04-13T03:00:00Z,Toyama,Renofa Yamaguchi,1:0,2:2,2,2,4,D,10,"10,58,82,87"
+japan2,J2 League,Japan,2025,2025-04-19,03:03,2025-04-19T03:03:00Z,Sagan Tosu,Renofa Yamaguchi,1:0,2:2,2,2,4,D,9,"9,50,55,93"
+japan2,J2 League,Japan,2025,2025-04-19,03:03,2025-04-19T03:03:00Z,Montedio Yamagata,Ehime,1:1,2:3,2,3,5,A,7,"7,49,79,82,91"
+japan2,J2 League,Japan,2025,2025-04-19,03:03,2025-04-19T03:03:00Z,Kofu,V-Varen Nagasaki,1:1,1:1,1,1,2,D,2,"2,15"
+japan2,J2 League,Japan,2025,2025-04-20,02:00,2025-04-20T02:00:00Z,Kumamoto,Vegalta Sendai,0:1,0:1,0,1,1,A,37,37
+japan2,J2 League,Japan,2025,2025-04-20,03:00,2025-04-20T03:00:00Z,Imabari,Omiya Ardija,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2025,2025-04-20,03:00,2025-04-20T03:00:00Z,Chiba,Oita Trinita,0:0,1:0,1,0,1,H,54,54
+japan2,J2 League,Japan,2025,2025-04-20,03:00,2025-04-20T03:00:00Z,Toyama,Iwaki,1:1,1:2,1,2,3,A,7,"7,39,83"
+japan2,J2 League,Japan,2025,2025-04-20,03:00,2025-04-20T03:00:00Z,Hokkaido Consadole Sapporo,Fujieda MYFC,1:1,2:1,2,1,3,H,7,"7,30,54"
+japan2,J2 League,Japan,2025,2025-04-20,03:00,2025-04-20T03:00:00Z,Tokushima,Mito,0:0,0:1,0,1,1,A,49,49
+japan2,J2 League,Japan,2025,2025-04-20,03:00,2025-04-20T03:00:00Z,Blaublitz,Iwata,0:0,2:1,2,1,3,H,68,"68,83,92"
+japan2,J2 League,Japan,2025,2025-04-25,08:00,2025-04-25T08:00:00Z,Chiba,Blaublitz,2:0,3:1,3,1,4,H,6,"6,38,48,88"
+japan2,J2 League,Japan,2025,2025-04-25,08:00,2025-04-25T08:00:00Z,V-Varen Nagasaki,Iwaki,1:1,3:4,3,4,7,A,37,"37,46,51,68,75,78,92"
+japan2,J2 League,Japan,2025,2025-04-25,08:00,2025-04-25T08:00:00Z,Omiya Ardija,Hokkaido Consadole Sapporo,0:0,1:0,1,0,1,H,67,67
+japan2,J2 League,Japan,2025,2025-04-25,08:00,2025-04-25T08:00:00Z,Mito,Kofu,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2025,2025-04-25,08:00,2025-04-25T08:00:00Z,Fujieda MYFC,Kumamoto,0:1,0:2,0,2,2,A,45,"45,63"
+japan2,J2 League,Japan,2025,2025-04-25,08:00,2025-04-25T08:00:00Z,Sagan Tosu,Montedio Yamagata,2:0,2:1,2,1,3,H,19,"19,31,90"
+japan2,J2 League,Japan,2025,2025-04-25,08:00,2025-04-25T08:00:00Z,Vegalta Sendai,Ehime,0:1,1:1,1,1,2,D,34,"34,92"
+japan2,J2 League,Japan,2025,2025-04-25,08:00,2025-04-25T08:00:00Z,Iwata,Oita Trinita,0:1,0:3,0,3,3,A,6,"6,58,64"
+japan2,J2 League,Japan,2025,2025-04-26,03:00,2025-04-26T03:00:00Z,Tokushima,Toyama,0:0,1:0,1,0,1,H,60,60
+japan2,J2 League,Japan,2025,2025-04-26,03:00,2025-04-26T03:00:00Z,Renofa Yamaguchi,Imabari,1:0,1:2,1,2,3,A,39,"39,75,89"
+japan2,J2 League,Japan,2025,2025-04-29,03:03,2025-04-29T03:03:00Z,Mito,Imabari,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2025,2025-04-29,03:00,2025-04-29T03:00:00Z,Iwaki,Omiya Ardija,0:0,2:1,2,1,3,H,55,"55,59,95"
+japan2,J2 League,Japan,2025,2025-04-29,04:00,2025-04-29T04:00:00Z,Iwata,Renofa Yamaguchi,0:0,0:1,0,1,1,A,66,66
+japan2,J2 League,Japan,2025,2025-04-29,03:00,2025-04-29T03:00:00Z,Toyama,Montedio Yamagata,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2025,2025-04-29,03:03,2025-04-29T03:03:00Z,Kumamoto,Chiba,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2025,2025-04-29,03:03,2025-04-29T03:03:00Z,Oita Trinita,Sagan Tosu,1:0,1:0,1,0,1,H,13,13
+japan2,J2 League,Japan,2025,2025-04-29,04:00,2025-04-29T04:00:00Z,Ehime,Fujieda MYFC,0:4,2:4,2,4,6,A,5,"5,12,15,19,53,67"
+japan2,J2 League,Japan,2025,2025-04-29,03:00,2025-04-29T03:00:00Z,Hokkaido Consadole Sapporo,V-Varen Nagasaki,0:1,2:2,2,2,4,D,38,"38,51,76,93"
+japan2,J2 League,Japan,2025,2025-04-29,03:03,2025-04-29T03:03:00Z,Blaublitz,Tokushima,0:2,0:2,0,2,2,A,32,"32,36"
+japan2,J2 League,Japan,2025,2025-04-29,03:03,2025-04-29T03:03:00Z,Kofu,Vegalta Sendai,0:1,1:2,1,2,3,A,29,"29,55,58"
+japan2,J2 League,Japan,2025,2025-05-03,03:00,2025-05-03T03:00:00Z,Imabari,Iwata,0:2,3:3,3,3,6,D,25,"25,45,52,56,59,61"
+japan2,J2 League,Japan,2025,2025-05-03,03:00,2025-05-03T03:00:00Z,Fujieda MYFC,Mito,0:1,0:2,0,2,2,A,15,"15,79"
+japan2,J2 League,Japan,2025,2025-05-03,02:00,2025-05-03T02:00:00Z,Iwaki,Blaublitz,0:0,1:1,1,1,2,D,71,"71,79"
+japan2,J2 League,Japan,2025,2025-05-03,02:30,2025-05-03T02:30:00Z,Kofu,Tokushima,0:0,0:2,0,2,2,A,75,"75,86"
+japan2,J2 League,Japan,2025,2025-05-03,03:00,2025-05-03T03:00:00Z,Montedio Yamagata,Hokkaido Consadole Sapporo,0:0,0:1,0,1,1,A,55,55
+japan2,J2 League,Japan,2025,2025-05-03,03:00,2025-05-03T03:00:00Z,Oita Trinita,Kumamoto,1:0,1:0,1,0,1,H,40,40
+japan2,J2 League,Japan,2025,2025-05-03,02:00,2025-05-03T02:00:00Z,Vegalta Sendai,Renofa Yamaguchi,2:1,3:1,3,1,4,H,20,"20,31,39,78"
+japan2,J2 League,Japan,2025,2025-05-03,05:00,2025-05-03T05:00:00Z,V-Varen Nagasaki,Ehime,1:0,1:1,1,1,2,D,11,"11,61"
+japan2,J2 League,Japan,2025,2025-05-03,03:00,2025-05-03T03:00:00Z,Omiya Ardija,Toyama,1:1,2:2,2,2,4,D,5,"5,29,47,61"
+japan2,J2 League,Japan,2025,2025-05-03,03:00,2025-05-03T03:00:00Z,Sagan Tosu,Chiba,1:1,1:1,1,1,2,D,9,"9,26"
+japan2,J2 League,Japan,2025,2025-05-06,03:00,2025-05-06T03:00:00Z,Hokkaido Consadole Sapporo,Iwata,0:3,2:4,2,4,6,A,1,"1,20,25,70,77,81"
+japan2,J2 League,Japan,2025,2025-05-06,04:50,2025-05-06T04:50:00Z,Tokushima,Sagan Tosu,0:1,0:1,0,1,1,A,20,20
+japan2,J2 League,Japan,2025,2025-05-06,03:00,2025-05-06T03:00:00Z,Renofa Yamaguchi,Mito,0:2,1:2,1,2,3,A,38,"38,45,93"
+japan2,J2 League,Japan,2025,2025-05-06,05:00,2025-05-06T05:00:00Z,Chiba,Omiya Ardija,1:1,1:2,1,2,3,A,5,"5,23,53"
+japan2,J2 League,Japan,2025,2025-05-06,03:00,2025-05-06T03:00:00Z,Montedio Yamagata,Oita Trinita,1:0,3:0,3,0,3,H,25,"25,69,94"
+japan2,J2 League,Japan,2025,2025-05-06,02:00,2025-05-06T02:00:00Z,Vegalta Sendai,Fujieda MYFC,1:0,2:1,2,1,3,H,23,"23,49,69"
+japan2,J2 League,Japan,2025,2025-05-06,04:00,2025-05-06T04:00:00Z,Blaublitz,Kofu,0:0,0:1,0,1,1,A,48,48
+japan2,J2 League,Japan,2025,2025-05-06,04:00,2025-05-06T04:00:00Z,Kumamoto,Imabari,0:1,0:1,0,1,1,A,36,36
+japan2,J2 League,Japan,2025,2025-05-06,02:55,2025-05-06T02:55:00Z,Toyama,V-Varen Nagasaki,1:0,1:2,1,2,3,A,35,"35,46,55"
+japan2,J2 League,Japan,2025,2025-05-06,04:00,2025-05-06T04:00:00Z,Ehime,Iwaki,1:0,1:1,1,1,2,D,27,"27,76"
+japan2,J2 League,Japan,2025,2025-05-10,03:00,2025-05-10T03:00:00Z,Omiya Ardija,Vegalta Sendai,2:0,3:0,3,0,3,H,16,"16,31,77"
+japan2,J2 League,Japan,2025,2025-05-11,03:00,2025-05-11T03:00:00Z,Mito,Blaublitz,1:0,2:1,2,1,3,H,43,"43,47,92"
+japan2,J2 League,Japan,2025,2025-05-11,03:00,2025-05-11T03:00:00Z,V-Varen Nagasaki,Montedio Yamagata,0:1,1:1,1,1,2,D,3,"3,99"
+japan2,J2 League,Japan,2025,2025-05-11,03:00,2025-05-11T03:00:00Z,Sagan Tosu,Kofu,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2025,2025-05-11,02:00,2025-05-11T02:00:00Z,Iwata,Fujieda MYFC,0:0,1:0,1,0,1,H,95,95
+japan2,J2 League,Japan,2025,2025-05-11,03:05,2025-05-11T03:05:00Z,Toyama,Oita Trinita,1:0,1:1,1,1,2,D,23,"23,60"
+japan2,J2 League,Japan,2025,2025-05-11,03:00,2025-05-11T03:00:00Z,Tokushima,Renofa Yamaguchi,2:0,2:0,2,0,2,H,15,"15,32"
+japan2,J2 League,Japan,2025,2025-05-11,03:00,2025-05-11T03:00:00Z,Imabari,Chiba,0:0,0:1,0,1,1,A,86,86
+japan2,J2 League,Japan,2025,2025-05-11,02:00,2025-05-11T02:00:00Z,Iwaki,Hokkaido Consadole Sapporo,0:1,1:1,1,1,2,D,34,"34,74"
+japan2,J2 League,Japan,2025,2025-05-11,04:00,2025-05-11T04:00:00Z,Kumamoto,Ehime,1:2,2:2,2,2,4,D,7,"7,18,30,70"
+japan2,J2 League,Japan,2025,2025-05-17,03:00,2025-05-17T03:00:00Z,Mito,Kumamoto,1:1,2:1,2,1,3,H,25,"25,27,93"
+japan2,J2 League,Japan,2025,2025-05-17,03:00,2025-05-17T03:00:00Z,Chiba,Vegalta Sendai,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2025,2025-05-17,03:00,2025-05-17T03:00:00Z,Blaublitz,Sagan Tosu,1:1,1:2,1,2,3,A,32,"32,35,90"
+japan2,J2 League,Japan,2025,2025-05-17,02:30,2025-05-17T02:30:00Z,Kofu,Imabari,0:0,1:0,1,0,1,H,92,92
+japan2,J2 League,Japan,2025,2025-05-17,03:00,2025-05-17T03:00:00Z,Fujieda MYFC,Omiya Ardija,0:0,0:1,0,1,1,A,75,75
+japan2,J2 League,Japan,2025,2025-05-17,03:00,2025-05-17T03:00:00Z,Hokkaido Consadole Sapporo,Toyama,0:1,2:1,2,1,3,H,44,"44,68,92"
+japan2,J2 League,Japan,2025,2025-05-17,03:00,2025-05-17T03:00:00Z,Iwata,Iwaki,1:0,2:0,2,0,2,H,33,"33,63"
+japan2,J2 League,Japan,2025,2025-05-18,07:00,2025-05-18T07:00:00Z,Ehime,Tokushima,0:1,0:2,0,2,2,A,44,"44,76"
+japan2,J2 League,Japan,2025,2025-05-18,03:00,2025-05-18T03:00:00Z,Renofa Yamaguchi,Montedio Yamagata,1:0,1:0,1,0,1,H,4,4
+japan2,J2 League,Japan,2025,2025-05-18,03:00,2025-05-18T03:00:00Z,Oita Trinita,V-Varen Nagasaki,1:1,1:2,1,2,3,A,3,"3,21,59"
+japan2,J2 League,Japan,2025,2025-05-25,03:00,2025-05-25T03:00:00Z,Tokushima,Iwata,1:1,1:1,1,1,2,D,17,"17,36"
+japan2,J2 League,Japan,2025,2025-05-25,03:00,2025-05-25T03:00:00Z,Renofa Yamaguchi,Fujieda MYFC,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2025,2025-05-25,03:00,2025-05-25T03:00:00Z,Sagan Tosu,Hokkaido Consadole Sapporo,2:0,2:1,2,1,3,H,29,"29,39,92"
+japan2,J2 League,Japan,2025,2025-05-25,03:00,2025-05-25T03:00:00Z,Montedio Yamagata,Kofu,0:0,0:4,0,4,4,A,58,"58,62,70,94"
+japan2,J2 League,Japan,2025,2025-05-25,02:00,2025-05-25T02:00:00Z,Iwaki,Vegalta Sendai,1:1,1:2,1,2,3,A,10,"10,23,76"
+japan2,J2 League,Japan,2025,2025-05-25,03:00,2025-05-25T03:00:00Z,V-Varen Nagasaki,Chiba,0:0,1:0,1,0,1,H,78,78
+japan2,J2 League,Japan,2025,2025-05-25,05:00,2025-05-25T05:00:00Z,Kumamoto,Blaublitz,1:0,1:2,1,2,3,A,18,"18,50,91"
+japan2,J2 League,Japan,2025,2025-05-31,03:00,2025-05-31T03:00:00Z,Omiya Ardija,Iwata,1:1,2:2,2,2,4,D,4,"4,35,69,94"
+japan2,J2 League,Japan,2025,2025-05-31,03:00,2025-05-31T03:00:00Z,Blaublitz,Toyama,0:2,2:2,2,2,4,D,23,"23,42,51,68"
+japan2,J2 League,Japan,2025,2025-05-31,03:00,2025-05-31T03:00:00Z,Chiba,Renofa Yamaguchi,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2025,2025-05-31,07:10,2025-05-31T07:10:00Z,Imabari,Tokushima,0:1,0:1,0,1,1,A,31,31
+japan2,J2 League,Japan,2025,2025-05-31,03:00,2025-05-31T03:00:00Z,Mito,V-Varen Nagasaki,3:0,3:0,3,0,3,H,3,"3,6,10"
+japan2,J2 League,Japan,2025,2025-05-31,03:00,2025-05-31T03:00:00Z,Fujieda MYFC,Montedio Yamagata,1:1,2:1,2,1,3,H,35,"35,44,66"
+japan2,J2 League,Japan,2025,2025-05-31,08:00,2025-05-31T08:00:00Z,Oita Trinita,Kofu,0:1,2:1,2,1,3,H,26,"26,57,85"
+japan2,J2 League,Japan,2025,2025-05-31,03:00,2025-05-31T03:00:00Z,Sagan Tosu,Ehime,2:0,2:2,2,2,4,D,44,"44,46,72,93"
+japan2,J2 League,Japan,2025,2025-05-31,03:00,2025-05-31T03:00:00Z,Vegalta Sendai,Hokkaido Consadole Sapporo,1:0,1:1,1,1,2,D,45,"45,88"
+japan2,J2 League,Japan,2025,2025-06-01,03:00,2025-06-01T03:00:00Z,Iwaki,Kumamoto,1:0,5:1,5,1,6,H,18,"18,65,75,86,94,96"
+japan2,J2 League,Japan,2025,2025-06-07,07:00,2025-06-07T07:00:00Z,Imabari,Oita Trinita,0:1,1:1,1,1,2,D,23,"23,73"
+japan2,J2 League,Japan,2025,2025-06-08,03:03,2025-06-08T03:03:00Z,Omiya Ardija,Ehime,0:0,1:1,1,1,2,D,56,"56,91"
+japan2,J2 League,Japan,2025,2025-06-08,03:03,2025-06-08T03:03:00Z,Toyama,Mito,0:1,0:1,0,1,1,A,43,43
+japan2,J2 League,Japan,2025,2025-06-14,07:00,2025-06-14T07:00:00Z,Mito,Sagan Tosu,0:0,1:0,1,0,1,H,84,84
+japan2,J2 League,Japan,2025,2025-06-15,03:00,2025-06-15T03:00:00Z,Toyama,Fujieda MYFC,0:0,0:1,0,1,1,A,64,64
+japan2,J2 League,Japan,2025,2025-06-15,06:00,2025-06-15T06:00:00Z,V-Varen Nagasaki,Omiya Ardija,1:2,3:3,3,3,6,D,14,"14,38,47,52,55,80"
+japan2,J2 League,Japan,2025,2025-06-15,07:30,2025-06-15T07:30:00Z,Kofu,Kumamoto,1:0,1:1,1,1,2,D,3,"3,71"
+japan2,J2 League,Japan,2025,2025-06-15,06:00,2025-06-15T06:00:00Z,Iwata,Ehime,0:0,4:0,4,0,4,H,67,"67,73,87,91"
+japan2,J2 League,Japan,2025,2025-06-15,03:00,2025-06-15T03:00:00Z,Hokkaido Consadole Sapporo,Imabari,0:1,2:2,2,2,4,D,36,"36,58,69,91"
+japan2,J2 League,Japan,2025,2025-06-15,05:00,2025-06-15T05:00:00Z,Montedio Yamagata,Vegalta Sendai,2:2,3:4,3,4,7,A,9,"9,12,18,22,76,81,92"
+japan2,J2 League,Japan,2025,2025-06-15,07:00,2025-06-15T07:00:00Z,Oita Trinita,Blaublitz,1:0,1:2,1,2,3,A,23,"23,73,83"
+japan2,J2 League,Japan,2025,2025-06-15,08:00,2025-06-15T08:00:00Z,Tokushima,Chiba,2:2,3:3,3,3,6,D,23,"23,34,36,40,65,76"
+japan2,J2 League,Japan,2025,2025-06-15,03:00,2025-06-15T03:00:00Z,Renofa Yamaguchi,Iwaki,1:1,2:2,2,2,4,D,15,"15,23,68,93"
+japan2,J2 League,Japan,2025,2025-06-21,08:00,2025-06-21T08:00:00Z,Chiba,Iwata,0:1,0:1,0,1,1,A,24,24
+japan2,J2 League,Japan,2025,2025-06-21,07:00,2025-06-21T07:00:00Z,Imabari,Mito,0:0,1:2,1,2,3,A,49,"49,52,86"
+japan2,J2 League,Japan,2025,2025-06-21,08:00,2025-06-21T08:00:00Z,Fujieda MYFC,Hokkaido Consadole Sapporo,0:1,1:3,1,3,4,A,22,"22,49,89,94"
+japan2,J2 League,Japan,2025,2025-06-21,08:00,2025-06-21T08:00:00Z,Omiya Ardija,Sagan Tosu,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2025,2025-06-21,08:00,2025-06-21T08:00:00Z,Tokushima,Oita Trinita,1:0,2:0,2,0,2,H,16,"16,54"
+japan2,J2 League,Japan,2025,2025-06-21,07:00,2025-06-21T07:00:00Z,Ehime,Renofa Yamaguchi,0:0,2:0,2,0,2,H,46,"46,65"
+japan2,J2 League,Japan,2025,2025-06-21,05:00,2025-06-21T05:00:00Z,Iwaki,Toyama,1:0,3:1,3,1,4,H,43,"43,51,86,88"
+japan2,J2 League,Japan,2025,2025-06-22,03:00,2025-06-22T03:00:00Z,Blaublitz,Montedio Yamagata,1:1,2:3,2,3,5,A,5,"5,9,66,81,86"
+japan2,J2 League,Japan,2025,2025-06-22,02:35,2025-06-22T02:35:00Z,Kumamoto,V-Varen Nagasaki,0:2,1:3,1,3,4,A,13,"13,30,92,93"
+japan2,J2 League,Japan,2025,2025-06-22,07:00,2025-06-22T07:00:00Z,Vegalta Sendai,Kofu,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2025,2025-06-28,08:30,2025-06-28T08:30:00Z,Iwata,Vegalta Sendai,0:0,0:1,0,1,1,A,93,93
+japan2,J2 League,Japan,2025,2025-06-28,03:00,2025-06-28T03:00:00Z,Hokkaido Consadole Sapporo,Kumamoto,0:1,3:2,3,2,5,H,4,"4,56,61,87,94"
+japan2,J2 League,Japan,2025,2025-06-28,08:00,2025-06-28T08:00:00Z,Fujieda MYFC,Imabari,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2025,2025-06-28,08:00,2025-06-28T08:00:00Z,Sagan Tosu,Iwaki,1:0,1:0,1,0,1,H,31,31
+japan2,J2 League,Japan,2025,2025-06-28,07:00,2025-06-28T07:00:00Z,Mito,Tokushima,0:0,1:1,1,1,2,D,58,"58,95"
+japan2,J2 League,Japan,2025,2025-06-28,08:00,2025-06-28T08:00:00Z,Renofa Yamaguchi,Blaublitz,0:1,1:1,1,1,2,D,5,"5,82"
+japan2,J2 League,Japan,2025,2025-06-28,08:00,2025-06-28T08:00:00Z,Oita Trinita,Omiya Ardija,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2025,2025-06-28,07:00,2025-06-28T07:00:00Z,Toyama,Chiba,0:0,1:0,1,0,1,H,75,75
+japan2,J2 League,Japan,2025,2025-06-28,08:00,2025-06-28T08:00:00Z,Montedio Yamagata,V-Varen Nagasaki,1:1,1:2,1,2,3,A,39,"39,48,62"
+japan2,J2 League,Japan,2025,2025-06-28,07:30,2025-06-28T07:30:00Z,Kofu,Ehime,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2025,2025-07-05,07:00,2025-07-05T07:00:00Z,V-Varen Nagasaki,Oita Trinita,0:0,1:0,1,0,1,H,74,74
+japan2,J2 League,Japan,2025,2025-07-05,08:00,2025-07-05T08:00:00Z,Imabari,Kofu,2:0,2:4,2,4,6,A,8,"8,43,59,64,67,70"
+japan2,J2 League,Japan,2025,2025-07-05,08:00,2025-07-05T08:00:00Z,Chiba,Sagan Tosu,0:1,0:2,0,2,2,A,31,"31,69"
+japan2,J2 League,Japan,2025,2025-07-05,08:00,2025-07-05T08:00:00Z,Omiya Ardija,Iwaki,1:0,1:2,1,2,3,A,18,"18,49,83"
+japan2,J2 League,Japan,2025,2025-07-05,08:00,2025-07-05T08:00:00Z,Tokushima,Fujieda MYFC,0:1,0:2,0,2,2,A,16,"16,80"
+japan2,J2 League,Japan,2025,2025-07-05,07:00,2025-07-05T07:00:00Z,Blaublitz,Mito,0:1,0:2,0,2,2,A,8,"8,62"
+japan2,J2 League,Japan,2025,2025-07-05,08:00,2025-07-05T08:00:00Z,Vegalta Sendai,Toyama,0:1,0:1,0,1,1,A,20,20
+japan2,J2 League,Japan,2025,2025-07-05,03:00,2025-07-05T03:00:00Z,Hokkaido Consadole Sapporo,Renofa Yamaguchi,1:0,1:0,1,0,1,H,45,45
+japan2,J2 League,Japan,2025,2025-07-06,08:00,2025-07-06T08:00:00Z,Ehime,Montedio Yamagata,0:1,1:3,1,3,4,A,16,"16,73,82,97"
+japan2,J2 League,Japan,2025,2025-07-06,07:00,2025-07-06T07:00:00Z,Kumamoto,Iwata,0:0,2:0,2,0,2,H,61,"61,75"
+japan2,J2 League,Japan,2025,2025-07-12,08:30,2025-07-12T08:30:00Z,Iwata,Hokkaido Consadole Sapporo,3:1,5:1,5,1,6,H,6,"6,29,31,47,68,93"
+japan2,J2 League,Japan,2025,2025-07-12,07:00,2025-07-12T07:00:00Z,Iwaki,V-Varen Nagasaki,0:0,1:1,1,1,2,D,69,"69,89"
+japan2,J2 League,Japan,2025,2025-07-12,07:30,2025-07-12T07:30:00Z,Kofu,Omiya Ardija,0:0,1:0,1,0,1,H,47,47
+japan2,J2 League,Japan,2025,2025-07-12,07:00,2025-07-12T07:00:00Z,Mito,Toyama,0:0,3:0,3,0,3,H,56,"56,64,79"
+japan2,J2 League,Japan,2025,2025-07-12,08:00,2025-07-12T08:00:00Z,Sagan Tosu,Oita Trinita,1:1,2:1,2,1,3,H,18,"18,38,59"
+japan2,J2 League,Japan,2025,2025-07-12,08:00,2025-07-12T08:00:00Z,Montedio Yamagata,Chiba,0:0,0:1,0,1,1,A,81,81
+japan2,J2 League,Japan,2025,2025-07-12,08:00,2025-07-12T08:00:00Z,Renofa Yamaguchi,Tokushima,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2025,2025-07-12,07:05,2025-07-12T07:05:00Z,Imabari,Ehime,0:0,1:0,1,0,1,H,85,85
+japan2,J2 League,Japan,2025,2025-07-12,08:00,2025-07-12T08:00:00Z,Fujieda MYFC,Vegalta Sendai,1:0,1:1,1,1,2,D,31,"31,46"
+japan2,J2 League,Japan,2025,2025-07-12,07:00,2025-07-12T07:00:00Z,Blaublitz,Kumamoto,3:1,3:2,3,2,5,H,26,"26,44,46,49,51"
+japan2,J2 League,Japan,2025,2025-08-02,03:00,2025-08-02T03:00:00Z,Hokkaido Consadole Sapporo,Sagan Tosu,0:0,1:0,1,0,1,H,77,77
+japan2,J2 League,Japan,2025,2025-08-02,08:30,2025-08-02T08:30:00Z,Iwata,Blaublitz,1:2,1:4,1,4,5,A,13,"13,21,30,47,59"
+japan2,J2 League,Japan,2025,2025-08-02,08:00,2025-08-02T08:00:00Z,Fujieda MYFC,Renofa Yamaguchi,1:2,2:2,2,2,4,D,16,"16,24,46,47"
+japan2,J2 League,Japan,2025,2025-08-02,08:00,2025-08-02T08:00:00Z,Oita Trinita,Imabari,0:1,0:1,0,1,1,A,6,6
+japan2,J2 League,Japan,2025,2025-08-02,07:00,2025-08-02T07:00:00Z,V-Varen Nagasaki,Vegalta Sendai,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2025,2025-08-02,08:00,2025-08-02T08:00:00Z,Chiba,Iwaki,0:1,2:2,2,2,4,D,43,"43,69,74,83"
+japan2,J2 League,Japan,2025,2025-08-02,07:00,2025-08-02T07:00:00Z,Toyama,Omiya Ardija,0:1,0:2,0,2,2,A,44,"44,91"
+japan2,J2 League,Japan,2025,2025-08-02,08:00,2025-08-02T08:00:00Z,Tokushima,Ehime,0:0,1:0,1,0,1,H,70,70
+japan2,J2 League,Japan,2025,2025-08-02,07:30,2025-08-02T07:30:00Z,Kofu,Montedio Yamagata,0:2,1:3,1,3,4,A,10,"10,15,54,72"
+japan2,J2 League,Japan,2025,2025-08-03,08:00,2025-08-03T08:00:00Z,Kumamoto,Mito,0:1,2:1,2,1,3,H,36,"36,68,80"
+japan2,J2 League,Japan,2025,2025-08-09,08:00,2025-08-09T08:00:00Z,Omiya Ardija,Chiba,0:0,0:1,0,1,1,A,47,47
+japan2,J2 League,Japan,2025,2025-08-09,08:00,2025-08-09T08:00:00Z,Oita Trinita,Toyama,2:1,2:2,2,2,4,D,8,"8,16,47,53"
+japan2,J2 League,Japan,2025,2025-08-09,08:00,2025-08-09T08:00:00Z,Imabari,Kumamoto,2:0,3:2,3,2,5,H,26,"26,32,48,61,88"
+japan2,J2 League,Japan,2025,2025-08-09,07:00,2025-08-09T07:00:00Z,Blaublitz,Fujieda MYFC,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2025,2025-08-09,07:00,2025-08-09T07:00:00Z,V-Varen Nagasaki,Hokkaido Consadole Sapporo,0:1,2:1,2,1,3,H,18,"18,68,97"
+japan2,J2 League,Japan,2025,2025-08-10,07:00,2025-08-10T07:00:00Z,Iwaki,Iwata,2:0,3:1,3,1,4,H,31,"31,43,83,91"
+japan2,J2 League,Japan,2025,2025-08-10,08:00,2025-08-10T08:00:00Z,Vegalta Sendai,Tokushima,0:1,0:2,0,2,2,A,20,"20,90"
+japan2,J2 League,Japan,2025,2025-08-10,08:00,2025-08-10T08:00:00Z,Montedio Yamagata,Mito,0:2,1:2,1,2,3,A,5,"5,20,96"
+japan2,J2 League,Japan,2025,2025-08-10,08:00,2025-08-10T08:00:00Z,Ehime,Sagan Tosu,0:1,0:1,0,1,1,A,17,17
+japan2,J2 League,Japan,2025,2025-08-11,08:00,2025-08-11T08:00:00Z,Renofa Yamaguchi,Kofu,0:1,0:1,0,1,1,A,40,40
+japan2,J2 League,Japan,2025,2025-08-16,07:00,2025-08-16T07:00:00Z,Mito,Iwata,0:2,1:3,1,3,4,A,8,"8,14,79,86"
+japan2,J2 League,Japan,2025,2025-08-16,08:00,2025-08-16T08:00:00Z,Chiba,Tokushima,0:0,1:0,1,0,1,H,65,65
+japan2,J2 League,Japan,2025,2025-08-16,08:00,2025-08-16T08:00:00Z,Kumamoto,Fujieda MYFC,2:0,2:1,2,1,3,H,16,"16,41,72"
+japan2,J2 League,Japan,2025,2025-08-16,08:00,2025-08-16T08:00:00Z,Renofa Yamaguchi,Vegalta Sendai,1:1,2:2,2,2,4,D,17,"17,25,63,81"
+japan2,J2 League,Japan,2025,2025-08-16,08:00,2025-08-16T08:00:00Z,Montedio Yamagata,Iwaki,0:0,1:0,1,0,1,H,87,87
+japan2,J2 League,Japan,2025,2025-08-16,03:00,2025-08-16T03:00:00Z,Hokkaido Consadole Sapporo,Blaublitz,0:1,0:2,0,2,2,A,36,"36,64"
+japan2,J2 League,Japan,2025,2025-08-16,07:00,2025-08-16T07:00:00Z,Toyama,Imabari,0:2,1:2,1,2,3,A,22,"22,48,94"
+japan2,J2 League,Japan,2025,2025-08-17,07:30,2025-08-17T07:30:00Z,Kofu,Oita Trinita,0:0,2:0,2,0,2,H,47,"47,84"
+japan2,J2 League,Japan,2025,2025-08-17,08:00,2025-08-17T08:00:00Z,Sagan Tosu,V-Varen Nagasaki,1:1,1:2,1,2,3,A,15,"15,49,83"
+japan2,J2 League,Japan,2025,2025-08-17,08:00,2025-08-17T08:00:00Z,Ehime,Omiya Ardija,0:1,0:3,0,3,3,A,20,"20,70,85"
+japan2,J2 League,Japan,2025,2025-08-23,07:00,2025-08-23T07:00:00Z,Iwaki,Oita Trinita,2:0,4:0,4,0,4,H,13,"13,47,71,92"
+japan2,J2 League,Japan,2025,2025-08-23,08:00,2025-08-23T08:00:00Z,Omiya Ardija,Kumamoto,0:0,1:0,1,0,1,H,85,85
+japan2,J2 League,Japan,2025,2025-08-23,08:00,2025-08-23T08:00:00Z,Tokushima,Montedio Yamagata,1:0,1:0,1,0,1,H,27,27
+japan2,J2 League,Japan,2025,2025-08-23,08:00,2025-08-23T08:00:00Z,Fujieda MYFC,Ehime,1:1,4:1,4,1,5,H,18,"18,37,58,65,88"
+japan2,J2 League,Japan,2025,2025-08-23,07:30,2025-08-23T07:30:00Z,Kofu,Hokkaido Consadole Sapporo,1:2,1:2,1,2,3,A,17,"17,30,35"
+japan2,J2 League,Japan,2025,2025-08-23,08:00,2025-08-23T08:00:00Z,Sagan Tosu,Mito,0:1,2:2,2,2,4,D,36,"36,47,88,97"
+japan2,J2 League,Japan,2025,2025-08-23,07:00,2025-08-23T07:00:00Z,Blaublitz,Imabari,1:1,1:2,1,2,3,A,6,"6,38,53"
+japan2,J2 League,Japan,2025,2025-08-23,08:30,2025-08-23T08:30:00Z,Iwata,Toyama,2:0,2:0,2,0,2,H,4,"4,22"
+japan2,J2 League,Japan,2025,2025-08-24,08:00,2025-08-24T08:00:00Z,Vegalta Sendai,Chiba,1:0,1:0,1,0,1,H,38,38
+japan2,J2 League,Japan,2025,2025-08-24,07:00,2025-08-24T07:00:00Z,V-Varen Nagasaki,Renofa Yamaguchi,0:0,1:0,1,0,1,H,96,96
+japan2,J2 League,Japan,2025,2025-08-30,08:00,2025-08-30T08:00:00Z,Tokushima,Blaublitz,1:1,1:1,1,1,2,D,36,"36,44"
+japan2,J2 League,Japan,2025,2025-08-30,07:30,2025-08-30T07:30:00Z,Toyama,Kumamoto,0:1,0:1,0,1,1,A,33,33
+japan2,J2 League,Japan,2025,2025-08-30,08:00,2025-08-30T08:00:00Z,Chiba,Kofu,1:1,2:1,2,1,3,H,17,"17,25,48"
+japan2,J2 League,Japan,2025,2025-08-30,08:00,2025-08-30T08:00:00Z,Imabari,Iwaki,0:1,0:2,0,2,2,A,44,"44,52"
+japan2,J2 League,Japan,2025,2025-08-30,03:00,2025-08-30T03:00:00Z,Hokkaido Consadole Sapporo,Omiya Ardija,1:0,1:0,1,0,1,H,47,47
+japan2,J2 League,Japan,2025,2025-08-30,07:00,2025-08-30T07:00:00Z,Mito,Renofa Yamaguchi,1:0,2:2,2,2,4,D,30,"30,52,54,90"
+japan2,J2 League,Japan,2025,2025-08-30,08:00,2025-08-30T08:00:00Z,Montedio Yamagata,Sagan Tosu,3:1,3:2,3,2,5,H,20,"20,22,25,47,78"
+japan2,J2 League,Japan,2025,2025-08-31,08:00,2025-08-31T08:00:00Z,Oita Trinita,Iwata,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2025,2025-08-31,08:00,2025-08-31T08:00:00Z,Ehime,Vegalta Sendai,1:0,1:1,1,1,2,D,17,"17,90"
+japan2,J2 League,Japan,2025,2025-08-31,07:00,2025-08-31T07:00:00Z,V-Varen Nagasaki,Fujieda MYFC,1:1,2:1,2,1,3,H,9,"9,32,75"
+japan2,J2 League,Japan,2025,2025-09-13,08:00,2025-09-13T08:00:00Z,Iwata,Imabari,0:0,1:0,1,0,1,H,58,58
+japan2,J2 League,Japan,2025,2025-09-13,07:00,2025-09-13T07:00:00Z,Vegalta Sendai,Mito,0:1,1:1,1,1,2,D,17,"17,73"
+japan2,J2 League,Japan,2025,2025-09-13,08:00,2025-09-13T08:00:00Z,Omiya Ardija,V-Varen Nagasaki,1:2,1:2,1,2,3,A,19,"19,30,48"
+japan2,J2 League,Japan,2025,2025-09-13,07:30,2025-09-13T07:30:00Z,Kofu,Sagan Tosu,1:0,2:3,2,3,5,A,10,"10,57,64,86,93"
+japan2,J2 League,Japan,2025,2025-09-13,03:00,2025-09-13T03:00:00Z,Hokkaido Consadole Sapporo,Iwaki,1:1,1:5,1,5,6,A,29,"29,44,47,58,83,90"
+japan2,J2 League,Japan,2025,2025-09-13,07:00,2025-09-13T07:00:00Z,Fujieda MYFC,Oita Trinita,1:1,1:1,1,1,2,D,22,"22,39"
+japan2,J2 League,Japan,2025,2025-09-14,08:00,2025-09-14T08:00:00Z,Blaublitz,Ehime,3:1,3:2,3,2,5,H,8,"8,19,29,49,57"
+japan2,J2 League,Japan,2025,2025-09-14,08:00,2025-09-14T08:00:00Z,Renofa Yamaguchi,Chiba,1:0,2:1,2,1,3,H,39,"39,58,95"
+japan2,J2 League,Japan,2025,2025-09-14,08:00,2025-09-14T08:00:00Z,Montedio Yamagata,Toyama,2:0,3:0,3,0,3,H,25,"25,44,69"
+japan2,J2 League,Japan,2025,2025-09-15,08:00,2025-09-15T08:00:00Z,Kumamoto,Tokushima,2:0,2:1,2,1,3,H,9,"9,21,57"
+japan2,J2 League,Japan,2025,2025-09-20,08:00,2025-09-20T08:00:00Z,Oita Trinita,Renofa Yamaguchi,1:0,1:0,1,0,1,H,11,11
+japan2,J2 League,Japan,2025,2025-09-20,08:00,2025-09-20T08:00:00Z,Sagan Tosu,Kumamoto,1:1,4:2,4,2,6,H,28,"28,42,69,77,84,91"
+japan2,J2 League,Japan,2025,2025-09-20,07:00,2025-09-20T07:00:00Z,V-Varen Nagasaki,Toyama,0:1,1:1,1,1,2,D,34,"34,92"
+japan2,J2 League,Japan,2025,2025-09-20,08:00,2025-09-20T08:00:00Z,Ehime,Chiba,0:1,0:1,0,1,1,A,29,29
+japan2,J2 League,Japan,2025,2025-09-20,07:00,2025-09-20T07:00:00Z,Iwaki,Mito,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2025,2025-09-20,08:00,2025-09-20T08:00:00Z,Tokushima,Hokkaido Consadole Sapporo,0:0,1:2,1,2,3,A,53,"53,66,68"
+japan2,J2 League,Japan,2025,2025-09-20,08:00,2025-09-20T08:00:00Z,Omiya Ardija,Imabari,2:1,2:3,2,3,5,A,9,"9,18,21,65,85"
+japan2,J2 League,Japan,2025,2025-09-20,02:55,2025-09-20T02:55:00Z,Fujieda MYFC,Iwata,1:1,2:1,2,1,3,H,14,"14,25,50"
+japan2,J2 League,Japan,2025,2025-09-20,07:00,2025-09-20T07:00:00Z,Vegalta Sendai,Montedio Yamagata,0:1,3:1,3,1,4,H,39,"39,51,57,70"
+japan2,J2 League,Japan,2025,2025-09-20,07:30,2025-09-20T07:30:00Z,Kofu,Blaublitz,0:0,1:1,1,1,2,D,50,"50,84"
+japan2,J2 League,Japan,2025,2025-09-27,07:00,2025-09-27T07:00:00Z,Iwaki,Kofu,1:0,2:3,2,3,5,A,26,"26,48,76,86,94"
+japan2,J2 League,Japan,2025,2025-09-27,07:00,2025-09-27T07:00:00Z,Montedio Yamagata,Renofa Yamaguchi,0:1,2:1,2,1,3,H,41,"41,46,90"
+japan2,J2 League,Japan,2025,2025-09-27,08:00,2025-09-27T08:00:00Z,Iwata,Omiya Ardija,2:1,3:4,3,4,7,A,10,"10,13,46,47,57,67,97"
+japan2,J2 League,Japan,2025,2025-09-27,03:00,2025-09-27T03:00:00Z,Hokkaido Consadole Sapporo,Vegalta Sendai,0:2,0:3,0,3,3,A,39,"39,48,83"
+japan2,J2 League,Japan,2025,2025-09-27,07:00,2025-09-27T07:00:00Z,Chiba,Kumamoto,1:1,2:2,2,2,4,D,11,"11,30,67,69"
+japan2,J2 League,Japan,2025,2025-09-27,08:00,2025-09-27T08:00:00Z,Imabari,Sagan Tosu,1:0,1:1,1,1,2,D,22,"22,87"
+japan2,J2 League,Japan,2025,2025-09-27,08:00,2025-09-27T08:00:00Z,Oita Trinita,Ehime,0:1,0:3,0,3,3,A,22,"22,50,53"
+japan2,J2 League,Japan,2025,2025-09-28,02:00,2025-09-28T02:00:00Z,Blaublitz,V-Varen Nagasaki,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2025,2025-09-28,03:00,2025-09-28T03:00:00Z,Mito,Fujieda MYFC,1:0,2:0,2,0,2,H,32,"32,75"
+japan2,J2 League,Japan,2025,2025-09-28,04:00,2025-09-28T04:00:00Z,Toyama,Tokushima,0:2,1:3,1,3,4,A,25,"25,46,54,56"
+japan2,J2 League,Japan,2025,2025-10-04,03:00,2025-10-04T03:00:00Z,Chiba,V-Varen Nagasaki,0:1,0:2,0,2,2,A,45,"45,72"
+japan2,J2 League,Japan,2025,2025-10-04,04:00,2025-10-04T04:00:00Z,Vegalta Sendai,Omiya Ardija,0:1,1:2,1,2,3,A,38,"38,54,80"
+japan2,J2 League,Japan,2025,2025-10-04,03:00,2025-10-04T03:00:00Z,Fujieda MYFC,Toyama,0:0,0:1,0,1,1,A,51,51
+japan2,J2 League,Japan,2025,2025-10-04,05:00,2025-10-04T05:00:00Z,Kofu,Iwata,0:1,0:1,0,1,1,A,44,44
+japan2,J2 League,Japan,2025,2025-10-04,03:00,2025-10-04T03:00:00Z,Hokkaido Consadole Sapporo,Montedio Yamagata,0:0,1:2,1,2,3,A,50,"50,58,71"
+japan2,J2 League,Japan,2025,2025-10-05,03:00,2025-10-05T03:00:00Z,Blaublitz,Oita Trinita,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2025,2025-10-05,04:00,2025-10-05T04:00:00Z,Kumamoto,Iwaki,0:2,0:2,0,2,2,A,41,"41,46"
+japan2,J2 League,Japan,2025,2025-10-05,03:00,2025-10-05T03:00:00Z,Renofa Yamaguchi,Sagan Tosu,0:1,1:2,1,2,3,A,6,"6,54,78"
+japan2,J2 League,Japan,2025,2025-10-05,03:00,2025-10-05T03:00:00Z,Tokushima,Imabari,0:0,1:0,1,0,1,H,58,58
+japan2,J2 League,Japan,2025,2025-10-05,05:00,2025-10-05T05:00:00Z,Ehime,Mito,1:0,1:3,1,3,4,A,11,"11,50,59,85"
+japan2,J2 League,Japan,2025,2025-10-18,03:00,2025-10-18T03:00:00Z,Iwaki,Ehime,1:0,2:1,2,1,3,H,33,"33,49,77"
+japan2,J2 League,Japan,2025,2025-10-18,06:00,2025-10-18T06:00:00Z,V-Varen Nagasaki,Kofu,2:0,4:0,4,0,4,H,10,"10,26,71,93"
+japan2,J2 League,Japan,2025,2025-10-18,06:00,2025-10-18T06:00:00Z,Iwata,Tokushima,0:4,0:4,0,4,4,A,13,"13,21,38,40"
+japan2,J2 League,Japan,2025,2025-10-18,03:00,2025-10-18T03:00:00Z,Sagan Tosu,Blaublitz,1:0,1:0,1,0,1,H,5,5
+japan2,J2 League,Japan,2025,2025-10-18,03:00,2025-10-18T03:00:00Z,Omiya Ardija,Fujieda MYFC,1:0,1:0,1,0,1,H,36,36
+japan2,J2 League,Japan,2025,2025-10-19,03:00,2025-10-19T03:00:00Z,Oita Trinita,Vegalta Sendai,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2025,2025-10-19,05:00,2025-10-19T05:00:00Z,Mito,Chiba,0:0,0:1,0,1,1,A,96,96
+japan2,J2 League,Japan,2025,2025-10-19,03:00,2025-10-19T03:00:00Z,Montedio Yamagata,Kumamoto,0:0,1:1,1,1,2,D,65,"65,78"
+japan2,J2 League,Japan,2025,2025-10-19,02:00,2025-10-19T02:00:00Z,Imabari,Renofa Yamaguchi,0:0,1:1,1,1,2,D,48,"48,87"
+japan2,J2 League,Japan,2025,2025-10-19,01:55,2025-10-19T01:55:00Z,Toyama,Hokkaido Consadole Sapporo,0:1,0:2,0,2,2,A,20,"20,68"
+japan2,J2 League,Japan,2025,2025-10-25,06:00,2025-10-25T06:00:00Z,V-Varen Nagasaki,Imabari,1:0,1:1,1,1,2,D,9,"9,80"
+japan2,J2 League,Japan,2025,2025-10-25,03:00,2025-10-25T03:00:00Z,Fujieda MYFC,Kofu,0:1,1:1,1,1,2,D,39,"39,83"
+japan2,J2 League,Japan,2025,2025-10-26,04:00,2025-10-26T04:00:00Z,Blaublitz,Chiba,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2025,2025-10-26,04:00,2025-10-26T04:00:00Z,Kumamoto,Oita Trinita,0:0,0:1,0,1,1,A,72,72
+japan2,J2 League,Japan,2025,2025-10-26,03:05,2025-10-26T03:05:00Z,Tokushima,Iwaki,0:0,0:1,0,1,1,A,79,79
+japan2,J2 League,Japan,2025,2025-10-26,04:00,2025-10-26T04:00:00Z,Renofa Yamaguchi,Toyama,0:0,1:0,1,0,1,H,68,68
+japan2,J2 League,Japan,2025,2025-10-26,04:00,2025-10-26T04:00:00Z,Vegalta Sendai,Sagan Tosu,0:1,3:2,3,2,5,H,31,"31,49,78,82,99"
+japan2,J2 League,Japan,2025,2025-10-26,03:00,2025-10-26T03:00:00Z,Hokkaido Consadole Sapporo,Mito,0:1,0:1,0,1,1,A,26,26
+japan2,J2 League,Japan,2025,2025-10-26,03:00,2025-10-26T03:00:00Z,Montedio Yamagata,Omiya Ardija,1:0,2:2,2,2,4,D,34,"34,75,89,95"
+japan2,J2 League,Japan,2025,2025-10-26,06:00,2025-10-26T06:00:00Z,Ehime,Iwata,0:1,1:3,1,3,4,A,44,"44,51,76,92"
+japan2,J2 League,Japan,2025,2025-11-02,04:00,2025-11-02T04:00:00Z,Toyama,Ehime,0:1,1:1,1,1,2,D,37,"37,93"
+japan2,J2 League,Japan,2025,2025-11-02,04:00,2025-11-02T04:00:00Z,Omiya Ardija,Blaublitz,2:0,5:0,5,0,5,H,36,"36,41,60,86,94"
+japan2,J2 League,Japan,2025,2025-11-02,04:30,2025-11-02T04:30:00Z,Oita Trinita,Montedio Yamagata,0:2,1:2,1,2,3,A,15,"15,46,52"
+japan2,J2 League,Japan,2025,2025-11-02,04:00,2025-11-02T04:00:00Z,Iwata,V-Varen Nagasaki,1:0,1:0,1,0,1,H,45,45
+japan2,J2 League,Japan,2025,2025-11-02,04:00,2025-11-02T04:00:00Z,Kumamoto,Renofa Yamaguchi,0:0,0:1,0,1,1,A,68,68
+japan2,J2 League,Japan,2025,2025-11-02,04:00,2025-11-02T04:00:00Z,Kofu,Mito,0:1,0:1,0,1,1,A,45,45
+japan2,J2 League,Japan,2025,2025-11-02,04:00,2025-11-02T04:00:00Z,Imabari,Vegalta Sendai,3:1,3:2,3,2,5,H,7,"7,11,21,37,66"
+japan2,J2 League,Japan,2025,2025-11-02,04:00,2025-11-02T04:00:00Z,Sagan Tosu,Tokushima,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2025,2025-11-02,04:00,2025-11-02T04:00:00Z,Iwaki,Fujieda MYFC,1:0,3:1,3,1,4,H,13,"13,47,64,89"
+japan2,J2 League,Japan,2025,2025-11-02,04:00,2025-11-02T04:00:00Z,Chiba,Hokkaido Consadole Sapporo,1:1,5:2,5,2,7,H,6,"6,21,50,55,78,85,93"
+japan2,J2 League,Japan,2025,2025-11-08,04:00,2025-11-08T04:00:00Z,Hokkaido Consadole Sapporo,Oita Trinita,2:0,3:1,3,1,4,H,9,"9,39,54,77"
+japan2,J2 League,Japan,2025,2025-11-08,04:30,2025-11-08T04:30:00Z,Ehime,V-Varen Nagasaki,0:1,0:4,0,4,4,A,1,"1,47,90,94"
+japan2,J2 League,Japan,2025,2025-11-09,04:03,2025-11-09T04:03:00Z,Chiba,Fujieda MYFC,1:1,1:1,1,1,2,D,7,"7,15"
+japan2,J2 League,Japan,2025,2025-11-09,04:03,2025-11-09T04:03:00Z,Tokushima,Kofu,2:0,4:1,4,1,5,H,18,"18,41,55,61,71"
+japan2,J2 League,Japan,2025,2025-11-09,03:03,2025-11-09T03:03:00Z,Toyama,Sagan Tosu,1:0,3:1,3,1,4,H,30,"30,58,64,78"
+japan2,J2 League,Japan,2025,2025-11-09,03:03,2025-11-09T03:03:00Z,Vegalta Sendai,Kumamoto,0:0,2:0,2,0,2,H,69,"69,90"
+japan2,J2 League,Japan,2025,2025-11-09,04:03,2025-11-09T04:03:00Z,Renofa Yamaguchi,Iwata,1:0,1:2,1,2,3,A,44,"44,85,96"
+japan2,J2 League,Japan,2025,2025-11-09,04:03,2025-11-09T04:03:00Z,Montedio Yamagata,Imabari,1:0,2:1,2,1,3,H,11,"11,51,79"
+japan2,J2 League,Japan,2025,2025-11-09,04:03,2025-11-09T04:03:00Z,Mito,Omiya Ardija,0:0,0:2,0,2,2,A,77,"77,87"
+japan2,J2 League,Japan,2025,2025-11-09,04:03,2025-11-09T04:03:00Z,Blaublitz,Iwaki,1:0,2:0,2,0,2,H,34,"34,96"
+japan2,J2 League,Japan,2025,2025-11-23,04:00,2025-11-23T04:00:00Z,Fujieda MYFC,Sagan Tosu,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2025,2025-11-23,04:00,2025-11-23T04:00:00Z,Imabari,Hokkaido Consadole Sapporo,0:0,1:1,1,1,2,D,57,"57,81"
+japan2,J2 League,Japan,2025,2025-11-23,04:00,2025-11-23T04:00:00Z,Iwaki,Renofa Yamaguchi,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2025,2025-11-23,04:00,2025-11-23T04:00:00Z,Blaublitz,Vegalta Sendai,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2025,2025-11-23,03:05,2025-11-23T03:05:00Z,V-Varen Nagasaki,Mito,1:1,2:1,2,1,3,H,6,"6,34,65"
+japan2,J2 League,Japan,2025,2025-11-23,06:00,2025-11-23T06:00:00Z,Ehime,Kumamoto,1:1,1:1,1,1,2,D,2,"2,45"
+japan2,J2 League,Japan,2025,2025-11-23,03:00,2025-11-23T03:00:00Z,Oita Trinita,Chiba,0:1,0:1,0,1,1,A,19,19
+japan2,J2 League,Japan,2025,2025-11-23,04:00,2025-11-23T04:00:00Z,Omiya Ardija,Tokushima,1:2,1:2,1,2,3,A,14,"14,30,34"
+japan2,J2 League,Japan,2025,2025-11-23,04:00,2025-11-23T04:00:00Z,Kofu,Toyama,0:0,0:1,0,1,1,A,95,95
+japan2,J2 League,Japan,2025,2025-11-23,04:00,2025-11-23T04:00:00Z,Iwata,Montedio Yamagata,0:1,2:2,2,2,4,D,8,"8,77,83,96"
+japan2,J2 League,Japan,2025,2025-11-29,04:00,2025-11-29T04:00:00Z,Tokushima,V-Varen Nagasaki,1:0,1:1,1,1,2,D,41,"41,69"
+japan2,J2 League,Japan,2025,2025-11-29,04:00,2025-11-29T04:00:00Z,Montedio Yamagata,Fujieda MYFC,1:0,2:1,2,1,3,H,9,"9,76,84"
+japan2,J2 League,Japan,2025,2025-11-29,04:00,2025-11-29T04:00:00Z,Mito,Oita Trinita,0:0,2:0,2,0,2,H,46,"46,75"
+japan2,J2 League,Japan,2025,2025-11-29,04:00,2025-11-29T04:00:00Z,Kumamoto,Kofu,0:0,0:0,0,0,0,D,,
+japan2,J2 League,Japan,2025,2025-11-29,04:00,2025-11-29T04:00:00Z,Hokkaido Consadole Sapporo,Ehime,1:0,3:0,3,0,3,H,25,"25,48,78"
+japan2,J2 League,Japan,2025,2025-11-29,04:00,2025-11-29T04:00:00Z,Toyama,Blaublitz,0:0,4:1,4,1,5,H,53,"53,60,70,89,93"
+japan2,J2 League,Japan,2025,2025-11-29,04:00,2025-11-29T04:00:00Z,Chiba,Imabari,2:0,5:0,5,0,5,H,11,"11,31,46,74,85"
+japan2,J2 League,Japan,2025,2025-11-29,04:00,2025-11-29T04:00:00Z,Renofa Yamaguchi,Omiya Ardija,1:1,3:2,3,2,5,H,18,"18,42,54,58,81"
+japan2,J2 League,Japan,2025,2025-11-29,04:00,2025-11-29T04:00:00Z,Sagan Tosu,Iwata,0:0,1:2,1,2,3,A,67,"67,88,90"
+japan2,J2 League,Japan,2025,2025-11-29,04:00,2025-11-29T04:00:00Z,Vegalta Sendai,Iwaki,0:0,0:1,0,1,1,A,82,82

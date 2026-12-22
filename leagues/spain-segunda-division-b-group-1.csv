@@ -1,0 +1,919 @@
+league,league_name,country,season,match_date,time,kickoff_utc,home_team,away_team,ht_result,ft_result,home_goals,away_goals,total_goals,result,first_goal_time,all_goal_times
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-09-02,17:00,2023-09-02T17:00:00Z,Coruxo FC,Valladolid Promesas,1:1,3:2,3,2,5,H,29,"29,41,52,80,97"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-09-02,17:00,2023-09-02T17:00:00Z,Guijuelo,Langreo,1:0,2:0,2,0,2,H,35,"35,76"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-09-03,18:00,2023-09-03T18:00:00Z,Zamora,Cayon,0:0,1:0,1,0,1,H,93,93
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-09-03,09:30,2023-09-03T09:30:00Z,Rayo Cantabria,Ourense CF,0:1,1:1,1,1,2,D,21,"21,57"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-09-03,15:00,2023-09-03T15:00:00Z,Real Aviles,Dep. Fabril,1:1,2:2,2,2,4,D,21,"21,43,46,68"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-09-03,10:30,2023-09-03T10:30:00Z,Oviedo B,Racing Club Villalbes,0:2,1:3,1,3,4,A,21,"21,29,53,66"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-09-03,16:00,2023-09-03T16:00:00Z,Arandina,Covadonga,1:0,2:1,2,1,3,H,7,"7,61,71"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-09-03,16:00,2023-09-03T16:00:00Z,Marino de Luanco,Compostela,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-09-03,17:00,2023-09-03T17:00:00Z,Pontevedra,Torrelavega,1:2,1:2,1,2,3,A,20,"20,36,41"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-09-09,16:00,2023-09-09T16:00:00Z,Valladolid Promesas,Pontevedra,0:1,1:1,1,1,2,D,30,"30,76"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-09-09,16:00,2023-09-09T16:00:00Z,Cayon,Guijuelo,0:1,1:2,1,2,3,A,15,"15,74,85"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-09-09,14:00,2023-09-09T14:00:00Z,Racing Club Villalbes,Real Aviles,1:1,1:1,1,1,2,D,22,"22,37"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-09-10,11:00,2023-09-10T11:00:00Z,Dep. Fabril,Rayo Cantabria,1:2,1:3,1,3,4,A,17,"17,35,43,55"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-09-10,17:00,2023-09-10T17:00:00Z,Compostela,Arandina,1:0,4:2,4,2,6,H,41,"41,51,59,65,79,90"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-09-10,15:00,2023-09-10T15:00:00Z,Ourense CF,Marino de Luanco,0:0,1:0,1,0,1,H,69,69
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-09-10,15:30,2023-09-10T15:30:00Z,Langreo,Coruxo FC,1:0,3:2,3,2,5,H,4,"4,50,54,74,78"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-09-10,16:30,2023-09-10T16:30:00Z,Torrelavega,Oviedo B,0:1,1:1,1,1,2,D,8,"8,83"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-09-10,16:00,2023-09-10T16:00:00Z,Covadonga,Zamora,0:1,0:2,0,2,2,A,25,"25,68"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-09-16,16:00,2023-09-16T16:00:00Z,Arandina,Ourense CF,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-09-16,16:00,2023-09-16T16:00:00Z,Covadonga,Compostela,0:1,1:1,1,1,2,D,7,"7,83"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-09-16,16:00,2023-09-16T16:00:00Z,Real Aviles,Torrelavega,0:1,0:1,0,1,1,A,41,41
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-09-17,17:00,2023-09-17T17:00:00Z,Coruxo FC,Cayon,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-09-17,17:00,2023-09-17T17:00:00Z,Zamora,Guijuelo,0:0,1:0,1,0,1,H,74,74
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-09-17,15:00,2023-09-17T15:00:00Z,Rayo Cantabria,Racing Club Villalbes,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-09-17,10:00,2023-09-17T10:00:00Z,Oviedo B,Valladolid Promesas,0:0,0:1,0,1,1,A,79,79
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-09-17,15:00,2023-09-17T15:00:00Z,Pontevedra,Langreo,2:0,6:0,6,0,6,H,2,"2,37,59,73,78,88"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-09-17,15:00,2023-09-17T15:00:00Z,Marino de Luanco,Dep. Fabril,0:1,1:1,1,1,2,D,39,"39,64"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-09-23,16:00,2023-09-23T16:00:00Z,Langreo,Oviedo B,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-09-23,14:00,2023-09-23T14:00:00Z,Racing Club Villalbes,Marino de Luanco,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-09-23,16:00,2023-09-23T16:00:00Z,Ourense CF,Covadonga,2:1,3:1,3,1,4,H,7,"7,33,37,92"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-09-23,16:00,2023-09-23T16:00:00Z,Guijuelo,Coruxo FC,0:0,2:0,2,0,2,H,70,"70,75"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-09-24,11:00,2023-09-24T11:00:00Z,Valladolid Promesas,Real Aviles,1:1,1:2,1,2,3,A,18,"18,38,82"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-09-24,14:00,2023-09-24T14:00:00Z,Compostela,Zamora,0:0,0:1,0,1,1,A,79,79
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-09-24,16:30,2023-09-24T16:30:00Z,Torrelavega,Rayo Cantabria,0:1,0:3,0,3,3,A,17,"17,61,64"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-09-24,15:30,2023-09-24T15:30:00Z,Cayon,Pontevedra,1:1,1:1,1,1,2,D,9,"9,20"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-09-24,10:00,2023-09-24T10:00:00Z,Dep. Fabril,Arandina,1:2,3:2,3,2,5,H,10,"10,28,46,80,86"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-09-30,14:00,2023-09-30T14:00:00Z,Oviedo B,Cayon,0:0,1:0,1,0,1,H,92,92
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-09-30,15:00,2023-09-30T15:00:00Z,Arandina,Racing Club Villalbes,0:0,0:1,0,1,1,A,90,90
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-10-01,15:00,2023-10-01T15:00:00Z,Real Aviles,Langreo,1:0,2:2,2,2,4,D,36,"36,47,64,70"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-10-01,15:00,2023-10-01T15:00:00Z,Pontevedra,Guijuelo,3:0,5:0,5,0,5,H,8,"8,12,45,81,84"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-10-01,15:00,2023-10-01T15:00:00Z,Marino de Luanco,Torrelavega,0:0,0:1,0,1,1,A,47,47
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-10-01,15:00,2023-10-01T15:00:00Z,Covadonga,Dep. Fabril,0:2,0:3,0,3,3,A,18,"18,31,75"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-10-01,17:00,2023-10-01T17:00:00Z,Compostela,Ourense CF,0:1,0:1,0,1,1,A,26,26
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-10-01,16:00,2023-10-01T16:00:00Z,Zamora,Coruxo FC,1:0,2:0,2,0,2,H,37,"37,54"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-10-01,14:30,2023-10-01T14:30:00Z,Rayo Cantabria,Valladolid Promesas,1:0,4:0,4,0,4,H,29,"29,54,68,71"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-10-07,15:00,2023-10-07T15:00:00Z,Dep. Fabril,Compostela,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-10-07,15:00,2023-10-07T15:00:00Z,Ourense CF,Zamora,0:2,0:3,0,3,3,A,44,"44,49,73"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-10-07,16:00,2023-10-07T16:00:00Z,Guijuelo,Oviedo B,0:1,1:1,1,1,2,D,25,"25,59"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-10-08,15:00,2023-10-08T15:00:00Z,Cayon,Real Aviles,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-10-08,10:00,2023-10-08T10:00:00Z,Valladolid Promesas,Marino de Luanco,0:2,0:2,0,2,2,A,28,"28,43"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-10-08,15:00,2023-10-08T15:00:00Z,Langreo,Rayo Cantabria,4:0,4:1,4,1,5,H,2,"2,9,12,30,78"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-10-08,15:00,2023-10-08T15:00:00Z,Torrelavega,Arandina,1:1,1:2,1,2,3,A,22,"22,41,90"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-10-08,15:00,2023-10-08T15:00:00Z,Coruxo FC,Pontevedra,0:1,0:2,0,2,2,A,15,"15,60"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-10-08,10:30,2023-10-08T10:30:00Z,Racing Club Villalbes,Covadonga,0:1,1:2,1,2,3,A,20,"20,64,91"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-10-14,15:00,2023-10-14T15:00:00Z,Arandina,Valladolid Promesas,1:1,1:2,1,2,3,A,22,"22,25,72"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-10-14,16:00,2023-10-14T16:00:00Z,Ourense CF,Dep. Fabril,0:0,1:0,1,0,1,H,53,53
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-10-15,10:30,2023-10-15T10:30:00Z,Rayo Cantabria,Cayon,1:1,1:1,1,1,2,D,13,"13,33"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-10-15,15:00,2023-10-15T15:00:00Z,Covadonga,Torrelavega,0:0,2:2,2,2,4,D,71,"71,81,83,86"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-10-15,14:00,2023-10-15T14:00:00Z,Compostela,Racing Club Villalbes,0:0,0:2,0,2,2,A,48,"48,69"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-10-15,16:00,2023-10-15T16:00:00Z,Zamora,Pontevedra,0:2,0:4,0,4,4,A,13,"13,33,66,84"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-10-15,10:00,2023-10-15T10:00:00Z,Oviedo B,Coruxo FC,0:0,2:0,2,0,2,H,65,"65,77"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-10-15,15:00,2023-10-15T15:00:00Z,Real Aviles,Guijuelo,2:1,2:2,2,2,4,D,7,"7,10,27,83"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-10-15,15:00,2023-10-15T15:00:00Z,Marino de Luanco,Langreo,0:0,1:1,1,1,2,D,49,"49,83"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-10-21,16:00,2023-10-21T16:00:00Z,Guijuelo,Rayo Cantabria,0:1,2:1,2,1,3,H,44,"44,48,89"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-10-21,14:00,2023-10-21T14:00:00Z,Racing Club Villalbes,Ourense CF,1:0,1:1,1,1,2,D,13,"13,60"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-10-22,15:00,2023-10-22T15:00:00Z,Coruxo FC,Real Aviles,0:0,1:1,1,1,2,D,55,"55,57"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-10-22,10:00,2023-10-22T10:00:00Z,Valladolid Promesas,Covadonga,1:0,3:1,3,1,4,H,45,"45,47,55,82"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-10-22,15:00,2023-10-22T15:00:00Z,Pontevedra,Oviedo B,1:0,3:0,3,0,3,H,25,"25,88,91"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-10-22,15:00,2023-10-22T15:00:00Z,Langreo,Arandina,2:0,2:0,2,0,2,H,25,"25,30"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-10-22,15:00,2023-10-22T15:00:00Z,Torrelavega,Compostela,2:3,3:4,3,4,7,A,3,"3,18,24,31,38,59,84"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-10-22,15:00,2023-10-22T15:00:00Z,Dep. Fabril,Zamora,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-10-22,14:45,2023-10-22T14:45:00Z,Cayon,Marino de Luanco,0:0,1:1,1,1,2,D,70,"70,88"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-10-28,16:00,2023-10-28T16:00:00Z,Ourense CF,Torrelavega,1:0,2:1,2,1,3,H,37,"37,71,86"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-10-28,15:00,2023-10-28T15:00:00Z,Arandina,Cayon,1:0,1:1,1,1,2,D,38,"38,54"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-10-28,17:30,2023-10-28T17:30:00Z,Zamora,Oviedo B,1:0,3:0,3,0,3,H,12,"12,48,60"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-10-29,11:00,2023-10-29T11:00:00Z,Dep. Fabril,Racing Club Villalbes,0:0,2:0,2,0,2,H,93,"93,95"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-10-29,11:00,2023-10-29T11:00:00Z,Covadonga,Langreo,0:0,1:1,1,1,2,D,59,"59,96"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-10-29,11:00,2023-10-29T11:00:00Z,Real Aviles,Pontevedra,1:0,1:1,1,1,2,D,42,"42,52"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-10-29,16:00,2023-10-29T16:00:00Z,Marino de Luanco,Guijuelo,1:0,1:0,1,0,1,H,28,28
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-10-29,15:45,2023-10-29T15:45:00Z,Compostela,Valladolid Promesas,2:1,4:1,4,1,5,H,31,"31,35,45,66,78"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-10-29,11:00,2023-10-29T11:00:00Z,Rayo Cantabria,Coruxo FC,1:0,2:1,2,1,3,H,10,"10,59,94"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-11-04,15:00,2023-11-04T15:00:00Z,Racing Club Villalbes,Zamora,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-11-04,15:00,2023-11-04T15:00:00Z,Oviedo B,Real Aviles,0:1,1:1,1,1,2,D,26,"26,58"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-11-05,16:00,2023-11-05T16:00:00Z,Torrelavega,Dep. Fabril,1:0,2:2,2,2,4,D,46,"46,62,66,77"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-11-05,11:00,2023-11-05T11:00:00Z,Cayon,Covadonga,1:1,3:1,3,1,4,H,15,"15,24,81,89"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-11-05,16:00,2023-11-05T16:00:00Z,Langreo,Compostela,0:0,1:0,1,0,1,H,82,82
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-11-05,16:00,2023-11-05T16:00:00Z,Guijuelo,Arandina,1:0,1:0,1,0,1,H,16,16
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-11-05,15:45,2023-11-05T15:45:00Z,Coruxo FC,Marino de Luanco,1:1,2:1,2,1,3,H,34,"34,44,78"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-11-05,11:00,2023-11-05T11:00:00Z,Valladolid Promesas,Ourense CF,0:1,0:1,0,1,1,A,13,13
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-11-05,16:00,2023-11-05T16:00:00Z,Pontevedra,Rayo Cantabria,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-11-11,16:00,2023-11-11T16:00:00Z,Arandina,Coruxo FC,0:1,0:1,0,1,1,A,16,16
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-11-11,15:30,2023-11-11T15:30:00Z,Ourense CF,Langreo,1:0,3:0,3,0,3,H,39,"39,93,95"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-11-11,14:45,2023-11-11T14:45:00Z,Racing Club Villalbes,Torrelavega,1:0,1:0,1,0,1,H,38,38
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-11-12,11:00,2023-11-12T11:00:00Z,Rayo Cantabria,Oviedo B,2:1,5:1,5,1,6,H,14,"14,36,38,49,58,74"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-11-12,11:00,2023-11-12T11:00:00Z,Dep. Fabril,Valladolid Promesas,1:1,2:3,2,3,5,A,38,"38,48,57,68,85"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-11-12,15:30,2023-11-12T15:30:00Z,Covadonga,Guijuelo,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-11-12,18:00,2023-11-12T18:00:00Z,Compostela,Cayon,1:0,2:0,2,0,2,H,8,"8,47"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-11-12,17:00,2023-11-12T17:00:00Z,Zamora,Real Aviles,0:0,1:0,1,0,1,H,49,49
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-11-12,16:00,2023-11-12T16:00:00Z,Marino de Luanco,Pontevedra,0:1,1:2,1,2,3,A,5,"5,73,89"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-11-18,15:00,2023-11-18T15:00:00Z,Valladolid Promesas,Racing Club Villalbes,0:1,0:1,0,1,1,A,35,35
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-11-18,17:00,2023-11-18T17:00:00Z,Langreo,Dep. Fabril,0:0,1:0,1,0,1,H,50,50
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-11-18,16:00,2023-11-18T16:00:00Z,Guijuelo,Compostela,0:0,0:1,0,1,1,A,74,74
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-11-18,15:45,2023-11-18T15:45:00Z,Coruxo FC,Covadonga,1:1,3:1,3,1,4,H,3,"3,28,49,90"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-11-18,14:45,2023-11-18T14:45:00Z,Oviedo B,Marino de Luanco,1:0,1:1,1,1,2,D,18,"18,86"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-11-19,11:00,2023-11-19T11:00:00Z,Real Aviles,Rayo Cantabria,1:1,1:2,1,2,3,A,5,"5,43,89"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-11-19,16:00,2023-11-19T16:00:00Z,Torrelavega,Zamora,1:0,2:1,2,1,3,H,35,"35,47,61"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-11-19,11:00,2023-11-19T11:00:00Z,Cayon,Ourense CF,0:2,1:3,1,3,4,A,24,"24,36,67,75"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-11-19,17:00,2023-11-19T17:00:00Z,Pontevedra,Arandina,2:0,2:0,2,0,2,H,2,"2,19"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-11-25,16:00,2023-11-25T16:00:00Z,Arandina,Oviedo B,1:0,1:1,1,1,2,D,13,"13,82"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-11-26,11:00,2023-11-26T11:00:00Z,Ourense CF,Guijuelo,1:0,1:0,1,0,1,H,45,45
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-11-26,11:00,2023-11-26T11:00:00Z,Racing Club Villalbes,Langreo,0:0,0:1,0,1,1,A,73,73
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-11-26,16:00,2023-11-26T16:00:00Z,Marino de Luanco,Real Aviles,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-11-26,16:00,2023-11-26T16:00:00Z,Torrelavega,Valladolid Promesas,0:1,0:1,0,1,1,A,39,39
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-11-26,11:00,2023-11-26T11:00:00Z,Dep. Fabril,Cayon,2:0,2:0,2,0,2,H,8,"8,29"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-11-26,15:00,2023-11-26T15:00:00Z,Covadonga,Pontevedra,0:1,3:1,3,1,4,H,33,"33,57,70,76"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-11-26,16:30,2023-11-26T16:30:00Z,Compostela,Coruxo FC,0:0,1:0,1,0,1,H,82,82
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-11-26,16:30,2023-11-26T16:30:00Z,Zamora,Rayo Cantabria,0:0,1:0,1,0,1,H,91,91
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-12-02,15:45,2023-12-02T15:45:00Z,Coruxo FC,Ourense CF,2:0,2:1,2,1,3,H,10,"10,28,91"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-12-02,15:30,2023-12-02T15:30:00Z,Valladolid Promesas,Zamora,1:0,2:1,2,1,3,H,31,"31,51,81"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-12-02,14:45,2023-12-02T14:45:00Z,Oviedo B,Covadonga,2:0,5:0,5,0,5,H,35,"35,39,55,65,75"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-12-02,16:00,2023-12-02T16:00:00Z,Guijuelo,Dep. Fabril,1:0,1:0,1,0,1,H,27,27
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-12-03,16:00,2023-12-03T16:00:00Z,Pontevedra,Compostela,0:0,3:0,3,0,3,H,48,"48,55,86"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-12-03,11:00,2023-12-03T11:00:00Z,Cayon,Racing Club Villalbes,2:0,3:0,3,0,3,H,1,"1,35,47"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-12-03,16:00,2023-12-03T16:00:00Z,Langreo,Torrelavega,1:0,1:0,1,0,1,H,33,33
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-12-03,11:00,2023-12-03T11:00:00Z,Real Aviles,Arandina,1:0,2:1,2,1,3,H,12,"12,52,59"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-12-03,15:00,2023-12-03T15:00:00Z,Rayo Cantabria,Marino de Luanco,1:0,2:0,2,0,2,H,3,"3,71"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-12-09,15:30,2023-12-09T15:30:00Z,Ourense CF,Pontevedra,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-12-10,16:30,2023-12-10T16:30:00Z,Zamora,Marino de Luanco,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-12-10,18:30,2023-12-10T18:30:00Z,Dep. Fabril,Coruxo FC,0:1,0:1,0,1,1,A,31,31
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-12-10,11:00,2023-12-10T11:00:00Z,Covadonga,Real Aviles,0:2,0:3,0,3,3,A,13,"13,36,93"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-12-10,11:00,2023-12-10T11:00:00Z,Compostela,Oviedo B,0:0,1:0,1,0,1,H,77,77
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-12-10,16:00,2023-12-10T16:00:00Z,Arandina,Rayo Cantabria,1:0,1:1,1,1,2,D,3,"3,51"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-12-10,11:00,2023-12-10T11:00:00Z,Valladolid Promesas,Langreo,0:0,2:1,2,1,3,H,51,"51,84,93"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-12-10,11:00,2023-12-10T11:00:00Z,Racing Club Villalbes,Guijuelo,2:1,2:1,2,1,3,H,8,"8,40,42"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-12-10,16:00,2023-12-10T16:00:00Z,Torrelavega,Cayon,1:1,2:2,2,2,4,D,17,"17,31,74,80"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-12-16,16:00,2023-12-16T16:00:00Z,Coruxo FC,Racing Club Villalbes,2:1,3:2,3,2,5,H,32,"32,33,37,47,76"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-12-16,16:00,2023-12-16T16:00:00Z,Guijuelo,Torrelavega,0:0,2:1,2,1,3,H,60,"60,62,70"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-12-16,16:30,2023-12-16T16:30:00Z,Zamora,Langreo,1:1,1:1,1,1,2,D,30,"30,38"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-12-16,14:45,2023-12-16T14:45:00Z,Oviedo B,Ourense CF,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-12-17,16:00,2023-12-17T16:00:00Z,Marino de Luanco,Arandina,3:1,3:1,3,1,4,H,10,"10,16,21,46"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-12-17,16:00,2023-12-17T16:00:00Z,Pontevedra,Dep. Fabril,2:1,4:1,4,1,5,H,17,"17,38,41,85,88"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-12-17,11:00,2023-12-17T11:00:00Z,Cayon,Valladolid Promesas,2:1,3:2,3,2,5,H,13,"13,31,47,56,90"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-12-17,16:00,2023-12-17T16:00:00Z,Real Aviles,Compostela,1:0,2:1,2,1,3,H,19,"19,59,69"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2023-12-17,15:00,2023-12-17T15:00:00Z,Rayo Cantabria,Covadonga,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-01-06,16:00,2024-01-06T16:00:00Z,Ourense CF,Real Aviles,1:0,2:0,2,0,2,H,32,"32,48"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-01-07,15:00,2024-01-07T15:00:00Z,Racing Club Villalbes,Pontevedra,1:0,1:1,1,1,2,D,39,"39,90"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-01-07,11:00,2024-01-07T11:00:00Z,Valladolid Promesas,Guijuelo,0:1,0:2,0,2,2,A,44,"44,93"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-01-07,11:00,2024-01-07T11:00:00Z,Compostela,Rayo Cantabria,1:0,3:1,3,1,4,H,49,"49,54,71,79"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-01-07,16:00,2024-01-07T16:00:00Z,Torrelavega,Coruxo FC,0:1,1:3,1,3,4,A,9,"9,56,64,93"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-01-07,17:00,2024-01-07T17:00:00Z,Dep. Fabril,Oviedo B,0:1,1:1,1,1,2,D,33,"33,65"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-01-07,16:00,2024-01-07T16:00:00Z,Langreo,Cayon,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-01-07,11:30,2024-01-07T11:30:00Z,Covadonga,Marino de Luanco,1:0,1:1,1,1,2,D,26,"26,67"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-01-10,19:00,2024-01-10T19:00:00Z,Arandina,Zamora,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-01-13,15:00,2024-01-13T15:00:00Z,Ourense CF,Rayo Cantabria,0:0,3:0,3,0,3,H,79,"79,87,95"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-01-14,11:00,2024-01-14T11:00:00Z,Dep. Fabril,Real Aviles,1:0,1:0,1,0,1,H,37,37
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-01-14,11:00,2024-01-14T11:00:00Z,Cayon,Zamora,0:0,0:1,0,1,1,A,74,74
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-01-14,17:00,2024-01-14T17:00:00Z,Compostela,Marino de Luanco,0:1,0:2,0,2,2,A,12,"12,47"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-01-14,15:00,2024-01-14T15:00:00Z,Covadonga,Arandina,2:1,2:1,2,1,3,H,17,"17,22,29"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-01-14,16:00,2024-01-14T16:00:00Z,Torrelavega,Pontevedra,1:1,1:2,1,2,3,A,10,"10,27,53"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-01-14,11:00,2024-01-14T11:00:00Z,Langreo,Guijuelo,1:0,1:1,1,1,2,D,12,"12,75"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-01-14,11:00,2024-01-14T11:00:00Z,Racing Club Villalbes,Oviedo B,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-01-14,15:00,2024-01-14T15:00:00Z,Valladolid Promesas,Coruxo FC,0:1,1:1,1,1,2,D,29,"29,59"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-01-20,16:00,2024-01-20T16:00:00Z,Coruxo FC,Langreo,1:1,1:1,1,1,2,D,25,"25,30"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-01-20,16:00,2024-01-20T16:00:00Z,Guijuelo,Cayon,2:1,3:1,3,1,4,H,9,"9,32,45,60"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-01-20,16:00,2024-01-20T16:00:00Z,Arandina,Compostela,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-01-21,16:00,2024-01-21T16:00:00Z,Marino de Luanco,Ourense CF,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-01-21,16:30,2024-01-21T16:30:00Z,Zamora,Covadonga,2:0,2:0,2,0,2,H,2,"2,5"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-01-21,16:00,2024-01-21T16:00:00Z,Pontevedra,Valladolid Promesas,2:0,3:1,3,1,4,H,29,"29,47,47,56"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-01-21,15:00,2024-01-21T15:00:00Z,Rayo Cantabria,Dep. Fabril,1:1,1:1,1,1,2,D,35,"35,41"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-01-21,16:00,2024-01-21T16:00:00Z,Real Aviles,Racing Club Villalbes,1:0,1:0,1,0,1,H,14,14
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-01-21,14:45,2024-01-21T14:45:00Z,Oviedo B,Torrelavega,0:1,0:2,0,2,2,A,15,"15,57"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-01-27,16:00,2024-01-27T16:00:00Z,Compostela,Covadonga,0:0,2:0,2,0,2,H,46,"46,61"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-01-27,15:00,2024-01-27T15:00:00Z,Valladolid Promesas,Oviedo B,0:0,1:0,1,0,1,H,73,73
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-01-27,16:00,2024-01-27T16:00:00Z,Guijuelo,Zamora,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-01-28,16:00,2024-01-28T16:00:00Z,Langreo,Pontevedra,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-01-28,16:00,2024-01-28T16:00:00Z,Torrelavega,Real Aviles,0:0,1:1,1,1,2,D,66,"66,86"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-01-28,12:00,2024-01-28T12:00:00Z,Dep. Fabril,Marino de Luanco,0:1,2:2,2,2,4,D,39,"39,57,74,80"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-01-28,11:00,2024-01-28T11:00:00Z,Cayon,Coruxo FC,1:0,2:1,2,1,3,H,3,"3,64,66"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-01-28,15:00,2024-01-28T15:00:00Z,Racing Club Villalbes,Rayo Cantabria,0:0,0:1,0,1,1,A,60,60
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-01-28,15:45,2024-01-28T15:45:00Z,Ourense CF,Arandina,2:0,2:0,2,0,2,H,40,"40,44"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-02-03,15:00,2024-02-03T15:00:00Z,Rayo Cantabria,Torrelavega,0:1,2:1,2,1,3,H,44,"44,47,92"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-02-03,16:00,2024-02-03T16:00:00Z,Coruxo FC,Guijuelo,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-02-03,16:00,2024-02-03T16:00:00Z,Arandina,Dep. Fabril,1:2,2:2,2,2,4,D,6,"6,8,41,95"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-02-03,15:00,2024-02-03T15:00:00Z,Oviedo B,Langreo,1:0,1:1,1,1,2,D,7,"7,66"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-02-03,17:00,2024-02-03T17:00:00Z,Real Aviles,Valladolid Promesas,0:0,1:1,1,1,2,D,59,"59,78"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-02-04,15:00,2024-02-04T15:00:00Z,Covadonga,Ourense CF,1:0,2:2,2,2,4,D,29,"29,64,78,83"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-02-04,16:30,2024-02-04T16:30:00Z,Zamora,Compostela,0:1,2:1,2,1,3,H,41,"41,61,92"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-02-04,16:00,2024-02-04T16:00:00Z,Pontevedra,Cayon,1:1,4:1,4,1,5,H,28,"28,48,49,88,97"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-02-04,16:00,2024-02-04T16:00:00Z,Marino de Luanco,Racing Club Villalbes,1:0,2:0,2,0,2,H,6,"6,48"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-02-10,15:00,2024-02-10T15:00:00Z,Valladolid Promesas,Rayo Cantabria,0:1,1:1,1,1,2,D,35,"35,51"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-02-10,16:00,2024-02-10T16:00:00Z,Ourense CF,Compostela,1:0,2:0,2,0,2,H,15,"15,75"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-02-10,16:00,2024-02-10T16:00:00Z,Guijuelo,Pontevedra,0:0,1:2,1,2,3,A,48,"48,61,70"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-02-11,16:00,2024-02-11T16:00:00Z,Dep. Fabril,Covadonga,2:0,4:1,4,1,5,H,9,"9,31,58,63,94"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-02-11,15:15,2024-02-11T15:15:00Z,Coruxo FC,Zamora,1:1,1:2,1,2,3,A,13,"13,37,94"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-02-11,11:00,2024-02-11T11:00:00Z,Cayon,Oviedo B,0:0,0:1,0,1,1,A,84,84
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-02-11,16:00,2024-02-11T16:00:00Z,Torrelavega,Marino de Luanco,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-02-11,16:00,2024-02-11T16:00:00Z,Langreo,Real Aviles,0:1,0:2,0,2,2,A,32,"32,64"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-02-11,11:00,2024-02-11T11:00:00Z,Racing Club Villalbes,Arandina,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-02-17,16:00,2024-02-17T16:00:00Z,Arandina,Torrelavega,0:1,2:3,2,3,5,A,39,"39,62,75,77,82"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-02-17,16:00,2024-02-17T16:00:00Z,Marino de Luanco,Valladolid Promesas,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-02-17,16:00,2024-02-17T16:00:00Z,Compostela,Dep. Fabril,1:0,1:0,1,0,1,H,29,29
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-02-18,16:00,2024-02-18T16:00:00Z,Pontevedra,Coruxo FC,3:1,3:1,3,1,4,H,4,"4,20,29,32"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-02-18,11:00,2024-02-18T11:00:00Z,Covadonga,Racing Club Villalbes,0:0,2:0,2,0,2,H,48,"48,75"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-02-18,11:00,2024-02-18T11:00:00Z,Oviedo B,Guijuelo,0:0,1:0,1,0,1,H,82,82
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-02-18,16:00,2024-02-18T16:00:00Z,Real Aviles,Cayon,0:0,1:1,1,1,2,D,64,"64,71"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-02-18,11:30,2024-02-18T11:30:00Z,Rayo Cantabria,Langreo,1:0,2:3,2,3,5,A,39,"39,55,57,74,85"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-02-18,16:30,2024-02-18T16:30:00Z,Zamora,Ourense CF,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-02-24,16:00,2024-02-24T16:00:00Z,Guijuelo,Real Aviles,1:1,1:1,1,1,2,D,30,"30,44"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-02-24,17:00,2024-02-24T17:00:00Z,Langreo,Marino de Luanco,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-02-24,15:00,2024-02-24T15:00:00Z,Valladolid Promesas,Arandina,0:2,1:4,1,4,5,A,3,"3,48,59,63,65"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-02-24,17:00,2024-02-24T17:00:00Z,Coruxo FC,Oviedo B,0:2,1:2,1,2,3,A,15,"15,31,69"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-02-25,16:00,2024-02-25T16:00:00Z,Pontevedra,Zamora,0:1,1:3,1,3,4,A,38,"38,47,79,93"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-02-25,11:00,2024-02-25T11:00:00Z,Dep. Fabril,Ourense CF,0:2,1:3,1,3,4,A,30,"30,43,70,75"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-02-25,15:15,2024-02-25T15:15:00Z,Racing Club Villalbes,Compostela,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-02-25,16:00,2024-02-25T16:00:00Z,Torrelavega,Covadonga,0:0,1:0,1,0,1,H,50,50
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-02-25,11:00,2024-02-25T11:00:00Z,Cayon,Rayo Cantabria,0:0,1:1,1,1,2,D,60,"60,65"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-03-02,16:00,2024-03-02T16:00:00Z,Arandina,Langreo,1:0,2:0,2,0,2,H,28,"28,75"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-03-02,17:00,2024-03-02T17:00:00Z,Ourense CF,Racing Club Villalbes,1:0,2:0,2,0,2,H,24,"24,49"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-03-03,16:30,2024-03-03T16:30:00Z,Zamora,Dep. Fabril,1:0,1:2,1,2,3,A,10,"10,63,96"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-03-03,16:00,2024-03-03T16:00:00Z,Real Aviles,Coruxo FC,0:0,4:0,4,0,4,H,50,"50,60,63,94"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-03-03,15:00,2024-03-03T15:00:00Z,Rayo Cantabria,Guijuelo,0:0,1:2,1,2,3,A,60,"60,70,73"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-03-03,15:45,2024-03-03T15:45:00Z,Compostela,Torrelavega,0:0,1:1,1,1,2,D,52,"52,74"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-03-03,11:00,2024-03-03T11:00:00Z,Oviedo B,Pontevedra,1:2,2:3,2,3,5,A,12,"12,36,44,54,75"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-03-03,11:00,2024-03-03T11:00:00Z,Covadonga,Valladolid Promesas,0:0,1:1,1,1,2,D,90,"90,94"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-03-03,16:00,2024-03-03T16:00:00Z,Marino de Luanco,Cayon,1:0,1:0,1,0,1,H,37,37
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-03-09,15:45,2024-03-09T15:45:00Z,Racing Club Villalbes,Dep. Fabril,0:0,1:0,1,0,1,H,79,79
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-03-09,17:00,2024-03-09T17:00:00Z,Langreo,Covadonga,0:2,0:5,0,5,5,A,8,"8,23,47,76,91"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-03-10,16:00,2024-03-10T16:00:00Z,Pontevedra,Real Aviles,0:0,2:0,2,0,2,H,53,"53,60"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-03-10,11:00,2024-03-10T11:00:00Z,Valladolid Promesas,Compostela,1:0,2:0,2,0,2,H,8,"8,89"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-03-10,15:15,2024-03-10T15:15:00Z,Oviedo B,Zamora,0:1,1:1,1,1,2,D,14,"14,86"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-03-10,16:00,2024-03-10T16:00:00Z,Guijuelo,Marino de Luanco,1:0,1:0,1,0,1,H,36,36
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-03-10,16:00,2024-03-10T16:00:00Z,Torrelavega,Ourense CF,2:0,2:1,2,1,3,H,39,"39,43,58"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-03-10,16:00,2024-03-10T16:00:00Z,Coruxo FC,Rayo Cantabria,1:0,2:0,2,0,2,H,18,"18,62"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-03-10,11:00,2024-03-10T11:00:00Z,Cayon,Arandina,1:0,1:1,1,1,2,D,31,"31,67"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-03-16,16:00,2024-03-16T16:00:00Z,Arandina,Guijuelo,0:0,0:1,0,1,1,A,68,68
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-03-16,15:00,2024-03-16T15:00:00Z,Ourense CF,Valladolid Promesas,4:0,4:1,4,1,5,H,6,"6,10,22,35,48"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-03-17,16:00,2024-03-17T16:00:00Z,Compostela,Langreo,0:0,0:1,0,1,1,A,87,87
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-03-17,15:30,2024-03-17T15:30:00Z,Covadonga,Cayon,3:0,4:0,4,0,4,H,23,"23,27,27,51"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-03-17,16:00,2024-03-17T16:00:00Z,Dep. Fabril,Torrelavega,0:0,1:0,1,0,1,H,54,54
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-03-17,16:00,2024-03-17T16:00:00Z,Marino de Luanco,Coruxo FC,0:1,0:1,0,1,1,A,7,7
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-03-17,15:00,2024-03-17T15:00:00Z,Rayo Cantabria,Pontevedra,1:1,2:2,2,2,4,D,10,"10,43,78,95"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-03-17,16:30,2024-03-17T16:30:00Z,Zamora,Racing Club Villalbes,0:1,1:1,1,1,2,D,16,"16,52"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-03-17,16:30,2024-03-17T16:30:00Z,Real Aviles,Oviedo B,1:0,2:0,2,0,2,H,37,"37,60"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-03-23,17:00,2024-03-23T17:00:00Z,Langreo,Ourense CF,0:1,1:1,1,1,2,D,43,"43,77"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-03-23,16:00,2024-03-23T16:00:00Z,Coruxo FC,Arandina,0:0,1:0,1,0,1,H,51,51
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-03-23,16:00,2024-03-23T16:00:00Z,Guijuelo,Covadonga,1:0,2:1,2,1,3,H,27,"27,83,92"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-03-23,15:30,2024-03-23T15:30:00Z,Valladolid Promesas,Dep. Fabril,3:1,3:4,3,4,7,A,6,"6,13,39,47,52,63,94"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-03-24,11:00,2024-03-24T11:00:00Z,Cayon,Compostela,2:0,4:0,4,0,4,H,25,"25,40,62,92"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-03-24,17:00,2024-03-24T17:00:00Z,Real Aviles,Zamora,0:1,0:1,0,1,1,A,10,10
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-03-24,16:00,2024-03-24T16:00:00Z,Pontevedra,Marino de Luanco,2:1,2:1,2,1,3,H,10,"10,32,48"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-03-24,16:00,2024-03-24T16:00:00Z,Torrelavega,Racing Club Villalbes,0:1,2:1,2,1,3,H,29,"29,68,81"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-03-24,11:00,2024-03-24T11:00:00Z,Oviedo B,Rayo Cantabria,0:2,2:2,2,2,4,D,22,"22,26,71,96"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-03-30,15:30,2024-03-30T15:30:00Z,Arandina,Pontevedra,0:1,1:1,1,1,2,D,30,"30,81"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-03-30,18:00,2024-03-30T18:00:00Z,Ourense CF,Cayon,0:0,1:0,1,0,1,H,48,48
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-03-30,15:45,2024-03-30T15:45:00Z,Racing Club Villalbes,Valladolid Promesas,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-03-31,14:00,2024-03-31T14:00:00Z,Rayo Cantabria,Real Aviles,1:1,2:1,2,1,3,H,26,"26,39,87"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-03-31,16:00,2024-03-31T16:00:00Z,Zamora,Torrelavega,1:0,4:0,4,0,4,H,24,"24,82,90,93"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-03-31,15:00,2024-03-31T15:00:00Z,Marino de Luanco,Oviedo B,0:0,1:0,1,0,1,H,82,82
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-03-31,11:00,2024-03-31T11:00:00Z,Dep. Fabril,Langreo,0:1,0:1,0,1,1,A,26,26
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-03-31,14:30,2024-03-31T14:30:00Z,Compostela,Guijuelo,0:0,1:0,1,0,1,H,50,50
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-03-31,15:30,2024-03-31T15:30:00Z,Covadonga,Coruxo FC,0:0,0:1,0,1,1,A,91,91
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-04-06,14:30,2024-04-06T14:30:00Z,Rayo Cantabria,Zamora,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-04-06,15:00,2024-04-06T15:00:00Z,Guijuelo,Ourense CF,0:1,1:1,1,1,2,D,24,"24,71"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-04-07,16:00,2024-04-07T16:00:00Z,Langreo,Racing Club Villalbes,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-04-07,10:00,2024-04-07T10:00:00Z,Cayon,Dep. Fabril,0:1,3:2,3,2,5,H,14,"14,51,56,73,89"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-04-07,16:00,2024-04-07T16:00:00Z,Real Aviles,Marino de Luanco,0:0,1:1,1,1,2,D,51,"51,68"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-04-07,15:00,2024-04-07T15:00:00Z,Pontevedra,Covadonga,1:0,2:0,2,0,2,H,45,"45,49"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-04-07,10:00,2024-04-07T10:00:00Z,Coruxo FC,Compostela,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-04-07,10:00,2024-04-07T10:00:00Z,Valladolid Promesas,Torrelavega,0:0,3:1,3,1,4,H,57,"57,62,79,96"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-04-07,10:00,2024-04-07T10:00:00Z,Oviedo B,Arandina,0:0,0:1,0,1,1,A,73,73
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-04-13,16:30,2024-04-13T16:30:00Z,Ourense CF,Coruxo FC,0:1,5:1,5,1,6,H,41,"41,62,72,77,80,90"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-04-13,16:00,2024-04-13T16:00:00Z,Arandina,Real Aviles,1:1,2:1,2,1,3,H,8,"8,32,55"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-04-13,14:30,2024-04-13T14:30:00Z,Racing Club Villalbes,Cayon,0:0,2:2,2,2,4,D,63,"63,75,90,95"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-04-14,15:00,2024-04-14T15:00:00Z,Torrelavega,Langreo,0:1,0:1,0,1,1,A,26,26
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-04-14,15:00,2024-04-14T15:00:00Z,Dep. Fabril,Guijuelo,0:1,2:2,2,2,4,D,30,"30,50,75,91"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-04-14,15:30,2024-04-14T15:30:00Z,Covadonga,Oviedo B,1:0,1:0,1,0,1,H,30,30
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-04-14,14:30,2024-04-14T14:30:00Z,Compostela,Pontevedra,2:1,2:2,2,2,4,D,4,"4,9,45,58"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-04-14,16:00,2024-04-14T16:00:00Z,Marino de Luanco,Rayo Cantabria,0:1,0:1,0,1,1,A,43,43
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-04-14,16:00,2024-04-14T16:00:00Z,Zamora,Valladolid Promesas,1:0,1:1,1,1,2,D,16,"16,88"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-04-20,15:00,2024-04-20T15:00:00Z,Coruxo FC,Dep. Fabril,1:0,1:2,1,2,3,A,28,"28,92,96"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-04-20,14:00,2024-04-20T14:00:00Z,Oviedo B,Compostela,0:0,0:1,0,1,1,A,46,46
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-04-21,10:00,2024-04-21T10:00:00Z,Cayon,Torrelavega,1:1,1:2,1,2,3,A,13,"13,25,88"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-04-21,15:00,2024-04-21T15:00:00Z,Guijuelo,Racing Club Villalbes,0:0,2:0,2,0,2,H,57,"57,74"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-04-21,15:00,2024-04-21T15:00:00Z,Langreo,Valladolid Promesas,0:0,0:2,0,2,2,A,63,"63,96"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-04-21,16:00,2024-04-21T16:00:00Z,Marino de Luanco,Zamora,1:0,2:0,2,0,2,H,23,"23,95"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-04-21,10:00,2024-04-21T10:00:00Z,Rayo Cantabria,Arandina,0:2,2:4,2,4,6,A,7,"7,37,61,70,79,84"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-04-21,15:00,2024-04-21T15:00:00Z,Pontevedra,Ourense CF,0:0,0:2,0,2,2,A,82,"82,84"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-04-21,16:00,2024-04-21T16:00:00Z,Real Aviles,Covadonga,1:1,3:1,3,1,4,H,5,"5,25,50,69"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-04-28,10:00,2024-04-28T10:00:00Z,Langreo,Zamora,0:0,1:1,1,1,2,D,73,"73,93"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-04-28,10:00,2024-04-28T10:00:00Z,Dep. Fabril,Pontevedra,1:1,2:2,2,2,4,D,34,"34,40,89,94"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-04-28,10:00,2024-04-28T10:00:00Z,Racing Club Villalbes,Coruxo FC,0:0,2:0,2,0,2,H,65,"65,72"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-04-28,10:00,2024-04-28T10:00:00Z,Ourense CF,Oviedo B,1:0,2:0,2,0,2,H,6,"6,59"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-04-28,10:00,2024-04-28T10:00:00Z,Covadonga,Rayo Cantabria,0:1,0:2,0,2,2,A,1,"1,51"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-04-28,10:00,2024-04-28T10:00:00Z,Compostela,Real Aviles,2:1,3:1,3,1,4,H,15,"15,18,28,52"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-04-28,10:00,2024-04-28T10:00:00Z,Arandina,Marino de Luanco,1:1,2:1,2,1,3,H,12,"12,28,59"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-04-28,10:00,2024-04-28T10:00:00Z,Valladolid Promesas,Cayon,3:0,5:2,5,2,7,H,5,"5,17,28,53,63,76,83"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-04-28,10:00,2024-04-28T10:00:00Z,Torrelavega,Guijuelo,2:0,3:1,3,1,4,H,3,"3,11,75,94"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-05-05,10:00,2024-05-05T10:00:00Z,Real Aviles,Ourense CF,0:0,0:2,0,2,2,A,75,"75,90"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-05-05,10:00,2024-05-05T10:00:00Z,Coruxo FC,Torrelavega,1:0,1:1,1,1,2,D,17,"17,47"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-05-05,16:00,2024-05-05T16:00:00Z,Zamora,Arandina,2:1,4:1,4,1,5,H,20,"20,37,42,48,76"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-05-05,10:00,2024-05-05T10:00:00Z,Oviedo B,Dep. Fabril,1:2,1:2,1,2,3,A,26,"26,35,42"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-05-05,10:00,2024-05-05T10:00:00Z,Rayo Cantabria,Compostela,0:1,3:1,3,1,4,H,1,"1,56,69,89"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-05-05,10:00,2024-05-05T10:00:00Z,Pontevedra,Racing Club Villalbes,1:0,1:0,1,0,1,H,13,13
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-05-05,10:00,2024-05-05T10:00:00Z,Marino de Luanco,Covadonga,1:0,3:0,3,0,3,H,15,"15,59,92"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-05-05,10:00,2024-05-05T10:00:00Z,Guijuelo,Valladolid Promesas,0:0,0:2,0,2,2,A,59,"59,77"
+segunda1,Segunda Division B - Group 1,Spain,2023-2024,2024-05-05,10:00,2024-05-05T10:00:00Z,Cayon,Langreo,0:2,1:2,1,2,3,A,9,"9,16,67"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-08-31,16:00,2024-08-31T16:00:00Z,Dep. Fabril,Real Avila,0:1,0:1,0,1,1,A,25,25
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-08-31,15:00,2024-08-31T15:00:00Z,Escobedo,Salamanca,0:1,1:1,1,1,2,D,18,"18,56"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-08-31,16:00,2024-08-31T16:00:00Z,Rayo Cantabria,Llanera,1:0,2:0,2,0,2,H,32,"32,58"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-08-31,16:00,2024-08-31T16:00:00Z,Guijuelo,Bergantinos,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-09-01,17:00,2024-09-01T17:00:00Z,Pontevedra,Valladolid Promesas,0:0,1:0,1,0,1,H,54,54
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-09-01,17:00,2024-09-01T17:00:00Z,Marino de Luanco,Laredo,1:0,2:1,2,1,3,H,32,"32,69,84"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-09-01,16:00,2024-09-01T16:00:00Z,Langreo,Torrelavega,2:1,4:2,4,2,6,H,6,"6,29,30,64,67,85"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-09-01,16:00,2024-09-01T16:00:00Z,Real Aviles,Coruxo FC,1:0,2:0,2,0,2,H,47,"47,50"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-09-01,15:30,2024-09-01T15:30:00Z,Numancia,Compostela,1:0,2:0,2,0,2,H,29,"29,94"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-09-07,15:30,2024-09-07T15:30:00Z,Valladolid Promesas,Dep. Fabril,1:0,1:2,1,2,3,A,18,"18,77,80"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-09-07,15:00,2024-09-07T15:00:00Z,Coruxo FC,Numancia,0:2,1:2,1,2,3,A,2,"2,37,62"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-09-08,15:00,2024-09-08T15:00:00Z,Compostela,Pontevedra,0:2,2:2,2,2,4,D,8,"8,16,74,94"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-09-08,16:00,2024-09-08T16:00:00Z,Bergantinos,Real Aviles,1:0,4:1,4,1,5,H,34,"34,53,57,77,93"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-09-08,10:00,2024-09-08T10:00:00Z,Llanera,Guijuelo,0:1,1:1,1,1,2,D,1,"1,75"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-09-08,16:00,2024-09-08T16:00:00Z,Torrelavega,Marino de Luanco,0:1,0:1,0,1,1,A,18,18
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-09-08,16:00,2024-09-08T16:00:00Z,Laredo,Escobedo,0:0,1:0,1,0,1,H,58,58
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-09-08,17:00,2024-09-08T17:00:00Z,Salamanca,Rayo Cantabria,0:1,0:3,0,3,3,A,45,"45,66,71"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-09-08,16:00,2024-09-08T16:00:00Z,Real Avila,Langreo,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-09-14,18:00,2024-09-14T18:00:00Z,Dep. Fabril,Compostela,0:0,2:0,2,0,2,H,57,"57,75"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-09-14,16:00,2024-09-14T16:00:00Z,Guijuelo,Salamanca,0:0,0:1,0,1,1,A,68,68
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-09-14,16:00,2024-09-14T16:00:00Z,Escobedo,Torrelavega,1:0,1:1,1,1,2,D,17,"17,57"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-09-15,16:00,2024-09-15T16:00:00Z,Real Aviles,Llanera,1:0,1:0,1,0,1,H,47,47
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-09-15,10:00,2024-09-15T10:00:00Z,Rayo Cantabria,Laredo,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-09-15,15:00,2024-09-15T15:00:00Z,Langreo,Valladolid Promesas,0:0,1:1,1,1,2,D,50,"50,89"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-09-15,15:00,2024-09-15T15:00:00Z,Numancia,Pontevedra,2:0,2:0,2,0,2,H,12,"12,48"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-09-15,16:00,2024-09-15T16:00:00Z,Marino de Luanco,Real Avila,0:0,0:1,0,1,1,A,51,51
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-09-15,16:00,2024-09-15T16:00:00Z,Coruxo FC,Bergantinos,0:0,2:1,2,1,3,H,56,"56,88,92"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-09-21,15:00,2024-09-21T15:00:00Z,Bergantinos,Numancia,1:0,1:1,1,1,2,D,39,"39,72"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-09-21,15:30,2024-09-21T15:30:00Z,Valladolid Promesas,Marino de Luanco,0:1,1:1,1,1,2,D,39,"39,84"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-09-22,15:30,2024-09-22T15:30:00Z,Real Avila,Escobedo,0:0,0:1,0,1,1,A,48,48
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-09-22,15:00,2024-09-22T15:00:00Z,Salamanca,Real Aviles,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-09-22,16:00,2024-09-22T16:00:00Z,Laredo,Guijuelo,2:2,3:3,3,3,6,D,12,"12,29,39,44,50,57"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-09-22,10:00,2024-09-22T10:00:00Z,Compostela,Langreo,0:1,0:2,0,2,2,A,14,"14,62"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-09-22,10:00,2024-09-22T10:00:00Z,Torrelavega,Rayo Cantabria,1:1,1:1,1,1,2,D,25,"25,46"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-09-22,10:00,2024-09-22T10:00:00Z,Llanera,Coruxo FC,0:0,1:2,1,2,3,A,49,"49,92,94"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-09-22,15:00,2024-09-22T15:00:00Z,Pontevedra,Dep. Fabril,0:0,2:1,2,1,3,H,58,"58,66,98"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-09-28,15:00,2024-09-28T15:00:00Z,Escobedo,Valladolid Promesas,0:2,1:4,1,4,5,A,30,"30,36,51,59,86"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-09-28,15:00,2024-09-28T15:00:00Z,Guijuelo,Torrelavega,1:0,1:0,1,0,1,H,47,47
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-09-28,15:00,2024-09-28T15:00:00Z,Coruxo FC,Salamanca,2:1,2:3,2,3,5,A,18,"18,36,47,51,89"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-09-29,15:00,2024-09-29T15:00:00Z,Marino de Luanco,Compostela,0:1,0:2,0,2,2,A,34,"34,89"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-09-29,15:00,2024-09-29T15:00:00Z,Numancia,Dep. Fabril,1:0,1:0,1,0,1,H,18,18
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-09-29,10:00,2024-09-29T10:00:00Z,Real Aviles,Laredo,1:0,3:0,3,0,3,H,28,"28,84,87"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-09-29,10:00,2024-09-29T10:00:00Z,Rayo Cantabria,Real Avila,0:1,0:2,0,2,2,A,20,"20,85"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-09-29,15:00,2024-09-29T15:00:00Z,Bergantinos,Llanera,1:0,2:2,2,2,4,D,44,"44,47,79,88"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-09-29,15:00,2024-09-29T15:00:00Z,Langreo,Pontevedra,0:1,0:2,0,2,2,A,12,"12,48"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-10-05,16:00,2024-10-05T16:00:00Z,Laredo,Coruxo FC,0:1,0:2,0,2,2,A,52,"52,91"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-10-05,14:00,2024-10-05T14:00:00Z,Dep. Fabril,Langreo,0:0,1:1,1,1,2,D,78,"78,90"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-10-06,14:30,2024-10-06T14:30:00Z,Compostela,Escobedo,0:2,1:2,1,2,3,A,18,"18,34,91"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-10-06,15:00,2024-10-06T15:00:00Z,Salamanca,Bergantinos,0:2,1:5,1,5,6,A,5,"5,31,54,58,63,84"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-10-06,10:00,2024-10-06T10:00:00Z,Valladolid Promesas,Rayo Cantabria,1:1,1:1,1,1,2,D,18,"18,32"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-10-06,15:00,2024-10-06T15:00:00Z,Torrelavega,Real Aviles,0:2,1:3,1,3,4,A,7,"7,9,48,58"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-10-06,10:00,2024-10-06T10:00:00Z,Llanera,Numancia,0:0,1:4,1,4,5,A,54,"54,57,64,82,85"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-10-06,15:00,2024-10-06T15:00:00Z,Pontevedra,Marino de Luanco,0:0,0:1,0,1,1,A,64,64
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-10-06,15:00,2024-10-06T15:00:00Z,Real Avila,Guijuelo,0:0,1:0,1,0,1,H,68,68
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-10-12,15:00,2024-10-12T15:00:00Z,Escobedo,Pontevedra,0:2,0:2,0,2,2,A,26,"26,30"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-10-12,16:00,2024-10-12T16:00:00Z,Real Aviles,Real Avila,0:0,2:0,2,0,2,H,46,"46,84"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-10-12,15:00,2024-10-12T15:00:00Z,Coruxo FC,Torrelavega,0:0,1:1,1,1,2,D,53,"53,60"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-10-12,15:00,2024-10-12T15:00:00Z,Guijuelo,Valladolid Promesas,0:1,1:2,1,2,3,A,33,"33,81,94"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-10-13,15:00,2024-10-13T15:00:00Z,Marino de Luanco,Dep. Fabril,2:0,2:0,2,0,2,H,2,"2,10"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-10-13,16:00,2024-10-13T16:00:00Z,Bergantinos,Laredo,0:1,1:1,1,1,2,D,17,"17,82"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-10-13,10:00,2024-10-13T10:00:00Z,Rayo Cantabria,Compostela,1:1,2:1,2,1,3,H,31,"31,32,78"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-10-13,10:00,2024-10-13T10:00:00Z,Llanera,Salamanca,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-10-13,14:30,2024-10-13T14:30:00Z,Numancia,Langreo,0:0,1:1,1,1,2,D,55,"55,60"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-10-19,14:30,2024-10-19T14:30:00Z,Valladolid Promesas,Real Aviles,2:0,4:0,4,0,4,H,9,"9,33,53,60"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-10-19,16:00,2024-10-19T16:00:00Z,Laredo,Llanera,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-10-20,15:00,2024-10-20T15:00:00Z,Pontevedra,Rayo Cantabria,1:1,2:1,2,1,3,H,6,"6,14,75"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-10-20,15:00,2024-10-20T15:00:00Z,Langreo,Marino de Luanco,0:0,2:1,2,1,3,H,71,"71,82,90"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-10-20,15:00,2024-10-20T15:00:00Z,Salamanca,Numancia,0:0,1:1,1,1,2,D,84,"84,86"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-10-20,15:00,2024-10-20T15:00:00Z,Dep. Fabril,Escobedo,0:0,4:0,4,0,4,H,53,"53,65,74,90"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-10-20,10:00,2024-10-20T10:00:00Z,Compostela,Guijuelo,1:0,1:0,1,0,1,H,38,38
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-10-20,15:00,2024-10-20T15:00:00Z,Torrelavega,Bergantinos,0:1,1:3,1,3,4,A,35,"35,59,68,82"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-10-20,14:30,2024-10-20T14:30:00Z,Real Avila,Coruxo FC,1:2,3:2,3,2,5,H,14,"14,20,37,49,86"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-10-26,15:00,2024-10-26T15:00:00Z,Salamanca,Laredo,1:0,5:1,5,1,6,H,7,"7,64,68,75,78,93"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-10-26,14:30,2024-10-26T14:30:00Z,Escobedo,Langreo,0:1,0:2,0,2,2,A,36,"36,63"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-10-26,10:00,2024-10-26T10:00:00Z,Rayo Cantabria,Dep. Fabril,0:1,1:2,1,2,3,A,3,"3,58,71"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-10-26,15:00,2024-10-26T15:00:00Z,Numancia,Marino de Luanco,1:0,1:0,1,0,1,H,27,27
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-10-26,15:30,2024-10-26T15:30:00Z,Llanera,Torrelavega,1:0,2:1,2,1,3,H,9,"9,72,80"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-10-26,15:00,2024-10-26T15:00:00Z,Guijuelo,Pontevedra,0:1,0:1,0,1,1,A,33,33
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-10-26,15:00,2024-10-26T15:00:00Z,Bergantinos,Real Avila,0:0,2:1,2,1,3,H,77,"77,82,86"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-10-26,16:00,2024-10-26T16:00:00Z,Real Aviles,Compostela,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-10-27,16:00,2024-10-27T16:00:00Z,Coruxo FC,Valladolid Promesas,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-11-03,16:00,2024-11-03T16:00:00Z,Langreo,Rayo Cantabria,0:1,0:2,0,2,2,A,7,"7,49"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-11-03,11:00,2024-11-03T11:00:00Z,Torrelavega,Salamanca,1:1,1:2,1,2,3,A,4,"4,23,74"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-11-03,16:00,2024-11-03T16:00:00Z,Real Avila,Llanera,0:0,2:0,2,0,2,H,74,"74,89"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-11-03,16:00,2024-11-03T16:00:00Z,Pontevedra,Real Aviles,0:1,1:1,1,1,2,D,41,"41,73"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-11-03,16:00,2024-11-03T16:00:00Z,Marino de Luanco,Escobedo,0:1,1:1,1,1,2,D,29,"29,67"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-11-03,11:00,2024-11-03T11:00:00Z,Valladolid Promesas,Bergantinos,0:0,1:0,1,0,1,H,72,72
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-11-03,16:00,2024-11-03T16:00:00Z,Laredo,Numancia,0:1,1:3,1,3,4,A,28,"28,55,91,93"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-11-03,16:00,2024-11-03T16:00:00Z,Compostela,Coruxo FC,1:0,1:0,1,0,1,H,31,31
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-11-03,11:00,2024-11-03T11:00:00Z,Dep. Fabril,Guijuelo,1:0,1:0,1,0,1,H,33,33
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-11-09,15:00,2024-11-09T15:00:00Z,Llanera,Valladolid Promesas,0:0,1:0,1,0,1,H,63,63
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-11-09,16:00,2024-11-09T16:00:00Z,Guijuelo,Langreo,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-11-09,16:00,2024-11-09T16:00:00Z,Bergantinos,Compostela,0:1,0:4,0,4,4,A,33,"33,65,67,90"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-11-10,11:00,2024-11-10T11:00:00Z,Real Aviles,Dep. Fabril,0:0,0:2,0,2,2,A,75,"75,80"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-11-10,16:00,2024-11-10T16:00:00Z,Salamanca,Real Avila,1:1,2:1,2,1,3,H,13,"13,45,90"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-11-10,18:00,2024-11-10T18:00:00Z,Coruxo FC,Pontevedra,0:0,0:1,0,1,1,A,90,90
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-11-10,16:00,2024-11-10T16:00:00Z,Numancia,Escobedo,1:1,1:1,1,1,2,D,11,"11,42"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-11-10,11:30,2024-11-10T11:30:00Z,Rayo Cantabria,Marino de Luanco,2:1,4:2,4,2,6,H,21,"21,33,44,48,52,96"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-11-10,17:00,2024-11-10T17:00:00Z,Laredo,Torrelavega,0:1,0:2,0,2,2,A,26,"26,68"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-11-16,19:00,2024-11-16T19:00:00Z,Pontevedra,Bergantinos,0:0,1:0,1,0,1,H,79,79
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-11-16,17:00,2024-11-16T17:00:00Z,Valladolid Promesas,Salamanca,0:1,0:1,0,1,1,A,40,40
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-11-16,17:00,2024-11-16T17:00:00Z,Langreo,Real Aviles,0:1,0:2,0,2,2,A,41,"41,55"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-11-17,15:00,2024-11-17T15:00:00Z,Dep. Fabril,Coruxo FC,0:1,0:1,0,1,1,A,26,26
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-11-17,16:00,2024-11-17T16:00:00Z,Marino de Luanco,Guijuelo,1:1,1:1,1,1,2,D,11,"11,38"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-11-17,16:00,2024-11-17T16:00:00Z,Real Avila,Laredo,1:0,1:0,1,0,1,H,39,39
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-11-17,11:00,2024-11-17T11:00:00Z,Escobedo,Rayo Cantabria,0:2,0:5,0,5,5,A,35,"35,45,53,69,71"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-11-17,16:30,2024-11-17T16:30:00Z,Compostela,Llanera,0:0,1:0,1,0,1,H,83,83
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-11-17,11:00,2024-11-17T11:00:00Z,Torrelavega,Numancia,0:0,1:0,1,0,1,H,68,68
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-11-23,16:00,2024-11-23T16:00:00Z,Laredo,Valladolid Promesas,0:0,0:1,0,1,1,A,78,78
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-11-23,16:00,2024-11-23T16:00:00Z,Guijuelo,Escobedo,0:1,1:1,1,1,2,D,41,"41,65"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-11-24,11:00,2024-11-24T11:00:00Z,Coruxo FC,Langreo,1:0,3:0,3,0,3,H,23,"23,70,93"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-11-24,16:00,2024-11-24T16:00:00Z,Salamanca,Compostela,2:1,2:2,2,2,4,D,1,"1,8,12,58"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-11-24,17:00,2024-11-24T17:00:00Z,Real Aviles,Marino de Luanco,1:0,1:0,1,0,1,H,38,38
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-11-24,11:00,2024-11-24T11:00:00Z,Numancia,Rayo Cantabria,1:0,1:0,1,0,1,H,8,8
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-11-24,11:00,2024-11-24T11:00:00Z,Torrelavega,Real Avila,0:0,0:1,0,1,1,A,80,80
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-11-24,11:00,2024-11-24T11:00:00Z,Llanera,Pontevedra,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-11-30,15:30,2024-11-30T15:30:00Z,Dep. Fabril,Llanera,1:1,2:1,2,1,3,H,5,"5,26,81"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-11-30,16:30,2024-11-30T16:30:00Z,Compostela,Laredo,1:1,2:1,2,1,3,H,4,"4,28,57"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-11-30,19:00,2024-11-30T19:00:00Z,Pontevedra,Salamanca,1:1,3:1,3,1,4,H,4,"4,15,67,93"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-11-30,17:00,2024-11-30T17:00:00Z,Real Avila,Numancia,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-12-01,11:00,2024-12-01T11:00:00Z,Escobedo,Real Aviles,1:1,1:1,1,1,2,D,7,"7,23"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-12-01,16:00,2024-12-01T16:00:00Z,Marino de Luanco,Coruxo FC,0:0,1:0,1,0,1,H,63,63
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-12-01,16:00,2024-12-01T16:00:00Z,Langreo,Bergantinos,1:3,1:4,1,4,5,A,9,"9,13,17,45,63"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-12-01,11:00,2024-12-01T11:00:00Z,Valladolid Promesas,Torrelavega,0:1,3:3,3,3,6,D,12,"12,50,60,70,84,100"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-12-01,11:00,2024-12-01T11:00:00Z,Rayo Cantabria,Guijuelo,1:0,2:2,2,2,4,D,36,"36,51,60,89"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-12-07,17:00,2024-12-07T17:00:00Z,Real Aviles,Rayo Cantabria,1:1,2:2,2,2,4,D,18,"18,34,67,88"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-12-07,17:00,2024-12-07T17:00:00Z,Laredo,Pontevedra,0:2,0:3,0,3,3,A,12,"12,20,78"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-12-07,15:30,2024-12-07T15:30:00Z,Coruxo FC,Escobedo,0:0,3:0,3,0,3,H,72,"72,79,94"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-12-07,15:00,2024-12-07T15:00:00Z,Llanera,Langreo,0:0,0:1,0,1,1,A,51,51
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-12-08,11:00,2024-12-08T11:00:00Z,Torrelavega,Compostela,2:0,2:0,2,0,2,H,2,"2,30"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-12-08,11:00,2024-12-08T11:00:00Z,Numancia,Guijuelo,1:2,2:2,2,2,4,D,7,"7,20,32,94"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-12-08,16:00,2024-12-08T16:00:00Z,Bergantinos,Marino de Luanco,1:1,1:2,1,2,3,A,33,"33,41,83"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-12-08,16:00,2024-12-08T16:00:00Z,Salamanca,Dep. Fabril,1:1,3:2,3,2,5,H,9,"9,30,53,74,96"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-12-08,17:00,2024-12-08T17:00:00Z,Real Avila,Valladolid Promesas,1:2,2:3,2,3,5,A,2,"2,20,45,49,90"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-12-14,14:30,2024-12-14T14:30:00Z,Rayo Cantabria,Coruxo FC,1:0,1:1,1,1,2,D,10,"10,63"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-12-14,11:00,2024-12-14T11:00:00Z,Dep. Fabril,Laredo,0:0,3:0,3,0,3,H,47,"47,53,58"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-12-15,16:30,2024-12-15T16:30:00Z,Compostela,Real Avila,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-12-15,11:00,2024-12-15T11:00:00Z,Escobedo,Bergantinos,0:0,1:1,1,1,2,D,55,"55,69"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-12-15,16:00,2024-12-15T16:00:00Z,Pontevedra,Torrelavega,0:0,2:1,2,1,3,H,67,"67,73,89"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-12-15,11:00,2024-12-15T11:00:00Z,Numancia,Valladolid Promesas,2:1,3:1,3,1,4,H,11,"11,16,26,73"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-12-15,16:00,2024-12-15T16:00:00Z,Marino de Luanco,Llanera,1:0,3:1,3,1,4,H,30,"30,49,66,87"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-12-15,16:00,2024-12-15T16:00:00Z,Langreo,Salamanca,2:0,3:1,3,1,4,H,21,"21,34,56,72"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-12-15,16:00,2024-12-15T16:00:00Z,Guijuelo,Real Aviles,1:1,2:1,2,1,3,H,12,"12,14,52"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-12-18,19:00,2024-12-18T19:00:00Z,Bergantinos,Dep. Fabril,1:0,2:1,2,1,3,H,33,"33,68,74"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-12-21,15:00,2024-12-21T15:00:00Z,Llanera,Escobedo,0:0,0:2,0,2,2,A,48,"48,94"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-12-21,16:00,2024-12-21T16:00:00Z,Salamanca,Marino de Luanco,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-12-21,16:00,2024-12-21T16:00:00Z,Real Avila,Pontevedra,1:1,1:2,1,2,3,A,12,"12,18,65"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-12-21,17:00,2024-12-21T17:00:00Z,Laredo,Langreo,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-12-21,15:00,2024-12-21T15:00:00Z,Valladolid Promesas,Compostela,1:0,1:0,1,0,1,H,6,6
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-12-22,17:00,2024-12-22T17:00:00Z,Real Aviles,Numancia,0:1,0:2,0,2,2,A,15,"15,52"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-12-22,16:30,2024-12-22T16:30:00Z,Bergantinos,Rayo Cantabria,1:1,3:3,3,3,6,D,22,"22,34,48,72,93,97"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-12-22,15:30,2024-12-22T15:30:00Z,Coruxo FC,Guijuelo,0:0,0:1,0,1,1,A,60,60
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2024-12-22,11:00,2024-12-22T11:00:00Z,Torrelavega,Dep. Fabril,0:1,1:1,1,1,2,D,20,"20,58"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-01-12,16:00,2025-01-12T16:00:00Z,Real Avila,Dep. Fabril,1:0,1:0,1,0,1,H,29,29
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-01-12,11:30,2025-01-12T11:30:00Z,Llanera,Rayo Cantabria,3:2,4:3,4,3,7,H,4,"4,9,27,31,37,47,86"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-01-12,16:00,2025-01-12T16:00:00Z,Salamanca,Escobedo,0:1,0:1,0,1,1,A,33,33
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-01-12,15:00,2025-01-12T15:00:00Z,Valladolid Promesas,Pontevedra,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-01-12,15:00,2025-01-12T15:00:00Z,Bergantinos,Guijuelo,1:2,2:3,2,3,5,A,2,"2,9,32,67,83"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-01-12,11:00,2025-01-12T11:00:00Z,Laredo,Marino de Luanco,2:0,3:1,3,1,4,H,6,"6,35,89,95"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-01-12,11:00,2025-01-12T11:00:00Z,Compostela,Numancia,0:0,2:2,2,2,4,D,80,"80,87,88,96"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-01-12,15:00,2025-01-12T15:00:00Z,Coruxo FC,Real Aviles,1:1,2:2,2,2,4,D,3,"3,28,57,76"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-01-12,11:00,2025-01-12T11:00:00Z,Torrelavega,Langreo,0:1,0:1,0,1,1,A,34,34
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-01-18,14:30,2025-01-18T14:30:00Z,Rayo Cantabria,Salamanca,0:2,1:2,1,2,3,A,1,"1,17,49"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-01-18,16:00,2025-01-18T16:00:00Z,Numancia,Coruxo FC,1:0,1:0,1,0,1,H,41,41
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-01-19,16:00,2025-01-19T16:00:00Z,Pontevedra,Compostela,1:0,4:1,4,1,5,H,26,"26,65,67,90,95"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-01-19,11:00,2025-01-19T11:00:00Z,Dep. Fabril,Valladolid Promesas,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-01-19,16:00,2025-01-19T16:00:00Z,Marino de Luanco,Torrelavega,1:0,2:0,2,0,2,H,36,"36,47"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-01-19,11:00,2025-01-19T11:00:00Z,Escobedo,Laredo,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-01-19,16:00,2025-01-19T16:00:00Z,Guijuelo,Llanera,0:1,0:1,0,1,1,A,30,30
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-01-19,16:00,2025-01-19T16:00:00Z,Langreo,Real Avila,0:0,0:1,0,1,1,A,76,76
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-01-19,11:00,2025-01-19T11:00:00Z,Real Aviles,Bergantinos,2:0,3:0,3,0,3,H,9,"9,27,55"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-01-25,17:30,2025-01-25T17:30:00Z,Laredo,Rayo Cantabria,0:0,2:1,2,1,3,H,49,"49,53,64"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-01-25,18:00,2025-01-25T18:00:00Z,Bergantinos,Coruxo FC,0:0,0:1,0,1,1,A,60,60
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-01-26,16:00,2025-01-26T16:00:00Z,Salamanca,Guijuelo,1:1,1:1,1,1,2,D,30,"30,47"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-01-26,11:00,2025-01-26T11:00:00Z,Valladolid Promesas,Langreo,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-01-26,11:00,2025-01-26T11:00:00Z,Torrelavega,Escobedo,0:1,0:1,0,1,1,A,20,20
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-01-26,16:00,2025-01-26T16:00:00Z,Real Avila,Marino de Luanco,1:0,1:0,1,0,1,H,15,15
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-01-26,11:00,2025-01-26T11:00:00Z,Llanera,Real Aviles,0:1,1:1,1,1,2,D,46,"46,97"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-02-01,15:30,2025-02-01T15:30:00Z,Escobedo,Real Avila,0:0,1:0,1,0,1,H,60,60
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-02-02,15:30,2025-02-02T15:30:00Z,Coruxo FC,Llanera,1:0,1:0,1,0,1,H,8,8
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-02-02,11:00,2025-02-02T11:00:00Z,Dep. Fabril,Pontevedra,1:0,3:0,3,0,3,H,4,"4,67,89"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-02-02,16:00,2025-02-02T16:00:00Z,Guijuelo,Laredo,0:1,1:1,1,1,2,D,31,"31,46"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-02-02,16:00,2025-02-02T16:00:00Z,Langreo,Compostela,1:1,2:1,2,1,3,H,44,"44,50,85"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-02-02,16:00,2025-02-02T16:00:00Z,Marino de Luanco,Valladolid Promesas,3:0,4:0,4,0,4,H,22,"22,32,34,90"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-02-02,11:00,2025-02-02T11:00:00Z,Numancia,Bergantinos,0:0,1:0,1,0,1,H,91,91
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-02-02,11:00,2025-02-02T11:00:00Z,Rayo Cantabria,Torrelavega,0:0,0:1,0,1,1,A,85,85
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-02-02,16:00,2025-02-02T16:00:00Z,Real Aviles,Salamanca,0:0,2:1,2,1,3,H,57,"57,83,96"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-02-08,15:00,2025-02-08T15:00:00Z,Valladolid Promesas,Escobedo,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-02-09,16:00,2025-02-09T16:00:00Z,Salamanca,Coruxo FC,1:0,3:0,3,0,3,H,17,"17,89,92"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-02-09,11:00,2025-02-09T11:00:00Z,Laredo,Real Aviles,0:1,2:2,2,2,4,D,38,"38,48,76,91"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-02-09,16:00,2025-02-09T16:00:00Z,Torrelavega,Guijuelo,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-02-09,16:00,2025-02-09T16:00:00Z,Compostela,Marino de Luanco,2:2,4:2,4,2,6,H,8,"8,31,40,43,65,78"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-02-09,11:00,2025-02-09T11:00:00Z,Dep. Fabril,Numancia,0:1,0:2,0,2,2,A,41,"41,54"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-02-09,15:00,2025-02-09T15:00:00Z,Llanera,Bergantinos,1:0,1:0,1,0,1,H,12,12
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-02-09,16:00,2025-02-09T16:00:00Z,Pontevedra,Langreo,0:0,2:1,2,1,3,H,57,"57,59,74"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-02-09,16:00,2025-02-09T16:00:00Z,Real Avila,Rayo Cantabria,1:0,4:0,4,0,4,H,40,"40,51,59,75"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-02-15,17:00,2025-02-15T17:00:00Z,Langreo,Dep. Fabril,0:2,0:3,0,3,3,A,37,"37,44,61"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-02-15,18:00,2025-02-15T18:00:00Z,Bergantinos,Salamanca,1:0,2:1,2,1,3,H,40,"40,62,90"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-02-16,16:00,2025-02-16T16:00:00Z,Guijuelo,Real Avila,0:0,1:1,1,1,2,D,82,"82,84"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-02-16,11:00,2025-02-16T11:00:00Z,Numancia,Llanera,1:1,3:3,3,3,6,D,12,"12,15,55,70,88,90"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-02-16,16:00,2025-02-16T16:00:00Z,Marino de Luanco,Pontevedra,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-02-16,16:00,2025-02-16T16:00:00Z,Coruxo FC,Laredo,1:1,1:1,1,1,2,D,17,"17,48"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-02-16,11:00,2025-02-16T11:00:00Z,Escobedo,Compostela,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-02-16,11:00,2025-02-16T11:00:00Z,Real Aviles,Torrelavega,1:1,2:2,2,2,4,D,21,"21,30,61,86"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-02-16,11:00,2025-02-16T11:00:00Z,Rayo Cantabria,Valladolid Promesas,2:1,2:2,2,2,4,D,17,"17,33,35,61"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-02-22,17:00,2025-02-22T17:00:00Z,Dep. Fabril,Marino de Luanco,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-02-22,15:30,2025-02-22T15:30:00Z,Valladolid Promesas,Guijuelo,1:0,5:1,5,1,6,H,36,"36,47,56,58,72,92"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-02-22,17:30,2025-02-22T17:30:00Z,Laredo,Bergantinos,0:1,0:1,0,1,1,A,38,38
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-02-23,16:00,2025-02-23T16:00:00Z,Pontevedra,Escobedo,1:0,2:0,2,0,2,H,31,"31,81"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-02-23,16:00,2025-02-23T16:00:00Z,Torrelavega,Coruxo FC,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-02-23,16:00,2025-02-23T16:00:00Z,Langreo,Numancia,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-02-23,16:00,2025-02-23T16:00:00Z,Real Avila,Real Aviles,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-02-23,16:00,2025-02-23T16:00:00Z,Salamanca,Llanera,0:2,0:3,0,3,3,A,8,"8,17,57"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-02-23,16:00,2025-02-23T16:00:00Z,Compostela,Rayo Cantabria,1:0,1:2,1,2,3,A,36,"36,46,55"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-03-01,16:00,2025-03-01T16:00:00Z,Bergantinos,Torrelavega,0:0,2:0,2,0,2,H,50,"50,65"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-03-01,15:00,2025-03-01T15:00:00Z,Llanera,Laredo,0:1,2:1,2,1,3,H,25,"25,51,66"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-03-02,11:00,2025-03-02T11:00:00Z,Rayo Cantabria,Pontevedra,2:1,2:1,2,1,3,H,31,"31,33,42"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-03-02,11:00,2025-03-02T11:00:00Z,Escobedo,Dep. Fabril,0:0,0:1,0,1,1,A,88,88
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-03-02,11:30,2025-03-02T11:30:00Z,Numancia,Salamanca,1:0,2:0,2,0,2,H,33,"33,80"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-03-02,16:00,2025-03-02T16:00:00Z,Marino de Luanco,Langreo,0:1,0:1,0,1,1,A,16,16
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-03-02,16:00,2025-03-02T16:00:00Z,Real Aviles,Valladolid Promesas,1:0,2:0,2,0,2,H,37,"37,84"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-03-02,11:00,2025-03-02T11:00:00Z,Coruxo FC,Real Avila,0:1,0:1,0,1,1,A,37,37
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-03-02,16:00,2025-03-02T16:00:00Z,Guijuelo,Compostela,0:0,1:0,1,0,1,H,49,49
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-03-08,16:00,2025-03-08T16:00:00Z,Laredo,Salamanca,0:1,0:3,0,3,3,A,39,"39,61,65"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-03-09,16:00,2025-03-09T16:00:00Z,Marino de Luanco,Numancia,1:0,1:0,1,0,1,H,33,33
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-03-09,11:00,2025-03-09T11:00:00Z,Valladolid Promesas,Coruxo FC,1:0,2:0,2,0,2,H,10,"10,57"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-03-09,16:00,2025-03-09T16:00:00Z,Real Avila,Bergantinos,0:1,0:1,0,1,1,A,39,39
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-03-09,16:00,2025-03-09T16:00:00Z,Pontevedra,Guijuelo,1:0,1:0,1,0,1,H,29,29
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-03-09,16:00,2025-03-09T16:00:00Z,Langreo,Escobedo,1:0,1:0,1,0,1,H,29,29
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-03-09,11:00,2025-03-09T11:00:00Z,Dep. Fabril,Rayo Cantabria,0:0,0:1,0,1,1,A,77,77
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-03-09,16:00,2025-03-09T16:00:00Z,Compostela,Real Aviles,1:0,1:1,1,1,2,D,22,"22,95"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-03-09,16:00,2025-03-09T16:00:00Z,Torrelavega,Llanera,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-03-15,16:00,2025-03-15T16:00:00Z,Escobedo,Marino de Luanco,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-03-15,15:00,2025-03-15T15:00:00Z,Rayo Cantabria,Langreo,1:0,1:0,1,0,1,H,44,44
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-03-15,16:00,2025-03-15T16:00:00Z,Numancia,Laredo,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-03-16,11:00,2025-03-16T11:00:00Z,Salamanca,Torrelavega,1:0,1:1,1,1,2,D,42,"42,86"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-03-16,16:00,2025-03-16T16:00:00Z,Guijuelo,Dep. Fabril,0:1,0:1,0,1,1,A,41,41
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-03-16,11:00,2025-03-16T11:00:00Z,Llanera,Real Avila,1:1,1:1,1,1,2,D,3,"3,12"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-03-16,16:00,2025-03-16T16:00:00Z,Real Aviles,Pontevedra,1:0,1:0,1,0,1,H,26,26
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-03-16,11:00,2025-03-16T11:00:00Z,Bergantinos,Valladolid Promesas,0:2,3:2,3,2,5,H,5,"5,19,66,86,94"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-03-16,16:00,2025-03-16T16:00:00Z,Coruxo FC,Compostela,2:0,2:0,2,0,2,H,25,"25,46"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-03-19,20:00,2025-03-19T20:00:00Z,Compostela,Dep. Fabril,0:1,0:3,0,3,3,A,32,"32,46,82"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-03-19,19:30,2025-03-19T19:30:00Z,Pontevedra,Numancia,1:0,1:0,1,0,1,H,24,24
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-03-22,15:30,2025-03-22T15:30:00Z,Valladolid Promesas,Llanera,0:0,0:1,0,1,1,A,78,78
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-03-23,16:00,2025-03-23T16:00:00Z,Langreo,Guijuelo,2:0,3:0,3,0,3,H,21,"21,33,73"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-03-23,11:00,2025-03-23T11:00:00Z,Dep. Fabril,Real Aviles,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-03-23,16:00,2025-03-23T16:00:00Z,Compostela,Bergantinos,0:1,0:2,0,2,2,A,42,"42,72"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-03-23,17:00,2025-03-23T17:00:00Z,Marino de Luanco,Rayo Cantabria,1:1,2:1,2,1,3,H,4,"4,15,62"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-03-23,11:00,2025-03-23T11:00:00Z,Escobedo,Numancia,1:0,2:1,2,1,3,H,43,"43,64,83"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-03-23,16:00,2025-03-23T16:00:00Z,Pontevedra,Coruxo FC,0:0,1:0,1,0,1,H,80,80
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-03-23,16:00,2025-03-23T16:00:00Z,Torrelavega,Laredo,1:0,3:0,3,0,3,H,32,"32,76,82"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-03-29,16:00,2025-03-29T16:00:00Z,Salamanca,Valladolid Promesas,1:0,1:2,1,2,3,A,48,"48,51,95"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-03-29,16:00,2025-03-29T16:00:00Z,Llanera,Compostela,0:0,1:1,1,1,2,D,73,"73,86"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-03-29,16:00,2025-03-29T16:00:00Z,Coruxo FC,Dep. Fabril,2:1,3:1,3,1,4,H,3,"3,37,46,78"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-03-30,15:00,2025-03-30T15:00:00Z,Guijuelo,Marino de Luanco,0:0,2:1,2,1,3,H,53,"53,74,92"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-03-30,15:00,2025-03-30T15:00:00Z,Bergantinos,Pontevedra,0:1,1:1,1,1,2,D,6,"6,89"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-03-30,10:00,2025-03-30T10:00:00Z,Rayo Cantabria,Escobedo,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-03-30,15:00,2025-03-30T15:00:00Z,Numancia,Torrelavega,2:0,3:0,3,0,3,H,3,"3,34,70"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-03-30,10:30,2025-03-30T10:30:00Z,Laredo,Real Avila,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-04-05,15:00,2025-04-05T15:00:00Z,Dep. Fabril,Bergantinos,1:0,2:1,2,1,3,H,31,"31,64,81"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-04-05,15:00,2025-04-05T15:00:00Z,Escobedo,Guijuelo,0:0,2:0,2,0,2,H,60,"60,76"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-04-05,14:30,2025-04-05T14:30:00Z,Valladolid Promesas,Laredo,0:1,1:2,1,2,3,A,45,"45,70,86"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-04-06,15:00,2025-04-06T15:00:00Z,Pontevedra,Llanera,0:0,2:0,2,0,2,H,78,"78,89"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-04-06,18:00,2025-04-06T18:00:00Z,Compostela,Salamanca,1:0,1:0,1,0,1,H,20,20
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-04-06,15:00,2025-04-06T15:00:00Z,Marino de Luanco,Real Aviles,0:1,0:2,0,2,2,A,1,"1,67"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-04-06,10:00,2025-04-06T10:00:00Z,Rayo Cantabria,Numancia,1:1,2:1,2,1,3,H,25,"25,31,49"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-04-06,15:00,2025-04-06T15:00:00Z,Real Avila,Torrelavega,1:1,3:2,3,2,5,H,17,"17,23,65,76,91"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-04-06,15:00,2025-04-06T15:00:00Z,Langreo,Coruxo FC,1:0,2:2,2,2,4,D,15,"15,57,87,90"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-04-12,16:00,2025-04-12T16:00:00Z,Laredo,Compostela,0:1,0:3,0,3,3,A,22,"22,50,89"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-04-12,16:00,2025-04-12T16:00:00Z,Real Aviles,Escobedo,0:1,4:3,4,3,7,H,24,"24,47,52,66,75,89,95"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-04-12,16:30,2025-04-12T16:30:00Z,Llanera,Dep. Fabril,1:0,2:2,2,2,4,D,10,"10,73,75,85"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-04-12,15:00,2025-04-12T15:00:00Z,Bergantinos,Langreo,0:1,1:2,1,2,3,A,9,"9,51,65"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-04-13,15:00,2025-04-13T15:00:00Z,Torrelavega,Valladolid Promesas,2:0,4:0,4,0,4,H,24,"24,34,78,87"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-04-13,16:00,2025-04-13T16:00:00Z,Numancia,Real Avila,1:0,2:0,2,0,2,H,33,"33,76"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-04-13,15:00,2025-04-13T15:00:00Z,Guijuelo,Rayo Cantabria,1:2,1:4,1,4,5,A,1,"1,13,34,89,94"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-04-13,15:00,2025-04-13T15:00:00Z,Coruxo FC,Marino de Luanco,1:0,1:1,1,1,2,D,24,"24,93"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-04-13,15:00,2025-04-13T15:00:00Z,Salamanca,Pontevedra,0:2,1:3,1,3,4,A,7,"7,14,79,83"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-04-16,17:00,2025-04-16T17:00:00Z,Real Aviles,Langreo,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-04-19,15:00,2025-04-19T15:00:00Z,Escobedo,Coruxo FC,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-04-19,15:00,2025-04-19T15:00:00Z,Dep. Fabril,Salamanca,0:0,0:1,0,1,1,A,49,49
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-04-20,16:00,2025-04-20T16:00:00Z,Langreo,Llanera,1:0,1:0,1,0,1,H,4,4
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-04-20,10:00,2025-04-20T10:00:00Z,Rayo Cantabria,Real Aviles,0:1,4:1,4,1,5,H,28,"28,46,52,66,107"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-04-20,15:30,2025-04-20T15:30:00Z,Valladolid Promesas,Real Avila,2:0,2:1,2,1,3,H,16,"16,31,65"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-04-20,15:00,2025-04-20T15:00:00Z,Compostela,Torrelavega,1:1,3:1,3,1,4,H,29,"29,36,82,87"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-04-20,15:00,2025-04-20T15:00:00Z,Pontevedra,Laredo,3:1,4:2,4,2,6,H,6,"6,9,29,36,60,85"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-04-20,15:00,2025-04-20T15:00:00Z,Marino de Luanco,Bergantinos,1:1,1:1,1,1,2,D,18,"18,27"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-04-20,15:00,2025-04-20T15:00:00Z,Guijuelo,Numancia,1:2,1:4,1,4,5,A,2,"2,10,32,61,70"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-04-23,15:00,2025-04-23T15:00:00Z,Real Avila,Salamanca,0:0,0:1,0,1,1,A,64,64
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-04-27,10:00,2025-04-27T10:00:00Z,Bergantinos,Escobedo,1:2,1:4,1,4,5,A,42,"42,46,48,52,56"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-04-27,10:00,2025-04-27T10:00:00Z,Laredo,Dep. Fabril,0:0,1:5,1,5,6,A,58,"58,61,68,71,77,88"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-04-27,10:00,2025-04-27T10:00:00Z,Valladolid Promesas,Numancia,1:2,1:3,1,3,4,A,7,"7,15,41,71"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-04-27,10:00,2025-04-27T10:00:00Z,Salamanca,Langreo,1:1,3:1,3,1,4,H,10,"10,44,71,87"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-04-27,10:00,2025-04-27T10:00:00Z,Real Aviles,Guijuelo,0:0,3:0,3,0,3,H,47,"47,52,78"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-04-27,10:00,2025-04-27T10:00:00Z,Real Avila,Compostela,1:0,2:1,2,1,3,H,20,"20,57,93"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-04-27,10:00,2025-04-27T10:00:00Z,Llanera,Marino de Luanco,2:1,3:2,3,2,5,H,19,"19,32,44,90,90"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-04-27,10:00,2025-04-27T10:00:00Z,Torrelavega,Pontevedra,2:0,5:1,5,1,6,H,10,"10,13,54,63,79,81"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-04-27,10:00,2025-04-27T10:00:00Z,Coruxo FC,Rayo Cantabria,0:0,1:0,1,0,1,H,84,84
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-05-04,10:00,2025-05-04T10:00:00Z,Compostela,Valladolid Promesas,0:1,1:1,1,1,2,D,15,"15,53"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-05-04,10:00,2025-05-04T10:00:00Z,Escobedo,Llanera,1:0,4:0,4,0,4,H,17,"17,46,66,76"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-05-04,10:00,2025-05-04T10:00:00Z,Rayo Cantabria,Bergantinos,1:1,1:2,1,2,3,A,4,"4,21,84"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-05-04,10:00,2025-05-04T10:00:00Z,Pontevedra,Real Avila,1:1,3:2,3,2,5,H,5,"5,22,48,62,91"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-05-04,10:00,2025-05-04T10:00:00Z,Numancia,Real Aviles,1:0,3:0,3,0,3,H,9,"9,57,66"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-05-04,10:00,2025-05-04T10:00:00Z,Langreo,Laredo,1:0,1:1,1,1,2,D,35,"35,88"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-05-04,10:00,2025-05-04T10:00:00Z,Guijuelo,Coruxo FC,0:2,0:2,0,2,2,A,11,"11,33"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-05-04,10:00,2025-05-04T10:00:00Z,Dep. Fabril,Torrelavega,1:0,3:0,3,0,3,H,25,"25,85,93"
+segunda1,Segunda Division B - Group 1,Spain,2024-2025,2025-05-04,10:00,2025-05-04T10:00:00Z,Marino de Luanco,Salamanca,2:0,3:0,3,0,3,H,4,"4,28,90"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-09-06,16:00,2025-09-06T16:00:00Z,Atl. Astorga,Real Avila,0:0,1:3,1,3,4,A,56,"56,74,92,95"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-09-06,15:30,2025-09-06T15:30:00Z,Oviedo B,Sarriana,2:0,3:2,3,2,5,H,15,"15,33,64,72,76"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-09-06,16:00,2025-09-06T16:00:00Z,Lealtad,Numancia,1:1,1:1,1,1,2,D,7,"7,35"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-09-07,15:00,2025-09-07T15:00:00Z,Bergantinos,Salamanca,1:1,2:2,2,2,4,D,24,"24,43,53,57"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-09-07,16:00,2025-09-07T16:00:00Z,Gimnastica Segoviana,UD Samano,0:0,3:0,3,0,3,H,53,"53,67,83"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-09-07,10:00,2025-09-07T10:00:00Z,Dep. Fabril,Burgos CF B,2:0,3:0,3,0,3,H,19,"19,36,72"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-09-07,16:00,2025-09-07T16:00:00Z,Langreo,Coruxo FC,0:0,1:1,1,1,2,D,52,"52,77"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-09-07,10:00,2025-09-07T10:00:00Z,Rayo Cantabria,Marino de Luanco,0:0,1:0,1,0,1,H,66,66
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-09-07,15:00,2025-09-07T15:00:00Z,UD Ourense,Valladolid Promesas,0:0,0:1,0,1,1,A,94,94
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-09-13,15:00,2025-09-13T15:00:00Z,UD Samano,Oviedo B,0:1,0:2,0,2,2,A,10,"10,87"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-09-13,16:00,2025-09-13T16:00:00Z,Marino de Luanco,Langreo,1:0,2:0,2,0,2,H,26,"26,57"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-09-14,15:00,2025-09-14T15:00:00Z,Numancia,Rayo Cantabria,1:1,2:1,2,1,3,H,24,"24,41,67"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-09-14,10:00,2025-09-14T10:00:00Z,Valladolid Promesas,Gimnastica Segoviana,2:2,2:2,2,2,4,D,4,"4,14,28,44"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-09-14,15:00,2025-09-14T15:00:00Z,Coruxo FC,Dep. Fabril,0:2,0:2,0,2,2,A,4,"4,12"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-09-14,15:00,2025-09-14T15:00:00Z,Sarriana,Lealtad,1:0,2:0,2,0,2,H,44,"44,100"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-09-14,10:00,2025-09-14T10:00:00Z,Burgos CF B,UD Ourense,0:1,1:1,1,1,2,D,20,"20,49"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-09-14,10:00,2025-09-14T10:00:00Z,Salamanca,Atl. Astorga,0:0,2:0,2,0,2,H,78,"78,91"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-09-14,16:00,2025-09-14T16:00:00Z,Real Avila,Bergantinos,1:1,2:1,2,1,3,H,3,"3,22,91"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-09-20,15:00,2025-09-20T15:00:00Z,Oviedo B,Valladolid Promesas,0:1,2:1,2,1,3,H,1,"1,81,91"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-09-20,16:00,2025-09-20T16:00:00Z,Atl. Astorga,Coruxo FC,0:1,0:2,0,2,2,A,28,"28,73"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-09-20,16:00,2025-09-20T16:00:00Z,Langreo,Real Avila,1:1,1:2,1,2,3,A,5,"5,45,51"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-09-21,15:00,2025-09-21T15:00:00Z,Bergantinos,Numancia,1:0,3:1,3,1,4,H,28,"28,61,84,90"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-09-21,15:00,2025-09-21T15:00:00Z,Dep. Fabril,Salamanca,1:1,2:1,2,1,3,H,32,"32,39,90"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-09-21,16:00,2025-09-21T16:00:00Z,Lealtad,UD Samano,0:1,2:2,2,2,4,D,29,"29,57,72,90"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-09-21,10:00,2025-09-21T10:00:00Z,Rayo Cantabria,Burgos CF B,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-09-21,15:00,2025-09-21T15:00:00Z,UD Ourense,Marino de Luanco,0:0,0:1,0,1,1,A,68,68
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-09-21,16:00,2025-09-21T16:00:00Z,Gimnastica Segoviana,Sarriana,0:0,1:0,1,0,1,H,85,85
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-09-27,16:00,2025-09-27T16:00:00Z,UD Samano,Sarriana,1:0,1:2,1,2,3,A,2,"2,56,89"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-09-27,15:00,2025-09-27T15:00:00Z,Burgos CF B,Langreo,0:0,1:1,1,1,2,D,70,"70,87"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-09-27,16:00,2025-09-27T16:00:00Z,Marino de Luanco,Bergantinos,1:0,1:1,1,1,2,D,40,"40,46"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-09-28,10:00,2025-09-28T10:00:00Z,Rayo Cantabria,Dep. Fabril,1:1,2:3,2,3,5,A,1,"1,10,71,79,98"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-09-28,15:00,2025-09-28T15:00:00Z,Real Avila,Lealtad,1:0,1:0,1,0,1,H,4,4
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-09-28,15:00,2025-09-28T15:00:00Z,Salamanca,UD Ourense,0:0,1:0,1,0,1,H,96,96
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-09-28,16:15,2025-09-28T16:15:00Z,Coruxo FC,Oviedo B,1:0,2:2,2,2,4,D,42,"42,51,74,89"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-09-28,15:00,2025-09-28T15:00:00Z,Numancia,Gimnastica Segoviana,0:0,1:0,1,0,1,H,94,94
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-09-28,10:30,2025-09-28T10:30:00Z,Valladolid Promesas,Atl. Astorga,0:2,1:3,1,3,4,A,16,"16,44,54,77"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-10-04,16:00,2025-10-04T16:00:00Z,Langreo,Rayo Cantabria,0:0,2:2,2,2,4,D,48,"48,50,60,95"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-10-04,15:30,2025-10-04T15:30:00Z,Atl. Astorga,Dep. Fabril,0:2,0:4,0,4,4,A,20,"20,24,57,77"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-10-05,15:00,2025-10-05T15:00:00Z,Sarriana,Numancia,1:1,4:2,4,2,6,H,14,"14,43,46,64,67,90"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-10-05,16:00,2025-10-05T16:00:00Z,Gimnastica Segoviana,Coruxo FC,0:0,2:0,2,0,2,H,73,"73,91"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-10-05,15:15,2025-10-05T15:15:00Z,Lealtad,Marino de Luanco,0:0,0:2,0,2,2,A,47,"47,55"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-10-05,14:30,2025-10-05T14:30:00Z,Oviedo B,Burgos CF B,4:0,5:2,5,2,7,H,8,"8,20,24,33,49,56,66"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-10-05,15:00,2025-10-05T15:00:00Z,UD Ourense,Real Avila,0:0,1:1,1,1,2,D,71,"71,90"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-10-05,15:00,2025-10-05T15:00:00Z,UD Samano,Salamanca,0:0,0:2,0,2,2,A,50,"50,94"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-10-05,15:00,2025-10-05T15:00:00Z,Bergantinos,Valladolid Promesas,0:0,1:0,1,0,1,H,67,67
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-10-11,14:30,2025-10-11T14:30:00Z,Rayo Cantabria,UD Ourense,0:0,1:1,1,1,2,D,58,"58,79"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-10-11,15:00,2025-10-11T15:00:00Z,Salamanca,Sarriana,0:1,2:1,2,1,3,H,14,"14,50,86"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-10-11,14:15,2025-10-11T14:15:00Z,Dep. Fabril,Langreo,1:0,2:0,2,0,2,H,38,"38,66"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-10-11,15:00,2025-10-11T15:00:00Z,Marino de Luanco,Gimnastica Segoviana,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-10-12,10:30,2025-10-12T10:30:00Z,Burgos CF B,Atl. Astorga,1:0,1:0,1,0,1,H,21,21
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-10-12,15:00,2025-10-12T15:00:00Z,Coruxo FC,Bergantinos,0:0,0:1,0,1,1,A,70,70
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-10-12,15:00,2025-10-12T15:00:00Z,Numancia,UD Samano,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-10-12,15:00,2025-10-12T15:00:00Z,Real Avila,Oviedo B,1:0,1:1,1,1,2,D,28,"28,95"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-10-12,10:00,2025-10-12T10:00:00Z,Valladolid Promesas,Lealtad,0:0,4:1,4,1,5,H,59,"59,79,92,94,98"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-10-18,16:00,2025-10-18T16:00:00Z,UD Ourense,Langreo,1:0,1:0,1,0,1,H,25,25
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-10-18,15:00,2025-10-18T15:00:00Z,UD Samano,Valladolid Promesas,0:0,2:1,2,1,3,H,58,"58,67,84"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-10-18,15:00,2025-10-18T15:00:00Z,Atl. Astorga,Rayo Cantabria,0:0,1:1,1,1,2,D,47,"47,83"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-10-18,14:15,2025-10-18T14:15:00Z,Oviedo B,Marino de Luanco,1:0,1:1,1,1,2,D,30,"30,57"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-10-19,15:00,2025-10-19T15:00:00Z,Bergantinos,Burgos CF B,2:2,4:2,4,2,6,H,5,"5,24,26,32,66,81"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-10-19,15:00,2025-10-19T15:00:00Z,Sarriana,Coruxo FC,1:2,1:2,1,2,3,A,34,"34,36,45"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-10-19,15:00,2025-10-19T15:00:00Z,Numancia,Salamanca,1:0,3:1,3,1,4,H,11,"11,48,71,94"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-10-19,14:45,2025-10-19T14:45:00Z,Lealtad,Dep. Fabril,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-10-19,16:00,2025-10-19T16:00:00Z,Gimnastica Segoviana,Real Avila,0:0,1:0,1,0,1,H,73,73
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-10-25,16:00,2025-10-25T16:00:00Z,Real Avila,UD Samano,2:0,3:2,3,2,5,H,11,"11,35,50,51,53"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-10-25,16:00,2025-10-25T16:00:00Z,Langreo,Atl. Astorga,0:0,1:0,1,0,1,H,56,56
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-10-25,15:00,2025-10-25T15:00:00Z,Marino de Luanco,Numancia,0:2,1:2,1,2,3,A,5,"5,13,56"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-10-25,14:30,2025-10-25T14:30:00Z,Dep. Fabril,Oviedo B,0:0,0:1,0,1,1,A,60,60
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-10-25,14:30,2025-10-25T14:30:00Z,Coruxo FC,UD Ourense,0:1,0:1,0,1,1,A,37,37
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-10-26,15:00,2025-10-26T15:00:00Z,Burgos CF B,Lealtad,1:1,2:2,2,2,4,D,20,"20,37,70,92"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-10-26,11:00,2025-10-26T11:00:00Z,Valladolid Promesas,Sarriana,1:0,3:0,3,0,3,H,36,"36,58,72"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-10-26,11:00,2025-10-26T11:00:00Z,Salamanca,Gimnastica Segoviana,0:1,1:2,1,2,3,A,6,"6,63,90"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-10-26,14:45,2025-10-26T14:45:00Z,Rayo Cantabria,Bergantinos,1:1,1:2,1,2,3,A,11,"11,43,59"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-11-01,15:30,2025-11-01T15:30:00Z,UD Ourense,Dep. Fabril,0:1,2:1,2,1,3,H,38,"38,53,55"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-11-02,16:00,2025-11-02T16:00:00Z,Gimnastica Segoviana,Burgos CF B,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-11-02,16:00,2025-11-02T16:00:00Z,Numancia,Valladolid Promesas,0:1,3:1,3,1,4,H,30,"30,54,59,88"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-11-02,15:00,2025-11-02T15:00:00Z,Oviedo B,Rayo Cantabria,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-11-02,11:00,2025-11-02T11:00:00Z,Lealtad,Atl. Astorga,1:1,1:2,1,2,3,A,13,"13,44,89"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-11-02,16:00,2025-11-02T16:00:00Z,UD Samano,Marino de Luanco,0:0,1:0,1,0,1,H,68,68
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-11-02,16:00,2025-11-02T16:00:00Z,Bergantinos,Langreo,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-11-02,16:00,2025-11-02T16:00:00Z,Sarriana,Real Avila,0:0,2:0,2,0,2,H,61,"61,84"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-11-02,16:00,2025-11-02T16:00:00Z,Salamanca,Coruxo FC,0:0,2:0,2,0,2,H,83,"83,90"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-11-08,14:30,2025-11-08T14:30:00Z,Rayo Cantabria,Gimnastica Segoviana,1:1,1:2,1,2,3,A,17,"17,32,90"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-11-08,15:30,2025-11-08T15:30:00Z,Atl. Astorga,UD Ourense,1:0,1:1,1,1,2,D,11,"11,90"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-11-09,16:00,2025-11-09T16:00:00Z,Real Avila,Numancia,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-11-09,16:00,2025-11-09T16:00:00Z,Marino de Luanco,Sarriana,1:0,1:1,1,1,2,D,35,"35,69"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-11-09,16:00,2025-11-09T16:00:00Z,Coruxo FC,Lealtad,0:0,1:0,1,0,1,H,91,91
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-11-09,11:00,2025-11-09T11:00:00Z,Dep. Fabril,Bergantinos,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-11-09,11:00,2025-11-09T11:00:00Z,Valladolid Promesas,Salamanca,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-11-09,15:00,2025-11-09T15:00:00Z,Burgos CF B,UD Samano,0:0,1:1,1,1,2,D,62,"62,90"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-11-09,16:00,2025-11-09T16:00:00Z,Langreo,Oviedo B,0:0,0:2,0,2,2,A,60,"60,84"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-11-15,16:00,2025-11-15T16:00:00Z,UD Samano,Dep. Fabril,0:3,0:5,0,5,5,A,24,"24,35,40,47,83"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-11-15,16:00,2025-11-15T16:00:00Z,Bergantinos,Atl. Astorga,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-11-15,15:00,2025-11-15T15:00:00Z,Oviedo B,UD Ourense,0:1,0:1,0,1,1,A,39,39
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-11-16,16:00,2025-11-16T16:00:00Z,Gimnastica Segoviana,Langreo,0:0,1:0,1,0,1,H,60,60
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-11-16,14:45,2025-11-16T14:45:00Z,Lealtad,Rayo Cantabria,1:0,1:0,1,0,1,H,16,16
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-11-16,16:00,2025-11-16T16:00:00Z,Sarriana,Burgos CF B,0:1,1:1,1,1,2,D,43,"43,78"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-11-16,16:00,2025-11-16T16:00:00Z,Salamanca,Real Avila,1:1,1:3,1,3,4,A,3,"3,45,48,50"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-11-16,16:00,2025-11-16T16:00:00Z,Numancia,Coruxo FC,0:0,1:2,1,2,3,A,64,"64,74,94"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-11-16,11:00,2025-11-16T11:00:00Z,Valladolid Promesas,Marino de Luanco,0:1,0:2,0,2,2,A,8,"8,94"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-11-22,15:30,2025-11-22T15:30:00Z,Burgos CF B,Numancia,0:0,0:1,0,1,1,A,94,94
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-11-22,16:00,2025-11-22T16:00:00Z,Atl. Astorga,Oviedo B,1:0,1:1,1,1,2,D,12,"12,83"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-11-22,15:00,2025-11-22T15:00:00Z,Rayo Cantabria,Sarriana,0:0,2:0,2,0,2,H,73,"73,76"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-11-23,17:00,2025-11-23T17:00:00Z,Langreo,Lealtad,3:0,4:0,4,0,4,H,8,"8,34,45,91"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-11-23,17:00,2025-11-23T17:00:00Z,Dep. Fabril,Gimnastica Segoviana,0:1,0:1,0,1,1,A,15,15
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-11-23,16:00,2025-11-23T16:00:00Z,Marino de Luanco,Salamanca,0:2,1:2,1,2,3,A,3,"3,37,58"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-11-23,16:00,2025-11-23T16:00:00Z,UD Ourense,Bergantinos,1:0,1:0,1,0,1,H,33,33
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-11-23,16:00,2025-11-23T16:00:00Z,Coruxo FC,UD Samano,2:0,4:1,4,1,5,H,20,"20,34,57,91,92"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-11-23,16:00,2025-11-23T16:00:00Z,Real Avila,Valladolid Promesas,1:0,2:2,2,2,4,D,27,"27,72,82,93"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-11-29,14:45,2025-11-29T14:45:00Z,Lealtad,UD Ourense,0:1,0:1,0,1,1,A,15,15
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-11-29,17:30,2025-11-29T17:30:00Z,UD Samano,Rayo Cantabria,0:1,1:1,1,1,2,D,4,"4,49"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-11-29,17:00,2025-11-29T17:00:00Z,Numancia,Langreo,1:1,3:1,3,1,4,H,18,"18,21,58,61"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-11-30,16:00,2025-11-30T16:00:00Z,Gimnastica Segoviana,Atl. Astorga,0:0,1:1,1,1,2,D,92,"92,95"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-11-30,11:00,2025-11-30T11:00:00Z,Valladolid Promesas,Coruxo FC,0:1,0:3,0,3,3,A,25,"25,75,88"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-11-30,16:00,2025-11-30T16:00:00Z,Marino de Luanco,Real Avila,0:0,1:0,1,0,1,H,47,47
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-11-30,16:00,2025-11-30T16:00:00Z,Bergantinos,Oviedo B,1:0,1:2,1,2,3,A,7,"7,66,89"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-11-30,16:00,2025-11-30T16:00:00Z,Sarriana,Dep. Fabril,1:0,1:1,1,1,2,D,29,"29,70"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-11-30,16:00,2025-11-30T16:00:00Z,Salamanca,Burgos CF B,2:0,3:1,3,1,4,H,25,"25,30,70,95"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-12-06,15:00,2025-12-06T15:00:00Z,Oviedo B,Lealtad,1:1,1:2,1,2,3,A,37,"37,41,63"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-12-06,15:30,2025-12-06T15:30:00Z,Atl. Astorga,UD Samano,1:0,3:0,3,0,3,H,24,"24,46,75"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-12-07,16:00,2025-12-07T16:00:00Z,Langreo,Sarriana,0:2,0:2,0,2,2,A,26,"26,47"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-12-07,16:00,2025-12-07T16:00:00Z,UD Ourense,Numancia,0:2,0:3,0,3,3,A,36,"36,45,64"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-12-07,11:00,2025-12-07T11:00:00Z,Bergantinos,Gimnastica Segoviana,3:0,3:1,3,1,4,H,3,"3,40,45,75"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-12-07,11:00,2025-12-07T11:00:00Z,Rayo Cantabria,Salamanca,0:0,1:1,1,1,2,D,73,"73,76"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-12-07,11:00,2025-12-07T11:00:00Z,Coruxo FC,Real Avila,0:1,1:1,1,1,2,D,7,"7,77"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-12-07,11:00,2025-12-07T11:00:00Z,Dep. Fabril,Marino de Luanco,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-12-07,14:45,2025-12-07T14:45:00Z,Burgos CF B,Valladolid Promesas,0:1,3:3,3,3,6,D,11,"11,54,70,75,79,87"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-12-13,17:15,2025-12-13T17:15:00Z,UD Samano,Langreo,1:2,1:2,1,2,3,A,3,"3,25,29"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-12-13,17:00,2025-12-13T17:00:00Z,Numancia,Dep. Fabril,,3:0,3,0,3,H,,
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-12-14,16:00,2025-12-14T16:00:00Z,Real Avila,Burgos CF B,1:0,2:1,2,1,3,H,32,"32,52,91"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-12-14,14:45,2025-12-14T14:45:00Z,Lealtad,Bergantinos,0:1,0:1,0,1,1,A,43,43
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-12-14,16:00,2025-12-14T16:00:00Z,Salamanca,Oviedo B,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-12-14,16:00,2025-12-14T16:00:00Z,Marino de Luanco,Coruxo FC,0:0,1:2,1,2,3,A,61,"61,80,84"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-12-14,16:00,2025-12-14T16:00:00Z,Sarriana,Atl. Astorga,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-12-14,11:00,2025-12-14T11:00:00Z,Gimnastica Segoviana,UD Ourense,2:0,2:0,2,0,2,H,21,"21,43"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-12-14,11:30,2025-12-14T11:30:00Z,Valladolid Promesas,Rayo Cantabria,1:0,1:1,1,1,2,D,31,"31,50"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-12-20,16:00,2025-12-20T16:00:00Z,Bergantinos,UD Samano,1:0,1:0,1,0,1,H,10,10
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-12-20,15:00,2025-12-20T15:00:00Z,Burgos CF B,Marino de Luanco,1:0,1:0,1,0,1,H,40,40
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-12-20,17:00,2025-12-20T17:00:00Z,Langreo,Valladolid Promesas,0:1,1:1,1,1,2,D,36,"36,72"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-12-20,14:45,2025-12-20T14:45:00Z,Lealtad,Salamanca,0:1,0:1,0,1,1,A,13,13
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-12-20,15:00,2025-12-20T15:00:00Z,Atl. Astorga,Numancia,0:0,1:0,1,0,1,H,60,60
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-12-21,11:00,2025-12-21T11:00:00Z,Oviedo B,Gimnastica Segoviana,1:0,3:0,3,0,3,H,33,"33,52,85"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-12-21,11:00,2025-12-21T11:00:00Z,Dep. Fabril,Real Avila,1:1,2:1,2,1,3,H,40,"40,44,69"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-12-21,14:30,2025-12-21T14:30:00Z,Rayo Cantabria,Coruxo FC,0:1,1:1,1,1,2,D,30,"30,73"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2025-12-21,16:00,2025-12-21T16:00:00Z,UD Ourense,Sarriana,0:0,1:0,1,0,1,H,52,52
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-01-04,11:00,2026-01-04T11:00:00Z,Numancia,Oviedo B,0:1,1:2,1,2,3,A,39,"39,60,89"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-01-04,16:00,2026-01-04T16:00:00Z,Salamanca,Langreo,1:0,1:1,1,1,2,D,9,"9,56"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-01-04,16:00,2026-01-04T16:00:00Z,Coruxo FC,Burgos CF B,2:0,5:1,5,1,6,H,25,"25,41,55,63,84,87"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-01-04,16:00,2026-01-04T16:00:00Z,Gimnastica Segoviana,Lealtad,1:1,2:1,2,1,3,H,12,"12,44,53"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-01-04,16:00,2026-01-04T16:00:00Z,Real Avila,Rayo Cantabria,2:1,3:3,3,3,6,D,34,"34,37,39,65,69,91"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-01-04,16:00,2026-01-04T16:00:00Z,Sarriana,Bergantinos,0:0,1:0,1,0,1,H,87,87
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-01-04,16:00,2026-01-04T16:00:00Z,UD Samano,UD Ourense,0:1,1:1,1,1,2,D,28,"28,87"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-01-04,11:00,2026-01-04T11:00:00Z,Valladolid Promesas,Dep. Fabril,0:2,0:4,0,4,4,A,11,"11,29,47,56"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-01-04,16:00,2026-01-04T16:00:00Z,Marino de Luanco,Atl. Astorga,0:1,0:1,0,1,1,A,47,47
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-01-10,15:30,2026-01-10T15:30:00Z,Atl. Astorga,Valladolid Promesas,0:2,1:4,1,4,5,A,5,"5,35,53,69,76"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-01-10,15:00,2026-01-10T15:00:00Z,Dep. Fabril,Coruxo FC,1:1,2:1,2,1,3,H,12,"12,19,93"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-01-11,15:00,2026-01-11T15:00:00Z,Burgos CF B,Gimnastica Segoviana,2:0,3:0,3,0,3,H,38,"38,40,66"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-01-11,11:30,2026-01-11T11:30:00Z,Rayo Cantabria,Numancia,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-01-11,16:00,2026-01-11T16:00:00Z,Langreo,Marino de Luanco,0:2,0:3,0,3,3,A,3,"3,44,90"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-01-11,15:00,2026-01-11T15:00:00Z,Lealtad,Sarriana,1:0,3:1,3,1,4,H,28,"28,57,65,73"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-01-11,16:00,2026-01-11T16:00:00Z,UD Ourense,Salamanca,1:0,1:0,1,0,1,H,44,44
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-01-11,16:00,2026-01-11T16:00:00Z,Bergantinos,Real Avila,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-01-11,11:00,2026-01-11T11:00:00Z,Oviedo B,UD Samano,1:0,3:0,3,0,3,H,45,"45,62,65"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-01-17,16:00,2026-01-17T16:00:00Z,UD Samano,Burgos CF B,0:1,1:2,1,2,3,A,29,"29,60,90"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-01-18,16:00,2026-01-18T16:00:00Z,Coruxo FC,Atl. Astorga,0:0,1:0,1,0,1,H,77,77
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-01-18,11:00,2026-01-18T11:00:00Z,Numancia,Bergantinos,2:1,2:1,2,1,3,H,7,"7,16,21"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-01-18,16:00,2026-01-18T16:00:00Z,Real Avila,UD Ourense,0:1,0:2,0,2,2,A,8,"8,66"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-01-18,16:00,2026-01-18T16:00:00Z,Sarriana,Oviedo B,0:1,0:1,0,1,1,A,37,37
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-01-18,16:00,2026-01-18T16:00:00Z,Salamanca,Valladolid Promesas,0:0,3:0,3,0,3,H,46,"46,51,80"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-01-18,16:00,2026-01-18T16:00:00Z,Marino de Luanco,Lealtad,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-01-18,16:00,2026-01-18T16:00:00Z,Gimnastica Segoviana,Rayo Cantabria,2:1,3:3,3,3,6,D,2,"2,19,44,48,55,81"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-01-18,16:00,2026-01-18T16:00:00Z,Langreo,Dep. Fabril,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-01-24,15:00,2026-01-24T15:00:00Z,Oviedo B,Coruxo FC,0:0,0:1,0,1,1,A,90,90
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-01-24,16:00,2026-01-24T16:00:00Z,Dep. Fabril,UD Samano,0:0,1:0,1,0,1,H,51,51
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-01-24,16:00,2026-01-24T16:00:00Z,Atl. Astorga,Salamanca,0:2,1:2,1,2,3,A,22,"22,32,94"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-01-25,15:30,2026-01-25T15:30:00Z,Burgos CF B,Sarriana,0:1,0:2,0,2,2,A,7,"7,85"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-01-25,16:00,2026-01-25T16:00:00Z,Bergantinos,Marino de Luanco,0:0,0:1,0,1,1,A,68,68
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-01-25,15:00,2026-01-25T15:00:00Z,Lealtad,Real Avila,0:1,0:1,0,1,1,A,38,38
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-01-25,11:00,2026-01-25T11:00:00Z,Rayo Cantabria,Langreo,0:0,1:2,1,2,3,A,59,"59,81,89"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-01-25,12:00,2026-01-25T12:00:00Z,Valladolid Promesas,UD Ourense,1:1,2:3,2,3,5,A,26,"26,32,57,71,77"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-01-25,16:00,2026-01-25T16:00:00Z,Gimnastica Segoviana,Numancia,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-01-31,17:00,2026-01-31T17:00:00Z,Langreo,Bergantinos,0:1,0:1,0,1,1,A,33,33
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-02-01,16:00,2026-02-01T16:00:00Z,Real Avila,Atl. Astorga,1:1,2:4,2,4,6,A,5,"5,10,56,64,68,91"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-02-01,11:00,2026-02-01T11:00:00Z,Numancia,Lealtad,0:1,0:1,0,1,1,A,29,29
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-02-01,16:00,2026-02-01T16:00:00Z,UD Samano,Gimnastica Segoviana,0:1,0:1,0,1,1,A,12,12
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-02-01,16:00,2026-02-01T16:00:00Z,UD Ourense,Burgos CF B,0:0,1:1,1,1,2,D,55,"55,72"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-02-01,16:00,2026-02-01T16:00:00Z,Sarriana,Valladolid Promesas,0:2,2:3,2,3,5,A,28,"28,37,53,74,94"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-02-01,16:00,2026-02-01T16:00:00Z,Coruxo FC,Salamanca,1:0,1:0,1,0,1,H,13,13
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-02-01,15:45,2026-02-01T15:45:00Z,Oviedo B,Dep. Fabril,1:0,1:1,1,1,2,D,5,"5,77"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-02-01,16:00,2026-02-01T16:00:00Z,Marino de Luanco,Rayo Cantabria,0:0,1:1,1,1,2,D,68,"68,87"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-02-07,15:30,2026-02-07T15:30:00Z,Valladolid Promesas,Real Avila,1:1,7:2,7,2,9,H,35,"35,47,47,51,60,73,79,90,97"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-02-07,16:00,2026-02-07T16:00:00Z,Dep. Fabril,Sarriana,1:1,2:1,2,1,3,H,16,"16,46,91"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-02-07,16:00,2026-02-07T16:00:00Z,Atl. Astorga,Bergantinos,1:0,3:0,3,0,3,H,35,"35,70,76"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-02-07,18:00,2026-02-07T18:00:00Z,Burgos CF B,Oviedo B,1:1,1:2,1,2,3,A,8,"8,40,86"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-02-08,11:00,2026-02-08T11:00:00Z,Rayo Cantabria,UD Samano,2:0,7:0,7,0,7,H,3,"3,43,50,53,61,74,85"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-02-08,16:00,2026-02-08T16:00:00Z,Salamanca,Numancia,1:1,1:1,1,1,2,D,5,"5,11"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-02-08,16:00,2026-02-08T16:00:00Z,UD Ourense,Coruxo FC,0:1,1:1,1,1,2,D,31,"31,95"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-02-08,15:00,2026-02-08T15:00:00Z,Lealtad,Langreo,0:0,1:1,1,1,2,D,56,"56,76"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-02-14,15:15,2026-02-14T15:15:00Z,Oviedo B,Atl. Astorga,1:0,1:0,1,0,1,H,39,39
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-02-14,17:00,2026-02-14T17:00:00Z,Langreo,Burgos CF B,0:1,2:1,2,1,3,H,44,"44,66,91"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-02-15,16:00,2026-02-15T16:00:00Z,UD Samano,Lealtad,0:1,0:2,0,2,2,A,24,"24,51"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-02-15,16:00,2026-02-15T16:00:00Z,Marino de Luanco,Dep. Fabril,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-02-15,16:00,2026-02-15T16:00:00Z,Bergantinos,Rayo Cantabria,1:2,3:4,3,4,7,A,5,"5,10,37,57,64,74,93"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-02-15,16:00,2026-02-15T16:00:00Z,Coruxo FC,Valladolid Promesas,0:0,0:2,0,2,2,A,57,"57,72"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-02-15,11:00,2026-02-15T11:00:00Z,Sarriana,Gimnastica Segoviana,1:0,1:2,1,2,3,A,8,"8,75,89"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-02-15,11:00,2026-02-15T11:00:00Z,Numancia,UD Ourense,1:0,2:1,2,1,3,H,13,"13,78,86"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-02-15,16:00,2026-02-15T16:00:00Z,Real Avila,Salamanca,1:0,1:2,1,2,3,A,44,"44,65,87"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-02-21,16:30,2026-02-21T16:30:00Z,Burgos CF B,Real Avila,1:0,1:2,1,2,3,A,45,"45,49,66"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-02-21,15:15,2026-02-21T15:15:00Z,Atl. Astorga,Langreo,1:0,1:0,1,0,1,H,37,37
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-02-22,11:00,2026-02-22T11:00:00Z,Dep. Fabril,Numancia,2:0,2:1,2,1,3,H,39,"39,42,51"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-02-22,15:45,2026-02-22T15:45:00Z,Lealtad,Oviedo B,0:0,1:2,1,2,3,A,57,"57,85,88"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-02-22,16:00,2026-02-22T16:00:00Z,UD Ourense,Rayo Cantabria,2:3,3:3,3,3,6,D,12,"12,16,32,39,47,72"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-02-22,16:00,2026-02-22T16:00:00Z,Salamanca,Marino de Luanco,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-02-22,11:00,2026-02-22T11:00:00Z,Valladolid Promesas,UD Samano,1:1,2:2,2,2,4,D,14,"14,41,54,86"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-02-22,11:00,2026-02-22T11:00:00Z,Gimnastica Segoviana,Bergantinos,1:1,1:1,1,1,2,D,31,"31,34"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-02-22,11:00,2026-02-22T11:00:00Z,Coruxo FC,Sarriana,0:0,1:0,1,0,1,H,96,96
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-02-28,17:00,2026-02-28T17:00:00Z,UD Samano,Atl. Astorga,1:3,1:3,1,3,4,A,3,"3,19,28,37"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-02-28,17:00,2026-02-28T17:00:00Z,Marino de Luanco,Valladolid Promesas,0:0,1:0,1,0,1,H,77,77
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-02-28,17:00,2026-02-28T17:00:00Z,Real Avila,Coruxo FC,2:1,2:1,2,1,3,H,4,"4,28,37"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-02-28,17:00,2026-02-28T17:00:00Z,Langreo,Gimnastica Segoviana,0:0,1:0,1,0,1,H,52,52
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-03-01,16:00,2026-03-01T16:00:00Z,Numancia,Burgos CF B,1:0,2:0,2,0,2,H,39,"39,92"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-03-01,11:00,2026-03-01T11:00:00Z,Oviedo B,Salamanca,5:0,5:2,5,2,7,H,8,"8,15,23,27,48,59,71"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-03-01,16:00,2026-03-01T16:00:00Z,Sarriana,UD Ourense,2:0,3:1,3,1,4,H,10,"10,28,75,81"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-03-01,15:00,2026-03-01T15:00:00Z,Rayo Cantabria,Lealtad,0:0,1:0,1,0,1,H,47,47
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-03-01,16:00,2026-03-01T16:00:00Z,Bergantinos,Dep. Fabril,1:0,2:2,2,2,4,D,9,"9,54,81,95"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-03-04,17:00,2026-03-04T17:00:00Z,Gimnastica Segoviana,Marino de Luanco,2:1,3:2,3,2,5,H,10,"10,27,37,47,85"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-03-07,17:00,2026-03-07T17:00:00Z,Real Avila,Sarriana,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-03-07,16:00,2026-03-07T16:00:00Z,Dep. Fabril,Rayo Cantabria,1:1,2:1,2,1,3,H,15,"15,39,91"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-03-07,16:00,2026-03-07T16:00:00Z,Atl. Astorga,Marino de Luanco,2:0,3:0,3,0,3,H,11,"11,38,60"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-03-07,16:00,2026-03-07T16:00:00Z,Valladolid Promesas,Numancia,0:1,1:1,1,1,2,D,4,"4,97"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-03-08,16:00,2026-03-08T16:00:00Z,Burgos CF B,Bergantinos,0:0,1:0,1,0,1,H,67,67
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-03-08,16:00,2026-03-08T16:00:00Z,Salamanca,UD Samano,4:0,5:1,5,1,6,H,19,"19,30,35,38,50,79"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-03-08,16:00,2026-03-08T16:00:00Z,Coruxo FC,Langreo,1:1,1:2,1,2,3,A,27,"27,44,84"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-03-08,15:00,2026-03-08T15:00:00Z,Lealtad,Gimnastica Segoviana,0:0,1:0,1,0,1,H,73,73
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-03-08,16:00,2026-03-08T16:00:00Z,UD Ourense,Oviedo B,1:0,3:0,3,0,3,H,31,"31,76,81"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-03-14,18:00,2026-03-14T18:00:00Z,Gimnastica Segoviana,Dep. Fabril,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-03-14,17:15,2026-03-14T17:15:00Z,UD Samano,Coruxo FC,0:0,2:1,2,1,3,H,46,"46,61,90"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-03-15,11:00,2026-03-15T11:00:00Z,Rayo Cantabria,Valladolid Promesas,2:1,4:1,4,1,5,H,11,"11,35,44,80,89"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-03-15,16:00,2026-03-15T16:00:00Z,Langreo,UD Ourense,1:0,1:0,1,0,1,H,2,2
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-03-15,16:00,2026-03-15T16:00:00Z,Marino de Luanco,Burgos CF B,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-03-15,16:00,2026-03-15T16:00:00Z,Numancia,Atl. Astorga,0:1,0:1,0,1,1,A,7,7
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-03-15,16:00,2026-03-15T16:00:00Z,Bergantinos,Lealtad,1:0,3:0,3,0,3,H,22,"22,80,90"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-03-15,16:00,2026-03-15T16:00:00Z,Sarriana,Salamanca,1:0,1:0,1,0,1,H,36,36
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-03-15,11:00,2026-03-15T11:00:00Z,Oviedo B,Real Avila,0:1,0:2,0,2,2,A,28,"28,62"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-03-21,17:00,2026-03-21T17:00:00Z,Real Avila,Marino de Luanco,0:0,2:1,2,1,3,H,52,"52,66,83"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-03-21,16:15,2026-03-21T16:15:00Z,Burgos CF B,Rayo Cantabria,2:2,4:4,4,4,8,D,14,"14,32,35,43,60,88,92,98"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-03-21,16:00,2026-03-21T16:00:00Z,Atl. Astorga,Gimnastica Segoviana,1:1,2:2,2,2,4,D,29,"29,33,55,59"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-03-21,17:00,2026-03-21T17:00:00Z,Sarriana,Langreo,1:1,1:1,1,1,2,D,7,"7,42"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-03-22,11:00,2026-03-22T11:00:00Z,Coruxo FC,Numancia,0:1,1:1,1,1,2,D,26,"26,53"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-03-22,16:00,2026-03-22T16:00:00Z,Salamanca,Bergantinos,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-03-22,16:00,2026-03-22T16:00:00Z,UD Ourense,UD Samano,2:1,3:1,3,1,4,H,5,"5,7,40,47"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-03-22,11:00,2026-03-22T11:00:00Z,Valladolid Promesas,Oviedo B,1:2,2:2,2,2,4,D,5,"5,35,38,63"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-03-22,16:00,2026-03-22T16:00:00Z,Dep. Fabril,Lealtad,2:1,3:1,3,1,4,H,8,"8,37,45,49"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-03-28,17:00,2026-03-28T17:00:00Z,Langreo,Salamanca,0:0,1:0,1,0,1,H,63,63
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-03-28,16:00,2026-03-28T16:00:00Z,UD Samano,Real Avila,0:1,0:4,0,4,4,A,18,"18,62,65,70"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-03-29,16:00,2026-03-29T16:00:00Z,Marino de Luanco,UD Ourense,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-03-29,15:00,2026-03-29T15:00:00Z,Numancia,Sarriana,1:0,2:2,2,2,4,D,24,"24,83,87,98"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-03-29,15:00,2026-03-29T15:00:00Z,Gimnastica Segoviana,Valladolid Promesas,1:1,1:2,1,2,3,A,25,"25,42,59"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-03-29,15:00,2026-03-29T15:00:00Z,Bergantinos,Coruxo FC,0:1,0:1,0,1,1,A,31,31
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-03-29,15:00,2026-03-29T15:00:00Z,Dep. Fabril,Atl. Astorga,2:0,3:0,3,0,3,H,37,"37,41,76"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-03-29,10:30,2026-03-29T10:30:00Z,Rayo Cantabria,Oviedo B,0:0,1:0,1,0,1,H,85,85
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-03-29,16:00,2026-03-29T16:00:00Z,Lealtad,Burgos CF B,0:0,0:2,0,2,2,A,50,"50,56"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-04-04,14:30,2026-04-04T14:30:00Z,Oviedo B,Numancia,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-04-04,15:00,2026-04-04T15:00:00Z,Atl. Astorga,Lealtad,0:3,3:4,3,4,7,A,33,"33,40,45,58,60,66,72"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-04-04,16:00,2026-04-04T16:00:00Z,Sarriana,UD Samano,2:0,4:0,4,0,4,H,3,"3,38,48,92"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-04-05,16:15,2026-04-05T16:15:00Z,Coruxo FC,Marino de Luanco,1:1,1:2,1,2,3,A,5,"5,22,72"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-04-05,10:00,2026-04-05T10:00:00Z,Valladolid Promesas,Bergantinos,2:1,3:4,3,4,7,A,19,"19,30,42,67,73,81,96"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-04-05,16:00,2026-04-05T16:00:00Z,UD Ourense,Gimnastica Segoviana,0:0,1:0,1,0,1,H,93,93
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-04-05,15:00,2026-04-05T15:00:00Z,Burgos CF B,Dep. Fabril,1:2,1:4,1,4,5,A,8,"8,18,34,51,90"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-04-05,15:00,2026-04-05T15:00:00Z,Salamanca,Rayo Cantabria,0:1,1:2,1,2,3,A,45,"45,65,80"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-04-05,15:00,2026-04-05T15:00:00Z,Real Avila,Langreo,1:1,1:2,1,2,3,A,1,"1,41,90"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-04-12,15:00,2026-04-12T15:00:00Z,Burgos CF B,Coruxo FC,1:0,1:0,1,0,1,H,43,43
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-04-12,16:15,2026-04-12T16:15:00Z,Bergantinos,Sarriana,0:1,0:1,0,1,1,A,7,7
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-04-12,16:00,2026-04-12T16:00:00Z,Gimnastica Segoviana,Salamanca,0:1,0:1,0,1,1,A,10,10
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-04-12,10:30,2026-04-12T10:30:00Z,Rayo Cantabria,Atl. Astorga,1:1,3:2,3,2,5,H,6,"6,24,66,73,86"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-04-12,15:00,2026-04-12T15:00:00Z,Numancia,Real Avila,0:0,2:1,2,1,3,H,47,"47,60,94"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-04-12,15:00,2026-04-12T15:00:00Z,Marino de Luanco,Oviedo B,1:0,1:1,1,1,2,D,43,"43,86"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-04-12,16:00,2026-04-12T16:00:00Z,Lealtad,Valladolid Promesas,0:2,2:3,2,3,5,A,12,"12,40,75,85,94"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-04-12,15:00,2026-04-12T15:00:00Z,Langreo,UD Samano,3:0,4:1,4,1,5,H,3,"3,25,44,74,90"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-04-12,10:00,2026-04-12T10:00:00Z,Dep. Fabril,UD Ourense,1:0,3:0,3,0,3,H,39,"39,51,86"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-04-18,15:30,2026-04-18T15:30:00Z,Atl. Astorga,Burgos CF B,0:0,0:0,0,0,0,D,,
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-04-18,15:30,2026-04-18T15:30:00Z,Oviedo B,Bergantinos,0:1,1:2,1,2,3,A,43,"43,80,90"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-04-19,10:00,2026-04-19T10:00:00Z,Valladolid Promesas,Langreo,2:0,3:0,3,0,3,H,20,"20,32,68"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-04-19,15:00,2026-04-19T15:00:00Z,Real Avila,Gimnastica Segoviana,0:0,2:1,2,1,3,H,58,"58,85,90"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-04-19,16:00,2026-04-19T16:00:00Z,UD Ourense,Lealtad,3:1,3:1,3,1,4,H,1,"1,3,33,46"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-04-19,16:00,2026-04-19T16:00:00Z,Sarriana,Marino de Luanco,0:0,0:1,0,1,1,A,85,85
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-04-19,15:00,2026-04-19T15:00:00Z,Salamanca,Dep. Fabril,0:1,0:1,0,1,1,A,28,28
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-04-19,16:00,2026-04-19T16:00:00Z,Coruxo FC,Rayo Cantabria,2:0,3:1,3,1,4,H,5,"5,42,72,79"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-04-19,15:00,2026-04-19T15:00:00Z,UD Samano,Numancia,0:2,0:3,0,3,3,A,9,"9,36,52"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-04-26,10:00,2026-04-26T10:00:00Z,Marino de Luanco,UD Samano,3:1,4:1,4,1,5,H,15,"15,30,38,42,76"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-04-26,10:00,2026-04-26T10:00:00Z,Bergantinos,UD Ourense,1:1,1:3,1,3,4,A,12,"12,45,47,60"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-04-26,10:00,2026-04-26T10:00:00Z,Atl. Astorga,Sarriana,0:0,1:0,1,0,1,H,90,90
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-04-26,10:00,2026-04-26T10:00:00Z,Rayo Cantabria,Real Avila,2:0,4:1,4,1,5,H,4,"4,39,65,69,90"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-04-26,10:00,2026-04-26T10:00:00Z,Burgos CF B,Salamanca,0:0,2:1,2,1,3,H,57,"57,78,90"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-04-26,10:00,2026-04-26T10:00:00Z,Lealtad,Coruxo FC,0:0,2:2,2,2,4,D,57,"57,65,67,90"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-04-26,10:00,2026-04-26T10:00:00Z,Dep. Fabril,Valladolid Promesas,0:0,0:1,0,1,1,A,65,65
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-04-26,10:00,2026-04-26T10:00:00Z,Gimnastica Segoviana,Oviedo B,1:0,1:0,1,0,1,H,22,22
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-04-26,10:00,2026-04-26T10:00:00Z,Langreo,Numancia,1:0,1:1,1,1,2,D,25,"25,63"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-05-03,10:00,2026-05-03T10:00:00Z,Coruxo FC,Gimnastica Segoviana,1:0,3:1,3,1,4,H,15,"15,73,87,90"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-05-03,10:00,2026-05-03T10:00:00Z,Numancia,Marino de Luanco,1:0,1:0,1,0,1,H,1,1
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-05-03,10:00,2026-05-03T10:00:00Z,Real Avila,Dep. Fabril,0:1,0:4,0,4,4,A,33,"33,68,71,80"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-05-03,10:00,2026-05-03T10:00:00Z,Sarriana,Rayo Cantabria,1:2,3:4,3,4,7,A,9,"9,27,28,60,64,77,85"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-05-03,10:00,2026-05-03T10:00:00Z,UD Ourense,Atl. Astorga,0:0,1:1,1,1,2,D,47,"47,79"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-05-03,10:00,2026-05-03T10:00:00Z,UD Samano,Bergantinos,0:0,0:5,0,5,5,A,59,"59,64,68,79,86"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-05-03,10:00,2026-05-03T10:00:00Z,Oviedo B,Langreo,0:0,3:2,3,2,5,H,69,"69,71,76,95,96"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-05-03,10:00,2026-05-03T10:00:00Z,Valladolid Promesas,Burgos CF B,1:0,2:0,2,0,2,H,3,"3,90"
+segunda1,Segunda Division B - Group 1,Spain,2025-2026,2026-05-03,10:00,2026-05-03T10:00:00Z,Salamanca,Lealtad,1:0,2:1,2,1,3,H,42,"42,71,72"

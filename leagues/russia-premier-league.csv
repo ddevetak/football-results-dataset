@@ -1,0 +1,725 @@
+league,league_name,country,season,match_date,time,kickoff_utc,home_team,away_team,ht_result,ft_result,home_goals,away_goals,total_goals,result,first_goal_time,all_goal_times
+russia,Premier League,Russia,2023-2024,2023-07-21,16:00,2023-07-21T16:00:00Z,Dynamo Moscow,Krasnodar,0:2,1:3,1,3,4,A,27,"27,35,53,61"
+russia,Premier League,Russia,2023-2024,2023-07-22,12:15,2023-07-22T12:15:00Z,Pari NN,Zenit,0:0,0:2,0,2,2,A,57,"57,83"
+russia,Premier League,Russia,2023-2024,2023-07-22,14:30,2023-07-22T14:30:00Z,Lokomotiv Moscow,Rubin Kazan,1:1,2:2,2,2,4,D,3,"3,23,58,88"
+russia,Premier League,Russia,2023-2024,2023-07-22,10:00,2023-07-22T10:00:00Z,Ural,CSKA Moscow,1:0,2:1,2,1,3,H,21,"21,54,62"
+russia,Premier League,Russia,2023-2024,2023-07-22,17:00,2023-07-22T17:00:00Z,Akhmat Grozny,Krylya Sovetov,0:1,1:2,1,2,3,A,13,"13,85,95"
+russia,Premier League,Russia,2023-2024,2023-07-23,17:00,2023-07-23T17:00:00Z,FK Rostov,Fakel Voronezh,1:1,2:1,2,1,3,H,17,"17,39,56"
+russia,Premier League,Russia,2023-2024,2023-07-23,17:00,2023-07-23T17:00:00Z,Sochi,Baltika,1:0,2:0,2,0,2,H,6,"6,83"
+russia,Premier League,Russia,2023-2024,2023-07-23,14:30,2023-07-23T14:30:00Z,Spartak Moscow,Orenburg,1:0,3:2,3,2,5,H,46,"46,51,67,76,91"
+russia,Premier League,Russia,2023-2024,2023-07-29,17:00,2023-07-29T17:00:00Z,FK Rostov,Zenit,0:1,1:1,1,1,2,D,43,"43,93"
+russia,Premier League,Russia,2023-2024,2023-07-29,12:00,2023-07-29T12:00:00Z,Krylya Sovetov,Dynamo Moscow,1:3,3:3,3,3,6,D,8,"8,30,35,39,74,91"
+russia,Premier League,Russia,2023-2024,2023-07-29,14:30,2023-07-29T14:30:00Z,Ural,Pari NN,0:0,0:0,0,0,0,D,,
+russia,Premier League,Russia,2023-2024,2023-07-30,17:00,2023-07-30T17:00:00Z,Akhmat Grozny,CSKA Moscow,2:2,2:3,2,3,5,A,13,"13,27,46,56,79"
+russia,Premier League,Russia,2023-2024,2023-07-30,12:00,2023-07-30T12:00:00Z,Rubin Kazan,Orenburg,1:0,1:1,1,1,2,D,35,"35,81"
+russia,Premier League,Russia,2023-2024,2023-07-30,17:00,2023-07-30T17:00:00Z,Krasnodar,Sochi,1:0,2:0,2,0,2,H,46,"46,94"
+russia,Premier League,Russia,2023-2024,2023-07-30,14:30,2023-07-30T14:30:00Z,Fakel Voronezh,Lokomotiv Moscow,1:1,1:4,1,4,5,A,12,"12,33,60,67,89"
+russia,Premier League,Russia,2023-2024,2023-07-31,16:30,2023-07-31T16:30:00Z,Spartak Moscow,Baltika,1:0,2:1,2,1,3,H,43,"43,84,90"
+russia,Premier League,Russia,2023-2024,2023-08-04,17:00,2023-08-04T17:00:00Z,Krasnodar,Pari NN,1:0,1:0,1,0,1,H,30,30
+russia,Premier League,Russia,2023-2024,2023-08-05,14:30,2023-08-05T14:30:00Z,Rubin Kazan,Spartak Moscow,1:1,1:4,1,4,5,A,19,"19,39,59,68,73"
+russia,Premier League,Russia,2023-2024,2023-08-05,14:30,2023-08-05T14:30:00Z,Orenburg,Ural,0:2,0:2,0,2,2,A,21,"21,36"
+russia,Premier League,Russia,2023-2024,2023-08-05,17:00,2023-08-05T17:00:00Z,CSKA Moscow,Lokomotiv Moscow,2:0,4:1,4,1,5,H,29,"29,31,55,62,63"
+russia,Premier League,Russia,2023-2024,2023-08-05,12:00,2023-08-05T12:00:00Z,Krylya Sovetov,FK Rostov,3:1,5:1,5,1,6,H,4,"4,10,22,35,73,97"
+russia,Premier League,Russia,2023-2024,2023-08-06,17:00,2023-08-06T17:00:00Z,Sochi,Akhmat Grozny,1:2,1:2,1,2,3,A,36,"36,42,48"
+russia,Premier League,Russia,2023-2024,2023-08-06,16:00,2023-08-06T16:00:00Z,Zenit,Dynamo Moscow,1:2,2:3,2,3,5,A,2,"2,10,33,90,96"
+russia,Premier League,Russia,2023-2024,2023-08-06,14:30,2023-08-06T14:30:00Z,Baltika,Fakel Voronezh,1:1,2:1,2,1,3,H,8,"8,14,48"
+russia,Premier League,Russia,2023-2024,2023-08-11,15:00,2023-08-11T15:00:00Z,Ural,Spartak Moscow,1:0,3:2,3,2,5,H,47,"47,53,81,90,94"
+russia,Premier League,Russia,2023-2024,2023-08-12,17:00,2023-08-12T17:00:00Z,FK Rostov,Rubin Kazan,0:0,3:0,3,0,3,H,52,"52,78,88"
+russia,Premier League,Russia,2023-2024,2023-08-12,14:30,2023-08-12T14:30:00Z,Orenburg,Krasnodar,0:0,0:2,0,2,2,A,67,"67,89"
+russia,Premier League,Russia,2023-2024,2023-08-12,12:00,2023-08-12T12:00:00Z,Lokomotiv Moscow,Krylya Sovetov,0:0,1:1,1,1,2,D,86,"86,93"
+russia,Premier League,Russia,2023-2024,2023-08-13,17:00,2023-08-13T17:00:00Z,CSKA Moscow,Sochi,0:0,3:1,3,1,4,H,51,"51,78,89,94"
+russia,Premier League,Russia,2023-2024,2023-08-13,12:00,2023-08-13T12:00:00Z,Dynamo Moscow,Baltika,0:0,2:0,2,0,2,H,55,"55,75"
+russia,Premier League,Russia,2023-2024,2023-08-13,14:30,2023-08-13T14:30:00Z,Zenit,Fakel Voronezh,1:0,2:0,2,0,2,H,16,"16,98"
+russia,Premier League,Russia,2023-2024,2023-08-14,16:30,2023-08-14T16:30:00Z,Pari NN,Akhmat Grozny,2:0,2:0,2,0,2,H,1,"1,39"
+russia,Premier League,Russia,2023-2024,2023-08-18,16:30,2023-08-18T16:30:00Z,Rubin Kazan,Krylya Sovetov,2:1,2:1,2,1,3,H,11,"11,15,41"
+russia,Premier League,Russia,2023-2024,2023-08-19,17:00,2023-08-19T17:00:00Z,Sochi,FK Rostov,2:0,4:0,4,0,4,H,16,"16,28,69,78"
+russia,Premier League,Russia,2023-2024,2023-08-19,16:30,2023-08-19T16:30:00Z,Krasnodar,Lokomotiv Moscow,0:0,1:1,1,1,2,D,47,"47,98"
+russia,Premier League,Russia,2023-2024,2023-08-19,12:00,2023-08-19T12:00:00Z,Dynamo Moscow,CSKA Moscow,0:1,2:1,2,1,3,H,6,"6,46,83"
+russia,Premier League,Russia,2023-2024,2023-08-19,14:30,2023-08-19T14:30:00Z,Baltika,Ural,0:0,0:1,0,1,1,A,49,49
+russia,Premier League,Russia,2023-2024,2023-08-20,16:30,2023-08-20T16:30:00Z,Spartak Moscow,Zenit,0:1,1:3,1,3,4,A,32,"32,73,81,94"
+russia,Premier League,Russia,2023-2024,2023-08-20,14:30,2023-08-20T14:30:00Z,Fakel Voronezh,Pari NN,0:0,2:0,2,0,2,H,75,"75,92"
+russia,Premier League,Russia,2023-2024,2023-08-20,17:00,2023-08-20T17:00:00Z,Akhmat Grozny,Orenburg,3:0,4:0,4,0,4,H,9,"9,24,35,87"
+russia,Premier League,Russia,2023-2024,2023-08-25,17:00,2023-08-25T17:00:00Z,Fakel Voronezh,Krasnodar,0:0,0:0,0,0,0,D,,
+russia,Premier League,Russia,2023-2024,2023-08-25,14:30,2023-08-25T14:30:00Z,Orenburg,CSKA Moscow,0:0,1:1,1,1,2,D,49,"49,70"
+russia,Premier League,Russia,2023-2024,2023-08-26,14:30,2023-08-26T14:30:00Z,Rubin Kazan,Dynamo Moscow,1:0,2:2,2,2,4,D,46,"46,59,74,95"
+russia,Premier League,Russia,2023-2024,2023-08-26,12:00,2023-08-26T12:00:00Z,Zenit,Ural,3:0,4:0,4,0,4,H,8,"8,30,46,68"
+russia,Premier League,Russia,2023-2024,2023-08-26,16:30,2023-08-26T16:30:00Z,Spartak Moscow,Akhmat Grozny,0:0,0:0,0,0,0,D,,
+russia,Premier League,Russia,2023-2024,2023-08-26,17:00,2023-08-26T17:00:00Z,Pari NN,FK Rostov,0:0,1:0,1,0,1,H,60,60
+russia,Premier League,Russia,2023-2024,2023-08-27,17:00,2023-08-27T17:00:00Z,Sochi,Lokomotiv Moscow,0:0,0:1,0,1,1,A,57,57
+russia,Premier League,Russia,2023-2024,2023-08-27,14:30,2023-08-27T14:30:00Z,Krylya Sovetov,Baltika,0:0,2:1,2,1,3,H,52,"52,89,91"
+russia,Premier League,Russia,2023-2024,2023-09-02,12:15,2023-09-02T12:15:00Z,Pari NN,Rubin Kazan,2:0,2:1,2,1,3,H,16,"16,28,50"
+russia,Premier League,Russia,2023-2024,2023-09-02,14:30,2023-09-02T14:30:00Z,Krylya Sovetov,Fakel Voronezh,1:0,3:0,3,0,3,H,28,"28,66,70"
+russia,Premier League,Russia,2023-2024,2023-09-02,17:00,2023-09-02T17:00:00Z,Krasnodar,Spartak Moscow,1:0,2:0,2,0,2,H,40,"40,84"
+russia,Premier League,Russia,2023-2024,2023-09-02,10:00,2023-09-02T10:00:00Z,Ural,Akhmat Grozny,0:1,0:1,0,1,1,A,44,44
+russia,Premier League,Russia,2023-2024,2023-09-03,12:15,2023-09-03T12:15:00Z,Lokomotiv Moscow,Baltika,3:0,3:2,3,2,5,H,9,"9,17,34,50,65"
+russia,Premier League,Russia,2023-2024,2023-09-03,10:00,2023-09-03T10:00:00Z,Orenburg,Sochi,0:0,3:0,3,0,3,H,55,"55,58,96"
+russia,Premier League,Russia,2023-2024,2023-09-03,17:00,2023-09-03T17:00:00Z,FK Rostov,Dynamo Moscow,0:2,1:2,1,2,3,A,10,"10,42,90"
+russia,Premier League,Russia,2023-2024,2023-09-03,14:30,2023-09-03T14:30:00Z,CSKA Moscow,Zenit,1:0,1:1,1,1,2,D,4,"4,88"
+russia,Premier League,Russia,2023-2024,2023-09-15,16:00,2023-09-15T16:00:00Z,Dynamo Moscow,Pari NN,1:0,1:1,1,1,2,D,8,"8,88"
+russia,Premier League,Russia,2023-2024,2023-09-16,13:30,2023-09-16T13:30:00Z,Akhmat Grozny,Krasnodar,1:1,1:1,1,1,2,D,3,"3,40"
+russia,Premier League,Russia,2023-2024,2023-09-16,18:15,2023-09-16T18:15:00Z,Baltika,FK Rostov,0:2,2:2,2,2,4,D,16,"16,43,86,91"
+russia,Premier League,Russia,2023-2024,2023-09-16,16:00,2023-09-16T16:00:00Z,Spartak Moscow,Sochi,0:0,1:0,1,0,1,H,91,91
+russia,Premier League,Russia,2023-2024,2023-09-16,11:00,2023-09-16T11:00:00Z,CSKA Moscow,Krylya Sovetov,1:2,2:2,2,2,4,D,2,"2,22,32,75"
+russia,Premier League,Russia,2023-2024,2023-09-17,16:00,2023-09-17T16:00:00Z,Lokomotiv Moscow,Orenburg,0:0,0:2,0,2,2,A,85,"85,94"
+russia,Premier League,Russia,2023-2024,2023-09-17,13:30,2023-09-17T13:30:00Z,Rubin Kazan,Zenit,0:1,0:3,0,3,3,A,8,"8,55,59"
+russia,Premier League,Russia,2023-2024,2023-09-17,11:00,2023-09-17T11:00:00Z,Ural,Fakel Voronezh,0:0,0:0,0,0,0,D,,
+russia,Premier League,Russia,2023-2024,2023-09-23,13:30,2023-09-23T13:30:00Z,Baltika,Akhmat Grozny,1:0,1:0,1,0,1,H,43,43
+russia,Premier League,Russia,2023-2024,2023-09-23,16:00,2023-09-23T16:00:00Z,Spartak Moscow,Dynamo Moscow,1:0,1:0,1,0,1,H,7,7
+russia,Premier League,Russia,2023-2024,2023-09-23,11:00,2023-09-23T11:00:00Z,Krylya Sovetov,Sochi,2:0,2:1,2,1,3,H,4,"4,41,97"
+russia,Premier League,Russia,2023-2024,2023-09-24,16:00,2023-09-24T16:00:00Z,FK Rostov,CSKA Moscow,2:1,3:3,3,3,6,D,7,"7,12,26,50,65,70"
+russia,Premier League,Russia,2023-2024,2023-09-24,13:30,2023-09-24T13:30:00Z,Zenit,Lokomotiv Moscow,1:0,1:2,1,2,3,A,22,"22,60,91"
+russia,Premier League,Russia,2023-2024,2023-09-24,11:00,2023-09-24T11:00:00Z,Pari NN,Orenburg,1:1,3:1,3,1,4,H,28,"28,45,53,76"
+russia,Premier League,Russia,2023-2024,2023-09-24,16:00,2023-09-24T16:00:00Z,Krasnodar,Ural,0:0,2:0,2,0,2,H,54,"54,76"
+russia,Premier League,Russia,2023-2024,2023-09-25,16:00,2023-09-25T16:00:00Z,Fakel Voronezh,Rubin Kazan,0:0,0:1,0,1,1,A,85,85
+russia,Premier League,Russia,2023-2024,2023-09-29,16:00,2023-09-29T16:00:00Z,FK Rostov,Ural,1:2,2:2,2,2,4,D,4,"4,17,33,46"
+russia,Premier League,Russia,2023-2024,2023-09-30,16:00,2023-09-30T16:00:00Z,CSKA Moscow,Baltika,1:0,1:0,1,0,1,H,18,18
+russia,Premier League,Russia,2023-2024,2023-09-30,13:30,2023-09-30T13:30:00Z,Rubin Kazan,Krasnodar,0:1,0:2,0,2,2,A,24,"24,86"
+russia,Premier League,Russia,2023-2024,2023-09-30,09:00,2023-09-30T09:00:00Z,Orenburg,Zenit,3:1,3:1,3,1,4,H,2,"2,7,25,36"
+russia,Premier League,Russia,2023-2024,2023-09-30,11:15,2023-09-30T11:15:00Z,Lokomotiv Moscow,Pari NN,0:0,1:0,1,0,1,H,83,83
+russia,Premier League,Russia,2023-2024,2023-10-01,11:00,2023-10-01T11:00:00Z,Fakel Voronezh,Sochi,1:0,2:0,2,0,2,H,43,"43,47"
+russia,Premier League,Russia,2023-2024,2023-10-01,16:00,2023-10-01T16:00:00Z,Akhmat Grozny,Dynamo Moscow,1:0,1:1,1,1,2,D,21,"21,51"
+russia,Premier League,Russia,2023-2024,2023-10-01,13:30,2023-10-01T13:30:00Z,Krylya Sovetov,Spartak Moscow,2:0,4:0,4,0,4,H,7,"7,25,78,90"
+russia,Premier League,Russia,2023-2024,2023-10-07,11:00,2023-10-07T11:00:00Z,Sochi,Zenit,0:2,0:2,0,2,2,A,9,"9,30"
+russia,Premier League,Russia,2023-2024,2023-10-07,13:30,2023-10-07T13:30:00Z,Baltika,Orenburg,1:0,1:0,1,0,1,H,23,23
+russia,Premier League,Russia,2023-2024,2023-10-07,09:00,2023-10-07T09:00:00Z,Ural,Lokomotiv Moscow,1:1,2:2,2,2,4,D,5,"5,12,53,96"
+russia,Premier League,Russia,2023-2024,2023-10-07,16:00,2023-10-07T16:00:00Z,Krasnodar,FK Rostov,0:2,3:2,3,2,5,H,23,"23,41,50,80,95"
+russia,Premier League,Russia,2023-2024,2023-10-08,11:00,2023-10-08T11:00:00Z,Pari NN,Krylya Sovetov,1:0,2:0,2,0,2,H,13,"13,94"
+russia,Premier League,Russia,2023-2024,2023-10-08,16:00,2023-10-08T16:00:00Z,Spartak Moscow,CSKA Moscow,1:1,2:2,2,2,4,D,31,"31,40,60,97"
+russia,Premier League,Russia,2023-2024,2023-10-08,13:30,2023-10-08T13:30:00Z,Dynamo Moscow,Fakel Voronezh,0:0,0:0,0,0,0,D,,
+russia,Premier League,Russia,2023-2024,2023-10-08,16:00,2023-10-08T16:00:00Z,Akhmat Grozny,Rubin Kazan,0:1,0:1,0,1,1,A,34,34
+russia,Premier League,Russia,2023-2024,2023-10-21,13:30,2023-10-21T13:30:00Z,Lokomotiv Moscow,Dynamo Moscow,0:0,0:0,0,0,0,D,,
+russia,Premier League,Russia,2023-2024,2023-10-21,09:00,2023-10-21T09:00:00Z,Orenburg,Fakel Voronezh,0:1,1:2,1,2,3,A,35,"35,76,92"
+russia,Premier League,Russia,2023-2024,2023-10-21,16:00,2023-10-21T16:00:00Z,Baltika,Krasnodar,2:1,2:2,2,2,4,D,17,"17,23,36,61"
+russia,Premier League,Russia,2023-2024,2023-10-21,11:00,2023-10-21T11:00:00Z,Rubin Kazan,CSKA Moscow,0:0,0:0,0,0,0,D,,
+russia,Premier League,Russia,2023-2024,2023-10-22,11:00,2023-10-22T11:00:00Z,Spartak Moscow,Pari NN,1:0,2:0,2,0,2,H,41,"41,98"
+russia,Premier League,Russia,2023-2024,2023-10-22,16:00,2023-10-22T16:00:00Z,FK Rostov,Akhmat Grozny,2:0,3:0,3,0,3,H,34,"34,41,53"
+russia,Premier League,Russia,2023-2024,2023-10-22,09:00,2023-10-22T09:00:00Z,Ural,Sochi,1:3,1:4,1,4,5,A,15,"15,17,34,38,88"
+russia,Premier League,Russia,2023-2024,2023-10-22,13:30,2023-10-22T13:30:00Z,Zenit,Krylya Sovetov,0:0,3:1,3,1,4,H,53,"53,80,96,98"
+russia,Premier League,Russia,2023-2024,2023-10-27,16:00,2023-10-27T16:00:00Z,Rubin Kazan,Baltika,0:0,1:0,1,0,1,H,89,89
+russia,Premier League,Russia,2023-2024,2023-10-28,16:00,2023-10-28T16:00:00Z,Zenit,Akhmat Grozny,2:1,2:1,2,1,3,H,24,"24,32,37"
+russia,Premier League,Russia,2023-2024,2023-10-28,13:30,2023-10-28T13:30:00Z,Krylya Sovetov,Orenburg,1:0,1:1,1,1,2,D,24,"24,66"
+russia,Premier League,Russia,2023-2024,2023-10-28,13:30,2023-10-28T13:30:00Z,FK Rostov,Lokomotiv Moscow,1:0,1:0,1,0,1,H,3,3
+russia,Premier League,Russia,2023-2024,2023-10-28,11:00,2023-10-28T11:00:00Z,Fakel Voronezh,Spartak Moscow,0:0,2:0,2,0,2,H,71,"71,83"
+russia,Premier League,Russia,2023-2024,2023-10-29,13:30,2023-10-29T13:30:00Z,Dynamo Moscow,Ural,1:0,2:1,2,1,3,H,42,"42,61,95"
+russia,Premier League,Russia,2023-2024,2023-10-29,11:00,2023-10-29T11:00:00Z,Pari NN,Sochi,1:0,1:0,1,0,1,H,39,39
+russia,Premier League,Russia,2023-2024,2023-10-29,16:30,2023-10-29T16:30:00Z,CSKA Moscow,Krasnodar,1:0,1:0,1,0,1,H,41,41
+russia,Premier League,Russia,2023-2024,2023-11-04,16:00,2023-11-04T16:00:00Z,Baltika,Zenit,0:0,0:2,0,2,2,A,63,"63,77"
+russia,Premier League,Russia,2023-2024,2023-11-04,13:30,2023-11-04T13:30:00Z,Akhmat Grozny,Fakel Voronezh,1:0,1:2,1,2,3,A,48,"48,59,93"
+russia,Premier League,Russia,2023-2024,2023-11-05,13:30,2023-11-05T13:30:00Z,CSKA Moscow,Pari NN,1:2,3:2,3,2,5,H,33,"33,37,40,71,73"
+russia,Premier League,Russia,2023-2024,2023-11-05,11:00,2023-11-05T11:00:00Z,Krasnodar,Krylya Sovetov,1:0,2:1,2,1,3,H,16,"16,73,85"
+russia,Premier League,Russia,2023-2024,2023-11-05,16:30,2023-11-05T16:30:00Z,Lokomotiv Moscow,Spartak Moscow,0:0,1:1,1,1,2,D,53,"53,64"
+russia,Premier League,Russia,2023-2024,2023-11-06,13:30,2023-11-06T13:30:00Z,Ural,Rubin Kazan,0:0,0:1,0,1,1,A,62,62
+russia,Premier League,Russia,2023-2024,2023-11-06,11:00,2023-11-06T11:00:00Z,Orenburg,FK Rostov,0:0,1:1,1,1,2,D,71,"71,85"
+russia,Premier League,Russia,2023-2024,2023-11-06,16:30,2023-11-06T16:30:00Z,Sochi,Dynamo Moscow,1:3,3:3,3,3,6,D,24,"24,26,42,44,63,73"
+russia,Premier League,Russia,2023-2024,2023-11-11,16:30,2023-11-11T16:30:00Z,Zenit,Krasnodar,0:0,1:1,1,1,2,D,63,"63,70"
+russia,Premier League,Russia,2023-2024,2023-11-11,11:00,2023-11-11T11:00:00Z,Fakel Voronezh,CSKA Moscow,0:1,1:1,1,1,2,D,10,"10,93"
+russia,Premier League,Russia,2023-2024,2023-11-11,11:00,2023-11-11T11:00:00Z,Krylya Sovetov,Ural,1:0,3:1,3,1,4,H,14,"14,46,66,97"
+russia,Premier League,Russia,2023-2024,2023-11-11,13:30,2023-11-11T13:30:00Z,Lokomotiv Moscow,Akhmat Grozny,0:0,2:1,2,1,3,H,66,"66,80,81"
+russia,Premier League,Russia,2023-2024,2023-11-12,16:00,2023-11-12T16:00:00Z,Sochi,Rubin Kazan,0:1,0:2,0,2,2,A,39,"39,66"
+russia,Premier League,Russia,2023-2024,2023-11-12,13:30,2023-11-12T13:30:00Z,Dynamo Moscow,Orenburg,0:0,2:0,2,0,2,H,59,"59,67"
+russia,Premier League,Russia,2023-2024,2023-11-12,11:00,2023-11-12T11:00:00Z,Pari NN,Baltika,0:0,0:0,0,0,0,D,,
+russia,Premier League,Russia,2023-2024,2023-11-12,16:30,2023-11-12T16:30:00Z,Spartak Moscow,FK Rostov,2:0,2:1,2,1,3,H,4,"4,15,81"
+russia,Premier League,Russia,2023-2024,2023-11-25,10:00,2023-11-25T10:00:00Z,Krylya Sovetov,Lokomotiv Moscow,1:1,3:3,3,3,6,D,30,"30,32,62,84,94,102"
+russia,Premier League,Russia,2023-2024,2023-11-25,14:30,2023-11-25T14:30:00Z,CSKA Moscow,Dynamo Moscow,2:1,2:3,2,3,5,A,7,"7,23,40,54,74"
+russia,Premier League,Russia,2023-2024,2023-11-25,12:15,2023-11-25T12:15:00Z,Zenit,Sochi,1:0,3:0,3,0,3,H,47,"47,59,89"
+russia,Premier League,Russia,2023-2024,2023-11-25,16:45,2023-11-25T16:45:00Z,Baltika,Spartak Moscow,0:1,0:2,0,2,2,A,32,"32,88"
+russia,Premier League,Russia,2023-2024,2023-11-26,16:00,2023-11-26T16:00:00Z,FK Rostov,Pari NN,0:0,1:0,1,0,1,H,61,61
+russia,Premier League,Russia,2023-2024,2023-11-26,09:00,2023-11-26T09:00:00Z,Orenburg,Akhmat Grozny,0:0,1:1,1,1,2,D,50,"50,65"
+russia,Premier League,Russia,2023-2024,2023-11-26,13:30,2023-11-26T13:30:00Z,Rubin Kazan,Fakel Voronezh,1:0,1:0,1,0,1,H,37,37
+russia,Premier League,Russia,2023-2024,2023-11-26,11:00,2023-11-26T11:00:00Z,Ural,Krasnodar,1:1,3:1,3,1,4,H,21,"21,30,59,86"
+russia,Premier League,Russia,2023-2024,2023-12-02,16:30,2023-12-02T16:30:00Z,Pari NN,Ural,0:0,1:0,1,0,1,H,91,91
+russia,Premier League,Russia,2023-2024,2023-12-02,13:30,2023-12-02T13:30:00Z,Sochi,Krylya Sovetov,0:0,0:2,0,2,2,A,71,"71,94"
+russia,Premier League,Russia,2023-2024,2023-12-02,11:00,2023-12-02T11:00:00Z,Fakel Voronezh,Baltika,0:0,0:0,0,0,0,D,,
+russia,Premier League,Russia,2023-2024,2023-12-03,11:00,2023-12-03T11:00:00Z,CSKA Moscow,FK Rostov,1:0,2:0,2,0,2,H,4,"4,69"
+russia,Premier League,Russia,2023-2024,2023-12-03,14:00,2023-12-03T14:00:00Z,Lokomotiv Moscow,Zenit,1:1,3:1,3,1,4,H,8,"8,41,60,88"
+russia,Premier League,Russia,2023-2024,2023-12-03,13:30,2023-12-03T13:30:00Z,Krasnodar,Orenburg,1:0,2:1,2,1,3,H,48,"48,51,76"
+russia,Premier League,Russia,2023-2024,2023-12-03,16:00,2023-12-03T16:00:00Z,Akhmat Grozny,Spartak Moscow,1:1,2:1,2,1,3,H,35,"35,44,47"
+russia,Premier League,Russia,2023-2024,2023-12-04,16:30,2023-12-04T16:30:00Z,Dynamo Moscow,Rubin Kazan,1:0,1:0,1,0,1,H,26,26
+russia,Premier League,Russia,2023-2024,2023-12-08,16:00,2023-12-08T16:00:00Z,Lokomotiv Moscow,Ural,1:0,2:0,2,0,2,H,18,"18,95"
+russia,Premier League,Russia,2023-2024,2023-12-09,13:30,2023-12-09T13:30:00Z,Akhmat Grozny,FK Rostov,0:0,0:0,0,0,0,D,,
+russia,Premier League,Russia,2023-2024,2023-12-09,11:00,2023-12-09T11:00:00Z,Spartak Moscow,Krylya Sovetov,2:0,3:0,3,0,3,H,2,"2,8,50"
+russia,Premier League,Russia,2023-2024,2023-12-09,16:45,2023-12-09T16:45:00Z,Zenit,Pari NN,1:0,1:0,1,0,1,H,15,15
+russia,Premier League,Russia,2023-2024,2023-12-10,13:30,2023-12-10T13:30:00Z,Sochi,Orenburg,1:0,1:1,1,1,2,D,42,"42,94"
+russia,Premier League,Russia,2023-2024,2023-12-10,16:45,2023-12-10T16:45:00Z,Baltika,Rubin Kazan,0:1,0:1,0,1,1,A,7,7
+russia,Premier League,Russia,2023-2024,2023-12-10,16:45,2023-12-10T16:45:00Z,Krasnodar,CSKA Moscow,0:0,1:0,1,0,1,H,90,90
+russia,Premier League,Russia,2023-2024,2023-12-10,11:00,2023-12-10T11:00:00Z,Fakel Voronezh,Dynamo Moscow,0:1,1:1,1,1,2,D,29,"29,79"
+russia,Premier League,Russia,2023-2024,2024-03-01,16:00,2024-03-01T16:00:00Z,FK Rostov,Krylya Sovetov,1:0,2:0,2,0,2,H,29,"29,80"
+russia,Premier League,Russia,2023-2024,2024-03-02,16:00,2024-03-02T16:00:00Z,Akhmat Grozny,Ural,0:0,1:0,1,0,1,H,73,73
+russia,Premier League,Russia,2023-2024,2024-03-02,11:00,2024-03-02T11:00:00Z,CSKA Moscow,Orenburg,0:0,1:1,1,1,2,D,81,"81,94"
+russia,Premier League,Russia,2023-2024,2024-03-02,13:30,2024-03-02T13:30:00Z,Krasnodar,Rubin Kazan,1:0,1:1,1,1,2,D,36,"36,90"
+russia,Premier League,Russia,2023-2024,2024-03-02,16:30,2024-03-02T16:30:00Z,Zenit,Spartak Moscow,0:0,0:0,0,0,0,D,,
+russia,Premier League,Russia,2023-2024,2024-03-03,13:30,2024-03-03T13:30:00Z,Dynamo Moscow,Lokomotiv Moscow,1:0,2:1,2,1,3,H,12,"12,58,85"
+russia,Premier League,Russia,2023-2024,2024-03-03,11:00,2024-03-03T11:00:00Z,Pari NN,Fakel Voronezh,0:1,1:1,1,1,2,D,23,"23,64"
+russia,Premier League,Russia,2023-2024,2024-03-03,16:00,2024-03-03T16:00:00Z,Baltika,Sochi,0:0,0:0,0,0,0,D,,
+russia,Premier League,Russia,2023-2024,2024-03-08,15:30,2024-03-08T15:30:00Z,FK Rostov,Krasnodar,1:0,2:1,2,1,3,H,25,"25,62,66"
+russia,Premier League,Russia,2023-2024,2024-03-08,11:00,2024-03-08T11:00:00Z,Krylya Sovetov,CSKA Moscow,0:1,0:2,0,2,2,A,3,"3,49"
+russia,Premier League,Russia,2023-2024,2024-03-09,16:00,2024-03-09T16:00:00Z,Dynamo Moscow,Akhmat Grozny,1:0,2:0,2,0,2,H,39,"39,62"
+russia,Premier League,Russia,2023-2024,2024-03-09,11:00,2024-03-09T11:00:00Z,Ural,Zenit,0:1,1:4,1,4,5,A,38,"38,57,67,81,93"
+russia,Premier League,Russia,2023-2024,2024-03-09,13:30,2024-03-09T13:30:00Z,Rubin Kazan,Pari NN,0:1,0:1,0,1,1,A,5,5
+russia,Premier League,Russia,2023-2024,2024-03-10,16:00,2024-03-10T16:00:00Z,Spartak Moscow,Fakel Voronezh,0:1,0:2,0,2,2,A,37,"37,66"
+russia,Premier League,Russia,2023-2024,2024-03-10,13:30,2024-03-10T13:30:00Z,Lokomotiv Moscow,Sochi,2:1,2:2,2,2,4,D,2,"2,4,42,51"
+russia,Premier League,Russia,2023-2024,2024-03-10,11:00,2024-03-10T11:00:00Z,Orenburg,Baltika,0:0,1:0,1,0,1,H,80,80
+russia,Premier League,Russia,2023-2024,2024-03-29,16:30,2024-03-29T16:30:00Z,Dynamo Moscow,FK Rostov,0:3,1:4,1,4,5,A,22,"22,32,42,57,79"
+russia,Premier League,Russia,2023-2024,2024-03-30,13:30,2024-03-30T13:30:00Z,Sochi,CSKA Moscow,0:1,2:2,2,2,4,D,16,"16,46,50,73"
+russia,Premier League,Russia,2023-2024,2024-03-30,16:00,2024-03-30T16:00:00Z,Spartak Moscow,Ural,0:0,0:0,0,0,0,D,,
+russia,Premier League,Russia,2023-2024,2024-03-30,14:30,2024-03-30T14:30:00Z,Baltika,Pari NN,2:0,2:0,2,0,2,H,40,"40,43"
+russia,Premier League,Russia,2023-2024,2024-03-30,11:00,2024-03-30T11:00:00Z,Krylya Sovetov,Zenit,1:1,1:1,1,1,2,D,1,"1,23"
+russia,Premier League,Russia,2023-2024,2024-03-31,13:30,2024-03-31T13:30:00Z,Rubin Kazan,Akhmat Grozny,2:0,2:1,2,1,3,H,12,"12,35,93"
+russia,Premier League,Russia,2023-2024,2024-03-31,16:30,2024-03-31T16:30:00Z,Lokomotiv Moscow,Krasnodar,0:1,1:1,1,1,2,D,10,"10,81"
+russia,Premier League,Russia,2023-2024,2024-03-31,11:00,2024-03-31T11:00:00Z,Fakel Voronezh,Orenburg,0:0,0:0,0,0,0,D,,
+russia,Premier League,Russia,2023-2024,2024-04-06,11:00,2024-04-06T11:00:00Z,Ural,Krylya Sovetov,1:1,1:2,1,2,3,A,16,"16,41,79"
+russia,Premier League,Russia,2023-2024,2024-04-06,13:30,2024-04-06T13:30:00Z,Pari NN,Krasnodar,2:2,3:4,3,4,7,A,8,"8,13,34,40,71,79,87"
+russia,Premier League,Russia,2023-2024,2024-04-06,17:00,2024-04-06T17:00:00Z,FK Rostov,Sochi,2:2,2:2,2,2,4,D,1,"1,6,35,50"
+russia,Premier League,Russia,2023-2024,2024-04-07,16:30,2024-04-07T16:30:00Z,Dynamo Moscow,Spartak Moscow,1:0,1:2,1,2,3,A,5,"5,74,87"
+russia,Premier League,Russia,2023-2024,2024-04-07,11:00,2024-04-07T11:00:00Z,CSKA Moscow,Fakel Voronezh,1:0,4:1,4,1,5,H,36,"36,60,75,90,94"
+russia,Premier League,Russia,2023-2024,2024-04-07,13:30,2024-04-07T13:30:00Z,Akhmat Grozny,Lokomotiv Moscow,0:1,0:2,0,2,2,A,21,"21,58"
+russia,Premier League,Russia,2023-2024,2024-04-07,13:30,2024-04-07T13:30:00Z,Zenit,Baltika,1:0,1:0,1,0,1,H,42,42
+russia,Premier League,Russia,2023-2024,2024-04-08,14:00,2024-04-08T14:00:00Z,Orenburg,Rubin Kazan,0:0,3:0,3,0,3,H,58,"58,88,89"
+russia,Premier League,Russia,2023-2024,2024-04-13,13:30,2024-04-13T13:30:00Z,Akhmat Grozny,Baltika,0:5,1:7,1,7,8,A,4,"4,7,10,34,41,75,84,89"
+russia,Premier League,Russia,2023-2024,2024-04-13,11:00,2024-04-13T11:00:00Z,Sochi,Spartak Moscow,0:0,1:0,1,0,1,H,76,76
+russia,Premier League,Russia,2023-2024,2024-04-13,16:30,2024-04-13T16:30:00Z,Lokomotiv Moscow,CSKA Moscow,1:0,3:3,3,3,6,D,44,"44,53,55,64,80,87"
+russia,Premier League,Russia,2023-2024,2024-04-13,14:00,2024-04-13T14:00:00Z,Krasnodar,Zenit,1:0,1:2,1,2,3,A,16,"16,48,63"
+russia,Premier League,Russia,2023-2024,2024-04-14,16:00,2024-04-14T16:00:00Z,Krylya Sovetov,Rubin Kazan,1:0,2:0,2,0,2,H,9,"9,97"
+russia,Premier League,Russia,2023-2024,2024-04-14,13:45,2024-04-14T13:45:00Z,Fakel Voronezh,FK Rostov,0:0,0:1,0,1,1,A,83,83
+russia,Premier League,Russia,2023-2024,2024-04-14,11:15,2024-04-14T11:15:00Z,Ural,Dynamo Moscow,1:1,2:1,2,1,3,H,10,"10,34,95"
+russia,Premier League,Russia,2023-2024,2024-04-14,09:00,2024-04-14T09:00:00Z,Orenburg,Pari NN,1:1,3:1,3,1,4,H,2,"2,43,51,87"
+russia,Premier League,Russia,2023-2024,2024-04-19,16:00,2024-04-19T16:00:00Z,Krasnodar,Fakel Voronezh,0:0,2:0,2,0,2,H,60,"60,86"
+russia,Premier League,Russia,2023-2024,2024-04-20,11:00,2024-04-20T11:00:00Z,Rubin Kazan,Lokomotiv Moscow,1:1,1:1,1,1,2,D,21,"21,43"
+russia,Premier League,Russia,2023-2024,2024-04-20,16:30,2024-04-20T16:30:00Z,CSKA Moscow,Akhmat Grozny,0:0,1:2,1,2,3,A,63,"63,79,87"
+russia,Premier League,Russia,2023-2024,2024-04-20,13:30,2024-04-20T13:30:00Z,Baltika,Krylya Sovetov,0:0,2:1,2,1,3,H,84,"84,92,96"
+russia,Premier League,Russia,2023-2024,2024-04-21,11:00,2024-04-21T11:00:00Z,Pari NN,Dynamo Moscow,0:2,1:4,1,4,5,A,31,"31,44,57,66,91"
+russia,Premier League,Russia,2023-2024,2024-04-21,13:15,2024-04-21T13:15:00Z,Zenit,Orenburg,1:0,1:0,1,0,1,H,23,23
+russia,Premier League,Russia,2023-2024,2024-04-21,15:15,2024-04-21T15:15:00Z,Sochi,Ural,0:0,2:2,2,2,4,D,46,"46,67,77,88"
+russia,Premier League,Russia,2023-2024,2024-04-21,17:30,2024-04-21T17:30:00Z,FK Rostov,Spartak Moscow,1:1,1:5,1,5,6,A,16,"16,37,54,60,76,94"
+russia,Premier League,Russia,2023-2024,2024-04-24,15:15,2024-04-24T15:15:00Z,Pari NN,Lokomotiv Moscow,1:0,2:3,2,3,5,A,35,"35,58,76,92,96"
+russia,Premier League,Russia,2023-2024,2024-04-24,17:30,2024-04-24T17:30:00Z,Zenit,Rubin Kazan,0:0,0:2,0,2,2,A,50,"50,67"
+russia,Premier League,Russia,2023-2024,2024-04-24,17:30,2024-04-24T17:30:00Z,Krasnodar,Baltika,1:0,3:2,3,2,5,H,31,"31,50,57,60,89"
+russia,Premier League,Russia,2023-2024,2024-04-24,13:00,2024-04-24T13:00:00Z,Orenburg,Dynamo Moscow,0:0,1:2,1,2,3,A,55,"55,72,77"
+russia,Premier League,Russia,2023-2024,2024-04-25,17:30,2024-04-25T17:30:00Z,CSKA Moscow,Spartak Moscow,0:0,0:0,0,0,0,D,,
+russia,Premier League,Russia,2023-2024,2024-04-25,17:30,2024-04-25T17:30:00Z,Akhmat Grozny,Sochi,1:0,1:0,1,0,1,H,30,30
+russia,Premier League,Russia,2023-2024,2024-04-25,15:15,2024-04-25T15:15:00Z,Fakel Voronezh,Krylya Sovetov,0:0,0:1,0,1,1,A,76,76
+russia,Premier League,Russia,2023-2024,2024-04-25,13:00,2024-04-25T13:00:00Z,Ural,FK Rostov,0:0,0:1,0,1,1,A,57,57
+russia,Premier League,Russia,2023-2024,2024-04-28,13:15,2024-04-28T13:15:00Z,Spartak Moscow,Lokomotiv Moscow,1:0,3:2,3,2,5,H,44,"44,51,56,67,71"
+russia,Premier League,Russia,2023-2024,2024-04-28,18:30,2024-04-28T18:30:00Z,Baltika,CSKA Moscow,0:0,3:1,3,1,4,H,51,"51,76,85,92"
+russia,Premier League,Russia,2023-2024,2024-04-28,16:15,2024-04-28T16:15:00Z,Dynamo Moscow,Zenit,0:0,1:0,1,0,1,H,77,77
+russia,Premier League,Russia,2023-2024,2024-04-28,11:00,2024-04-28T11:00:00Z,Akhmat Grozny,Pari NN,2:1,5:1,5,1,6,H,25,"25,42,50,53,65,86"
+russia,Premier League,Russia,2023-2024,2024-04-29,14:30,2024-04-29T14:30:00Z,Sochi,Fakel Voronezh,0:0,0:0,0,0,0,D,,
+russia,Premier League,Russia,2023-2024,2024-04-29,10:00,2024-04-29T10:00:00Z,Krylya Sovetov,Krasnodar,0:0,0:0,0,0,0,D,,
+russia,Premier League,Russia,2023-2024,2024-04-29,12:15,2024-04-29T12:15:00Z,Rubin Kazan,Ural,1:0,1:1,1,1,2,D,43,"43,86"
+russia,Premier League,Russia,2023-2024,2024-04-29,16:45,2024-04-29T16:45:00Z,FK Rostov,Orenburg,0:1,2:1,2,1,3,H,12,"12,81,96"
+russia,Premier League,Russia,2023-2024,2024-05-04,16:30,2024-05-04T16:30:00Z,Krasnodar,Akhmat Grozny,0:0,0:1,0,1,1,A,46,46
+russia,Premier League,Russia,2023-2024,2024-05-04,14:00,2024-05-04T14:00:00Z,Orenburg,Krylya Sovetov,1:0,2:1,2,1,3,H,24,"24,53,67"
+russia,Premier League,Russia,2023-2024,2024-05-05,16:00,2024-05-05T16:00:00Z,Pari NN,Spartak Moscow,0:0,0:0,0,0,0,D,,
+russia,Premier League,Russia,2023-2024,2024-05-05,13:30,2024-05-05T13:30:00Z,Dynamo Moscow,Sochi,0:0,3:2,3,2,5,H,53,"53,83,85,90,95"
+russia,Premier League,Russia,2023-2024,2024-05-06,17:30,2024-05-06T17:30:00Z,Lokomotiv Moscow,FK Rostov,1:0,1:0,1,0,1,H,5,5
+russia,Premier League,Russia,2023-2024,2024-05-06,17:30,2024-05-06T17:30:00Z,CSKA Moscow,Rubin Kazan,1:1,2:2,2,2,4,D,42,"42,47,74,93"
+russia,Premier League,Russia,2023-2024,2024-05-06,15:00,2024-05-06T15:00:00Z,Fakel Voronezh,Zenit,0:1,1:1,1,1,2,D,41,"41,102"
+russia,Premier League,Russia,2023-2024,2024-05-06,12:45,2024-05-06T12:45:00Z,Ural,Baltika,1:1,2:1,2,1,3,H,1,"1,19,95"
+russia,Premier League,Russia,2023-2024,2024-05-10,13:00,2024-05-10T13:00:00Z,Krylya Sovetov,Akhmat Grozny,0:1,0:2,0,2,2,A,46,"46,62"
+russia,Premier League,Russia,2023-2024,2024-05-11,16:00,2024-05-11T16:00:00Z,Zenit,CSKA Moscow,0:0,0:1,0,1,1,A,58,58
+russia,Premier League,Russia,2023-2024,2024-05-11,11:00,2024-05-11T11:00:00Z,Rubin Kazan,FK Rostov,2:0,3:1,3,1,4,H,30,"30,38,65,73"
+russia,Premier League,Russia,2023-2024,2024-05-11,18:30,2024-05-11T18:30:00Z,Baltika,Dynamo Moscow,1:1,2:3,2,3,5,A,3,"3,32,68,93,99"
+russia,Premier League,Russia,2023-2024,2024-05-11,13:30,2024-05-11T13:30:00Z,Spartak Moscow,Krasnodar,1:0,1:0,1,0,1,H,35,35
+russia,Premier League,Russia,2023-2024,2024-05-12,16:00,2024-05-12T16:00:00Z,Sochi,Pari NN,2:0,6:1,6,1,7,H,9,"9,32,66,74,83,87,88"
+russia,Premier League,Russia,2023-2024,2024-05-12,13:30,2024-05-12T13:30:00Z,Fakel Voronezh,Ural,0:0,0:0,0,0,0,D,,
+russia,Premier League,Russia,2023-2024,2024-05-12,11:00,2024-05-12T11:00:00Z,Orenburg,Lokomotiv Moscow,0:1,0:2,0,2,2,A,8,"8,62"
+russia,Premier League,Russia,2023-2024,2024-05-18,16:00,2024-05-18T16:00:00Z,Sochi,Krasnodar,1:1,2:3,2,3,5,A,5,"5,43,73,85,91"
+russia,Premier League,Russia,2023-2024,2024-05-18,11:00,2024-05-18T11:00:00Z,Dynamo Moscow,Krylya Sovetov,1:1,4:1,4,1,5,H,29,"29,40,58,76,93"
+russia,Premier League,Russia,2023-2024,2024-05-18,13:30,2024-05-18T13:30:00Z,Lokomotiv Moscow,Fakel Voronezh,1:0,2:0,2,0,2,H,11,"11,53"
+russia,Premier League,Russia,2023-2024,2024-05-19,16:00,2024-05-19T16:00:00Z,Akhmat Grozny,Zenit,1:3,1:5,1,5,6,A,4,"4,9,11,44,47,51"
+russia,Premier League,Russia,2023-2024,2024-05-19,11:15,2024-05-19T11:15:00Z,Spartak Moscow,Rubin Kazan,2:0,3:1,3,1,4,H,20,"20,28,64,77"
+russia,Premier League,Russia,2023-2024,2024-05-19,09:00,2024-05-19T09:00:00Z,Ural,Orenburg,1:1,3:3,3,3,6,D,3,"3,44,50,58,60,78"
+russia,Premier League,Russia,2023-2024,2024-05-19,13:30,2024-05-19T13:30:00Z,FK Rostov,Baltika,2:1,2:1,2,1,3,H,33,"33,36,47"
+russia,Premier League,Russia,2023-2024,2024-05-20,17:00,2024-05-20T17:00:00Z,Pari NN,CSKA Moscow,0:3,2:6,2,6,8,A,10,"10,22,37,48,57,77,83,90"
+russia,Premier League,Russia,2023-2024,2024-05-25,13:30,2024-05-25T13:30:00Z,Zenit,FK Rostov,0:0,2:1,2,1,3,H,54,"54,65,85"
+russia,Premier League,Russia,2023-2024,2024-05-25,13:30,2024-05-25T13:30:00Z,Fakel Voronezh,Akhmat Grozny,1:0,2:0,2,0,2,H,6,"6,54"
+russia,Premier League,Russia,2023-2024,2024-05-25,13:30,2024-05-25T13:30:00Z,Rubin Kazan,Sochi,1:0,1:1,1,1,2,D,22,"22,87"
+russia,Premier League,Russia,2023-2024,2024-05-25,13:30,2024-05-25T13:30:00Z,Orenburg,Spartak Moscow,0:0,0:0,0,0,0,D,,
+russia,Premier League,Russia,2023-2024,2024-05-25,13:30,2024-05-25T13:30:00Z,Krylya Sovetov,Pari NN,0:0,1:1,1,1,2,D,58,"58,77"
+russia,Premier League,Russia,2023-2024,2024-05-25,13:30,2024-05-25T13:30:00Z,Krasnodar,Dynamo Moscow,0:0,1:0,1,0,1,H,52,52
+russia,Premier League,Russia,2023-2024,2024-05-25,13:30,2024-05-25T13:30:00Z,CSKA Moscow,Ural,2:0,2:0,2,0,2,H,40,"40,42"
+russia,Premier League,Russia,2023-2024,2024-05-25,13:30,2024-05-25T13:30:00Z,Baltika,Lokomotiv Moscow,0:1,1:3,1,3,4,A,8,"8,66,76,88"
+russia,Premier League,Russia,2024-2025,2024-07-20,12:00,2024-07-20T12:00:00Z,Lokomotiv Moscow,Akron Togliatti,2:2,3:2,3,2,5,H,28,"28,36,38,40,79"
+russia,Premier League,Russia,2024-2025,2024-07-20,17:00,2024-07-20T17:00:00Z,Dynamo Moscow,Fakel Voronezh,3:0,3:1,3,1,4,H,3,"3,21,28,74"
+russia,Premier League,Russia,2024-2025,2024-07-20,17:00,2024-07-20T17:00:00Z,FK Rostov,CSKA Moscow,0:0,0:0,0,0,0,D,,
+russia,Premier League,Russia,2024-2025,2024-07-20,14:30,2024-07-20T14:30:00Z,Krylya Sovetov,Zenit,0:3,0:4,0,4,4,A,6,"6,18,47,93"
+russia,Premier League,Russia,2024-2025,2024-07-21,17:00,2024-07-21T17:00:00Z,Khimki,Dynamo Makhachkala,0:1,1:1,1,1,2,D,33,"33,52"
+russia,Premier League,Russia,2024-2025,2024-07-21,14:30,2024-07-21T14:30:00Z,Orenburg,Spartak Moscow,0:0,2:0,2,0,2,H,62,"62,67"
+russia,Premier League,Russia,2024-2025,2024-07-21,17:00,2024-07-21T17:00:00Z,Akhmat Grozny,Krasnodar,1:1,1:1,1,1,2,D,30,"30,43"
+russia,Premier League,Russia,2024-2025,2024-07-22,17:00,2024-07-22T17:00:00Z,Pari NN,Rubin Kazan,1:3,2:4,2,4,6,A,3,"3,4,33,42,71,91"
+russia,Premier League,Russia,2024-2025,2024-07-26,15:00,2024-07-26T15:00:00Z,Krylya Sovetov,FK Rostov,0:1,1:3,1,3,4,A,44,"44,63,65,73"
+russia,Premier League,Russia,2024-2025,2024-07-27,14:30,2024-07-27T14:30:00Z,Dynamo Moscow,Lokomotiv Moscow,1:1,3:1,3,1,4,H,12,"12,39,59,85"
+russia,Premier League,Russia,2024-2025,2024-07-27,14:30,2024-07-27T14:30:00Z,Rubin Kazan,Zenit,0:2,0:4,0,4,4,A,36,"36,44,55,92"
+russia,Premier League,Russia,2024-2025,2024-07-27,12:00,2024-07-27T12:00:00Z,Pari NN,CSKA Moscow,0:1,0:3,0,3,3,A,15,"15,50,78"
+russia,Premier League,Russia,2024-2025,2024-07-27,17:00,2024-07-27T17:00:00Z,Fakel Voronezh,Akron Togliatti,0:0,0:2,0,2,2,A,65,"65,77"
+russia,Premier League,Russia,2024-2025,2024-07-28,17:00,2024-07-28T17:00:00Z,Krasnodar,Dynamo Makhachkala,0:0,0:0,0,0,0,D,,
+russia,Premier League,Russia,2024-2025,2024-07-28,14:30,2024-07-28T14:30:00Z,Orenburg,Akhmat Grozny,0:0,0:0,0,0,0,D,,
+russia,Premier League,Russia,2024-2025,2024-07-28,12:00,2024-07-28T12:00:00Z,Khimki,Spartak Moscow,0:0,1:3,1,3,4,A,49,"49,55,72,90"
+russia,Premier League,Russia,2024-2025,2024-08-03,12:00,2024-08-03T12:00:00Z,Akron Togliatti,Dynamo Moscow,0:1,0:2,0,2,2,A,9,"9,57"
+russia,Premier League,Russia,2024-2025,2024-08-03,14:30,2024-08-03T14:30:00Z,Zenit,FK Rostov,4:0,5:0,5,0,5,H,19,"19,25,33,35,68"
+russia,Premier League,Russia,2024-2025,2024-08-03,17:00,2024-08-03T17:00:00Z,Rubin Kazan,Khimki,1:0,2:3,2,3,5,A,46,"46,50,65,67,85"
+russia,Premier League,Russia,2024-2025,2024-08-04,17:30,2024-08-04T17:30:00Z,Dynamo Makhachkala,Pari NN,0:0,0:1,0,1,1,A,82,82
+russia,Premier League,Russia,2024-2025,2024-08-04,17:30,2024-08-04T17:30:00Z,Akhmat Grozny,Lokomotiv Moscow,0:3,0:5,0,5,5,A,8,"8,17,36,79,91"
+russia,Premier League,Russia,2024-2025,2024-08-04,14:30,2024-08-04T14:30:00Z,Fakel Voronezh,Krasnodar,0:0,0:0,0,0,0,D,,
+russia,Premier League,Russia,2024-2025,2024-08-04,12:30,2024-08-04T12:30:00Z,CSKA Moscow,Orenburg,3:1,5:1,5,1,6,H,23,"23,30,31,39,59,71"
+russia,Premier League,Russia,2024-2025,2024-08-05,17:00,2024-08-05T17:00:00Z,Spartak Moscow,Krylya Sovetov,2:0,3:0,3,0,3,H,29,"29,40,56"
+russia,Premier League,Russia,2024-2025,2024-08-09,17:45,2024-08-09T17:45:00Z,FK Rostov,Rubin Kazan,1:0,1:1,1,1,2,D,14,"14,62"
+russia,Premier League,Russia,2024-2025,2024-08-09,15:30,2024-08-09T15:30:00Z,Pari NN,Khimki,1:0,1:0,1,0,1,H,18,18
+russia,Premier League,Russia,2024-2025,2024-08-10,14:30,2024-08-10T14:30:00Z,Orenburg,Akron Togliatti,0:1,2:2,2,2,4,D,48,"48,48,61,65"
+russia,Premier League,Russia,2024-2025,2024-08-10,12:00,2024-08-10T12:00:00Z,Lokomotiv Moscow,Dynamo Makhachkala,1:0,2:0,2,0,2,H,11,"11,64"
+russia,Premier League,Russia,2024-2025,2024-08-10,14:30,2024-08-10T14:30:00Z,Zenit,Dynamo Moscow,0:0,1:0,1,0,1,H,55,55
+russia,Premier League,Russia,2024-2025,2024-08-10,17:00,2024-08-10T17:00:00Z,Krasnodar,CSKA Moscow,1:0,2:1,2,1,3,H,46,"46,68,91"
+russia,Premier League,Russia,2024-2025,2024-08-11,14:30,2024-08-11T14:30:00Z,Krylya Sovetov,Fakel Voronezh,0:0,2:0,2,0,2,H,75,"75,78"
+russia,Premier League,Russia,2024-2025,2024-08-11,17:00,2024-08-11T17:00:00Z,Spartak Moscow,Akhmat Grozny,0:0,0:0,0,0,0,D,,
+russia,Premier League,Russia,2024-2025,2024-08-17,14:00,2024-08-17T14:00:00Z,Dynamo Moscow,Krylya Sovetov,0:0,1:0,1,0,1,H,75,75
+russia,Premier League,Russia,2024-2025,2024-08-17,16:30,2024-08-17T16:30:00Z,FK Rostov,Orenburg,0:2,3:2,3,2,5,H,18,"18,35,51,52,94"
+russia,Premier League,Russia,2024-2025,2024-08-18,14:30,2024-08-18T14:30:00Z,Spartak Moscow,Fakel Voronezh,2:0,3:0,3,0,3,H,3,"3,9,60"
+russia,Premier League,Russia,2024-2025,2024-08-18,17:00,2024-08-18T17:00:00Z,Krasnodar,Pari NN,0:1,2:1,2,1,3,H,36,"36,76,80"
+russia,Premier League,Russia,2024-2025,2024-08-18,14:30,2024-08-18T14:30:00Z,CSKA Moscow,Lokomotiv Moscow,0:0,0:1,0,1,1,A,90,90
+russia,Premier League,Russia,2024-2025,2024-08-18,12:00,2024-08-18T12:00:00Z,Khimki,Zenit,0:0,1:1,1,1,2,D,56,"56,89"
+russia,Premier League,Russia,2024-2025,2024-08-19,14:30,2024-08-19T14:30:00Z,Akron Togliatti,Rubin Kazan,1:0,1:2,1,2,3,A,9,"9,55,90"
+russia,Premier League,Russia,2024-2025,2024-08-19,17:00,2024-08-19T17:00:00Z,Dynamo Makhachkala,Akhmat Grozny,0:0,1:0,1,0,1,H,87,87
+russia,Premier League,Russia,2024-2025,2024-08-23,17:00,2024-08-23T17:00:00Z,Rubin Kazan,Dynamo Makhachkala,1:0,2:0,2,0,2,H,45,"45,63"
+russia,Premier League,Russia,2024-2025,2024-08-24,14:30,2024-08-24T14:30:00Z,Zenit,Spartak Moscow,0:0,0:0,0,0,0,D,,
+russia,Premier League,Russia,2024-2025,2024-08-24,12:00,2024-08-24T12:00:00Z,CSKA Moscow,Akron Togliatti,0:0,4:0,4,0,4,H,49,"49,60,82,87"
+russia,Premier League,Russia,2024-2025,2024-08-24,14:30,2024-08-24T14:30:00Z,Fakel Voronezh,Orenburg,0:0,1:0,1,0,1,H,62,62
+russia,Premier League,Russia,2024-2025,2024-08-24,17:00,2024-08-24T17:00:00Z,Akhmat Grozny,Khimki,0:1,3:3,3,3,6,D,31,"31,67,73,75,93,98"
+russia,Premier League,Russia,2024-2025,2024-08-25,12:00,2024-08-25T12:00:00Z,Krylya Sovetov,Pari NN,0:0,3:1,3,1,4,H,57,"57,71,76,90"
+russia,Premier League,Russia,2024-2025,2024-08-25,17:00,2024-08-25T17:00:00Z,Lokomotiv Moscow,FK Rostov,2:1,3:2,3,2,5,H,10,"10,13,37,46,96"
+russia,Premier League,Russia,2024-2025,2024-08-25,14:30,2024-08-25T14:30:00Z,Dynamo Moscow,Krasnodar,0:1,0:1,0,1,1,A,25,25
+russia,Premier League,Russia,2024-2025,2024-08-31,16:45,2024-08-31T16:45:00Z,Spartak Moscow,Rubin Kazan,0:0,1:0,1,0,1,H,74,74
+russia,Premier League,Russia,2024-2025,2024-08-31,17:00,2024-08-31T17:00:00Z,Akhmat Grozny,Akron Togliatti,0:0,0:0,0,0,0,D,,
+russia,Premier League,Russia,2024-2025,2024-08-31,12:00,2024-08-31T12:00:00Z,Khimki,CSKA Moscow,0:1,0:2,0,2,2,A,38,"38,63"
+russia,Premier League,Russia,2024-2025,2024-08-31,14:30,2024-08-31T14:30:00Z,Pari NN,Zenit,0:1,0:3,0,3,3,A,30,"30,56,69"
+russia,Premier League,Russia,2024-2025,2024-09-01,17:00,2024-09-01T17:00:00Z,FK Rostov,Fakel Voronezh,2:0,4:1,4,1,5,H,23,"23,45,68,72,84"
+russia,Premier League,Russia,2024-2025,2024-09-01,12:00,2024-09-01T12:00:00Z,Orenburg,Dynamo Moscow,1:0,2:2,2,2,4,D,20,"20,64,72,95"
+russia,Premier League,Russia,2024-2025,2024-09-01,16:45,2024-09-01T16:45:00Z,Lokomotiv Moscow,Krasnodar,0:2,0:3,0,3,3,A,5,"5,48,64"
+russia,Premier League,Russia,2024-2025,2024-09-01,14:30,2024-09-01T14:30:00Z,Krylya Sovetov,Dynamo Makhachkala,0:1,0:1,0,1,1,A,44,44
+russia,Premier League,Russia,2024-2025,2024-09-13,17:15,2024-09-13T17:15:00Z,Rubin Kazan,Krylya Sovetov,0:2,0:2,0,2,2,A,37,"37,42"
+russia,Premier League,Russia,2024-2025,2024-09-14,09:00,2024-09-14T09:00:00Z,Orenburg,Lokomotiv Moscow,1:2,2:4,2,4,6,A,16,"16,36,39,61,86,96"
+russia,Premier League,Russia,2024-2025,2024-09-14,16:00,2024-09-14T16:00:00Z,Krasnodar,FK Rostov,1:0,2:0,2,0,2,H,16,"16,76"
+russia,Premier League,Russia,2024-2025,2024-09-14,11:15,2024-09-14T11:15:00Z,Fakel Voronezh,Pari NN,0:0,0:0,0,0,0,D,,
+russia,Premier League,Russia,2024-2025,2024-09-14,13:30,2024-09-14T13:30:00Z,CSKA Moscow,Zenit,0:1,0:1,0,1,1,A,43,43
+russia,Premier League,Russia,2024-2025,2024-09-15,13:30,2024-09-15T13:30:00Z,Akron Togliatti,Khimki,2:0,3:0,3,0,3,H,38,"38,44,91"
+russia,Premier League,Russia,2024-2025,2024-09-15,11:15,2024-09-15T11:15:00Z,Dynamo Moscow,Akhmat Grozny,1:0,4:2,4,2,6,H,43,"43,48,54,64,93,99"
+russia,Premier League,Russia,2024-2025,2024-09-15,16:00,2024-09-15T16:00:00Z,Dynamo Makhachkala,Spartak Moscow,1:1,1:1,1,1,2,D,20,"20,36"
+russia,Premier League,Russia,2024-2025,2024-09-21,11:00,2024-09-21T11:00:00Z,Akron Togliatti,Krasnodar,0:2,2:5,2,5,7,A,27,"27,29,54,59,76,86,88"
+russia,Premier League,Russia,2024-2025,2024-09-21,13:30,2024-09-21T13:30:00Z,Zenit,Fakel Voronezh,0:1,3:1,3,1,4,H,8,"8,52,67,87"
+russia,Premier League,Russia,2024-2025,2024-09-21,16:00,2024-09-21T16:00:00Z,Rubin Kazan,CSKA Moscow,0:1,1:1,1,1,2,D,15,"15,55"
+russia,Premier League,Russia,2024-2025,2024-09-22,11:15,2024-09-22T11:15:00Z,Khimki,Orenburg,0:0,0:0,0,0,0,D,,
+russia,Premier League,Russia,2024-2025,2024-09-22,13:30,2024-09-22T13:30:00Z,FK Rostov,Dynamo Makhachkala,0:0,0:0,0,0,0,D,,
+russia,Premier League,Russia,2024-2025,2024-09-22,16:00,2024-09-22T16:00:00Z,Pari NN,Lokomotiv Moscow,1:1,1:3,1,3,4,A,20,"20,26,65,74"
+russia,Premier League,Russia,2024-2025,2024-09-22,13:30,2024-09-22T13:30:00Z,Spartak Moscow,Dynamo Moscow,2:1,2:2,2,2,4,D,3,"3,7,23,94"
+russia,Premier League,Russia,2024-2025,2024-09-23,15:30,2024-09-23T15:30:00Z,Akhmat Grozny,Krylya Sovetov,0:0,1:1,1,1,2,D,68,"68,96"
+russia,Premier League,Russia,2024-2025,2024-09-27,13:30,2024-09-27T13:30:00Z,Orenburg,Pari NN,0:1,1:2,1,2,3,A,45,"45,55,58"
+russia,Premier League,Russia,2024-2025,2024-09-27,16:00,2024-09-27T16:00:00Z,Fakel Voronezh,Rubin Kazan,0:0,0:0,0,0,0,D,,
+russia,Premier League,Russia,2024-2025,2024-09-28,11:00,2024-09-28T11:00:00Z,CSKA Moscow,Akhmat Grozny,2:0,3:0,3,0,3,H,19,"19,42,50"
+russia,Premier League,Russia,2024-2025,2024-09-28,16:30,2024-09-28T16:30:00Z,Krasnodar,Zenit,0:0,2:0,2,0,2,H,88,"88,94"
+russia,Premier League,Russia,2024-2025,2024-09-28,13:30,2024-09-28T13:30:00Z,Lokomotiv Moscow,Spartak Moscow,2:1,3:1,3,1,4,H,7,"7,16,36,58"
+russia,Premier League,Russia,2024-2025,2024-09-28,17:00,2024-09-28T17:00:00Z,FK Rostov,Akron Togliatti,0:2,0:2,0,2,2,A,5,"5,32"
+russia,Premier League,Russia,2024-2025,2024-09-29,13:30,2024-09-29T13:30:00Z,Krylya Sovetov,Khimki,0:0,0:0,0,0,0,D,,
+russia,Premier League,Russia,2024-2025,2024-09-29,16:00,2024-09-29T16:00:00Z,Dynamo Makhachkala,Dynamo Moscow,0:1,0:1,0,1,1,A,20,20
+russia,Premier League,Russia,2024-2025,2024-10-05,13:30,2024-10-05T13:30:00Z,Zenit,Orenburg,0:0,1:0,1,0,1,H,61,61
+russia,Premier League,Russia,2024-2025,2024-10-05,16:00,2024-10-05T16:00:00Z,Spartak Moscow,FK Rostov,3:0,3:0,3,0,3,H,29,"29,34,49"
+russia,Premier League,Russia,2024-2025,2024-10-05,16:00,2024-10-05T16:00:00Z,Rubin Kazan,Akhmat Grozny,1:0,2:0,2,0,2,H,45,"45,91"
+russia,Premier League,Russia,2024-2025,2024-10-05,11:00,2024-10-05T11:00:00Z,Akron Togliatti,Pari NN,1:0,2:2,2,2,4,D,40,"40,47,64,94"
+russia,Premier League,Russia,2024-2025,2024-10-06,11:00,2024-10-06T11:00:00Z,Fakel Voronezh,Dynamo Makhachkala,0:1,1:1,1,1,2,D,19,"19,51"
+russia,Premier League,Russia,2024-2025,2024-10-06,13:30,2024-10-06T13:30:00Z,Lokomotiv Moscow,Krylya Sovetov,0:0,1:0,1,0,1,H,75,75
+russia,Premier League,Russia,2024-2025,2024-10-06,16:00,2024-10-06T16:00:00Z,Krasnodar,Khimki,1:0,4:0,4,0,4,H,41,"41,56,73,89"
+russia,Premier League,Russia,2024-2025,2024-10-06,16:00,2024-10-06T16:00:00Z,Dynamo Moscow,CSKA Moscow,0:1,1:2,1,2,3,A,17,"17,55,89"
+russia,Premier League,Russia,2024-2025,2024-10-18,17:15,2024-10-18T17:15:00Z,Akhmat Grozny,Fakel Voronezh,2:1,2:3,2,3,5,A,13,"13,16,33,77,94"
+russia,Premier League,Russia,2024-2025,2024-10-18,15:00,2024-10-18T15:00:00Z,Akron Togliatti,Zenit,0:3,0:5,0,5,5,A,16,"16,39,45,52,85"
+russia,Premier League,Russia,2024-2025,2024-10-19,11:00,2024-10-19T11:00:00Z,Pari NN,FK Rostov,0:0,1:1,1,1,2,D,75,"75,92"
+russia,Premier League,Russia,2024-2025,2024-10-19,13:30,2024-10-19T13:30:00Z,Spartak Moscow,Krasnodar,0:2,0:3,0,3,3,A,8,"8,45,96"
+russia,Premier League,Russia,2024-2025,2024-10-19,16:00,2024-10-19T16:00:00Z,Dynamo Makhachkala,CSKA Moscow,0:0,0:1,0,1,1,A,56,56
+russia,Premier League,Russia,2024-2025,2024-10-19,13:30,2024-10-19T13:30:00Z,Khimki,Lokomotiv Moscow,0:0,2:0,2,0,2,H,54,"54,60"
+russia,Premier League,Russia,2024-2025,2024-10-20,13:30,2024-10-20T13:30:00Z,Orenburg,Krylya Sovetov,0:2,2:2,2,2,4,D,11,"11,31,73,93"
+russia,Premier League,Russia,2024-2025,2024-10-20,16:00,2024-10-20T16:00:00Z,Rubin Kazan,Dynamo Moscow,0:2,0:4,0,4,4,A,4,"4,38,62,88"
+russia,Premier League,Russia,2024-2025,2024-10-26,16:00,2024-10-26T16:00:00Z,FK Rostov,Akhmat Grozny,1:2,2:3,2,3,5,A,33,"33,34,36,51,69"
+russia,Premier League,Russia,2024-2025,2024-10-26,11:00,2024-10-26T11:00:00Z,Dynamo Makhachkala,Akron Togliatti,0:0,1:1,1,1,2,D,68,"68,93"
+russia,Premier League,Russia,2024-2025,2024-10-26,13:30,2024-10-26T13:30:00Z,CSKA Moscow,Fakel Voronezh,0:0,0:0,0,0,0,D,,
+russia,Premier League,Russia,2024-2025,2024-10-27,09:00,2024-10-27T09:00:00Z,Orenburg,Rubin Kazan,1:0,1:2,1,2,3,A,27,"27,48,87"
+russia,Premier League,Russia,2024-2025,2024-10-27,13:30,2024-10-27T13:30:00Z,Khimki,Dynamo Moscow,2:2,3:4,3,4,7,A,28,"28,30,46,48,50,73,75"
+russia,Premier League,Russia,2024-2025,2024-10-27,16:30,2024-10-27T16:30:00Z,Zenit,Lokomotiv Moscow,0:0,1:1,1,1,2,D,51,"51,68"
+russia,Premier League,Russia,2024-2025,2024-10-27,11:15,2024-10-27T11:15:00Z,Pari NN,Spartak Moscow,0:0,0:2,0,2,2,A,68,"68,92"
+russia,Premier League,Russia,2024-2025,2024-10-28,15:30,2024-10-28T15:30:00Z,Krylya Sovetov,Krasnodar,0:1,1:2,1,2,3,A,42,"42,49,89"
+russia,Premier League,Russia,2024-2025,2024-11-01,16:00,2024-11-01T16:00:00Z,Dynamo Moscow,FK Rostov,1:1,1:1,1,1,2,D,24,"24,26"
+russia,Premier League,Russia,2024-2025,2024-11-02,17:45,2024-11-02T17:45:00Z,CSKA Moscow,Spartak Moscow,0:1,0:2,0,2,2,A,45,"45,99"
+russia,Premier League,Russia,2024-2025,2024-11-02,15:00,2024-11-02T15:00:00Z,Lokomotiv Moscow,Rubin Kazan,0:0,1:0,1,0,1,H,89,89
+russia,Premier League,Russia,2024-2025,2024-11-02,15:00,2024-11-02T15:00:00Z,Zenit,Dynamo Makhachkala,2:0,2:1,2,1,3,H,12,"12,15,61"
+russia,Premier League,Russia,2024-2025,2024-11-03,10:00,2024-11-03T10:00:00Z,Akron Togliatti,Krylya Sovetov,1:0,2:0,2,0,2,H,20,"20,72"
+russia,Premier League,Russia,2024-2025,2024-11-03,16:45,2024-11-03T16:45:00Z,Krasnodar,Orenburg,1:0,4:0,4,0,4,H,38,"38,73,79,88"
+russia,Premier League,Russia,2024-2025,2024-11-03,14:30,2024-11-03T14:30:00Z,Fakel Voronezh,Khimki,1:1,1:1,1,1,2,D,5,"5,39"
+russia,Premier League,Russia,2024-2025,2024-11-03,12:15,2024-11-03T12:15:00Z,Akhmat Grozny,Pari NN,0:0,0:2,0,2,2,A,55,"55,98"
+russia,Premier League,Russia,2024-2025,2024-11-09,11:00,2024-11-09T11:00:00Z,Lokomotiv Moscow,Fakel Voronezh,1:0,2:1,2,1,3,H,29,"29,84,92"
+russia,Premier League,Russia,2024-2025,2024-11-09,16:00,2024-11-09T16:00:00Z,FK Rostov,Khimki,1:0,3:1,3,1,4,H,6,"6,67,75,87"
+russia,Premier League,Russia,2024-2025,2024-11-09,16:30,2024-11-09T16:30:00Z,Dynamo Moscow,Pari NN,2:1,3:1,3,1,4,H,7,"7,11,45,48"
+russia,Premier League,Russia,2024-2025,2024-11-09,13:30,2024-11-09T13:30:00Z,Dynamo Makhachkala,Orenburg,0:1,2:1,2,1,3,H,13,"13,78,91"
+russia,Premier League,Russia,2024-2025,2024-11-10,12:15,2024-11-10T12:15:00Z,Spartak Moscow,Akron Togliatti,1:0,4:0,4,0,4,H,28,"28,58,63,74"
+russia,Premier League,Russia,2024-2025,2024-11-10,16:45,2024-11-10T16:45:00Z,Rubin Kazan,Krasnodar,1:0,1:1,1,1,2,D,18,"18,53"
+russia,Premier League,Russia,2024-2025,2024-11-10,10:00,2024-11-10T10:00:00Z,Krylya Sovetov,CSKA Moscow,0:1,1:2,1,2,3,A,50,"50,60,84"
+russia,Premier League,Russia,2024-2025,2024-11-10,14:30,2024-11-10T14:30:00Z,Akhmat Grozny,Zenit,1:2,1:2,1,2,3,A,2,"2,9,21"
+russia,Premier League,Russia,2024-2025,2024-11-22,16:00,2024-11-22T16:00:00Z,Rubin Kazan,Akron Togliatti,2:0,3:0,3,0,3,H,10,"10,20,88"
+russia,Premier League,Russia,2024-2025,2024-11-23,15:00,2024-11-23T15:00:00Z,Spartak Moscow,Lokomotiv Moscow,3:0,5:2,5,2,7,H,10,"10,21,34,55,63,73,80"
+russia,Premier League,Russia,2024-2025,2024-11-23,13:30,2024-11-23T13:30:00Z,Khimki,Krasnodar,0:0,2:2,2,2,4,D,46,"46,84,86,94"
+russia,Premier League,Russia,2024-2025,2024-11-23,09:00,2024-11-23T09:00:00Z,Orenburg,Zenit,0:0,0:1,0,1,1,A,96,96
+russia,Premier League,Russia,2024-2025,2024-11-23,11:15,2024-11-23T11:15:00Z,CSKA Moscow,FK Rostov,1:0,1:2,1,2,3,A,4,"4,77,89"
+russia,Premier League,Russia,2024-2025,2024-11-24,13:30,2024-11-24T13:30:00Z,Fakel Voronezh,Dynamo Moscow,0:1,1:1,1,1,2,D,26,"26,99"
+russia,Premier League,Russia,2024-2025,2024-11-24,16:00,2024-11-24T16:00:00Z,Pari NN,Dynamo Makhachkala,0:0,0:0,0,0,0,D,,
+russia,Premier League,Russia,2024-2025,2024-11-24,11:00,2024-11-24T11:00:00Z,Krylya Sovetov,Akhmat Grozny,0:1,2:1,2,1,3,H,43,"43,49,88"
+russia,Premier League,Russia,2024-2025,2024-11-30,16:00,2024-11-30T16:00:00Z,FK Rostov,Pari NN,1:0,4:0,4,0,4,H,32,"32,60,65,73"
+russia,Premier League,Russia,2024-2025,2024-11-30,13:30,2024-11-30T13:30:00Z,CSKA Moscow,Rubin Kazan,0:1,2:2,2,2,4,D,43,"43,52,63,96"
+russia,Premier League,Russia,2024-2025,2024-11-30,11:00,2024-11-30T11:00:00Z,Akron Togliatti,Orenburg,0:0,1:0,1,0,1,H,60,60
+russia,Premier League,Russia,2024-2025,2024-12-01,13:30,2024-12-01T13:30:00Z,Zenit,Krylya Sovetov,1:3,2:3,2,3,5,A,4,"4,17,18,28,72"
+russia,Premier League,Russia,2024-2025,2024-12-01,11:00,2024-12-01T11:00:00Z,Lokomotiv Moscow,Khimki,1:2,1:3,1,3,4,A,17,"17,29,32,66"
+russia,Premier League,Russia,2024-2025,2024-12-01,16:30,2024-12-01T16:30:00Z,Krasnodar,Spartak Moscow,0:2,0:3,0,3,3,A,17,"17,28,93"
+russia,Premier League,Russia,2024-2025,2024-12-01,16:00,2024-12-01T16:00:00Z,Dynamo Makhachkala,Fakel Voronezh,0:0,0:0,0,0,0,D,,
+russia,Premier League,Russia,2024-2025,2024-12-02,16:00,2024-12-02T16:00:00Z,Akhmat Grozny,Dynamo Moscow,1:0,1:1,1,1,2,D,22,"22,95"
+russia,Premier League,Russia,2024-2025,2024-12-07,13:30,2024-12-07T13:30:00Z,FK Rostov,Krylya Sovetov,1:1,3:1,3,1,4,H,32,"32,38,50,73"
+russia,Premier League,Russia,2024-2025,2024-12-07,11:00,2024-12-07T11:00:00Z,Spartak Moscow,Pari NN,0:0,3:0,3,0,3,H,53,"53,62,64"
+russia,Premier League,Russia,2024-2025,2024-12-07,16:00,2024-12-07T16:00:00Z,Dynamo Makhachkala,Rubin Kazan,2:1,2:3,2,3,5,A,17,"17,39,43,56,69"
+russia,Premier League,Russia,2024-2025,2024-12-07,13:30,2024-12-07T13:30:00Z,Zenit,Akron Togliatti,1:2,1:2,1,2,3,A,10,"10,21,40"
+russia,Premier League,Russia,2024-2025,2024-12-08,13:30,2024-12-08T13:30:00Z,Fakel Voronezh,CSKA Moscow,0:1,0:1,0,1,1,A,12,12
+russia,Premier League,Russia,2024-2025,2024-12-08,11:00,2024-12-08T11:00:00Z,Dynamo Moscow,Khimki,1:0,4:1,4,1,5,H,14,"14,50,58,78,90"
+russia,Premier League,Russia,2024-2025,2024-12-08,16:00,2024-12-08T16:00:00Z,Akhmat Grozny,Orenburg,0:0,1:0,1,0,1,H,50,50
+russia,Premier League,Russia,2024-2025,2024-12-08,16:30,2024-12-08T16:30:00Z,Krasnodar,Lokomotiv Moscow,0:0,0:0,0,0,0,D,,
+russia,Premier League,Russia,2024-2025,2025-02-28,16:00,2025-02-28T16:00:00Z,Dynamo Makhachkala,Lokomotiv Moscow,1:0,1:1,1,1,2,D,9,"9,85"
+russia,Premier League,Russia,2024-2025,2025-03-01,13:30,2025-03-01T13:30:00Z,Zenit,CSKA Moscow,0:0,0:0,0,0,0,D,,
+russia,Premier League,Russia,2024-2025,2025-03-01,16:30,2025-03-01T16:30:00Z,Krasnodar,Krylya Sovetov,0:1,1:1,1,1,2,D,41,"41,48"
+russia,Premier League,Russia,2024-2025,2025-03-01,11:00,2025-03-01T11:00:00Z,Pari NN,Akron Togliatti,0:0,2:1,2,1,3,H,48,"48,50,70"
+russia,Premier League,Russia,2024-2025,2025-03-01,16:00,2025-03-01T16:00:00Z,Akhmat Grozny,Rubin Kazan,1:1,2:1,2,1,3,H,10,"10,41,63"
+russia,Premier League,Russia,2024-2025,2025-03-02,16:30,2025-03-02T16:30:00Z,FK Rostov,Dynamo Moscow,0:0,1:1,1,1,2,D,77,"77,83"
+russia,Premier League,Russia,2024-2025,2025-03-02,13:30,2025-03-02T13:30:00Z,Spartak Moscow,Orenburg,0:0,2:0,2,0,2,H,51,"51,96"
+russia,Premier League,Russia,2024-2025,2025-03-02,11:00,2025-03-02T11:00:00Z,Khimki,Fakel Voronezh,1:0,1:0,1,0,1,H,15,15
+russia,Premier League,Russia,2024-2025,2025-03-07,17:15,2025-03-07T17:15:00Z,Lokomotiv Moscow,Akhmat Grozny,1:1,1:1,1,1,2,D,16,"16,40"
+russia,Premier League,Russia,2024-2025,2025-03-07,15:00,2025-03-07T15:00:00Z,Pari NN,Krasnodar,0:2,0:3,0,3,3,A,9,"9,36,75"
+russia,Premier League,Russia,2024-2025,2025-03-08,09:00,2025-03-08T09:00:00Z,Orenburg,FK Rostov,1:1,1:2,1,2,3,A,22,"22,28,70"
+russia,Premier League,Russia,2024-2025,2025-03-08,14:00,2025-03-08T14:00:00Z,CSKA Moscow,Khimki,0:0,1:0,1,0,1,H,93,93
+russia,Premier League,Russia,2024-2025,2025-03-08,16:30,2025-03-08T16:30:00Z,Dynamo Moscow,Dynamo Makhachkala,1:0,4:0,4,0,4,H,7,"7,46,65,84"
+russia,Premier League,Russia,2024-2025,2025-03-08,11:30,2025-03-08T11:30:00Z,Fakel Voronezh,Zenit,0:1,0:2,0,2,2,A,19,"19,57"
+russia,Premier League,Russia,2024-2025,2025-03-09,13:30,2025-03-09T13:30:00Z,Krylya Sovetov,Akron Togliatti,0:1,0:2,0,2,2,A,9,"9,84"
+russia,Premier League,Russia,2024-2025,2025-03-09,16:30,2025-03-09T16:30:00Z,Rubin Kazan,Spartak Moscow,2:1,2:1,2,1,3,H,8,"8,28,42"
+russia,Premier League,Russia,2024-2025,2025-03-15,16:30,2025-03-15T16:30:00Z,Lokomotiv Moscow,Dynamo Moscow,1:1,2:1,2,1,3,H,38,"38,45,76"
+russia,Premier League,Russia,2024-2025,2025-03-15,11:30,2025-03-15T11:30:00Z,Khimki,Akhmat Grozny,0:0,1:1,1,1,2,D,72,"72,76"
+russia,Premier League,Russia,2024-2025,2025-03-15,09:00,2025-03-15T09:00:00Z,Orenburg,Fakel Voronezh,0:0,1:0,1,0,1,H,94,94
+russia,Premier League,Russia,2024-2025,2025-03-15,14:00,2025-03-15T14:00:00Z,Dynamo Makhachkala,Krylya Sovetov,2:0,4:0,4,0,4,H,29,"29,38,75,89"
+russia,Premier League,Russia,2024-2025,2025-03-16,16:45,2025-03-16T16:45:00Z,Spartak Moscow,Zenit,1:0,2:1,2,1,3,H,47,"47,83,90"
+russia,Premier League,Russia,2024-2025,2025-03-16,10:00,2025-03-16T10:00:00Z,Akron Togliatti,CSKA Moscow,0:1,1:2,1,2,3,A,36,"36,59,64"
+russia,Premier League,Russia,2024-2025,2025-03-16,14:00,2025-03-16T14:00:00Z,FK Rostov,Krasnodar,0:0,0:1,0,1,1,A,78,78
+russia,Premier League,Russia,2024-2025,2025-03-16,12:15,2025-03-16T12:15:00Z,Rubin Kazan,Pari NN,0:0,1:0,1,0,1,H,72,72
+russia,Premier League,Russia,2024-2025,2025-03-28,15:30,2025-03-28T15:30:00Z,Krylya Sovetov,Lokomotiv Moscow,4:0,5:1,5,1,6,H,2,"2,4,32,41,49,62"
+russia,Premier League,Russia,2024-2025,2025-03-29,11:00,2025-03-29T11:00:00Z,Dynamo Moscow,Orenburg,2:0,5:1,5,1,6,H,38,"38,41,60,67,77,91"
+russia,Premier League,Russia,2024-2025,2025-03-29,13:30,2025-03-29T13:30:00Z,Khimki,Pari NN,1:0,2:0,2,0,2,H,22,"22,85"
+russia,Premier League,Russia,2024-2025,2025-03-29,16:30,2025-03-29T16:30:00Z,CSKA Moscow,Dynamo Makhachkala,1:0,2:0,2,0,2,H,32,"32,80"
+russia,Premier League,Russia,2024-2025,2025-03-30,16:30,2025-03-30T16:30:00Z,Zenit,Rubin Kazan,0:0,4:0,4,0,4,H,51,"51,59,73,74"
+russia,Premier League,Russia,2024-2025,2025-03-30,11:00,2025-03-30T11:00:00Z,Krasnodar,Fakel Voronezh,0:0,5:0,5,0,5,H,53,"53,66,69,74,80"
+russia,Premier League,Russia,2024-2025,2025-03-30,13:30,2025-03-30T13:30:00Z,Akhmat Grozny,Spartak Moscow,0:0,0:0,0,0,0,D,,
+russia,Premier League,Russia,2024-2025,2025-03-31,15:30,2025-03-31T15:30:00Z,Akron Togliatti,FK Rostov,1:1,2:3,2,3,5,A,32,"32,44,62,87,89"
+russia,Premier League,Russia,2024-2025,2025-04-04,16:00,2025-04-04T16:00:00Z,Pari NN,Orenburg,1:2,1:2,1,2,3,A,24,"24,46,52"
+russia,Premier League,Russia,2024-2025,2025-04-05,16:45,2025-04-05T16:45:00Z,Krasnodar,Akron Togliatti,0:0,1:0,1,0,1,H,50,50
+russia,Premier League,Russia,2024-2025,2025-04-05,12:15,2025-04-05T12:15:00Z,Fakel Voronezh,Akhmat Grozny,0:0,0:0,0,0,0,D,,
+russia,Premier League,Russia,2024-2025,2025-04-05,14:30,2025-04-05T14:30:00Z,Lokomotiv Moscow,Zenit,0:0,1:1,1,1,2,D,62,"62,85"
+russia,Premier League,Russia,2024-2025,2025-04-05,10:00,2025-04-05T10:00:00Z,Krylya Sovetov,Rubin Kazan,1:0,1:1,1,1,2,D,16,"16,88"
+russia,Premier League,Russia,2024-2025,2025-04-06,11:00,2025-04-06T11:00:00Z,Dynamo Makhachkala,Khimki,3:0,4:1,4,1,5,H,26,"26,30,45,57,77"
+russia,Premier League,Russia,2024-2025,2025-04-06,13:30,2025-04-06T13:30:00Z,FK Rostov,Spartak Moscow,0:0,0:3,0,3,3,A,65,"65,68,88"
+russia,Premier League,Russia,2024-2025,2025-04-06,16:30,2025-04-06T16:30:00Z,CSKA Moscow,Dynamo Moscow,1:1,3:1,3,1,4,H,16,"16,24,78,95"
+russia,Premier League,Russia,2024-2025,2025-04-11,16:30,2025-04-11T16:30:00Z,Spartak Moscow,Dynamo Makhachkala,0:2,1:2,1,2,3,A,10,"10,16,68"
+russia,Premier League,Russia,2024-2025,2025-04-12,16:30,2025-04-12T16:30:00Z,Akhmat Grozny,FK Rostov,0:0,2:1,2,1,3,H,51,"51,67,75"
+russia,Premier League,Russia,2024-2025,2025-04-12,14:00,2025-04-12T14:00:00Z,Rubin Kazan,Lokomotiv Moscow,0:0,1:0,1,0,1,H,50,50
+russia,Premier League,Russia,2024-2025,2025-04-12,11:30,2025-04-12T11:30:00Z,Pari NN,Dynamo Moscow,0:0,1:1,1,1,2,D,60,"60,71"
+russia,Premier League,Russia,2024-2025,2025-04-12,09:00,2025-04-12T09:00:00Z,Orenburg,CSKA Moscow,0:0,0:2,0,2,2,A,55,"55,94"
+russia,Premier League,Russia,2024-2025,2025-04-13,16:30,2025-04-13T16:30:00Z,Khimki,Krylya Sovetov,1:0,1:3,1,3,4,A,14,"14,54,75,94"
+russia,Premier League,Russia,2024-2025,2025-04-13,11:30,2025-04-13T11:30:00Z,Akron Togliatti,Fakel Voronezh,0:0,1:0,1,0,1,H,72,72
+russia,Premier League,Russia,2024-2025,2025-04-13,14:00,2025-04-13T14:00:00Z,Zenit,Krasnodar,2:1,4:1,4,1,5,H,16,"16,29,38,80,90"
+russia,Premier League,Russia,2024-2025,2025-04-19,09:00,2025-04-19T09:00:00Z,Orenburg,Dynamo Makhachkala,0:1,2:1,2,1,3,H,28,"28,60,81"
+russia,Premier League,Russia,2024-2025,2025-04-19,14:00,2025-04-19T14:00:00Z,Lokomotiv Moscow,Pari NN,1:0,3:0,3,0,3,H,48,"48,56,96"
+russia,Premier League,Russia,2024-2025,2025-04-19,11:30,2025-04-19T11:30:00Z,Akron Togliatti,Spartak Moscow,2:1,2:3,2,3,5,A,23,"23,29,39,61,94"
+russia,Premier League,Russia,2024-2025,2025-04-19,16:30,2025-04-19T16:30:00Z,Krasnodar,Akhmat Grozny,1:0,3:1,3,1,4,H,40,"40,52,78,80"
+russia,Premier League,Russia,2024-2025,2025-04-20,11:00,2025-04-20T11:00:00Z,Fakel Voronezh,FK Rostov,0:1,0:2,0,2,2,A,30,"30,77"
+russia,Premier League,Russia,2024-2025,2025-04-20,16:30,2025-04-20T16:30:00Z,CSKA Moscow,Krylya Sovetov,0:0,1:1,1,1,2,D,69,"69,74"
+russia,Premier League,Russia,2024-2025,2025-04-20,11:00,2025-04-20T11:00:00Z,Dynamo Moscow,Rubin Kazan,1:1,3:1,3,1,4,H,23,"23,25,61,99"
+russia,Premier League,Russia,2024-2025,2025-04-20,13:30,2025-04-20T13:30:00Z,Zenit,Khimki,1:0,1:0,1,0,1,H,22,22
+russia,Premier League,Russia,2024-2025,2025-04-25,16:30,2025-04-25T16:30:00Z,Dynamo Makhachkala,Krasnodar,1:2,2:3,2,3,5,A,6,"6,25,45,65,86"
+russia,Premier League,Russia,2024-2025,2025-04-26,16:30,2025-04-26T16:30:00Z,Spartak Moscow,CSKA Moscow,0:1,1:2,1,2,3,A,44,"44,87,89"
+russia,Premier League,Russia,2024-2025,2025-04-26,13:30,2025-04-26T13:30:00Z,FK Rostov,Lokomotiv Moscow,1:0,1:1,1,1,2,D,23,"23,75"
+russia,Premier League,Russia,2024-2025,2025-04-26,11:00,2025-04-26T11:00:00Z,Pari NN,Akhmat Grozny,1:0,1:0,1,0,1,H,52,52
+russia,Premier League,Russia,2024-2025,2025-04-26,11:00,2025-04-26T11:00:00Z,Dynamo Moscow,Zenit,1:1,1:1,1,1,2,D,18,"18,41"
+russia,Premier League,Russia,2024-2025,2025-04-27,13:30,2025-04-27T13:30:00Z,Khimki,Akron Togliatti,2:1,2:2,2,2,4,D,12,"12,25,29,67"
+russia,Premier League,Russia,2024-2025,2025-04-27,11:00,2025-04-27T11:00:00Z,Krylya Sovetov,Orenburg,0:0,2:0,2,0,2,H,83,"83,87"
+russia,Premier League,Russia,2024-2025,2025-04-27,16:00,2025-04-27T16:00:00Z,Rubin Kazan,Fakel Voronezh,0:1,2:1,2,1,3,H,22,"22,56,89"
+russia,Premier League,Russia,2024-2025,2025-05-02,15:00,2025-05-02T15:00:00Z,Akron Togliatti,Dynamo Makhachkala,0:0,1:0,1,0,1,H,74,74
+russia,Premier League,Russia,2024-2025,2025-05-03,14:00,2025-05-03T14:00:00Z,Lokomotiv Moscow,Orenburg,0:0,1:1,1,1,2,D,57,"57,66"
+russia,Premier League,Russia,2024-2025,2025-05-03,16:30,2025-05-03T16:30:00Z,Krasnodar,Rubin Kazan,2:0,2:1,2,1,3,H,5,"5,40,83"
+russia,Premier League,Russia,2024-2025,2025-05-04,13:30,2025-05-04T13:30:00Z,Akhmat Grozny,CSKA Moscow,1:1,1:1,1,1,2,D,9,"9,33"
+russia,Premier League,Russia,2024-2025,2025-05-04,11:00,2025-05-04T11:00:00Z,Fakel Voronezh,Spartak Moscow,0:0,0:0,0,0,0,D,,
+russia,Premier League,Russia,2024-2025,2025-05-04,16:30,2025-05-04T16:30:00Z,Zenit,Pari NN,0:1,2:1,2,1,3,H,14,"14,54,83"
+russia,Premier League,Russia,2024-2025,2025-05-04,16:30,2025-05-04T16:30:00Z,Khimki,FK Rostov,0:0,1:1,1,1,2,D,70,"70,89"
+russia,Premier League,Russia,2024-2025,2025-05-05,15:30,2025-05-05T15:30:00Z,Krylya Sovetov,Dynamo Moscow,1:1,1:3,1,3,4,A,2,"2,31,55,81"
+russia,Premier League,Russia,2024-2025,2025-05-10,11:30,2025-05-10T11:30:00Z,Orenburg,Khimki,0:0,1:1,1,1,2,D,52,"52,79"
+russia,Premier League,Russia,2024-2025,2025-05-10,14:00,2025-05-10T14:00:00Z,Dynamo Makhachkala,Zenit,0:1,0:1,0,1,1,A,37,37
+russia,Premier League,Russia,2024-2025,2025-05-10,16:30,2025-05-10T16:30:00Z,CSKA Moscow,Krasnodar,0:0,1:0,1,0,1,H,69,69
+russia,Premier League,Russia,2024-2025,2025-05-11,11:00,2025-05-11T11:00:00Z,Akron Togliatti,Akhmat Grozny,2:1,3:2,3,2,5,H,8,"8,17,49,72,85"
+russia,Premier League,Russia,2024-2025,2025-05-11,16:30,2025-05-11T16:30:00Z,Dynamo Moscow,Spartak Moscow,2:0,2:0,2,0,2,H,7,"7,30"
+russia,Premier League,Russia,2024-2025,2025-05-11,13:30,2025-05-11T13:30:00Z,Fakel Voronezh,Lokomotiv Moscow,0:1,0:1,0,1,1,A,22,22
+russia,Premier League,Russia,2024-2025,2025-05-11,16:30,2025-05-11T16:30:00Z,Rubin Kazan,FK Rostov,0:0,1:0,1,0,1,H,91,91
+russia,Premier League,Russia,2024-2025,2025-05-12,16:00,2025-05-12T16:00:00Z,Pari NN,Krylya Sovetov,4:1,5:2,5,2,7,H,10,"10,16,44,46,50,66,76"
+russia,Premier League,Russia,2024-2025,2025-05-17,16:00,2025-05-17T16:00:00Z,Pari NN,Fakel Voronezh,0:1,1:1,1,1,2,D,18,"18,66"
+russia,Premier League,Russia,2024-2025,2025-05-17,11:00,2025-05-17T11:00:00Z,Orenburg,Krasnodar,1:1,1:2,1,2,3,A,7,"7,29,51"
+russia,Premier League,Russia,2024-2025,2025-05-17,13:30,2025-05-17T13:30:00Z,Khimki,Rubin Kazan,1:1,3:2,3,2,5,H,9,"9,12,58,67,92"
+russia,Premier League,Russia,2024-2025,2025-05-18,16:00,2025-05-18T16:00:00Z,FK Rostov,Zenit,0:1,0:1,0,1,1,A,30,30
+russia,Premier League,Russia,2024-2025,2025-05-18,10:30,2025-05-18T10:30:00Z,Krylya Sovetov,Spartak Moscow,0:2,0:2,0,2,2,A,22,"22,42"
+russia,Premier League,Russia,2024-2025,2025-05-18,13:30,2025-05-18T13:30:00Z,Dynamo Moscow,Akron Togliatti,1:0,2:1,2,1,3,H,16,"16,80,91"
+russia,Premier League,Russia,2024-2025,2025-05-18,11:00,2025-05-18T11:00:00Z,Akhmat Grozny,Dynamo Makhachkala,0:1,1:1,1,1,2,D,36,"36,48"
+russia,Premier League,Russia,2024-2025,2025-05-19,17:30,2025-05-19T17:30:00Z,Lokomotiv Moscow,CSKA Moscow,2:0,2:2,2,2,4,D,10,"10,25,47,80"
+russia,Premier League,Russia,2024-2025,2025-05-24,13:30,2025-05-24T13:30:00Z,CSKA Moscow,Pari NN,1:0,2:0,2,0,2,H,39,"39,90"
+russia,Premier League,Russia,2024-2025,2025-05-24,13:30,2025-05-24T13:30:00Z,Spartak Moscow,Khimki,2:0,5:0,5,0,5,H,4,"4,36,82,85,89"
+russia,Premier League,Russia,2024-2025,2025-05-24,13:30,2025-05-24T13:30:00Z,Krasnodar,Dynamo Moscow,0:0,3:0,3,0,3,H,46,"46,82,100"
+russia,Premier League,Russia,2024-2025,2025-05-24,13:30,2025-05-24T13:30:00Z,Fakel Voronezh,Krylya Sovetov,0:1,1:1,1,1,2,D,29,"29,87"
+russia,Premier League,Russia,2024-2025,2025-05-24,13:30,2025-05-24T13:30:00Z,Dynamo Makhachkala,FK Rostov,1:0,1:1,1,1,2,D,45,"45,73"
+russia,Premier League,Russia,2024-2025,2025-05-24,13:30,2025-05-24T13:30:00Z,Akron Togliatti,Lokomotiv Moscow,0:1,1:4,1,4,5,A,24,"24,48,62,85,93"
+russia,Premier League,Russia,2024-2025,2025-05-24,13:30,2025-05-24T13:30:00Z,Zenit,Akhmat Grozny,2:0,3:0,3,0,3,H,25,"25,51,59"
+russia,Premier League,Russia,2024-2025,2025-05-24,13:30,2025-05-24T13:30:00Z,Rubin Kazan,Orenburg,3:2,4:2,4,2,6,H,5,"5,7,11,22,25,88"
+russia,Premier League,Russia,2025-2026,2025-07-18,17:30,2025-07-18T17:30:00Z,Dynamo Moscow,Baltika,0:1,1:1,1,1,2,D,12,"12,48"
+russia,Premier League,Russia,2025-2026,2025-07-19,17:30,2025-07-19T17:30:00Z,Spartak Moscow,Dynamo Makhachkala,1:0,1:0,1,0,1,H,37,37
+russia,Premier League,Russia,2025-2026,2025-07-19,12:30,2025-07-19T12:30:00Z,Akron Togliatti,Krylya Sovetov,1:0,1:1,1,1,2,D,46,"46,57"
+russia,Premier League,Russia,2025-2026,2025-07-19,15:00,2025-07-19T15:00:00Z,Lokomotiv Moscow,Sochi,0:0,3:0,3,0,3,H,81,"81,83,87"
+russia,Premier League,Russia,2025-2026,2025-07-20,12:30,2025-07-20T12:30:00Z,Pari NN,Krasnodar,0:1,0:3,0,3,3,A,40,"40,65,68"
+russia,Premier League,Russia,2025-2026,2025-07-20,15:00,2025-07-20T15:00:00Z,Zenit,FK Rostov,0:1,2:1,2,1,3,H,22,"22,67,79"
+russia,Premier League,Russia,2025-2026,2025-07-20,17:30,2025-07-20T17:30:00Z,Akhmat Grozny,Rubin Kazan,0:1,0:2,0,2,2,A,24,"24,51"
+russia,Premier League,Russia,2025-2026,2025-07-21,14:30,2025-07-21T14:30:00Z,Orenburg,CSKA Moscow,0:0,0:0,0,0,0,D,,
+russia,Premier League,Russia,2025-2026,2025-07-25,16:00,2025-07-25T16:00:00Z,Krylya Sovetov,Pari NN,0:0,2:0,2,0,2,H,91,"91,97"
+russia,Premier League,Russia,2025-2026,2025-07-26,12:00,2025-07-26T12:00:00Z,Spartak Moscow,Baltika,0:0,0:3,0,3,3,A,49,"49,79,85"
+russia,Premier League,Russia,2025-2026,2025-07-26,16:00,2025-07-26T16:00:00Z,Krasnodar,Lokomotiv Moscow,0:1,1:2,1,2,3,A,34,"34,80,94"
+russia,Premier League,Russia,2025-2026,2025-07-26,14:30,2025-07-26T14:30:00Z,Dynamo Moscow,FK Rostov,1:0,1:0,1,0,1,H,23,23
+russia,Premier League,Russia,2025-2026,2025-07-26,17:30,2025-07-26T17:30:00Z,Sochi,Akron Togliatti,0:4,0:4,0,4,4,A,5,"5,11,13,44"
+russia,Premier League,Russia,2025-2026,2025-07-27,17:00,2025-07-27T17:00:00Z,Rubin Kazan,Zenit,0:2,2:2,2,2,4,D,11,"11,36,47,90"
+russia,Premier League,Russia,2025-2026,2025-07-27,12:00,2025-07-27T12:00:00Z,CSKA Moscow,Akhmat Grozny,2:1,2:1,2,1,3,H,15,"15,47,48"
+russia,Premier League,Russia,2025-2026,2025-07-27,14:30,2025-07-27T14:30:00Z,Orenburg,Dynamo Makhachkala,0:0,1:1,1,1,2,D,49,"49,74"
+russia,Premier League,Russia,2025-2026,2025-08-02,15:00,2025-08-02T15:00:00Z,FK Rostov,Krylya Sovetov,0:1,1:4,1,4,5,A,11,"11,56,66,74,84"
+russia,Premier League,Russia,2025-2026,2025-08-02,17:30,2025-08-02T17:30:00Z,Krasnodar,Dynamo Moscow,0:0,1:0,1,0,1,H,87,87
+russia,Premier League,Russia,2025-2026,2025-08-02,17:30,2025-08-02T17:30:00Z,Pari NN,Lokomotiv Moscow,0:1,2:3,2,3,5,A,29,"29,59,60,62,71"
+russia,Premier League,Russia,2025-2026,2025-08-03,10:30,2025-08-03T10:30:00Z,Akron Togliatti,Spartak Moscow,0:0,1:1,1,1,2,D,92,"92,94"
+russia,Premier League,Russia,2025-2026,2025-08-03,15:00,2025-08-03T15:00:00Z,Zenit,CSKA Moscow,0:1,1:1,1,1,2,D,33,"33,76"
+russia,Premier League,Russia,2025-2026,2025-08-03,12:45,2025-08-03T12:45:00Z,Baltika,Orenburg,1:0,3:2,3,2,5,H,22,"22,48,57,64,69"
+russia,Premier League,Russia,2025-2026,2025-08-03,17:30,2025-08-03T17:30:00Z,Dynamo Makhachkala,Akhmat Grozny,1:0,1:0,1,0,1,H,1,1
+russia,Premier League,Russia,2025-2026,2025-08-04,17:00,2025-08-04T17:00:00Z,Rubin Kazan,Sochi,1:0,2:1,2,1,3,H,12,"12,78,86"
+russia,Premier League,Russia,2025-2026,2025-08-08,17:00,2025-08-08T17:00:00Z,Dynamo Makhachkala,Akron Togliatti,1:0,1:1,1,1,2,D,42,"42,84"
+russia,Premier League,Russia,2025-2026,2025-08-09,10:30,2025-08-09T10:30:00Z,Krylya Sovetov,Baltika,1:0,1:1,1,1,2,D,17,"17,62"
+russia,Premier League,Russia,2025-2026,2025-08-09,15:00,2025-08-09T15:00:00Z,Lokomotiv Moscow,Spartak Moscow,1:1,4:2,4,2,6,H,18,"18,26,49,78,79,86"
+russia,Premier League,Russia,2025-2026,2025-08-09,12:45,2025-08-09T12:45:00Z,CSKA Moscow,Rubin Kazan,4:1,5:1,5,1,6,H,7,"7,29,33,40,44,56"
+russia,Premier League,Russia,2025-2026,2025-08-09,17:30,2025-08-09T17:30:00Z,Akhmat Grozny,Zenit,1:0,1:0,1,0,1,H,30,30
+russia,Premier League,Russia,2025-2026,2025-08-10,15:00,2025-08-10T15:00:00Z,Sochi,Dynamo Moscow,0:1,1:1,1,1,2,D,37,"37,84"
+russia,Premier League,Russia,2025-2026,2025-08-10,12:30,2025-08-10T12:30:00Z,Orenburg,Krasnodar,0:0,0:1,0,1,1,A,75,75
+russia,Premier League,Russia,2025-2026,2025-08-10,17:30,2025-08-10T17:30:00Z,FK Rostov,Pari NN,0:0,1:0,1,0,1,H,47,47
+russia,Premier League,Russia,2025-2026,2025-08-16,17:30,2025-08-16T17:30:00Z,Akhmat Grozny,Krylya Sovetov,1:0,3:1,3,1,4,H,5,"5,51,79,85"
+russia,Premier League,Russia,2025-2026,2025-08-16,12:00,2025-08-16T12:00:00Z,Baltika,Lokomotiv Moscow,1:0,1:1,1,1,2,D,3,"3,80"
+russia,Premier League,Russia,2025-2026,2025-08-16,14:30,2025-08-16T14:30:00Z,Spartak Moscow,Zenit,2:1,2:2,2,2,4,D,14,"14,18,38,63"
+russia,Premier League,Russia,2025-2026,2025-08-17,17:30,2025-08-17T17:30:00Z,Krasnodar,Sochi,0:0,5:1,5,1,6,H,49,"49,62,65,67,72,93"
+russia,Premier League,Russia,2025-2026,2025-08-17,12:45,2025-08-17T12:45:00Z,Rubin Kazan,FK Rostov,0:0,1:0,1,0,1,H,52,52
+russia,Premier League,Russia,2025-2026,2025-08-17,10:30,2025-08-17T10:30:00Z,Akron Togliatti,Orenburg,1:0,1:2,1,2,3,A,39,"39,59,85"
+russia,Premier League,Russia,2025-2026,2025-08-17,15:00,2025-08-17T15:00:00Z,Dynamo Moscow,CSKA Moscow,0:3,1:3,1,3,4,A,13,"13,21,42,49"
+russia,Premier League,Russia,2025-2026,2025-08-18,17:00,2025-08-18T17:00:00Z,Pari NN,Dynamo Makhachkala,2:0,2:0,2,0,2,H,15,"15,41"
+russia,Premier League,Russia,2025-2026,2025-08-22,15:00,2025-08-22T15:00:00Z,Orenburg,Akhmat Grozny,2:0,2:2,2,2,4,D,1,"1,45,47,56"
+russia,Premier League,Russia,2025-2026,2025-08-23,17:45,2025-08-23T17:45:00Z,Dynamo Moscow,Pari NN,1:0,3:0,3,0,3,H,16,"16,46,93"
+russia,Premier League,Russia,2025-2026,2025-08-23,11:00,2025-08-23T11:00:00Z,Rubin Kazan,Spartak Moscow,0:0,0:2,0,2,2,A,57,"57,73"
+russia,Premier League,Russia,2025-2026,2025-08-23,13:15,2025-08-23T13:15:00Z,Zenit,Dynamo Makhachkala,2:0,4:0,4,0,4,H,29,"29,35,72,90"
+russia,Premier League,Russia,2025-2026,2025-08-23,15:30,2025-08-23T15:30:00Z,Lokomotiv Moscow,FK Rostov,2:0,3:3,3,3,6,D,7,"7,20,57,65,82,98"
+russia,Premier League,Russia,2025-2026,2025-08-24,14:30,2025-08-24T14:30:00Z,CSKA Moscow,Akron Togliatti,2:1,3:1,3,1,4,H,6,"6,19,34,59"
+russia,Premier League,Russia,2025-2026,2025-08-24,17:00,2025-08-24T17:00:00Z,Sochi,Baltika,0:1,0:2,0,2,2,A,29,"29,51"
+russia,Premier League,Russia,2025-2026,2025-08-24,12:00,2025-08-24T12:00:00Z,Krylya Sovetov,Krasnodar,0:3,0:6,0,6,6,A,3,"3,13,42,78,86,90"
+russia,Premier League,Russia,2025-2026,2025-08-30,17:45,2025-08-30T17:45:00Z,FK Rostov,Akhmat Grozny,0:1,1:1,1,1,2,D,49,"49,73"
+russia,Premier League,Russia,2025-2026,2025-08-30,15:30,2025-08-30T15:30:00Z,Spartak Moscow,Sochi,1:1,2:1,2,1,3,H,16,"16,42,97"
+russia,Premier League,Russia,2025-2026,2025-08-30,11:00,2025-08-30T11:00:00Z,Orenburg,Rubin Kazan,0:2,2:2,2,2,4,D,16,"16,34,52,72"
+russia,Premier League,Russia,2025-2026,2025-08-30,13:15,2025-08-30T13:15:00Z,Zenit,Pari NN,0:0,2:0,2,0,2,H,47,"47,72"
+russia,Premier League,Russia,2025-2026,2025-08-31,12:45,2025-08-31T12:45:00Z,Lokomotiv Moscow,Krylya Sovetov,2:0,2:2,2,2,4,D,3,"3,44,53,96"
+russia,Premier League,Russia,2025-2026,2025-08-31,10:30,2025-08-31T10:30:00Z,Akron Togliatti,Baltika,0:2,0:2,0,2,2,A,2,"2,41"
+russia,Premier League,Russia,2025-2026,2025-08-31,15:00,2025-08-31T15:00:00Z,CSKA Moscow,Krasnodar,1:1,1:1,1,1,2,D,36,"36,44"
+russia,Premier League,Russia,2025-2026,2025-08-31,17:30,2025-08-31T17:30:00Z,Dynamo Makhachkala,Dynamo Moscow,0:0,1:0,1,0,1,H,74,74
+russia,Premier League,Russia,2025-2026,2025-09-12,16:00,2025-09-12T16:00:00Z,Rubin Kazan,Dynamo Makhachkala,1:0,1:0,1,0,1,H,27,27
+russia,Premier League,Russia,2025-2026,2025-09-13,16:30,2025-09-13T16:30:00Z,Krasnodar,Akron Togliatti,1:1,2:1,2,1,3,H,14,"14,23,76"
+russia,Premier League,Russia,2025-2026,2025-09-13,13:45,2025-09-13T13:45:00Z,Akhmat Grozny,Lokomotiv Moscow,0:0,1:1,1,1,2,D,46,"46,79"
+russia,Premier League,Russia,2025-2026,2025-09-13,11:00,2025-09-13T11:00:00Z,Pari NN,Orenburg,1:1,3:1,3,1,4,H,41,"41,46,51,53"
+russia,Premier League,Russia,2025-2026,2025-09-13,13:45,2025-09-13T13:45:00Z,Dynamo Moscow,Spartak Moscow,2:1,2:2,2,2,4,D,19,"19,26,48,63"
+russia,Premier League,Russia,2025-2026,2025-09-14,14:00,2025-09-14T14:00:00Z,Baltika,Zenit,0:0,0:0,0,0,0,D,,
+russia,Premier League,Russia,2025-2026,2025-09-14,11:30,2025-09-14T11:30:00Z,Krylya Sovetov,Sochi,0:0,2:0,2,0,2,H,75,"75,85"
+russia,Premier League,Russia,2025-2026,2025-09-14,16:30,2025-09-14T16:30:00Z,FK Rostov,CSKA Moscow,1:0,1:0,1,0,1,H,7,7
+russia,Premier League,Russia,2025-2026,2025-09-20,16:30,2025-09-20T16:30:00Z,Dynamo Makhachkala,Lokomotiv Moscow,0:0,1:1,1,1,2,D,54,"54,95"
+russia,Premier League,Russia,2025-2026,2025-09-20,13:45,2025-09-20T13:45:00Z,Akron Togliatti,Rubin Kazan,1:0,2:2,2,2,4,D,37,"37,50,54,86"
+russia,Premier League,Russia,2025-2026,2025-09-20,11:30,2025-09-20T11:30:00Z,Pari NN,Akhmat Grozny,0:1,1:2,1,2,3,A,43,"43,69,93"
+russia,Premier League,Russia,2025-2026,2025-09-21,14:00,2025-09-21T14:00:00Z,Baltika,FK Rostov,0:0,0:0,0,0,0,D,,
+russia,Premier League,Russia,2025-2026,2025-09-21,09:00,2025-09-21T09:00:00Z,Orenburg,Dynamo Moscow,0:0,1:3,1,3,4,A,57,"57,85,97,99"
+russia,Premier League,Russia,2025-2026,2025-09-21,16:30,2025-09-21T16:30:00Z,Krasnodar,Zenit,0:0,0:2,0,2,2,A,60,"60,88"
+russia,Premier League,Russia,2025-2026,2025-09-21,11:30,2025-09-21T11:30:00Z,Spartak Moscow,Krylya Sovetov,0:1,2:1,2,1,3,H,6,"6,52,70"
+russia,Premier League,Russia,2025-2026,2025-09-22,16:00,2025-09-22T16:00:00Z,Sochi,CSKA Moscow,1:0,1:3,1,3,4,A,39,"39,58,68,95"
+russia,Premier League,Russia,2025-2026,2025-09-26,15:00,2025-09-26T15:00:00Z,Krylya Sovetov,Dynamo Moscow,0:3,2:3,2,3,5,A,9,"9,24,34,59,88"
+russia,Premier League,Russia,2025-2026,2025-09-27,11:00,2025-09-27T11:00:00Z,Akhmat Grozny,Akron Togliatti,1:0,3:0,3,0,3,H,3,"3,72,90"
+russia,Premier League,Russia,2025-2026,2025-09-27,13:30,2025-09-27T13:30:00Z,Lokomotiv Moscow,Rubin Kazan,0:0,1:0,1,0,1,H,79,79
+russia,Premier League,Russia,2025-2026,2025-09-27,16:30,2025-09-27T16:30:00Z,Zenit,Orenburg,2:0,5:2,5,2,7,H,22,"22,34,74,77,83,88,92"
+russia,Premier League,Russia,2025-2026,2025-09-27,16:00,2025-09-27T16:00:00Z,FK Rostov,Krasnodar,0:0,0:0,0,0,0,D,,
+russia,Premier League,Russia,2025-2026,2025-09-28,11:30,2025-09-28T11:30:00Z,CSKA Moscow,Baltika,0:0,1:0,1,0,1,H,95,95
+russia,Premier League,Russia,2025-2026,2025-09-28,16:30,2025-09-28T16:30:00Z,Spartak Moscow,Pari NN,2:0,3:0,3,0,3,H,10,"10,36,64"
+russia,Premier League,Russia,2025-2026,2025-09-28,14:00,2025-09-28T14:00:00Z,Dynamo Makhachkala,Sochi,0:0,0:0,0,0,0,D,,
+russia,Premier League,Russia,2025-2026,2025-10-04,10:00,2025-10-04T10:00:00Z,Akron Togliatti,Zenit,1:1,1:1,1,1,2,D,11,"11,36"
+russia,Premier League,Russia,2025-2026,2025-10-04,12:15,2025-10-04T12:15:00Z,Rubin Kazan,Krylya Sovetov,1:0,2:0,2,0,2,H,19,"19,54"
+russia,Premier League,Russia,2025-2026,2025-10-04,14:30,2025-10-04T14:30:00Z,Krasnodar,Akhmat Grozny,2:0,2:0,2,0,2,H,15,"15,31"
+russia,Premier League,Russia,2025-2026,2025-10-04,16:45,2025-10-04T16:45:00Z,Dynamo Moscow,Lokomotiv Moscow,2:2,3:5,3,5,8,A,1,"1,23,27,43,68,81,85,92"
+russia,Premier League,Russia,2025-2026,2025-10-05,16:00,2025-10-05T16:00:00Z,Baltika,Dynamo Makhachkala,1:0,2:0,2,0,2,H,41,"41,91"
+russia,Premier League,Russia,2025-2026,2025-10-05,13:30,2025-10-05T13:30:00Z,CSKA Moscow,Spartak Moscow,3:1,3:2,3,2,5,H,5,"5,12,18,21,57"
+russia,Premier League,Russia,2025-2026,2025-10-05,11:15,2025-10-05T11:15:00Z,Sochi,Pari NN,1:0,2:1,2,1,3,H,35,"35,48,55"
+russia,Premier League,Russia,2025-2026,2025-10-05,09:00,2025-10-05T09:00:00Z,Orenburg,FK Rostov,0:0,0:1,0,1,1,A,83,83
+russia,Premier League,Russia,2025-2026,2025-10-18,14:30,2025-10-18T14:30:00Z,Dynamo Makhachkala,Krasnodar,0:1,0:2,0,2,2,A,43,"43,80"
+russia,Premier League,Russia,2025-2026,2025-10-18,12:15,2025-10-18T12:15:00Z,Spartak Moscow,FK Rostov,0:0,1:1,1,1,2,D,54,"54,85"
+russia,Premier League,Russia,2025-2026,2025-10-18,16:45,2025-10-18T16:45:00Z,Lokomotiv Moscow,CSKA Moscow,2:0,3:0,3,0,3,H,17,"17,48,88"
+russia,Premier League,Russia,2025-2026,2025-10-18,10:00,2025-10-18T10:00:00Z,Krylya Sovetov,Orenburg,0:1,1:1,1,1,2,D,39,"39,85"
+russia,Premier League,Russia,2025-2026,2025-10-18,10:00,2025-10-18T10:00:00Z,Pari NN,Akron Togliatti,0:0,0:1,0,1,1,A,71,71
+russia,Premier League,Russia,2025-2026,2025-10-19,11:30,2025-10-19T11:30:00Z,Sochi,Zenit,0:1,0:3,0,3,3,A,12,"12,54,86"
+russia,Premier League,Russia,2025-2026,2025-10-19,14:00,2025-10-19T14:00:00Z,Rubin Kazan,Baltika,0:2,0:3,0,3,3,A,7,"7,19,80"
+russia,Premier League,Russia,2025-2026,2025-10-19,16:30,2025-10-19T16:30:00Z,Dynamo Moscow,Akhmat Grozny,1:1,2:2,2,2,4,D,16,"16,21,88,93"
+russia,Premier League,Russia,2025-2026,2025-10-25,11:00,2025-10-25T11:00:00Z,Spartak Moscow,Orenburg,0:0,1:0,1,0,1,H,67,67
+russia,Premier League,Russia,2025-2026,2025-10-25,13:30,2025-10-25T13:30:00Z,FK Rostov,Dynamo Makhachkala,1:0,1:1,1,1,2,D,35,"35,79"
+russia,Premier League,Russia,2025-2026,2025-10-25,16:00,2025-10-25T16:00:00Z,CSKA Moscow,Krylya Sovetov,0:0,1:0,1,0,1,H,71,71
+russia,Premier League,Russia,2025-2026,2025-10-26,16:45,2025-10-26T16:45:00Z,Krasnodar,Rubin Kazan,1:0,1:0,1,0,1,H,13,13
+russia,Premier League,Russia,2025-2026,2025-10-26,12:15,2025-10-26T12:15:00Z,Pari NN,Baltika,0:0,0:0,0,0,0,D,,
+russia,Premier League,Russia,2025-2026,2025-10-26,14:30,2025-10-26T14:30:00Z,Zenit,Dynamo Moscow,1:1,2:1,2,1,3,H,26,"26,42,71"
+russia,Premier League,Russia,2025-2026,2025-10-26,10:00,2025-10-26T10:00:00Z,Akron Togliatti,Lokomotiv Moscow,1:0,1:1,1,1,2,D,42,"42,67"
+russia,Premier League,Russia,2025-2026,2025-10-27,16:30,2025-10-27T16:30:00Z,Akhmat Grozny,Sochi,0:2,2:4,2,4,6,A,16,"16,36,59,66,76,91"
+russia,Premier League,Russia,2025-2026,2025-10-31,16:00,2025-10-31T16:00:00Z,CSKA Moscow,Pari NN,1:0,2:0,2,0,2,H,40,"40,82"
+russia,Premier League,Russia,2025-2026,2025-11-01,14:45,2025-11-01T14:45:00Z,Dynamo Makhachkala,Krylya Sovetov,1:0,2:0,2,0,2,H,5,"5,78"
+russia,Premier League,Russia,2025-2026,2025-11-01,17:15,2025-11-01T17:15:00Z,Zenit,Lokomotiv Moscow,1:0,2:0,2,0,2,H,9,"9,91"
+russia,Premier League,Russia,2025-2026,2025-11-01,17:15,2025-11-01T17:15:00Z,FK Rostov,Akron Togliatti,0:0,0:1,0,1,1,A,79,79
+russia,Premier League,Russia,2025-2026,2025-11-01,14:45,2025-11-01T14:45:00Z,Rubin Kazan,Dynamo Moscow,0:0,0:0,0,0,0,D,,
+russia,Premier League,Russia,2025-2026,2025-11-02,09:00,2025-11-02T09:00:00Z,Orenburg,Sochi,2:1,3:1,3,1,4,H,9,"9,37,40,62"
+russia,Premier League,Russia,2025-2026,2025-11-02,16:30,2025-11-02T16:30:00Z,Krasnodar,Spartak Moscow,1:0,2:1,2,1,3,H,18,"18,59,90"
+russia,Premier League,Russia,2025-2026,2025-11-02,14:00,2025-11-02T14:00:00Z,Baltika,Akhmat Grozny,1:0,2:0,2,0,2,H,9,"9,51"
+russia,Premier League,Russia,2025-2026,2025-11-08,16:00,2025-11-08T16:00:00Z,Sochi,FK Rostov,0:1,0:1,0,1,1,A,40,40
+russia,Premier League,Russia,2025-2026,2025-11-08,13:30,2025-11-08T13:30:00Z,Pari NN,Rubin Kazan,0:0,0:0,0,0,0,D,,
+russia,Premier League,Russia,2025-2026,2025-11-08,11:00,2025-11-08T11:00:00Z,Dynamo Moscow,Akron Togliatti,0:0,1:2,1,2,3,A,62,"62,80,88"
+russia,Premier League,Russia,2025-2026,2025-11-08,13:30,2025-11-08T13:30:00Z,Dynamo Makhachkala,CSKA Moscow,0:0,0:1,0,1,1,A,75,75
+russia,Premier League,Russia,2025-2026,2025-11-09,16:45,2025-11-09T16:45:00Z,Baltika,Krasnodar,1:1,1:1,1,1,2,D,3,"3,5"
+russia,Premier League,Russia,2025-2026,2025-11-09,14:30,2025-11-09T14:30:00Z,Akhmat Grozny,Spartak Moscow,0:1,1:2,1,2,3,A,36,"36,51,59"
+russia,Premier League,Russia,2025-2026,2025-11-09,12:15,2025-11-09T12:15:00Z,Lokomotiv Moscow,Orenburg,0:0,1:0,1,0,1,H,72,72
+russia,Premier League,Russia,2025-2026,2025-11-09,10:00,2025-11-09T10:00:00Z,Krylya Sovetov,Zenit,0:0,1:1,1,1,2,D,50,"50,56"
+russia,Premier League,Russia,2025-2026,2025-11-21,15:30,2025-11-21T15:30:00Z,Akron Togliatti,Sochi,0:1,3:2,3,2,5,H,35,"35,56,63,65,80"
+russia,Premier League,Russia,2025-2026,2025-11-22,13:45,2025-11-22T13:45:00Z,Spartak Moscow,CSKA Moscow,1:0,1:0,1,0,1,H,43,43
+russia,Premier League,Russia,2025-2026,2025-11-22,16:30,2025-11-22T16:30:00Z,Rubin Kazan,Akhmat Grozny,0:0,1:0,1,0,1,H,75,75
+russia,Premier League,Russia,2025-2026,2025-11-22,11:00,2025-11-22T11:00:00Z,Orenburg,Baltika,0:0,0:0,0,0,0,D,,
+russia,Premier League,Russia,2025-2026,2025-11-23,14:30,2025-11-23T14:30:00Z,Dynamo Moscow,Dynamo Makhachkala,1:0,3:0,3,0,3,H,27,"27,46,87"
+russia,Premier League,Russia,2025-2026,2025-11-23,16:45,2025-11-23T16:45:00Z,Lokomotiv Moscow,Krasnodar,1:1,1:1,1,1,2,D,11,"11,15"
+russia,Premier League,Russia,2025-2026,2025-11-23,12:15,2025-11-23T12:15:00Z,Pari NN,Zenit,0:0,0:2,0,2,2,A,48,"48,69"
+russia,Premier League,Russia,2025-2026,2025-11-23,10:00,2025-11-23T10:00:00Z,Krylya Sovetov,FK Rostov,1:0,2:0,2,0,2,H,9,"9,55"
+russia,Premier League,Russia,2025-2026,2025-11-29,16:30,2025-11-29T16:30:00Z,Baltika,Spartak Moscow,0:0,1:0,1,0,1,H,60,60
+russia,Premier League,Russia,2025-2026,2025-11-29,11:00,2025-11-29T11:00:00Z,Akron Togliatti,Pari NN,0:2,1:2,1,2,3,A,15,"15,34,57"
+russia,Premier League,Russia,2025-2026,2025-11-29,13:30,2025-11-29T13:30:00Z,CSKA Moscow,Orenburg,0:0,2:0,2,0,2,H,55,"55,83"
+russia,Premier League,Russia,2025-2026,2025-11-30,11:00,2025-11-30T11:00:00Z,Krasnodar,Krylya Sovetov,2:0,5:0,5,0,5,H,21,"21,40,53,61,90"
+russia,Premier League,Russia,2025-2026,2025-11-30,13:30,2025-11-30T13:30:00Z,FK Rostov,Lokomotiv Moscow,1:2,1:3,1,3,4,A,3,"3,20,41,77"
+russia,Premier League,Russia,2025-2026,2025-11-30,16:00,2025-11-30T16:00:00Z,Zenit,Rubin Kazan,0:0,1:0,1,0,1,H,69,69
+russia,Premier League,Russia,2025-2026,2025-11-30,13:30,2025-11-30T13:30:00Z,Akhmat Grozny,Dynamo Moscow,0:1,2:1,2,1,3,H,26,"26,47,84"
+russia,Premier League,Russia,2025-2026,2025-12-01,16:30,2025-12-01T16:30:00Z,Sochi,Dynamo Makhachkala,0:0,0:0,0,0,0,D,,
+russia,Premier League,Russia,2025-2026,2025-12-05,16:00,2025-12-05T16:00:00Z,Akhmat Grozny,Orenburg,0:0,1:0,1,0,1,H,71,71
+russia,Premier League,Russia,2025-2026,2025-12-06,11:00,2025-12-06T11:00:00Z,FK Rostov,Rubin Kazan,0:0,2:0,2,0,2,H,52,"52,67"
+russia,Premier League,Russia,2025-2026,2025-12-06,16:30,2025-12-06T16:30:00Z,Zenit,Akron Togliatti,2:0,2:0,2,0,2,H,32,"32,41"
+russia,Premier League,Russia,2025-2026,2025-12-06,13:45,2025-12-06T13:45:00Z,Spartak Moscow,Dynamo Moscow,1:0,1:1,1,1,2,D,19,"19,61"
+russia,Premier League,Russia,2025-2026,2025-12-07,16:00,2025-12-07T16:00:00Z,Krasnodar,CSKA Moscow,1:1,3:2,3,2,5,H,11,"11,38,51,70,91"
+russia,Premier League,Russia,2025-2026,2025-12-07,16:00,2025-12-07T16:00:00Z,Baltika,Krylya Sovetov,2:0,2:0,2,0,2,H,18,"18,22"
+russia,Premier League,Russia,2025-2026,2025-12-07,11:00,2025-12-07T11:00:00Z,Dynamo Makhachkala,Pari NN,0:1,0:1,0,1,1,A,37,37
+russia,Premier League,Russia,2025-2026,2025-12-07,13:30,2025-12-07T13:30:00Z,Sochi,Lokomotiv Moscow,1:3,2:4,2,4,6,A,7,"7,25,29,34,68,88"
+russia,Premier League,Russia,2025-2026,2026-02-27,16:30,2026-02-27T16:30:00Z,Zenit,Baltika,0:0,1:0,1,0,1,H,87,87
+russia,Premier League,Russia,2025-2026,2026-02-28,14:00,2026-02-28T14:00:00Z,Lokomotiv Moscow,Pari NN,1:0,2:1,2,1,3,H,15,"15,69,72"
+russia,Premier League,Russia,2025-2026,2026-02-28,11:30,2026-02-28T11:30:00Z,Krasnodar,FK Rostov,1:1,2:1,2,1,3,H,8,"8,48,73"
+russia,Premier League,Russia,2025-2026,2026-02-28,09:00,2026-02-28T09:00:00Z,Orenburg,Akron Togliatti,1:0,2:0,2,0,2,H,34,"34,71"
+russia,Premier League,Russia,2025-2026,2026-02-28,16:30,2026-02-28T16:30:00Z,Dynamo Makhachkala,Rubin Kazan,1:1,2:1,2,1,3,H,25,"25,35,90"
+russia,Premier League,Russia,2025-2026,2026-03-01,16:00,2026-03-01T16:00:00Z,Akhmat Grozny,CSKA Moscow,1:0,1:0,1,0,1,H,4,4
+russia,Premier League,Russia,2025-2026,2026-03-01,10:00,2026-03-01T10:00:00Z,Dynamo Moscow,Krylya Sovetov,3:0,4:0,4,0,4,H,15,"15,26,34,72"
+russia,Premier League,Russia,2025-2026,2026-03-02,12:00,2026-03-02T12:00:00Z,Sochi,Spartak Moscow,0:1,2:3,2,3,5,A,22,"22,61,79,92,100"
+russia,Premier League,Russia,2025-2026,2026-03-07,16:00,2026-03-07T16:00:00Z,Pari NN,Sochi,1:0,2:1,2,1,3,H,34,"34,62,80"
+russia,Premier League,Russia,2025-2026,2026-03-07,13:45,2026-03-07T13:45:00Z,FK Rostov,Baltika,0:1,1:1,1,1,2,D,39,"39,93"
+russia,Premier League,Russia,2025-2026,2026-03-08,11:30,2026-03-08T11:30:00Z,Krylya Sovetov,Dynamo Makhachkala,2:0,2:0,2,0,2,H,9,"9,25"
+russia,Premier League,Russia,2025-2026,2026-03-08,09:00,2026-03-08T09:00:00Z,Orenburg,Zenit,0:1,2:1,2,1,3,H,11,"11,62,86"
+russia,Premier League,Russia,2025-2026,2026-03-08,14:00,2026-03-08T14:00:00Z,Rubin Kazan,Krasnodar,1:0,2:1,2,1,3,H,24,"24,73,93"
+russia,Premier League,Russia,2025-2026,2026-03-08,16:30,2026-03-08T16:30:00Z,CSKA Moscow,Dynamo Moscow,0:2,1:4,1,4,5,A,13,"13,49,58,66,84"
+russia,Premier League,Russia,2025-2026,2026-03-09,16:00,2026-03-09T16:00:00Z,Spartak Moscow,Akron Togliatti,3:1,4:3,4,3,7,H,18,"18,23,41,47,57,62,88"
+russia,Premier League,Russia,2025-2026,2026-03-09,13:30,2026-03-09T13:30:00Z,Lokomotiv Moscow,Akhmat Grozny,1:2,2:2,2,2,4,D,24,"24,26,47,48"
+russia,Premier League,Russia,2025-2026,2026-03-13,16:30,2026-03-13T16:30:00Z,Dynamo Makhachkala,Orenburg,1:0,1:0,1,0,1,H,28,28
+russia,Premier League,Russia,2025-2026,2026-03-14,13:00,2026-03-14T13:00:00Z,Zenit,Spartak Moscow,1:0,2:0,2,0,2,H,45,"45,81"
+russia,Premier League,Russia,2025-2026,2026-03-14,17:30,2026-03-14T17:30:00Z,Baltika,CSKA Moscow,0:0,1:0,1,0,1,H,63,63
+russia,Premier League,Russia,2025-2026,2026-03-14,10:45,2026-03-14T10:45:00Z,Sochi,Krasnodar,0:1,1:2,1,2,3,A,5,"5,88,95"
+russia,Premier League,Russia,2025-2026,2026-03-14,15:15,2026-03-14T15:15:00Z,FK Rostov,Dynamo Moscow,0:1,0:1,0,1,1,A,50,50
+russia,Premier League,Russia,2025-2026,2026-03-15,13:30,2026-03-15T13:30:00Z,Pari NN,Krylya Sovetov,2:0,3:0,3,0,3,H,29,"29,47,93"
+russia,Premier League,Russia,2025-2026,2026-03-15,11:00,2026-03-15T11:00:00Z,Akron Togliatti,Akhmat Grozny,0:1,1:1,1,1,2,D,27,"27,84"
+russia,Premier League,Russia,2025-2026,2026-03-15,16:00,2026-03-15T16:00:00Z,Rubin Kazan,Lokomotiv Moscow,1:0,3:0,3,0,3,H,23,"23,55,70"
+russia,Premier League,Russia,2025-2026,2026-03-21,15:15,2026-03-21T15:15:00Z,Krasnodar,Pari NN,2:0,5:0,5,0,5,H,6,"6,12,49,70,85"
+russia,Premier League,Russia,2025-2026,2026-03-21,17:30,2026-03-21T17:30:00Z,Baltika,Sochi,2:0,4:0,4,0,4,H,5,"5,12,84,87"
+russia,Premier League,Russia,2025-2026,2026-03-21,10:45,2026-03-21T10:45:00Z,Akhmat Grozny,FK Rostov,1:0,1:0,1,0,1,H,33,33
+russia,Premier League,Russia,2025-2026,2026-03-21,13:00,2026-03-21T13:00:00Z,CSKA Moscow,Dynamo Makhachkala,2:1,3:1,3,1,4,H,15,"15,21,25,71"
+russia,Premier League,Russia,2025-2026,2026-03-22,13:00,2026-03-22T13:00:00Z,Dynamo Moscow,Zenit,1:2,1:3,1,3,4,A,22,"22,37,43,85"
+russia,Premier League,Russia,2025-2026,2026-03-22,13:30,2026-03-22T13:30:00Z,Krylya Sovetov,Rubin Kazan,0:0,0:0,0,0,0,D,,
+russia,Premier League,Russia,2025-2026,2026-03-22,16:00,2026-03-22T16:00:00Z,Lokomotiv Moscow,Akron Togliatti,5:1,5:1,5,1,6,H,6,"6,13,23,26,28,39"
+russia,Premier League,Russia,2025-2026,2026-03-22,10:45,2026-03-22T10:45:00Z,Orenburg,Spartak Moscow,0:2,0:2,0,2,2,A,17,"17,25"
+russia,Premier League,Russia,2025-2026,2026-04-04,16:45,2026-04-04T16:45:00Z,Akhmat Grozny,Krasnodar,0:0,0:1,0,1,1,A,86,86
+russia,Premier League,Russia,2025-2026,2026-04-04,12:15,2026-04-04T12:15:00Z,Zenit,Krylya Sovetov,0:0,2:1,2,1,3,H,49,"49,55,75"
+russia,Premier League,Russia,2025-2026,2026-04-04,10:00,2026-04-04T10:00:00Z,Akron Togliatti,CSKA Moscow,0:1,1:2,1,2,3,A,5,"5,60,84"
+russia,Premier League,Russia,2025-2026,2026-04-04,14:30,2026-04-04T14:30:00Z,Dynamo Moscow,Orenburg,2:1,3:3,3,3,6,D,29,"29,39,47,51,61,66"
+russia,Premier League,Russia,2025-2026,2026-04-05,13:30,2026-04-05T13:30:00Z,Dynamo Makhachkala,Baltika,0:1,2:2,2,2,4,D,13,"13,53,72,81"
+russia,Premier League,Russia,2025-2026,2026-04-05,11:00,2026-04-05T11:00:00Z,Pari NN,FK Rostov,0:1,0:1,0,1,1,A,29,29
+russia,Premier League,Russia,2025-2026,2026-04-05,16:30,2026-04-05T16:30:00Z,Spartak Moscow,Lokomotiv Moscow,0:1,2:1,2,1,3,H,23,"23,66,83"
+russia,Premier League,Russia,2025-2026,2026-04-06,16:30,2026-04-06T16:30:00Z,Sochi,Rubin Kazan,0:1,0:1,0,1,1,A,19,19
+russia,Premier League,Russia,2025-2026,2026-04-11,16:30,2026-04-11T16:30:00Z,Baltika,Pari NN,0:1,2:2,2,2,4,D,8,"8,48,85,91"
+russia,Premier League,Russia,2025-2026,2026-04-11,11:00,2026-04-11T11:00:00Z,Krylya Sovetov,Akhmat Grozny,1:2,2:2,2,2,4,D,4,"4,10,40,70"
+russia,Premier League,Russia,2025-2026,2026-04-11,13:30,2026-04-11T13:30:00Z,Rubin Kazan,Orenburg,0:0,0:0,0,0,0,D,,
+russia,Premier League,Russia,2025-2026,2026-04-12,13:30,2026-04-12T13:30:00Z,Lokomotiv Moscow,Dynamo Makhachkala,0:0,1:1,1,1,2,D,63,"63,87"
+russia,Premier League,Russia,2025-2026,2026-04-12,11:00,2026-04-12T11:00:00Z,CSKA Moscow,Sochi,0:1,0:1,0,1,1,A,11,11
+russia,Premier League,Russia,2025-2026,2026-04-12,16:30,2026-04-12T16:30:00Z,Zenit,Krasnodar,1:0,1:1,1,1,2,D,27,"27,69"
+russia,Premier League,Russia,2025-2026,2026-04-12,13:30,2026-04-12T13:30:00Z,FK Rostov,Spartak Moscow,1:1,1:1,1,1,2,D,8,"8,42"
+russia,Premier League,Russia,2025-2026,2026-04-13,14:15,2026-04-13T14:15:00Z,Akron Togliatti,Dynamo Moscow,1:2,2:3,2,3,5,A,20,"20,33,42,88,95"
+russia,Premier League,Russia,2025-2026,2026-04-17,16:30,2026-04-17T16:30:00Z,FK Rostov,Sochi,0:0,0:1,0,1,1,A,89,89
+russia,Premier League,Russia,2025-2026,2026-04-18,16:30,2026-04-18T16:30:00Z,Pari NN,Dynamo Moscow,1:1,1:1,1,1,2,D,22,"22,34"
+russia,Premier League,Russia,2025-2026,2026-04-18,11:30,2026-04-18T11:30:00Z,Krylya Sovetov,CSKA Moscow,0:0,1:1,1,1,2,D,65,"65,75"
+russia,Premier League,Russia,2025-2026,2026-04-18,14:00,2026-04-18T14:00:00Z,Rubin Kazan,Akron Togliatti,0:0,1:1,1,1,2,D,48,"48,62"
+russia,Premier League,Russia,2025-2026,2026-04-18,09:00,2026-04-18T09:00:00Z,Orenburg,Lokomotiv Moscow,0:0,0:1,0,1,1,A,70,70
+russia,Premier League,Russia,2025-2026,2026-04-19,16:30,2026-04-19T16:30:00Z,Krasnodar,Baltika,0:1,2:2,2,2,4,D,43,"43,59,66,92"
+russia,Premier League,Russia,2025-2026,2026-04-19,11:30,2026-04-19T11:30:00Z,Dynamo Makhachkala,Zenit,0:0,0:1,0,1,1,A,78,78
+russia,Premier League,Russia,2025-2026,2026-04-19,14:00,2026-04-19T14:00:00Z,Spartak Moscow,Akhmat Grozny,3:1,3:1,3,1,4,H,21,"21,28,39,41"
+russia,Premier League,Russia,2025-2026,2026-04-21,16:45,2026-04-21T16:45:00Z,CSKA Moscow,FK Rostov,0:1,1:1,1,1,2,D,36,"36,57"
+russia,Premier League,Russia,2025-2026,2026-04-21,14:30,2026-04-21T14:30:00Z,Sochi,Krylya Sovetov,0:1,2:1,2,1,3,H,16,"16,48,99"
+russia,Premier League,Russia,2025-2026,2026-04-22,16:45,2026-04-22T16:45:00Z,Lokomotiv Moscow,Zenit,0:0,0:0,0,0,0,D,,
+russia,Premier League,Russia,2025-2026,2026-04-22,16:45,2026-04-22T16:45:00Z,Dynamo Moscow,Rubin Kazan,0:1,0:1,0,1,1,A,19,19
+russia,Premier League,Russia,2025-2026,2026-04-22,14:30,2026-04-22T14:30:00Z,Orenburg,Pari NN,0:1,2:1,2,1,3,H,41,"41,79,82"
+russia,Premier League,Russia,2025-2026,2026-04-23,14:30,2026-04-23T14:30:00Z,Akron Togliatti,Dynamo Makhachkala,1:0,1:1,1,1,2,D,9,"9,75"
+russia,Premier League,Russia,2025-2026,2026-04-23,16:45,2026-04-23T16:45:00Z,Akhmat Grozny,Baltika,0:0,1:1,1,1,2,D,51,"51,60"
+russia,Premier League,Russia,2025-2026,2026-04-23,16:45,2026-04-23T16:45:00Z,Spartak Moscow,Krasnodar,1:1,1:2,1,2,3,A,38,"38,46,85"
+russia,Premier League,Russia,2025-2026,2026-04-25,11:30,2026-04-25T11:30:00Z,FK Rostov,Orenburg,0:0,0:1,0,1,1,A,85,85
+russia,Premier League,Russia,2025-2026,2026-04-25,16:30,2026-04-25T16:30:00Z,Rubin Kazan,CSKA Moscow,0:0,0:0,0,0,0,D,,
+russia,Premier League,Russia,2025-2026,2026-04-25,14:00,2026-04-25T14:00:00Z,Krylya Sovetov,Lokomotiv Moscow,1:0,2:0,2,0,2,H,31,"31,53"
+russia,Premier League,Russia,2025-2026,2026-04-26,14:00,2026-04-26T14:00:00Z,Dynamo Moscow,Sochi,1:0,2:0,2,0,2,H,11,"11,52"
+russia,Premier League,Russia,2025-2026,2026-04-26,14:00,2026-04-26T14:00:00Z,Krasnodar,Dynamo Makhachkala,1:1,2:1,2,1,3,H,4,"4,29,66"
+russia,Premier League,Russia,2025-2026,2026-04-26,11:00,2026-04-26T11:00:00Z,Pari NN,Spartak Moscow,1:1,1:2,1,2,3,A,28,"28,46,72"
+russia,Premier League,Russia,2025-2026,2026-04-26,16:30,2026-04-26T16:30:00Z,Zenit,Akhmat Grozny,2:0,2:0,2,0,2,H,8,"8,11"
+russia,Premier League,Russia,2025-2026,2026-04-27,17:00,2026-04-27T17:00:00Z,Baltika,Akron Togliatti,0:0,0:1,0,1,1,A,54,54
+russia,Premier League,Russia,2025-2026,2026-05-01,16:30,2026-05-01T16:30:00Z,Lokomotiv Moscow,Dynamo Moscow,0:1,1:1,1,1,2,D,24,"24,53"
+russia,Premier League,Russia,2025-2026,2026-05-01,14:00,2026-05-01T14:00:00Z,Krylya Sovetov,Spartak Moscow,1:0,2:1,2,1,3,H,13,"13,64,77"
+russia,Premier League,Russia,2025-2026,2026-05-02,11:00,2026-05-02T11:00:00Z,Dynamo Makhachkala,FK Rostov,0:1,1:2,1,2,3,A,28,"28,60,76"
+russia,Premier League,Russia,2025-2026,2026-05-02,16:00,2026-05-02T16:00:00Z,CSKA Moscow,Zenit,1:1,1:3,1,3,4,A,4,"4,30,51,60"
+russia,Premier League,Russia,2025-2026,2026-05-02,13:30,2026-05-02T13:30:00Z,Baltika,Rubin Kazan,0:1,0:1,0,1,1,A,29,29
+russia,Premier League,Russia,2025-2026,2026-05-03,16:30,2026-05-03T16:30:00Z,Akhmat Grozny,Pari NN,0:0,2:0,2,0,2,H,55,"55,60"
+russia,Premier League,Russia,2025-2026,2026-05-03,11:30,2026-05-03T11:30:00Z,Sochi,Orenburg,2:0,3:1,3,1,4,H,7,"7,33,67,69"
+russia,Premier League,Russia,2025-2026,2026-05-03,14:00,2026-05-03T14:00:00Z,Akron Togliatti,Krasnodar,0:0,0:1,0,1,1,A,72,72
+russia,Premier League,Russia,2025-2026,2026-05-10,14:15,2026-05-10T14:15:00Z,Akhmat Grozny,Dynamo Makhachkala,0:1,1:1,1,1,2,D,38,"38,83"
+russia,Premier League,Russia,2025-2026,2026-05-10,09:30,2026-05-10T09:30:00Z,Orenburg,Krylya Sovetov,1:0,1:0,1,0,1,H,23,23
+russia,Premier League,Russia,2025-2026,2026-05-10,12:00,2026-05-10T12:00:00Z,Zenit,Sochi,0:1,2:1,2,1,3,H,31,"31,59,84"
+russia,Premier League,Russia,2025-2026,2026-05-10,16:30,2026-05-10T16:30:00Z,Lokomotiv Moscow,Baltika,1:0,1:0,1,0,1,H,4,4
+russia,Premier League,Russia,2025-2026,2026-05-11,14:30,2026-05-11T14:30:00Z,Spartak Moscow,Rubin Kazan,1:0,2:1,2,1,3,H,4,"4,60,93"
+russia,Premier League,Russia,2025-2026,2026-05-11,17:00,2026-05-11T17:00:00Z,Dynamo Moscow,Krasnodar,0:1,2:1,2,1,3,H,32,"32,48,93"
+russia,Premier League,Russia,2025-2026,2026-05-11,12:15,2026-05-11T12:15:00Z,Pari NN,CSKA Moscow,1:0,1:2,1,2,3,A,44,"44,89,90"
+russia,Premier League,Russia,2025-2026,2026-05-11,10:00,2026-05-11T10:00:00Z,Akron Togliatti,FK Rostov,1:3,1:3,1,3,4,A,21,"21,39,42,47"
+russia,Premier League,Russia,2025-2026,2026-05-17,15:00,2026-05-17T15:00:00Z,Krylya Sovetov,Akron Togliatti,4:0,4:1,4,1,5,H,12,"12,34,41,43,85"
+russia,Premier League,Russia,2025-2026,2026-05-17,15:00,2026-05-17T15:00:00Z,FK Rostov,Zenit,0:1,0:1,0,1,1,A,14,14
+russia,Premier League,Russia,2025-2026,2026-05-17,15:00,2026-05-17T15:00:00Z,CSKA Moscow,Lokomotiv Moscow,1:0,3:1,3,1,4,H,35,"35,57,70,91"
+russia,Premier League,Russia,2025-2026,2026-05-17,15:00,2026-05-17T15:00:00Z,Baltika,Dynamo Moscow,0:1,1:2,1,2,3,A,8,"8,55,71"
+russia,Premier League,Russia,2025-2026,2026-05-17,15:00,2026-05-17T15:00:00Z,Dynamo Makhachkala,Spartak Moscow,0:0,0:0,0,0,0,D,,
+russia,Premier League,Russia,2025-2026,2026-05-17,15:00,2026-05-17T15:00:00Z,Sochi,Akhmat Grozny,0:0,1:1,1,1,2,D,85,"85,86"
+russia,Premier League,Russia,2025-2026,2026-05-17,15:00,2026-05-17T15:00:00Z,Krasnodar,Orenburg,1:0,3:0,3,0,3,H,36,"36,63,88"
+russia,Premier League,Russia,2025-2026,2026-05-17,15:00,2026-05-17T15:00:00Z,Rubin Kazan,Pari NN,1:0,2:2,2,2,4,D,15,"15,47,61,65"
+russia,Premier League,Russia,2025-2026,2026-05-20,14:30,2026-05-20T14:30:00Z,Ural,Dynamo Makhachkala,0:1,0:1,0,1,1,A,5,5
+russia,Premier League,Russia,2025-2026,2026-05-20,16:30,2026-05-20T16:30:00Z,R. Volgograd,Akron Togliatti,0:1,0:2,0,2,2,A,46,"46,51"
+russia,Premier League,Russia,2025-2026,2026-05-23,13:00,2026-05-23T13:00:00Z,Dynamo Makhachkala,Ural,1:0,2:0,2,0,2,H,39,"39,62"
+russia,Premier League,Russia,2025-2026,2026-05-23,15:30,2026-05-23T15:30:00Z,Akron Togliatti,R. Volgograd,0:0,0:1,0,1,1,A,49,49

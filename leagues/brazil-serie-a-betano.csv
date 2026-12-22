@@ -1,0 +1,1136 @@
+league,league_name,country,season,match_date,time,kickoff_utc,home_team,away_team,ht_result,ft_result,home_goals,away_goals,total_goals,result,first_goal_time,all_goal_times
+brazil1,Serie A Betano,Brazil,2023,2023-04-15,21:30,2023-04-15T21:30:00Z,Fortaleza,Internacional,0:0,1:1,1,1,2,D,54,"54,57"
+brazil1,Serie A Betano,Brazil,2023,2023-04-15,21:30,2023-04-15T21:30:00Z,Botafogo RJ,Sao Paulo,1:1,2:1,2,1,3,H,4,"4,17,88"
+brazil1,Serie A Betano,Brazil,2023,2023-04-15,19:00,2023-04-15T19:00:00Z,America MG,Fluminense,0:0,0:3,0,3,3,A,52,"52,60,72"
+brazil1,Serie A Betano,Brazil,2023,2023-04-15,21:30,2023-04-15T21:30:00Z,Athletico-PR,Goias,1:0,2:0,2,0,2,H,36,"36,58"
+brazil1,Serie A Betano,Brazil,2023,2023-04-15,19:00,2023-04-15T19:00:00Z,Palmeiras,Cuiaba,1:1,2:1,2,1,3,H,5,"5,51,65"
+brazil1,Serie A Betano,Brazil,2023,2023-04-15,21:30,2023-04-15T21:30:00Z,Bragantino,Bahia,0:1,2:1,2,1,3,H,45,"45,54,70"
+brazil1,Serie A Betano,Brazil,2023,2023-04-16,21:30,2023-04-16T21:30:00Z,Gremio,Santos,1:0,1:0,1,0,1,H,44,44
+brazil1,Serie A Betano,Brazil,2023,2023-04-16,00:00,2023-04-16T00:00:00Z,Atletico-MG,Vasco,1:2,1:2,1,2,3,A,5,"5,11,50"
+brazil1,Serie A Betano,Brazil,2023,2023-04-16,19:00,2023-04-16T19:00:00Z,Corinthians,Cruzeiro,0:0,2:1,2,1,3,H,69,"69,88,96"
+brazil1,Serie A Betano,Brazil,2023,2023-04-16,19:00,2023-04-16T19:00:00Z,Flamengo RJ,Coritiba,1:0,3:0,3,0,3,H,12,"12,56,95"
+brazil1,Serie A Betano,Brazil,2023,2023-04-22,19:00,2023-04-22T19:00:00Z,Fluminense,Athletico-PR,1:0,2:0,2,0,2,H,11,"11,67"
+brazil1,Serie A Betano,Brazil,2023,2023-04-22,21:30,2023-04-22T21:30:00Z,Sao Paulo,America MG,1:0,3:0,3,0,3,H,21,"21,82,95"
+brazil1,Serie A Betano,Brazil,2023,2023-04-22,21:30,2023-04-22T21:30:00Z,Cuiaba,Bragantino,0:0,1:1,1,1,2,D,67,"67,85"
+brazil1,Serie A Betano,Brazil,2023,2023-04-23,19:00,2023-04-23T19:00:00Z,Vasco,Palmeiras,2:1,2:2,2,2,4,D,29,"29,40,47,63"
+brazil1,Serie A Betano,Brazil,2023,2023-04-23,21:30,2023-04-23T21:30:00Z,Coritiba,Fortaleza,0:0,0:3,0,3,3,A,52,"52,83,91"
+brazil1,Serie A Betano,Brazil,2023,2023-04-23,00:00,2023-04-23T00:00:00Z,Cruzeiro,Gremio,0:0,1:0,1,0,1,H,64,64
+brazil1,Serie A Betano,Brazil,2023,2023-04-23,14:00,2023-04-23T14:00:00Z,Internacional,Flamengo RJ,0:0,2:1,2,1,3,H,63,"63,67,99"
+brazil1,Serie A Betano,Brazil,2023,2023-04-23,19:00,2023-04-23T19:00:00Z,Santos,Atletico-MG,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2023,2023-04-23,22:00,2023-04-23T22:00:00Z,Goias,Corinthians,1:1,3:1,3,1,4,H,17,"17,31,81,95"
+brazil1,Serie A Betano,Brazil,2023,2023-04-24,23:00,2023-04-24T23:00:00Z,Bahia,Botafogo RJ,1:1,1:2,1,2,3,A,29,"29,42,78"
+brazil1,Serie A Betano,Brazil,2023,2023-04-29,19:30,2023-04-29T19:30:00Z,Coritiba,Sao Paulo,1:0,1:1,1,1,2,D,13,"13,81"
+brazil1,Serie A Betano,Brazil,2023,2023-04-29,21:30,2023-04-29T21:30:00Z,Palmeiras,Corinthians,2:0,2:1,2,1,3,H,16,"16,36,77"
+brazil1,Serie A Betano,Brazil,2023,2023-04-29,21:30,2023-04-29T21:30:00Z,Bragantino,Cruzeiro,0:1,0:3,0,3,3,A,2,"2,65,87"
+brazil1,Serie A Betano,Brazil,2023,2023-04-29,19:30,2023-04-29T19:30:00Z,Fortaleza,Fluminense,2:1,4:2,4,2,6,H,29,"29,35,47,60,69,79"
+brazil1,Serie A Betano,Brazil,2023,2023-04-29,21:30,2023-04-29T21:30:00Z,Santos,America MG,2:1,3:2,3,2,5,H,7,"7,19,40,49,69"
+brazil1,Serie A Betano,Brazil,2023,2023-04-30,00:00,2023-04-30T00:00:00Z,Atletico-MG,Athletico-PR,1:0,2:1,2,1,3,H,10,"10,84,92"
+brazil1,Serie A Betano,Brazil,2023,2023-04-30,21:30,2023-04-30T21:30:00Z,Cuiaba,Gremio,1:1,1:2,1,2,3,A,10,"10,29,68"
+brazil1,Serie A Betano,Brazil,2023,2023-04-30,21:30,2023-04-30T21:30:00Z,Internacional,Goias,0:0,1:0,1,0,1,H,52,52
+brazil1,Serie A Betano,Brazil,2023,2023-04-30,19:00,2023-04-30T19:00:00Z,Flamengo RJ,Botafogo RJ,0:2,2:3,2,3,5,A,30,"30,50,59,71,86"
+brazil1,Serie A Betano,Brazil,2023,2023-05-01,23:00,2023-05-01T23:00:00Z,Vasco,Bahia,0:1,0:1,0,1,1,A,44,44
+brazil1,Serie A Betano,Brazil,2023,2023-05-06,19:00,2023-05-06T19:00:00Z,Cruzeiro,Santos,1:0,2:1,2,1,3,H,21,"21,57,62"
+brazil1,Serie A Betano,Brazil,2023,2023-05-07,19:00,2023-05-07T19:00:00Z,Athletico-PR,Flamengo RJ,1:1,2:1,2,1,3,H,15,"15,29,80"
+brazil1,Serie A Betano,Brazil,2023,2023-05-07,19:00,2023-05-07T19:00:00Z,Sao Paulo,Internacional,1:0,2:0,2,0,2,H,33,"33,70"
+brazil1,Serie A Betano,Brazil,2023,2023-05-07,00:00,2023-05-07T00:00:00Z,Fluminense,Vasco,0:1,1:1,1,1,2,D,2,"2,55"
+brazil1,Serie A Betano,Brazil,2023,2023-05-07,21:30,2023-05-07T21:30:00Z,Gremio,Bragantino,1:1,3:3,3,3,6,D,6,"6,9,53,56,62,91"
+brazil1,Serie A Betano,Brazil,2023,2023-05-07,21:30,2023-05-07T21:30:00Z,Goias,Palmeiras,0:1,0:5,0,5,5,A,10,"10,48,78,83,90"
+brazil1,Serie A Betano,Brazil,2023,2023-05-07,21:30,2023-05-07T21:30:00Z,Botafogo RJ,Atletico-MG,1:0,2:0,2,0,2,H,30,"30,60"
+brazil1,Serie A Betano,Brazil,2023,2023-05-07,19:00,2023-05-07T19:00:00Z,Bahia,Coritiba,1:0,3:1,3,1,4,H,16,"16,63,65,68"
+brazil1,Serie A Betano,Brazil,2023,2023-05-07,14:00,2023-05-07T14:00:00Z,America MG,Cuiaba,1:0,1:2,1,2,3,A,12,"12,85,91"
+brazil1,Serie A Betano,Brazil,2023,2023-05-08,23:00,2023-05-08T23:00:00Z,Corinthians,Fortaleza,0:0,1:1,1,1,2,D,79,"79,88"
+brazil1,Serie A Betano,Brazil,2023,2023-05-10,23:00,2023-05-10T23:00:00Z,Cuiaba,Atletico-MG,0:1,0:4,0,4,4,A,13,"13,51,72,87"
+brazil1,Serie A Betano,Brazil,2023,2023-05-10,23:00,2023-05-10T23:00:00Z,Flamengo RJ,Goias,1:0,2:0,2,0,2,H,8,"8,49"
+brazil1,Serie A Betano,Brazil,2023,2023-05-10,22:00,2023-05-10T22:00:00Z,Bragantino,America MG,2:1,2:2,2,2,4,D,15,"15,34,44,78"
+brazil1,Serie A Betano,Brazil,2023,2023-05-11,00:30,2023-05-11T00:30:00Z,Cruzeiro,Fluminense,0:1,0:2,0,2,2,A,44,"44,54"
+brazil1,Serie A Betano,Brazil,2023,2023-05-10,22:00,2023-05-10T22:00:00Z,Santos,Bahia,2:0,3:0,3,0,3,H,4,"4,15,51"
+brazil1,Serie A Betano,Brazil,2023,2023-05-11,00:30,2023-05-11T00:30:00Z,Palmeiras,Gremio,1:1,4:1,4,1,5,H,24,"24,48,57,69,73"
+brazil1,Serie A Betano,Brazil,2023,2023-05-10,22:00,2023-05-10T22:00:00Z,Internacional,Athletico-PR,0:0,0:2,0,2,2,A,79,"79,96"
+brazil1,Serie A Betano,Brazil,2023,2023-05-11,23:00,2023-05-11T23:00:00Z,Fortaleza,Sao Paulo,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2023,2023-05-11,22:00,2023-05-11T22:00:00Z,Coritiba,Vasco,1:0,1:1,1,1,2,D,49,"49,80"
+brazil1,Serie A Betano,Brazil,2023,2023-05-11,22:30,2023-05-11T22:30:00Z,Botafogo RJ,Corinthians,1:0,3:0,3,0,3,H,13,"13,65,82"
+brazil1,Serie A Betano,Brazil,2023,2023-05-13,19:00,2023-05-13T19:00:00Z,Bahia,Flamengo RJ,1:3,2:3,2,3,5,A,24,"24,29,36,50,52"
+brazil1,Serie A Betano,Brazil,2023,2023-05-13,21:30,2023-05-13T21:30:00Z,Fluminense,Cuiaba,1:0,2:0,2,0,2,H,6,"6,56"
+brazil1,Serie A Betano,Brazil,2023,2023-05-13,21:30,2023-05-13T21:30:00Z,Palmeiras,Bragantino,0:0,1:1,1,1,2,D,65,"65,72"
+brazil1,Serie A Betano,Brazil,2023,2023-05-14,21:30,2023-05-14T21:30:00Z,Athletico-PR,Coritiba,0:1,3:2,3,2,5,H,21,"21,49,67,91,98"
+brazil1,Serie A Betano,Brazil,2023,2023-05-14,19:00,2023-05-14T19:00:00Z,Vasco,Santos,0:1,0:1,0,1,1,A,29,29
+brazil1,Serie A Betano,Brazil,2023,2023-05-14,21:30,2023-05-14T21:30:00Z,America MG,Cruzeiro,0:1,0:4,0,4,4,A,33,"33,70,84,91"
+brazil1,Serie A Betano,Brazil,2023,2023-05-14,00:00,2023-05-14T00:00:00Z,Atletico-MG,Internacional,1:0,2:0,2,0,2,H,3,"3,95"
+brazil1,Serie A Betano,Brazil,2023,2023-05-14,19:00,2023-05-14T19:00:00Z,Corinthians,Sao Paulo,1:1,1:1,1,1,2,D,16,"16,52"
+brazil1,Serie A Betano,Brazil,2023,2023-05-14,21:30,2023-05-14T21:30:00Z,Goias,Botafogo RJ,1:1,2:1,2,1,3,H,33,"33,52,57"
+brazil1,Serie A Betano,Brazil,2023,2023-05-14,19:00,2023-05-14T19:00:00Z,Gremio,Fortaleza,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2023,2023-05-20,21:30,2023-05-20T21:30:00Z,Bragantino,Athletico-PR,1:0,2:0,2,0,2,H,17,"17,86"
+brazil1,Serie A Betano,Brazil,2023,2023-05-20,19:00,2023-05-20T19:00:00Z,Bahia,Goias,1:1,1:1,1,1,2,D,26,"26,32"
+brazil1,Serie A Betano,Brazil,2023,2023-05-20,21:30,2023-05-20T21:30:00Z,Sao Paulo,Vasco,2:1,4:2,4,2,6,H,25,"25,42,45,84,89,93"
+brazil1,Serie A Betano,Brazil,2023,2023-05-20,21:30,2023-05-20T21:30:00Z,Coritiba,Atletico-MG,1:1,1:2,1,2,3,A,13,"13,36,91"
+brazil1,Serie A Betano,Brazil,2023,2023-05-20,21:30,2023-05-20T21:30:00Z,Botafogo RJ,Fluminense,0:0,1:0,1,0,1,H,75,75
+brazil1,Serie A Betano,Brazil,2023,2023-05-20,21:30,2023-05-20T21:30:00Z,America MG,Fortaleza,2:1,2:1,2,1,3,H,2,"2,26,33"
+brazil1,Serie A Betano,Brazil,2023,2023-05-21,21:30,2023-05-21T21:30:00Z,Gremio,Internacional,2:0,3:1,3,1,4,H,8,"8,32,66,87"
+brazil1,Serie A Betano,Brazil,2023,2023-05-21,19:00,2023-05-21T19:00:00Z,Flamengo RJ,Corinthians,0:0,1:0,1,0,1,H,94,94
+brazil1,Serie A Betano,Brazil,2023,2023-05-21,00:00,2023-05-21T00:00:00Z,Santos,Palmeiras,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2023,2023-05-22,23:00,2023-05-22T23:00:00Z,Cruzeiro,Cuiaba,0:1,0:1,0,1,1,A,37,37
+brazil1,Serie A Betano,Brazil,2023,2023-05-27,19:00,2023-05-27T19:00:00Z,Fortaleza,Vasco,0:0,2:0,2,0,2,H,87,"87,93"
+brazil1,Serie A Betano,Brazil,2023,2023-05-27,19:00,2023-05-27T19:00:00Z,Athletico-PR,Gremio,1:1,1:2,1,2,3,A,31,"31,34,49"
+brazil1,Serie A Betano,Brazil,2023,2023-05-27,21:30,2023-05-27T21:30:00Z,Flamengo RJ,Cruzeiro,1:1,1:1,1,1,2,D,6,"6,33"
+brazil1,Serie A Betano,Brazil,2023,2023-05-27,21:30,2023-05-27T21:30:00Z,Cuiaba,Coritiba,1:0,1:1,1,1,2,D,4,"4,49"
+brazil1,Serie A Betano,Brazil,2023,2023-05-28,21:30,2023-05-28T21:30:00Z,Atletico-MG,Palmeiras,1:0,1:1,1,1,2,D,45,"45,52"
+brazil1,Serie A Betano,Brazil,2023,2023-05-28,21:30,2023-05-28T21:30:00Z,Bragantino,Santos,1:0,2:0,2,0,2,H,31,"31,75"
+brazil1,Serie A Betano,Brazil,2023,2023-05-28,19:00,2023-05-28T19:00:00Z,Corinthians,Fluminense,0:0,2:0,2,0,2,H,59,"59,92"
+brazil1,Serie A Betano,Brazil,2023,2023-05-28,19:00,2023-05-28T19:00:00Z,Internacional,Bahia,0:0,2:0,2,0,2,H,49,"49,99"
+brazil1,Serie A Betano,Brazil,2023,2023-05-28,00:00,2023-05-28T00:00:00Z,Sao Paulo,Goias,0:1,2:1,2,1,3,H,29,"29,57,91"
+brazil1,Serie A Betano,Brazil,2023,2023-05-28,22:00,2023-05-28T22:00:00Z,Botafogo RJ,America MG,1:0,2:0,2,0,2,H,3,"3,60"
+brazil1,Serie A Betano,Brazil,2023,2023-06-03,21:30,2023-06-03T21:30:00Z,America MG,Corinthians,0:0,2:0,2,0,2,H,74,"74,87"
+brazil1,Serie A Betano,Brazil,2023,2023-06-03,21:30,2023-06-03T21:30:00Z,Athletico-PR,Botafogo RJ,1:0,1:0,1,0,1,H,42,42
+brazil1,Serie A Betano,Brazil,2023,2023-06-03,19:00,2023-06-03T19:00:00Z,Fortaleza,Bahia,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2023,2023-06-03,21:30,2023-06-03T21:30:00Z,Cruzeiro,Atletico-MG,0:1,0:1,0,1,1,A,27,27
+brazil1,Serie A Betano,Brazil,2023,2023-06-04,21:30,2023-06-04T21:30:00Z,Goias,Cuiaba,0:0,0:1,0,1,1,A,54,54
+brazil1,Serie A Betano,Brazil,2023,2023-06-04,00:00,2023-06-04T00:00:00Z,Santos,Internacional,1:1,1:1,1,1,2,D,4,"4,12"
+brazil1,Serie A Betano,Brazil,2023,2023-06-04,19:00,2023-06-04T19:00:00Z,Fluminense,Bragantino,2:0,2:1,2,1,3,H,28,"28,34,54"
+brazil1,Serie A Betano,Brazil,2023,2023-06-04,21:30,2023-06-04T21:30:00Z,Palmeiras,Coritiba,2:0,3:1,3,1,4,H,30,"30,34,73,83"
+brazil1,Serie A Betano,Brazil,2023,2023-06-04,19:00,2023-06-04T19:00:00Z,Gremio,Sao Paulo,2:1,2:1,2,1,3,H,15,"15,31,39"
+brazil1,Serie A Betano,Brazil,2023,2023-06-05,23:00,2023-06-05T23:00:00Z,Vasco,Flamengo RJ,0:4,1:4,1,4,5,A,15,"15,17,43,48,58"
+brazil1,Serie A Betano,Brazil,2023,2023-06-10,21:30,2023-06-10T21:30:00Z,Atletico-MG,Bragantino,1:1,1:1,1,1,2,D,17,"17,36"
+brazil1,Serie A Betano,Brazil,2023,2023-06-10,19:00,2023-06-10T19:00:00Z,Coritiba,Santos,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2023,2023-06-10,21:30,2023-06-10T21:30:00Z,Corinthians,Cuiaba,0:0,1:1,1,1,2,D,55,"55,81"
+brazil1,Serie A Betano,Brazil,2023,2023-06-10,21:30,2023-06-10T21:30:00Z,Bahia,Cruzeiro,1:2,2:2,2,2,4,D,18,"18,31,46,66"
+brazil1,Serie A Betano,Brazil,2023,2023-06-11,21:30,2023-06-11T21:30:00Z,Goias,Fluminense,1:1,2:2,2,2,4,D,3,"3,47,47,86"
+brazil1,Serie A Betano,Brazil,2023,2023-06-11,19:00,2023-06-11T19:00:00Z,Internacional,Vasco,2:1,2:1,2,1,3,H,3,"3,17,29"
+brazil1,Serie A Betano,Brazil,2023,2023-06-11,19:00,2023-06-11T19:00:00Z,Sao Paulo,Palmeiras,0:1,0:2,0,2,2,A,11,"11,78"
+brazil1,Serie A Betano,Brazil,2023,2023-06-11,21:30,2023-06-11T21:30:00Z,Flamengo RJ,Gremio,1:0,3:0,3,0,3,H,24,"24,65,96"
+brazil1,Serie A Betano,Brazil,2023,2023-06-11,00:00,2023-06-11T00:00:00Z,Botafogo RJ,Fortaleza,1:0,2:0,2,0,2,H,48,"48,64"
+brazil1,Serie A Betano,Brazil,2023,2023-06-11,14:00,2023-06-11T14:00:00Z,America MG,Athletico-PR,0:1,2:2,2,2,4,D,10,"10,49,76,97"
+brazil1,Serie A Betano,Brazil,2023,2023-06-21,22:00,2023-06-21T22:00:00Z,Cruzeiro,Fortaleza,0:0,0:1,0,1,1,A,80,80
+brazil1,Serie A Betano,Brazil,2023,2023-06-21,23:00,2023-06-21T23:00:00Z,Santos,Corinthians,0:2,0:2,0,2,2,A,19,"19,28"
+brazil1,Serie A Betano,Brazil,2023,2023-06-22,00:30,2023-06-22T00:30:00Z,Fluminense,Atletico-MG,1:1,1:1,1,1,2,D,35,"35,47"
+brazil1,Serie A Betano,Brazil,2023,2023-06-21,22:00,2023-06-21T22:00:00Z,Sao Paulo,Athletico-PR,1:1,2:1,2,1,3,H,11,"11,20,48"
+brazil1,Serie A Betano,Brazil,2023,2023-06-22,00:30,2023-06-22T00:30:00Z,Bahia,Palmeiras,0:0,1:0,1,0,1,H,93,93
+brazil1,Serie A Betano,Brazil,2023,2023-06-23,00:30,2023-06-23T00:30:00Z,Bragantino,Flamengo RJ,1:0,4:0,4,0,4,H,41,"41,49,76,81"
+brazil1,Serie A Betano,Brazil,2023,2023-06-22,23:00,2023-06-22T23:00:00Z,Coritiba,Internacional,0:0,0:1,0,1,1,A,66,66
+brazil1,Serie A Betano,Brazil,2023,2023-06-22,23:00,2023-06-22T23:00:00Z,Vasco,Goias,0:0,0:1,0,1,1,A,74,74
+brazil1,Serie A Betano,Brazil,2023,2023-06-22,23:00,2023-06-22T23:00:00Z,Cuiaba,Botafogo RJ,0:0,0:1,0,1,1,A,61,61
+brazil1,Serie A Betano,Brazil,2023,2023-06-22,22:00,2023-06-22T22:00:00Z,Gremio,America MG,1:1,3:1,3,1,4,H,25,"25,40,61,69"
+brazil1,Serie A Betano,Brazil,2023,2023-06-24,21:30,2023-06-24T21:30:00Z,Fortaleza,Atletico-MG,0:0,2:1,2,1,3,H,54,"54,62,87"
+brazil1,Serie A Betano,Brazil,2023,2023-06-24,19:00,2023-06-24T19:00:00Z,Athletico-PR,Corinthians,1:0,1:0,1,0,1,H,36,36
+brazil1,Serie A Betano,Brazil,2023,2023-06-24,21:30,2023-06-24T21:30:00Z,Fluminense,Bahia,0:1,2:1,2,1,3,H,28,"28,49,51"
+brazil1,Serie A Betano,Brazil,2023,2023-06-25,19:00,2023-06-25T19:00:00Z,Gremio,Coritiba,1:1,5:1,5,1,6,H,34,"34,41,48,54,66,84"
+brazil1,Serie A Betano,Brazil,2023,2023-06-25,00:00,2023-06-25T00:00:00Z,Cruzeiro,Sao Paulo,1:0,1:0,1,0,1,H,4,4
+brazil1,Serie A Betano,Brazil,2023,2023-06-25,19:00,2023-06-25T19:00:00Z,Palmeiras,Botafogo RJ,0:1,0:1,0,1,1,A,28,28
+brazil1,Serie A Betano,Brazil,2023,2023-06-25,21:30,2023-06-25T21:30:00Z,Santos,Flamengo RJ,1:1,2:3,2,3,5,A,22,"22,40,50,52,57"
+brazil1,Serie A Betano,Brazil,2023,2023-06-25,21:30,2023-06-25T21:30:00Z,America MG,Internacional,1:0,1:2,1,2,3,A,19,"19,63,85"
+brazil1,Serie A Betano,Brazil,2023,2023-06-25,21:30,2023-06-25T21:30:00Z,Bragantino,Goias,2:0,2:0,2,0,2,H,7,"7,48"
+brazil1,Serie A Betano,Brazil,2023,2023-06-27,00:00,2023-06-27T00:00:00Z,Vasco,Cuiaba,0:0,1:0,1,0,1,H,77,77
+brazil1,Serie A Betano,Brazil,2023,2023-07-01,21:30,2023-07-01T21:30:00Z,Bahia,Gremio,1:1,1:2,1,2,3,A,9,"9,21,95"
+brazil1,Serie A Betano,Brazil,2023,2023-07-01,19:00,2023-07-01T19:00:00Z,Sao Paulo,Fluminense,0:0,1:0,1,0,1,H,88,88
+brazil1,Serie A Betano,Brazil,2023,2023-07-01,21:30,2023-07-01T21:30:00Z,Flamengo RJ,Fortaleza,1:0,2:0,2,0,2,H,16,"16,64"
+brazil1,Serie A Betano,Brazil,2023,2023-07-02,00:00,2023-07-02T00:00:00Z,Internacional,Cruzeiro,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2023,2023-07-02,21:30,2023-07-02T21:30:00Z,Cuiaba,Santos,0:0,3:0,3,0,3,H,53,"53,76,86"
+brazil1,Serie A Betano,Brazil,2023,2023-07-02,14:00,2023-07-02T14:00:00Z,Corinthians,Bragantino,0:1,0:1,0,1,1,A,18,18
+brazil1,Serie A Betano,Brazil,2023,2023-07-02,19:00,2023-07-02T19:00:00Z,Botafogo RJ,Vasco,0:0,2:0,2,0,2,H,54,"54,96"
+brazil1,Serie A Betano,Brazil,2023,2023-07-02,19:00,2023-07-02T19:00:00Z,Athletico-PR,Palmeiras,0:1,2:2,2,2,4,D,23,"23,58,67,73"
+brazil1,Serie A Betano,Brazil,2023,2023-07-02,19:00,2023-07-02T19:00:00Z,Atletico-MG,America MG,2:0,2:2,2,2,4,D,3,"3,28,59,72"
+brazil1,Serie A Betano,Brazil,2023,2023-07-03,23:00,2023-07-03T23:00:00Z,Goias,Coritiba,0:2,1:2,1,2,3,A,28,"28,43,70"
+brazil1,Serie A Betano,Brazil,2023,2023-07-08,21:30,2023-07-08T21:30:00Z,Coritiba,America MG,2:1,3:1,3,1,4,H,8,"8,40,44,97"
+brazil1,Serie A Betano,Brazil,2023,2023-07-08,19:00,2023-07-08T19:00:00Z,Vasco,Cruzeiro,0:1,0:1,0,1,1,A,49,49
+brazil1,Serie A Betano,Brazil,2023,2023-07-08,21:30,2023-07-08T21:30:00Z,Atletico-MG,Corinthians,0:1,0:1,0,1,1,A,41,41
+brazil1,Serie A Betano,Brazil,2023,2023-07-08,19:00,2023-07-08T19:00:00Z,Cuiaba,Bahia,1:0,1:1,1,1,2,D,18,"18,51"
+brazil1,Serie A Betano,Brazil,2023,2023-07-09,19:00,2023-07-09T19:00:00Z,Fluminense,Internacional,2:0,2:0,2,0,2,H,25,"25,40"
+brazil1,Serie A Betano,Brazil,2023,2023-07-09,21:30,2023-07-09T21:30:00Z,Fortaleza,Athletico-PR,0:0,1:0,1,0,1,H,84,84
+brazil1,Serie A Betano,Brazil,2023,2023-07-09,00:00,2023-07-09T00:00:00Z,Palmeiras,Flamengo RJ,1:0,1:1,1,1,2,D,24,"24,81"
+brazil1,Serie A Betano,Brazil,2023,2023-07-09,14:00,2023-07-09T14:00:00Z,Santos,Goias,3:1,4:3,4,3,7,H,16,"16,30,40,46,61,81,94"
+brazil1,Serie A Betano,Brazil,2023,2023-07-09,19:00,2023-07-09T19:00:00Z,Bragantino,Sao Paulo,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2023,2023-07-09,21:30,2023-07-09T21:30:00Z,Gremio,Botafogo RJ,0:0,0:2,0,2,2,A,75,"75,87"
+brazil1,Serie A Betano,Brazil,2023,2023-07-16,00:00,2023-07-16T00:00:00Z,Botafogo RJ,Bragantino,0:0,2:0,2,0,2,H,48,"48,61"
+brazil1,Serie A Betano,Brazil,2023,2023-07-16,21:30,2023-07-16T21:30:00Z,Athletico-PR,Bahia,2:0,2:0,2,0,2,H,24,"24,35"
+brazil1,Serie A Betano,Brazil,2023,2023-07-16,19:00,2023-07-16T19:00:00Z,Fortaleza,Cuiaba,0:1,0:1,0,1,1,A,19,19
+brazil1,Serie A Betano,Brazil,2023,2023-07-16,19:00,2023-07-16T19:00:00Z,Sao Paulo,Santos,2:0,4:1,4,1,5,H,22,"22,47,80,89,94"
+brazil1,Serie A Betano,Brazil,2023,2023-07-16,21:30,2023-07-16T21:30:00Z,Internacional,Palmeiras,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2023,2023-07-16,19:00,2023-07-16T19:00:00Z,Fluminense,Flamengo RJ,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2023,2023-07-16,14:00,2023-07-16T14:00:00Z,Cruzeiro,Coritiba,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2023,2023-07-17,23:00,2023-07-17T23:00:00Z,Goias,Atletico-MG,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2023,2023-07-22,21:30,2023-07-22T21:30:00Z,Bahia,Corinthians,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2023,2023-07-22,21:30,2023-07-22T21:30:00Z,Cuiaba,Sao Paulo,0:0,2:1,2,1,3,H,66,"66,78,95"
+brazil1,Serie A Betano,Brazil,2023,2023-07-22,19:00,2023-07-22T19:00:00Z,Flamengo RJ,America MG,0:0,1:1,1,1,2,D,85,"85,95"
+brazil1,Serie A Betano,Brazil,2023,2023-07-22,19:00,2023-07-22T19:00:00Z,Palmeiras,Fortaleza,1:1,3:1,3,1,4,H,8,"8,45,81,96"
+brazil1,Serie A Betano,Brazil,2023,2023-07-23,00:00,2023-07-23T00:00:00Z,Gremio,Atletico-MG,1:0,1:0,1,0,1,H,11,11
+brazil1,Serie A Betano,Brazil,2023,2023-07-23,19:00,2023-07-23T19:00:00Z,Cruzeiro,Goias,0:1,0:1,0,1,1,A,28,28
+brazil1,Serie A Betano,Brazil,2023,2023-07-23,19:00,2023-07-23T19:00:00Z,Bragantino,Internacional,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2023,2023-07-23,21:30,2023-07-23T21:30:00Z,Vasco,Athletico-PR,0:0,0:2,0,2,2,A,71,"71,80"
+brazil1,Serie A Betano,Brazil,2023,2023-07-23,19:00,2023-07-23T19:00:00Z,Santos,Botafogo RJ,1:0,2:2,2,2,4,D,24,"24,82,84,88"
+brazil1,Serie A Betano,Brazil,2023,2023-07-24,22:00,2023-07-24T22:00:00Z,Coritiba,Fluminense,2:0,2:0,2,0,2,H,24,"24,28"
+brazil1,Serie A Betano,Brazil,2023,2023-07-29,19:00,2023-07-29T19:00:00Z,Fluminense,Santos,0:0,1:0,1,0,1,H,78,78
+brazil1,Serie A Betano,Brazil,2023,2023-07-29,21:30,2023-07-29T21:30:00Z,Fortaleza,Bragantino,0:1,0:3,0,3,3,A,24,"24,69,92"
+brazil1,Serie A Betano,Brazil,2023,2023-07-29,19:00,2023-07-29T19:00:00Z,Athletico-PR,Cruzeiro,1:2,3:3,3,3,6,D,8,"8,37,42,78,82,87"
+brazil1,Serie A Betano,Brazil,2023,2023-07-29,19:00,2023-07-29T19:00:00Z,Internacional,Cuiaba,1:1,1:2,1,2,3,A,16,"16,44,88"
+brazil1,Serie A Betano,Brazil,2023,2023-07-29,21:30,2023-07-29T21:30:00Z,Corinthians,Vasco,1:0,3:1,3,1,4,H,19,"19,62,71,74"
+brazil1,Serie A Betano,Brazil,2023,2023-07-30,19:00,2023-07-30T19:00:00Z,Botafogo RJ,Coritiba,3:1,4:1,4,1,5,H,3,"3,9,37,49,51"
+brazil1,Serie A Betano,Brazil,2023,2023-07-30,14:00,2023-07-30T14:00:00Z,Sao Paulo,Bahia,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2023,2023-07-30,00:00,2023-07-30T00:00:00Z,Atletico-MG,Flamengo RJ,1:0,1:2,1,2,3,A,33,"33,80,88"
+brazil1,Serie A Betano,Brazil,2023,2023-07-30,19:00,2023-07-30T19:00:00Z,America MG,Palmeiras,1:2,1:4,1,4,5,A,18,"18,26,39,53,59"
+brazil1,Serie A Betano,Brazil,2023,2023-07-30,21:30,2023-07-30T21:30:00Z,Goias,Gremio,0:0,1:1,1,1,2,D,78,"78,94"
+brazil1,Serie A Betano,Brazil,2023,2023-08-05,21:30,2023-08-05T21:30:00Z,Goias,Fortaleza,0:0,1:0,1,0,1,H,53,53
+brazil1,Serie A Betano,Brazil,2023,2023-08-05,19:00,2023-08-05T19:00:00Z,Santos,Athletico-PR,0:1,1:1,1,1,2,D,31,"31,96"
+brazil1,Serie A Betano,Brazil,2023,2023-08-05,21:30,2023-08-05T21:30:00Z,Internacional,Corinthians,1:1,2:2,2,2,4,D,13,"13,17,86,99"
+brazil1,Serie A Betano,Brazil,2023,2023-08-06,21:30,2023-08-06T21:30:00Z,Bahia,America MG,1:0,3:1,3,1,4,H,26,"26,53,61,71"
+brazil1,Serie A Betano,Brazil,2023,2023-08-06,21:30,2023-08-06T21:30:00Z,Coritiba,Bragantino,0:1,0:1,0,1,1,A,19,19
+brazil1,Serie A Betano,Brazil,2023,2023-08-06,21:30,2023-08-06T21:30:00Z,Cruzeiro,Botafogo RJ,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2023,2023-08-06,00:00,2023-08-06T00:00:00Z,Fluminense,Palmeiras,1:0,2:1,2,1,3,H,15,"15,58,96"
+brazil1,Serie A Betano,Brazil,2023,2023-08-06,19:00,2023-08-06T19:00:00Z,Sao Paulo,Atletico-MG,0:1,0:2,0,2,2,A,4,"4,69"
+brazil1,Serie A Betano,Brazil,2023,2023-08-06,19:00,2023-08-06T19:00:00Z,Vasco,Gremio,0:0,1:0,1,0,1,H,80,80
+brazil1,Serie A Betano,Brazil,2023,2023-08-06,23:00,2023-08-06T23:00:00Z,Cuiaba,Flamengo RJ,0:0,3:0,3,0,3,H,47,"47,55,81"
+brazil1,Serie A Betano,Brazil,2023,2023-08-13,19:00,2023-08-13T19:00:00Z,America MG,Goias,0:1,0:1,0,1,1,A,35,35
+brazil1,Serie A Betano,Brazil,2023,2023-08-13,00:00,2023-08-13T00:00:00Z,Botafogo RJ,Internacional,0:1,3:1,3,1,4,H,18,"18,55,58,73"
+brazil1,Serie A Betano,Brazil,2023,2023-08-13,19:00,2023-08-13T19:00:00Z,Corinthians,Coritiba,0:1,3:1,3,1,4,H,28,"28,51,54,67"
+brazil1,Serie A Betano,Brazil,2023,2023-08-13,14:00,2023-08-13T14:00:00Z,Atletico-MG,Bahia,0:0,1:0,1,0,1,H,49,49
+brazil1,Serie A Betano,Brazil,2023,2023-08-13,19:00,2023-08-13T19:00:00Z,Gremio,Fluminense,2:1,2:1,2,1,3,H,20,"20,25,46"
+brazil1,Serie A Betano,Brazil,2023,2023-08-13,21:30,2023-08-13T21:30:00Z,Flamengo RJ,Sao Paulo,0:1,1:1,1,1,2,D,38,"38,95"
+brazil1,Serie A Betano,Brazil,2023,2023-08-13,21:30,2023-08-13T21:30:00Z,Fortaleza,Santos,0:0,4:0,4,0,4,H,58,"58,80,83,91"
+brazil1,Serie A Betano,Brazil,2023,2023-08-15,00:00,2023-08-15T00:00:00Z,Bragantino,Vasco,1:1,1:1,1,1,2,D,32,"32,52"
+brazil1,Serie A Betano,Brazil,2023,2023-08-14,22:00,2023-08-14T22:00:00Z,Palmeiras,Cruzeiro,0:0,1:0,1,0,1,H,95,95
+brazil1,Serie A Betano,Brazil,2023,2023-08-15,23:00,2023-08-15T23:00:00Z,Athletico-PR,Cuiaba,1:0,2:0,2,0,2,H,45,"45,83"
+brazil1,Serie A Betano,Brazil,2023,2023-08-19,19:00,2023-08-19T19:00:00Z,Internacional,Fortaleza,0:1,0:1,0,1,1,A,12,12
+brazil1,Serie A Betano,Brazil,2023,2023-08-19,21:30,2023-08-19T21:30:00Z,Fluminense,America MG,0:0,3:1,3,1,4,H,53,"53,58,65,89"
+brazil1,Serie A Betano,Brazil,2023,2023-08-19,19:00,2023-08-19T19:00:00Z,Sao Paulo,Botafogo RJ,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2023,2023-08-19,21:30,2023-08-19T21:30:00Z,Cuiaba,Palmeiras,0:1,0:2,0,2,2,A,31,"31,66"
+brazil1,Serie A Betano,Brazil,2023,2023-08-20,19:00,2023-08-20T19:00:00Z,Coritiba,Flamengo RJ,1:2,2:3,2,3,5,A,15,"15,20,31,47,95"
+brazil1,Serie A Betano,Brazil,2023,2023-08-20,00:00,2023-08-20T00:00:00Z,Cruzeiro,Corinthians,1:0,1:1,1,1,2,D,45,"45,98"
+brazil1,Serie A Betano,Brazil,2023,2023-08-20,14:00,2023-08-20T14:00:00Z,Vasco,Atletico-MG,1:0,1:0,1,0,1,H,6,6
+brazil1,Serie A Betano,Brazil,2023,2023-08-20,19:00,2023-08-20T19:00:00Z,Santos,Gremio,0:0,2:1,2,1,3,H,47,"47,63,90"
+brazil1,Serie A Betano,Brazil,2023,2023-08-20,19:00,2023-08-20T19:00:00Z,Bahia,Bragantino,2:0,4:0,4,0,4,H,9,"9,38,60,84"
+brazil1,Serie A Betano,Brazil,2023,2023-08-21,23:00,2023-08-21T23:00:00Z,Goias,Athletico-PR,0:1,1:1,1,1,2,D,39,"39,81"
+brazil1,Serie A Betano,Brazil,2023,2023-08-26,21:30,2023-08-26T21:30:00Z,Flamengo RJ,Internacional,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2023,2023-08-27,21:30,2023-08-27T21:30:00Z,Athletico-PR,Fluminense,1:0,2:2,2,2,4,D,13,"13,76,88,94"
+brazil1,Serie A Betano,Brazil,2023,2023-08-27,21:30,2023-08-27T21:30:00Z,Palmeiras,Vasco,0:0,1:0,1,0,1,H,65,65
+brazil1,Serie A Betano,Brazil,2023,2023-08-27,21:30,2023-08-27T21:30:00Z,Fortaleza,Coritiba,2:0,3:1,3,1,4,H,42,"42,49,60,69"
+brazil1,Serie A Betano,Brazil,2023,2023-08-27,14:00,2023-08-27T14:00:00Z,Bragantino,Cuiaba,0:0,2:0,2,0,2,H,55,"55,83"
+brazil1,Serie A Betano,Brazil,2023,2023-08-27,19:00,2023-08-27T19:00:00Z,Botafogo RJ,Bahia,1:0,3:0,3,0,3,H,5,"5,52,77"
+brazil1,Serie A Betano,Brazil,2023,2023-08-27,19:00,2023-08-27T19:00:00Z,Atletico-MG,Santos,1:0,2:0,2,0,2,H,13,"13,68"
+brazil1,Serie A Betano,Brazil,2023,2023-08-27,19:00,2023-08-27T19:00:00Z,America MG,Sao Paulo,0:0,2:1,2,1,3,H,62,"62,81,91"
+brazil1,Serie A Betano,Brazil,2023,2023-08-27,00:00,2023-08-27T00:00:00Z,Corinthians,Goias,0:0,1:1,1,1,2,D,60,"60,83"
+brazil1,Serie A Betano,Brazil,2023,2023-08-27,22:00,2023-08-27T22:00:00Z,Gremio,Cruzeiro,1:0,3:0,3,0,3,H,29,"29,54,78"
+brazil1,Serie A Betano,Brazil,2023,2023-09-02,19:00,2023-09-02T19:00:00Z,Goias,Internacional,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2023,2023-09-02,19:00,2023-09-02T19:00:00Z,Athletico-PR,Atletico-MG,0:1,1:1,1,1,2,D,6,"6,79"
+brazil1,Serie A Betano,Brazil,2023,2023-09-03,21:30,2023-09-03T21:30:00Z,Cruzeiro,Bragantino,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2023,2023-09-03,19:00,2023-09-03T19:00:00Z,Corinthians,Palmeiras,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2023,2023-09-03,00:00,2023-09-03T00:00:00Z,Botafogo RJ,Flamengo RJ,1:1,1:2,1,2,3,A,2,"2,19,73"
+brazil1,Serie A Betano,Brazil,2023,2023-09-03,14:00,2023-09-03T14:00:00Z,Gremio,Cuiaba,1:0,2:0,2,0,2,H,31,"31,63"
+brazil1,Serie A Betano,Brazil,2023,2023-09-03,19:00,2023-09-03T19:00:00Z,Fluminense,Fortaleza,0:0,1:0,1,0,1,H,92,92
+brazil1,Serie A Betano,Brazil,2023,2023-09-03,21:30,2023-09-03T21:30:00Z,America MG,Santos,1:0,2:0,2,0,2,H,29,"29,55"
+brazil1,Serie A Betano,Brazil,2023,2023-09-03,21:30,2023-09-03T21:30:00Z,Bahia,Vasco,1:0,1:1,1,1,2,D,45,"45,64"
+brazil1,Serie A Betano,Brazil,2023,2023-09-14,00:30,2023-09-14T00:30:00Z,Flamengo RJ,Athletico-PR,0:1,0:3,0,3,3,A,28,"28,84,97"
+brazil1,Serie A Betano,Brazil,2023,2023-09-14,00:30,2023-09-14T00:30:00Z,Internacional,Sao Paulo,0:1,2:1,2,1,3,H,49,"49,59,70"
+brazil1,Serie A Betano,Brazil,2023,2023-09-14,23:00,2023-09-14T23:00:00Z,Coritiba,Bahia,1:3,2:4,2,4,6,A,2,"2,11,31,35,74,95"
+brazil1,Serie A Betano,Brazil,2023,2023-09-14,22:00,2023-09-14T22:00:00Z,Santos,Cruzeiro,0:1,0:3,0,3,3,A,41,"41,71,90"
+brazil1,Serie A Betano,Brazil,2023,2023-09-15,00:30,2023-09-15T00:30:00Z,Bragantino,Gremio,2:0,2:0,2,0,2,H,20,"20,47"
+brazil1,Serie A Betano,Brazil,2023,2023-09-14,22:00,2023-09-14T22:00:00Z,Fortaleza,Corinthians,1:1,2:1,2,1,3,H,27,"27,33,94"
+brazil1,Serie A Betano,Brazil,2023,2023-09-16,00:30,2023-09-16T00:30:00Z,Palmeiras,Goias,0:0,1:0,1,0,1,H,96,96
+brazil1,Serie A Betano,Brazil,2023,2023-09-16,19:00,2023-09-16T19:00:00Z,Vasco,Fluminense,1:0,4:2,4,2,6,H,24,"24,47,50,56,74,85"
+brazil1,Serie A Betano,Brazil,2023,2023-09-15,23:00,2023-09-15T23:00:00Z,Cuiaba,America MG,2:2,2:2,2,2,4,D,11,"11,32,35,41"
+brazil1,Serie A Betano,Brazil,2023,2023-09-17,00:00,2023-09-17T00:00:00Z,Atletico-MG,Botafogo RJ,0:0,1:0,1,0,1,H,81,81
+brazil1,Serie A Betano,Brazil,2023,2023-09-19,00:00,2023-09-19T00:00:00Z,Corinthians,Gremio,3:2,4:4,4,4,8,D,21,"21,27,45,50,51,51,59,68"
+brazil1,Serie A Betano,Brazil,2023,2023-09-18,23:00,2023-09-18T23:00:00Z,Bahia,Santos,0:0,1:2,1,2,3,A,60,"60,73,95"
+brazil1,Serie A Betano,Brazil,2023,2023-09-20,00:30,2023-09-20T00:30:00Z,America MG,Bragantino,0:1,0:2,0,2,2,A,36,"36,100"
+brazil1,Serie A Betano,Brazil,2023,2023-09-21,00:30,2023-09-21T00:30:00Z,Fluminense,Cruzeiro,0:0,1:0,1,0,1,H,67,67
+brazil1,Serie A Betano,Brazil,2023,2023-09-20,22:00,2023-09-20T22:00:00Z,Goias,Flamengo RJ,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2023,2023-09-21,00:30,2023-09-21T00:30:00Z,Sao Paulo,Fortaleza,0:1,1:2,1,2,3,A,16,"16,53,79"
+brazil1,Serie A Betano,Brazil,2023,2023-09-22,00:30,2023-09-22T00:30:00Z,Gremio,Palmeiras,1:0,1:0,1,0,1,H,10,10
+brazil1,Serie A Betano,Brazil,2023,2023-09-21,22:30,2023-09-21T22:30:00Z,Athletico-PR,Internacional,1:1,2:1,2,1,3,H,24,"24,36,90"
+brazil1,Serie A Betano,Brazil,2023,2023-09-21,22:00,2023-09-21T22:00:00Z,Vasco,Coritiba,2:0,5:1,5,1,6,H,9,"9,34,51,63,80,81"
+brazil1,Serie A Betano,Brazil,2023,2023-09-22,23:00,2023-09-22T23:00:00Z,Corinthians,Botafogo RJ,0:0,1:0,1,0,1,H,59,59
+brazil1,Serie A Betano,Brazil,2023,2023-09-24,00:00,2023-09-24T00:00:00Z,Atletico-MG,Cuiaba,1:0,1:0,1,0,1,H,42,42
+brazil1,Serie A Betano,Brazil,2023,2023-09-25,23:00,2023-09-25T23:00:00Z,America MG,Vasco,0:0,0:1,0,1,1,A,93,93
+brazil1,Serie A Betano,Brazil,2023,2023-09-27,22:00,2023-09-27T22:00:00Z,Sao Paulo,Coritiba,2:1,2:1,2,1,3,H,33,"33,51,58"
+brazil1,Serie A Betano,Brazil,2023,2023-09-30,19:00,2023-09-30T19:00:00Z,Flamengo RJ,Bahia,0:0,1:0,1,0,1,H,61,61
+brazil1,Serie A Betano,Brazil,2023,2023-09-30,21:30,2023-09-30T21:30:00Z,Sao Paulo,Corinthians,2:1,2:1,2,1,3,H,4,"4,41,48"
+brazil1,Serie A Betano,Brazil,2023,2023-09-30,19:00,2023-09-30T19:00:00Z,Fortaleza,Gremio,1:0,1:1,1,1,2,D,44,"44,80"
+brazil1,Serie A Betano,Brazil,2023,2023-09-30,21:30,2023-09-30T21:30:00Z,Cuiaba,Fluminense,0:0,3:0,3,0,3,H,57,"57,64,87"
+brazil1,Serie A Betano,Brazil,2023,2023-10-01,19:00,2023-10-01T19:00:00Z,Cruzeiro,America MG,1:1,1:1,1,1,2,D,21,"21,28"
+brazil1,Serie A Betano,Brazil,2023,2023-10-01,21:30,2023-10-01T21:30:00Z,Bragantino,Palmeiras,0:1,2:1,2,1,3,H,16,"16,62,90"
+brazil1,Serie A Betano,Brazil,2023,2023-10-01,19:00,2023-10-01T19:00:00Z,Santos,Vasco,3:1,4:1,4,1,5,H,15,"15,31,46,48,75"
+brazil1,Serie A Betano,Brazil,2023,2023-10-01,00:00,2023-10-01T00:00:00Z,Internacional,Atletico-MG,0:0,0:2,0,2,2,A,74,"74,84"
+brazil1,Serie A Betano,Brazil,2023,2023-10-01,19:00,2023-10-01T19:00:00Z,Coritiba,Athletico-PR,2:0,2:0,2,0,2,H,14,"14,48"
+brazil1,Serie A Betano,Brazil,2023,2023-10-02,23:00,2023-10-02T23:00:00Z,Botafogo RJ,Goias,0:1,1:1,1,1,2,D,27,"27,52"
+brazil1,Serie A Betano,Brazil,2023,2023-10-07,21:30,2023-10-07T21:30:00Z,Vasco,Sao Paulo,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2023,2023-10-07,19:00,2023-10-07T19:00:00Z,Goias,Bahia,3:3,4:6,4,6,10,A,15,"15,18,28,38,47,50,50,53,57,95"
+brazil1,Serie A Betano,Brazil,2023,2023-10-08,21:30,2023-10-08T21:30:00Z,Fortaleza,America MG,1:2,3:2,3,2,5,H,18,"18,23,31,56,68"
+brazil1,Serie A Betano,Brazil,2023,2023-10-08,21:30,2023-10-08T21:30:00Z,Atletico-MG,Coritiba,0:0,1:2,1,2,3,A,59,"59,64,91"
+brazil1,Serie A Betano,Brazil,2023,2023-10-08,21:30,2023-10-08T21:30:00Z,Athletico-PR,Bragantino,1:1,1:1,1,1,2,D,34,"34,42"
+brazil1,Serie A Betano,Brazil,2023,2023-10-08,19:00,2023-10-08T19:00:00Z,Fluminense,Botafogo RJ,0:2,0:2,0,2,2,A,20,"20,22"
+brazil1,Serie A Betano,Brazil,2023,2023-10-08,00:00,2023-10-08T00:00:00Z,Corinthians,Flamengo RJ,0:0,1:1,1,1,2,D,55,"55,80"
+brazil1,Serie A Betano,Brazil,2023,2023-10-08,19:00,2023-10-08T19:00:00Z,Palmeiras,Santos,1:1,1:2,1,2,3,A,43,"43,46,70"
+brazil1,Serie A Betano,Brazil,2023,2023-10-08,19:00,2023-10-08T19:00:00Z,Internacional,Gremio,1:0,3:2,3,2,5,H,6,"6,49,67,70,74"
+brazil1,Serie A Betano,Brazil,2023,2023-10-15,00:00,2023-10-15T00:00:00Z,Cuiaba,Cruzeiro,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2023,2023-10-19,00:30,2023-10-19T00:30:00Z,Bahia,Internacional,1:0,1:0,1,0,1,H,44,44
+brazil1,Serie A Betano,Brazil,2023,2023-10-18,23:00,2023-10-18T23:00:00Z,America MG,Botafogo RJ,1:1,1:2,1,2,3,A,22,"22,39,50"
+brazil1,Serie A Betano,Brazil,2023,2023-10-19,00:30,2023-10-19T00:30:00Z,Goias,Sao Paulo,2:0,2:0,2,0,2,H,10,"10,50"
+brazil1,Serie A Betano,Brazil,2023,2023-10-19,00:30,2023-10-19T00:30:00Z,Vasco,Fortaleza,0:0,1:0,1,0,1,H,58,58
+brazil1,Serie A Betano,Brazil,2023,2023-10-18,22:00,2023-10-18T22:00:00Z,Gremio,Athletico-PR,1:1,1:2,1,2,3,A,8,"8,38,94"
+brazil1,Serie A Betano,Brazil,2023,2023-10-18,23:00,2023-10-18T23:00:00Z,Coritiba,Cuiaba,0:1,0:3,0,3,3,A,24,"24,82,88"
+brazil1,Serie A Betano,Brazil,2023,2023-10-20,00:30,2023-10-20T00:30:00Z,Fluminense,Corinthians,1:3,3:3,3,3,6,D,10,"10,22,27,32,56,84"
+brazil1,Serie A Betano,Brazil,2023,2023-10-19,22:00,2023-10-19T22:00:00Z,Cruzeiro,Flamengo RJ,0:2,0:2,0,2,2,A,39,"39,44"
+brazil1,Serie A Betano,Brazil,2023,2023-10-19,23:00,2023-10-19T23:00:00Z,Santos,Bragantino,0:2,1:3,1,3,4,A,9,"9,29,47,86"
+brazil1,Serie A Betano,Brazil,2023,2023-10-19,22:00,2023-10-19T22:00:00Z,Palmeiras,Atletico-MG,0:1,0:2,0,2,2,A,2,"2,76"
+brazil1,Serie A Betano,Brazil,2023,2023-10-21,21:30,2023-10-21T21:30:00Z,Sao Paulo,Gremio,1:0,3:0,3,0,3,H,21,"21,68,97"
+brazil1,Serie A Betano,Brazil,2023,2023-10-21,21:30,2023-10-21T21:30:00Z,Cuiaba,Goias,0:1,1:1,1,1,2,D,47,"47,54"
+brazil1,Serie A Betano,Brazil,2023,2023-10-21,21:30,2023-10-21T21:30:00Z,Bahia,Fortaleza,1:0,2:0,2,0,2,H,22,"22,97"
+brazil1,Serie A Betano,Brazil,2023,2023-10-22,18:00,2023-10-22T18:00:00Z,Botafogo RJ,Athletico-PR,1:1,1:1,1,1,2,D,24,"24,41"
+brazil1,Serie A Betano,Brazil,2023,2023-10-22,21:30,2023-10-22T21:30:00Z,Coritiba,Palmeiras,0:2,0:2,0,2,2,A,33,"33,49"
+brazil1,Serie A Betano,Brazil,2023,2023-10-22,21:30,2023-10-22T21:30:00Z,Corinthians,America MG,0:1,1:1,1,1,2,D,38,"38,99"
+brazil1,Serie A Betano,Brazil,2023,2023-10-22,21:30,2023-10-22T21:30:00Z,Bragantino,Fluminense,1:0,1:0,1,0,1,H,17,17
+brazil1,Serie A Betano,Brazil,2023,2023-10-22,19:00,2023-10-22T19:00:00Z,Atletico-MG,Cruzeiro,0:0,0:1,0,1,1,A,88,88
+brazil1,Serie A Betano,Brazil,2023,2023-10-22,19:00,2023-10-22T19:00:00Z,Flamengo RJ,Vasco,0:0,1:0,1,0,1,H,76,76
+brazil1,Serie A Betano,Brazil,2023,2023-10-22,19:00,2023-10-22T19:00:00Z,Internacional,Santos,4:0,7:1,7,1,8,H,2,"2,14,28,39,54,61,75,80"
+brazil1,Serie A Betano,Brazil,2023,2023-10-25,22:00,2023-10-25T22:00:00Z,Bragantino,Atletico-MG,0:1,1:2,1,2,3,A,36,"36,81,84"
+brazil1,Serie A Betano,Brazil,2023,2023-10-25,23:00,2023-10-25T23:00:00Z,Cruzeiro,Bahia,1:0,3:0,3,0,3,H,19,"19,53,88"
+brazil1,Serie A Betano,Brazil,2023,2023-10-25,23:00,2023-10-25T23:00:00Z,Palmeiras,Sao Paulo,3:0,5:0,5,0,5,H,17,"17,27,52,85,87"
+brazil1,Serie A Betano,Brazil,2023,2023-10-25,22:00,2023-10-25T22:00:00Z,Fluminense,Goias,2:2,5:3,5,3,8,H,5,"5,13,17,37,47,53,63,68"
+brazil1,Serie A Betano,Brazil,2023,2023-10-26,00:30,2023-10-26T00:30:00Z,Gremio,Flamengo RJ,0:1,3:2,3,2,5,H,42,"42,76,81,86,89"
+brazil1,Serie A Betano,Brazil,2023,2023-10-25,22:00,2023-10-25T22:00:00Z,Athletico-PR,America MG,3:1,3:2,3,2,5,H,12,"12,28,45,48,79"
+brazil1,Serie A Betano,Brazil,2023,2023-10-26,00:30,2023-10-26T00:30:00Z,Cuiaba,Corinthians,0:0,0:1,0,1,1,A,79,79
+brazil1,Serie A Betano,Brazil,2023,2023-10-28,22:00,2023-10-28T22:00:00Z,America MG,Gremio,2:2,3:4,3,4,7,A,3,"3,17,20,35,49,71,78"
+brazil1,Serie A Betano,Brazil,2023,2023-10-29,19:00,2023-10-29T19:00:00Z,Goias,Vasco,0:0,1:1,1,1,2,D,59,"59,92"
+brazil1,Serie A Betano,Brazil,2023,2023-10-29,00:00,2023-10-29T00:00:00Z,Atletico-MG,Fluminense,0:0,2:0,2,0,2,H,63,"63,84"
+brazil1,Serie A Betano,Brazil,2023,2023-10-29,19:00,2023-10-29T19:00:00Z,Athletico-PR,Sao Paulo,1:1,1:1,1,1,2,D,7,"7,10"
+brazil1,Serie A Betano,Brazil,2023,2023-10-29,23:00,2023-10-29T23:00:00Z,Botafogo RJ,Cuiaba,0:0,0:1,0,1,1,A,53,53
+brazil1,Serie A Betano,Brazil,2023,2023-10-31,22:00,2023-10-31T22:00:00Z,Bahia,Fluminense,1:0,1:0,1,0,1,H,40,40
+brazil1,Serie A Betano,Brazil,2023,2023-11-01,22:00,2023-11-01T22:00:00Z,Internacional,America MG,1:0,1:1,1,1,2,D,15,"15,74"
+brazil1,Serie A Betano,Brazil,2023,2023-11-01,22:00,2023-11-01T22:00:00Z,Corinthians,Athletico-PR,0:0,1:0,1,0,1,H,64,64
+brazil1,Serie A Betano,Brazil,2023,2023-11-02,00:30,2023-11-02T00:30:00Z,Atletico-MG,Fortaleza,1:1,3:1,3,1,4,H,16,"16,44,56,61"
+brazil1,Serie A Betano,Brazil,2023,2023-11-02,21:00,2023-11-02T21:00:00Z,Goias,Bragantino,0:1,0:2,0,2,2,A,45,"45,90"
+brazil1,Serie A Betano,Brazil,2023,2023-11-02,20:00,2023-11-02T20:00:00Z,Cuiaba,Vasco,0:0,0:2,0,2,2,A,58,"58,99"
+brazil1,Serie A Betano,Brazil,2023,2023-11-01,23:00,2023-11-01T23:00:00Z,Coritiba,Gremio,0:1,1:2,1,2,3,A,28,"28,60,83"
+brazil1,Serie A Betano,Brazil,2023,2023-11-02,00:30,2023-11-02T00:30:00Z,Botafogo RJ,Palmeiras,3:0,3:4,3,4,7,A,21,"21,31,36,50,84,90,99"
+brazil1,Serie A Betano,Brazil,2023,2023-11-01,23:00,2023-11-01T23:00:00Z,Flamengo RJ,Santos,1:1,1:2,1,2,3,A,21,"21,33,90"
+brazil1,Serie A Betano,Brazil,2023,2023-11-02,23:00,2023-11-02T23:00:00Z,Sao Paulo,Cruzeiro,0:0,1:0,1,0,1,H,84,84
+brazil1,Serie A Betano,Brazil,2023,2023-11-04,22:30,2023-11-04T22:30:00Z,America MG,Atletico-MG,0:0,1:1,1,1,2,D,66,"66,80"
+brazil1,Serie A Betano,Brazil,2023,2023-11-04,22:30,2023-11-04T22:30:00Z,Gremio,Bahia,0:0,1:0,1,0,1,H,70,70
+brazil1,Serie A Betano,Brazil,2023,2023-11-05,21:30,2023-11-05T21:30:00Z,Coritiba,Goias,0:0,0:1,0,1,1,A,70,70
+brazil1,Serie A Betano,Brazil,2023,2023-11-05,19:00,2023-11-05T19:00:00Z,Cruzeiro,Internacional,0:1,1:2,1,2,3,A,15,"15,53,92"
+brazil1,Serie A Betano,Brazil,2023,2023-11-05,19:00,2023-11-05T19:00:00Z,Bragantino,Corinthians,1:0,1:0,1,0,1,H,29,29
+brazil1,Serie A Betano,Brazil,2023,2023-11-05,00:30,2023-11-05T00:30:00Z,Palmeiras,Athletico-PR,1:0,1:0,1,0,1,H,7,7
+brazil1,Serie A Betano,Brazil,2023,2023-11-05,19:00,2023-11-05T19:00:00Z,Fortaleza,Flamengo RJ,0:1,0:2,0,2,2,A,45,"45,87"
+brazil1,Serie A Betano,Brazil,2023,2023-11-06,22:00,2023-11-06T22:00:00Z,Vasco,Botafogo RJ,1:0,1:0,1,0,1,H,29,29
+brazil1,Serie A Betano,Brazil,2023,2023-11-07,00:00,2023-11-07T00:00:00Z,Santos,Cuiaba,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2023,2023-11-08,22:00,2023-11-08T22:00:00Z,Internacional,Fluminense,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2023,2023-11-08,22:00,2023-11-08T22:00:00Z,America MG,Coritiba,0:2,0:3,0,3,3,A,22,"22,36,69"
+brazil1,Serie A Betano,Brazil,2023,2023-11-08,23:00,2023-11-08T23:00:00Z,Athletico-PR,Fortaleza,0:0,1:1,1,1,2,D,54,"54,58"
+brazil1,Serie A Betano,Brazil,2023,2023-11-09,00:30,2023-11-09T00:30:00Z,Flamengo RJ,Palmeiras,2:0,3:0,3,0,3,H,18,"18,29,65"
+brazil1,Serie A Betano,Brazil,2023,2023-11-09,22:00,2023-11-09T22:00:00Z,Corinthians,Atletico-MG,1:0,1:1,1,1,2,D,23,"23,67"
+brazil1,Serie A Betano,Brazil,2023,2023-11-08,23:00,2023-11-08T23:00:00Z,Sao Paulo,Bragantino,0:0,1:0,1,0,1,H,93,93
+brazil1,Serie A Betano,Brazil,2023,2023-11-09,22:00,2023-11-09T22:00:00Z,Goias,Santos,0:0,0:1,0,1,1,A,87,87
+brazil1,Serie A Betano,Brazil,2023,2023-11-09,23:00,2023-11-09T23:00:00Z,Bahia,Cuiaba,0:1,0:3,0,3,3,A,22,"22,78,98"
+brazil1,Serie A Betano,Brazil,2023,2023-11-09,23:00,2023-11-09T23:00:00Z,Botafogo RJ,Gremio,2:1,3:4,3,4,7,A,6,"6,10,29,47,50,54,69"
+brazil1,Serie A Betano,Brazil,2023,2023-11-11,21:30,2023-11-11T21:30:00Z,Flamengo RJ,Fluminense,1:0,1:1,1,1,2,D,47,"47,63"
+brazil1,Serie A Betano,Brazil,2023,2023-11-11,19:00,2023-11-11T19:00:00Z,Coritiba,Cruzeiro,0:0,1:0,1,0,1,H,91,91
+brazil1,Serie A Betano,Brazil,2023,2023-11-12,00:00,2023-11-12T00:00:00Z,Palmeiras,Internacional,1:0,3:0,3,0,3,H,39,"39,59,88"
+brazil1,Serie A Betano,Brazil,2023,2023-11-12,19:00,2023-11-12T19:00:00Z,Gremio,Corinthians,0:1,0:1,0,1,1,A,32,32
+brazil1,Serie A Betano,Brazil,2023,2023-11-12,21:30,2023-11-12T21:30:00Z,Atletico-MG,Goias,1:0,2:1,2,1,3,H,41,"41,71,89"
+brazil1,Serie A Betano,Brazil,2023,2023-11-12,21:30,2023-11-12T21:30:00Z,Bahia,Athletico-PR,0:0,1:1,1,1,2,D,74,"74,88"
+brazil1,Serie A Betano,Brazil,2023,2023-11-12,19:00,2023-11-12T19:00:00Z,Bragantino,Botafogo RJ,1:2,2:2,2,2,4,D,3,"3,35,37,96"
+brazil1,Serie A Betano,Brazil,2023,2023-11-12,21:30,2023-11-12T21:30:00Z,Cuiaba,Fortaleza,1:0,2:1,2,1,3,H,6,"6,92,98"
+brazil1,Serie A Betano,Brazil,2023,2023-11-12,21:30,2023-11-12T21:30:00Z,Santos,Sao Paulo,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2023,2023-11-12,21:30,2023-11-12T21:30:00Z,Vasco,America MG,1:1,2:1,2,1,3,H,5,"5,13,94"
+brazil1,Serie A Betano,Brazil,2023,2023-11-18,21:30,2023-11-18T21:30:00Z,Fortaleza,Cruzeiro,0:0,0:1,0,1,1,A,82,82
+brazil1,Serie A Betano,Brazil,2023,2023-11-22,22:00,2023-11-22T22:00:00Z,Cruzeiro,Vasco,2:1,2:2,2,2,4,D,15,"15,41,54,77"
+brazil1,Serie A Betano,Brazil,2023,2023-11-23,00:30,2023-11-23T00:30:00Z,Fluminense,Sao Paulo,0:0,1:0,1,0,1,H,55,55
+brazil1,Serie A Betano,Brazil,2023,2023-11-23,22:00,2023-11-23T22:00:00Z,Fortaleza,Botafogo RJ,2:1,2:2,2,2,4,D,8,"8,20,41,78"
+brazil1,Serie A Betano,Brazil,2023,2023-11-24,00:30,2023-11-24T00:30:00Z,Flamengo RJ,Bragantino,0:0,1:0,1,0,1,H,75,75
+brazil1,Serie A Betano,Brazil,2023,2023-11-25,22:30,2023-11-25T22:30:00Z,Athletico-PR,Vasco,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2023,2023-11-25,00:00,2023-11-25T00:00:00Z,Corinthians,Bahia,0:3,1:5,1,5,6,A,4,"4,16,29,67,75,85"
+brazil1,Serie A Betano,Brazil,2023,2023-11-26,21:30,2023-11-26T21:30:00Z,Sao Paulo,Cuiaba,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2023,2023-11-26,21:30,2023-11-26T21:30:00Z,Internacional,Bragantino,1:0,1:0,1,0,1,H,31,31
+brazil1,Serie A Betano,Brazil,2023,2023-11-26,00:00,2023-11-26T00:00:00Z,Fluminense,Coritiba,1:0,2:1,2,1,3,H,46,"46,63,90"
+brazil1,Serie A Betano,Brazil,2023,2023-11-26,19:00,2023-11-26T19:00:00Z,Botafogo RJ,Santos,1:0,1:1,1,1,2,D,11,"11,90"
+brazil1,Serie A Betano,Brazil,2023,2023-11-26,21:30,2023-11-26T21:30:00Z,America MG,Flamengo RJ,0:1,0:3,0,3,3,A,30,"30,50,85"
+brazil1,Serie A Betano,Brazil,2023,2023-11-26,19:00,2023-11-26T19:00:00Z,Atletico-MG,Gremio,1:0,3:0,3,0,3,H,25,"25,51,59"
+brazil1,Serie A Betano,Brazil,2023,2023-11-26,21:30,2023-11-26T21:30:00Z,Fortaleza,Palmeiras,1:0,2:2,2,2,4,D,20,"20,66,70,78"
+brazil1,Serie A Betano,Brazil,2023,2023-11-28,00:00,2023-11-28T00:00:00Z,Goias,Cruzeiro,0:0,0:1,0,1,1,A,96,96
+brazil1,Serie A Betano,Brazil,2023,2023-11-29,22:00,2023-11-29T22:00:00Z,Santos,Fluminense,0:2,0:3,0,3,3,A,10,"10,36,59"
+brazil1,Serie A Betano,Brazil,2023,2023-11-29,22:30,2023-11-29T22:30:00Z,Flamengo RJ,Atletico-MG,0:1,0:3,0,3,3,A,8,"8,48,82"
+brazil1,Serie A Betano,Brazil,2023,2023-11-29,00:30,2023-11-29T00:30:00Z,Vasco,Corinthians,2:2,2:4,2,4,6,A,4,"4,14,25,45,61,95"
+brazil1,Serie A Betano,Brazil,2023,2023-11-30,00:30,2023-11-30T00:30:00Z,Coritiba,Botafogo RJ,0:0,1:1,1,1,2,D,98,"98,99"
+brazil1,Serie A Betano,Brazil,2023,2023-11-30,22:00,2023-11-30T22:00:00Z,Gremio,Goias,0:1,2:1,2,1,3,H,28,"28,50,57"
+brazil1,Serie A Betano,Brazil,2023,2023-11-30,00:30,2023-11-30T00:30:00Z,Palmeiras,America MG,2:0,4:0,4,0,4,H,2,"2,41,88,92"
+brazil1,Serie A Betano,Brazil,2023,2023-11-29,23:00,2023-11-29T23:00:00Z,Cuiaba,Internacional,0:0,0:2,0,2,2,A,52,"52,90"
+brazil1,Serie A Betano,Brazil,2023,2023-11-29,23:00,2023-11-29T23:00:00Z,Bahia,Sao Paulo,0:0,0:1,0,1,1,A,98,98
+brazil1,Serie A Betano,Brazil,2023,2023-11-30,23:30,2023-11-30T23:30:00Z,Bragantino,Fortaleza,1:2,1:2,1,2,3,A,14,"14,24,49"
+brazil1,Serie A Betano,Brazil,2023,2023-11-30,23:00,2023-11-30T23:00:00Z,Cruzeiro,Athletico-PR,0:0,1:1,1,1,2,D,65,"65,85"
+brazil1,Serie A Betano,Brazil,2023,2023-12-02,21:00,2023-12-02T21:00:00Z,Corinthians,Internacional,0:1,1:2,1,2,3,A,36,"36,58,67"
+brazil1,Serie A Betano,Brazil,2023,2023-12-03,00:00,2023-12-03T00:00:00Z,Atletico-MG,Sao Paulo,0:0,2:1,2,1,3,H,78,"78,91,94"
+brazil1,Serie A Betano,Brazil,2023,2023-12-03,21:30,2023-12-03T21:30:00Z,America MG,Bahia,2:1,3:2,3,2,5,H,27,"27,30,38,47,57"
+brazil1,Serie A Betano,Brazil,2023,2023-12-03,19:00,2023-12-03T19:00:00Z,Palmeiras,Fluminense,1:0,1:0,1,0,1,H,30,30
+brazil1,Serie A Betano,Brazil,2023,2023-12-03,21:30,2023-12-03T21:30:00Z,Gremio,Vasco,0:0,1:0,1,0,1,H,46,46
+brazil1,Serie A Betano,Brazil,2023,2023-12-03,21:30,2023-12-03T21:30:00Z,Fortaleza,Goias,1:0,1:0,1,0,1,H,7,7
+brazil1,Serie A Betano,Brazil,2023,2023-12-03,21:30,2023-12-03T21:30:00Z,Athletico-PR,Santos,1:0,3:0,3,0,3,H,51,"51,75,93"
+brazil1,Serie A Betano,Brazil,2023,2023-12-03,21:30,2023-12-03T21:30:00Z,Botafogo RJ,Cruzeiro,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2023,2023-12-03,21:30,2023-12-03T21:30:00Z,Bragantino,Coritiba,0:0,1:0,1,0,1,H,76,76
+brazil1,Serie A Betano,Brazil,2023,2023-12-03,19:00,2023-12-03T19:00:00Z,Flamengo RJ,Cuiaba,2:0,2:1,2,1,3,H,6,"6,49,79"
+brazil1,Serie A Betano,Brazil,2023,2023-12-06,22:00,2023-12-06T22:00:00Z,Goias,America MG,1:0,1:0,1,0,1,H,33,33
+brazil1,Serie A Betano,Brazil,2023,2023-12-07,00:30,2023-12-07T00:30:00Z,Cruzeiro,Palmeiras,0:1,1:1,1,1,2,D,22,"22,81"
+brazil1,Serie A Betano,Brazil,2023,2023-12-07,00:30,2023-12-07T00:30:00Z,Bahia,Atletico-MG,2:1,4:1,4,1,5,H,12,"12,36,52,68,93"
+brazil1,Serie A Betano,Brazil,2023,2023-12-07,00:30,2023-12-07T00:30:00Z,Vasco,Bragantino,1:0,2:1,2,1,3,H,29,"29,63,83"
+brazil1,Serie A Betano,Brazil,2023,2023-12-07,00:30,2023-12-07T00:30:00Z,Sao Paulo,Flamengo RJ,1:0,1:0,1,0,1,H,26,26
+brazil1,Serie A Betano,Brazil,2023,2023-12-07,00:30,2023-12-07T00:30:00Z,Santos,Fortaleza,0:1,1:2,1,2,3,A,39,"39,58,96"
+brazil1,Serie A Betano,Brazil,2023,2023-12-07,00:30,2023-12-07T00:30:00Z,Internacional,Botafogo RJ,1:0,3:1,3,1,4,H,20,"20,47,50,53"
+brazil1,Serie A Betano,Brazil,2023,2023-12-07,00:30,2023-12-07T00:30:00Z,Fluminense,Gremio,1:2,2:3,2,3,5,A,34,"34,44,46,64,81"
+brazil1,Serie A Betano,Brazil,2023,2023-12-07,00:30,2023-12-07T00:30:00Z,Coritiba,Corinthians,0:2,0:2,0,2,2,A,12,"12,21"
+brazil1,Serie A Betano,Brazil,2023,2023-12-07,00:30,2023-12-07T00:30:00Z,Cuiaba,Athletico-PR,2:0,3:0,3,0,3,H,13,"13,17,96"
+brazil1,Serie A Betano,Brazil,2024,2024-04-13,21:30,2024-04-13T21:30:00Z,Criciuma,Juventude,1:0,1:1,1,1,2,D,37,"37,65"
+brazil1,Serie A Betano,Brazil,2024,2024-04-13,21:30,2024-04-13T21:30:00Z,Internacional,Bahia,0:0,2:1,2,1,3,H,70,"70,73,83"
+brazil1,Serie A Betano,Brazil,2024,2024-04-14,19:00,2024-04-14T19:00:00Z,Atletico GO,Flamengo RJ,0:1,1:2,1,2,3,A,50,"50,63,102"
+brazil1,Serie A Betano,Brazil,2024,2024-04-14,19:00,2024-04-14T19:00:00Z,Corinthians,Atletico-MG,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2024,2024-04-14,19:00,2024-04-14T19:00:00Z,Athletico-PR,Cuiaba,3:0,4:0,4,0,4,H,23,"23,37,39,82"
+brazil1,Serie A Betano,Brazil,2024,2024-04-14,20:00,2024-04-14T20:00:00Z,Cruzeiro,Botafogo RJ,1:1,3:2,3,2,5,H,5,"5,20,65,84,91"
+brazil1,Serie A Betano,Brazil,2024,2024-04-14,00:00,2024-04-14T00:00:00Z,Fluminense,Bragantino,1:0,2:2,2,2,4,D,46,"46,48,53,68"
+brazil1,Serie A Betano,Brazil,2024,2024-04-14,00:00,2024-04-14T00:00:00Z,Sao Paulo,Fortaleza,0:0,1:2,1,2,3,A,66,"66,80,85"
+brazil1,Serie A Betano,Brazil,2024,2024-04-14,19:00,2024-04-14T19:00:00Z,Vasco,Gremio,2:0,2:1,2,1,3,H,26,"26,38,68"
+brazil1,Serie A Betano,Brazil,2024,2024-04-14,21:30,2024-04-14T21:30:00Z,Vitoria,Palmeiras,0:1,0:1,0,1,1,A,21,21
+brazil1,Serie A Betano,Brazil,2024,2024-04-17,00:30,2024-04-17T00:30:00Z,Bahia,Fluminense,1:1,2:1,2,1,3,H,4,"4,35,62"
+brazil1,Serie A Betano,Brazil,2024,2024-04-17,23:00,2024-04-17T23:00:00Z,Juventude,Corinthians,0:0,2:0,2,0,2,H,53,"53,59"
+brazil1,Serie A Betano,Brazil,2024,2024-04-17,22:00,2024-04-17T22:00:00Z,Bragantino,Vasco,1:0,2:1,2,1,3,H,9,"9,63,78"
+brazil1,Serie A Betano,Brazil,2024,2024-04-17,23:00,2024-04-17T23:00:00Z,Atletico-MG,Criciuma,1:0,1:1,1,1,2,D,33,"33,85"
+brazil1,Serie A Betano,Brazil,2024,2024-04-17,23:00,2024-04-17T23:00:00Z,Palmeiras,Internacional,0:1,0:1,0,1,1,A,45,45
+brazil1,Serie A Betano,Brazil,2024,2024-04-17,22:00,2024-04-17T22:00:00Z,Gremio,Athletico-PR,1:0,2:0,2,0,2,H,19,"19,52"
+brazil1,Serie A Betano,Brazil,2024,2024-04-17,23:00,2024-04-17T23:00:00Z,Fortaleza,Cruzeiro,1:0,1:1,1,1,2,D,20,"20,90"
+brazil1,Serie A Betano,Brazil,2024,2024-04-18,00:30,2024-04-18T00:30:00Z,Flamengo RJ,Sao Paulo,1:0,2:1,2,1,3,H,20,"20,55,79"
+brazil1,Serie A Betano,Brazil,2024,2024-04-19,00:30,2024-04-19T00:30:00Z,Botafogo RJ,Atletico GO,1:0,1:0,1,0,1,H,32,32
+brazil1,Serie A Betano,Brazil,2024,2024-04-20,19:00,2024-04-20T19:00:00Z,Fluminense,Vasco,1:0,2:1,2,1,3,H,11,"11,53,56"
+brazil1,Serie A Betano,Brazil,2024,2024-04-20,21:30,2024-04-20T21:30:00Z,Gremio,Cuiaba,1:0,1:0,1,0,1,H,44,44
+brazil1,Serie A Betano,Brazil,2024,2024-04-20,21:30,2024-04-20T21:30:00Z,Bragantino,Corinthians,1:0,1:0,1,0,1,H,5,5
+brazil1,Serie A Betano,Brazil,2024,2024-04-21,21:30,2024-04-21T21:30:00Z,Botafogo RJ,Juventude,2:0,5:1,5,1,6,H,5,"5,9,54,61,80,85"
+brazil1,Serie A Betano,Brazil,2024,2024-04-21,19:00,2024-04-21T19:00:00Z,Palmeiras,Flamengo RJ,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2024,2024-04-21,19:00,2024-04-21T19:00:00Z,Vitoria,Bahia,1:0,2:2,2,2,4,D,20,"20,57,69,73"
+brazil1,Serie A Betano,Brazil,2024,2024-04-21,00:00,2024-04-21T00:00:00Z,Atletico-MG,Cruzeiro,3:0,3:0,3,0,3,H,26,"26,35,47"
+brazil1,Serie A Betano,Brazil,2024,2024-04-21,19:00,2024-04-21T19:00:00Z,Athletico-PR,Internacional,0:0,1:0,1,0,1,H,71,71
+brazil1,Serie A Betano,Brazil,2024,2024-04-21,21:30,2024-04-21T21:30:00Z,Atletico GO,Sao Paulo,0:1,0:3,0,3,3,A,14,"14,52,76"
+brazil1,Serie A Betano,Brazil,2024,2024-04-27,19:00,2024-04-27T19:00:00Z,Vasco,Criciuma,0:1,0:4,0,4,4,A,32,"32,47,55,69"
+brazil1,Serie A Betano,Brazil,2024,2024-04-27,21:30,2024-04-27T21:30:00Z,Cuiaba,Atletico-MG,0:1,0:3,0,3,3,A,30,"30,62,78"
+brazil1,Serie A Betano,Brazil,2024,2024-04-28,00:00,2024-04-28T00:00:00Z,Bahia,Gremio,1:0,1:0,1,0,1,H,17,17
+brazil1,Serie A Betano,Brazil,2024,2024-04-28,19:00,2024-04-28T19:00:00Z,Corinthians,Fluminense,2:0,3:0,3,0,3,H,40,"40,47,47"
+brazil1,Serie A Betano,Brazil,2024,2024-04-28,19:00,2024-04-28T19:00:00Z,Cruzeiro,Vitoria,0:0,3:1,3,1,4,H,50,"50,52,58,75"
+brazil1,Serie A Betano,Brazil,2024,2024-04-28,21:30,2024-04-28T21:30:00Z,Juventude,Athletico-PR,1:0,1:1,1,1,2,D,8,"8,73"
+brazil1,Serie A Betano,Brazil,2024,2024-04-28,14:00,2024-04-28T14:00:00Z,Flamengo RJ,Botafogo RJ,0:0,0:2,0,2,2,A,54,"54,94"
+brazil1,Serie A Betano,Brazil,2024,2024-04-28,21:30,2024-04-28T21:30:00Z,Fortaleza,Bragantino,1:1,1:1,1,1,2,D,10,"10,40"
+brazil1,Serie A Betano,Brazil,2024,2024-04-28,23:00,2024-04-28T23:00:00Z,Internacional,Atletico GO,0:0,1:1,1,1,2,D,50,"50,55"
+brazil1,Serie A Betano,Brazil,2024,2024-04-29,23:00,2024-04-29T23:00:00Z,Sao Paulo,Palmeiras,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2024,2024-05-04,19:00,2024-05-04T19:00:00Z,Fluminense,Atletico-MG,1:0,2:2,2,2,4,D,5,"5,61,74,80"
+brazil1,Serie A Betano,Brazil,2024,2024-05-04,21:30,2024-05-04T21:30:00Z,Bragantino,Flamengo RJ,1:0,1:1,1,1,2,D,30,"30,80"
+brazil1,Serie A Betano,Brazil,2024,2024-05-05,19:00,2024-05-05T19:00:00Z,Athletico-PR,Vasco,1:0,1:0,1,0,1,H,26,26
+brazil1,Serie A Betano,Brazil,2024,2024-05-05,21:30,2024-05-05T21:30:00Z,Botafogo RJ,Bahia,0:1,1:2,1,2,3,A,48,"48,64,87"
+brazil1,Serie A Betano,Brazil,2024,2024-05-05,00:00,2024-05-05T00:00:00Z,Corinthians,Fortaleza,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2024,2024-05-05,21:30,2024-05-05T21:30:00Z,Cuiaba,Palmeiras,0:1,0:2,0,2,2,A,46,"46,72"
+brazil1,Serie A Betano,Brazil,2024,2024-05-05,19:00,2024-05-05T19:00:00Z,Vitoria,Sao Paulo,0:1,1:3,1,3,4,A,46,"46,50,53,85"
+brazil1,Serie A Betano,Brazil,2024,2024-05-11,19:00,2024-05-11T19:00:00Z,Flamengo RJ,Corinthians,1:0,2:0,2,0,2,H,20,"20,63"
+brazil1,Serie A Betano,Brazil,2024,2024-05-12,19:00,2024-05-12T19:00:00Z,Atletico GO,Cruzeiro,0:0,0:1,0,1,1,A,82,82
+brazil1,Serie A Betano,Brazil,2024,2024-05-12,21:30,2024-05-12T21:30:00Z,Vasco,Vitoria,0:0,2:1,2,1,3,H,51,"51,56,89"
+brazil1,Serie A Betano,Brazil,2024,2024-05-12,19:00,2024-05-12T19:00:00Z,Palmeiras,Athletico-PR,0:1,0:2,0,2,2,A,54,"54,59"
+brazil1,Serie A Betano,Brazil,2024,2024-05-12,19:00,2024-05-12T19:00:00Z,Fortaleza,Botafogo RJ,1:1,1:1,1,1,2,D,11,"11,41"
+brazil1,Serie A Betano,Brazil,2024,2024-05-12,21:30,2024-05-12T21:30:00Z,Bahia,Bragantino,1:0,1:0,1,0,1,H,37,37
+brazil1,Serie A Betano,Brazil,2024,2024-05-13,23:00,2024-05-13T23:00:00Z,Sao Paulo,Fluminense,1:1,2:1,2,1,3,H,29,"29,33,84"
+brazil1,Serie A Betano,Brazil,2024,2024-06-01,21:30,2024-06-01T21:30:00Z,Fluminense,Juventude,1:0,1:1,1,1,2,D,42,"42,69"
+brazil1,Serie A Betano,Brazil,2024,2024-06-01,19:00,2024-06-01T19:00:00Z,Vitoria,Atletico GO,0:1,0:2,0,2,2,A,43,"43,69"
+brazil1,Serie A Betano,Brazil,2024,2024-06-01,19:00,2024-06-01T19:00:00Z,Gremio,Bragantino,0:1,0:2,0,2,2,A,4,"4,60"
+brazil1,Serie A Betano,Brazil,2024,2024-06-01,21:30,2024-06-01T21:30:00Z,Cuiaba,Internacional,0:0,0:1,0,1,1,A,69,69
+brazil1,Serie A Betano,Brazil,2024,2024-06-02,19:00,2024-06-02T19:00:00Z,Atletico-MG,Bahia,0:0,1:1,1,1,2,D,62,"62,70"
+brazil1,Serie A Betano,Brazil,2024,2024-06-02,19:00,2024-06-02T19:00:00Z,Vasco,Flamengo RJ,1:3,1:6,1,6,7,A,9,"9,28,33,43,51,73,89"
+brazil1,Serie A Betano,Brazil,2024,2024-06-02,21:30,2024-06-02T21:30:00Z,Fortaleza,Athletico-PR,1:0,1:0,1,0,1,H,45,45
+brazil1,Serie A Betano,Brazil,2024,2024-06-02,00:00,2024-06-02T00:00:00Z,Corinthians,Botafogo RJ,0:0,0:1,0,1,1,A,59,59
+brazil1,Serie A Betano,Brazil,2024,2024-06-02,19:00,2024-06-02T19:00:00Z,Criciuma,Palmeiras,0:0,1:2,1,2,3,A,67,"67,69,92"
+brazil1,Serie A Betano,Brazil,2024,2024-06-02,21:30,2024-06-02T21:30:00Z,Sao Paulo,Cruzeiro,1:0,2:0,2,0,2,H,6,"6,49"
+brazil1,Serie A Betano,Brazil,2024,2024-06-05,22:00,2024-06-05T22:00:00Z,Juventude,Atletico GO,1:0,1:0,1,0,1,H,38,38
+brazil1,Serie A Betano,Brazil,2024,2024-06-05,23:00,2024-06-05T23:00:00Z,Cuiaba,Vitoria,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2024,2024-06-09,19:00,2024-06-09T19:00:00Z,Criciuma,Cuiaba,0:3,2:5,2,5,7,A,17,"17,24,36,47,63,66,96"
+brazil1,Serie A Betano,Brazil,2024,2024-06-11,22:00,2024-06-11T22:00:00Z,Atletico GO,Corinthians,0:1,2:2,2,2,4,D,16,"16,64,67,93"
+brazil1,Serie A Betano,Brazil,2024,2024-06-11,22:00,2024-06-11T22:00:00Z,Juventude,Vitoria,1:1,1:1,1,1,2,D,34,"34,42"
+brazil1,Serie A Betano,Brazil,2024,2024-06-11,23:00,2024-06-11T23:00:00Z,Botafogo RJ,Fluminense,0:0,1:0,1,0,1,H,66,66
+brazil1,Serie A Betano,Brazil,2024,2024-06-12,00:30,2024-06-12T00:30:00Z,Bragantino,Atletico-MG,1:2,1:2,1,2,3,A,26,"26,43,45"
+brazil1,Serie A Betano,Brazil,2024,2024-06-13,22:00,2024-06-13T22:00:00Z,Cruzeiro,Cuiaba,1:0,2:1,2,1,3,H,46,"46,64,67"
+brazil1,Serie A Betano,Brazil,2024,2024-06-14,00:30,2024-06-14T00:30:00Z,Bahia,Fortaleza,0:0,1:0,1,0,1,H,81,81
+brazil1,Serie A Betano,Brazil,2024,2024-06-13,23:00,2024-06-13T23:00:00Z,Athletico-PR,Criciuma,1:1,3:1,3,1,4,H,9,"9,23,55,79"
+brazil1,Serie A Betano,Brazil,2024,2024-06-13,23:00,2024-06-13T23:00:00Z,Internacional,Sao Paulo,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2024,2024-06-13,23:00,2024-06-13T23:00:00Z,Flamengo RJ,Gremio,1:0,2:1,2,1,3,H,42,"42,67,96"
+brazil1,Serie A Betano,Brazil,2024,2024-06-14,00:30,2024-06-14T00:30:00Z,Palmeiras,Vasco,1:0,2:0,2,0,2,H,26,"26,56"
+brazil1,Serie A Betano,Brazil,2024,2024-06-15,21:30,2024-06-15T21:30:00Z,Bragantino,Juventude,1:1,2:1,2,1,3,H,3,"3,27,83"
+brazil1,Serie A Betano,Brazil,2024,2024-06-16,21:30,2024-06-16T21:30:00Z,Criciuma,Bahia,1:0,2:2,2,2,4,D,34,"34,47,56,72"
+brazil1,Serie A Betano,Brazil,2024,2024-06-16,21:30,2024-06-16T21:30:00Z,Cuiaba,Fortaleza,4:0,5:0,5,0,5,H,3,"3,12,37,53,54"
+brazil1,Serie A Betano,Brazil,2024,2024-06-16,00:00,2024-06-16T00:00:00Z,Fluminense,Atletico GO,1:0,1:2,1,2,3,A,42,"42,71,95"
+brazil1,Serie A Betano,Brazil,2024,2024-06-16,21:30,2024-06-16T21:30:00Z,Gremio,Botafogo RJ,1:1,1:2,1,2,3,A,10,"10,22,58"
+brazil1,Serie A Betano,Brazil,2024,2024-06-16,19:00,2024-06-16T19:00:00Z,Corinthians,Sao Paulo,2:2,2:2,2,2,4,D,5,"5,32,42,49"
+brazil1,Serie A Betano,Brazil,2024,2024-06-16,19:00,2024-06-16T19:00:00Z,Athletico-PR,Flamengo RJ,0:0,1:1,1,1,2,D,91,"91,99"
+brazil1,Serie A Betano,Brazil,2024,2024-06-16,21:30,2024-06-16T21:30:00Z,Vasco,Cruzeiro,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2024,2024-06-16,19:00,2024-06-16T19:00:00Z,Vitoria,Internacional,1:0,2:1,2,1,3,H,9,"9,82,103"
+brazil1,Serie A Betano,Brazil,2024,2024-06-17,23:30,2024-06-17T23:30:00Z,Atletico-MG,Palmeiras,0:1,0:4,0,4,4,A,25,"25,60,61,95"
+brazil1,Serie A Betano,Brazil,2024,2024-06-20,00:30,2024-06-20T00:30:00Z,Internacional,Corinthians,1:0,1:0,1,0,1,H,43,43
+brazil1,Serie A Betano,Brazil,2024,2024-06-20,21:30,2024-06-20T21:30:00Z,Vitoria,Atletico-MG,2:1,4:2,4,2,6,H,8,"8,14,44,67,76,88"
+brazil1,Serie A Betano,Brazil,2024,2024-06-19,23:00,2024-06-19T23:00:00Z,Sao Paulo,Cuiaba,0:0,0:1,0,1,1,A,83,83
+brazil1,Serie A Betano,Brazil,2024,2024-06-19,23:00,2024-06-19T23:00:00Z,Fortaleza,Gremio,1:0,1:0,1,0,1,H,42,42
+brazil1,Serie A Betano,Brazil,2024,2024-06-19,23:00,2024-06-19T23:00:00Z,Juventude,Vasco,0:0,2:0,2,0,2,H,52,"52,99"
+brazil1,Serie A Betano,Brazil,2024,2024-06-20,00:30,2024-06-20T00:30:00Z,Cruzeiro,Fluminense,1:0,2:0,2,0,2,H,41,"41,93"
+brazil1,Serie A Betano,Brazil,2024,2024-06-19,22:00,2024-06-19T22:00:00Z,Botafogo RJ,Athletico-PR,0:0,1:1,1,1,2,D,53,"53,98"
+brazil1,Serie A Betano,Brazil,2024,2024-06-19,22:00,2024-06-19T22:00:00Z,Atletico GO,Criciuma,1:0,1:2,1,2,3,A,11,"11,60,103"
+brazil1,Serie A Betano,Brazil,2024,2024-06-21,00:30,2024-06-21T00:30:00Z,Palmeiras,Bragantino,1:0,2:1,2,1,3,H,21,"21,49,56"
+brazil1,Serie A Betano,Brazil,2024,2024-06-20,23:00,2024-06-20T23:00:00Z,Flamengo RJ,Bahia,1:1,2:1,2,1,3,H,24,"24,35,95"
+brazil1,Serie A Betano,Brazil,2024,2024-06-22,19:00,2024-06-22T19:00:00Z,Criciuma,Botafogo RJ,1:0,2:1,2,1,3,H,11,"11,55,84"
+brazil1,Serie A Betano,Brazil,2024,2024-06-22,20:30,2024-06-22T20:30:00Z,Gremio,Internacional,0:0,0:1,0,1,1,A,66,66
+brazil1,Serie A Betano,Brazil,2024,2024-06-22,21:30,2024-06-22T21:30:00Z,Cuiaba,Atletico GO,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2024,2024-06-23,19:00,2024-06-23T19:00:00Z,Athletico-PR,Corinthians,1:0,1:1,1,1,2,D,45,"45,92"
+brazil1,Serie A Betano,Brazil,2024,2024-06-23,21:30,2024-06-23T21:30:00Z,Palmeiras,Juventude,0:0,3:1,3,1,4,H,50,"50,64,76,84"
+brazil1,Serie A Betano,Brazil,2024,2024-06-23,00:30,2024-06-23T00:30:00Z,Vasco,Sao Paulo,2:1,4:1,4,1,5,H,11,"11,33,48,80,93"
+brazil1,Serie A Betano,Brazil,2024,2024-06-23,19:00,2024-06-23T19:00:00Z,Fluminense,Flamengo RJ,0:0,0:1,0,1,1,A,87,87
+brazil1,Serie A Betano,Brazil,2024,2024-06-23,21:30,2024-06-23T21:30:00Z,Bragantino,Vitoria,1:1,2:1,2,1,3,H,17,"17,48,66"
+brazil1,Serie A Betano,Brazil,2024,2024-06-23,19:00,2024-06-23T19:00:00Z,Bahia,Cruzeiro,1:1,4:1,4,1,5,H,14,"14,54,78,92,97"
+brazil1,Serie A Betano,Brazil,2024,2024-06-23,21:30,2024-06-23T21:30:00Z,Atletico-MG,Fortaleza,0:1,1:1,1,1,2,D,26,"26,58"
+brazil1,Serie A Betano,Brazil,2024,2024-06-27,00:30,2024-06-27T00:30:00Z,Internacional,Atletico-MG,0:0,1:2,1,2,3,A,53,"53,67,97"
+brazil1,Serie A Betano,Brazil,2024,2024-06-26,23:00,2024-06-26T23:00:00Z,Juventude,Flamengo RJ,1:1,2:1,2,1,3,H,19,"19,26,87"
+brazil1,Serie A Betano,Brazil,2024,2024-06-26,22:00,2024-06-26T22:00:00Z,Botafogo RJ,Bragantino,1:1,2:1,2,1,3,H,7,"7,21,53"
+brazil1,Serie A Betano,Brazil,2024,2024-06-27,00:30,2024-06-27T00:30:00Z,Bahia,Vasco,1:1,2:1,2,1,3,H,7,"7,20,86"
+brazil1,Serie A Betano,Brazil,2024,2024-06-26,23:00,2024-06-26T23:00:00Z,Atletico GO,Gremio,0:0,1:1,1,1,2,D,72,"72,82"
+brazil1,Serie A Betano,Brazil,2024,2024-06-27,00:30,2024-06-27T00:30:00Z,Fortaleza,Palmeiras,1:0,3:0,3,0,3,H,9,"9,49,70"
+brazil1,Serie A Betano,Brazil,2024,2024-06-26,23:00,2024-06-26T23:00:00Z,Corinthians,Cuiaba,0:1,1:1,1,1,2,D,5,"5,85"
+brazil1,Serie A Betano,Brazil,2024,2024-06-26,22:00,2024-06-26T22:00:00Z,Cruzeiro,Athletico-PR,1:0,2:0,2,0,2,H,15,"15,91"
+brazil1,Serie A Betano,Brazil,2024,2024-06-27,22:00,2024-06-27T22:00:00Z,Fluminense,Vitoria,0:0,0:1,0,1,1,A,90,90
+brazil1,Serie A Betano,Brazil,2024,2024-06-27,23:00,2024-06-27T23:00:00Z,Sao Paulo,Criciuma,2:0,2:1,2,1,3,H,2,"2,22,93"
+brazil1,Serie A Betano,Brazil,2024,2024-06-29,21:30,2024-06-29T21:30:00Z,Cuiaba,Bragantino,1:1,1:1,1,1,2,D,33,"33,43"
+brazil1,Serie A Betano,Brazil,2024,2024-06-29,21:30,2024-06-29T21:30:00Z,Vasco,Botafogo RJ,0:0,1:1,1,1,2,D,73,"73,84"
+brazil1,Serie A Betano,Brazil,2024,2024-06-30,19:00,2024-06-30T19:00:00Z,Sao Paulo,Bahia,2:0,3:1,3,1,4,H,30,"30,33,49,65"
+brazil1,Serie A Betano,Brazil,2024,2024-06-30,21:30,2024-06-30T21:30:00Z,Flamengo RJ,Cruzeiro,1:1,2:1,2,1,3,H,17,"17,38,65"
+brazil1,Serie A Betano,Brazil,2024,2024-06-30,19:00,2024-06-30T19:00:00Z,Gremio,Fluminense,0:0,1:0,1,0,1,H,61,61
+brazil1,Serie A Betano,Brazil,2024,2024-06-30,14:00,2024-06-30T14:00:00Z,Atletico-MG,Atletico GO,1:1,1:1,1,1,2,D,11,"11,24"
+brazil1,Serie A Betano,Brazil,2024,2024-06-30,19:00,2024-06-30T19:00:00Z,Fortaleza,Juventude,2:0,2:1,2,1,3,H,22,"22,48,75"
+brazil1,Serie A Betano,Brazil,2024,2024-06-30,21:30,2024-06-30T21:30:00Z,Criciuma,Internacional,0:1,1:1,1,1,2,D,41,"41,80"
+brazil1,Serie A Betano,Brazil,2024,2024-06-30,21:30,2024-06-30T21:30:00Z,Vitoria,Athletico-PR,0:0,0:1,0,1,1,A,81,81
+brazil1,Serie A Betano,Brazil,2024,2024-07-01,23:00,2024-07-01T23:00:00Z,Palmeiras,Corinthians,0:0,2:0,2,0,2,H,53,"53,57"
+brazil1,Serie A Betano,Brazil,2024,2024-07-03,23:00,2024-07-03T23:00:00Z,Criciuma,Cruzeiro,0:0,1:0,1,0,1,H,47,47
+brazil1,Serie A Betano,Brazil,2024,2024-07-04,00:30,2024-07-04T00:30:00Z,Athletico-PR,Sao Paulo,1:1,1:2,1,2,3,A,33,"33,38,61"
+brazil1,Serie A Betano,Brazil,2024,2024-07-03,23:00,2024-07-03T23:00:00Z,Vasco,Fortaleza,1:0,2:0,2,0,2,H,48,"48,63"
+brazil1,Serie A Betano,Brazil,2024,2024-07-03,22:00,2024-07-03T22:00:00Z,Cuiaba,Botafogo RJ,1:1,1:2,1,2,3,A,5,"5,45,76"
+brazil1,Serie A Betano,Brazil,2024,2024-07-04,00:30,2024-07-04T00:30:00Z,Bragantino,Atletico GO,3:1,3:1,3,1,4,H,7,"7,21,30,45"
+brazil1,Serie A Betano,Brazil,2024,2024-07-04,00:30,2024-07-04T00:30:00Z,Atletico-MG,Flamengo RJ,0:2,2:4,2,4,6,A,14,"14,24,51,57,68,90"
+brazil1,Serie A Betano,Brazil,2024,2024-07-04,23:00,2024-07-04T23:00:00Z,Fluminense,Internacional,1:1,1:1,1,1,2,D,41,"41,49"
+brazil1,Serie A Betano,Brazil,2024,2024-07-04,23:00,2024-07-04T23:00:00Z,Corinthians,Vitoria,2:1,3:2,3,2,5,H,26,"26,37,44,86,96"
+brazil1,Serie A Betano,Brazil,2024,2024-07-04,22:00,2024-07-04T22:00:00Z,Bahia,Juventude,0:0,2:0,2,0,2,H,59,"59,68"
+brazil1,Serie A Betano,Brazil,2024,2024-07-04,22:00,2024-07-04T22:00:00Z,Gremio,Palmeiras,1:0,2:2,2,2,4,D,3,"3,70,75,77"
+brazil1,Serie A Betano,Brazil,2024,2024-07-07,19:00,2024-07-07T19:00:00Z,Cruzeiro,Corinthians,2:0,3:0,3,0,3,H,6,"6,48,50"
+brazil1,Serie A Betano,Brazil,2024,2024-07-07,21:30,2024-07-07T21:30:00Z,Atletico GO,Athletico-PR,0:0,1:2,1,2,3,A,48,"48,50,78"
+brazil1,Serie A Betano,Brazil,2024,2024-07-07,19:00,2024-07-07T19:00:00Z,Juventude,Gremio,2:0,3:0,3,0,3,H,25,"25,32,83"
+brazil1,Serie A Betano,Brazil,2024,2024-07-06,23:00,2024-07-06T23:00:00Z,Sao Paulo,Bragantino,0:0,2:0,2,0,2,H,66,"66,91"
+brazil1,Serie A Betano,Brazil,2024,2024-07-07,21:30,2024-07-07T21:30:00Z,Vitoria,Criciuma,2:1,2:1,2,1,3,H,31,"31,37,44"
+brazil1,Serie A Betano,Brazil,2024,2024-07-07,21:30,2024-07-07T21:30:00Z,Palmeiras,Bahia,1:0,2:0,2,0,2,H,48,"48,63"
+brazil1,Serie A Betano,Brazil,2024,2024-07-07,19:00,2024-07-07T19:00:00Z,Fortaleza,Fluminense,0:0,1:0,1,0,1,H,57,57
+brazil1,Serie A Betano,Brazil,2024,2024-07-06,23:00,2024-07-06T23:00:00Z,Flamengo RJ,Cuiaba,0:1,1:1,1,1,2,D,7,"7,61"
+brazil1,Serie A Betano,Brazil,2024,2024-07-07,21:00,2024-07-07T21:00:00Z,Internacional,Vasco,0:0,1:2,1,2,3,A,61,"61,72,80"
+brazil1,Serie A Betano,Brazil,2024,2024-07-07,23:30,2024-07-07T23:30:00Z,Botafogo RJ,Atletico-MG,1:0,3:0,3,0,3,H,13,"13,79,94"
+brazil1,Serie A Betano,Brazil,2024,2024-07-10,21:30,2024-07-10T21:30:00Z,Gremio,Cruzeiro,0:2,0:2,0,2,2,A,15,"15,17"
+brazil1,Serie A Betano,Brazil,2024,2024-07-10,22:00,2024-07-10T22:00:00Z,Athletico-PR,Bahia,0:2,1:3,1,3,4,A,10,"10,16,61,78"
+brazil1,Serie A Betano,Brazil,2024,2024-07-10,22:00,2024-07-10T22:00:00Z,Vasco,Corinthians,0:0,2:0,2,0,2,H,55,"55,95"
+brazil1,Serie A Betano,Brazil,2024,2024-07-12,00:30,2024-07-12T00:30:00Z,Atletico-MG,Sao Paulo,2:1,2:1,2,1,3,H,13,"13,19,48"
+brazil1,Serie A Betano,Brazil,2024,2024-07-11,23:00,2024-07-11T23:00:00Z,Flamengo RJ,Fortaleza,1:1,1:2,1,2,3,A,11,"11,39,63"
+brazil1,Serie A Betano,Brazil,2024,2024-07-11,23:00,2024-07-11T23:00:00Z,Criciuma,Fluminense,0:0,1:1,1,1,2,D,54,"54,90"
+brazil1,Serie A Betano,Brazil,2024,2024-07-12,00:30,2024-07-12T00:30:00Z,Vitoria,Botafogo RJ,0:0,0:1,0,1,1,A,62,62
+brazil1,Serie A Betano,Brazil,2024,2024-07-11,22:30,2024-07-11T22:30:00Z,Palmeiras,Atletico GO,1:1,3:1,3,1,4,H,6,"6,9,52,53"
+brazil1,Serie A Betano,Brazil,2024,2024-07-13,19:00,2024-07-13T19:00:00Z,Bahia,Cuiaba,0:1,1:2,1,2,3,A,22,"22,50,52"
+brazil1,Serie A Betano,Brazil,2024,2024-07-13,19:00,2024-07-13T19:00:00Z,Cruzeiro,Bragantino,1:0,2:1,2,1,3,H,8,"8,84,95"
+brazil1,Serie A Betano,Brazil,2024,2024-07-17,00:00,2024-07-17T00:00:00Z,Corinthians,Criciuma,0:1,2:1,2,1,3,H,41,"41,54,61"
+brazil1,Serie A Betano,Brazil,2024,2024-07-16,22:00,2024-07-16T22:00:00Z,Juventude,Atletico-MG,1:1,1:1,1,1,2,D,18,"18,43"
+brazil1,Serie A Betano,Brazil,2024,2024-07-17,22:00,2024-07-17T22:00:00Z,Atletico GO,Vasco,0:0,0:1,0,1,1,A,51,51
+brazil1,Serie A Betano,Brazil,2024,2024-07-18,00:30,2024-07-18T00:30:00Z,Fortaleza,Vitoria,2:0,3:1,3,1,4,H,25,"25,39,55,90"
+brazil1,Serie A Betano,Brazil,2024,2024-07-17,23:00,2024-07-17T23:00:00Z,Sao Paulo,Gremio,1:0,1:0,1,0,1,H,10,10
+brazil1,Serie A Betano,Brazil,2024,2024-07-18,00:30,2024-07-18T00:30:00Z,Botafogo RJ,Palmeiras,0:0,1:0,1,0,1,H,56,56
+brazil1,Serie A Betano,Brazil,2024,2024-07-20,19:00,2024-07-20T19:00:00Z,Flamengo RJ,Criciuma,0:1,2:1,2,1,3,H,35,"35,76,89"
+brazil1,Serie A Betano,Brazil,2024,2024-07-20,21:30,2024-07-20T21:30:00Z,Botafogo RJ,Internacional,1:0,1:0,1,0,1,H,38,38
+brazil1,Serie A Betano,Brazil,2024,2024-07-21,14:00,2024-07-21T14:00:00Z,Gremio,Vitoria,0:0,2:0,2,0,2,H,63,"63,96"
+brazil1,Serie A Betano,Brazil,2024,2024-07-21,21:30,2024-07-21T21:30:00Z,Fortaleza,Atletico GO,1:1,3:1,3,1,4,H,23,"23,45,63,74"
+brazil1,Serie A Betano,Brazil,2024,2024-07-21,19:00,2024-07-21T19:00:00Z,Bahia,Corinthians,0:1,0:1,0,1,1,A,37,37
+brazil1,Serie A Betano,Brazil,2024,2024-07-21,21:30,2024-07-21T21:30:00Z,Bragantino,Athletico-PR,1:0,1:0,1,0,1,H,8,8
+brazil1,Serie A Betano,Brazil,2024,2024-07-21,21:30,2024-07-21T21:30:00Z,Juventude,Sao Paulo,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2024,2024-07-21,19:00,2024-07-21T19:00:00Z,Atletico-MG,Vasco,2:0,2:0,2,0,2,H,28,"28,40"
+brazil1,Serie A Betano,Brazil,2024,2024-07-21,00:00,2024-07-21T00:00:00Z,Palmeiras,Cruzeiro,1:0,2:0,2,0,2,H,37,"37,93"
+brazil1,Serie A Betano,Brazil,2024,2024-07-21,23:00,2024-07-21T23:00:00Z,Cuiaba,Fluminense,0:0,0:1,0,1,1,A,74,74
+brazil1,Serie A Betano,Brazil,2024,2024-07-24,22:00,2024-07-24T22:00:00Z,Criciuma,Fortaleza,1:0,1:1,1,1,2,D,21,"21,64"
+brazil1,Serie A Betano,Brazil,2024,2024-07-24,22:30,2024-07-24T22:30:00Z,Sao Paulo,Botafogo RJ,1:2,2:2,2,2,4,D,6,"6,12,22,61"
+brazil1,Serie A Betano,Brazil,2024,2024-07-25,00:30,2024-07-25T00:30:00Z,Fluminense,Palmeiras,0:0,1:0,1,0,1,H,88,88
+brazil1,Serie A Betano,Brazil,2024,2024-07-24,22:00,2024-07-24T22:00:00Z,Cruzeiro,Juventude,1:0,2:0,2,0,2,H,46,"46,87"
+brazil1,Serie A Betano,Brazil,2024,2024-07-25,00:30,2024-07-25T00:30:00Z,Atletico GO,Bahia,0:0,1:1,1,1,2,D,60,"60,99"
+brazil1,Serie A Betano,Brazil,2024,2024-07-24,23:00,2024-07-24T23:00:00Z,Vitoria,Flamengo RJ,0:1,1:2,1,2,3,A,39,"39,76,91"
+brazil1,Serie A Betano,Brazil,2024,2024-07-25,23:00,2024-07-25T23:00:00Z,Corinthians,Gremio,1:1,2:2,2,2,4,D,2,"2,25,77,88"
+brazil1,Serie A Betano,Brazil,2024,2024-07-28,00:30,2024-07-28T00:30:00Z,Botafogo RJ,Cruzeiro,0:2,0:3,0,3,3,A,14,"14,37,77"
+brazil1,Serie A Betano,Brazil,2024,2024-07-27,22:00,2024-07-27T22:00:00Z,Juventude,Criciuma,0:0,1:2,1,2,3,A,58,"58,61,83"
+brazil1,Serie A Betano,Brazil,2024,2024-07-28,19:00,2024-07-28T19:00:00Z,Flamengo RJ,Atletico GO,1:0,2:0,2,0,2,H,19,"19,61"
+brazil1,Serie A Betano,Brazil,2024,2024-07-28,00:30,2024-07-28T00:30:00Z,Fortaleza,Sao Paulo,1:0,1:0,1,0,1,H,5,5
+brazil1,Serie A Betano,Brazil,2024,2024-07-27,22:00,2024-07-27T22:00:00Z,Palmeiras,Vitoria,0:0,0:2,0,2,2,A,53,"53,84"
+brazil1,Serie A Betano,Brazil,2024,2024-07-27,23:00,2024-07-27T23:00:00Z,Bahia,Internacional,1:0,1:1,1,1,2,D,13,"13,89"
+brazil1,Serie A Betano,Brazil,2024,2024-07-28,14:00,2024-07-28T14:00:00Z,Bragantino,Fluminense,0:1,0:1,0,1,1,A,45,45
+brazil1,Serie A Betano,Brazil,2024,2024-07-28,22:00,2024-07-28T22:00:00Z,Gremio,Vasco,0:0,1:0,1,0,1,H,57,57
+brazil1,Serie A Betano,Brazil,2024,2024-07-28,22:00,2024-07-28T22:00:00Z,Cuiaba,Athletico-PR,0:1,1:2,1,2,3,A,11,"11,94,97"
+brazil1,Serie A Betano,Brazil,2024,2024-07-28,22:00,2024-07-28T22:00:00Z,Atletico-MG,Corinthians,1:1,2:1,2,1,3,H,32,"32,39,85"
+brazil1,Serie A Betano,Brazil,2024,2024-08-03,19:00,2024-08-03T19:00:00Z,Vitoria,Cuiaba,0:0,1:0,1,0,1,H,71,71
+brazil1,Serie A Betano,Brazil,2024,2024-08-03,23:00,2024-08-03T23:00:00Z,Criciuma,Atletico-MG,0:0,2:1,2,1,3,H,58,"58,65,96"
+brazil1,Serie A Betano,Brazil,2024,2024-08-04,20:00,2024-08-04T20:00:00Z,Internacional,Palmeiras,1:0,1:1,1,1,2,D,31,"31,89"
+brazil1,Serie A Betano,Brazil,2024,2024-08-04,19:00,2024-08-04T19:00:00Z,Athletico-PR,Gremio,0:2,0:2,0,2,2,A,18,"18,21"
+brazil1,Serie A Betano,Brazil,2024,2024-08-03,22:00,2024-08-03T22:00:00Z,Vasco,Bragantino,0:1,2:2,2,2,4,D,5,"5,51,60,89"
+brazil1,Serie A Betano,Brazil,2024,2024-08-04,00:30,2024-08-04T00:30:00Z,Sao Paulo,Flamengo RJ,0:0,1:0,1,0,1,H,62,62
+brazil1,Serie A Betano,Brazil,2024,2024-08-03,23:00,2024-08-03T23:00:00Z,Atletico GO,Botafogo RJ,1:1,1:4,1,4,5,A,21,"21,43,69,81,88"
+brazil1,Serie A Betano,Brazil,2024,2024-08-04,19:00,2024-08-04T19:00:00Z,Fluminense,Bahia,1:0,1:0,1,0,1,H,45,45
+brazil1,Serie A Betano,Brazil,2024,2024-08-04,19:00,2024-08-04T19:00:00Z,Corinthians,Juventude,0:1,1:1,1,1,2,D,4,"4,49"
+brazil1,Serie A Betano,Brazil,2024,2024-08-06,00:00,2024-08-06T00:00:00Z,Cruzeiro,Fortaleza,1:2,1:2,1,2,3,A,9,"9,15,42"
+brazil1,Serie A Betano,Brazil,2024,2024-08-10,19:00,2024-08-10T19:00:00Z,Fortaleza,Criciuma,0:0,1:0,1,0,1,H,47,47
+brazil1,Serie A Betano,Brazil,2024,2024-08-11,19:00,2024-08-11T19:00:00Z,Flamengo RJ,Palmeiras,0:0,1:1,1,1,2,D,69,"69,87"
+brazil1,Serie A Betano,Brazil,2024,2024-08-11,00:30,2024-08-11T00:30:00Z,Vasco,Fluminense,1:0,2:0,2,0,2,H,23,"23,65"
+brazil1,Serie A Betano,Brazil,2024,2024-08-11,19:00,2024-08-11T19:00:00Z,Sao Paulo,Atletico GO,1:0,1:0,1,0,1,H,15,15
+brazil1,Serie A Betano,Brazil,2024,2024-08-10,22:00,2024-08-10T22:00:00Z,Cuiaba,Gremio,0:1,1:3,1,3,4,A,24,"24,52,64,86"
+brazil1,Serie A Betano,Brazil,2024,2024-08-11,00:30,2024-08-11T00:30:00Z,Cruzeiro,Atletico-MG,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2024,2024-08-11,00:30,2024-08-11T00:30:00Z,Corinthians,Bragantino,0:1,1:1,1,1,2,D,39,"39,94"
+brazil1,Serie A Betano,Brazil,2024,2024-08-11,19:00,2024-08-11T19:00:00Z,Bahia,Vitoria,1:0,2:0,2,0,2,H,15,"15,97"
+brazil1,Serie A Betano,Brazil,2024,2024-08-11,14:00,2024-08-11T14:00:00Z,Juventude,Botafogo RJ,2:0,3:2,3,2,5,H,9,"9,48,50,69,81"
+brazil1,Serie A Betano,Brazil,2024,2024-08-11,22:00,2024-08-11T22:00:00Z,Internacional,Athletico-PR,1:1,2:2,2,2,4,D,12,"12,39,50,96"
+brazil1,Serie A Betano,Brazil,2024,2024-08-14,22:30,2024-08-14T22:30:00Z,Internacional,Juventude,0:1,2:1,2,1,3,H,49,"49,57,81"
+brazil1,Serie A Betano,Brazil,2024,2024-08-17,19:00,2024-08-17T19:00:00Z,Atletico-MG,Cuiaba,1:1,1:1,1,1,2,D,11,"11,44"
+brazil1,Serie A Betano,Brazil,2024,2024-08-17,19:00,2024-08-17T19:00:00Z,Gremio,Bahia,0:1,0:2,0,2,2,A,45,"45,76"
+brazil1,Serie A Betano,Brazil,2024,2024-08-17,21:30,2024-08-17T21:30:00Z,Bragantino,Fortaleza,1:1,1:2,1,2,3,A,26,"26,38,90"
+brazil1,Serie A Betano,Brazil,2024,2024-08-18,21:30,2024-08-18T21:30:00Z,Botafogo RJ,Flamengo RJ,1:1,4:1,4,1,5,H,3,"3,24,54,84,93"
+brazil1,Serie A Betano,Brazil,2024,2024-08-18,19:00,2024-08-18T19:00:00Z,Criciuma,Vasco,1:2,2:2,2,2,4,D,6,"6,36,49,94"
+brazil1,Serie A Betano,Brazil,2024,2024-08-18,19:00,2024-08-18T19:00:00Z,Atletico GO,Internacional,0:0,1:0,1,0,1,H,68,68
+brazil1,Serie A Betano,Brazil,2024,2024-08-18,21:30,2024-08-18T21:30:00Z,Athletico-PR,Juventude,1:1,1:2,1,2,3,A,30,"30,39,67"
+brazil1,Serie A Betano,Brazil,2024,2024-08-18,19:00,2024-08-18T19:00:00Z,Palmeiras,Sao Paulo,0:0,2:1,2,1,3,H,54,"54,72,102"
+brazil1,Serie A Betano,Brazil,2024,2024-08-18,00:00,2024-08-18T00:00:00Z,Fluminense,Corinthians,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2024,2024-08-19,23:00,2024-08-19T23:00:00Z,Vitoria,Cruzeiro,2:0,2:2,2,2,4,D,25,"25,29,78,84"
+brazil1,Serie A Betano,Brazil,2024,2024-08-24,21:30,2024-08-24T21:30:00Z,Palmeiras,Cuiaba,4:0,5:0,5,0,5,H,15,"15,27,32,47,56"
+brazil1,Serie A Betano,Brazil,2024,2024-08-24,19:00,2024-08-24T19:00:00Z,Atletico GO,Juventude,0:0,2:1,2,1,3,H,50,"50,91,100"
+brazil1,Serie A Betano,Brazil,2024,2024-08-25,19:00,2024-08-25T19:00:00Z,Criciuma,Gremio,0:0,0:1,0,1,1,A,86,86
+brazil1,Serie A Betano,Brazil,2024,2024-08-25,19:00,2024-08-25T19:00:00Z,Fortaleza,Corinthians,0:0,1:0,1,0,1,H,78,78
+brazil1,Serie A Betano,Brazil,2024,2024-08-25,19:00,2024-08-25T19:00:00Z,Bahia,Botafogo RJ,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2024,2024-08-25,21:30,2024-08-25T21:30:00Z,Sao Paulo,Vitoria,2:0,2:1,2,1,3,H,6,"6,30,62"
+brazil1,Serie A Betano,Brazil,2024,2024-08-25,00:00,2024-08-25T00:00:00Z,Atletico-MG,Fluminense,0:1,0:2,0,2,2,A,23,"23,59"
+brazil1,Serie A Betano,Brazil,2024,2024-08-25,23:00,2024-08-25T23:00:00Z,Flamengo RJ,Bragantino,1:0,2:1,2,1,3,H,17,"17,57,59"
+brazil1,Serie A Betano,Brazil,2024,2024-08-25,22:00,2024-08-25T22:00:00Z,Internacional,Cruzeiro,0:0,1:0,1,0,1,H,70,70
+brazil1,Serie A Betano,Brazil,2024,2024-08-27,00:00,2024-08-27T00:00:00Z,Vasco,Athletico-PR,0:1,2:1,2,1,3,H,24,"24,68,86"
+brazil1,Serie A Betano,Brazil,2024,2024-08-28,22:30,2024-08-28T22:30:00Z,Cruzeiro,Internacional,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2024,2024-08-28,22:30,2024-08-28T22:30:00Z,Criciuma,Bragantino,1:0,1:0,1,0,1,H,37,37
+brazil1,Serie A Betano,Brazil,2024,2024-08-31,21:30,2024-08-31T21:30:00Z,Cuiaba,Criciuma,0:1,2:1,2,1,3,H,35,"35,57,67"
+brazil1,Serie A Betano,Brazil,2024,2024-09-01,21:30,2024-09-01T21:30:00Z,Vitoria,Vasco,0:0,0:1,0,1,1,A,73,73
+brazil1,Serie A Betano,Brazil,2024,2024-09-01,14:00,2024-09-01T14:00:00Z,Cruzeiro,Atletico GO,2:1,3:1,3,1,4,H,9,"9,25,33,56"
+brazil1,Serie A Betano,Brazil,2024,2024-09-01,21:30,2024-09-01T21:30:00Z,Juventude,Internacional,0:2,1:3,1,3,4,A,30,"30,34,59,92"
+brazil1,Serie A Betano,Brazil,2024,2024-09-01,21:30,2024-09-01T21:30:00Z,Fluminense,Sao Paulo,1:0,2:0,2,0,2,H,32,"32,91"
+brazil1,Serie A Betano,Brazil,2024,2024-09-01,14:00,2024-09-01T14:00:00Z,Gremio,Atletico-MG,2:0,2:3,2,3,5,A,32,"32,41,73,94,96"
+brazil1,Serie A Betano,Brazil,2024,2024-09-01,21:30,2024-09-01T21:30:00Z,Athletico-PR,Palmeiras,0:1,0:2,0,2,2,A,8,"8,58"
+brazil1,Serie A Betano,Brazil,2024,2024-09-01,00:00,2024-09-01T00:00:00Z,Botafogo RJ,Fortaleza,0:0,2:0,2,0,2,H,73,"73,91"
+brazil1,Serie A Betano,Brazil,2024,2024-09-01,21:30,2024-09-01T21:30:00Z,Bragantino,Bahia,0:0,2:1,2,1,3,H,65,"65,73,96"
+brazil1,Serie A Betano,Brazil,2024,2024-09-01,19:00,2024-09-01T19:00:00Z,Corinthians,Flamengo RJ,1:1,2:1,2,1,3,H,26,"26,37,60"
+brazil1,Serie A Betano,Brazil,2024,2024-09-05,23:00,2024-09-05T23:00:00Z,Cuiaba,Juventude,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2024,2024-09-11,22:30,2024-09-11T22:30:00Z,Internacional,Fortaleza,1:1,2:1,2,1,3,H,21,"21,47,84"
+brazil1,Serie A Betano,Brazil,2024,2024-09-14,19:00,2024-09-14T19:00:00Z,Atletico GO,Vitoria,0:1,0:2,0,2,2,A,13,"13,78"
+brazil1,Serie A Betano,Brazil,2024,2024-09-14,21:30,2024-09-14T21:30:00Z,Athletico-PR,Fortaleza,1:1,1:1,1,1,2,D,14,"14,29"
+brazil1,Serie A Betano,Brazil,2024,2024-09-15,19:00,2024-09-15T19:00:00Z,Palmeiras,Criciuma,3:0,5:0,5,0,5,H,2,"2,15,18,52,78"
+brazil1,Serie A Betano,Brazil,2024,2024-09-15,00:00,2024-09-15T00:00:00Z,Botafogo RJ,Corinthians,1:0,2:1,2,1,3,H,39,"39,63,67"
+brazil1,Serie A Betano,Brazil,2024,2024-09-15,19:00,2024-09-15T19:00:00Z,Bragantino,Gremio,1:1,2:2,2,2,4,D,28,"28,44,53,63"
+brazil1,Serie A Betano,Brazil,2024,2024-09-15,21:30,2024-09-15T21:30:00Z,Cruzeiro,Sao Paulo,0:0,0:1,0,1,1,A,59,59
+brazil1,Serie A Betano,Brazil,2024,2024-09-15,19:00,2024-09-15T19:00:00Z,Juventude,Fluminense,0:1,2:1,2,1,3,H,27,"27,81,84"
+brazil1,Serie A Betano,Brazil,2024,2024-09-15,21:30,2024-09-15T21:30:00Z,Flamengo RJ,Vasco,0:0,1:1,1,1,2,D,73,"73,88"
+brazil1,Serie A Betano,Brazil,2024,2024-09-15,21:30,2024-09-15T21:30:00Z,Bahia,Atletico-MG,0:0,3:0,3,0,3,H,51,"51,58,92"
+brazil1,Serie A Betano,Brazil,2024,2024-09-16,23:00,2024-09-16T23:00:00Z,Internacional,Cuiaba,2:0,3:0,3,0,3,H,11,"11,41,73"
+brazil1,Serie A Betano,Brazil,2024,2024-09-21,19:00,2024-09-21T19:00:00Z,Corinthians,Atletico GO,1:0,3:0,3,0,3,H,49,"49,55,83"
+brazil1,Serie A Betano,Brazil,2024,2024-09-21,19:00,2024-09-21T19:00:00Z,Vitoria,Juventude,1:0,1:0,1,0,1,H,49,49
+brazil1,Serie A Betano,Brazil,2024,2024-09-21,21:30,2024-09-21T21:30:00Z,Fluminense,Botafogo RJ,0:0,0:1,0,1,1,A,96,96
+brazil1,Serie A Betano,Brazil,2024,2024-09-22,00:00,2024-09-22T00:00:00Z,Fortaleza,Bahia,2:1,4:1,4,1,5,H,28,"28,30,38,80,89"
+brazil1,Serie A Betano,Brazil,2024,2024-09-22,21:30,2024-09-22T21:30:00Z,Cuiaba,Cruzeiro,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2024,2024-09-22,19:00,2024-09-22T19:00:00Z,Atletico-MG,Bragantino,1:0,3:0,3,0,3,H,38,"38,52,78"
+brazil1,Serie A Betano,Brazil,2024,2024-09-22,19:00,2024-09-22T19:00:00Z,Vasco,Palmeiras,0:1,0:1,0,1,1,A,26,26
+brazil1,Serie A Betano,Brazil,2024,2024-09-22,21:30,2024-09-22T21:30:00Z,Sao Paulo,Internacional,1:1,1:3,1,3,4,A,6,"6,43,54,63"
+brazil1,Serie A Betano,Brazil,2024,2024-09-22,21:30,2024-09-22T21:30:00Z,Gremio,Flamengo RJ,1:1,3:2,3,2,5,H,12,"12,25,55,83,90"
+brazil1,Serie A Betano,Brazil,2024,2024-09-22,23:00,2024-09-22T23:00:00Z,Criciuma,Athletico-PR,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2024,2024-09-25,22:00,2024-09-25T22:00:00Z,Gremio,Criciuma,0:1,1:2,1,2,3,A,14,"14,66,78"
+brazil1,Serie A Betano,Brazil,2024,2024-09-25,22:00,2024-09-25T22:00:00Z,Bragantino,Internacional,1:1,2:2,2,2,4,D,13,"13,42,75,76"
+brazil1,Serie A Betano,Brazil,2024,2024-09-28,21:30,2024-09-28T21:30:00Z,Palmeiras,Atletico-MG,1:0,2:1,2,1,3,H,47,"47,68,86"
+brazil1,Serie A Betano,Brazil,2024,2024-09-29,00:00,2024-09-29T00:00:00Z,Botafogo RJ,Gremio,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2024,2024-09-29,21:30,2024-09-29T21:30:00Z,Bahia,Criciuma,1:0,1:0,1,0,1,H,33,33
+brazil1,Serie A Betano,Brazil,2024,2024-09-29,19:00,2024-09-29T19:00:00Z,Atletico GO,Fluminense,0:0,1:0,1,0,1,H,88,88
+brazil1,Serie A Betano,Brazil,2024,2024-09-29,14:00,2024-09-29T14:00:00Z,Juventude,Bragantino,0:0,1:1,1,1,2,D,48,"48,86"
+brazil1,Serie A Betano,Brazil,2024,2024-09-29,19:00,2024-09-29T19:00:00Z,Sao Paulo,Corinthians,1:0,3:1,3,1,4,H,53,"53,75,83,98"
+brazil1,Serie A Betano,Brazil,2024,2024-09-29,21:30,2024-09-29T21:30:00Z,Internacional,Vitoria,1:0,3:1,3,1,4,H,48,"48,52,58,92"
+brazil1,Serie A Betano,Brazil,2024,2024-09-29,19:00,2024-09-29T19:00:00Z,Fortaleza,Cuiaba,1:0,1:0,1,0,1,H,50,50
+brazil1,Serie A Betano,Brazil,2024,2024-09-29,21:30,2024-09-29T21:30:00Z,Cruzeiro,Vasco,0:1,1:1,1,1,2,D,41,"41,60"
+brazil1,Serie A Betano,Brazil,2024,2024-09-29,23:00,2024-09-29T23:00:00Z,Flamengo RJ,Athletico-PR,0:0,1:0,1,0,1,H,90,90
+brazil1,Serie A Betano,Brazil,2024,2024-10-03,22:00,2024-10-03T22:00:00Z,Criciuma,Atletico GO,1:0,2:0,2,0,2,H,42,"42,47"
+brazil1,Serie A Betano,Brazil,2024,2024-10-04,00:30,2024-10-04T00:30:00Z,Fluminense,Cruzeiro,0:0,1:0,1,0,1,H,55,55
+brazil1,Serie A Betano,Brazil,2024,2024-10-05,19:30,2024-10-05T19:30:00Z,Atletico-MG,Vitoria,2:0,2:2,2,2,4,D,9,"9,46,64,69"
+brazil1,Serie A Betano,Brazil,2024,2024-10-05,19:30,2024-10-05T19:30:00Z,Athletico-PR,Botafogo RJ,0:1,0:1,0,1,1,A,14,14
+brazil1,Serie A Betano,Brazil,2024,2024-10-05,19:30,2024-10-05T19:30:00Z,Bragantino,Palmeiras,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2024,2024-10-05,00:30,2024-10-05T00:30:00Z,Gremio,Fortaleza,1:1,3:1,3,1,4,H,14,"14,19,60,91"
+brazil1,Serie A Betano,Brazil,2024,2024-10-05,22:00,2024-10-05T22:00:00Z,Cuiaba,Sao Paulo,2:0,2:0,2,0,2,H,4,"4,43"
+brazil1,Serie A Betano,Brazil,2024,2024-10-05,22:00,2024-10-05T22:00:00Z,Bahia,Flamengo RJ,0:1,0:2,0,2,2,A,36,"36,99"
+brazil1,Serie A Betano,Brazil,2024,2024-10-05,22:00,2024-10-05T22:00:00Z,Corinthians,Internacional,1:1,2:2,2,2,4,D,3,"3,17,73,94"
+brazil1,Serie A Betano,Brazil,2024,2024-10-06,00:00,2024-10-06T00:00:00Z,Vasco,Juventude,1:1,1:1,1,1,2,D,4,"4,11"
+brazil1,Serie A Betano,Brazil,2024,2024-10-09,22:30,2024-10-09T22:30:00Z,Atletico-MG,Gremio,2:1,2:1,2,1,3,H,11,"11,24,39"
+brazil1,Serie A Betano,Brazil,2024,2024-10-17,00:45,2024-10-17T00:45:00Z,Sao Paulo,Vasco,1:0,3:0,3,0,3,H,9,"9,46,67"
+brazil1,Serie A Betano,Brazil,2024,2024-10-17,00:45,2024-10-17T00:45:00Z,Fortaleza,Atletico-MG,1:0,1:1,1,1,2,D,15,"15,48"
+brazil1,Serie A Betano,Brazil,2024,2024-10-17,23:00,2024-10-17T23:00:00Z,Corinthians,Athletico-PR,2:2,5:2,5,2,7,H,5,"5,18,30,39,55,66,78"
+brazil1,Serie A Betano,Brazil,2024,2024-10-17,23:00,2024-10-17T23:00:00Z,Flamengo RJ,Fluminense,0:0,0:2,0,2,2,A,50,"50,60"
+brazil1,Serie A Betano,Brazil,2024,2024-10-19,19:00,2024-10-19T19:00:00Z,Vitoria,Bragantino,0:0,1:0,1,0,1,H,78,78
+brazil1,Serie A Betano,Brazil,2024,2024-10-19,00:30,2024-10-19T00:30:00Z,Cruzeiro,Bahia,0:0,1:1,1,1,2,D,61,"61,82"
+brazil1,Serie A Betano,Brazil,2024,2024-10-19,19:00,2024-10-19T19:00:00Z,Internacional,Gremio,0:0,1:0,1,0,1,H,67,67
+brazil1,Serie A Betano,Brazil,2024,2024-10-18,22:00,2024-10-18T22:00:00Z,Atletico GO,Cuiaba,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2024,2024-10-18,23:00,2024-10-18T23:00:00Z,Botafogo RJ,Criciuma,0:0,1:1,1,1,2,D,92,"92,95"
+brazil1,Serie A Betano,Brazil,2024,2024-10-20,23:00,2024-10-20T23:00:00Z,Juventude,Palmeiras,1:2,3:5,3,5,8,A,22,"22,35,44,49,51,63,67,90"
+brazil1,Serie A Betano,Brazil,2024,2024-10-22,22:30,2024-10-22T22:30:00Z,Fluminense,Athletico-PR,0:0,1:0,1,0,1,H,81,81
+brazil1,Serie A Betano,Brazil,2024,2024-10-24,22:00,2024-10-24T22:00:00Z,Vasco,Cuiaba,0:0,1:0,1,0,1,H,53,53
+brazil1,Serie A Betano,Brazil,2024,2024-10-26,19:30,2024-10-26T19:30:00Z,Vitoria,Fluminense,1:0,2:1,2,1,3,H,48,"48,62,92"
+brazil1,Serie A Betano,Brazil,2024,2024-10-26,19:30,2024-10-26T19:30:00Z,Flamengo RJ,Juventude,1:1,4:2,4,2,6,H,8,"8,24,49,54,70,95"
+brazil1,Serie A Betano,Brazil,2024,2024-10-26,19:30,2024-10-26T19:30:00Z,Gremio,Atletico GO,1:1,3:1,3,1,4,H,29,"29,41,60,84"
+brazil1,Serie A Betano,Brazil,2024,2024-10-26,21:30,2024-10-26T21:30:00Z,Athletico-PR,Cruzeiro,1:0,3:0,3,0,3,H,26,"26,47,81"
+brazil1,Serie A Betano,Brazil,2024,2024-10-26,19:30,2024-10-26T19:30:00Z,Palmeiras,Fortaleza,1:1,2:2,2,2,4,D,29,"29,39,57,64"
+brazil1,Serie A Betano,Brazil,2024,2024-10-27,00:00,2024-10-27T00:00:00Z,Criciuma,Sao Paulo,1:0,1:1,1,1,2,D,23,"23,88"
+brazil1,Serie A Betano,Brazil,2024,2024-10-26,22:00,2024-10-26T22:00:00Z,Atletico-MG,Internacional,1:2,1:3,1,3,4,A,38,"38,40,48,88"
+brazil1,Serie A Betano,Brazil,2024,2024-10-26,22:00,2024-10-26T22:00:00Z,Bragantino,Botafogo RJ,0:0,0:1,0,1,1,A,86,86
+brazil1,Serie A Betano,Brazil,2024,2024-10-28,22:00,2024-10-28T22:00:00Z,Cuiaba,Corinthians,0:1,0:1,0,1,1,A,44,44
+brazil1,Serie A Betano,Brazil,2024,2024-10-29,00:00,2024-10-29T00:00:00Z,Vasco,Bahia,3:1,3:2,3,2,5,H,12,"12,18,32,42,75"
+brazil1,Serie A Betano,Brazil,2024,2024-10-30,22:00,2024-10-30T22:00:00Z,Internacional,Flamengo RJ,0:1,1:1,1,1,2,D,49,"49,89"
+brazil1,Serie A Betano,Brazil,2024,2024-11-02,00:00,2024-11-02T00:00:00Z,Fluminense,Gremio,1:1,2:2,2,2,4,D,26,"26,44,65,99"
+brazil1,Serie A Betano,Brazil,2024,2024-11-02,21:30,2024-11-02T21:30:00Z,Juventude,Fortaleza,0:2,0:3,0,3,3,A,48,"48,53,71"
+brazil1,Serie A Betano,Brazil,2024,2024-11-02,19:00,2024-11-02T19:00:00Z,Bragantino,Cuiaba,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2024,2024-11-02,21:30,2024-11-02T21:30:00Z,Athletico-PR,Vitoria,1:1,1:2,1,2,3,A,32,"32,34,65"
+brazil1,Serie A Betano,Brazil,2024,2024-11-04,23:00,2024-11-04T23:00:00Z,Corinthians,Palmeiras,1:0,2:0,2,0,2,H,41,"41,56"
+brazil1,Serie A Betano,Brazil,2024,2024-11-06,00:30,2024-11-06T00:30:00Z,Internacional,Criciuma,1:0,2:0,2,0,2,H,43,"43,93"
+brazil1,Serie A Betano,Brazil,2024,2024-11-06,00:30,2024-11-06T00:30:00Z,Botafogo RJ,Vasco,2:0,3:0,3,0,3,H,9,"9,12,71"
+brazil1,Serie A Betano,Brazil,2024,2024-11-06,00:30,2024-11-06T00:30:00Z,Bahia,Sao Paulo,0:1,0:3,0,3,3,A,41,"41,66,91"
+brazil1,Serie A Betano,Brazil,2024,2024-11-07,00:00,2024-11-07T00:00:00Z,Atletico GO,Atletico-MG,0:0,1:0,1,0,1,H,90,90
+brazil1,Serie A Betano,Brazil,2024,2024-11-07,00:00,2024-11-07T00:00:00Z,Cruzeiro,Flamengo RJ,0:0,0:1,0,1,1,A,53,53
+brazil1,Serie A Betano,Brazil,2024,2024-11-08,22:00,2024-11-08T22:00:00Z,Internacional,Fluminense,0:0,2:0,2,0,2,H,52,"52,95"
+brazil1,Serie A Betano,Brazil,2024,2024-11-09,19:30,2024-11-09T19:30:00Z,Vitoria,Corinthians,1:1,1:2,1,2,3,A,9,"9,24,70"
+brazil1,Serie A Betano,Brazil,2024,2024-11-09,22:00,2024-11-09T22:00:00Z,Fortaleza,Vasco,1:0,3:0,3,0,3,H,13,"13,79,92"
+brazil1,Serie A Betano,Brazil,2024,2024-11-09,22:00,2024-11-09T22:00:00Z,Cruzeiro,Criciuma,1:0,2:1,2,1,3,H,9,"9,70,83"
+brazil1,Serie A Betano,Brazil,2024,2024-11-09,19:30,2024-11-09T19:30:00Z,Botafogo RJ,Cuiaba,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2024,2024-11-09,22:00,2024-11-09T22:00:00Z,Atletico GO,Bragantino,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2024,2024-11-09,00:30,2024-11-09T00:30:00Z,Palmeiras,Gremio,0:0,1:0,1,0,1,H,74,74
+brazil1,Serie A Betano,Brazil,2024,2024-11-09,22:00,2024-11-09T22:00:00Z,Juventude,Bahia,0:1,2:1,2,1,3,H,3,"3,71,81"
+brazil1,Serie A Betano,Brazil,2024,2024-11-10,00:00,2024-11-10T00:00:00Z,Sao Paulo,Athletico-PR,0:0,2:1,2,1,3,H,52,"52,69,89"
+brazil1,Serie A Betano,Brazil,2024,2024-11-13,23:00,2024-11-13T23:00:00Z,Flamengo RJ,Atletico-MG,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2024,2024-11-16,21:30,2024-11-16T21:30:00Z,Athletico-PR,Atletico-MG,1:0,1:0,1,0,1,H,28,28
+brazil1,Serie A Betano,Brazil,2024,2024-11-20,19:30,2024-11-20T19:30:00Z,Bragantino,Sao Paulo,1:1,1:1,1,1,2,D,16,"16,25"
+brazil1,Serie A Betano,Brazil,2024,2024-11-20,22:00,2024-11-20T22:00:00Z,Gremio,Juventude,1:1,2:2,2,2,4,D,3,"3,51,53,94"
+brazil1,Serie A Betano,Brazil,2024,2024-11-20,19:30,2024-11-20T19:30:00Z,Athletico-PR,Atletico GO,1:0,2:0,2,0,2,H,50,"50,66"
+brazil1,Serie A Betano,Brazil,2024,2024-11-20,21:00,2024-11-20T21:00:00Z,Bahia,Palmeiras,1:1,1:2,1,2,3,A,27,"27,41,90"
+brazil1,Serie A Betano,Brazil,2024,2024-11-20,14:00,2024-11-20T14:00:00Z,Corinthians,Cruzeiro,2:1,2:1,2,1,3,H,11,"11,16,35"
+brazil1,Serie A Betano,Brazil,2024,2024-11-20,19:30,2024-11-20T19:30:00Z,Criciuma,Vitoria,0:0,0:1,0,1,1,A,68,68
+brazil1,Serie A Betano,Brazil,2024,2024-11-20,22:00,2024-11-20T22:00:00Z,Cuiaba,Flamengo RJ,0:0,1:2,1,2,3,A,59,"59,63,93"
+brazil1,Serie A Betano,Brazil,2024,2024-11-21,00:30,2024-11-21T00:30:00Z,Atletico-MG,Botafogo RJ,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2024,2024-11-21,23:00,2024-11-21T23:00:00Z,Vasco,Internacional,0:0,0:1,0,1,1,A,65,65
+brazil1,Serie A Betano,Brazil,2024,2024-11-23,22:30,2024-11-23T22:30:00Z,Atletico GO,Palmeiras,0:1,0:1,0,1,1,A,20,20
+brazil1,Serie A Betano,Brazil,2024,2024-11-23,22:30,2024-11-23T22:30:00Z,Botafogo RJ,Vitoria,0:1,1:1,1,1,2,D,21,"21,88"
+brazil1,Serie A Betano,Brazil,2024,2024-11-23,22:30,2024-11-23T22:30:00Z,Juventude,Cuiaba,0:0,1:1,1,1,2,D,76,"76,95"
+brazil1,Serie A Betano,Brazil,2024,2024-11-23,00:30,2024-11-23T00:30:00Z,Fluminense,Fortaleza,1:2,2:2,2,2,4,D,11,"11,19,43,85"
+brazil1,Serie A Betano,Brazil,2024,2024-11-24,19:00,2024-11-24T19:00:00Z,Bahia,Athletico-PR,0:0,1:1,1,1,2,D,63,"63,94"
+brazil1,Serie A Betano,Brazil,2024,2024-11-24,19:00,2024-11-24T19:00:00Z,Internacional,Bragantino,2:1,4:1,4,1,5,H,5,"5,20,28,86,88"
+brazil1,Serie A Betano,Brazil,2024,2024-11-24,00:30,2024-11-24T00:30:00Z,Sao Paulo,Atletico-MG,2:2,2:2,2,2,4,D,3,"3,19,24,47"
+brazil1,Serie A Betano,Brazil,2024,2024-11-24,19:00,2024-11-24T19:00:00Z,Corinthians,Vasco,3:0,3:1,3,1,4,H,11,"11,15,24,76"
+brazil1,Serie A Betano,Brazil,2024,2024-11-26,22:00,2024-11-26T22:00:00Z,Fluminense,Criciuma,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2024,2024-11-26,23:00,2024-11-26T23:00:00Z,Fortaleza,Flamengo RJ,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2024,2024-11-27,00:30,2024-11-27T00:30:00Z,Palmeiras,Botafogo RJ,0:1,1:3,1,3,4,A,19,"19,73,89,93"
+brazil1,Serie A Betano,Brazil,2024,2024-11-27,00:30,2024-11-27T00:30:00Z,Atletico-MG,Juventude,0:1,2:3,2,3,5,A,23,"23,67,73,81,94"
+brazil1,Serie A Betano,Brazil,2024,2024-11-28,00:00,2024-11-28T00:00:00Z,Cruzeiro,Gremio,1:1,1:1,1,1,2,D,19,"19,42"
+brazil1,Serie A Betano,Brazil,2024,2024-11-30,22:30,2024-11-30T22:30:00Z,Cuiaba,Bahia,1:1,1:2,1,2,3,A,16,"16,37,84"
+brazil1,Serie A Betano,Brazil,2024,2024-11-30,22:30,2024-11-30T22:30:00Z,Criciuma,Corinthians,2:0,2:4,2,4,6,A,30,"30,39,63,65,84,93"
+brazil1,Serie A Betano,Brazil,2024,2024-12-01,21:30,2024-12-01T21:30:00Z,Vitoria,Fortaleza,2:0,2:0,2,0,2,H,9,"9,37"
+brazil1,Serie A Betano,Brazil,2024,2024-12-01,19:00,2024-12-01T19:00:00Z,Gremio,Sao Paulo,2:0,2:1,2,1,3,H,36,"36,46,64"
+brazil1,Serie A Betano,Brazil,2024,2024-12-01,00:30,2024-12-01T00:30:00Z,Vasco,Atletico GO,0:1,2:2,2,2,4,D,21,"21,56,75,93"
+brazil1,Serie A Betano,Brazil,2024,2024-12-01,21:30,2024-12-01T21:30:00Z,Bragantino,Cruzeiro,1:0,1:1,1,1,2,D,6,"6,85"
+brazil1,Serie A Betano,Brazil,2024,2024-12-01,21:30,2024-12-01T21:30:00Z,Athletico-PR,Fluminense,1:0,1:1,1,1,2,D,2,"2,65"
+brazil1,Serie A Betano,Brazil,2024,2024-12-01,19:00,2024-12-01T19:00:00Z,Flamengo RJ,Internacional,3:0,3:2,3,2,5,H,29,"29,37,41,56,68"
+brazil1,Serie A Betano,Brazil,2024,2024-12-04,22:00,2024-12-04T22:00:00Z,Vasco,Atletico-MG,0:0,2:0,2,0,2,H,52,"52,65"
+brazil1,Serie A Betano,Brazil,2024,2024-12-03,23:00,2024-12-03T23:00:00Z,Corinthians,Bahia,2:0,3:0,3,0,3,H,12,"12,49,61"
+brazil1,Serie A Betano,Brazil,2024,2024-12-04,23:00,2024-12-04T23:00:00Z,Sao Paulo,Juventude,0:0,1:2,1,2,3,A,53,"53,62,77"
+brazil1,Serie A Betano,Brazil,2024,2024-12-05,00:30,2024-12-05T00:30:00Z,Cruzeiro,Palmeiras,0:0,1:2,1,2,3,A,56,"56,61,90"
+brazil1,Serie A Betano,Brazil,2024,2024-12-04,23:00,2024-12-04T23:00:00Z,Criciuma,Flamengo RJ,0:1,0:3,0,3,3,A,45,"45,71,85"
+brazil1,Serie A Betano,Brazil,2024,2024-12-05,00:30,2024-12-05T00:30:00Z,Atletico GO,Fortaleza,1:1,3:1,3,1,4,H,12,"12,21,79,85"
+brazil1,Serie A Betano,Brazil,2024,2024-12-04,23:00,2024-12-04T23:00:00Z,Vitoria,Gremio,0:1,1:1,1,1,2,D,38,"38,67"
+brazil1,Serie A Betano,Brazil,2024,2024-12-05,00:30,2024-12-05T00:30:00Z,Internacional,Botafogo RJ,0:1,0:1,0,1,1,A,5,5
+brazil1,Serie A Betano,Brazil,2024,2024-12-05,23:00,2024-12-05T23:00:00Z,Athletico-PR,Bragantino,0:1,1:2,1,2,3,A,15,"15,75,83"
+brazil1,Serie A Betano,Brazil,2024,2024-12-05,23:00,2024-12-05T23:00:00Z,Fluminense,Cuiaba,0:0,1:0,1,0,1,H,60,60
+brazil1,Serie A Betano,Brazil,2024,2024-12-08,19:00,2024-12-08T19:00:00Z,Atletico-MG,Athletico-PR,0:0,1:0,1,0,1,H,73,73
+brazil1,Serie A Betano,Brazil,2024,2024-12-08,19:00,2024-12-08T19:00:00Z,Juventude,Cruzeiro,0:1,0:1,0,1,1,A,31,31
+brazil1,Serie A Betano,Brazil,2024,2024-12-08,19:00,2024-12-08T19:00:00Z,Cuiaba,Vasco,1:2,1:2,1,2,3,A,18,"18,33,43"
+brazil1,Serie A Betano,Brazil,2024,2024-12-08,19:00,2024-12-08T19:00:00Z,Botafogo RJ,Sao Paulo,1:0,2:1,2,1,3,H,38,"38,64,92"
+brazil1,Serie A Betano,Brazil,2024,2024-12-08,19:00,2024-12-08T19:00:00Z,Bahia,Atletico GO,1:0,2:0,2,0,2,H,41,"41,63"
+brazil1,Serie A Betano,Brazil,2024,2024-12-08,19:00,2024-12-08T19:00:00Z,Palmeiras,Fluminense,0:1,0:1,0,1,1,A,38,38
+brazil1,Serie A Betano,Brazil,2024,2024-12-08,19:00,2024-12-08T19:00:00Z,Gremio,Corinthians,0:1,0:3,0,3,3,A,47,"47,88,95"
+brazil1,Serie A Betano,Brazil,2024,2024-12-08,19:00,2024-12-08T19:00:00Z,Fortaleza,Internacional,2:0,3:0,3,0,3,H,7,"7,20,53"
+brazil1,Serie A Betano,Brazil,2024,2024-12-08,19:00,2024-12-08T19:00:00Z,Flamengo RJ,Vitoria,0:1,2:2,2,2,4,D,16,"16,59,75,80"
+brazil1,Serie A Betano,Brazil,2024,2024-12-08,19:00,2024-12-08T19:00:00Z,Bragantino,Criciuma,2:1,5:1,5,1,6,H,14,"14,30,39,55,70,81"
+brazil1,Serie A Betano,Brazil,2025,2025-03-29,21:30,2025-03-29T21:30:00Z,Sao Paulo,Sport Recife,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2025,2025-03-29,21:30,2025-03-29T21:30:00Z,Cruzeiro,Mirassol,2:1,2:1,2,1,3,H,15,"15,22,48"
+brazil1,Serie A Betano,Brazil,2025,2025-03-29,21:30,2025-03-29T21:30:00Z,Juventude,Vitoria,1:0,2:0,2,0,2,H,8,"8,52"
+brazil1,Serie A Betano,Brazil,2025,2025-03-29,21:30,2025-03-29T21:30:00Z,Fortaleza,Fluminense,2:0,2:0,2,0,2,H,4,"4,22"
+brazil1,Serie A Betano,Brazil,2025,2025-03-29,21:30,2025-03-29T21:30:00Z,Gremio,Atletico-MG,2:0,2:1,2,1,3,H,37,"37,45,75"
+brazil1,Serie A Betano,Brazil,2025,2025-03-30,00:00,2025-03-30T00:00:00Z,Flamengo RJ,Internacional,0:1,1:1,1,1,2,D,35,"35,54"
+brazil1,Serie A Betano,Brazil,2025,2025-03-30,19:00,2025-03-30T19:00:00Z,Palmeiras,Botafogo RJ,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2025,2025-03-30,21:30,2025-03-30T21:30:00Z,Vasco,Santos,0:1,2:1,2,1,3,H,21,"21,53,78"
+brazil1,Serie A Betano,Brazil,2025,2025-03-30,23:00,2025-03-30T23:00:00Z,Bahia,Corinthians,1:0,1:1,1,1,2,D,46,"46,90"
+brazil1,Serie A Betano,Brazil,2025,2025-03-31,23:00,2025-03-31T23:00:00Z,Bragantino,Ceara,1:2,2:2,2,2,4,D,12,"12,23,46,93"
+brazil1,Serie A Betano,Brazil,2025,2025-04-05,21:30,2025-04-05T21:30:00Z,Ceara,Gremio,1:0,2:0,2,0,2,H,26,"26,96"
+brazil1,Serie A Betano,Brazil,2025,2025-04-05,21:30,2025-04-05T21:30:00Z,Corinthians,Vasco,2:0,3:0,3,0,3,H,11,"11,27,91"
+brazil1,Serie A Betano,Brazil,2025,2025-04-06,19:00,2025-04-06T19:00:00Z,Fluminense,Bragantino,1:0,2:1,2,1,3,H,35,"35,84,93"
+brazil1,Serie A Betano,Brazil,2025,2025-04-06,21:30,2025-04-06T21:30:00Z,Vitoria,Flamengo RJ,0:0,1:2,1,2,3,A,62,"62,77,87"
+brazil1,Serie A Betano,Brazil,2025,2025-04-06,19:00,2025-04-06T19:00:00Z,Atletico-MG,Sao Paulo,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2025,2025-04-06,21:30,2025-04-06T21:30:00Z,Sport Recife,Palmeiras,1:1,1:2,1,2,3,A,33,"33,38,91"
+brazil1,Serie A Betano,Brazil,2025,2025-04-06,00:00,2025-04-06T00:00:00Z,Botafogo RJ,Juventude,1:0,2:0,2,0,2,H,24,"24,63"
+brazil1,Serie A Betano,Brazil,2025,2025-04-06,21:30,2025-04-06T21:30:00Z,Mirassol,Fortaleza,0:1,1:1,1,1,2,D,15,"15,93"
+brazil1,Serie A Betano,Brazil,2025,2025-04-06,21:30,2025-04-06T21:30:00Z,Internacional,Cruzeiro,2:0,3:0,3,0,3,H,31,"31,37,77"
+brazil1,Serie A Betano,Brazil,2025,2025-04-06,23:30,2025-04-06T23:30:00Z,Santos,Bahia,0:1,2:2,2,2,4,D,17,"17,50,81,90"
+brazil1,Serie A Betano,Brazil,2025,2025-04-12,21:30,2025-04-12T21:30:00Z,Palmeiras,Corinthians,2:0,2:0,2,0,2,H,15,"15,20"
+brazil1,Serie A Betano,Brazil,2025,2025-04-12,19:00,2025-04-12T19:00:00Z,Juventude,Ceara,1:1,2:1,2,1,3,H,41,"41,46,70"
+brazil1,Serie A Betano,Brazil,2025,2025-04-12,19:00,2025-04-12T19:00:00Z,Bragantino,Botafogo RJ,1:0,1:0,1,0,1,H,6,6
+brazil1,Serie A Betano,Brazil,2025,2025-04-13,20:30,2025-04-13T20:30:00Z,Sao Paulo,Cruzeiro,0:0,1:1,1,1,2,D,52,"52,65"
+brazil1,Serie A Betano,Brazil,2025,2025-04-13,20:30,2025-04-13T20:30:00Z,Gremio,Flamengo RJ,0:1,0:2,0,2,2,A,4,"4,68"
+brazil1,Serie A Betano,Brazil,2025,2025-04-13,19:00,2025-04-13T19:00:00Z,Bahia,Mirassol,1:1,1:1,1,1,2,D,17,"17,40"
+brazil1,Serie A Betano,Brazil,2025,2025-04-13,00:00,2025-04-13T00:00:00Z,Vasco,Sport Recife,2:0,3:1,3,1,4,H,33,"33,41,56,83"
+brazil1,Serie A Betano,Brazil,2025,2025-04-13,23:30,2025-04-13T23:30:00Z,Atletico-MG,Vitoria,0:0,2:2,2,2,4,D,48,"48,57,66,88"
+brazil1,Serie A Betano,Brazil,2025,2025-04-13,22:30,2025-04-13T22:30:00Z,Fluminense,Santos,0:0,1:0,1,0,1,H,97,97
+brazil1,Serie A Betano,Brazil,2025,2025-04-13,23:00,2025-04-13T23:00:00Z,Fortaleza,Internacional,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2025,2025-04-16,00:30,2025-04-16T00:30:00Z,Ceara,Vasco,1:0,2:1,2,1,3,H,29,"29,81,93"
+brazil1,Serie A Betano,Brazil,2025,2025-04-16,21:30,2025-04-16T21:30:00Z,Botafogo RJ,Sao Paulo,1:2,2:2,2,2,4,D,21,"21,24,58,84"
+brazil1,Serie A Betano,Brazil,2025,2025-04-16,22:30,2025-04-16T22:30:00Z,Internacional,Palmeiras,0:0,0:1,0,1,1,A,63,63
+brazil1,Serie A Betano,Brazil,2025,2025-04-16,22:00,2025-04-16T22:00:00Z,Sport Recife,Bragantino,0:1,0:1,0,1,1,A,14,14
+brazil1,Serie A Betano,Brazil,2025,2025-04-17,00:30,2025-04-17T00:30:00Z,Vitoria,Fortaleza,1:0,2:1,2,1,3,H,37,"37,48,73"
+brazil1,Serie A Betano,Brazil,2025,2025-04-17,00:30,2025-04-17T00:30:00Z,Santos,Atletico-MG,2:0,2:0,2,0,2,H,25,"25,27"
+brazil1,Serie A Betano,Brazil,2025,2025-04-16,22:00,2025-04-16T22:00:00Z,Mirassol,Gremio,2:0,4:1,4,1,5,H,3,"3,21,78,83,85"
+brazil1,Serie A Betano,Brazil,2025,2025-04-17,00:30,2025-04-17T00:30:00Z,Flamengo RJ,Juventude,3:0,6:0,6,0,6,H,14,"14,19,23,57,72,82"
+brazil1,Serie A Betano,Brazil,2025,2025-04-16,22:30,2025-04-16T22:30:00Z,Corinthians,Fluminense,0:0,0:2,0,2,2,A,63,"63,83"
+brazil1,Serie A Betano,Brazil,2025,2025-04-18,00:30,2025-04-18T00:30:00Z,Cruzeiro,Bahia,1:0,3:0,3,0,3,H,53,"53,66,77"
+brazil1,Serie A Betano,Brazil,2025,2025-04-19,21:30,2025-04-19T21:30:00Z,Vasco,Flamengo RJ,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2025,2025-04-19,19:00,2025-04-19T19:00:00Z,Corinthians,Sport Recife,0:1,2:1,2,1,3,H,46,"46,47,62"
+brazil1,Serie A Betano,Brazil,2025,2025-04-20,00:00,2025-04-20T00:00:00Z,Gremio,Internacional,1:0,1:1,1,1,2,D,38,"38,66"
+brazil1,Serie A Betano,Brazil,2025,2025-04-20,19:00,2025-04-20T19:00:00Z,Sao Paulo,Santos,2:1,2:1,2,1,3,H,10,"10,23,48"
+brazil1,Serie A Betano,Brazil,2025,2025-04-20,19:00,2025-04-20T19:00:00Z,Atletico-MG,Botafogo RJ,0:0,1:0,1,0,1,H,48,48
+brazil1,Serie A Betano,Brazil,2025,2025-04-20,21:30,2025-04-20T21:30:00Z,Fortaleza,Palmeiras,0:1,1:2,1,2,3,A,49,"49,58,71"
+brazil1,Serie A Betano,Brazil,2025,2025-04-20,21:30,2025-04-20T21:30:00Z,Fluminense,Vitoria,1:0,1:1,1,1,2,D,39,"39,90"
+brazil1,Serie A Betano,Brazil,2025,2025-04-20,14:00,2025-04-20T14:00:00Z,Juventude,Mirassol,2:1,2:2,2,2,4,D,24,"24,34,47,72"
+brazil1,Serie A Betano,Brazil,2025,2025-04-20,23:30,2025-04-20T23:30:00Z,Bragantino,Cruzeiro,1:0,1:0,1,0,1,H,15,15
+brazil1,Serie A Betano,Brazil,2025,2025-04-21,23:00,2025-04-21T23:00:00Z,Bahia,Ceara,0:0,1:0,1,0,1,H,105,105
+brazil1,Serie A Betano,Brazil,2025,2025-04-26,21:30,2025-04-26T21:30:00Z,Ceara,Sao Paulo,1:1,1:1,1,1,2,D,4,"4,45"
+brazil1,Serie A Betano,Brazil,2025,2025-04-26,21:30,2025-04-26T21:30:00Z,Mirassol,Atletico-MG,1:0,2:2,2,2,4,D,13,"13,71,81,95"
+brazil1,Serie A Betano,Brazil,2025,2025-04-26,19:00,2025-04-26T19:00:00Z,Internacional,Juventude,2:1,3:1,3,1,4,H,4,"4,18,39,62"
+brazil1,Serie A Betano,Brazil,2025,2025-04-27,19:00,2025-04-27T19:00:00Z,Flamengo RJ,Corinthians,3:0,4:0,4,0,4,H,5,"5,34,38,79"
+brazil1,Serie A Betano,Brazil,2025,2025-04-27,00:00,2025-04-27T00:00:00Z,Botafogo RJ,Fluminense,1:0,2:0,2,0,2,H,38,"38,95"
+brazil1,Serie A Betano,Brazil,2025,2025-04-27,21:30,2025-04-27T21:30:00Z,Cruzeiro,Vasco,0:0,1:0,1,0,1,H,65,65
+brazil1,Serie A Betano,Brazil,2025,2025-04-27,21:30,2025-04-27T21:30:00Z,Vitoria,Gremio,0:1,1:1,1,1,2,D,22,"22,66"
+brazil1,Serie A Betano,Brazil,2025,2025-04-26,23:00,2025-04-26T23:00:00Z,Sport Recife,Fortaleza,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2025,2025-04-27,21:30,2025-04-27T21:30:00Z,Palmeiras,Bahia,0:0,0:1,0,1,1,A,94,94
+brazil1,Serie A Betano,Brazil,2025,2025-04-27,23:30,2025-04-27T23:30:00Z,Santos,Bragantino,0:0,1:2,1,2,3,A,64,"64,83,94"
+brazil1,Serie A Betano,Brazil,2025,2025-05-03,21:30,2025-05-03T21:30:00Z,Corinthians,Internacional,1:2,4:2,4,2,6,H,25,"25,38,42,64,94,103"
+brazil1,Serie A Betano,Brazil,2025,2025-05-03,21:30,2025-05-03T21:30:00Z,Ceara,Vitoria,0:0,1:0,1,0,1,H,53,53
+brazil1,Serie A Betano,Brazil,2025,2025-05-03,21:30,2025-05-03T21:30:00Z,Fluminense,Sport Recife,0:1,2:1,2,1,3,H,24,"24,60,97"
+brazil1,Serie A Betano,Brazil,2025,2025-05-03,00:30,2025-05-03T00:30:00Z,Sao Paulo,Fortaleza,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2025,2025-05-04,19:00,2025-05-04T19:00:00Z,Gremio,Santos,0:0,1:0,1,0,1,H,78,78
+brazil1,Serie A Betano,Brazil,2025,2025-05-04,19:00,2025-05-04T19:00:00Z,Vasco,Palmeiras,0:0,0:1,0,1,1,A,61,61
+brazil1,Serie A Betano,Brazil,2025,2025-05-04,00:00,2025-05-04T00:00:00Z,Bahia,Botafogo RJ,1:0,1:0,1,0,1,H,40,40
+brazil1,Serie A Betano,Brazil,2025,2025-05-04,21:30,2025-05-04T21:30:00Z,Cruzeiro,Flamengo RJ,1:1,2:1,2,1,3,H,15,"15,44,98"
+brazil1,Serie A Betano,Brazil,2025,2025-05-05,23:00,2025-05-05T23:00:00Z,Juventude,Atletico-MG,0:1,0:1,0,1,1,A,31,31
+brazil1,Serie A Betano,Brazil,2025,2025-05-05,22:00,2025-05-05T22:00:00Z,Bragantino,Mirassol,0:0,1:0,1,0,1,H,92,92
+brazil1,Serie A Betano,Brazil,2025,2025-05-10,21:30,2025-05-10T21:30:00Z,Mirassol,Corinthians,0:1,2:1,2,1,3,H,50,"50,53,66"
+brazil1,Serie A Betano,Brazil,2025,2025-05-10,19:00,2025-05-10T19:00:00Z,Fortaleza,Juventude,1:0,5:0,5,0,5,H,4,"4,63,82,86,90"
+brazil1,Serie A Betano,Brazil,2025,2025-05-10,21:30,2025-05-10T21:30:00Z,Gremio,Bragantino,0:0,1:1,1,1,2,D,87,"87,89"
+brazil1,Serie A Betano,Brazil,2025,2025-05-10,21:30,2025-05-10T21:30:00Z,Vitoria,Vasco,0:1,2:1,2,1,3,H,42,"42,60,89"
+brazil1,Serie A Betano,Brazil,2025,2025-05-11,00:00,2025-05-11T00:00:00Z,Flamengo RJ,Bahia,1:0,1:0,1,0,1,H,8,8
+brazil1,Serie A Betano,Brazil,2025,2025-05-11,20:30,2025-05-11T20:30:00Z,Palmeiras,Sao Paulo,0:0,1:0,1,0,1,H,95,95
+brazil1,Serie A Betano,Brazil,2025,2025-05-11,19:00,2025-05-11T19:00:00Z,Sport Recife,Cruzeiro,0:3,0:4,0,4,4,A,8,"8,18,46,53"
+brazil1,Serie A Betano,Brazil,2025,2025-05-11,20:30,2025-05-11T20:30:00Z,Atletico-MG,Fluminense,0:0,3:2,3,2,5,H,56,"56,77,84,88,95"
+brazil1,Serie A Betano,Brazil,2025,2025-05-11,23:00,2025-05-11T23:00:00Z,Botafogo RJ,Internacional,2:0,4:0,4,0,4,H,9,"9,45,54,69"
+brazil1,Serie A Betano,Brazil,2025,2025-05-12,23:00,2025-05-12T23:00:00Z,Santos,Ceara,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2025,2025-05-17,21:30,2025-05-17T21:30:00Z,Vasco,Fortaleza,1:0,3:0,3,0,3,H,3,"3,47,80"
+brazil1,Serie A Betano,Brazil,2025,2025-05-17,19:00,2025-05-17T19:00:00Z,Ceara,Sport Recife,1:0,2:0,2,0,2,H,10,"10,61"
+brazil1,Serie A Betano,Brazil,2025,2025-05-18,21:30,2025-05-18T21:30:00Z,Flamengo RJ,Botafogo RJ,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2025,2025-05-18,21:30,2025-05-18T21:30:00Z,Bragantino,Palmeiras,1:0,1:2,1,2,3,A,24,"24,73,79"
+brazil1,Serie A Betano,Brazil,2025,2025-05-18,19:00,2025-05-18T19:00:00Z,Bahia,Vitoria,1:0,2:1,2,1,3,H,23,"23,54,66"
+brazil1,Serie A Betano,Brazil,2025,2025-05-18,19:00,2025-05-18T19:00:00Z,Corinthians,Santos,0:0,1:0,1,0,1,H,68,68
+brazil1,Serie A Betano,Brazil,2025,2025-05-18,19:00,2025-05-18T19:00:00Z,Juventude,Fluminense,0:0,1:1,1,1,2,D,56,"56,58"
+brazil1,Serie A Betano,Brazil,2025,2025-05-18,00:00,2025-05-18T00:00:00Z,Sao Paulo,Gremio,0:1,2:1,2,1,3,H,37,"37,49,85"
+brazil1,Serie A Betano,Brazil,2025,2025-05-18,23:30,2025-05-18T23:30:00Z,Cruzeiro,Atletico-MG,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2025,2025-05-18,23:30,2025-05-18T23:30:00Z,Internacional,Mirassol,0:1,1:1,1,1,2,D,8,"8,77"
+brazil1,Serie A Betano,Brazil,2025,2025-05-24,21:30,2025-05-24T21:30:00Z,Sao Paulo,Mirassol,0:0,0:2,0,2,2,A,53,"53,90"
+brazil1,Serie A Betano,Brazil,2025,2025-05-24,21:30,2025-05-24T21:30:00Z,Fluminense,Vasco,1:1,2:1,2,1,3,H,26,"26,43,87"
+brazil1,Serie A Betano,Brazil,2025,2025-05-25,19:00,2025-05-25T19:00:00Z,Palmeiras,Flamengo RJ,0:0,0:2,0,2,2,A,73,"73,87"
+brazil1,Serie A Betano,Brazil,2025,2025-05-25,14:00,2025-05-25T14:00:00Z,Gremio,Bahia,0:0,1:0,1,0,1,H,61,61
+brazil1,Serie A Betano,Brazil,2025,2025-05-25,21:30,2025-05-25T21:30:00Z,Vitoria,Santos,0:1,0:1,0,1,1,A,20,20
+brazil1,Serie A Betano,Brazil,2025,2025-05-25,00:00,2025-05-25T00:00:00Z,Atletico-MG,Corinthians,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2025,2025-05-25,19:00,2025-05-25T19:00:00Z,Sport Recife,Internacional,1:0,1:1,1,1,2,D,7,"7,48"
+brazil1,Serie A Betano,Brazil,2025,2025-05-25,23:30,2025-05-25T23:30:00Z,Fortaleza,Cruzeiro,0:2,0:2,0,2,2,A,34,"34,41"
+brazil1,Serie A Betano,Brazil,2025,2025-05-26,23:00,2025-05-26T23:00:00Z,Bragantino,Juventude,1:0,1:0,1,0,1,H,49,49
+brazil1,Serie A Betano,Brazil,2025,2025-05-31,21:30,2025-05-31T21:30:00Z,Bahia,Sao Paulo,0:0,2:1,2,1,3,H,53,"53,73,85"
+brazil1,Serie A Betano,Brazil,2025,2025-06-01,21:30,2025-06-01T21:30:00Z,Flamengo RJ,Fortaleza,1:0,5:0,5,0,5,H,30,"30,49,57,71,74"
+brazil1,Serie A Betano,Brazil,2025,2025-06-01,19:00,2025-06-01T19:00:00Z,Santos,Botafogo RJ,0:0,0:1,0,1,1,A,87,87
+brazil1,Serie A Betano,Brazil,2025,2025-06-01,19:00,2025-06-01T19:00:00Z,Juventude,Gremio,0:2,0:2,0,2,2,A,14,"14,38"
+brazil1,Serie A Betano,Brazil,2025,2025-06-01,21:30,2025-06-01T21:30:00Z,Corinthians,Vitoria,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2025,2025-06-01,21:30,2025-06-01T21:30:00Z,Ceara,Atletico-MG,0:0,0:1,0,1,1,A,78,78
+brazil1,Serie A Betano,Brazil,2025,2025-06-01,14:00,2025-06-01T14:00:00Z,Mirassol,Sport Recife,1:0,1:0,1,0,1,H,34,34
+brazil1,Serie A Betano,Brazil,2025,2025-06-01,00:00,2025-06-01T00:00:00Z,Vasco,Bragantino,0:2,0:2,0,2,2,A,2,"2,35"
+brazil1,Serie A Betano,Brazil,2025,2025-06-01,22:30,2025-06-01T22:30:00Z,Cruzeiro,Palmeiras,2:0,2:1,2,1,3,H,2,"2,5,86"
+brazil1,Serie A Betano,Brazil,2025,2025-06-01,23:30,2025-06-01T23:30:00Z,Internacional,Fluminense,0:1,0:2,0,2,2,A,11,"11,84"
+brazil1,Serie A Betano,Brazil,2025,2025-06-04,23:00,2025-06-04T23:00:00Z,Botafogo RJ,Ceara,1:0,3:2,3,2,5,H,45,"45,58,73,78,87"
+brazil1,Serie A Betano,Brazil,2025,2025-06-12,22:00,2025-06-12T22:00:00Z,Bragantino,Bahia,0:2,0:3,0,3,3,A,40,"40,52,73"
+brazil1,Serie A Betano,Brazil,2025,2025-06-13,00:30,2025-06-13T00:30:00Z,Atletico-MG,Internacional,1:0,2:0,2,0,2,H,31,"31,94"
+brazil1,Serie A Betano,Brazil,2025,2025-06-12,22:00,2025-06-12T22:00:00Z,Vitoria,Cruzeiro,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2025,2025-06-13,00:30,2025-06-13T00:30:00Z,Sao Paulo,Vasco,0:2,1:3,1,3,4,A,26,"26,40,69,93"
+brazil1,Serie A Betano,Brazil,2025,2025-06-12,23:00,2025-06-12T23:00:00Z,Gremio,Corinthians,1:1,1:1,1,1,2,D,29,"29,36"
+brazil1,Serie A Betano,Brazil,2025,2025-06-12,22:30,2025-06-12T22:30:00Z,Fortaleza,Santos,0:2,2:3,2,3,5,A,15,"15,41,71,74,93"
+brazil1,Serie A Betano,Brazil,2025,2025-07-12,19:30,2025-07-12T19:30:00Z,Flamengo RJ,Sao Paulo,0:0,2:0,2,0,2,H,61,"61,96"
+brazil1,Serie A Betano,Brazil,2025,2025-07-12,21:30,2025-07-12T21:30:00Z,Vasco,Botafogo RJ,0:0,0:2,0,2,2,A,48,"48,78"
+brazil1,Serie A Betano,Brazil,2025,2025-07-12,19:30,2025-07-12T19:30:00Z,Internacional,Vitoria,0:0,1:0,1,0,1,H,92,92
+brazil1,Serie A Betano,Brazil,2025,2025-07-13,00:00,2025-07-13T00:00:00Z,Bahia,Atletico-MG,0:0,2:1,2,1,3,H,53,"53,91,98"
+brazil1,Serie A Betano,Brazil,2025,2025-07-13,23:30,2025-07-13T23:30:00Z,Fortaleza,Ceara,0:0,0:1,0,1,1,A,57,57
+brazil1,Serie A Betano,Brazil,2025,2025-07-13,23:30,2025-07-13T23:30:00Z,Cruzeiro,Gremio,2:0,4:1,4,1,5,H,25,"25,33,54,64,77"
+brazil1,Serie A Betano,Brazil,2025,2025-07-13,22:00,2025-07-13T22:00:00Z,Corinthians,Bragantino,0:1,1:2,1,2,3,A,31,"31,52,97"
+brazil1,Serie A Betano,Brazil,2025,2025-07-14,23:00,2025-07-14T23:00:00Z,Juventude,Sport Recife,1:0,2:0,2,0,2,H,12,"12,49"
+brazil1,Serie A Betano,Brazil,2025,2025-07-16,22:30,2025-07-16T22:30:00Z,Ceara,Corinthians,0:0,0:1,0,1,1,A,71,71
+brazil1,Serie A Betano,Brazil,2025,2025-07-17,00:30,2025-07-17T00:30:00Z,Botafogo RJ,Vitoria,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2025,2025-07-16,23:00,2025-07-16T23:00:00Z,Santos,Flamengo RJ,0:0,1:0,1,0,1,H,84,84
+brazil1,Serie A Betano,Brazil,2025,2025-07-16,22:00,2025-07-16T22:00:00Z,Palmeiras,Mirassol,0:0,1:1,1,1,2,D,55,"55,72"
+brazil1,Serie A Betano,Brazil,2025,2025-07-17,00:30,2025-07-17T00:30:00Z,Bragantino,Sao Paulo,1:1,2:2,2,2,4,D,9,"9,43,48,64"
+brazil1,Serie A Betano,Brazil,2025,2025-07-17,22:30,2025-07-17T22:30:00Z,Fluminense,Cruzeiro,0:2,0:2,0,2,2,A,30,"30,35"
+brazil1,Serie A Betano,Brazil,2025,2025-07-19,20:30,2025-07-19T20:30:00Z,Vasco,Gremio,0:0,1:1,1,1,2,D,64,"64,80"
+brazil1,Serie A Betano,Brazil,2025,2025-07-19,21:30,2025-07-19T21:30:00Z,Mirassol,Santos,0:0,3:0,3,0,3,H,69,"69,73,92"
+brazil1,Serie A Betano,Brazil,2025,2025-07-19,19:00,2025-07-19T19:00:00Z,Fortaleza,Bahia,1:0,1:1,1,1,2,D,29,"29,80"
+brazil1,Serie A Betano,Brazil,2025,2025-07-20,20:30,2025-07-20T20:30:00Z,Palmeiras,Atletico-MG,1:1,3:2,3,2,5,H,33,"33,42,51,77,91"
+brazil1,Serie A Betano,Brazil,2025,2025-07-20,20:30,2025-07-20T20:30:00Z,Sport Recife,Botafogo RJ,0:0,0:1,0,1,1,A,91,91
+brazil1,Serie A Betano,Brazil,2025,2025-07-20,00:00,2025-07-20T00:00:00Z,Sao Paulo,Corinthians,2:0,2:0,2,0,2,H,32,"32,35"
+brazil1,Serie A Betano,Brazil,2025,2025-07-20,19:00,2025-07-20T19:00:00Z,Vitoria,Bragantino,1:0,1:0,1,0,1,H,9,9
+brazil1,Serie A Betano,Brazil,2025,2025-07-20,14:00,2025-07-20T14:00:00Z,Internacional,Ceara,1:0,1:0,1,0,1,H,23,23
+brazil1,Serie A Betano,Brazil,2025,2025-07-20,19:00,2025-07-20T19:00:00Z,Cruzeiro,Juventude,1:0,4:0,4,0,4,H,39,"39,51,63,92"
+brazil1,Serie A Betano,Brazil,2025,2025-07-20,22:30,2025-07-20T22:30:00Z,Flamengo RJ,Fluminense,0:0,1:0,1,0,1,H,85,85
+brazil1,Serie A Betano,Brazil,2025,2025-07-24,00:30,2025-07-24T00:30:00Z,Santos,Internacional,0:1,1:2,1,2,3,A,9,"9,75,91"
+brazil1,Serie A Betano,Brazil,2025,2025-07-24,00:30,2025-07-24T00:30:00Z,Vitoria,Sport Recife,0:0,2:2,2,2,4,D,54,"54,89,94,99"
+brazil1,Serie A Betano,Brazil,2025,2025-07-23,22:00,2025-07-23T22:00:00Z,Fluminense,Palmeiras,1:1,1:2,1,2,3,A,36,"36,49,62"
+brazil1,Serie A Betano,Brazil,2025,2025-07-23,22:30,2025-07-23T22:30:00Z,Corinthians,Cruzeiro,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2025,2025-07-23,22:00,2025-07-23T22:00:00Z,Ceara,Mirassol,0:2,0:2,0,2,2,A,16,"16,22"
+brazil1,Serie A Betano,Brazil,2025,2025-07-24,00:30,2025-07-24T00:30:00Z,Bragantino,Flamengo RJ,0:0,1:2,1,2,3,A,46,"46,66,85"
+brazil1,Serie A Betano,Brazil,2025,2025-07-24,22:00,2025-07-24T22:00:00Z,Juventude,Sao Paulo,0:0,0:1,0,1,1,A,85,85
+brazil1,Serie A Betano,Brazil,2025,2025-07-26,21:30,2025-07-26T21:30:00Z,Mirassol,Vitoria,1:1,1:1,1,1,2,D,6,"6,13"
+brazil1,Serie A Betano,Brazil,2025,2025-07-26,21:30,2025-07-26T21:30:00Z,Fortaleza,Bragantino,2:1,3:1,3,1,4,H,4,"4,19,38,48"
+brazil1,Serie A Betano,Brazil,2025,2025-07-26,21:30,2025-07-26T21:30:00Z,Botafogo RJ,Corinthians,1:0,1:1,1,1,2,D,24,"24,83"
+brazil1,Serie A Betano,Brazil,2025,2025-07-26,21:30,2025-07-26T21:30:00Z,Sport Recife,Santos,1:0,2:2,2,2,4,D,4,"4,70,79,88"
+brazil1,Serie A Betano,Brazil,2025,2025-07-27,21:30,2025-07-27T21:30:00Z,Bahia,Juventude,1:0,3:0,3,0,3,H,27,"27,58,93"
+brazil1,Serie A Betano,Brazil,2025,2025-07-27,19:00,2025-07-27T19:00:00Z,Sao Paulo,Fluminense,1:0,3:1,3,1,4,H,24,"24,59,77,91"
+brazil1,Serie A Betano,Brazil,2025,2025-07-27,21:30,2025-07-27T21:30:00Z,Internacional,Vasco,0:1,1:1,1,1,2,D,30,"30,91"
+brazil1,Serie A Betano,Brazil,2025,2025-07-27,00:00,2025-07-27T00:00:00Z,Palmeiras,Gremio,1:0,1:0,1,0,1,H,3,3
+brazil1,Serie A Betano,Brazil,2025,2025-07-27,19:00,2025-07-27T19:00:00Z,Cruzeiro,Ceara,1:1,1:2,1,2,3,A,4,"4,39,60"
+brazil1,Serie A Betano,Brazil,2025,2025-07-27,23:30,2025-07-27T23:30:00Z,Flamengo RJ,Atletico-MG,0:0,1:0,1,0,1,H,75,75
+brazil1,Serie A Betano,Brazil,2025,2025-07-29,23:30,2025-07-29T23:30:00Z,Gremio,Fortaleza,2:1,2:1,2,1,3,H,12,"12,17,24"
+brazil1,Serie A Betano,Brazil,2025,2025-08-02,21:30,2025-08-02T21:30:00Z,Mirassol,Vasco,0:0,3:2,3,2,5,H,51,"51,58,66,70,83"
+brazil1,Serie A Betano,Brazil,2025,2025-08-02,19:00,2025-08-02T19:00:00Z,Sport Recife,Bahia,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2025,2025-08-03,19:00,2025-08-03T19:00:00Z,Botafogo RJ,Cruzeiro,0:2,0:2,0,2,2,A,23,"23,41"
+brazil1,Serie A Betano,Brazil,2025,2025-08-03,21:30,2025-08-03T21:30:00Z,Atletico-MG,Bragantino,1:0,2:1,2,1,3,H,7,"7,77,81"
+brazil1,Serie A Betano,Brazil,2025,2025-08-03,21:30,2025-08-03T21:30:00Z,Ceara,Flamengo RJ,0:1,1:1,1,1,2,D,37,"37,67"
+brazil1,Serie A Betano,Brazil,2025,2025-08-03,00:00,2025-08-03T00:00:00Z,Fluminense,Gremio,1:0,1:0,1,0,1,H,44,44
+brazil1,Serie A Betano,Brazil,2025,2025-08-03,19:00,2025-08-03T19:00:00Z,Corinthians,Fortaleza,0:1,1:1,1,1,2,D,6,"6,94"
+brazil1,Serie A Betano,Brazil,2025,2025-08-03,22:30,2025-08-03T22:30:00Z,Vitoria,Palmeiras,1:0,2:2,2,2,4,D,34,"34,65,70,86"
+brazil1,Serie A Betano,Brazil,2025,2025-08-03,23:30,2025-08-03T23:30:00Z,Internacional,Sao Paulo,0:1,1:2,1,2,3,A,43,"43,76,89"
+brazil1,Serie A Betano,Brazil,2025,2025-08-04,23:00,2025-08-04T23:00:00Z,Santos,Juventude,2:1,3:1,3,1,4,H,37,"37,40,46,80"
+brazil1,Serie A Betano,Brazil,2025,2025-08-09,21:30,2025-08-09T21:30:00Z,Bragantino,Internacional,0:2,1:3,1,3,4,A,7,"7,33,46,55"
+brazil1,Serie A Betano,Brazil,2025,2025-08-09,21:30,2025-08-09T21:30:00Z,Sao Paulo,Vitoria,1:0,2:0,2,0,2,H,20,"20,86"
+brazil1,Serie A Betano,Brazil,2025,2025-08-09,21:30,2025-08-09T21:30:00Z,Flamengo RJ,Mirassol,1:0,2:1,2,1,3,H,19,"19,68,73"
+brazil1,Serie A Betano,Brazil,2025,2025-08-10,00:00,2025-08-10T00:00:00Z,Bahia,Fluminense,2:1,3:3,3,3,6,D,9,"9,13,19,49,72,89"
+brazil1,Serie A Betano,Brazil,2025,2025-08-09,23:30,2025-08-09T23:30:00Z,Fortaleza,Botafogo RJ,0:2,0:5,0,5,5,A,14,"14,48,50,53,93"
+brazil1,Serie A Betano,Brazil,2025,2025-08-10,19:00,2025-08-10T19:00:00Z,Palmeiras,Ceara,0:0,2:1,2,1,3,H,51,"51,67,69"
+brazil1,Serie A Betano,Brazil,2025,2025-08-10,19:00,2025-08-10T19:00:00Z,Vasco,Atletico-MG,1:1,1:1,1,1,2,D,1,"1,18"
+brazil1,Serie A Betano,Brazil,2025,2025-08-10,21:30,2025-08-10T21:30:00Z,Cruzeiro,Santos,1:0,1:2,1,2,3,A,43,"43,62,89"
+brazil1,Serie A Betano,Brazil,2025,2025-08-10,23:30,2025-08-10T23:30:00Z,Gremio,Sport Recife,0:0,0:1,0,1,1,A,51,51
+brazil1,Serie A Betano,Brazil,2025,2025-08-11,23:00,2025-08-11T23:00:00Z,Juventude,Corinthians,1:0,2:1,2,1,3,H,27,"27,81,90"
+brazil1,Serie A Betano,Brazil,2025,2025-08-16,19:00,2025-08-16T19:00:00Z,Fluminense,Fortaleza,1:0,2:1,2,1,3,H,9,"9,64,73"
+brazil1,Serie A Betano,Brazil,2025,2025-08-16,19:00,2025-08-16T19:00:00Z,Ceara,Bragantino,1:0,1:0,1,0,1,H,14,14
+brazil1,Serie A Betano,Brazil,2025,2025-08-16,21:30,2025-08-16T21:30:00Z,Vitoria,Juventude,1:0,2:2,2,2,4,D,32,"32,46,81,100"
+brazil1,Serie A Betano,Brazil,2025,2025-08-16,21:30,2025-08-16T21:30:00Z,Sport Recife,Sao Paulo,1:0,2:2,2,2,4,D,5,"5,50,66,91"
+brazil1,Serie A Betano,Brazil,2025,2025-08-17,00:00,2025-08-17T00:00:00Z,Corinthians,Bahia,1:2,1:2,1,2,3,A,2,"2,31,43"
+brazil1,Serie A Betano,Brazil,2025,2025-08-17,19:00,2025-08-17T19:00:00Z,Santos,Vasco,0:1,0:6,0,6,6,A,18,"18,52,54,60,62,68"
+brazil1,Serie A Betano,Brazil,2025,2025-08-17,21:30,2025-08-17T21:30:00Z,Internacional,Flamengo RJ,0:2,1:3,1,3,4,A,7,"7,12,62,92"
+brazil1,Serie A Betano,Brazil,2025,2025-08-17,19:00,2025-08-17T19:00:00Z,Atletico-MG,Gremio,1:1,1:3,1,3,4,A,38,"38,45,58,90"
+brazil1,Serie A Betano,Brazil,2025,2025-08-17,23:30,2025-08-17T23:30:00Z,Botafogo RJ,Palmeiras,0:1,0:1,0,1,1,A,45,45
+brazil1,Serie A Betano,Brazil,2025,2025-08-18,23:00,2025-08-18T23:00:00Z,Mirassol,Cruzeiro,0:1,1:1,1,1,2,D,5,"5,65"
+brazil1,Serie A Betano,Brazil,2025,2025-08-20,22:00,2025-08-20T22:00:00Z,Juventude,Vasco,2:0,2:0,2,0,2,H,3,"3,16"
+brazil1,Serie A Betano,Brazil,2025,2025-08-23,19:00,2025-08-23T19:00:00Z,Bragantino,Fluminense,2:1,4:2,4,2,6,H,2,"2,4,47,48,63,81"
+brazil1,Serie A Betano,Brazil,2025,2025-08-23,21:30,2025-08-23T21:30:00Z,Cruzeiro,Internacional,1:1,2:1,2,1,3,H,19,"19,24,58"
+brazil1,Serie A Betano,Brazil,2025,2025-08-24,00:00,2025-08-24T00:00:00Z,Gremio,Ceara,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2025,2025-08-24,21:30,2025-08-24T21:30:00Z,Fortaleza,Mirassol,0:1,0:1,0,1,1,A,17,17
+brazil1,Serie A Betano,Brazil,2025,2025-08-24,19:00,2025-08-24T19:00:00Z,Vasco,Corinthians,0:1,2:3,2,3,5,A,21,"21,59,69,85,96"
+brazil1,Serie A Betano,Brazil,2025,2025-08-24,19:00,2025-08-24T19:00:00Z,Bahia,Santos,1:0,2:0,2,0,2,H,12,"12,60"
+brazil1,Serie A Betano,Brazil,2025,2025-08-24,21:30,2025-08-24T21:30:00Z,Juventude,Botafogo RJ,1:1,1:3,1,3,4,A,30,"30,39,83,92"
+brazil1,Serie A Betano,Brazil,2025,2025-08-24,23:30,2025-08-24T23:30:00Z,Sao Paulo,Atletico-MG,1:0,2:0,2,0,2,H,23,"23,81"
+brazil1,Serie A Betano,Brazil,2025,2025-08-25,22:00,2025-08-25T22:00:00Z,Palmeiras,Sport Recife,1:0,3:0,3,0,3,H,14,"14,56,59"
+brazil1,Serie A Betano,Brazil,2025,2025-08-26,00:00,2025-08-26T00:00:00Z,Flamengo RJ,Vitoria,3:0,8:0,8,0,8,H,2,"2,3,34,47,50,54,59,81"
+brazil1,Serie A Betano,Brazil,2025,2025-08-30,19:00,2025-08-30T19:00:00Z,Ceara,Juventude,0:0,0:1,0,1,1,A,95,95
+brazil1,Serie A Betano,Brazil,2025,2025-08-30,21:30,2025-08-30T21:30:00Z,Botafogo RJ,Bragantino,3:1,4:1,4,1,5,H,6,"6,15,33,47,92"
+brazil1,Serie A Betano,Brazil,2025,2025-08-31,19:00,2025-08-31T19:00:00Z,Flamengo RJ,Gremio,0:0,1:1,1,1,2,D,53,"53,85"
+brazil1,Serie A Betano,Brazil,2025,2025-08-31,00:00,2025-08-31T00:00:00Z,Cruzeiro,Sao Paulo,0:0,1:0,1,0,1,H,64,64
+brazil1,Serie A Betano,Brazil,2025,2025-08-31,21:30,2025-08-31T21:30:00Z,Mirassol,Bahia,3:0,5:1,5,1,6,H,2,"2,22,30,59,75,88"
+brazil1,Serie A Betano,Brazil,2025,2025-08-31,21:30,2025-08-31T21:30:00Z,Corinthians,Palmeiras,1:1,1:1,1,1,2,D,14,"14,26"
+brazil1,Serie A Betano,Brazil,2025,2025-08-31,19:00,2025-08-31T19:00:00Z,Santos,Fluminense,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2025,2025-08-31,21:30,2025-08-31T21:30:00Z,Vitoria,Atletico-MG,1:0,1:0,1,0,1,H,6,6
+brazil1,Serie A Betano,Brazil,2025,2025-08-31,23:30,2025-08-31T23:30:00Z,Internacional,Fortaleza,1:1,2:1,2,1,3,H,24,"24,31,51"
+brazil1,Serie A Betano,Brazil,2025,2025-08-31,23:30,2025-08-31T23:30:00Z,Sport Recife,Vasco,1:2,2:3,2,3,5,A,8,"8,25,43,49,74"
+brazil1,Serie A Betano,Brazil,2025,2025-09-13,21:30,2025-09-13T21:30:00Z,Palmeiras,Internacional,4:0,4:1,4,1,5,H,4,"4,24,29,43,72"
+brazil1,Serie A Betano,Brazil,2025,2025-09-13,19:00,2025-09-13T19:00:00Z,Fortaleza,Vitoria,1:0,2:0,2,0,2,H,31,"31,47"
+brazil1,Serie A Betano,Brazil,2025,2025-09-13,19:00,2025-09-13T19:00:00Z,Gremio,Mirassol,0:1,0:1,0,1,1,A,45,45
+brazil1,Serie A Betano,Brazil,2025,2025-09-14,19:00,2025-09-14T19:00:00Z,Atletico-MG,Santos,0:0,1:1,1,1,2,D,59,"59,87"
+brazil1,Serie A Betano,Brazil,2025,2025-09-14,14:00,2025-09-14T14:00:00Z,Bragantino,Sport Recife,0:0,1:1,1,1,2,D,57,"57,93"
+brazil1,Serie A Betano,Brazil,2025,2025-09-14,00:00,2025-09-14T00:00:00Z,Fluminense,Corinthians,0:0,0:1,0,1,1,A,73,73
+brazil1,Serie A Betano,Brazil,2025,2025-09-14,20:30,2025-09-14T20:30:00Z,Sao Paulo,Botafogo RJ,1:0,1:0,1,0,1,H,7,7
+brazil1,Serie A Betano,Brazil,2025,2025-09-14,19:00,2025-09-14T19:00:00Z,Juventude,Flamengo RJ,0:1,0:2,0,2,2,A,32,"32,87"
+brazil1,Serie A Betano,Brazil,2025,2025-09-14,23:30,2025-09-14T23:30:00Z,Vasco,Ceara,1:1,2:2,2,2,4,D,12,"12,16,80,94"
+brazil1,Serie A Betano,Brazil,2025,2025-09-15,23:00,2025-09-15T23:00:00Z,Bahia,Cruzeiro,0:0,1:2,1,2,3,A,66,"66,77,86"
+brazil1,Serie A Betano,Brazil,2025,2025-09-17,22:30,2025-09-17T22:30:00Z,Botafogo RJ,Mirassol,3:0,3:3,3,3,6,D,12,"12,31,40,46,58,61"
+brazil1,Serie A Betano,Brazil,2025,2025-09-20,21:30,2025-09-20T21:30:00Z,Ceara,Bahia,1:0,1:1,1,1,2,D,48,"48,56"
+brazil1,Serie A Betano,Brazil,2025,2025-09-20,19:00,2025-09-20T19:00:00Z,Vitoria,Fluminense,0:1,0:1,0,1,1,A,37,37
+brazil1,Serie A Betano,Brazil,2025,2025-09-20,21:30,2025-09-20T21:30:00Z,Botafogo RJ,Atletico-MG,0:0,1:0,1,0,1,H,48,48
+brazil1,Serie A Betano,Brazil,2025,2025-09-21,20:30,2025-09-21T20:30:00Z,Flamengo RJ,Vasco,1:1,1:1,1,1,2,D,11,"11,30"
+brazil1,Serie A Betano,Brazil,2025,2025-09-21,20:30,2025-09-21T20:30:00Z,Internacional,Gremio,2:2,2:3,2,3,5,A,21,"21,29,51,53,62"
+brazil1,Serie A Betano,Brazil,2025,2025-09-21,19:00,2025-09-21T19:00:00Z,Mirassol,Juventude,2:0,2:0,2,0,2,H,34,"34,47"
+brazil1,Serie A Betano,Brazil,2025,2025-09-21,00:00,2025-09-21T00:00:00Z,Palmeiras,Fortaleza,1:1,4:1,4,1,5,H,10,"10,23,57,82,89"
+brazil1,Serie A Betano,Brazil,2025,2025-09-21,20:30,2025-09-21T20:30:00Z,Sport Recife,Corinthians,0:0,1:0,1,0,1,H,49,49
+brazil1,Serie A Betano,Brazil,2025,2025-09-21,23:30,2025-09-21T23:30:00Z,Cruzeiro,Bragantino,1:1,2:1,2,1,3,H,26,"26,47,77"
+brazil1,Serie A Betano,Brazil,2025,2025-09-21,23:30,2025-09-21T23:30:00Z,Santos,Sao Paulo,0:0,1:0,1,0,1,H,60,60
+brazil1,Serie A Betano,Brazil,2025,2025-09-24,22:30,2025-09-24T22:30:00Z,Gremio,Botafogo RJ,0:0,1:1,1,1,2,D,53,"53,90"
+brazil1,Serie A Betano,Brazil,2025,2025-09-24,22:30,2025-09-24T22:30:00Z,Vasco,Bahia,1:1,3:1,3,1,4,H,31,"31,46,60,77"
+brazil1,Serie A Betano,Brazil,2025,2025-09-27,21:30,2025-09-27T21:30:00Z,Juventude,Internacional,0:1,1:1,1,1,2,D,24,"24,63"
+brazil1,Serie A Betano,Brazil,2025,2025-09-27,19:00,2025-09-27T19:00:00Z,Fortaleza,Sport Recife,1:0,1:0,1,0,1,H,44,44
+brazil1,Serie A Betano,Brazil,2025,2025-09-27,21:30,2025-09-27T21:30:00Z,Vasco,Cruzeiro,1:0,2:0,2,0,2,H,8,"8,61"
+brazil1,Serie A Betano,Brazil,2025,2025-09-28,21:30,2025-09-28T21:30:00Z,Bragantino,Santos,1:0,2:2,2,2,4,D,30,"30,56,60,78"
+brazil1,Serie A Betano,Brazil,2025,2025-09-28,00:00,2025-09-28T00:00:00Z,Atletico-MG,Mirassol,1:0,1:0,1,0,1,H,9,9
+brazil1,Serie A Betano,Brazil,2025,2025-09-28,19:00,2025-09-28T19:00:00Z,Bahia,Palmeiras,0:0,1:0,1,0,1,H,78,78
+brazil1,Serie A Betano,Brazil,2025,2025-09-28,14:00,2025-09-28T14:00:00Z,Gremio,Vitoria,1:0,3:1,3,1,4,H,47,"47,49,67,89"
+brazil1,Serie A Betano,Brazil,2025,2025-09-28,19:00,2025-09-28T19:00:00Z,Fluminense,Botafogo RJ,1:0,2:0,2,0,2,H,33,"33,89"
+brazil1,Serie A Betano,Brazil,2025,2025-09-28,23:30,2025-09-28T23:30:00Z,Corinthians,Flamengo RJ,0:0,1:2,1,2,3,A,47,"47,55,87"
+brazil1,Serie A Betano,Brazil,2025,2025-09-29,23:00,2025-09-29T23:00:00Z,Sao Paulo,Ceara,0:0,0:1,0,1,1,A,56,56
+brazil1,Serie A Betano,Brazil,2025,2025-10-01,00:30,2025-10-01T00:30:00Z,Atletico-MG,Juventude,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2025,2025-10-01,22:00,2025-10-01T22:00:00Z,Palmeiras,Vasco,3:0,3:0,3,0,3,H,6,"6,18,24"
+brazil1,Serie A Betano,Brazil,2025,2025-10-02,00:30,2025-10-02T00:30:00Z,Santos,Gremio,0:0,1:1,1,1,2,D,57,"57,89"
+brazil1,Serie A Betano,Brazil,2025,2025-10-01,22:00,2025-10-01T22:00:00Z,Sport Recife,Fluminense,0:0,2:2,2,2,4,D,64,"64,73,83,97"
+brazil1,Serie A Betano,Brazil,2025,2025-10-02,00:30,2025-10-02T00:30:00Z,Botafogo RJ,Bahia,1:0,2:1,2,1,3,H,27,"27,46,55"
+brazil1,Serie A Betano,Brazil,2025,2025-10-01,22:30,2025-10-01T22:30:00Z,Internacional,Corinthians,0:1,1:1,1,1,2,D,10,"10,102"
+brazil1,Serie A Betano,Brazil,2025,2025-10-01,22:00,2025-10-01T22:00:00Z,Mirassol,Bragantino,0:1,1:1,1,1,2,D,26,"26,75"
+brazil1,Serie A Betano,Brazil,2025,2025-10-02,23:30,2025-10-02T23:30:00Z,Flamengo RJ,Cruzeiro,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2025,2025-10-02,22:30,2025-10-02T22:30:00Z,Fortaleza,Sao Paulo,0:1,0:2,0,2,2,A,11,"11,85"
+brazil1,Serie A Betano,Brazil,2025,2025-10-02,22:00,2025-10-02T22:00:00Z,Vitoria,Ceara,1:0,1:0,1,0,1,H,19,19
+brazil1,Serie A Betano,Brazil,2025,2025-10-04,21:30,2025-10-04T21:30:00Z,Internacional,Botafogo RJ,1:0,2:0,2,0,2,H,9,"9,50"
+brazil1,Serie A Betano,Brazil,2025,2025-10-04,21:30,2025-10-04T21:30:00Z,Fluminense,Atletico-MG,1:0,3:0,3,0,3,H,15,"15,58,91"
+brazil1,Serie A Betano,Brazil,2025,2025-10-04,21:30,2025-10-04T21:30:00Z,Bragantino,Gremio,0:0,1:0,1,0,1,H,106,106
+brazil1,Serie A Betano,Brazil,2025,2025-10-05,00:00,2025-10-05T00:00:00Z,Corinthians,Mirassol,1:0,3:0,3,0,3,H,18,"18,72,95"
+brazil1,Serie A Betano,Brazil,2025,2025-10-05,21:30,2025-10-05T21:30:00Z,Bahia,Flamengo RJ,1:0,1:0,1,0,1,H,45,45
+brazil1,Serie A Betano,Brazil,2025,2025-10-05,19:00,2025-10-05T19:00:00Z,Sao Paulo,Palmeiras,2:0,2:3,2,3,5,A,15,"15,34,70,74,89"
+brazil1,Serie A Betano,Brazil,2025,2025-10-05,19:00,2025-10-05T19:00:00Z,Vasco,Vitoria,1:2,4:3,4,3,7,H,6,"6,26,34,52,68,72,97"
+brazil1,Serie A Betano,Brazil,2025,2025-10-05,21:30,2025-10-05T21:30:00Z,Juventude,Fortaleza,1:0,1:2,1,2,3,A,6,"6,72,85"
+brazil1,Serie A Betano,Brazil,2025,2025-10-05,23:30,2025-10-05T23:30:00Z,Ceara,Santos,1:0,3:0,3,0,3,H,10,"10,66,94"
+brazil1,Serie A Betano,Brazil,2025,2025-10-05,23:30,2025-10-05T23:30:00Z,Cruzeiro,Sport Recife,0:1,1:1,1,1,2,D,41,"41,59"
+brazil1,Serie A Betano,Brazil,2025,2025-10-08,22:00,2025-10-08T22:00:00Z,Atletico-MG,Sport Recife,2:0,3:1,3,1,4,H,9,"9,38,62,82"
+brazil1,Serie A Betano,Brazil,2025,2025-10-09,00:00,2025-10-09T00:00:00Z,Mirassol,Fluminense,1:0,2:1,2,1,3,H,36,"36,56,86"
+brazil1,Serie A Betano,Brazil,2025,2025-10-11,22:00,2025-10-11T22:00:00Z,Palmeiras,Juventude,2:0,4:1,4,1,5,H,27,"27,44,49,56,76"
+brazil1,Serie A Betano,Brazil,2025,2025-10-15,22:30,2025-10-15T22:30:00Z,Botafogo RJ,Flamengo RJ,0:1,0:3,0,3,3,A,40,"40,70,80"
+brazil1,Serie A Betano,Brazil,2025,2025-10-16,00:30,2025-10-16T00:30:00Z,Atletico-MG,Cruzeiro,0:0,1:1,1,1,2,D,48,"48,51"
+brazil1,Serie A Betano,Brazil,2025,2025-10-16,00:30,2025-10-16T00:30:00Z,Santos,Corinthians,2:0,3:1,3,1,4,H,4,"4,39,55,58"
+brazil1,Serie A Betano,Brazil,2025,2025-10-15,22:00,2025-10-15T22:00:00Z,Palmeiras,Bragantino,1:1,5:1,5,1,6,H,38,"38,50,58,73,84,89"
+brazil1,Serie A Betano,Brazil,2025,2025-10-15,23:00,2025-10-15T23:00:00Z,Mirassol,Internacional,2:1,3:1,3,1,4,H,26,"26,38,49,50"
+brazil1,Serie A Betano,Brazil,2025,2025-10-16,00:30,2025-10-16T00:30:00Z,Fortaleza,Vasco,0:1,0:2,0,2,2,A,49,"49,82"
+brazil1,Serie A Betano,Brazil,2025,2025-10-15,23:00,2025-10-15T23:00:00Z,Sport Recife,Ceara,0:0,1:1,1,1,2,D,83,"83,87"
+brazil1,Serie A Betano,Brazil,2025,2025-10-16,22:00,2025-10-16T22:00:00Z,Gremio,Sao Paulo,1:0,2:0,2,0,2,H,39,"39,56"
+brazil1,Serie A Betano,Brazil,2025,2025-10-17,00:30,2025-10-17T00:30:00Z,Vitoria,Bahia,1:1,2:1,2,1,3,H,26,"26,41,64"
+brazil1,Serie A Betano,Brazil,2025,2025-10-17,00:30,2025-10-17T00:30:00Z,Fluminense,Juventude,0:0,1:0,1,0,1,H,98,98
+brazil1,Serie A Betano,Brazil,2025,2025-10-18,21:30,2025-10-18T21:30:00Z,Corinthians,Atletico-MG,0:0,1:0,1,0,1,H,49,49
+brazil1,Serie A Betano,Brazil,2025,2025-10-19,00:00,2025-10-19T00:00:00Z,Cruzeiro,Fortaleza,1:0,1:0,1,0,1,H,21,21
+brazil1,Serie A Betano,Brazil,2025,2025-10-19,21:30,2025-10-19T21:30:00Z,Mirassol,Sao Paulo,2:0,3:0,3,0,3,H,1,"1,35,69"
+brazil1,Serie A Betano,Brazil,2025,2025-10-19,21:30,2025-10-19T21:30:00Z,Internacional,Sport Recife,1:0,2:0,2,0,2,H,24,"24,68"
+brazil1,Serie A Betano,Brazil,2025,2025-10-19,19:00,2025-10-19T19:00:00Z,Flamengo RJ,Palmeiras,3:1,3:2,3,2,5,H,10,"10,24,42,45,94"
+brazil1,Serie A Betano,Brazil,2025,2025-10-19,21:30,2025-10-19T21:30:00Z,Ceara,Botafogo RJ,0:1,0:2,0,2,2,A,39,"39,78"
+brazil1,Serie A Betano,Brazil,2025,2025-10-19,23:30,2025-10-19T23:30:00Z,Bahia,Gremio,2:0,4:0,4,0,4,H,4,"4,10,57,93"
+brazil1,Serie A Betano,Brazil,2025,2025-10-21,00:30,2025-10-21T00:30:00Z,Santos,Vitoria,0:1,0:1,0,1,1,A,41,41
+brazil1,Serie A Betano,Brazil,2025,2025-10-20,22:30,2025-10-20T22:30:00Z,Vasco,Fluminense,1:0,2:0,2,0,2,H,38,"38,52"
+brazil1,Serie A Betano,Brazil,2025,2025-10-20,22:00,2025-10-20T22:00:00Z,Juventude,Bragantino,1:0,1:0,1,0,1,H,40,40
+brazil1,Serie A Betano,Brazil,2025,2025-10-22,22:00,2025-10-22T22:00:00Z,Bahia,Internacional,1:0,1:0,1,0,1,H,51,51
+brazil1,Serie A Betano,Brazil,2025,2025-10-25,20:30,2025-10-25T20:30:00Z,Fluminense,Internacional,0:0,1:0,1,0,1,H,61,61
+brazil1,Serie A Betano,Brazil,2025,2025-10-25,19:00,2025-10-25T19:00:00Z,Vitoria,Corinthians,0:0,0:1,0,1,1,A,87,87
+brazil1,Serie A Betano,Brazil,2025,2025-10-25,21:30,2025-10-25T21:30:00Z,Sport Recife,Mirassol,1:1,1:2,1,2,3,A,28,"28,38,47"
+brazil1,Serie A Betano,Brazil,2025,2025-10-25,19:00,2025-10-25T19:00:00Z,Atletico-MG,Ceara,1:0,1:0,1,0,1,H,1,1
+brazil1,Serie A Betano,Brazil,2025,2025-10-26,19:00,2025-10-26T19:00:00Z,Botafogo RJ,Santos,2:1,2:2,2,2,4,D,1,"1,26,39,70"
+brazil1,Serie A Betano,Brazil,2025,2025-10-26,00:30,2025-10-26T00:30:00Z,Sao Paulo,Bahia,2:0,2:0,2,0,2,H,7,"7,41"
+brazil1,Serie A Betano,Brazil,2025,2025-10-26,19:00,2025-10-26T19:00:00Z,Gremio,Juventude,1:0,3:1,3,1,4,H,35,"35,48,67,79"
+brazil1,Serie A Betano,Brazil,2025,2025-10-25,22:30,2025-10-25T22:30:00Z,Fortaleza,Flamengo RJ,1:0,1:0,1,0,1,H,12,12
+brazil1,Serie A Betano,Brazil,2025,2025-10-26,21:30,2025-10-26T21:30:00Z,Bragantino,Vasco,0:1,0:3,0,3,3,A,27,"27,69,89"
+brazil1,Serie A Betano,Brazil,2025,2025-10-26,23:30,2025-10-26T23:30:00Z,Palmeiras,Cruzeiro,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2025,2025-10-29,22:00,2025-10-29T22:00:00Z,Fluminense,Ceara,1:0,1:0,1,0,1,H,26,26
+brazil1,Serie A Betano,Brazil,2025,2025-11-01,21:00,2025-11-01T21:00:00Z,Mirassol,Botafogo RJ,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2025,2025-11-01,19:00,2025-11-01T19:00:00Z,Cruzeiro,Vitoria,3:1,3:1,3,1,4,H,8,"8,23,37,45"
+brazil1,Serie A Betano,Brazil,2025,2025-11-01,19:00,2025-11-01T19:00:00Z,Santos,Fortaleza,0:1,1:1,1,1,2,D,35,"35,74"
+brazil1,Serie A Betano,Brazil,2025,2025-11-02,19:00,2025-11-02T19:00:00Z,Bahia,Bragantino,0:1,2:1,2,1,3,H,20,"20,75,90"
+brazil1,Serie A Betano,Brazil,2025,2025-11-02,19:00,2025-11-02T19:00:00Z,Ceara,Fluminense,1:0,2:0,2,0,2,H,38,"38,72"
+brazil1,Serie A Betano,Brazil,2025,2025-11-02,19:00,2025-11-02T19:00:00Z,Corinthians,Gremio,1:0,2:0,2,0,2,H,16,"16,80"
+brazil1,Serie A Betano,Brazil,2025,2025-11-02,21:30,2025-11-02T21:30:00Z,Internacional,Atletico-MG,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2025,2025-11-02,00:00,2025-11-02T00:00:00Z,Flamengo RJ,Sport Recife,0:0,3:0,3,0,3,H,51,"51,60,67"
+brazil1,Serie A Betano,Brazil,2025,2025-11-02,21:30,2025-11-02T21:30:00Z,Juventude,Palmeiras,0:1,0:2,0,2,2,A,24,"24,61"
+brazil1,Serie A Betano,Brazil,2025,2025-11-02,23:30,2025-11-02T23:30:00Z,Vasco,Sao Paulo,0:1,0:2,0,2,2,A,52,"52,87"
+brazil1,Serie A Betano,Brazil,2025,2025-11-05,22:30,2025-11-05T22:30:00Z,Botafogo RJ,Vasco,1:0,3:0,3,0,3,H,47,"47,72,77"
+brazil1,Serie A Betano,Brazil,2025,2025-11-05,22:00,2025-11-05T22:00:00Z,Sport Recife,Juventude,0:1,0:2,0,2,2,A,47,"47,79"
+brazil1,Serie A Betano,Brazil,2025,2025-11-05,22:00,2025-11-05T22:00:00Z,Bragantino,Corinthians,1:0,2:1,2,1,3,H,48,"48,66,92"
+brazil1,Serie A Betano,Brazil,2025,2025-11-05,22:00,2025-11-05T22:00:00Z,Vitoria,Internacional,0:0,1:0,1,0,1,H,68,68
+brazil1,Serie A Betano,Brazil,2025,2025-11-05,23:00,2025-11-05T23:00:00Z,Gremio,Cruzeiro,0:1,0:1,0,1,1,A,43,43
+brazil1,Serie A Betano,Brazil,2025,2025-11-06,22:30,2025-11-06T22:30:00Z,Fluminense,Mirassol,1:0,1:0,1,0,1,H,31,31
+brazil1,Serie A Betano,Brazil,2025,2025-11-06,00:30,2025-11-06T00:30:00Z,Sao Paulo,Flamengo RJ,1:1,2:2,2,2,4,D,3,"3,8,64,80"
+brazil1,Serie A Betano,Brazil,2025,2025-11-05,23:00,2025-11-05T23:00:00Z,Atletico-MG,Bahia,0:0,3:0,3,0,3,H,66,"66,75,77"
+brazil1,Serie A Betano,Brazil,2025,2025-11-07,00:30,2025-11-07T00:30:00Z,Palmeiras,Santos,0:0,2:0,2,0,2,H,67,"67,80"
+brazil1,Serie A Betano,Brazil,2025,2025-11-06,23:00,2025-11-06T23:00:00Z,Ceara,Fortaleza,0:1,1:1,1,1,2,D,37,"37,90"
+brazil1,Serie A Betano,Brazil,2025,2025-11-08,21:00,2025-11-08T21:00:00Z,Vasco,Juventude,1:2,1:3,1,3,4,A,27,"27,39,46,89"
+brazil1,Serie A Betano,Brazil,2025,2025-11-08,21:30,2025-11-08T21:30:00Z,Internacional,Bahia,1:0,2:2,2,2,4,D,25,"25,49,60,94"
+brazil1,Serie A Betano,Brazil,2025,2025-11-08,19:00,2025-11-08T19:00:00Z,Sport Recife,Atletico-MG,1:0,2:4,2,4,6,A,18,"18,63,68,70,81,83"
+brazil1,Serie A Betano,Brazil,2025,2025-11-09,21:30,2025-11-09T21:30:00Z,Flamengo RJ,Santos,1:0,3:2,3,2,5,H,37,"37,51,81,89,91"
+brazil1,Serie A Betano,Brazil,2025,2025-11-09,19:00,2025-11-09T19:00:00Z,Vitoria,Botafogo RJ,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2025,2025-11-09,00:00,2025-11-09T00:00:00Z,Sao Paulo,Bragantino,0:0,0:1,0,1,1,A,75,75
+brazil1,Serie A Betano,Brazil,2025,2025-11-09,19:00,2025-11-09T19:00:00Z,Corinthians,Ceara,0:1,0:1,0,1,1,A,31,31
+brazil1,Serie A Betano,Brazil,2025,2025-11-09,19:00,2025-11-09T19:00:00Z,Cruzeiro,Fluminense,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2025,2025-11-09,23:30,2025-11-09T23:30:00Z,Mirassol,Palmeiras,2:1,2:1,2,1,3,H,2,"2,30,47"
+brazil1,Serie A Betano,Brazil,2025,2025-11-09,23:30,2025-11-09T23:30:00Z,Fortaleza,Gremio,1:2,2:2,2,2,4,D,5,"5,14,32,65"
+brazil1,Serie A Betano,Brazil,2025,2025-11-12,23:30,2025-11-12T23:30:00Z,Atletico-MG,Fortaleza,2:0,3:3,3,3,6,D,8,"8,47,47,61,67,93"
+brazil1,Serie A Betano,Brazil,2025,2025-11-15,21:30,2025-11-15T21:30:00Z,Sport Recife,Flamengo RJ,1:1,1:5,1,5,6,A,15,"15,41,61,63,71,80"
+brazil1,Serie A Betano,Brazil,2025,2025-11-16,00:00,2025-11-16T00:00:00Z,Santos,Palmeiras,0:0,1:0,1,0,1,H,91,91
+brazil1,Serie A Betano,Brazil,2025,2025-11-16,22:00,2025-11-16T22:00:00Z,Bragantino,Atletico-MG,0:0,2:0,2,0,2,H,55,"55,59"
+brazil1,Serie A Betano,Brazil,2025,2025-11-18,23:30,2025-11-18T23:30:00Z,Botafogo RJ,Sport Recife,1:2,3:2,3,2,5,H,14,"14,28,30,58,95"
+brazil1,Serie A Betano,Brazil,2025,2025-11-19,22:30,2025-11-19T22:30:00Z,Palmeiras,Vitoria,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2025,2025-11-20,22:30,2025-11-20T22:30:00Z,Corinthians,Sao Paulo,1:0,3:1,3,1,4,H,31,"31,54,84,89"
+brazil1,Serie A Betano,Brazil,2025,2025-11-20,21:00,2025-11-20T21:00:00Z,Bahia,Fortaleza,0:2,2:3,2,3,5,A,30,"30,36,66,75,88"
+brazil1,Serie A Betano,Brazil,2025,2025-11-20,19:00,2025-11-20T19:00:00Z,Juventude,Cruzeiro,2:1,3:3,3,3,6,D,8,"8,16,41,53,59,85"
+brazil1,Serie A Betano,Brazil,2025,2025-11-20,00:30,2025-11-20T00:30:00Z,Fluminense,Flamengo RJ,2:0,2:1,2,1,3,H,25,"25,33,85"
+brazil1,Serie A Betano,Brazil,2025,2025-11-20,00:30,2025-11-20T00:30:00Z,Gremio,Vasco,0:0,2:0,2,0,2,H,51,"51,84"
+brazil1,Serie A Betano,Brazil,2025,2025-11-20,00:30,2025-11-20T00:30:00Z,Santos,Mirassol,1:0,1:1,1,1,2,D,4,"4,60"
+brazil1,Serie A Betano,Brazil,2025,2025-11-21,00:30,2025-11-21T00:30:00Z,Ceara,Internacional,0:0,1:2,1,2,3,A,76,"76,80,87"
+brazil1,Serie A Betano,Brazil,2025,2025-11-22,22:30,2025-11-22T22:30:00Z,Botafogo RJ,Gremio,2:0,3:2,3,2,5,H,15,"15,19,49,83,90"
+brazil1,Serie A Betano,Brazil,2025,2025-11-23,21:30,2025-11-23T21:30:00Z,Sport Recife,Vitoria,1:2,1:3,1,3,4,A,13,"13,15,29,48"
+brazil1,Serie A Betano,Brazil,2025,2025-11-23,19:00,2025-11-23T19:00:00Z,Sao Paulo,Juventude,1:0,2:1,2,1,3,H,7,"7,94,96"
+brazil1,Serie A Betano,Brazil,2025,2025-11-23,00:30,2025-11-23T00:30:00Z,Palmeiras,Fluminense,0:0,0:0,0,0,0,D,,
+brazil1,Serie A Betano,Brazil,2025,2025-11-23,00:30,2025-11-23T00:30:00Z,Flamengo RJ,Bragantino,0:0,3:0,3,0,3,H,50,"50,64,72"
+brazil1,Serie A Betano,Brazil,2025,2025-11-23,19:00,2025-11-23T19:00:00Z,Bahia,Vasco,0:0,1:0,1,0,1,H,73,73
+brazil1,Serie A Betano,Brazil,2025,2025-11-24,22:00,2025-11-24T22:00:00Z,Mirassol,Ceara,2:0,3:0,3,0,3,H,3,"3,23,77"
+brazil1,Serie A Betano,Brazil,2025,2025-11-23,23:30,2025-11-23T23:30:00Z,Cruzeiro,Corinthians,1:0,3:0,3,0,3,H,26,"26,49,64"
+brazil1,Serie A Betano,Brazil,2025,2025-11-25,00:00,2025-11-25T00:00:00Z,Internacional,Santos,1:0,1:1,1,1,2,D,20,"20,62"
+brazil1,Serie A Betano,Brazil,2025,2025-11-26,22:00,2025-11-26T22:00:00Z,Bragantino,Fortaleza,0:0,0:1,0,1,1,A,76,76
+brazil1,Serie A Betano,Brazil,2025,2025-11-26,00:30,2025-11-26T00:30:00Z,Gremio,Palmeiras,1:1,3:2,3,2,5,H,24,"24,48,61,85,93"
+brazil1,Serie A Betano,Brazil,2025,2025-11-26,00:30,2025-11-26T00:30:00Z,Atletico-MG,Flamengo RJ,1:0,1:1,1,1,2,D,34,"34,92"
+brazil1,Serie A Betano,Brazil,2025,2025-11-28,22:00,2025-11-28T22:00:00Z,Juventude,Bahia,1:1,1:1,1,1,2,D,21,"21,28"
+brazil1,Serie A Betano,Brazil,2025,2025-11-27,23:30,2025-11-27T23:30:00Z,Fluminense,Sao Paulo,3:0,6:0,6,0,6,H,9,"9,16,24,69,77,87"
+brazil1,Serie A Betano,Brazil,2025,2025-11-28,22:30,2025-11-28T22:30:00Z,Vasco,Internacional,2:1,5:1,5,1,6,H,2,"2,9,47,47,58,66"
+brazil1,Serie A Betano,Brazil,2025,2025-11-29,00:30,2025-11-29T00:30:00Z,Santos,Sport Recife,2:0,3:0,3,0,3,H,25,"25,36,67"
+brazil1,Serie A Betano,Brazil,2025,2025-11-29,19:00,2025-11-29T19:00:00Z,Vitoria,Mirassol,1:0,2:0,2,0,2,H,25,"25,90"
+brazil1,Serie A Betano,Brazil,2025,2025-11-30,21:30,2025-11-30T21:30:00Z,Fortaleza,Atletico-MG,1:0,1:0,1,0,1,H,41,41
+brazil1,Serie A Betano,Brazil,2025,2025-11-30,19:00,2025-11-30T19:00:00Z,Corinthians,Botafogo RJ,1:0,2:2,2,2,4,D,7,"7,60,66,82"
+brazil1,Serie A Betano,Brazil,2025,2025-11-30,00:00,2025-11-30T00:00:00Z,Ceara,Cruzeiro,0:0,1:1,1,1,2,D,56,"56,71"
+brazil1,Serie A Betano,Brazil,2025,2025-12-02,22:00,2025-12-02T22:00:00Z,Vasco,Mirassol,0:0,0:2,0,2,2,A,70,"70,92"
+brazil1,Serie A Betano,Brazil,2025,2025-12-03,22:00,2025-12-03T22:00:00Z,Fortaleza,Corinthians,1:0,2:1,2,1,3,H,8,"8,58,70"
+brazil1,Serie A Betano,Brazil,2025,2025-12-03,00:30,2025-12-03T00:30:00Z,Gremio,Fluminense,0:1,1:2,1,2,3,A,19,"19,52,54"
+brazil1,Serie A Betano,Brazil,2025,2025-12-03,22:00,2025-12-03T22:00:00Z,Bragantino,Vitoria,2:0,4:0,4,0,4,H,6,"6,8,51,65"
+brazil1,Serie A Betano,Brazil,2025,2025-12-03,22:30,2025-12-03T22:30:00Z,Juventude,Santos,0:0,0:3,0,3,3,A,56,"56,65,73"
+brazil1,Serie A Betano,Brazil,2025,2025-12-03,23:00,2025-12-03T23:00:00Z,Bahia,Sport Recife,1:0,2:0,2,0,2,H,40,"40,54"
+brazil1,Serie A Betano,Brazil,2025,2025-12-04,22:30,2025-12-04T22:30:00Z,Cruzeiro,Botafogo RJ,1:0,2:2,2,2,4,D,15,"15,50,57,95"
+brazil1,Serie A Betano,Brazil,2025,2025-12-04,00:30,2025-12-04T00:30:00Z,Flamengo RJ,Ceara,1:0,1:0,1,0,1,H,37,37
+brazil1,Serie A Betano,Brazil,2025,2025-12-04,00:30,2025-12-04T00:30:00Z,Atletico-MG,Palmeiras,0:2,0:3,0,3,3,A,9,"9,20,81"
+brazil1,Serie A Betano,Brazil,2025,2025-12-03,23:00,2025-12-03T23:00:00Z,Sao Paulo,Internacional,2:0,3:0,3,0,3,H,21,"21,48,48"
+brazil1,Serie A Betano,Brazil,2025,2025-12-07,19:00,2025-12-07T19:00:00Z,Mirassol,Flamengo RJ,2:2,3:3,3,3,6,D,8,"8,13,31,41,59,65"
+brazil1,Serie A Betano,Brazil,2025,2025-12-07,19:00,2025-12-07T19:00:00Z,Botafogo RJ,Fortaleza,1:1,4:2,4,2,6,H,17,"17,48,50,56,84,95"
+brazil1,Serie A Betano,Brazil,2025,2025-12-07,19:00,2025-12-07T19:00:00Z,Ceara,Palmeiras,1:1,1:3,1,3,4,A,12,"12,17,60,65"
+brazil1,Serie A Betano,Brazil,2025,2025-12-07,19:00,2025-12-07T19:00:00Z,Corinthians,Juventude,1:0,1:1,1,1,2,D,23,"23,87"
+brazil1,Serie A Betano,Brazil,2025,2025-12-07,19:00,2025-12-07T19:00:00Z,Fluminense,Bahia,0:0,2:0,2,0,2,H,75,"75,83"
+brazil1,Serie A Betano,Brazil,2025,2025-12-07,19:00,2025-12-07T19:00:00Z,Atletico-MG,Vasco,2:0,5:0,5,0,5,H,19,"19,32,49,69,75"
+brazil1,Serie A Betano,Brazil,2025,2025-12-07,19:00,2025-12-07T19:00:00Z,Santos,Cruzeiro,2:0,3:0,3,0,3,H,26,"26,28,60"
+brazil1,Serie A Betano,Brazil,2025,2025-12-07,19:00,2025-12-07T19:00:00Z,Sport Recife,Gremio,0:3,0:4,0,4,4,A,29,"29,31,42,48"
+brazil1,Serie A Betano,Brazil,2025,2025-12-07,19:00,2025-12-07T19:00:00Z,Vitoria,Sao Paulo,0:0,1:0,1,0,1,H,68,68
+brazil1,Serie A Betano,Brazil,2025,2025-12-07,19:00,2025-12-07T19:00:00Z,Internacional,Bragantino,0:0,3:1,3,1,4,H,50,"50,78,81,87"

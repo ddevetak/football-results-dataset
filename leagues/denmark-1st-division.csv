@@ -1,0 +1,457 @@
+league,league_name,country,season,match_date,time,kickoff_utc,home_team,away_team,ht_result,ft_result,home_goals,away_goals,total_goals,result,first_goal_time,all_goal_times
+denmark2,1st Division,Denmark,2023-2024,2023-07-21,17:00,2023-07-21T17:00:00Z,Vendsyssel,Sonderjyske,1:0,1:1,1,1,2,D,24,"24,50"
+denmark2,1st Division,Denmark,2023-2024,2023-07-21,17:00,2023-07-21T17:00:00Z,Hillerod,Koge,0:1,0:4,0,4,4,A,27,"27,64,68,79"
+denmark2,1st Division,Denmark,2023-2024,2023-07-22,12:00,2023-07-22T12:00:00Z,B.93,Aalborg,0:0,0:3,0,3,3,A,59,"59,61,93"
+denmark2,1st Division,Denmark,2023-2024,2023-07-23,12:00,2023-07-23T12:00:00Z,Fredericia,Hobro,0:1,0:2,0,2,2,A,23,"23,66"
+denmark2,1st Division,Denmark,2023-2024,2023-07-23,12:00,2023-07-23T12:00:00Z,Kolding IF,Horsens,0:1,2:1,2,1,3,H,33,"33,55,74"
+denmark2,1st Division,Denmark,2023-2024,2023-07-23,12:00,2023-07-23T12:00:00Z,Helsingor,Naestved,2:0,2:1,2,1,3,H,8,"8,21,84"
+denmark2,1st Division,Denmark,2023-2024,2023-07-28,17:00,2023-07-28T17:00:00Z,Koge,Vendsyssel,0:1,3:1,3,1,4,H,2,"2,58,75,84"
+denmark2,1st Division,Denmark,2023-2024,2023-07-28,17:00,2023-07-28T17:00:00Z,Sonderjyske,Fredericia,0:0,1:3,1,3,4,A,65,"65,78,80,93"
+denmark2,1st Division,Denmark,2023-2024,2023-07-28,17:00,2023-07-28T17:00:00Z,Hobro,Naestved,0:1,3:2,3,2,5,H,28,"28,50,59,85,94"
+denmark2,1st Division,Denmark,2023-2024,2023-07-29,12:00,2023-07-29T12:00:00Z,Aalborg,Horsens,0:0,1:0,1,0,1,H,88,88
+denmark2,1st Division,Denmark,2023-2024,2023-07-29,12:00,2023-07-29T12:00:00Z,Kolding IF,Hillerod,2:1,2:1,2,1,3,H,35,"35,48,51"
+denmark2,1st Division,Denmark,2023-2024,2023-07-30,12:00,2023-07-30T12:00:00Z,Helsingor,B.93,0:0,2:0,2,0,2,H,47,"47,74"
+denmark2,1st Division,Denmark,2023-2024,2023-08-04,17:00,2023-08-04T17:00:00Z,Hillerod,Hobro,0:0,0:1,0,1,1,A,53,53
+denmark2,1st Division,Denmark,2023-2024,2023-08-04,17:00,2023-08-04T17:00:00Z,Horsens,Koge,2:0,2:0,2,0,2,H,26,"26,31"
+denmark2,1st Division,Denmark,2023-2024,2023-08-05,13:00,2023-08-05T13:00:00Z,B.93,Kolding IF,0:1,1:1,1,1,2,D,33,"33,82"
+denmark2,1st Division,Denmark,2023-2024,2023-08-05,12:00,2023-08-05T12:00:00Z,Vendsyssel,Helsingor,0:1,2:1,2,1,3,H,3,"3,54,61"
+denmark2,1st Division,Denmark,2023-2024,2023-08-06,11:00,2023-08-06T11:00:00Z,Naestved,Sonderjyske,0:3,1:4,1,4,5,A,9,"9,20,26,72,93"
+denmark2,1st Division,Denmark,2023-2024,2023-08-06,13:00,2023-08-06T13:00:00Z,Aalborg,Fredericia,1:0,4:0,4,0,4,H,9,"9,55,69,74"
+denmark2,1st Division,Denmark,2023-2024,2023-08-11,16:30,2023-08-11T16:30:00Z,Fredericia,Hillerod,0:0,3:2,3,2,5,H,54,"54,60,71,91,93"
+denmark2,1st Division,Denmark,2023-2024,2023-08-11,17:00,2023-08-11T17:00:00Z,Helsingor,Aalborg,0:0,1:1,1,1,2,D,54,"54,61"
+denmark2,1st Division,Denmark,2023-2024,2023-08-11,17:00,2023-08-11T17:00:00Z,Koge,B.93,1:2,1:7,1,7,8,A,3,"3,24,41,51,55,81,85,87"
+denmark2,1st Division,Denmark,2023-2024,2023-08-12,11:30,2023-08-12T11:30:00Z,Sonderjyske,Horsens,2:0,5:0,5,0,5,H,20,"20,39,52,57,89"
+denmark2,1st Division,Denmark,2023-2024,2023-08-13,13:00,2023-08-13T13:00:00Z,Hobro,Vendsyssel,0:0,0:1,0,1,1,A,90,90
+denmark2,1st Division,Denmark,2023-2024,2023-08-13,11:00,2023-08-13T11:00:00Z,Naestved,Kolding IF,0:1,1:2,1,2,3,A,1,"1,94,95"
+denmark2,1st Division,Denmark,2023-2024,2023-08-18,17:00,2023-08-18T17:00:00Z,B.93,Fredericia,0:0,0:5,0,5,5,A,55,"55,57,80,91,95"
+denmark2,1st Division,Denmark,2023-2024,2023-08-18,16:30,2023-08-18T16:30:00Z,Aalborg,Naestved,1:1,1:1,1,1,2,D,30,"30,42"
+denmark2,1st Division,Denmark,2023-2024,2023-08-18,17:00,2023-08-18T17:00:00Z,Kolding IF,Sonderjyske,0:0,1:3,1,3,4,A,53,"53,59,62,83"
+denmark2,1st Division,Denmark,2023-2024,2023-08-18,17:00,2023-08-18T17:00:00Z,Horsens,Helsingor,2:0,3:1,3,1,4,H,11,"11,17,92,97"
+denmark2,1st Division,Denmark,2023-2024,2023-08-19,11:00,2023-08-19T11:00:00Z,Hillerod,Vendsyssel,1:0,2:0,2,0,2,H,14,"14,63"
+denmark2,1st Division,Denmark,2023-2024,2023-08-20,11:00,2023-08-20T11:00:00Z,Koge,Hobro,0:0,0:2,0,2,2,A,73,"73,77"
+denmark2,1st Division,Denmark,2023-2024,2023-08-22,17:00,2023-08-22T17:00:00Z,Fredericia,Horsens,1:0,2:0,2,0,2,H,14,"14,83"
+denmark2,1st Division,Denmark,2023-2024,2023-08-22,17:00,2023-08-22T17:00:00Z,Naestved,B.93,0:1,0:1,0,1,1,A,8,8
+denmark2,1st Division,Denmark,2023-2024,2023-08-23,17:00,2023-08-23T17:00:00Z,Helsingor,Hillerod,0:2,1:6,1,6,7,A,23,"23,45,48,67,73,89,94"
+denmark2,1st Division,Denmark,2023-2024,2023-08-23,17:00,2023-08-23T17:00:00Z,Sonderjyske,Koge,2:0,4:0,4,0,4,H,16,"16,19,59,76"
+denmark2,1st Division,Denmark,2023-2024,2023-08-23,17:00,2023-08-23T17:00:00Z,Vendsyssel,Kolding IF,1:0,2:1,2,1,3,H,11,"11,78,85"
+denmark2,1st Division,Denmark,2023-2024,2023-08-24,17:00,2023-08-24T17:00:00Z,Hobro,Aalborg,1:1,1:2,1,2,3,A,1,"1,41,91"
+denmark2,1st Division,Denmark,2023-2024,2023-08-25,17:00,2023-08-25T17:00:00Z,Horsens,Naestved,1:0,3:0,3,0,3,H,24,"24,52,61"
+denmark2,1st Division,Denmark,2023-2024,2023-08-26,11:00,2023-08-26T11:00:00Z,B.93,Vendsyssel,0:3,0:5,0,5,5,A,24,"24,42,43,57,90"
+denmark2,1st Division,Denmark,2023-2024,2023-08-26,12:00,2023-08-26T12:00:00Z,Kolding IF,Helsingor,2:0,4:0,4,0,4,H,6,"6,13,56,73"
+denmark2,1st Division,Denmark,2023-2024,2023-08-27,13:00,2023-08-27T13:00:00Z,Aalborg,Hillerod,1:0,3:0,3,0,3,H,23,"23,83,86"
+denmark2,1st Division,Denmark,2023-2024,2023-08-27,11:00,2023-08-27T11:00:00Z,Koge,Fredericia,0:0,0:0,0,0,0,D,,
+denmark2,1st Division,Denmark,2023-2024,2023-08-28,16:30,2023-08-28T16:30:00Z,Hobro,Sonderjyske,1:1,1:2,1,2,3,A,24,"24,38,53"
+denmark2,1st Division,Denmark,2023-2024,2023-09-01,17:00,2023-09-01T17:00:00Z,Hillerod,Sonderjyske,1:0,2:2,2,2,4,D,30,"30,58,73,89"
+denmark2,1st Division,Denmark,2023-2024,2023-09-01,17:00,2023-09-01T17:00:00Z,Horsens,B.93,0:0,0:0,0,0,0,D,,
+denmark2,1st Division,Denmark,2023-2024,2023-09-01,17:00,2023-09-01T17:00:00Z,Vendsyssel,Fredericia,0:0,0:2,0,2,2,A,66,"66,92"
+denmark2,1st Division,Denmark,2023-2024,2023-09-03,12:00,2023-09-03T12:00:00Z,Helsingor,Hobro,0:2,1:3,1,3,4,A,9,"9,34,48,82"
+denmark2,1st Division,Denmark,2023-2024,2023-09-03,13:00,2023-09-03T13:00:00Z,Aalborg,Kolding IF,1:0,3:1,3,1,4,H,8,"8,48,52,79"
+denmark2,1st Division,Denmark,2023-2024,2023-09-04,17:00,2023-09-04T17:00:00Z,Naestved,Koge,2:1,3:3,3,3,6,D,11,"11,16,40,59,68,86"
+denmark2,1st Division,Denmark,2023-2024,2023-09-14,17:00,2023-09-14T17:00:00Z,Koge,Kolding IF,0:0,0:1,0,1,1,A,55,55
+denmark2,1st Division,Denmark,2023-2024,2023-09-15,17:00,2023-09-15T17:00:00Z,Hillerod,B.93,0:0,0:1,0,1,1,A,71,71
+denmark2,1st Division,Denmark,2023-2024,2023-09-15,17:00,2023-09-15T17:00:00Z,Sonderjyske,Aalborg,1:0,1:1,1,1,2,D,46,"46,52"
+denmark2,1st Division,Denmark,2023-2024,2023-09-15,17:00,2023-09-15T17:00:00Z,Hobro,Horsens,0:0,0:1,0,1,1,A,93,93
+denmark2,1st Division,Denmark,2023-2024,2023-09-17,12:00,2023-09-17T12:00:00Z,Fredericia,Helsingor,0:0,0:0,0,0,0,D,,
+denmark2,1st Division,Denmark,2023-2024,2023-09-17,13:00,2023-09-17T13:00:00Z,Vendsyssel,Naestved,1:1,1:1,1,1,2,D,19,"19,24"
+denmark2,1st Division,Denmark,2023-2024,2023-09-22,17:00,2023-09-22T17:00:00Z,Kolding IF,Fredericia,0:1,1:2,1,2,3,A,31,"31,54,83"
+denmark2,1st Division,Denmark,2023-2024,2023-09-22,17:00,2023-09-22T17:00:00Z,B.93,Hobro,0:0,1:2,1,2,3,A,60,"60,78,87"
+denmark2,1st Division,Denmark,2023-2024,2023-09-22,17:00,2023-09-22T17:00:00Z,Aalborg,Koge,1:0,2:0,2,0,2,H,38,"38,91"
+denmark2,1st Division,Denmark,2023-2024,2023-09-23,11:00,2023-09-23T11:00:00Z,Horsens,Vendsyssel,2:0,3:1,3,1,4,H,25,"25,44,50,77"
+denmark2,1st Division,Denmark,2023-2024,2023-09-24,11:00,2023-09-24T11:00:00Z,Naestved,Hillerod,1:0,2:2,2,2,4,D,47,"47,54,61,73"
+denmark2,1st Division,Denmark,2023-2024,2023-09-24,12:00,2023-09-24T12:00:00Z,Helsingor,Sonderjyske,0:2,3:4,3,4,7,A,6,"6,39,47,49,52,67,72"
+denmark2,1st Division,Denmark,2023-2024,2023-09-29,17:00,2023-09-29T17:00:00Z,Vendsyssel,Aalborg,1:1,1:3,1,3,4,A,10,"10,40,58,73"
+denmark2,1st Division,Denmark,2023-2024,2023-09-29,17:00,2023-09-29T17:00:00Z,Hillerod,Horsens,0:0,0:0,0,0,0,D,,
+denmark2,1st Division,Denmark,2023-2024,2023-09-30,12:00,2023-09-30T12:00:00Z,Sonderjyske,B.93,3:0,4:0,4,0,4,H,11,"11,15,39,91"
+denmark2,1st Division,Denmark,2023-2024,2023-10-01,11:00,2023-10-01T11:00:00Z,Koge,Helsingor,0:0,1:0,1,0,1,H,80,80
+denmark2,1st Division,Denmark,2023-2024,2023-10-01,15:00,2023-10-01T15:00:00Z,Hobro,Kolding IF,1:1,2:3,2,3,5,A,28,"28,46,58,65,96"
+denmark2,1st Division,Denmark,2023-2024,2023-10-01,12:00,2023-10-01T12:00:00Z,Fredericia,Naestved,1:0,4:1,4,1,5,H,46,"46,48,77,79,87"
+denmark2,1st Division,Denmark,2023-2024,2023-10-06,17:00,2023-10-06T17:00:00Z,Horsens,Aalborg,0:2,1:4,1,4,5,A,8,"8,23,54,73,86"
+denmark2,1st Division,Denmark,2023-2024,2023-10-06,16:30,2023-10-06T16:30:00Z,Fredericia,Sonderjyske,1:0,1:2,1,2,3,A,17,"17,76,84"
+denmark2,1st Division,Denmark,2023-2024,2023-10-06,17:00,2023-10-06T17:00:00Z,B.93,Hillerod,0:0,0:3,0,3,3,A,52,"52,95,97"
+denmark2,1st Division,Denmark,2023-2024,2023-10-07,13:00,2023-10-07T13:00:00Z,Kolding IF,Koge,0:0,3:1,3,1,4,H,49,"49,62,85,88"
+denmark2,1st Division,Denmark,2023-2024,2023-10-08,11:00,2023-10-08T11:00:00Z,Naestved,Hobro,0:0,1:0,1,0,1,H,50,50
+denmark2,1st Division,Denmark,2023-2024,2023-10-09,17:00,2023-10-09T17:00:00Z,Helsingor,Vendsyssel,0:0,0:1,0,1,1,A,63,63
+denmark2,1st Division,Denmark,2023-2024,2023-10-19,17:00,2023-10-19T17:00:00Z,Vendsyssel,Horsens,1:0,2:1,2,1,3,H,39,"39,58,63"
+denmark2,1st Division,Denmark,2023-2024,2023-10-20,17:00,2023-10-20T17:00:00Z,Sonderjyske,Kolding IF,2:0,4:0,4,0,4,H,24,"24,39,58,87"
+denmark2,1st Division,Denmark,2023-2024,2023-10-20,17:00,2023-10-20T17:00:00Z,Hobro,Helsingor,0:0,1:0,1,0,1,H,73,73
+denmark2,1st Division,Denmark,2023-2024,2023-10-20,17:00,2023-10-20T17:00:00Z,Hillerod,Fredericia,1:0,1:1,1,1,2,D,16,"16,80"
+denmark2,1st Division,Denmark,2023-2024,2023-10-22,13:00,2023-10-22T13:00:00Z,Aalborg,B.93,1:0,2:1,2,1,3,H,30,"30,71,85"
+denmark2,1st Division,Denmark,2023-2024,2023-10-22,14:00,2023-10-22T14:00:00Z,Koge,Naestved,0:1,3:2,3,2,5,H,36,"36,61,78,91,102"
+denmark2,1st Division,Denmark,2023-2024,2023-10-27,17:00,2023-10-27T17:00:00Z,Horsens,Hillerod,1:1,1:3,1,3,4,A,14,"14,32,77,96"
+denmark2,1st Division,Denmark,2023-2024,2023-10-27,17:00,2023-10-27T17:00:00Z,Hobro,Koge,2:1,2:1,2,1,3,H,3,"3,4,29"
+denmark2,1st Division,Denmark,2023-2024,2023-10-27,17:00,2023-10-27T17:00:00Z,B.93,Sonderjyske,0:1,0:4,0,4,4,A,21,"21,49,79,85"
+denmark2,1st Division,Denmark,2023-2024,2023-10-28,16:00,2023-10-28T16:00:00Z,Helsingor,Fredericia,3:0,3:3,3,3,6,D,30,"30,38,47,67,86,95"
+denmark2,1st Division,Denmark,2023-2024,2023-10-28,11:00,2023-10-28T11:00:00Z,Kolding IF,Aalborg,0:1,0:1,0,1,1,A,44,44
+denmark2,1st Division,Denmark,2023-2024,2023-10-29,12:00,2023-10-29T12:00:00Z,Naestved,Vendsyssel,0:1,1:1,1,1,2,D,30,"30,84"
+denmark2,1st Division,Denmark,2023-2024,2023-11-03,18:00,2023-11-03T18:00:00Z,Koge,Horsens,1:2,1:4,1,4,5,A,7,"7,18,42,61,84"
+denmark2,1st Division,Denmark,2023-2024,2023-11-03,18:00,2023-11-03T18:00:00Z,Sonderjyske,Hobro,1:0,1:0,1,0,1,H,2,2
+denmark2,1st Division,Denmark,2023-2024,2023-11-04,13:00,2023-11-04T13:00:00Z,Vendsyssel,B.93,1:0,1:0,1,0,1,H,7,7
+denmark2,1st Division,Denmark,2023-2024,2023-11-05,13:00,2023-11-05T13:00:00Z,Fredericia,Kolding IF,1:0,1:0,1,0,1,H,24,24
+denmark2,1st Division,Denmark,2023-2024,2023-11-05,14:00,2023-11-05T14:00:00Z,Aalborg,Helsingor,1:1,2:2,2,2,4,D,37,"37,43,52,72"
+denmark2,1st Division,Denmark,2023-2024,2023-11-06,18:00,2023-11-06T18:00:00Z,Hillerod,Naestved,1:0,1:0,1,0,1,H,2,2
+denmark2,1st Division,Denmark,2023-2024,2023-11-10,18:00,2023-11-10T18:00:00Z,B.93,Helsingor,0:0,2:0,2,0,2,H,59,"59,80"
+denmark2,1st Division,Denmark,2023-2024,2023-11-10,18:00,2023-11-10T18:00:00Z,Koge,Sonderjyske,0:2,1:4,1,4,5,A,11,"11,30,62,72,80"
+denmark2,1st Division,Denmark,2023-2024,2023-11-10,18:00,2023-11-10T18:00:00Z,Horsens,Fredericia,1:0,1:1,1,1,2,D,12,"12,91"
+denmark2,1st Division,Denmark,2023-2024,2023-11-12,12:00,2023-11-12T12:00:00Z,Naestved,Aalborg,1:1,1:1,1,1,2,D,2,"2,20"
+denmark2,1st Division,Denmark,2023-2024,2023-11-12,13:00,2023-11-12T13:00:00Z,Kolding IF,Vendsyssel,0:1,0:1,0,1,1,A,43,43
+denmark2,1st Division,Denmark,2023-2024,2023-11-13,18:00,2023-11-13T18:00:00Z,Hobro,Hillerod,0:0,0:0,0,0,0,D,,
+denmark2,1st Division,Denmark,2023-2024,2023-11-23,18:00,2023-11-23T18:00:00Z,Fredericia,B.93,0:3,0:4,0,4,4,A,9,"9,22,27,50"
+denmark2,1st Division,Denmark,2023-2024,2023-11-24,18:00,2023-11-24T18:00:00Z,Sonderjyske,Naestved,2:1,4:1,4,1,5,H,4,"4,16,19,59,88"
+denmark2,1st Division,Denmark,2023-2024,2023-11-24,18:00,2023-11-24T18:00:00Z,Helsingor,Horsens,1:1,1:2,1,2,3,A,12,"12,14,64"
+denmark2,1st Division,Denmark,2023-2024,2023-11-25,14:30,2023-11-25T14:30:00Z,Hillerod,Kolding IF,0:1,1:3,1,3,4,A,3,"3,52,90,96"
+denmark2,1st Division,Denmark,2023-2024,2023-11-26,13:00,2023-11-26T13:00:00Z,Vendsyssel,Koge,1:0,2:0,2,0,2,H,15,"15,62"
+denmark2,1st Division,Denmark,2023-2024,2023-11-26,14:00,2023-11-26T14:00:00Z,Aalborg,Hobro,0:0,1:2,1,2,3,A,71,"71,75,81"
+denmark2,1st Division,Denmark,2023-2024,2023-12-01,18:00,2023-12-01T18:00:00Z,Horsens,Hobro,0:0,0:1,0,1,1,A,54,54
+denmark2,1st Division,Denmark,2023-2024,2023-12-01,17:30,2023-12-01T17:30:00Z,Fredericia,Vendsyssel,0:0,0:0,0,0,0,D,,
+denmark2,1st Division,Denmark,2023-2024,2023-12-02,12:00,2023-12-02T12:00:00Z,Sonderjyske,Hillerod,0:2,0:2,0,2,2,A,28,"28,46"
+denmark2,1st Division,Denmark,2023-2024,2023-12-03,14:00,2023-12-03T14:00:00Z,Koge,Aalborg,0:2,1:2,1,2,3,A,25,"25,48,51"
+denmark2,1st Division,Denmark,2023-2024,2023-12-05,17:30,2023-12-05T17:30:00Z,Kolding IF,B.93,0:0,0:1,0,1,1,A,47,47
+denmark2,1st Division,Denmark,2023-2024,2023-12-05,17:30,2023-12-05T17:30:00Z,Naestved,Helsingor,0:1,2:2,2,2,4,D,31,"31,46,72,96"
+denmark2,1st Division,Denmark,2023-2024,2024-02-23,18:00,2024-02-23T18:00:00Z,Helsingor,Koge,0:0,0:1,0,1,1,A,56,56
+denmark2,1st Division,Denmark,2023-2024,2024-02-23,18:00,2024-02-23T18:00:00Z,Vendsyssel,Hillerod,1:2,4:4,4,4,8,D,6,"6,15,43,52,55,65,91,95"
+denmark2,1st Division,Denmark,2023-2024,2024-02-23,18:00,2024-02-23T18:00:00Z,Horsens,Kolding IF,0:0,1:2,1,2,3,A,59,"59,74,81"
+denmark2,1st Division,Denmark,2023-2024,2024-02-24,14:00,2024-02-24T14:00:00Z,B.93,Naestved,0:0,0:0,0,0,0,D,,
+denmark2,1st Division,Denmark,2023-2024,2024-02-24,12:00,2024-02-24T12:00:00Z,Aalborg,Sonderjyske,1:0,2:2,2,2,4,D,4,"4,51,58,78"
+denmark2,1st Division,Denmark,2023-2024,2024-02-25,14:00,2024-02-25T14:00:00Z,Hobro,Fredericia,0:1,0:2,0,2,2,A,39,"39,50"
+denmark2,1st Division,Denmark,2023-2024,2024-03-01,18:00,2024-03-01T18:00:00Z,Hillerod,Helsingor,2:1,4:2,4,2,6,H,7,"7,17,20,55,84,91"
+denmark2,1st Division,Denmark,2023-2024,2024-03-01,17:30,2024-03-01T17:30:00Z,Fredericia,Aalborg,1:2,2:3,2,3,5,A,3,"3,17,27,50,66"
+denmark2,1st Division,Denmark,2023-2024,2024-03-02,14:00,2024-03-02T14:00:00Z,B.93,Koge,1:1,3:1,3,1,4,H,23,"23,24,54,57"
+denmark2,1st Division,Denmark,2023-2024,2024-03-02,14:00,2024-03-02T14:00:00Z,Sonderjyske,Vendsyssel,0:1,0:3,0,3,3,A,3,"3,87,92"
+denmark2,1st Division,Denmark,2023-2024,2024-03-02,12:00,2024-03-02T12:00:00Z,Kolding IF,Hobro,0:0,3:1,3,1,4,H,58,"58,68,77,84"
+denmark2,1st Division,Denmark,2023-2024,2024-03-03,12:00,2024-03-03T12:00:00Z,Naestved,Horsens,0:0,1:1,1,1,2,D,47,"47,66"
+denmark2,1st Division,Denmark,2023-2024,2024-03-08,18:00,2024-03-08T18:00:00Z,Helsingor,Kolding IF,1:1,1:1,1,1,2,D,8,"8,23"
+denmark2,1st Division,Denmark,2023-2024,2024-03-08,17:30,2024-03-08T17:30:00Z,Hobro,B.93,1:0,1:1,1,1,2,D,13,"13,62"
+denmark2,1st Division,Denmark,2023-2024,2024-03-08,17:30,2024-03-08T17:30:00Z,Koge,Hillerod,0:2,0:4,0,4,4,A,5,"5,42,64,82"
+denmark2,1st Division,Denmark,2023-2024,2024-03-09,12:00,2024-03-09T12:00:00Z,Naestved,Fredericia,0:0,0:0,0,0,0,D,,
+denmark2,1st Division,Denmark,2023-2024,2024-03-09,16:00,2024-03-09T16:00:00Z,Horsens,Sonderjyske,1:2,1:4,1,4,5,A,7,"7,20,30,47,74"
+denmark2,1st Division,Denmark,2023-2024,2024-03-10,14:00,2024-03-10T14:00:00Z,Aalborg,Vendsyssel,1:1,4:3,4,3,7,H,14,"14,39,47,53,54,80,93"
+denmark2,1st Division,Denmark,2023-2024,2024-03-16,12:00,2024-03-16T12:00:00Z,B.93,Horsens,1:1,3:2,3,2,5,H,1,"1,42,55,61,89"
+denmark2,1st Division,Denmark,2023-2024,2024-03-16,12:00,2024-03-16T12:00:00Z,Sonderjyske,Helsingor,0:0,2:0,2,0,2,H,57,"57,64"
+denmark2,1st Division,Denmark,2023-2024,2024-03-16,12:00,2024-03-16T12:00:00Z,Hillerod,Aalborg,1:1,1:2,1,2,3,A,4,"4,8,86"
+denmark2,1st Division,Denmark,2023-2024,2024-03-16,12:00,2024-03-16T12:00:00Z,Fredericia,Koge,0:1,2:2,2,2,4,D,11,"11,55,70,73"
+denmark2,1st Division,Denmark,2023-2024,2024-03-16,12:00,2024-03-16T12:00:00Z,Kolding IF,Naestved,2:2,3:3,3,3,6,D,17,"17,22,29,34,53,91"
+denmark2,1st Division,Denmark,2023-2024,2024-03-16,12:00,2024-03-16T12:00:00Z,Vendsyssel,Hobro,1:1,1:1,1,1,2,D,4,"4,24"
+denmark2,1st Division,Denmark,2024-2025,2024-07-19,17:00,2024-07-19T17:00:00Z,Hvidovre IF,Koge,0:0,1:0,1,0,1,H,82,82
+denmark2,1st Division,Denmark,2024-2025,2024-07-19,17:00,2024-07-19T17:00:00Z,Vendsyssel,Roskilde,0:0,3:0,3,0,3,H,58,"58,87,93"
+denmark2,1st Division,Denmark,2024-2025,2024-07-19,17:00,2024-07-19T17:00:00Z,B.93,Kolding IF,0:0,0:0,0,0,0,D,,
+denmark2,1st Division,Denmark,2024-2025,2024-07-20,14:00,2024-07-20T14:00:00Z,Esbjerg,Odense,0:1,1:2,1,2,3,A,17,"17,59,96"
+denmark2,1st Division,Denmark,2024-2025,2024-07-21,14:00,2024-07-21T14:00:00Z,Hillerod,Hobro,1:1,2:2,2,2,4,D,14,"14,43,82,92"
+denmark2,1st Division,Denmark,2024-2025,2024-07-21,13:00,2024-07-21T13:00:00Z,Horsens,Fredericia,1:0,1:3,1,3,4,A,19,"19,48,52,81"
+denmark2,1st Division,Denmark,2024-2025,2024-07-26,17:00,2024-07-26T17:00:00Z,Hobro,Esbjerg,1:3,3:6,3,6,9,A,7,"7,25,27,40,65,77,80,81,87"
+denmark2,1st Division,Denmark,2024-2025,2024-07-26,17:00,2024-07-26T17:00:00Z,Kolding IF,Hvidovre IF,0:0,0:0,0,0,0,D,,
+denmark2,1st Division,Denmark,2024-2025,2024-07-26,17:00,2024-07-26T17:00:00Z,Horsens,Hillerod,0:0,3:2,3,2,5,H,47,"47,51,64,91,95"
+denmark2,1st Division,Denmark,2024-2025,2024-07-26,17:00,2024-07-26T17:00:00Z,Koge,Odense,0:2,0:4,0,4,4,A,37,"37,47,82,87"
+denmark2,1st Division,Denmark,2024-2025,2024-07-27,12:00,2024-07-27T12:00:00Z,Fredericia,Vendsyssel,2:1,4:2,4,2,6,H,33,"33,43,46,49,69,84"
+denmark2,1st Division,Denmark,2024-2025,2024-07-27,11:00,2024-07-27T11:00:00Z,Roskilde,B.93,1:2,1:2,1,2,3,A,7,"7,12,40"
+denmark2,1st Division,Denmark,2024-2025,2024-08-02,17:00,2024-08-02T17:00:00Z,Hobro,Koge,2:1,2:1,2,1,3,H,1,"1,27,37"
+denmark2,1st Division,Denmark,2024-2025,2024-08-02,17:00,2024-08-02T17:00:00Z,B.93,Vendsyssel,0:1,1:2,1,2,3,A,5,"5,49,76"
+denmark2,1st Division,Denmark,2024-2025,2024-08-02,17:00,2024-08-02T17:00:00Z,Hillerod,Roskilde,1:0,2:0,2,0,2,H,37,"37,77"
+denmark2,1st Division,Denmark,2024-2025,2024-08-02,17:00,2024-08-02T17:00:00Z,Kolding IF,Fredericia,0:0,1:0,1,0,1,H,46,46
+denmark2,1st Division,Denmark,2024-2025,2024-08-03,11:00,2024-08-03T11:00:00Z,Odense,Hvidovre IF,1:0,2:0,2,0,2,H,15,"15,85"
+denmark2,1st Division,Denmark,2024-2025,2024-08-04,12:00,2024-08-04T12:00:00Z,Esbjerg,Horsens,0:1,0:1,0,1,1,A,9,9
+denmark2,1st Division,Denmark,2024-2025,2024-08-09,17:00,2024-08-09T17:00:00Z,Hvidovre IF,B.93,1:0,4:0,4,0,4,H,36,"36,47,84,86"
+denmark2,1st Division,Denmark,2024-2025,2024-08-10,12:00,2024-08-10T12:00:00Z,Vendsyssel,Kolding IF,1:1,2:1,2,1,3,H,18,"18,44,86"
+denmark2,1st Division,Denmark,2024-2025,2024-08-10,12:00,2024-08-10T12:00:00Z,Roskilde,Hobro,0:1,0:2,0,2,2,A,3,"3,51"
+denmark2,1st Division,Denmark,2024-2025,2024-08-10,15:00,2024-08-10T15:00:00Z,Odense,Hillerod,0:0,1:0,1,0,1,H,63,63
+denmark2,1st Division,Denmark,2024-2025,2024-08-11,11:00,2024-08-11T11:00:00Z,Koge,Horsens,0:0,0:2,0,2,2,A,46,"46,97"
+denmark2,1st Division,Denmark,2024-2025,2024-08-11,13:00,2024-08-11T13:00:00Z,Fredericia,Esbjerg,4:0,4:0,4,0,4,H,6,"6,15,17,21"
+denmark2,1st Division,Denmark,2024-2025,2024-08-16,17:00,2024-08-16T17:00:00Z,B.93,Odense,0:3,1:3,1,3,4,A,13,"13,20,23,56"
+denmark2,1st Division,Denmark,2024-2025,2024-08-16,17:00,2024-08-16T17:00:00Z,Horsens,Kolding IF,0:1,0:1,0,1,1,A,7,7
+denmark2,1st Division,Denmark,2024-2025,2024-08-16,17:00,2024-08-16T17:00:00Z,Hillerod,Koge,2:1,4:2,4,2,6,H,9,"9,11,42,48,64,95"
+denmark2,1st Division,Denmark,2024-2025,2024-08-16,17:00,2024-08-16T17:00:00Z,Fredericia,Roskilde,3:1,3:2,3,2,5,H,8,"8,11,24,39,52"
+denmark2,1st Division,Denmark,2024-2025,2024-08-17,11:00,2024-08-17T11:00:00Z,Hobro,Hvidovre IF,0:0,1:1,1,1,2,D,64,"64,87"
+denmark2,1st Division,Denmark,2024-2025,2024-08-17,13:00,2024-08-17T13:00:00Z,Esbjerg,Vendsyssel,1:1,3:1,3,1,4,H,39,"39,44,53,56"
+denmark2,1st Division,Denmark,2024-2025,2024-08-20,16:30,2024-08-20T16:30:00Z,Koge,B.93,0:1,0:4,0,4,4,A,18,"18,55,67,76"
+denmark2,1st Division,Denmark,2024-2025,2024-08-20,16:00,2024-08-20T16:00:00Z,Roskilde,Horsens,0:0,1:2,1,2,3,A,53,"53,60,67"
+denmark2,1st Division,Denmark,2024-2025,2024-08-20,17:00,2024-08-20T17:00:00Z,Hvidovre IF,Hillerod,0:0,0:0,0,0,0,D,,
+denmark2,1st Division,Denmark,2024-2025,2024-08-21,16:30,2024-08-21T16:30:00Z,Kolding IF,Esbjerg,0:1,1:2,1,2,3,A,7,"7,48,78"
+denmark2,1st Division,Denmark,2024-2025,2024-08-21,17:00,2024-08-21T17:00:00Z,Vendsyssel,Hobro,0:1,0:3,0,3,3,A,6,"6,57,77"
+denmark2,1st Division,Denmark,2024-2025,2024-08-21,16:30,2024-08-21T16:30:00Z,Odense,Fredericia,2:0,3:0,3,0,3,H,29,"29,36,84"
+denmark2,1st Division,Denmark,2024-2025,2024-08-23,17:00,2024-08-23T17:00:00Z,B.93,Hillerod,0:0,0:0,0,0,0,D,,
+denmark2,1st Division,Denmark,2024-2025,2024-08-24,11:00,2024-08-24T11:00:00Z,Esbjerg,Koge,1:0,4:1,4,1,5,H,40,"40,57,59,86,93"
+denmark2,1st Division,Denmark,2024-2025,2024-08-24,17:00,2024-08-24T17:00:00Z,Kolding IF,Roskilde,0:0,0:0,0,0,0,D,,
+denmark2,1st Division,Denmark,2024-2025,2024-08-24,15:00,2024-08-24T15:00:00Z,Horsens,Vendsyssel,0:1,1:1,1,1,2,D,23,"23,77"
+denmark2,1st Division,Denmark,2024-2025,2024-08-25,12:00,2024-08-25T12:00:00Z,Hobro,Odense,0:1,0:3,0,3,3,A,18,"18,60,68"
+denmark2,1st Division,Denmark,2024-2025,2024-08-25,13:00,2024-08-25T13:00:00Z,Fredericia,Hvidovre IF,0:1,0:1,0,1,1,A,43,43
+denmark2,1st Division,Denmark,2024-2025,2024-08-30,17:00,2024-08-30T17:00:00Z,Odense,Vendsyssel,1:0,2:0,2,0,2,H,32,"32,95"
+denmark2,1st Division,Denmark,2024-2025,2024-08-30,17:30,2024-08-30T17:30:00Z,Hvidovre IF,Horsens,1:2,3:3,3,3,6,D,32,"32,35,45,51,76,96"
+denmark2,1st Division,Denmark,2024-2025,2024-08-30,18:00,2024-08-30T18:00:00Z,Hillerod,Kolding IF,0:1,0:3,0,3,3,A,19,"19,49,59"
+denmark2,1st Division,Denmark,2024-2025,2024-08-30,17:30,2024-08-30T17:30:00Z,Roskilde,Esbjerg,0:0,1:2,1,2,3,A,68,"68,84,94"
+denmark2,1st Division,Denmark,2024-2025,2024-09-01,11:00,2024-09-01T11:00:00Z,Koge,Fredericia,2:3,3:4,3,4,7,A,22,"22,38,47,50,52,93,97"
+denmark2,1st Division,Denmark,2024-2025,2024-09-02,17:00,2024-09-02T17:00:00Z,Hobro,B.93,0:1,0:1,0,1,1,A,19,19
+denmark2,1st Division,Denmark,2024-2025,2024-09-13,17:00,2024-09-13T17:00:00Z,Roskilde,Hvidovre IF,1:0,2:0,2,0,2,H,8,"8,81"
+denmark2,1st Division,Denmark,2024-2025,2024-09-14,15:00,2024-09-14T15:00:00Z,Horsens,Odense,1:1,2:2,2,2,4,D,22,"22,33,55,58"
+denmark2,1st Division,Denmark,2024-2025,2024-09-14,17:00,2024-09-14T17:00:00Z,Kolding IF,Koge,1:0,1:1,1,1,2,D,27,"27,59"
+denmark2,1st Division,Denmark,2024-2025,2024-09-14,12:00,2024-09-14T12:00:00Z,Vendsyssel,Hillerod,0:2,0:3,0,3,3,A,8,"8,37,76"
+denmark2,1st Division,Denmark,2024-2025,2024-09-15,12:00,2024-09-15T12:00:00Z,Esbjerg,B.93,2:0,4:3,4,3,7,H,1,"1,14,49,55,61,68,92"
+denmark2,1st Division,Denmark,2024-2025,2024-09-16,16:30,2024-09-16T16:30:00Z,Fredericia,Hobro,0:0,1:1,1,1,2,D,65,"65,86"
+denmark2,1st Division,Denmark,2024-2025,2024-09-20,16:30,2024-09-20T16:30:00Z,Hobro,Kolding IF,1:0,1:0,1,0,1,H,46,46
+denmark2,1st Division,Denmark,2024-2025,2024-09-20,17:00,2024-09-20T17:00:00Z,Koge,Vendsyssel,0:2,0:2,0,2,2,A,13,"13,18"
+denmark2,1st Division,Denmark,2024-2025,2024-09-21,11:00,2024-09-21T11:00:00Z,B.93,Horsens,1:0,1:0,1,0,1,H,25,25
+denmark2,1st Division,Denmark,2024-2025,2024-09-22,13:00,2024-09-22T13:00:00Z,Hvidovre IF,Esbjerg,1:1,3:2,3,2,5,H,26,"26,29,63,70,73"
+denmark2,1st Division,Denmark,2024-2025,2024-09-22,13:00,2024-09-22T13:00:00Z,Odense,Roskilde,2:0,3:2,3,2,5,H,29,"29,42,48,51,62"
+denmark2,1st Division,Denmark,2024-2025,2024-09-23,17:00,2024-09-23T17:00:00Z,Hillerod,Fredericia,0:1,0:3,0,3,3,A,33,"33,74,80"
+denmark2,1st Division,Denmark,2024-2025,2024-09-27,17:00,2024-09-27T17:00:00Z,Kolding IF,Odense,1:2,1:2,1,2,3,A,10,"10,16,18"
+denmark2,1st Division,Denmark,2024-2025,2024-09-28,13:00,2024-09-28T13:00:00Z,Horsens,Hobro,0:0,2:0,2,0,2,H,71,"71,78"
+denmark2,1st Division,Denmark,2024-2025,2024-09-28,12:00,2024-09-28T12:00:00Z,Vendsyssel,Hvidovre IF,0:0,0:1,0,1,1,A,56,56
+denmark2,1st Division,Denmark,2024-2025,2024-09-28,13:00,2024-09-28T13:00:00Z,Fredericia,B.93,2:0,3:0,3,0,3,H,18,"18,31,60"
+denmark2,1st Division,Denmark,2024-2025,2024-09-29,12:00,2024-09-29T12:00:00Z,Roskilde,Koge,0:1,0:2,0,2,2,A,16,"16,47"
+denmark2,1st Division,Denmark,2024-2025,2024-09-29,11:00,2024-09-29T11:00:00Z,Esbjerg,Hillerod,1:1,1:1,1,1,2,D,10,"10,24"
+denmark2,1st Division,Denmark,2024-2025,2024-10-04,17:00,2024-10-04T17:00:00Z,Hillerod,Vendsyssel,2:1,2:2,2,2,4,D,8,"8,33,35,94"
+denmark2,1st Division,Denmark,2024-2025,2024-10-04,17:00,2024-10-04T17:00:00Z,B.93,Esbjerg,0:2,0:4,0,4,4,A,17,"17,27,57,68"
+denmark2,1st Division,Denmark,2024-2025,2024-10-04,16:30,2024-10-04T16:30:00Z,Hobro,Roskilde,1:1,4:1,4,1,5,H,6,"6,14,63,74,79"
+denmark2,1st Division,Denmark,2024-2025,2024-10-04,17:00,2024-10-04T17:00:00Z,Odense,Koge,0:2,0:3,0,3,3,A,3,"3,33,64"
+denmark2,1st Division,Denmark,2024-2025,2024-10-05,13:00,2024-10-05T13:00:00Z,Fredericia,Horsens,1:0,1:2,1,2,3,A,16,"16,58,88"
+denmark2,1st Division,Denmark,2024-2025,2024-10-07,17:00,2024-10-07T17:00:00Z,Hvidovre IF,Kolding IF,0:0,0:0,0,0,0,D,,
+denmark2,1st Division,Denmark,2024-2025,2024-10-18,17:00,2024-10-18T17:00:00Z,Kolding IF,Hillerod,1:0,3:1,3,1,4,H,25,"25,54,59,61"
+denmark2,1st Division,Denmark,2024-2025,2024-10-18,17:00,2024-10-18T17:00:00Z,Koge,Hobro,3:1,4:1,4,1,5,H,2,"2,13,30,45,65"
+denmark2,1st Division,Denmark,2024-2025,2024-10-18,17:00,2024-10-18T17:00:00Z,Vendsyssel,B.93,0:0,1:2,1,2,3,A,56,"56,63,92"
+denmark2,1st Division,Denmark,2024-2025,2024-10-18,16:30,2024-10-18T16:30:00Z,Roskilde,Odense,0:2,1:5,1,5,6,A,12,"12,37,65,80,84,89"
+denmark2,1st Division,Denmark,2024-2025,2024-10-19,11:00,2024-10-19T11:00:00Z,Esbjerg,Fredericia,0:1,0:3,0,3,3,A,13,"13,56,74"
+denmark2,1st Division,Denmark,2024-2025,2024-10-20,13:00,2024-10-20T13:00:00Z,Horsens,Hvidovre IF,1:0,2:1,2,1,3,H,5,"5,53,54"
+denmark2,1st Division,Denmark,2024-2025,2024-10-25,17:00,2024-10-25T17:00:00Z,Koge,Kolding IF,0:0,0:1,0,1,1,A,72,72
+denmark2,1st Division,Denmark,2024-2025,2024-10-25,17:00,2024-10-25T17:00:00Z,Hillerod,Horsens,1:0,2:0,2,0,2,H,38,"38,55"
+denmark2,1st Division,Denmark,2024-2025,2024-10-25,17:00,2024-10-25T17:00:00Z,B.93,Roskilde,0:1,0:1,0,1,1,A,16,16
+denmark2,1st Division,Denmark,2024-2025,2024-10-26,11:00,2024-10-26T11:00:00Z,Hvidovre IF,Vendsyssel,3:0,3:1,3,1,4,H,20,"20,25,42,73"
+denmark2,1st Division,Denmark,2024-2025,2024-10-26,15:00,2024-10-26T15:00:00Z,Odense,Esbjerg,2:1,2:1,2,1,3,H,5,"5,38,46"
+denmark2,1st Division,Denmark,2024-2025,2024-10-27,14:00,2024-10-27T14:00:00Z,Hobro,Fredericia,1:1,1:4,1,4,5,A,4,"4,39,68,80,92"
+denmark2,1st Division,Denmark,2024-2025,2024-11-01,18:00,2024-11-01T18:00:00Z,Horsens,B.93,1:0,3:0,3,0,3,H,27,"27,66,73"
+denmark2,1st Division,Denmark,2024-2025,2024-11-01,18:00,2024-11-01T18:00:00Z,Hillerod,Hvidovre IF,0:0,1:0,1,0,1,H,78,78
+denmark2,1st Division,Denmark,2024-2025,2024-11-02,14:00,2024-11-02T14:00:00Z,Vendsyssel,Koge,0:1,1:1,1,1,2,D,12,"12,65"
+denmark2,1st Division,Denmark,2024-2025,2024-11-02,12:00,2024-11-02T12:00:00Z,Roskilde,Kolding IF,0:0,0:1,0,1,1,A,74,74
+denmark2,1st Division,Denmark,2024-2025,2024-11-03,14:00,2024-11-03T14:00:00Z,Fredericia,Odense,0:1,1:4,1,4,5,A,10,"10,49,55,58,74"
+denmark2,1st Division,Denmark,2024-2025,2024-11-03,13:00,2024-11-03T13:00:00Z,Esbjerg,Hobro,1:0,3:2,3,2,5,H,8,"8,57,80,86,88"
+denmark2,1st Division,Denmark,2024-2025,2024-11-08,18:00,2024-11-08T18:00:00Z,Kolding IF,Vendsyssel,0:0,0:0,0,0,0,D,,
+denmark2,1st Division,Denmark,2024-2025,2024-11-08,18:00,2024-11-08T18:00:00Z,B.93,Fredericia,0:1,0:5,0,5,5,A,2,"2,61,67,78,86"
+denmark2,1st Division,Denmark,2024-2025,2024-11-09,16:00,2024-11-09T16:00:00Z,Odense,Horsens,2:1,3:2,3,2,5,H,15,"15,25,37,55,59"
+denmark2,1st Division,Denmark,2024-2025,2024-11-10,13:00,2024-11-10T13:00:00Z,Esbjerg,Roskilde,1:0,2:0,2,0,2,H,30,"30,52"
+denmark2,1st Division,Denmark,2024-2025,2024-11-10,12:00,2024-11-10T12:00:00Z,Koge,Hvidovre IF,0:0,1:0,1,0,1,H,63,63
+denmark2,1st Division,Denmark,2024-2025,2024-11-11,18:00,2024-11-11T18:00:00Z,Hobro,Hillerod,0:2,2:2,2,2,4,D,3,"3,36,62,72"
+denmark2,1st Division,Denmark,2024-2025,2024-11-22,18:00,2024-11-22T18:00:00Z,B.93,Hobro,0:0,1:2,1,2,3,A,59,"59,63,69"
+denmark2,1st Division,Denmark,2024-2025,2024-11-22,18:00,2024-11-22T18:00:00Z,Hvidovre IF,Roskilde,0:0,2:0,2,0,2,H,78,"78,83"
+denmark2,1st Division,Denmark,2024-2025,2024-11-24,14:00,2024-11-24T14:00:00Z,Fredericia,Kolding IF,0:0,1:0,1,0,1,H,90,90
+denmark2,1st Division,Denmark,2024-2025,2024-11-24,14:00,2024-11-24T14:00:00Z,Horsens,Koge,0:0,0:0,0,0,0,D,,
+denmark2,1st Division,Denmark,2024-2025,2024-11-24,15:00,2024-11-24T15:00:00Z,Hillerod,Esbjerg,0:2,1:2,1,2,3,A,16,"16,26,69"
+denmark2,1st Division,Denmark,2024-2025,2024-11-25,17:30,2024-11-25T17:30:00Z,Vendsyssel,Odense,1:1,1:1,1,1,2,D,34,"34,49"
+denmark2,1st Division,Denmark,2024-2025,2024-11-29,18:00,2024-11-29T18:00:00Z,Kolding IF,Horsens,0:0,1:2,1,2,3,A,75,"75,76,94"
+denmark2,1st Division,Denmark,2024-2025,2024-11-29,18:00,2024-11-29T18:00:00Z,Hvidovre IF,Hobro,1:0,1:0,1,0,1,H,28,28
+denmark2,1st Division,Denmark,2024-2025,2024-11-30,12:00,2024-11-30T12:00:00Z,Roskilde,Fredericia,0:0,0:2,0,2,2,A,47,"47,56"
+denmark2,1st Division,Denmark,2024-2025,2024-12-01,13:00,2024-12-01T13:00:00Z,Vendsyssel,Esbjerg,1:0,2:0,2,0,2,H,32,"32,70"
+denmark2,1st Division,Denmark,2024-2025,2024-12-01,14:00,2024-12-01T14:00:00Z,Odense,B.93,2:2,3:3,3,3,6,D,18,"18,24,33,40,48,77"
+denmark2,1st Division,Denmark,2024-2025,2024-12-02,17:30,2024-12-02T17:30:00Z,Koge,Hillerod,1:1,1:5,1,5,6,A,40,"40,42,48,53,68,83"
+denmark2,1st Division,Denmark,2024-2025,2025-02-21,17:30,2025-02-21T17:30:00Z,Hobro,Vendsyssel,0:0,1:0,1,0,1,H,63,63
+denmark2,1st Division,Denmark,2024-2025,2025-02-21,18:00,2025-02-21T18:00:00Z,Hillerod,Odense,1:0,1:1,1,1,2,D,28,"28,67"
+denmark2,1st Division,Denmark,2024-2025,2025-02-21,18:00,2025-02-21T18:00:00Z,B.93,Hvidovre IF,2:1,4:2,4,2,6,H,11,"11,23,27,61,77,86"
+denmark2,1st Division,Denmark,2024-2025,2025-02-22,12:00,2025-02-22T12:00:00Z,Esbjerg,Kolding IF,0:1,0:1,0,1,1,A,23,23
+denmark2,1st Division,Denmark,2024-2025,2025-02-23,14:00,2025-02-23T14:00:00Z,Fredericia,Koge,1:1,1:2,1,2,3,A,21,"21,38,96"
+denmark2,1st Division,Denmark,2024-2025,2025-02-23,14:00,2025-02-23T14:00:00Z,Horsens,Roskilde,0:0,1:2,1,2,3,A,53,"53,69,72"
+denmark2,1st Division,Denmark,2024-2025,2025-02-27,18:00,2025-02-27T18:00:00Z,Hvidovre IF,Fredericia,0:0,1:0,1,0,1,H,68,68
+denmark2,1st Division,Denmark,2024-2025,2025-02-28,17:30,2025-02-28T17:30:00Z,Koge,Esbjerg,0:0,0:2,0,2,2,A,51,"51,65"
+denmark2,1st Division,Denmark,2024-2025,2025-02-28,18:00,2025-02-28T18:00:00Z,Vendsyssel,Horsens,1:1,3:4,3,4,7,A,3,"3,28,52,60,74,80,91"
+denmark2,1st Division,Denmark,2024-2025,2025-03-01,13:00,2025-03-01T13:00:00Z,Kolding IF,B.93,1:0,3:0,3,0,3,H,3,"3,95,98"
+denmark2,1st Division,Denmark,2024-2025,2025-03-01,13:00,2025-03-01T13:00:00Z,Roskilde,Hillerod,1:2,1:2,1,2,3,A,7,"7,34,46"
+denmark2,1st Division,Denmark,2024-2025,2025-03-02,14:00,2025-03-02T14:00:00Z,Odense,Hobro,1:0,1:1,1,1,2,D,39,"39,62"
+denmark2,1st Division,Denmark,2024-2025,2025-03-07,18:00,2025-03-07T18:00:00Z,B.93,Koge,1:1,1:1,1,1,2,D,15,"15,27"
+denmark2,1st Division,Denmark,2024-2025,2025-03-07,18:00,2025-03-07T18:00:00Z,Fredericia,Hillerod,0:1,0:2,0,2,2,A,2,"2,75"
+denmark2,1st Division,Denmark,2024-2025,2025-03-08,14:00,2025-03-08T14:00:00Z,Odense,Kolding IF,0:0,1:1,1,1,2,D,80,"80,91"
+denmark2,1st Division,Denmark,2024-2025,2025-03-08,12:00,2025-03-08T12:00:00Z,Hobro,Horsens,1:2,1:3,1,3,4,A,1,"1,27,32,50"
+denmark2,1st Division,Denmark,2024-2025,2025-03-09,13:00,2025-03-09T13:00:00Z,Esbjerg,Hvidovre IF,0:0,0:1,0,1,1,A,82,82
+denmark2,1st Division,Denmark,2024-2025,2025-03-09,13:00,2025-03-09T13:00:00Z,Roskilde,Vendsyssel,2:0,3:1,3,1,4,H,6,"6,30,48,84"
+denmark2,1st Division,Denmark,2024-2025,2025-03-14,18:00,2025-03-14T18:00:00Z,Hillerod,B.93,1:1,1:1,1,1,2,D,5,"5,11"
+denmark2,1st Division,Denmark,2024-2025,2025-03-14,18:00,2025-03-14T18:00:00Z,Koge,Roskilde,0:1,2:1,2,1,3,H,7,"7,74,80"
+denmark2,1st Division,Denmark,2024-2025,2025-03-14,18:00,2025-03-14T18:00:00Z,Vendsyssel,Fredericia,0:0,0:1,0,1,1,A,93,93
+denmark2,1st Division,Denmark,2024-2025,2025-03-14,18:00,2025-03-14T18:00:00Z,Kolding IF,Hobro,1:0,1:0,1,0,1,H,32,32
+denmark2,1st Division,Denmark,2024-2025,2025-03-14,18:00,2025-03-14T18:00:00Z,Hvidovre IF,Odense,0:0,0:0,0,0,0,D,,
+denmark2,1st Division,Denmark,2024-2025,2025-03-14,18:00,2025-03-14T18:00:00Z,Horsens,Esbjerg,1:0,2:1,2,1,3,H,17,"17,63,72"
+denmark2,1st Division,Denmark,2025-2026,2025-07-18,16:30,2025-07-18T16:30:00Z,Koge,Hobro,1:0,2:0,2,0,2,H,27,"27,58"
+denmark2,1st Division,Denmark,2025-2026,2025-07-18,17:00,2025-07-18T17:00:00Z,Hvidovre IF,B.93,1:1,1:1,1,1,2,D,27,"27,31"
+denmark2,1st Division,Denmark,2025-2026,2025-07-19,12:00,2025-07-19T12:00:00Z,Hillerod,Middelfart,1:1,2:1,2,1,3,H,12,"12,22,67"
+denmark2,1st Division,Denmark,2025-2026,2025-07-19,12:00,2025-07-19T12:00:00Z,Kolding IF,Aalborg,0:0,1:0,1,0,1,H,55,55
+denmark2,1st Division,Denmark,2025-2026,2025-07-19,14:00,2025-07-19T14:00:00Z,Horsens,Aarhus Fremad,0:0,0:0,0,0,0,D,,
+denmark2,1st Division,Denmark,2025-2026,2025-07-20,13:00,2025-07-20T13:00:00Z,Esbjerg,Lyngby,0:1,0:2,0,2,2,A,29,"29,88"
+denmark2,1st Division,Denmark,2025-2026,2025-07-25,16:30,2025-07-25T16:30:00Z,Koge,Aarhus Fremad,1:0,2:1,2,1,3,H,4,"4,61,95"
+denmark2,1st Division,Denmark,2025-2026,2025-07-25,17:00,2025-07-25T17:00:00Z,Horsens,Kolding IF,0:1,2:1,2,1,3,H,34,"34,48,53"
+denmark2,1st Division,Denmark,2025-2026,2025-07-25,17:00,2025-07-25T17:00:00Z,Lyngby,B.93,0:1,1:1,1,1,2,D,32,"32,71"
+denmark2,1st Division,Denmark,2025-2026,2025-07-26,12:00,2025-07-26T12:00:00Z,Hillerod,Aalborg,1:2,2:2,2,2,4,D,14,"14,35,44,93"
+denmark2,1st Division,Denmark,2025-2026,2025-07-26,12:00,2025-07-26T12:00:00Z,Esbjerg,Hvidovre IF,1:1,2:1,2,1,3,H,8,"8,10,58"
+denmark2,1st Division,Denmark,2025-2026,2025-07-27,12:00,2025-07-27T12:00:00Z,Hobro,Middelfart,0:0,0:0,0,0,0,D,,
+denmark2,1st Division,Denmark,2025-2026,2025-08-01,17:00,2025-08-01T17:00:00Z,Aalborg,Hobro,0:1,1:1,1,1,2,D,17,"17,64"
+denmark2,1st Division,Denmark,2025-2026,2025-08-01,17:00,2025-08-01T17:00:00Z,B.93,Hillerod,1:2,1:2,1,2,3,A,21,"21,34,43"
+denmark2,1st Division,Denmark,2025-2026,2025-08-01,17:00,2025-08-01T17:00:00Z,Kolding IF,Koge,3:0,3:1,3,1,4,H,7,"7,33,45,51"
+denmark2,1st Division,Denmark,2025-2026,2025-08-02,12:00,2025-08-02T12:00:00Z,Aarhus Fremad,Lyngby,0:1,0:2,0,2,2,A,12,"12,89"
+denmark2,1st Division,Denmark,2025-2026,2025-08-02,12:00,2025-08-02T12:00:00Z,Middelfart,Esbjerg,0:0,0:1,0,1,1,A,60,60
+denmark2,1st Division,Denmark,2025-2026,2025-08-04,17:00,2025-08-04T17:00:00Z,Hvidovre IF,Horsens,0:0,0:0,0,0,0,D,,
+denmark2,1st Division,Denmark,2025-2026,2025-08-08,17:00,2025-08-08T17:00:00Z,Hobro,B.93,1:2,1:4,1,4,5,A,8,"8,32,35,69,70"
+denmark2,1st Division,Denmark,2025-2026,2025-08-09,14:00,2025-08-09T14:00:00Z,Esbjerg,Kolding IF,0:2,0:2,0,2,2,A,10,"10,15"
+denmark2,1st Division,Denmark,2025-2026,2025-08-09,15:00,2025-08-09T15:00:00Z,Horsens,Middelfart,1:0,2:0,2,0,2,H,43,"43,58"
+denmark2,1st Division,Denmark,2025-2026,2025-08-09,12:00,2025-08-09T12:00:00Z,Aarhus Fremad,Hillerod,2:0,3:1,3,1,4,H,8,"8,36,52,60"
+denmark2,1st Division,Denmark,2025-2026,2025-08-10,14:00,2025-08-10T14:00:00Z,Koge,Aalborg,0:1,0:2,0,2,2,A,41,"41,92"
+denmark2,1st Division,Denmark,2025-2026,2025-08-10,12:00,2025-08-10T12:00:00Z,Lyngby,Hvidovre IF,0:1,1:2,1,2,3,A,19,"19,48,79"
+denmark2,1st Division,Denmark,2025-2026,2025-08-15,17:00,2025-08-15T17:00:00Z,Hvidovre IF,Aarhus Fremad,2:0,2:0,2,0,2,H,24,"24,43"
+denmark2,1st Division,Denmark,2025-2026,2025-08-15,17:00,2025-08-15T17:00:00Z,Aalborg,Horsens,0:1,0:2,0,2,2,A,32,"32,62"
+denmark2,1st Division,Denmark,2025-2026,2025-08-15,17:00,2025-08-15T17:00:00Z,B.93,Esbjerg,1:3,1:5,1,5,6,A,6,"6,22,27,46,69,85"
+denmark2,1st Division,Denmark,2025-2026,2025-08-16,11:00,2025-08-16T11:00:00Z,Kolding IF,Lyngby,1:0,2:3,2,3,5,A,40,"40,71,78,82,87"
+denmark2,1st Division,Denmark,2025-2026,2025-08-16,12:00,2025-08-16T12:00:00Z,Hillerod,Hobro,0:1,0:2,0,2,2,A,44,"44,63"
+denmark2,1st Division,Denmark,2025-2026,2025-08-16,12:00,2025-08-16T12:00:00Z,Middelfart,Koge,1:0,2:2,2,2,4,D,43,"43,73,75,85"
+denmark2,1st Division,Denmark,2025-2026,2025-08-19,17:00,2025-08-19T17:00:00Z,Esbjerg,Aalborg,0:0,1:0,1,0,1,H,69,69
+denmark2,1st Division,Denmark,2025-2026,2025-08-19,17:00,2025-08-19T17:00:00Z,Lyngby,Hillerod,1:1,1:2,1,2,3,A,13,"13,28,78"
+denmark2,1st Division,Denmark,2025-2026,2025-08-19,17:00,2025-08-19T17:00:00Z,Hvidovre IF,Middelfart,1:2,2:2,2,2,4,D,15,"15,25,36,77"
+denmark2,1st Division,Denmark,2025-2026,2025-08-19,17:00,2025-08-19T17:00:00Z,Koge,B.93,0:0,0:1,0,1,1,A,60,60
+denmark2,1st Division,Denmark,2025-2026,2025-08-20,16:00,2025-08-20T16:00:00Z,Aarhus Fremad,Kolding IF,0:1,2:2,2,2,4,D,34,"34,61,87,90"
+denmark2,1st Division,Denmark,2025-2026,2025-08-20,16:00,2025-08-20T16:00:00Z,Hobro,Horsens,0:0,0:1,0,1,1,A,86,86
+denmark2,1st Division,Denmark,2025-2026,2025-08-22,17:00,2025-08-22T17:00:00Z,Aalborg,Hvidovre IF,1:0,4:0,4,0,4,H,1,"1,64,84,93"
+denmark2,1st Division,Denmark,2025-2026,2025-08-23,12:00,2025-08-23T12:00:00Z,B.93,Kolding IF,0:1,0:1,0,1,1,A,46,46
+denmark2,1st Division,Denmark,2025-2026,2025-08-23,12:00,2025-08-23T12:00:00Z,Hillerod,Koge,3:0,3:1,3,1,4,H,3,"3,23,43,48"
+denmark2,1st Division,Denmark,2025-2026,2025-08-23,12:00,2025-08-23T12:00:00Z,Middelfart,Aarhus Fremad,1:1,2:2,2,2,4,D,13,"13,27,84,92"
+denmark2,1st Division,Denmark,2025-2026,2025-08-23,11:00,2025-08-23T11:00:00Z,Lyngby,Horsens,0:0,0:0,0,0,0,D,,
+denmark2,1st Division,Denmark,2025-2026,2025-08-24,13:00,2025-08-24T13:00:00Z,Hobro,Esbjerg,1:0,2:0,2,0,2,H,6,"6,72"
+denmark2,1st Division,Denmark,2025-2026,2025-08-29,17:00,2025-08-29T17:00:00Z,Kolding IF,Hillerod,0:0,0:0,0,0,0,D,,
+denmark2,1st Division,Denmark,2025-2026,2025-08-29,17:00,2025-08-29T17:00:00Z,Hvidovre IF,Hobro,1:0,1:1,1,1,2,D,26,"26,94"
+denmark2,1st Division,Denmark,2025-2026,2025-08-29,16:00,2025-08-29T16:00:00Z,Aarhus Fremad,Aalborg,4:0,5:1,5,1,6,H,24,"24,29,35,40,68,77"
+denmark2,1st Division,Denmark,2025-2026,2025-08-30,12:00,2025-08-30T12:00:00Z,Middelfart,Lyngby,0:2,2:2,2,2,4,D,25,"25,28,79,86"
+denmark2,1st Division,Denmark,2025-2026,2025-08-31,13:00,2025-08-31T13:00:00Z,Horsens,B.93,1:0,1:2,1,2,3,A,5,"5,49,91"
+denmark2,1st Division,Denmark,2025-2026,2025-09-01,17:00,2025-09-01T17:00:00Z,Esbjerg,Koge,2:0,3:2,3,2,5,H,9,"9,27,53,72,81"
+denmark2,1st Division,Denmark,2025-2026,2025-09-11,17:00,2025-09-11T17:00:00Z,Hobro,Lyngby,1:1,1:4,1,4,5,A,12,"12,13,71,84,95"
+denmark2,1st Division,Denmark,2025-2026,2025-09-12,17:00,2025-09-12T17:00:00Z,B.93,Aarhus Fremad,1:1,1:3,1,3,4,A,29,"29,33,50,60"
+denmark2,1st Division,Denmark,2025-2026,2025-09-13,12:00,2025-09-13T12:00:00Z,Kolding IF,Hvidovre IF,0:1,0:1,0,1,1,A,44,44
+denmark2,1st Division,Denmark,2025-2026,2025-09-13,11:00,2025-09-13T11:00:00Z,Koge,Horsens,0:0,1:0,1,0,1,H,57,57
+denmark2,1st Division,Denmark,2025-2026,2025-09-14,12:00,2025-09-14T12:00:00Z,Hillerod,Esbjerg,2:0,3:0,3,0,3,H,4,"4,17,49"
+denmark2,1st Division,Denmark,2025-2026,2025-09-14,13:00,2025-09-14T13:00:00Z,Aalborg,Middelfart,0:0,4:0,4,0,4,H,50,"50,73,82,94"
+denmark2,1st Division,Denmark,2025-2026,2025-09-20,12:00,2025-09-20T12:00:00Z,Middelfart,Kolding IF,0:0,1:0,1,0,1,H,77,77
+denmark2,1st Division,Denmark,2025-2026,2025-09-20,11:00,2025-09-20T11:00:00Z,Aarhus Fremad,Hobro,2:0,3:0,3,0,3,H,4,"4,22,73"
+denmark2,1st Division,Denmark,2025-2026,2025-09-20,13:00,2025-09-20T13:00:00Z,Horsens,Esbjerg,1:0,1:0,1,0,1,H,17,17
+denmark2,1st Division,Denmark,2025-2026,2025-09-20,12:00,2025-09-20T12:00:00Z,Hvidovre IF,Hillerod,2:0,3:1,3,1,4,H,26,"26,42,60,80"
+denmark2,1st Division,Denmark,2025-2026,2025-09-21,13:00,2025-09-21T13:00:00Z,Lyngby,Koge,2:0,4:0,4,0,4,H,8,"8,13,49,58"
+denmark2,1st Division,Denmark,2025-2026,2025-09-21,13:00,2025-09-21T13:00:00Z,Aalborg,B.93,2:0,3:0,3,0,3,H,6,"6,22,53"
+denmark2,1st Division,Denmark,2025-2026,2025-09-27,12:00,2025-09-27T12:00:00Z,B.93,Middelfart,1:0,1:0,1,0,1,H,12,12
+denmark2,1st Division,Denmark,2025-2026,2025-09-27,12:00,2025-09-27T12:00:00Z,Hillerod,Horsens,1:0,2:1,2,1,3,H,33,"33,70,77"
+denmark2,1st Division,Denmark,2025-2026,2025-09-27,11:00,2025-09-27T11:00:00Z,Koge,Hvidovre IF,0:0,0:2,0,2,2,A,61,"61,79"
+denmark2,1st Division,Denmark,2025-2026,2025-09-27,13:30,2025-09-27T13:30:00Z,Lyngby,Aalborg,2:0,2:1,2,1,3,H,32,"32,35,46"
+denmark2,1st Division,Denmark,2025-2026,2025-09-28,13:00,2025-09-28T13:00:00Z,Esbjerg,Aarhus Fremad,0:0,1:1,1,1,2,D,60,"60,63"
+denmark2,1st Division,Denmark,2025-2026,2025-09-28,12:00,2025-09-28T12:00:00Z,Hobro,Kolding IF,1:0,2:2,2,2,4,D,20,"20,54,74,76"
+denmark2,1st Division,Denmark,2025-2026,2025-10-02,17:00,2025-10-02T17:00:00Z,Aalborg,Koge,0:0,2:1,2,1,3,H,53,"53,74,90"
+denmark2,1st Division,Denmark,2025-2026,2025-10-03,17:00,2025-10-03T17:00:00Z,Horsens,Hobro,2:2,3:3,3,3,6,D,8,"8,12,27,34,66,71"
+denmark2,1st Division,Denmark,2025-2026,2025-10-04,12:00,2025-10-04T12:00:00Z,Middelfart,Hillerod,1:1,1:2,1,2,3,A,17,"17,35,65"
+denmark2,1st Division,Denmark,2025-2026,2025-10-04,11:00,2025-10-04T11:00:00Z,Kolding IF,Esbjerg,1:0,2:1,2,1,3,H,46,"46,48,66"
+denmark2,1st Division,Denmark,2025-2026,2025-10-04,12:00,2025-10-04T12:00:00Z,Aarhus Fremad,B.93,0:0,1:2,1,2,3,A,47,"47,82,87"
+denmark2,1st Division,Denmark,2025-2026,2025-10-06,17:00,2025-10-06T17:00:00Z,Hvidovre IF,Lyngby,2:1,2:2,2,2,4,D,11,"11,17,20,49"
+denmark2,1st Division,Denmark,2025-2026,2025-10-16,16:30,2025-10-16T16:30:00Z,Esbjerg,Hobro,0:0,1:1,1,1,2,D,67,"67,93"
+denmark2,1st Division,Denmark,2025-2026,2025-10-17,16:30,2025-10-17T16:30:00Z,Koge,Kolding IF,1:0,2:1,2,1,3,H,31,"31,65,85"
+denmark2,1st Division,Denmark,2025-2026,2025-10-17,17:00,2025-10-17T17:00:00Z,B.93,Aalborg,1:0,2:2,2,2,4,D,13,"13,66,67,90"
+denmark2,1st Division,Denmark,2025-2026,2025-10-18,12:00,2025-10-18T12:00:00Z,Hillerod,Hvidovre IF,1:1,1:1,1,1,2,D,6,"6,25"
+denmark2,1st Division,Denmark,2025-2026,2025-10-18,12:00,2025-10-18T12:00:00Z,Middelfart,Horsens,0:1,0:3,0,3,3,A,35,"35,73,84"
+denmark2,1st Division,Denmark,2025-2026,2025-10-19,13:00,2025-10-19T13:00:00Z,Lyngby,Aarhus Fremad,1:1,3:3,3,3,6,D,2,"2,34,53,60,69,92"
+denmark2,1st Division,Denmark,2025-2026,2025-10-23,16:30,2025-10-23T16:30:00Z,Hvidovre IF,Koge,0:1,3:1,3,1,4,H,46,"46,53,64,94"
+denmark2,1st Division,Denmark,2025-2026,2025-10-24,17:00,2025-10-24T17:00:00Z,B.93,Horsens,1:0,1:0,1,0,1,H,43,43
+denmark2,1st Division,Denmark,2025-2026,2025-10-24,17:00,2025-10-24T17:00:00Z,Kolding IF,Middelfart,0:0,1:0,1,0,1,H,66,66
+denmark2,1st Division,Denmark,2025-2026,2025-10-25,12:00,2025-10-25T12:00:00Z,Hobro,Hillerod,1:2,1:2,1,2,3,A,2,"2,22,42"
+denmark2,1st Division,Denmark,2025-2026,2025-10-25,12:00,2025-10-25T12:00:00Z,Aalborg,Lyngby,2:0,3:2,3,2,5,H,9,"9,12,62,67,81"
+denmark2,1st Division,Denmark,2025-2026,2025-10-25,12:00,2025-10-25T12:00:00Z,Aarhus Fremad,Esbjerg,0:1,0:1,0,1,1,A,28,28
+denmark2,1st Division,Denmark,2025-2026,2025-10-31,18:00,2025-10-31T18:00:00Z,Horsens,Koge,2:1,2:3,2,3,5,A,30,"30,44,45,77,92"
+denmark2,1st Division,Denmark,2025-2026,2025-11-01,13:00,2025-11-01T13:00:00Z,Hillerod,Kolding IF,1:0,1:1,1,1,2,D,25,"25,57"
+denmark2,1st Division,Denmark,2025-2026,2025-11-01,13:00,2025-11-01T13:00:00Z,Aarhus Fremad,Hvidovre IF,0:0,0:0,0,0,0,D,,
+denmark2,1st Division,Denmark,2025-2026,2025-11-01,13:00,2025-11-01T13:00:00Z,Middelfart,Aalborg,0:1,1:2,1,2,3,A,6,"6,69,71"
+denmark2,1st Division,Denmark,2025-2026,2025-11-02,16:00,2025-11-02T16:00:00Z,Esbjerg,B.93,2:1,3:2,3,2,5,H,7,"7,36,44,66,92"
+denmark2,1st Division,Denmark,2025-2026,2025-11-02,14:00,2025-11-02T14:00:00Z,Lyngby,Hobro,2:0,3:0,3,0,3,H,24,"24,29,81"
+denmark2,1st Division,Denmark,2025-2026,2025-11-07,18:00,2025-11-07T18:00:00Z,Kolding IF,Horsens,1:3,1:3,1,3,4,A,10,"10,19,24,41"
+denmark2,1st Division,Denmark,2025-2026,2025-11-07,17:00,2025-11-07T17:00:00Z,Hobro,Aarhus Fremad,0:0,2:0,2,0,2,H,46,"46,85"
+denmark2,1st Division,Denmark,2025-2026,2025-11-07,17:30,2025-11-07T17:30:00Z,Koge,Hillerod,0:0,1:1,1,1,2,D,60,"60,79"
+denmark2,1st Division,Denmark,2025-2026,2025-11-08,13:00,2025-11-08T13:00:00Z,B.93,Lyngby,0:1,0:3,0,3,3,A,8,"8,84,90"
+denmark2,1st Division,Denmark,2025-2026,2025-11-09,12:00,2025-11-09T12:00:00Z,Hvidovre IF,Aalborg,2:0,2:2,2,2,4,D,12,"12,26,46,90"
+denmark2,1st Division,Denmark,2025-2026,2025-11-10,18:00,2025-11-10T18:00:00Z,Esbjerg,Middelfart,2:1,4:2,4,2,6,H,6,"6,15,31,61,65,67"
+denmark2,1st Division,Denmark,2025-2026,2025-11-20,17:30,2025-11-20T17:30:00Z,Hobro,Hvidovre IF,0:0,0:1,0,1,1,A,93,93
+denmark2,1st Division,Denmark,2025-2026,2025-11-21,18:00,2025-11-21T18:00:00Z,Lyngby,Esbjerg,1:0,2:0,2,0,2,H,20,"20,79"
+denmark2,1st Division,Denmark,2025-2026,2025-11-22,12:00,2025-11-22T12:00:00Z,Middelfart,B.93,1:1,2:2,2,2,4,D,26,"26,46,60,84"
+denmark2,1st Division,Denmark,2025-2026,2025-11-22,13:00,2025-11-22T13:00:00Z,Aalborg,Kolding IF,0:1,0:3,0,3,3,A,25,"25,61,77"
+denmark2,1st Division,Denmark,2025-2026,2025-11-23,13:00,2025-11-23T13:00:00Z,Aarhus Fremad,Koge,1:1,2:2,2,2,4,D,9,"9,12,78,82"
+denmark2,1st Division,Denmark,2025-2026,2025-11-23,14:00,2025-11-23T14:00:00Z,Horsens,Hillerod,1:0,3:1,3,1,4,H,24,"24,46,53,55"
+denmark2,1st Division,Denmark,2025-2026,2025-11-28,18:00,2025-11-28T18:00:00Z,B.93,Hobro,0:0,0:1,0,1,1,A,93,93
+denmark2,1st Division,Denmark,2025-2026,2025-11-28,18:00,2025-11-28T18:00:00Z,Hillerod,Lyngby,1:0,1:0,1,0,1,H,20,20
+denmark2,1st Division,Denmark,2025-2026,2025-11-29,14:00,2025-11-29T14:00:00Z,Koge,Middelfart,1:0,1:2,1,2,3,A,34,"34,57,63"
+denmark2,1st Division,Denmark,2025-2026,2025-11-29,12:30,2025-11-29T12:30:00Z,Hvidovre IF,Esbjerg,0:2,1:3,1,3,4,A,13,"13,43,82,85"
+denmark2,1st Division,Denmark,2025-2026,2025-11-30,14:00,2025-11-30T14:00:00Z,Horsens,Aalborg,0:0,0:0,0,0,0,D,,
+denmark2,1st Division,Denmark,2025-2026,2025-11-30,14:00,2025-11-30T14:00:00Z,Kolding IF,Aarhus Fremad,1:0,1:1,1,1,2,D,18,"18,89"
+denmark2,1st Division,Denmark,2025-2026,2026-02-27,18:00,2026-02-27T18:00:00Z,Lyngby,Kolding IF,0:0,2:0,2,0,2,H,50,"50,66"
+denmark2,1st Division,Denmark,2025-2026,2026-02-27,18:00,2026-02-27T18:00:00Z,B.93,Hvidovre IF,1:2,1:3,1,3,4,A,17,"17,33,37,57"
+denmark2,1st Division,Denmark,2025-2026,2026-02-27,17:00,2026-02-27T17:00:00Z,Hobro,Koge,1:1,1:1,1,1,2,D,1,"1,33"
+denmark2,1st Division,Denmark,2025-2026,2026-02-27,18:00,2026-02-27T18:00:00Z,Aalborg,Hillerod,0:1,3:3,3,3,6,D,31,"31,62,68,70,78,90"
+denmark2,1st Division,Denmark,2025-2026,2026-02-28,12:00,2026-02-28T12:00:00Z,Esbjerg,Horsens,0:1,2:1,2,1,3,H,17,"17,51,60"
+denmark2,1st Division,Denmark,2025-2026,2026-02-28,13:00,2026-02-28T13:00:00Z,Aarhus Fremad,Middelfart,1:0,4:1,4,1,5,H,11,"11,62,75,86,87"
+denmark2,1st Division,Denmark,2025-2026,2026-03-06,18:00,2026-03-06T18:00:00Z,Kolding IF,Hobro,0:0,2:1,2,1,3,H,52,"52,65,93"
+denmark2,1st Division,Denmark,2025-2026,2026-03-06,18:00,2026-03-06T18:00:00Z,Aalborg,Aarhus Fremad,0:0,0:1,0,1,1,A,91,91
+denmark2,1st Division,Denmark,2025-2026,2026-03-06,17:30,2026-03-06T17:30:00Z,Koge,Esbjerg,0:0,0:1,0,1,1,A,79,79
+denmark2,1st Division,Denmark,2025-2026,2026-03-07,13:00,2026-03-07T13:00:00Z,Middelfart,Hvidovre IF,1:0,1:2,1,2,3,A,1,"1,67,80"
+denmark2,1st Division,Denmark,2025-2026,2026-03-07,13:00,2026-03-07T13:00:00Z,Hillerod,B.93,0:1,0:1,0,1,1,A,3,3
+denmark2,1st Division,Denmark,2025-2026,2026-03-09,18:00,2026-03-09T18:00:00Z,Horsens,Lyngby,1:2,1:3,1,3,4,A,3,"3,35,40,59"
+denmark2,1st Division,Denmark,2025-2026,2026-03-13,18:00,2026-03-13T18:00:00Z,Lyngby,Middelfart,2:1,4:1,4,1,5,H,14,"14,29,39,55,67"
+denmark2,1st Division,Denmark,2025-2026,2026-03-13,18:00,2026-03-13T18:00:00Z,B.93,Koge,1:0,2:0,2,0,2,H,19,"19,75"
+denmark2,1st Division,Denmark,2025-2026,2026-03-14,12:00,2026-03-14T12:00:00Z,Hobro,Aalborg,0:0,1:0,1,0,1,H,47,47
+denmark2,1st Division,Denmark,2025-2026,2026-03-14,13:00,2026-03-14T13:00:00Z,Aarhus Fremad,Horsens,0:0,0:0,0,0,0,D,,
+denmark2,1st Division,Denmark,2025-2026,2026-03-15,13:00,2026-03-15T13:00:00Z,Esbjerg,Hillerod,2:0,2:2,2,2,4,D,26,"26,35,47,90"
+denmark2,1st Division,Denmark,2025-2026,2026-03-15,15:00,2026-03-15T15:00:00Z,Hvidovre IF,Kolding IF,0:0,0:0,0,0,0,D,,
+denmark2,1st Division,Denmark,2025-2026,2026-03-21,12:00,2026-03-21T12:00:00Z,Koge,Lyngby,2:1,3:3,3,3,6,D,2,"2,39,41,56,57,73"
+denmark2,1st Division,Denmark,2025-2026,2026-03-21,12:00,2026-03-21T12:00:00Z,Middelfart,Hobro,0:1,0:1,0,1,1,A,25,25
+denmark2,1st Division,Denmark,2025-2026,2026-03-21,12:00,2026-03-21T12:00:00Z,Aalborg,Esbjerg,0:1,1:1,1,1,2,D,22,"22,86"
+denmark2,1st Division,Denmark,2025-2026,2026-03-21,12:00,2026-03-21T12:00:00Z,Kolding IF,B.93,2:0,3:0,3,0,3,H,22,"22,35,52"
+denmark2,1st Division,Denmark,2025-2026,2026-03-21,12:00,2026-03-21T12:00:00Z,Horsens,Hvidovre IF,0:1,0:4,0,4,4,A,4,"4,78,81,93"
+denmark2,1st Division,Denmark,2025-2026,2026-03-21,12:00,2026-03-21T12:00:00Z,Hillerod,Aarhus Fremad,0:0,1:0,1,0,1,H,49,49
+denmark2,1st Division,Denmark,2025-2026,2026-04-03,11:00,2026-04-03T11:00:00Z,Kolding IF,Esbjerg,0:1,1:1,1,1,2,D,48,"48,91"
+denmark2,1st Division,Denmark,2025-2026,2026-04-03,12:00,2026-04-03T12:00:00Z,B.93,Hobro,0:0,0:2,0,2,2,A,52,"52,68"
+denmark2,1st Division,Denmark,2025-2026,2026-04-03,13:30,2026-04-03T13:30:00Z,Hvidovre IF,Hillerod,0:0,1:1,1,1,2,D,67,"67,74"
+denmark2,1st Division,Denmark,2025-2026,2026-04-04,13:00,2026-04-04T13:00:00Z,Horsens,Lyngby,1:0,1:0,1,0,1,H,34,34
+denmark2,1st Division,Denmark,2025-2026,2026-04-04,12:00,2026-04-04T12:00:00Z,Middelfart,Aalborg,2:0,2:5,2,5,7,A,15,"15,21,50,59,67,76,78"
+denmark2,1st Division,Denmark,2025-2026,2026-04-06,13:00,2026-04-06T13:00:00Z,Koge,Aarhus Fremad,0:0,2:0,2,0,2,H,50,"50,58"
+denmark2,1st Division,Denmark,2025-2026,2026-04-10,16:30,2026-04-10T16:30:00Z,Koge,Middelfart,0:0,2:0,2,0,2,H,63,"63,90"
+denmark2,1st Division,Denmark,2025-2026,2026-04-10,16:00,2026-04-10T16:00:00Z,Hobro,Aalborg,0:1,0:1,0,1,1,A,43,43
+denmark2,1st Division,Denmark,2025-2026,2026-04-10,17:00,2026-04-10T17:00:00Z,Esbjerg,Hvidovre IF,0:0,1:0,1,0,1,H,68,68
+denmark2,1st Division,Denmark,2025-2026,2026-04-11,10:30,2026-04-11T10:30:00Z,Hillerod,Horsens,0:0,0:0,0,0,0,D,,
+denmark2,1st Division,Denmark,2025-2026,2026-04-11,12:30,2026-04-11T12:30:00Z,Lyngby,Kolding IF,1:0,3:1,3,1,4,H,31,"31,89,94,96"
+denmark2,1st Division,Denmark,2025-2026,2026-04-11,12:00,2026-04-11T12:00:00Z,Aarhus Fremad,B.93,0:0,3:1,3,1,4,H,52,"52,62,80,91"
+denmark2,1st Division,Denmark,2025-2026,2026-04-17,17:00,2026-04-17T17:00:00Z,Kolding IF,Horsens,0:0,0:1,0,1,1,A,58,58
+denmark2,1st Division,Denmark,2025-2026,2026-04-17,17:00,2026-04-17T17:00:00Z,B.93,Koge,0:1,1:2,1,2,3,A,39,"39,62,75"
+denmark2,1st Division,Denmark,2025-2026,2026-04-17,16:30,2026-04-17T16:30:00Z,Esbjerg,Hillerod,0:0,0:0,0,0,0,D,,
+denmark2,1st Division,Denmark,2025-2026,2026-04-18,11:00,2026-04-18T11:00:00Z,Lyngby,Hvidovre IF,0:1,2:1,2,1,3,H,43,"43,51,83"
+denmark2,1st Division,Denmark,2025-2026,2026-04-18,16:30,2026-04-18T16:30:00Z,Aalborg,Aarhus Fremad,3:1,3:1,3,1,4,H,8,"8,12,35,42"
+denmark2,1st Division,Denmark,2025-2026,2026-04-18,12:00,2026-04-18T12:00:00Z,Middelfart,Hobro,0:3,0:6,0,6,6,A,26,"26,32,40,47,56,82"
+denmark2,1st Division,Denmark,2025-2026,2026-04-21,18:00,2026-04-21T18:00:00Z,Hillerod,Lyngby,0:0,1:3,1,3,4,A,53,"53,63,78,79"
+denmark2,1st Division,Denmark,2025-2026,2026-04-21,17:00,2026-04-21T17:00:00Z,Hvidovre IF,Kolding IF,2:1,2:1,2,1,3,H,36,"36,38,40"
+denmark2,1st Division,Denmark,2025-2026,2026-04-21,16:00,2026-04-21T16:00:00Z,Horsens,Esbjerg,2:1,4:1,4,1,5,H,7,"7,9,11,50,62"
+denmark2,1st Division,Denmark,2025-2026,2026-04-22,16:00,2026-04-22T16:00:00Z,Aarhus Fremad,Middelfart,3:1,5:1,5,1,6,H,12,"12,15,24,39,58,76"
+denmark2,1st Division,Denmark,2025-2026,2026-04-22,16:00,2026-04-22T16:00:00Z,Hobro,Koge,0:1,1:2,1,2,3,A,25,"25,57,82"
+denmark2,1st Division,Denmark,2025-2026,2026-04-23,17:00,2026-04-23T17:00:00Z,Aalborg,B.93,1:1,3:2,3,2,5,H,14,"14,21,60,81,84"
+denmark2,1st Division,Denmark,2025-2026,2026-04-24,17:00,2026-04-24T17:00:00Z,Lyngby,Esbjerg,3:0,5:0,5,0,5,H,14,"14,34,42,67,92"
+denmark2,1st Division,Denmark,2025-2026,2026-04-25,11:00,2026-04-25T11:00:00Z,Hvidovre IF,Horsens,1:0,1:1,1,1,2,D,37,"37,84"
+denmark2,1st Division,Denmark,2025-2026,2026-04-25,12:00,2026-04-25T12:00:00Z,Hillerod,Kolding IF,1:0,2:0,2,0,2,H,13,"13,46"
+denmark2,1st Division,Denmark,2025-2026,2026-04-26,14:00,2026-04-26T14:00:00Z,Koge,Aalborg,1:1,1:1,1,1,2,D,10,"10,33"
+denmark2,1st Division,Denmark,2025-2026,2026-04-26,12:00,2026-04-26T12:00:00Z,Aarhus Fremad,Hobro,0:1,0:1,0,1,1,A,20,20
+denmark2,1st Division,Denmark,2025-2026,2026-04-26,10:00,2026-04-26T10:00:00Z,B.93,Middelfart,1:1,2:1,2,1,3,H,25,"25,47,82"
+denmark2,1st Division,Denmark,2025-2026,2026-04-30,17:00,2026-04-30T17:00:00Z,Esbjerg,Horsens,0:1,0:1,0,1,1,A,25,25
+denmark2,1st Division,Denmark,2025-2026,2026-05-01,16:30,2026-05-01T16:30:00Z,Koge,B.93,1:2,3:2,3,2,5,H,11,"11,31,42,82,86"
+denmark2,1st Division,Denmark,2025-2026,2026-05-01,17:00,2026-05-01T17:00:00Z,Aalborg,Hobro,1:0,1:1,1,1,2,D,31,"31,50"
+denmark2,1st Division,Denmark,2025-2026,2026-05-01,16:00,2026-05-01T16:00:00Z,Middelfart,Aarhus Fremad,0:0,0:1,0,1,1,A,85,85
+denmark2,1st Division,Denmark,2025-2026,2026-05-03,11:00,2026-05-03T11:00:00Z,Kolding IF,Hvidovre IF,1:0,1:1,1,1,2,D,39,"39,54"
+denmark2,1st Division,Denmark,2025-2026,2026-05-03,14:00,2026-05-03T14:00:00Z,Lyngby,Hillerod,1:1,1:2,1,2,3,A,21,"21,33,90"
+denmark2,1st Division,Denmark,2025-2026,2026-05-08,17:00,2026-05-08T17:00:00Z,Aalborg,Middelfart,0:1,1:3,1,3,4,A,11,"11,63,76,90"
+denmark2,1st Division,Denmark,2025-2026,2026-05-08,16:00,2026-05-08T16:00:00Z,Hobro,B.93,2:2,3:3,3,3,6,D,11,"11,25,38,41,49,72"
+denmark2,1st Division,Denmark,2025-2026,2026-05-09,11:00,2026-05-09T11:00:00Z,Hvidovre IF,Lyngby,0:0,0:2,0,2,2,A,59,"59,94"
+denmark2,1st Division,Denmark,2025-2026,2026-05-09,17:00,2026-05-09T17:00:00Z,Esbjerg,Kolding IF,1:0,3:0,3,0,3,H,22,"22,78,87"
+denmark2,1st Division,Denmark,2025-2026,2026-05-09,12:00,2026-05-09T12:00:00Z,Horsens,Hillerod,1:0,4:0,4,0,4,H,39,"39,48,71,91"
+denmark2,1st Division,Denmark,2025-2026,2026-05-09,12:00,2026-05-09T12:00:00Z,Aarhus Fremad,Koge,0:0,0:0,0,0,0,D,,
+denmark2,1st Division,Denmark,2025-2026,2026-05-14,11:00,2026-05-14T11:00:00Z,Hobro,Aarhus Fremad,0:1,0:3,0,3,3,A,9,"9,56,79"
+denmark2,1st Division,Denmark,2025-2026,2026-05-15,17:00,2026-05-15T17:00:00Z,B.93,Aalborg,1:1,1:1,1,1,2,D,4,"4,23"
+denmark2,1st Division,Denmark,2025-2026,2026-05-15,16:00,2026-05-15T16:00:00Z,Kolding IF,Lyngby,1:1,1:3,1,3,4,A,12,"12,38,71,80"
+denmark2,1st Division,Denmark,2025-2026,2026-05-16,11:00,2026-05-16T11:00:00Z,Hillerod,Esbjerg,0:0,1:1,1,1,2,D,57,"57,70"
+denmark2,1st Division,Denmark,2025-2026,2026-05-16,13:00,2026-05-16T13:00:00Z,Horsens,Hvidovre IF,0:1,1:1,1,1,2,D,37,"37,88"
+denmark2,1st Division,Denmark,2025-2026,2026-05-16,12:00,2026-05-16T12:00:00Z,Middelfart,Koge,0:3,0:4,0,4,4,A,24,"24,31,33,52"
+denmark2,1st Division,Denmark,2025-2026,2026-05-22,16:00,2026-05-22T16:00:00Z,Aarhus Fremad,Aalborg,1:0,5:0,5,0,5,H,44,"44,70,80,82,95"
+denmark2,1st Division,Denmark,2025-2026,2026-05-23,12:00,2026-05-23T12:00:00Z,Middelfart,B.93,2:2,2:4,2,4,6,A,1,"1,6,29,34,62,66"
+denmark2,1st Division,Denmark,2025-2026,2026-05-24,14:00,2026-05-24T14:00:00Z,Koge,Hobro,0:1,0:1,0,1,1,A,45,45
+denmark2,1st Division,Denmark,2025-2026,2026-05-25,16:00,2026-05-25T16:00:00Z,Lyngby,Horsens,0:1,0:2,0,2,2,A,36,"36,78"
+denmark2,1st Division,Denmark,2025-2026,2026-05-25,13:00,2026-05-25T13:00:00Z,Hvidovre IF,Esbjerg,0:1,1:4,1,4,5,A,29,"29,72,90,93,95"
+denmark2,1st Division,Denmark,2025-2026,2026-05-25,11:00,2026-05-25T11:00:00Z,Kolding IF,Hillerod,1:0,3:0,3,0,3,H,34,"34,53,82"
+denmark2,1st Division,Denmark,2025-2026,2026-05-30,13:00,2026-05-30T13:00:00Z,Hobro,Middelfart,3:0,3:2,3,2,5,H,24,"24,36,43,83,88"
+denmark2,1st Division,Denmark,2025-2026,2026-05-30,13:00,2026-05-30T13:00:00Z,Aalborg,Koge,1:0,1:0,1,0,1,H,4,4
+denmark2,1st Division,Denmark,2025-2026,2026-05-30,13:00,2026-05-30T13:00:00Z,B.93,Aarhus Fremad,1:2,2:2,2,2,4,D,24,"24,31,36,58"
+denmark2,1st Division,Denmark,2025-2026,2026-05-31,13:00,2026-05-31T13:00:00Z,Hillerod,Hvidovre IF,1:0,2:1,2,1,3,H,19,"19,57,92"
+denmark2,1st Division,Denmark,2025-2026,2026-05-31,13:00,2026-05-31T13:00:00Z,Horsens,Kolding IF,0:0,1:0,1,0,1,H,55,55
+denmark2,1st Division,Denmark,2025-2026,2026-05-31,13:00,2026-05-31T13:00:00Z,Esbjerg,Lyngby,0:1,2:1,2,1,3,H,47,"47,52,71"

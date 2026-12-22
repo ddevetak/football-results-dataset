@@ -1,0 +1,787 @@
+league,league_name,country,season,match_date,time,kickoff_utc,home_team,away_team,ht_result,ft_result,home_goals,away_goals,total_goals,result,first_goal_time,all_goal_times
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-07-30,17:00,2023-07-30T17:00:00Z,Vasas,Budafoki,0:1,0:1,0,1,1,A,44,44
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-07-30,17:00,2023-07-30T17:00:00Z,Pecsi MFC,Mosonmagyarovari TE,1:0,1:0,1,0,1,H,14,14
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-07-30,15:30,2023-07-30T15:30:00Z,Nyiregyhaza,Siofok,1:0,2:0,2,0,2,H,24,"24,52"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-07-30,15:30,2023-07-30T15:30:00Z,BVSC-Zuglo,Haladas,0:0,1:0,1,0,1,H,82,82
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-07-30,17:00,2023-07-30T17:00:00Z,Ajka,Soroksar,1:0,1:1,1,1,2,D,42,"42,61"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-07-30,17:00,2023-07-30T17:00:00Z,Csakvari,Honved,0:1,1:2,1,2,3,A,4,"4,47,86"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-07-30,15:30,2023-07-30T15:30:00Z,Gyirmot,Gyor,0:2,2:3,2,3,5,A,31,"31,41,54,57,71"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-07-30,17:00,2023-07-30T17:00:00Z,Kazincbarcika,Szeged,0:1,0:1,0,1,1,A,23,23
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-07-30,17:00,2023-07-30T17:00:00Z,Kozarmisleny SE,Tiszakecske,0:1,1:2,1,2,3,A,18,"18,93,96"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-08-05,18:00,2023-08-05T18:00:00Z,Szeged,Vasas,2:0,4:3,4,3,7,H,26,"26,28,60,77,80,92,94"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-08-06,15:30,2023-08-06T15:30:00Z,Soroksar,Gyirmot,1:0,1:0,1,0,1,H,5,5
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-08-06,17:00,2023-08-06T17:00:00Z,Tiszakecske,Nyiregyhaza,0:1,1:1,1,1,2,D,7,"7,57"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-08-06,17:00,2023-08-06T17:00:00Z,Gyor,BVSC-Zuglo,2:0,4:0,4,0,4,H,11,"11,28,53,86"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-08-06,15:30,2023-08-06T15:30:00Z,Budafoki,Ajka,2:0,2:0,2,0,2,H,15,"15,42"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-08-06,15:30,2023-08-06T15:30:00Z,Honved,Kozarmisleny SE,1:0,1:2,1,2,3,A,31,"31,53,71"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-08-06,15:30,2023-08-06T15:30:00Z,Mosonmagyarovari TE,Kazincbarcika,0:2,0:3,0,3,3,A,29,"29,32,54"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-08-06,17:00,2023-08-06T17:00:00Z,Siofok,Pecsi MFC,0:1,0:1,0,1,1,A,11,11
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-08-06,17:00,2023-08-06T17:00:00Z,Csakvari,Haladas,3:0,4:2,4,2,6,H,21,"21,41,46,69,71,92"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-08-13,17:00,2023-08-13T17:00:00Z,Siofok,Tiszakecske,0:1,1:1,1,1,2,D,45,"45,67"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-08-13,17:00,2023-08-13T17:00:00Z,Ajka,Szeged,0:0,0:0,0,0,0,D,,
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-08-13,15:30,2023-08-13T15:30:00Z,BVSC-Zuglo,Soroksar,0:0,1:2,1,2,3,A,62,"62,72,78"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-08-13,15:30,2023-08-13T15:30:00Z,Gyirmot,Budafoki,0:0,1:1,1,1,2,D,51,"51,58"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-08-13,17:00,2023-08-13T17:00:00Z,Kazincbarcika,Pecsi MFC,0:0,0:0,0,0,0,D,,
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-08-13,17:00,2023-08-13T17:00:00Z,Kozarmisleny SE,Haladas,0:0,2:0,2,0,2,H,59,"59,62"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-08-13,17:00,2023-08-13T17:00:00Z,Csakvari,Gyor,0:1,1:2,1,2,3,A,43,"43,54,63"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-08-13,15:30,2023-08-13T15:30:00Z,Nyiregyhaza,Honved,0:0,0:0,0,0,0,D,,
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-08-13,17:00,2023-08-13T17:00:00Z,Vasas,Mosonmagyarovari TE,3:0,5:1,5,1,6,H,12,"12,19,31,63,65,85"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-08-16,16:30,2023-08-16T16:30:00Z,Pecsi MFC,Vasas,0:0,0:0,0,0,0,D,,
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-08-16,15:30,2023-08-16T15:30:00Z,Budafoki,BVSC-Zuglo,0:0,2:0,2,0,2,H,47,"47,52"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-08-16,17:00,2023-08-16T17:00:00Z,Gyor,Kozarmisleny SE,1:0,2:1,2,1,3,H,10,"10,59,66"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-08-16,17:00,2023-08-16T17:00:00Z,Szeged,Gyirmot,0:1,1:1,1,1,2,D,4,"4,72"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-08-16,15:30,2023-08-16T15:30:00Z,Soroksar,Csakvari,0:0,2:0,2,0,2,H,52,"52,85"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-08-16,15:30,2023-08-16T15:30:00Z,Mosonmagyarovari TE,Ajka,0:2,0:2,0,2,2,A,2,"2,14"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-08-16,17:00,2023-08-16T17:00:00Z,Kazincbarcika,Siofok,0:0,1:1,1,1,2,D,49,"49,54"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-08-16,17:00,2023-08-16T17:00:00Z,Honved,Tiszakecske,1:0,2:1,2,1,3,H,10,"10,49,76"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-08-16,15:30,2023-08-16T15:30:00Z,Haladas,Nyiregyhaza,0:0,1:1,1,1,2,D,47,"47,82"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-08-19,15:30,2023-08-19T15:30:00Z,Gyirmot,Mosonmagyarovari TE,1:1,2:2,2,2,4,D,22,"22,24,51,64"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-08-19,15:30,2023-08-19T15:30:00Z,BVSC-Zuglo,Szeged,0:0,0:1,0,1,1,A,49,49
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-08-19,17:00,2023-08-19T17:00:00Z,Ajka,Pecsi MFC,0:1,0:2,0,2,2,A,21,"21,67"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-08-19,17:00,2023-08-19T17:00:00Z,Vasas,Kazincbarcika,0:1,2:2,2,2,4,D,40,"40,50,71,98"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-08-19,17:00,2023-08-19T17:00:00Z,Tiszakecske,Haladas,2:1,2:3,2,3,5,A,12,"12,35,44,82,94"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-08-19,17:00,2023-08-19T17:00:00Z,Siofok,Honved,1:1,2:1,2,1,3,H,12,"12,23,88"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-08-19,15:30,2023-08-19T15:30:00Z,Nyiregyhaza,Gyor,1:0,3:2,3,2,5,H,1,"1,67,69,75,79"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-08-19,17:00,2023-08-19T17:00:00Z,Kozarmisleny SE,Soroksar,1:1,2:1,2,1,3,H,22,"22,44,76"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-08-19,17:00,2023-08-19T17:00:00Z,Csakvari,Budafoki,0:0,0:1,0,1,1,A,64,64
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-08-27,15:30,2023-08-27T15:30:00Z,Budafoki,Kozarmisleny SE,1:1,1:2,1,2,3,A,40,"40,42,83"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-08-27,17:00,2023-08-27T17:00:00Z,Vasas,Siofok,2:0,4:0,4,0,4,H,21,"21,47,70,85"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-08-27,17:00,2023-08-27T17:00:00Z,Gyor,Tiszakecske,0:0,2:0,2,0,2,H,51,"51,91"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-08-27,17:00,2023-08-27T17:00:00Z,Kazincbarcika,Ajka,0:0,1:0,1,0,1,H,49,49
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-08-27,15:30,2023-08-27T15:30:00Z,Mosonmagyarovari TE,BVSC-Zuglo,2:2,3:3,3,3,6,D,7,"7,9,10,24,48,63"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-08-27,17:00,2023-08-27T17:00:00Z,Pecsi MFC,Gyirmot,0:0,0:0,0,0,0,D,,
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-08-27,15:30,2023-08-27T15:30:00Z,Soroksar,Nyiregyhaza,0:0,1:2,1,2,3,A,47,"47,69,80"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-08-27,17:00,2023-08-27T17:00:00Z,Szeged,Csakvari,0:0,0:2,0,2,2,A,50,"50,76"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-08-28,18:00,2023-08-28T18:00:00Z,Honved,Haladas,0:0,1:2,1,2,3,A,64,"64,79,93"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-09-03,14:00,2023-09-03T14:00:00Z,BVSC-Zuglo,Pecsi MFC,0:0,0:0,0,0,0,D,,
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-09-03,15:00,2023-09-03T15:00:00Z,Kozarmisleny SE,Szeged,1:0,1:1,1,1,2,D,46,"46,47"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-09-03,15:00,2023-09-03T15:00:00Z,Csakvari,Mosonmagyarovari TE,1:0,2:0,2,0,2,H,30,"30,55"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-09-03,15:00,2023-09-03T15:00:00Z,Ajka,Vasas,1:2,1:2,1,2,3,A,12,"12,19,32"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-09-03,14:00,2023-09-03T14:00:00Z,Gyirmot,Kazincbarcika,2:1,2:2,2,2,4,D,4,"4,21,31,55"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-09-03,14:00,2023-09-03T14:00:00Z,Honved,Gyor,1:0,2:1,2,1,3,H,8,"8,54,92"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-09-03,14:00,2023-09-03T14:00:00Z,Nyiregyhaza,Budafoki,1:0,2:0,2,0,2,H,31,"31,85"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-09-03,15:00,2023-09-03T15:00:00Z,Siofok,Haladas,1:1,1:1,1,1,2,D,5,"5,46"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-09-03,14:00,2023-09-03T14:00:00Z,Tiszakecske,Soroksar,1:0,1:0,1,0,1,H,8,8
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-09-24,14:00,2023-09-24T14:00:00Z,Mosonmagyarovari TE,Kozarmisleny SE,0:0,1:1,1,1,2,D,60,"60,93"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-09-24,15:00,2023-09-24T15:00:00Z,Kazincbarcika,BVSC-Zuglo,1:1,2:2,2,2,4,D,12,"12,32,56,77"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-09-24,17:45,2023-09-24T17:45:00Z,Gyor,Haladas,1:0,1:1,1,1,2,D,7,"7,49"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-09-24,15:00,2023-09-24T15:00:00Z,Ajka,Siofok,0:0,0:2,0,2,2,A,75,"75,93"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-09-24,15:00,2023-09-24T15:00:00Z,Pecsi MFC,Csakvari,0:0,0:1,0,1,1,A,82,82
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-09-24,15:00,2023-09-24T15:00:00Z,Vasas,Gyirmot,1:0,2:0,2,0,2,H,46,"46,69"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-09-24,15:00,2023-09-24T15:00:00Z,Szeged,Nyiregyhaza,0:0,1:1,1,1,2,D,50,"50,86"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-09-24,14:00,2023-09-24T14:00:00Z,Soroksar,Honved,1:0,1:1,1,1,2,D,39,"39,71"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-09-24,14:00,2023-09-24T14:00:00Z,Budafoki,Tiszakecske,1:0,2:1,2,1,3,H,13,"13,50,55"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-09-27,16:00,2023-09-27T16:00:00Z,Haladas,Soroksar,1:0,2:1,2,1,3,H,21,"21,72,80"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-09-27,16:00,2023-09-27T16:00:00Z,Siofok,Gyor,1:2,2:4,2,4,6,A,22,"22,28,35,64,90,94"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-09-27,14:00,2023-09-27T14:00:00Z,BVSC-Zuglo,Vasas,0:1,0:2,0,2,2,A,40,"40,54"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-09-27,16:00,2023-09-27T16:00:00Z,Csakvari,Kazincbarcika,0:0,0:0,0,0,0,D,,
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-09-27,14:00,2023-09-27T14:00:00Z,Gyirmot,Ajka,0:0,2:1,2,1,3,H,70,"70,79,81"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-09-27,16:00,2023-09-27T16:00:00Z,Kozarmisleny SE,Pecsi MFC,1:0,3:0,3,0,3,H,41,"41,56,60"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-09-27,14:00,2023-09-27T14:00:00Z,Nyiregyhaza,Mosonmagyarovari TE,1:0,2:0,2,0,2,H,20,"20,53"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-09-27,16:00,2023-09-27T16:00:00Z,Tiszakecske,Szeged,1:1,2:2,2,2,4,D,18,"18,35,48,70"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-09-28,17:45,2023-09-28T17:45:00Z,Honved,Budafoki,1:1,2:2,2,2,4,D,6,"6,7,51,93"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-10-01,15:00,2023-10-01T15:00:00Z,Kazincbarcika,Kozarmisleny SE,0:0,1:0,1,0,1,H,88,88
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-10-01,13:00,2023-10-01T13:00:00Z,Mosonmagyarovari TE,Tiszakecske,0:1,0:2,0,2,2,A,31,"31,66"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-10-01,15:00,2023-10-01T15:00:00Z,Vasas,Csakvari,0:0,1:1,1,1,2,D,67,"67,94"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-10-01,15:00,2023-10-01T15:00:00Z,Szeged,Honved,0:0,1:0,1,0,1,H,87,87
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-10-01,15:00,2023-10-01T15:00:00Z,Ajka,BVSC-Zuglo,0:1,0:1,0,1,1,A,15,15
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-10-01,13:00,2023-10-01T13:00:00Z,Budafoki,Haladas,0:0,0:1,0,1,1,A,50,50
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-10-01,13:00,2023-10-01T13:00:00Z,Gyirmot,Siofok,0:0,1:0,1,0,1,H,76,76
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-10-01,13:00,2023-10-01T13:00:00Z,Soroksar,Gyor,0:2,1:3,1,3,4,A,17,"17,45,60,68"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-10-02,18:00,2023-10-02T18:00:00Z,Pecsi MFC,Nyiregyhaza,0:0,0:4,0,4,4,A,72,"72,78,80,93"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-10-08,13:00,2023-10-08T13:00:00Z,Nyiregyhaza,Kazincbarcika,0:0,1:0,1,0,1,H,79,79
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-10-08,13:00,2023-10-08T13:00:00Z,Siofok,Soroksar,0:1,0:1,0,1,1,A,24,24
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-10-08,13:00,2023-10-08T13:00:00Z,Tiszakecske,Pecsi MFC,0:0,0:0,0,0,0,D,,
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-10-08,13:00,2023-10-08T13:00:00Z,Kozarmisleny SE,Vasas,1:1,4:3,4,3,7,H,9,"9,41,62,70,84,89,92"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-10-08,13:00,2023-10-08T13:00:00Z,Honved,Mosonmagyarovari TE,1:1,3:1,3,1,4,H,12,"12,27,56,62"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-10-08,15:00,2023-10-08T15:00:00Z,Haladas,Szeged,1:0,1:1,1,1,2,D,20,"20,55"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-10-08,15:00,2023-10-08T15:00:00Z,Gyor,Budafoki,0:1,4:1,4,1,5,H,10,"10,61,71,76,87"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-10-08,13:00,2023-10-08T13:00:00Z,Csakvari,Ajka,1:0,1:0,1,0,1,H,44,44
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-10-08,13:00,2023-10-08T13:00:00Z,BVSC-Zuglo,Gyirmot,0:0,0:3,0,3,3,A,60,"60,68,84"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-10-22,15:00,2023-10-22T15:00:00Z,Vasas,Nyiregyhaza,1:0,3:0,3,0,3,H,36,"36,66,71"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-10-22,15:00,2023-10-22T15:00:00Z,Szeged,Gyor,1:0,1:1,1,1,2,D,39,"39,53"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-10-22,15:00,2023-10-22T15:00:00Z,Pecsi MFC,Honved,0:0,0:0,0,0,0,D,,
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-10-22,11:00,2023-10-22T11:00:00Z,BVSC-Zuglo,Siofok,0:0,2:0,2,0,2,H,47,"47,72"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-10-22,11:00,2023-10-22T11:00:00Z,Mosonmagyarovari TE,Haladas,1:1,2:1,2,1,3,H,9,"9,15,91"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-10-22,11:00,2023-10-22T11:00:00Z,Kazincbarcika,Tiszakecske,1:2,2:2,2,2,4,D,1,"1,3,36,76"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-10-22,11:00,2023-10-22T11:00:00Z,Gyirmot,Csakvari,1:0,2:1,2,1,3,H,32,"32,48,91"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-10-22,11:00,2023-10-22T11:00:00Z,Budafoki,Soroksar,0:0,0:0,0,0,0,D,,
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-10-22,15:00,2023-10-22T15:00:00Z,Ajka,Kozarmisleny SE,0:2,0:3,0,3,3,A,20,"20,31,93"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-10-28,15:00,2023-10-28T15:00:00Z,Gyor,Mosonmagyarovari TE,4:0,4:0,4,0,4,H,2,"2,10,32,34"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-10-29,16:00,2023-10-29T16:00:00Z,Honved,Kazincbarcika,0:0,0:1,0,1,1,A,57,57
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-10-29,16:00,2023-10-29T16:00:00Z,Haladas,Pecsi MFC,0:0,0:1,0,1,1,A,84,84
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-10-29,12:00,2023-10-29T12:00:00Z,Csakvari,BVSC-Zuglo,0:0,0:1,0,1,1,A,94,94
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-10-29,16:00,2023-10-29T16:00:00Z,Tiszakecske,Vasas,1:0,1:2,1,2,3,A,25,"25,79,82"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-10-29,12:00,2023-10-29T12:00:00Z,Soroksar,Szeged,0:1,1:1,1,1,2,D,31,"31,63"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-10-29,12:00,2023-10-29T12:00:00Z,Siofok,Budafoki,2:0,3:1,3,1,4,H,1,"1,32,64,70"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-10-29,12:00,2023-10-29T12:00:00Z,Nyiregyhaza,Ajka,0:1,2:1,2,1,3,H,41,"41,53,70"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-10-29,16:00,2023-10-29T16:00:00Z,Kozarmisleny SE,Gyirmot,0:2,2:2,2,2,4,D,11,"11,15,64,71"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-11-05,16:00,2023-11-05T16:00:00Z,Ajka,Tiszakecske,1:0,1:0,1,0,1,H,48,48
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-11-05,12:00,2023-11-05T12:00:00Z,Mosonmagyarovari TE,Soroksar,0:1,0:2,0,2,2,A,25,"25,61"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-11-05,12:00,2023-11-05T12:00:00Z,BVSC-Zuglo,Kozarmisleny SE,0:1,0:1,0,1,1,A,15,15
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-11-05,16:00,2023-11-05T16:00:00Z,Szeged,Budafoki,0:0,1:0,1,0,1,H,85,85
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-11-05,12:00,2023-11-05T12:00:00Z,Pecsi MFC,Gyor,0:1,0:1,0,1,1,A,25,25
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-11-05,12:00,2023-11-05T12:00:00Z,Kazincbarcika,Haladas,1:1,2:2,2,2,4,D,37,"37,38,60,91"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-11-05,12:00,2023-11-05T12:00:00Z,Gyirmot,Nyiregyhaza,2:0,2:4,2,4,6,A,10,"10,34,62,69,78,88"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-11-05,16:00,2023-11-05T16:00:00Z,Csakvari,Siofok,1:0,1:0,1,0,1,H,43,43
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-11-06,19:00,2023-11-06T19:00:00Z,Vasas,Honved,0:0,3:0,3,0,3,H,50,"50,73,93"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-11-12,16:00,2023-11-12T16:00:00Z,Gyor,Kazincbarcika,0:0,2:0,2,0,2,H,52,"52,65"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-11-12,16:00,2023-11-12T16:00:00Z,Tiszakecske,Gyirmot,0:1,0:1,0,1,1,A,36,36
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-11-12,12:00,2023-11-12T12:00:00Z,Soroksar,Pecsi MFC,0:0,0:0,0,0,0,D,,
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-11-12,12:00,2023-11-12T12:00:00Z,Siofok,Szeged,0:0,0:0,0,0,0,D,,
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-11-12,12:00,2023-11-12T12:00:00Z,Nyiregyhaza,BVSC-Zuglo,1:0,2:0,2,0,2,H,25,"25,74"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-11-12,16:00,2023-11-12T16:00:00Z,Kozarmisleny SE,Csakvari,0:1,1:1,1,1,2,D,8,"8,47"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-11-12,16:00,2023-11-12T16:00:00Z,Honved,Ajka,1:0,1:0,1,0,1,H,22,22
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-11-12,16:00,2023-11-12T16:00:00Z,Haladas,Vasas,2:1,3:3,3,3,6,D,26,"26,36,43,50,54,74"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-11-12,12:00,2023-11-12T12:00:00Z,Budafoki,Mosonmagyarovari TE,0:2,2:2,2,2,4,D,10,"10,28,52,95"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-11-26,16:00,2023-11-26T16:00:00Z,Kozarmisleny SE,Siofok,4:0,7:0,7,0,7,H,17,"17,23,29,42,58,71,89"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-11-26,16:00,2023-11-26T16:00:00Z,Ajka,Haladas,0:0,3:1,3,1,4,H,53,"53,55,69,83"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-11-26,12:00,2023-11-26T12:00:00Z,Csakvari,Nyiregyhaza,0:3,1:7,1,7,8,A,4,"4,5,20,48,54,68,69,71"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-11-26,12:00,2023-11-26T12:00:00Z,Gyirmot,Honved,0:1,1:1,1,1,2,D,23,"23,58"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-11-26,12:00,2023-11-26T12:00:00Z,Kazincbarcika,Soroksar,2:1,3:1,3,1,4,H,7,"7,9,14,49"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-11-26,12:00,2023-11-26T12:00:00Z,Mosonmagyarovari TE,Szeged,0:1,0:1,0,1,1,A,6,6
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-11-26,12:00,2023-11-26T12:00:00Z,BVSC-Zuglo,Tiszakecske,0:0,0:0,0,0,0,D,,
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-11-26,12:00,2023-11-26T12:00:00Z,Pecsi MFC,Budafoki,1:0,1:0,1,0,1,H,44,44
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-11-27,19:00,2023-11-27T19:00:00Z,Vasas,Gyor,2:0,6:0,6,0,6,H,26,"26,47,51,72,79,90"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-12-03,12:00,2023-12-03T12:00:00Z,Soroksar,Vasas,0:1,1:1,1,1,2,D,26,"26,90"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-12-03,12:00,2023-12-03T12:00:00Z,Budafoki,Kazincbarcika,1:0,2:0,2,0,2,H,11,"11,88"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-12-03,12:00,2023-12-03T12:00:00Z,Siofok,Mosonmagyarovari TE,0:1,1:3,1,3,4,A,46,"46,63,74,86"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-12-03,16:00,2023-12-03T16:00:00Z,Honved,BVSC-Zuglo,0:1,1:1,1,1,2,D,3,"3,82"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-12-03,16:00,2023-12-03T16:00:00Z,Haladas,Gyirmot,0:0,1:1,1,1,2,D,73,"73,89"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-12-03,16:00,2023-12-03T16:00:00Z,Gyor,Ajka,0:0,1:0,1,0,1,H,76,76
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-12-03,16:00,2023-12-03T16:00:00Z,Szeged,Pecsi MFC,1:0,1:0,1,0,1,H,10,10
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-12-03,16:00,2023-12-03T16:00:00Z,Tiszakecske,Csakvari,0:0,1:1,1,1,2,D,65,"65,91"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-12-04,17:00,2023-12-04T17:00:00Z,Nyiregyhaza,Kozarmisleny SE,3:1,5:1,5,1,6,H,1,"1,28,32,45,62,84"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-12-10,12:00,2023-12-10T12:00:00Z,Mosonmagyarovari TE,Pecsi MFC,0:0,0:1,0,1,1,A,82,82
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-12-10,16:00,2023-12-10T16:00:00Z,Szeged,Kazincbarcika,2:0,3:0,3,0,3,H,44,"44,46,64"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-12-10,12:00,2023-12-10T12:00:00Z,Siofok,Nyiregyhaza,1:1,1:3,1,3,4,A,39,"39,40,88,93"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2023-12-10,16:00,2023-12-10T16:00:00Z,Honved,Csakvari,0:1,2:2,2,2,4,D,13,"13,56,69,88"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-02-03,13:00,2024-02-03T13:00:00Z,Kozarmisleny SE,Honved,0:1,1:2,1,2,3,A,34,"34,48,79"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-02-04,13:00,2024-02-04T13:00:00Z,Gyirmot,Soroksar,0:0,1:0,1,0,1,H,91,91
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-02-04,13:00,2024-02-04T13:00:00Z,Ajka,Budafoki,2:1,3:1,3,1,4,H,6,"6,7,35,94"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-02-04,13:00,2024-02-04T13:00:00Z,Pecsi MFC,Siofok,1:2,2:2,2,2,4,D,22,"22,29,32,88"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-02-04,13:00,2024-02-04T13:00:00Z,BVSC-Zuglo,Gyor,1:0,1:0,1,0,1,H,37,37
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-02-04,13:00,2024-02-04T13:00:00Z,Kazincbarcika,Mosonmagyarovari TE,0:0,1:0,1,0,1,H,94,94
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-02-04,16:00,2024-02-04T16:00:00Z,Haladas,Csakvari,2:2,2:2,2,2,4,D,15,"15,33,38,40"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-02-04,13:00,2024-02-04T13:00:00Z,Nyiregyhaza,Tiszakecske,2:0,2:0,2,0,2,H,33,"33,40"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-02-05,19:00,2024-02-05T19:00:00Z,Vasas,Szeged,0:0,0:0,0,0,0,D,,
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-02-11,13:00,2024-02-11T13:00:00Z,Mosonmagyarovari TE,Vasas,0:1,1:3,1,3,4,A,26,"26,50,55,65"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-02-11,16:00,2024-02-11T16:00:00Z,Tiszakecske,Siofok,1:1,1:3,1,3,4,A,15,"15,26,63,70"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-02-11,13:00,2024-02-11T13:00:00Z,Soroksar,BVSC-Zuglo,0:1,2:1,2,1,3,H,22,"22,78,86"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-02-11,13:00,2024-02-11T13:00:00Z,Pecsi MFC,Kazincbarcika,0:0,0:3,0,3,3,A,61,"61,64,67"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-02-11,16:00,2024-02-11T16:00:00Z,Szeged,Ajka,0:1,0:2,0,2,2,A,22,"22,73"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-02-11,13:00,2024-02-11T13:00:00Z,Honved,Nyiregyhaza,0:1,1:1,1,1,2,D,45,"45,46"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-02-11,16:00,2024-02-11T16:00:00Z,Haladas,Kozarmisleny SE,0:1,1:1,1,1,2,D,22,"22,85"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-02-11,13:00,2024-02-11T13:00:00Z,Gyor,Csakvari,1:1,2:1,2,1,3,H,27,"27,43,54"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-02-11,13:00,2024-02-11T13:00:00Z,Budafoki,Gyirmot,1:1,1:3,1,3,4,A,11,"11,18,52,58"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-02-14,16:00,2024-02-14T16:00:00Z,Haladas,BVSC-Zuglo,0:0,1:0,1,0,1,H,62,62
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-02-14,17:00,2024-02-14T17:00:00Z,Tiszakecske,Kozarmisleny SE,0:0,0:0,0,0,0,D,,
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-02-14,13:00,2024-02-14T13:00:00Z,Soroksar,Ajka,0:1,1:3,1,3,4,A,43,"43,59,63,94"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-02-14,15:30,2024-02-14T15:30:00Z,Gyor,Gyirmot,0:0,0:0,0,0,0,D,,
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-02-14,16:00,2024-02-14T16:00:00Z,Budafoki,Vasas,0:0,0:0,0,0,0,D,,
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-02-18,13:00,2024-02-18T13:00:00Z,BVSC-Zuglo,Budafoki,2:0,2:1,2,1,3,H,7,"7,34,78"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-02-18,13:00,2024-02-18T13:00:00Z,Ajka,Mosonmagyarovari TE,0:0,1:0,1,0,1,H,95,95
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-02-18,16:00,2024-02-18T16:00:00Z,Csakvari,Soroksar,1:1,1:2,1,2,3,A,2,"2,38,55"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-02-18,13:00,2024-02-18T13:00:00Z,Gyirmot,Szeged,0:0,0:0,0,0,0,D,,
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-02-18,13:00,2024-02-18T13:00:00Z,Siofok,Kazincbarcika,1:0,3:0,3,0,3,H,9,"9,48,69"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-02-18,13:00,2024-02-18T13:00:00Z,Kozarmisleny SE,Gyor,1:0,1:0,1,0,1,H,19,19
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-02-18,13:00,2024-02-18T13:00:00Z,Nyiregyhaza,Haladas,1:1,2:1,2,1,3,H,9,"9,29,59"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-02-18,16:00,2024-02-18T16:00:00Z,Tiszakecske,Honved,1:1,1:1,1,1,2,D,26,"26,30"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-02-19,19:00,2024-02-19T19:00:00Z,Vasas,Pecsi MFC,1:0,4:1,4,1,5,H,42,"42,71,79,81,85"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-02-25,16:00,2024-02-25T16:00:00Z,Kazincbarcika,Vasas,0:1,1:1,1,1,2,D,45,"45,86"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-02-25,13:00,2024-02-25T13:00:00Z,Budafoki,Csakvari,0:0,1:2,1,2,3,A,49,"49,79,90"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-02-25,16:00,2024-02-25T16:00:00Z,Haladas,Tiszakecske,1:0,2:1,2,1,3,H,41,"41,56,69"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-02-25,13:00,2024-02-25T13:00:00Z,Honved,Siofok,0:0,0:1,0,1,1,A,70,70
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-02-25,13:00,2024-02-25T13:00:00Z,Mosonmagyarovari TE,Gyirmot,1:1,2:2,2,2,4,D,16,"16,30,70,89"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-02-25,13:00,2024-02-25T13:00:00Z,Pecsi MFC,Ajka,0:0,0:1,0,1,1,A,64,64
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-02-25,13:00,2024-02-25T13:00:00Z,Soroksar,Kozarmisleny SE,1:0,2:1,2,1,3,H,34,"34,53,69"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-02-25,16:00,2024-02-25T16:00:00Z,Szeged,BVSC-Zuglo,1:0,2:0,2,0,2,H,26,"26,55"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-02-26,19:00,2024-02-26T19:00:00Z,Gyor,Nyiregyhaza,0:1,0:1,0,1,1,A,35,35
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-03-03,13:00,2024-03-03T13:00:00Z,Siofok,Vasas,0:1,0:1,0,1,1,A,23,23
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-03-03,16:00,2024-03-03T16:00:00Z,Tiszakecske,Gyor,0:1,0:1,0,1,1,A,8,8
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-03-03,13:00,2024-03-03T13:00:00Z,BVSC-Zuglo,Mosonmagyarovari TE,1:0,1:0,1,0,1,H,25,25
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-03-03,16:00,2024-03-03T16:00:00Z,Haladas,Honved,1:0,1:0,1,0,1,H,33,33
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-03-03,13:00,2024-03-03T13:00:00Z,Gyirmot,Pecsi MFC,0:0,2:1,2,1,3,H,73,"73,77,85"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-03-03,16:00,2024-03-03T16:00:00Z,Csakvari,Szeged,0:0,0:1,0,1,1,A,89,89
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-03-03,16:00,2024-03-03T16:00:00Z,Ajka,Kazincbarcika,0:0,1:0,1,0,1,H,48,48
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-03-03,13:00,2024-03-03T13:00:00Z,Kozarmisleny SE,Budafoki,1:0,2:0,2,0,2,H,6,"6,64"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-03-04,19:00,2024-03-04T19:00:00Z,Nyiregyhaza,Soroksar,0:0,1:1,1,1,2,D,74,"74,88"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-03-10,16:00,2024-03-10T16:00:00Z,Pecsi MFC,BVSC-Zuglo,0:0,1:1,1,1,2,D,52,"52,72"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-03-10,16:00,2024-03-10T16:00:00Z,Szeged,Kozarmisleny SE,1:0,2:0,2,0,2,H,4,"4,50"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-03-10,16:00,2024-03-10T16:00:00Z,Vasas,Ajka,0:0,0:0,0,0,0,D,,
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-03-10,16:00,2024-03-10T16:00:00Z,Soroksar,Tiszakecske,0:0,1:0,1,0,1,H,51,51
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-03-10,13:00,2024-03-10T13:00:00Z,Budafoki,Nyiregyhaza,2:2,3:2,3,2,5,H,18,"18,27,29,47,91"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-03-10,16:00,2024-03-10T16:00:00Z,Haladas,Siofok,2:1,3:2,3,2,5,H,13,"13,23,25,61,83"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-03-10,16:00,2024-03-10T16:00:00Z,Kazincbarcika,Gyirmot,0:0,1:0,1,0,1,H,74,74
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-03-10,13:00,2024-03-10T13:00:00Z,Mosonmagyarovari TE,Csakvari,0:1,0:1,0,1,1,A,45,45
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-03-11,19:00,2024-03-11T19:00:00Z,Gyor,Honved,0:0,0:1,0,1,1,A,60,60
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-03-17,16:00,2024-03-17T16:00:00Z,Tiszakecske,Budafoki,1:0,2:2,2,2,4,D,11,"11,52,58,71"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-03-17,13:00,2024-03-17T13:00:00Z,Gyirmot,Vasas,0:1,1:2,1,2,3,A,21,"21,81,89"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-03-17,16:00,2024-03-17T16:00:00Z,Csakvari,Pecsi MFC,0:0,1:0,1,0,1,H,88,88
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-03-17,13:00,2024-03-17T13:00:00Z,BVSC-Zuglo,Kazincbarcika,2:0,3:0,3,0,3,H,12,"12,33,65"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-03-17,16:00,2024-03-17T16:00:00Z,Haladas,Gyor,0:1,1:3,1,3,4,A,13,"13,71,90,91"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-03-17,13:00,2024-03-17T13:00:00Z,Honved,Soroksar,3:0,4:1,4,1,5,H,23,"23,33,36,53,87"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-03-17,13:00,2024-03-17T13:00:00Z,Kozarmisleny SE,Mosonmagyarovari TE,1:0,2:1,2,1,3,H,35,"35,64,68"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-03-17,13:00,2024-03-17T13:00:00Z,Nyiregyhaza,Szeged,0:0,0:0,0,0,0,D,,
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-03-17,13:00,2024-03-17T13:00:00Z,Siofok,Ajka,1:0,1:1,1,1,2,D,26,"26,59"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-03-30,15:00,2024-03-30T15:00:00Z,Mosonmagyarovari TE,Nyiregyhaza,0:3,0:3,0,3,3,A,1,"1,31,36"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-03-31,15:00,2024-03-31T15:00:00Z,Szeged,Tiszakecske,0:0,0:2,0,2,2,A,48,"48,74"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-03-31,15:00,2024-03-31T15:00:00Z,Vasas,BVSC-Zuglo,1:0,2:0,2,0,2,H,18,"18,46"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-03-31,15:00,2024-03-31T15:00:00Z,Pecsi MFC,Kozarmisleny SE,2:2,2:2,2,2,4,D,2,"2,20,26,33"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-03-31,14:00,2024-03-31T14:00:00Z,Soroksar,Haladas,0:0,1:1,1,1,2,D,78,"78,85"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-03-31,15:00,2024-03-31T15:00:00Z,Ajka,Gyirmot,0:0,1:0,1,0,1,H,57,57
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-03-31,14:00,2024-03-31T14:00:00Z,Budafoki,Honved,0:0,1:0,1,0,1,H,74,74
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-03-31,15:00,2024-03-31T15:00:00Z,Kazincbarcika,Csakvari,0:0,1:1,1,1,2,D,56,"56,61"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-04-01,18:00,2024-04-01T18:00:00Z,Gyor,Siofok,3:1,4:2,4,2,6,H,29,"29,38,39,41,71,85"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-04-07,14:00,2024-04-07T14:00:00Z,Siofok,Gyirmot,0:1,2:4,2,4,6,A,27,"27,46,49,71,77,95"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-04-07,15:00,2024-04-07T15:00:00Z,Csakvari,Vasas,2:2,2:3,2,3,5,A,9,"9,23,34,46,52"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-04-07,15:00,2024-04-07T15:00:00Z,Gyor,Soroksar,0:0,2:0,2,0,2,H,57,"57,90"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-04-07,15:00,2024-04-07T15:00:00Z,Haladas,Budafoki,0:0,2:0,2,0,2,H,55,"55,63"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-04-07,14:00,2024-04-07T14:00:00Z,Honved,Szeged,0:1,0:1,0,1,1,A,21,21
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-04-07,15:00,2024-04-07T15:00:00Z,Kozarmisleny SE,Kazincbarcika,0:1,0:2,0,2,2,A,27,"27,72"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-04-07,15:00,2024-04-07T15:00:00Z,Tiszakecske,Mosonmagyarovari TE,0:1,0:1,0,1,1,A,38,38
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-04-07,14:00,2024-04-07T14:00:00Z,BVSC-Zuglo,Ajka,0:1,0:2,0,2,2,A,35,"35,65"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-04-08,18:00,2024-04-08T18:00:00Z,Nyiregyhaza,Pecsi MFC,2:0,2:1,2,1,3,H,1,"1,25,82"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-04-14,15:00,2024-04-14T15:00:00Z,Kazincbarcika,Nyiregyhaza,0:1,0:1,0,1,1,A,33,33
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-04-14,15:00,2024-04-14T15:00:00Z,Gyirmot,BVSC-Zuglo,0:0,2:1,2,1,3,H,57,"57,76,92"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-04-14,15:00,2024-04-14T15:00:00Z,Budafoki,Gyor,0:0,2:1,2,1,3,H,58,"58,65,80"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-04-14,15:00,2024-04-14T15:00:00Z,Ajka,Csakvari,0:0,0:1,0,1,1,A,89,89
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-04-14,15:00,2024-04-14T15:00:00Z,Szeged,Haladas,0:1,2:1,2,1,3,H,41,"41,76,89"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-04-14,15:00,2024-04-14T15:00:00Z,Mosonmagyarovari TE,Honved,0:1,0:2,0,2,2,A,38,"38,92"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-04-14,15:00,2024-04-14T15:00:00Z,Pecsi MFC,Tiszakecske,1:0,1:0,1,0,1,H,32,32
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-04-14,15:00,2024-04-14T15:00:00Z,Soroksar,Siofok,1:0,2:0,2,0,2,H,38,"38,70"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-04-15,18:00,2024-04-15T18:00:00Z,Vasas,Kozarmisleny SE,1:1,2:1,2,1,3,H,11,"11,37,59"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-04-20,10:30,2024-04-20T10:30:00Z,Nyiregyhaza,Vasas,2:0,3:1,3,1,4,H,9,"9,31,62,65"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-04-21,15:00,2024-04-21T15:00:00Z,Tiszakecske,Kazincbarcika,2:0,2:0,2,0,2,H,9,"9,22"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-04-21,15:00,2024-04-21T15:00:00Z,Siofok,BVSC-Zuglo,0:0,1:0,1,0,1,H,62,62
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-04-21,15:00,2024-04-21T15:00:00Z,Kozarmisleny SE,Ajka,0:0,1:0,1,0,1,H,69,69
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-04-21,15:00,2024-04-21T15:00:00Z,Honved,Pecsi MFC,2:0,4:0,4,0,4,H,29,"29,32,64,71"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-04-21,15:00,2024-04-21T15:00:00Z,Haladas,Mosonmagyarovari TE,0:0,0:1,0,1,1,A,51,51
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-04-21,15:00,2024-04-21T15:00:00Z,Csakvari,Gyirmot,0:1,0:2,0,2,2,A,39,"39,88"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-04-21,15:00,2024-04-21T15:00:00Z,Soroksar,Budafoki,3:1,3:1,3,1,4,H,17,"17,29,30,35"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-04-22,18:00,2024-04-22T18:00:00Z,Gyor,Szeged,0:1,0:1,0,1,1,A,21,21
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-04-28,15:00,2024-04-28T15:00:00Z,Szeged,Soroksar,0:0,0:0,0,0,0,D,,
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-04-28,15:00,2024-04-28T15:00:00Z,Vasas,Tiszakecske,1:0,1:1,1,1,2,D,31,"31,76"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-04-28,15:00,2024-04-28T15:00:00Z,BVSC-Zuglo,Csakvari,0:0,1:0,1,0,1,H,85,85
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-04-28,15:00,2024-04-28T15:00:00Z,Pecsi MFC,Haladas,1:1,1:1,1,1,2,D,19,"19,41"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-04-28,15:00,2024-04-28T15:00:00Z,Mosonmagyarovari TE,Gyor,0:4,0:5,0,5,5,A,10,"10,17,21,33,72"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-04-28,15:00,2024-04-28T15:00:00Z,Kazincbarcika,Honved,0:0,1:0,1,0,1,H,52,52
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-04-28,15:00,2024-04-28T15:00:00Z,Gyirmot,Kozarmisleny SE,3:1,3:5,3,5,8,A,2,"2,12,32,39,49,65,69,85"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-04-28,15:00,2024-04-28T15:00:00Z,Budafoki,Siofok,1:0,1:0,1,0,1,H,35,35
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-04-29,18:00,2024-04-29T18:00:00Z,Ajka,Nyiregyhaza,0:0,1:0,1,0,1,H,61,61
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-05-05,15:00,2024-05-05T15:00:00Z,Nyiregyhaza,Gyirmot,0:1,3:1,3,1,4,H,4,"4,61,65,92"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-05-05,15:00,2024-05-05T15:00:00Z,Kozarmisleny SE,BVSC-Zuglo,0:1,0:2,0,2,2,A,32,"32,86"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-05-05,15:00,2024-05-05T15:00:00Z,Soroksar,Mosonmagyarovari TE,1:2,3:4,3,4,7,A,2,"2,5,39,55,81,86,88"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-05-05,15:00,2024-05-05T15:00:00Z,Tiszakecske,Ajka,1:0,2:1,2,1,3,H,43,"43,53,75"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-05-05,15:00,2024-05-05T15:00:00Z,Haladas,Kazincbarcika,0:2,1:3,1,3,4,A,4,"4,8,54,86"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-05-05,15:00,2024-05-05T15:00:00Z,Gyor,Pecsi MFC,1:1,3:1,3,1,4,H,12,"12,40,71,76"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-05-05,15:00,2024-05-05T15:00:00Z,Siofok,Csakvari,1:0,1:2,1,2,3,A,1,"1,61,72"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-05-05,15:00,2024-05-05T15:00:00Z,Budafoki,Szeged,1:0,1:0,1,0,1,H,2,2
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-05-06,18:00,2024-05-06T18:00:00Z,Honved,Vasas,0:3,0:3,0,3,3,A,32,"32,43,46"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-05-11,15:00,2024-05-11T15:00:00Z,Pecsi MFC,Soroksar,1:0,1:0,1,0,1,H,44,44
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-05-12,15:00,2024-05-12T15:00:00Z,Kazincbarcika,Gyor,2:1,2:3,2,3,5,A,12,"12,16,41,57,86"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-05-12,15:00,2024-05-12T15:00:00Z,Gyirmot,Tiszakecske,1:1,1:1,1,1,2,D,1,"1,44"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-05-12,15:00,2024-05-12T15:00:00Z,Csakvari,Kozarmisleny SE,1:0,3:1,3,1,4,H,45,"45,64,80,95"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-05-12,15:00,2024-05-12T15:00:00Z,Szeged,Siofok,0:0,1:1,1,1,2,D,63,"63,65"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-05-12,15:00,2024-05-12T15:00:00Z,BVSC-Zuglo,Nyiregyhaza,0:0,1:2,1,2,3,A,53,"53,63,93"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-05-12,15:00,2024-05-12T15:00:00Z,Ajka,Honved,0:1,0:2,0,2,2,A,42,"42,54"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-05-12,15:00,2024-05-12T15:00:00Z,Mosonmagyarovari TE,Budafoki,1:1,1:1,1,1,2,D,40,"40,42"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-05-13,18:00,2024-05-13T18:00:00Z,Vasas,Haladas,1:0,1:0,1,0,1,H,28,28
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-05-19,15:00,2024-05-19T15:00:00Z,Szeged,Mosonmagyarovari TE,2:0,3:2,3,2,5,H,4,"4,35,59,62,72"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-05-19,15:00,2024-05-19T15:00:00Z,Honved,Gyirmot,0:1,2:2,2,2,4,D,42,"42,50,59,95"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-05-19,15:00,2024-05-19T15:00:00Z,Tiszakecske,BVSC-Zuglo,0:0,1:1,1,1,2,D,56,"56,71"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-05-19,15:00,2024-05-19T15:00:00Z,Soroksar,Kazincbarcika,2:0,3:1,3,1,4,H,7,"7,26,63,85"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-05-19,15:00,2024-05-19T15:00:00Z,Siofok,Kozarmisleny SE,0:2,0:3,0,3,3,A,43,"43,46,55"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-05-19,14:00,2024-05-19T14:00:00Z,Nyiregyhaza,Csakvari,1:0,2:1,2,1,3,H,32,"32,59,67"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-05-19,15:00,2024-05-19T15:00:00Z,Haladas,Ajka,1:0,1:3,1,3,4,A,11,"11,58,75,96"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-05-19,15:00,2024-05-19T15:00:00Z,Budafoki,Pecsi MFC,0:0,2:0,2,0,2,H,52,"52,75"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-05-20,18:00,2024-05-20T18:00:00Z,Gyor,Vasas,3:2,3:2,3,2,5,H,3,"3,8,10,23,46"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-05-25,15:00,2024-05-25T15:00:00Z,Kozarmisleny SE,Nyiregyhaza,0:1,0:2,0,2,2,A,42,"42,70"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-05-26,15:00,2024-05-26T15:00:00Z,BVSC-Zuglo,Honved,0:0,0:0,0,0,0,D,,
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-05-26,15:30,2024-05-26T15:30:00Z,Ajka,Gyor,0:1,0:1,0,1,1,A,25,25
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-05-26,15:00,2024-05-26T15:00:00Z,Gyirmot,Haladas,2:1,2:1,2,1,3,H,2,"2,9,46"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-05-26,15:00,2024-05-26T15:00:00Z,Csakvari,Tiszakecske,1:1,1:2,1,2,3,A,27,"27,45,68"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-05-26,15:30,2024-05-26T15:30:00Z,Vasas,Soroksar,3:0,4:0,4,0,4,H,4,"4,19,45,69"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-05-26,15:00,2024-05-26T15:00:00Z,Pecsi MFC,Szeged,1:0,1:1,1,1,2,D,32,"32,78"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-05-26,15:00,2024-05-26T15:00:00Z,Mosonmagyarovari TE,Siofok,1:0,1:3,1,3,4,A,13,"13,53,58,71"
+hungary2,Merkantil Bank Liga,Hungary,2023-2024,2024-05-26,15:00,2024-05-26T15:00:00Z,Kazincbarcika,Budafoki,0:1,1:1,1,1,2,D,39,"39,68"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-07-28,15:30,2024-07-28T15:30:00Z,Budafoki,Honved,0:1,3:3,3,3,6,D,36,"36,47,66,70,86,96"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-07-28,17:00,2024-07-28T17:00:00Z,Soroksar,Gyirmot,1:0,1:2,1,2,3,A,22,"22,68,84"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-07-28,17:00,2024-07-28T17:00:00Z,Mezokovesd-Zsory,BVSC-Zuglo,0:0,0:0,0,0,0,D,,
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-07-28,17:00,2024-07-28T17:00:00Z,Csakvari,Kazincbarcika,1:0,3:2,3,2,5,H,18,"18,71,73,82,95"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-07-28,17:00,2024-07-28T17:00:00Z,Vasas,Kisvarda,1:1,3:1,3,1,4,H,13,"13,48,56,86"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-07-28,17:00,2024-07-28T17:00:00Z,Tatabanya,Szeged,0:1,3:2,3,2,5,H,23,"23,49,55,61,82"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-07-28,17:00,2024-07-28T17:00:00Z,Ajka,Szentlorinc,0:1,0:1,0,1,1,A,27,27
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-07-28,17:00,2024-07-28T17:00:00Z,Kozarmisleny SE,Bekescsaba 1912,0:0,1:1,1,1,2,D,86,"86,95"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-08-04,17:00,2024-08-04T17:00:00Z,Gyirmot,Mezokovesd-Zsory,2:0,2:0,2,0,2,H,31,"31,44"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-08-04,17:00,2024-08-04T17:00:00Z,Honved,Tatabanya,0:0,1:0,1,0,1,H,56,56
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-08-04,17:00,2024-08-04T17:00:00Z,Kozarmisleny SE,Szeged,0:0,0:0,0,0,0,D,,
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-08-04,17:00,2024-08-04T17:00:00Z,Kisvarda,Budafoki,0:2,1:2,1,2,3,A,27,"27,43,80"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-08-04,15:30,2024-08-04T15:30:00Z,Szentlorinc,Soroksar,1:1,3:1,3,1,4,H,2,"2,24,65,67"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-08-04,17:00,2024-08-04T17:00:00Z,Vasas,Kazincbarcika,0:2,2:2,2,2,4,D,18,"18,49,71,80"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-08-04,17:00,2024-08-04T17:00:00Z,Bekescsaba 1912,Ajka,1:0,3:0,3,0,3,H,16,"16,84,91"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-08-04,17:00,2024-08-04T17:00:00Z,Csakvari,BVSC-Zuglo,0:1,0:1,0,1,1,A,3,3
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-08-11,17:00,2024-08-11T17:00:00Z,Csakvari,Gyirmot,1:1,1:2,1,2,3,A,11,"11,27,62"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-08-11,17:00,2024-08-11T17:00:00Z,Kazincbarcika,BVSC-Zuglo,0:0,0:1,0,1,1,A,49,49
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-08-11,17:00,2024-08-11T17:00:00Z,Tatabanya,Kisvarda,0:1,0:1,0,1,1,A,20,20
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-08-11,17:00,2024-08-11T17:00:00Z,Mezokovesd-Zsory,Szentlorinc,0:1,1:3,1,3,4,A,37,"37,48,54,70"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-08-11,17:00,2024-08-11T17:00:00Z,Ajka,Szeged,0:0,0:0,0,0,0,D,,
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-08-11,17:00,2024-08-11T17:00:00Z,Soroksar,Bekescsaba 1912,0:0,0:0,0,0,0,D,,
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-08-11,17:00,2024-08-11T17:00:00Z,Kozarmisleny SE,Honved,0:0,2:0,2,0,2,H,78,"78,94"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-08-12,18:00,2024-08-12T18:00:00Z,Budafoki,Vasas,0:0,0:1,0,1,1,A,88,88
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-08-18,17:00,2024-08-18T17:00:00Z,Honved,Ajka,1:1,1:2,1,2,3,A,10,"10,42,85"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-08-18,15:30,2024-08-18T15:30:00Z,Budafoki,Kazincbarcika,0:3,0:5,0,5,5,A,14,"14,34,39,58,74"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-08-18,17:00,2024-08-18T17:00:00Z,Gyirmot,BVSC-Zuglo,1:2,2:2,2,2,4,D,14,"14,35,39,92"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-08-18,17:00,2024-08-18T17:00:00Z,Bekescsaba 1912,Mezokovesd-Zsory,1:0,1:2,1,2,3,A,33,"33,51,74"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-08-18,17:00,2024-08-18T17:00:00Z,Kisvarda,Kozarmisleny SE,2:2,3:2,3,2,5,H,13,"13,18,21,41,77"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-08-18,15:30,2024-08-18T15:30:00Z,Szentlorinc,Csakvari,0:0,1:1,1,1,2,D,61,"61,81"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-08-18,17:00,2024-08-18T17:00:00Z,Szeged,Soroksar,0:1,2:1,2,1,3,H,39,"39,56,79"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-08-19,18:00,2024-08-19T18:00:00Z,Vasas,Tatabanya,0:1,0:1,0,1,1,A,29,29
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-08-25,15:30,2024-08-25T15:30:00Z,BVSC-Zuglo,Szentlorinc,0:1,1:1,1,1,2,D,4,"4,49"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-08-25,17:00,2024-08-25T17:00:00Z,Kozarmisleny SE,Vasas,1:1,4:2,4,2,6,H,9,"9,46,72,80,86,86"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-08-25,17:00,2024-08-25T17:00:00Z,Csakvari,Bekescsaba 1912,0:0,1:0,1,0,1,H,58,58
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-08-25,17:00,2024-08-25T17:00:00Z,Kazincbarcika,Gyirmot,0:1,2:1,2,1,3,H,29,"29,67,93"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-08-25,17:00,2024-08-25T17:00:00Z,Soroksar,Honved,2:0,3:1,3,1,4,H,18,"18,25,68,87"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-08-25,17:00,2024-08-25T17:00:00Z,Tatabanya,Budafoki,1:2,1:2,1,2,3,A,22,"22,31,35"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-08-25,17:00,2024-08-25T17:00:00Z,Ajka,Kisvarda,2:0,3:2,3,2,5,H,14,"14,26,68,89,91"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-08-26,18:00,2024-08-26T18:00:00Z,Mezokovesd-Zsory,Szeged,1:0,1:2,1,2,3,A,41,"41,85,90"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-09-01,15:00,2024-09-01T15:00:00Z,Vasas,Ajka,0:1,3:2,3,2,5,H,4,"4,55,62,68,90"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-09-01,14:00,2024-09-01T14:00:00Z,Szentlorinc,Gyirmot,0:0,2:0,2,0,2,H,73,"73,97"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-09-01,17:00,2024-09-01T17:00:00Z,Szeged,Csakvari,1:1,2:2,2,2,4,D,5,"5,46,74,75"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-09-01,15:00,2024-09-01T15:00:00Z,Kisvarda,Soroksar,1:1,2:1,2,1,3,H,14,"14,22,93"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-09-01,15:00,2024-09-01T15:00:00Z,Honved,Mezokovesd-Zsory,1:0,2:1,2,1,3,H,45,"45,67,85"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-09-01,14:00,2024-09-01T14:00:00Z,Budafoki,Kozarmisleny SE,1:0,1:1,1,1,2,D,42,"42,71"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-09-01,15:00,2024-09-01T15:00:00Z,Bekescsaba 1912,BVSC-Zuglo,0:1,2:2,2,2,4,D,28,"28,52,85,92"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-09-01,14:00,2024-09-01T14:00:00Z,Tatabanya,Kazincbarcika,0:5,0:7,0,7,7,A,9,"9,12,15,18,44,54,85"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-09-22,15:00,2024-09-22T15:00:00Z,Ajka,Budafoki,1:1,2:2,2,2,4,D,4,"4,17,69,84"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-09-22,14:00,2024-09-22T14:00:00Z,BVSC-Zuglo,Szeged,0:0,0:0,0,0,0,D,,
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-09-22,15:00,2024-09-22T15:00:00Z,Soroksar,Vasas,2:1,3:2,3,2,5,H,8,"8,15,46,50,62"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-09-22,14:00,2024-09-22T14:00:00Z,Mezokovesd-Zsory,Kisvarda,2:0,4:1,4,1,5,H,27,"27,29,47,62,83"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-09-22,15:00,2024-09-22T15:00:00Z,Kozarmisleny SE,Tatabanya,1:1,3:2,3,2,5,H,15,"15,40,74,78,81"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-09-22,15:00,2024-09-22T15:00:00Z,Gyirmot,Bekescsaba 1912,1:0,1:0,1,0,1,H,15,15
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-09-22,15:00,2024-09-22T15:00:00Z,Csakvari,Honved,2:0,3:1,3,1,4,H,7,"7,39,54,65"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-09-23,18:00,2024-09-23T18:00:00Z,Kazincbarcika,Szentlorinc,1:0,2:0,2,0,2,H,24,"24,58"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-09-29,14:00,2024-09-29T14:00:00Z,Budafoki,Soroksar,1:1,2:1,2,1,3,H,15,"15,32,84"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-09-29,15:00,2024-09-29T15:00:00Z,Kisvarda,Csakvari,1:0,2:0,2,0,2,H,33,"33,95"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-09-29,14:00,2024-09-29T14:00:00Z,Tatabanya,Ajka,1:2,1:2,1,2,3,A,6,"6,13,24"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-09-29,15:00,2024-09-29T15:00:00Z,Kazincbarcika,Kozarmisleny SE,0:1,2:3,2,3,5,A,17,"17,49,70,78,87"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-09-29,15:00,2024-09-29T15:00:00Z,Szeged,Gyirmot,0:0,1:1,1,1,2,D,46,"46,48"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-09-29,15:00,2024-09-29T15:00:00Z,Bekescsaba 1912,Szentlorinc,0:0,2:1,2,1,3,H,69,"69,86,91"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-09-29,15:00,2024-09-29T15:00:00Z,Honved,BVSC-Zuglo,0:0,0:1,0,1,1,A,69,69
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-09-30,18:00,2024-09-30T18:00:00Z,Vasas,Mezokovesd-Zsory,0:2,1:2,1,2,3,A,8,"8,44,48"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-10-06,11:00,2024-10-06T11:00:00Z,Szentlorinc,Szeged,0:0,0:0,0,0,0,D,,
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-10-06,15:00,2024-10-06T15:00:00Z,Soroksar,Tatabanya,0:0,2:0,2,0,2,H,50,"50,59"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-10-06,11:00,2024-10-06T11:00:00Z,Mezokovesd-Zsory,Budafoki,2:0,3:3,3,3,6,D,13,"13,14,54,69,81,93"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-10-06,15:00,2024-10-06T15:00:00Z,Gyirmot,Honved,0:1,3:1,3,1,4,H,4,"4,48,68,85"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-10-06,15:00,2024-10-06T15:00:00Z,Csakvari,Vasas,1:1,2:1,2,1,3,H,14,"14,26,52"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-10-06,11:00,2024-10-06T11:00:00Z,BVSC-Zuglo,Kisvarda,0:1,0:2,0,2,2,A,43,"43,60"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-10-06,15:00,2024-10-06T15:00:00Z,Ajka,Kozarmisleny SE,1:0,1:1,1,1,2,D,3,"3,71"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-10-06,15:00,2024-10-06T15:00:00Z,Kazincbarcika,Bekescsaba 1912,2:0,2:1,2,1,3,H,15,"15,46,74"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-10-20,11:00,2024-10-20T11:00:00Z,Budafoki,Csakvari,1:0,2:1,2,1,3,H,1,"1,88,91"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-10-20,15:00,2024-10-20T15:00:00Z,Szeged,Bekescsaba 1912,1:0,2:0,2,0,2,H,28,"28,65"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-10-20,15:00,2024-10-20T15:00:00Z,Tatabanya,Mezokovesd-Zsory,0:0,0:2,0,2,2,A,48,"48,51"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-10-20,11:00,2024-10-20T11:00:00Z,Kisvarda,Gyirmot,5:1,6:4,6,4,10,H,11,"11,17,20,23,34,40,54,67,72,83"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-10-20,15:00,2024-10-20T15:00:00Z,Ajka,Kazincbarcika,0:1,1:1,1,1,2,D,23,"23,87"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-10-20,15:00,2024-10-20T15:00:00Z,Vasas,BVSC-Zuglo,1:0,2:1,2,1,3,H,29,"29,49,75"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-10-20,15:00,2024-10-20T15:00:00Z,Kozarmisleny SE,Soroksar,0:0,1:1,1,1,2,D,47,"47,49"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-10-21,18:00,2024-10-21T18:00:00Z,Honved,Szentlorinc,0:0,0:1,0,1,1,A,81,81
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-10-26,11:00,2024-10-26T11:00:00Z,Mezokovesd-Zsory,Kozarmisleny SE,0:1,0:1,0,1,1,A,15,15
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-10-27,16:00,2024-10-27T16:00:00Z,BVSC-Zuglo,Budafoki,0:0,0:0,0,0,0,D,,
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-10-27,12:00,2024-10-27T12:00:00Z,Kazincbarcika,Szeged,0:0,2:1,2,1,3,H,52,"52,65,91"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-10-27,12:00,2024-10-27T12:00:00Z,Szentlorinc,Kisvarda,0:0,1:2,1,2,3,A,75,"75,88,94"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-10-27,16:00,2024-10-27T16:00:00Z,Soroksar,Ajka,2:0,3:1,3,1,4,H,6,"6,39,54,64"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-10-27,16:00,2024-10-27T16:00:00Z,Csakvari,Tatabanya,1:2,2:2,2,2,4,D,7,"7,42,45,80"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-10-27,12:00,2024-10-27T12:00:00Z,Bekescsaba 1912,Honved,1:1,1:1,1,1,2,D,10,"10,26"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-10-28,19:00,2024-10-28T19:00:00Z,Gyirmot,Vasas,0:0,1:2,1,2,3,A,64,"64,74,89"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-11-03,16:00,2024-11-03T16:00:00Z,Soroksar,Kazincbarcika,0:0,0:1,0,1,1,A,80,80
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-11-03,16:00,2024-11-03T16:00:00Z,Ajka,Mezokovesd-Zsory,1:1,1:1,1,1,2,D,26,"26,43"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-11-03,12:00,2024-11-03T12:00:00Z,Budafoki,Gyirmot,1:1,1:1,1,1,2,D,2,"2,23"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-11-03,16:00,2024-11-03T16:00:00Z,Honved,Szeged,1:1,1:1,1,1,2,D,13,"13,36"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-11-03,12:00,2024-11-03T12:00:00Z,Kisvarda,Bekescsaba 1912,0:0,1:0,1,0,1,H,71,71
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-11-03,12:00,2024-11-03T12:00:00Z,Kozarmisleny SE,Csakvari,1:0,2:0,2,0,2,H,20,"20,58"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-11-03,16:00,2024-11-03T16:00:00Z,Tatabanya,BVSC-Zuglo,1:1,2:1,2,1,3,H,6,"6,36,77"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-11-04,19:00,2024-11-04T19:00:00Z,Vasas,Szentlorinc,0:1,3:1,3,1,4,H,38,"38,49,77,93"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-11-10,16:00,2024-11-10T16:00:00Z,Kozarmisleny SE,BVSC-Zuglo,0:0,0:1,0,1,1,A,46,46
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-11-10,12:00,2024-11-10T12:00:00Z,Bekescsaba 1912,Vasas,0:0,0:2,0,2,2,A,47,"47,59"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-11-10,12:00,2024-11-10T12:00:00Z,Kazincbarcika,Honved,2:0,2:0,2,0,2,H,2,"2,8"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-11-10,16:00,2024-11-10T16:00:00Z,Tatabanya,Gyirmot,0:1,2:1,2,1,3,H,32,"32,73,90"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-11-10,12:00,2024-11-10T12:00:00Z,Szentlorinc,Budafoki,0:1,3:2,3,2,5,H,11,"11,47,57,62,85"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-11-10,16:00,2024-11-10T16:00:00Z,Szeged,Kisvarda,2:1,2:1,2,1,3,H,16,"16,37,48"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-11-10,12:00,2024-11-10T12:00:00Z,Mezokovesd-Zsory,Soroksar,0:0,0:1,0,1,1,A,49,49
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-11-10,16:00,2024-11-10T16:00:00Z,Csakvari,Ajka,2:1,2:2,2,2,4,D,15,"15,19,26,76"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-11-24,16:00,2024-11-24T16:00:00Z,Tatabanya,Szentlorinc,0:0,0:0,0,0,0,D,,
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-11-24,12:00,2024-11-24T12:00:00Z,Mezokovesd-Zsory,Kazincbarcika,2:0,2:2,2,2,4,D,5,"5,16,61,77"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-11-24,16:00,2024-11-24T16:00:00Z,Vasas,Szeged,1:0,1:0,1,0,1,H,30,30
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-11-24,16:00,2024-11-24T16:00:00Z,Soroksar,Csakvari,1:0,3:1,3,1,4,H,4,"4,57,70,92"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-11-24,12:00,2024-11-24T12:00:00Z,Kozarmisleny SE,Gyirmot,0:1,3:2,3,2,5,H,10,"10,59,66,73,82"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-11-24,12:00,2024-11-24T12:00:00Z,Budafoki,Bekescsaba 1912,0:0,0:1,0,1,1,A,52,52
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-11-24,16:00,2024-11-24T16:00:00Z,Ajka,BVSC-Zuglo,0:0,0:1,0,1,1,A,70,70
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-11-25,19:00,2024-11-25T19:00:00Z,Kisvarda,Honved,0:0,1:1,1,1,2,D,50,"50,92"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-11-30,16:00,2024-11-30T16:00:00Z,Honved,Vasas,0:0,1:0,1,0,1,H,82,82
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-12-01,12:00,2024-12-01T12:00:00Z,Kazincbarcika,Kisvarda,0:1,1:1,1,1,2,D,2,"2,59"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-12-01,12:00,2024-12-01T12:00:00Z,BVSC-Zuglo,Soroksar,0:0,0:0,0,0,0,D,,
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-12-01,12:00,2024-12-01T12:00:00Z,Bekescsaba 1912,Tatabanya,1:0,1:0,1,0,1,H,45,45
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-12-01,12:00,2024-12-01T12:00:00Z,Szentlorinc,Kozarmisleny SE,0:0,0:2,0,2,2,A,47,"47,56"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-12-01,14:00,2024-12-01T14:00:00Z,Ajka,Gyirmot,2:0,3:1,3,1,4,H,22,"22,43,89,92"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-12-01,16:00,2024-12-01T16:00:00Z,Csakvari,Mezokovesd-Zsory,0:0,2:1,2,1,3,H,58,"58,69,80"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2024-12-01,16:00,2024-12-01T16:00:00Z,Szeged,Budafoki,1:1,1:2,1,2,3,A,43,"43,48,73"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-02-09,13:00,2025-02-09T13:00:00Z,Szentlorinc,Ajka,1:0,2:0,2,0,2,H,11,"11,89"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-02-09,13:00,2025-02-09T13:00:00Z,Bekescsaba 1912,Kozarmisleny SE,0:1,1:1,1,1,2,D,25,"25,65"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-02-09,13:00,2025-02-09T13:00:00Z,BVSC-Zuglo,Mezokovesd-Zsory,0:1,1:3,1,3,4,A,9,"9,58,66,76"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-02-09,13:00,2025-02-09T13:00:00Z,Gyirmot,Soroksar,1:0,4:0,4,0,4,H,32,"32,81,88,93"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-02-09,16:00,2025-02-09T16:00:00Z,Honved,Budafoki,0:2,1:2,1,2,3,A,10,"10,24,64"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-02-09,14:00,2025-02-09T14:00:00Z,Szeged,Tatabanya,1:0,2:0,2,0,2,H,18,"18,89"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-02-09,13:00,2025-02-09T13:00:00Z,Kazincbarcika,Csakvari,2:0,2:0,2,0,2,H,20,"20,24"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-02-10,19:00,2025-02-10T19:00:00Z,Kisvarda,Vasas,0:0,0:0,0,0,0,D,,
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-02-16,14:00,2025-02-16T14:00:00Z,Szeged,Kozarmisleny SE,0:0,2:0,2,0,2,H,58,"58,94"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-02-16,14:00,2025-02-16T14:00:00Z,Tatabanya,Honved,1:2,1:4,1,4,5,A,23,"23,37,42,49,77"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-02-16,14:00,2025-02-16T14:00:00Z,Soroksar,Szentlorinc,1:0,1:1,1,1,2,D,33,"33,64"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-02-16,13:00,2025-02-16T13:00:00Z,Mezokovesd-Zsory,Gyirmot,1:0,1:1,1,1,2,D,15,"15,49"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-02-16,13:00,2025-02-16T13:00:00Z,BVSC-Zuglo,Csakvari,0:1,1:2,1,2,3,A,41,"41,58,62"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-02-16,13:00,2025-02-16T13:00:00Z,Budafoki,Kisvarda,2:0,2:4,2,4,6,A,33,"33,48,49,59,80,91"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-02-16,14:00,2025-02-16T14:00:00Z,Ajka,Bekescsaba 1912,0:0,0:1,0,1,1,A,76,76
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-02-17,19:00,2025-02-17T19:00:00Z,Kazincbarcika,Vasas,0:0,0:0,0,0,0,D,,
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-02-23,16:00,2025-02-23T16:00:00Z,Vasas,Budafoki,1:0,2:0,2,0,2,H,34,"34,58"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-02-23,14:00,2025-02-23T14:00:00Z,Szeged,Ajka,0:2,0:2,0,2,2,A,19,"19,31"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-02-23,13:00,2025-02-23T13:00:00Z,Kisvarda,Tatabanya,0:0,2:1,2,1,3,H,48,"48,73,81"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-02-23,13:00,2025-02-23T13:00:00Z,Gyirmot,Csakvari,0:3,0:4,0,4,4,A,31,"31,38,40,51"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-02-23,13:00,2025-02-23T13:00:00Z,BVSC-Zuglo,Kazincbarcika,0:0,0:0,0,0,0,D,,
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-02-23,13:00,2025-02-23T13:00:00Z,Bekescsaba 1912,Soroksar,4:1,4:2,4,2,6,H,1,"1,6,18,35,37,52"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-02-23,13:00,2025-02-23T13:00:00Z,Szentlorinc,Mezokovesd-Zsory,0:0,0:0,0,0,0,D,,
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-02-24,19:00,2025-02-24T19:00:00Z,Honved,Kozarmisleny SE,2:0,5:0,5,0,5,H,14,"14,29,63,87,89"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-03-02,14:00,2025-03-02T14:00:00Z,Soroksar,Szeged,0:1,1:1,1,1,2,D,22,"22,91"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-03-02,16:00,2025-03-02T16:00:00Z,Csakvari,Szentlorinc,0:2,0:4,0,4,4,A,18,"18,33,78,86"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-03-02,14:00,2025-03-02T14:00:00Z,Ajka,Honved,2:0,2:0,2,0,2,H,20,"20,34"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-03-02,13:00,2025-03-02T13:00:00Z,Mezokovesd-Zsory,Bekescsaba 1912,1:0,1:0,1,0,1,H,46,46
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-03-02,13:00,2025-03-02T13:00:00Z,BVSC-Zuglo,Gyirmot,1:0,1:1,1,1,2,D,37,"37,87"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-03-02,13:00,2025-03-02T13:00:00Z,Kazincbarcika,Budafoki,0:0,1:0,1,0,1,H,65,65
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-03-02,16:00,2025-03-02T16:00:00Z,Tatabanya,Vasas,0:0,1:0,1,0,1,H,47,47
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-03-03,19:00,2025-03-03T19:00:00Z,Kozarmisleny SE,Kisvarda,2:1,2:3,2,3,5,A,17,"17,31,33,55,72"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-03-09,16:00,2025-03-09T16:00:00Z,Honved,Soroksar,1:0,3:2,3,2,5,H,4,"4,52,63,74,84"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-03-09,13:00,2025-03-09T13:00:00Z,Bekescsaba 1912,Csakvari,0:1,0:3,0,3,3,A,46,"46,57,88"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-03-09,13:00,2025-03-09T13:00:00Z,Szentlorinc,BVSC-Zuglo,0:0,1:0,1,0,1,H,65,65
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-03-09,14:00,2025-03-09T14:00:00Z,Szeged,Mezokovesd-Zsory,0:0,1:0,1,0,1,H,66,66
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-03-09,13:00,2025-03-09T13:00:00Z,Kisvarda,Ajka,2:0,4:0,4,0,4,H,7,"7,17,50,72"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-03-09,14:00,2025-03-09T14:00:00Z,Gyirmot,Kazincbarcika,0:0,0:0,0,0,0,D,,
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-03-09,13:00,2025-03-09T13:00:00Z,Budafoki,Tatabanya,1:1,2:3,2,3,5,A,27,"27,43,77,88,92"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-03-10,19:00,2025-03-10T19:00:00Z,Vasas,Kozarmisleny SE,1:1,3:1,3,1,4,H,18,"18,37,89,94"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-03-16,14:00,2025-03-16T14:00:00Z,Ajka,Vasas,2:1,2:3,2,3,5,A,9,"9,15,24,72,82"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-03-16,13:00,2025-03-16T13:00:00Z,Kazincbarcika,Tatabanya,2:1,3:1,3,1,4,H,6,"6,36,39,59"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-03-16,13:00,2025-03-16T13:00:00Z,Mezokovesd-Zsory,Honved,1:0,2:0,2,0,2,H,43,"43,47"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-03-16,16:00,2025-03-16T16:00:00Z,Soroksar,Kisvarda,0:2,1:2,1,2,3,A,11,"11,44,72"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-03-16,14:00,2025-03-16T14:00:00Z,Kozarmisleny SE,Budafoki,2:0,2:0,2,0,2,H,37,"37,44"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-03-16,14:00,2025-03-16T14:00:00Z,Gyirmot,Szentlorinc,0:1,1:1,1,1,2,D,8,"8,73"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-03-16,13:00,2025-03-16T13:00:00Z,BVSC-Zuglo,Bekescsaba 1912,0:0,1:0,1,0,1,H,46,46
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-03-16,16:00,2025-03-16T16:00:00Z,Csakvari,Szeged,0:1,1:1,1,1,2,D,11,"11,60"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-03-30,14:00,2025-03-30T14:00:00Z,Budafoki,Ajka,0:2,1:2,1,2,3,A,26,"26,38,72"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-03-30,14:00,2025-03-30T14:00:00Z,Bekescsaba 1912,Gyirmot,1:1,1:1,1,1,2,D,16,"16,43"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-03-30,15:00,2025-03-30T15:00:00Z,Tatabanya,Kozarmisleny SE,0:0,0:2,0,2,2,A,72,"72,84"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-03-30,14:00,2025-03-30T14:00:00Z,Szentlorinc,Kazincbarcika,1:0,2:2,2,2,4,D,49,"49,54,76,86"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-03-30,15:00,2025-03-30T15:00:00Z,Szeged,BVSC-Zuglo,0:0,2:2,2,2,4,D,51,"51,56,61,83"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-03-30,14:00,2025-03-30T14:00:00Z,Kisvarda,Mezokovesd-Zsory,1:0,2:1,2,1,3,H,45,"45,48,66"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-03-30,17:00,2025-03-30T17:00:00Z,Honved,Csakvari,1:1,2:1,2,1,3,H,10,"10,32,48"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-03-31,18:00,2025-03-31T18:00:00Z,Vasas,Soroksar,1:0,2:0,2,0,2,H,4,"4,65"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-04-06,15:00,2025-04-06T15:00:00Z,Soroksar,Budafoki,2:2,3:2,3,2,5,H,4,"4,12,43,48,83"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-04-06,15:00,2025-04-06T15:00:00Z,Gyirmot,Szeged,0:0,0:1,0,1,1,A,73,73
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-04-06,15:00,2025-04-06T15:00:00Z,Kozarmisleny SE,Kazincbarcika,0:0,2:1,2,1,3,H,69,"69,71,93"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-04-06,14:00,2025-04-06T14:00:00Z,Szentlorinc,Bekescsaba 1912,0:0,1:1,1,1,2,D,69,"69,76"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-04-06,15:00,2025-04-06T15:00:00Z,Csakvari,Kisvarda,0:0,0:1,0,1,1,A,68,68
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-04-06,15:00,2025-04-06T15:00:00Z,Ajka,Tatabanya,0:0,0:0,0,0,0,D,,
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-04-06,12:00,2025-04-06T12:00:00Z,BVSC-Zuglo,Honved,1:1,1:2,1,2,3,A,16,"16,32,51"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-04-07,18:00,2025-04-07T18:00:00Z,Mezokovesd-Zsory,Vasas,2:0,3:0,3,0,3,H,31,"31,42,62"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-04-13,14:00,2025-04-13T14:00:00Z,Bekescsaba 1912,Kazincbarcika,0:0,0:1,0,1,1,A,61,61
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-04-13,15:00,2025-04-13T15:00:00Z,Vasas,Csakvari,1:0,3:0,3,0,3,H,16,"16,66,77"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-04-13,17:00,2025-04-13T17:00:00Z,Tatabanya,Soroksar,0:0,0:0,0,0,0,D,,
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-04-13,15:00,2025-04-13T15:00:00Z,Szeged,Szentlorinc,0:1,1:3,1,3,4,A,22,"22,52,63,71"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-04-13,15:00,2025-04-13T15:00:00Z,Kozarmisleny SE,Ajka,1:0,1:0,1,0,1,H,33,33
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-04-13,14:00,2025-04-13T14:00:00Z,Budafoki,Mezokovesd-Zsory,2:0,3:1,3,1,4,H,23,"23,35,68,75"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-04-13,14:00,2025-04-13T14:00:00Z,Kisvarda,BVSC-Zuglo,1:2,3:2,3,2,5,H,29,"29,33,46,83,92"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-04-14,18:00,2025-04-14T18:00:00Z,Honved,Gyirmot,2:1,2:1,2,1,3,H,8,"8,10,27"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-04-20,15:00,2025-04-20T15:00:00Z,Gyirmot,Kisvarda,1:1,1:1,1,1,2,D,46,"46,49"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-04-20,15:00,2025-04-20T15:00:00Z,Bekescsaba 1912,Szeged,2:1,3:1,3,1,4,H,21,"21,27,39,85"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-04-20,17:00,2025-04-20T17:00:00Z,Csakvari,Budafoki,1:0,1:2,1,2,3,A,32,"32,48,84"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-04-20,15:00,2025-04-20T15:00:00Z,Kazincbarcika,Ajka,0:1,1:1,1,1,2,D,19,"19,77"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-04-20,17:00,2025-04-20T17:00:00Z,Soroksar,Kozarmisleny SE,0:0,3:1,3,1,4,H,48,"48,63,71,83"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-04-20,15:00,2025-04-20T15:00:00Z,Szentlorinc,Honved,0:0,0:0,0,0,0,D,,
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-04-20,15:00,2025-04-20T15:00:00Z,Mezokovesd-Zsory,Tatabanya,1:2,4:2,4,2,6,H,6,"6,32,36,47,78,93"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-04-21,14:00,2025-04-21T14:00:00Z,BVSC-Zuglo,Vasas,0:0,2:1,2,1,3,H,60,"60,73,95"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-04-27,15:00,2025-04-27T15:00:00Z,Kisvarda,Szentlorinc,3:1,4:3,4,3,7,H,15,"15,24,25,41,48,79,91"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-04-27,17:00,2025-04-27T17:00:00Z,Honved,Bekescsaba 1912,3:0,3:0,3,0,3,H,22,"22,28,41"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-04-27,15:00,2025-04-27T15:00:00Z,Ajka,Soroksar,0:0,0:0,0,0,0,D,,
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-04-27,15:00,2025-04-27T15:00:00Z,Budafoki,BVSC-Zuglo,1:2,2:2,2,2,4,D,4,"4,10,31,95"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-04-27,17:00,2025-04-27T17:00:00Z,Tatabanya,Csakvari,1:0,2:2,2,2,4,D,36,"36,48,64,93"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-04-27,15:00,2025-04-27T15:00:00Z,Kozarmisleny SE,Mezokovesd-Zsory,0:0,0:1,0,1,1,A,69,69
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-04-27,15:00,2025-04-27T15:00:00Z,Vasas,Gyirmot,0:0,1:0,1,0,1,H,82,82
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-04-28,18:00,2025-04-28T18:00:00Z,Szeged,Kazincbarcika,2:1,4:1,4,1,5,H,7,"7,33,41,58,83"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-05-04,17:00,2025-05-04T17:00:00Z,Csakvari,Kozarmisleny SE,1:0,3:2,3,2,5,H,6,"6,49,59,73,89"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-05-04,15:00,2025-05-04T15:00:00Z,Bekescsaba 1912,Kisvarda,1:0,2:2,2,2,4,D,6,"6,48,53,88"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-05-04,15:00,2025-05-04T15:00:00Z,Mezokovesd-Zsory,Ajka,1:0,1:1,1,1,2,D,31,"31,67"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-05-04,15:00,2025-05-04T15:00:00Z,Kazincbarcika,Soroksar,0:1,3:2,3,2,5,H,2,"2,59,67,79,94"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-05-04,15:00,2025-05-04T15:00:00Z,Szentlorinc,Vasas,1:1,2:1,2,1,3,H,4,"4,33,79"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-05-04,15:00,2025-05-04T15:00:00Z,Szeged,Honved,0:0,0:0,0,0,0,D,,
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-05-04,17:00,2025-05-04T17:00:00Z,Gyirmot,Budafoki,1:1,1:1,1,1,2,D,27,"27,45"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-05-04,15:00,2025-05-04T15:00:00Z,BVSC-Zuglo,Tatabanya,0:0,2:0,2,0,2,H,48,"48,62"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-05-11,15:00,2025-05-11T15:00:00Z,Kisvarda,Szeged,0:0,1:1,1,1,2,D,48,"48,89"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-05-11,15:00,2025-05-11T15:00:00Z,Ajka,Csakvari,0:1,0:1,0,1,1,A,9,9
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-05-11,15:00,2025-05-11T15:00:00Z,BVSC-Zuglo,Kozarmisleny SE,1:1,1:1,1,1,2,D,12,"12,13"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-05-11,17:00,2025-05-11T17:00:00Z,Vasas,Bekescsaba 1912,2:1,3:1,3,1,4,H,10,"10,13,33,94"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-05-11,15:00,2025-05-11T15:00:00Z,Budafoki,Szentlorinc,1:0,2:0,2,0,2,H,5,"5,50"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-05-11,17:00,2025-05-11T17:00:00Z,Gyirmot,Tatabanya,2:1,4:1,4,1,5,H,4,"4,43,45,72,90"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-05-11,17:00,2025-05-11T17:00:00Z,Soroksar,Mezokovesd-Zsory,0:1,0:2,0,2,2,A,22,"22,51"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-05-12,18:00,2025-05-12T18:00:00Z,Honved,Kazincbarcika,0:0,0:1,0,1,1,A,75,75
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-05-18,17:00,2025-05-18T17:00:00Z,Csakvari,Soroksar,1:1,1:3,1,3,4,A,21,"21,39,52,74"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-05-18,15:00,2025-05-18T15:00:00Z,Szentlorinc,Tatabanya,3:1,5:1,5,1,6,H,7,"7,16,24,31,78,89"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-05-18,15:00,2025-05-18T15:00:00Z,Szeged,Vasas,0:1,0:1,0,1,1,A,42,42
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-05-18,17:00,2025-05-18T17:00:00Z,Honved,Kisvarda,0:0,3:0,3,0,3,H,74,"74,79,91"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-05-18,17:00,2025-05-18T17:00:00Z,Gyirmot,Kozarmisleny SE,2:1,2:3,2,3,5,A,23,"23,24,30,54,80"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-05-18,15:00,2025-05-18T15:00:00Z,BVSC-Zuglo,Ajka,0:0,0:0,0,0,0,D,,
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-05-18,15:00,2025-05-18T15:00:00Z,Bekescsaba 1912,Budafoki,1:1,2:1,2,1,3,H,42,"42,45,90"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-05-19,18:00,2025-05-19T18:00:00Z,Kazincbarcika,Mezokovesd-Zsory,0:0,1:1,1,1,2,D,53,"53,70"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-05-25,15:45,2025-05-25T15:45:00Z,Vasas,Honved,0:0,2:2,2,2,4,D,49,"49,52,64,66"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-05-25,15:00,2025-05-25T15:00:00Z,Soroksar,BVSC-Zuglo,2:2,3:3,3,3,6,D,24,"24,36,38,39,48,80"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-05-25,15:00,2025-05-25T15:00:00Z,Kozarmisleny SE,Szentlorinc,1:1,1:1,1,1,2,D,12,"12,15"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-05-25,15:45,2025-05-25T15:45:00Z,Kisvarda,Kazincbarcika,0:0,1:1,1,1,2,D,61,"61,85"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-05-25,15:00,2025-05-25T15:00:00Z,Gyirmot,Ajka,0:0,0:1,0,1,1,A,95,95
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-05-25,15:00,2025-05-25T15:00:00Z,Mezokovesd-Zsory,Csakvari,2:1,3:1,3,1,4,H,3,"3,23,26,69"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-05-25,15:00,2025-05-25T15:00:00Z,Budafoki,Szeged,1:1,2:3,2,3,5,A,10,"10,41,64,68,82"
+hungary2,Merkantil Bank Liga,Hungary,2024-2025,2025-05-25,15:00,2025-05-25T15:00:00Z,Tatabanya,Bekescsaba 1912,0:1,1:1,1,1,2,D,28,"28,86"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-07-27,17:00,2025-07-27T17:00:00Z,BVSC-Zuglo,Ajka,2:0,4:0,4,0,4,H,10,"10,44,88,94"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-07-27,17:00,2025-07-27T17:00:00Z,Vasas,Csakvari,1:3,1:4,1,4,5,A,14,"14,17,37,45,89"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-07-27,15:30,2025-07-27T15:30:00Z,Mezokovesd-Zsory,Karcagi,2:0,2:0,2,0,2,H,5,"5,43"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-07-27,17:00,2025-07-27T17:00:00Z,Szeged,Kecskemeti TE,0:0,1:0,1,0,1,H,52,52
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-07-27,17:00,2025-07-27T17:00:00Z,Soroksar,Bekescsaba 1912,1:0,1:1,1,1,2,D,44,"44,64"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-07-27,17:00,2025-07-27T17:00:00Z,Kozarmisleny SE,Tiszakecske,0:0,0:2,0,2,2,A,48,"48,76"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-07-27,15:30,2025-07-27T15:30:00Z,Budafoki,Szentlorinc,0:1,1:1,1,1,2,D,9,"9,62"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-07-28,18:00,2025-07-28T18:00:00Z,Videoton,Honved,0:2,0:3,0,3,3,A,12,"12,28,62"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-08-03,17:00,2025-08-03T17:00:00Z,Ajka,Videoton,1:0,1:1,1,1,2,D,4,"4,56"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-08-03,17:00,2025-08-03T17:00:00Z,Bekescsaba 1912,Szeged,0:1,1:1,1,1,2,D,32,"32,85"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-08-03,15:30,2025-08-03T15:30:00Z,Szentlorinc,Kozarmisleny SE,1:0,1:1,1,1,2,D,25,"25,66"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-08-03,15:30,2025-08-03T15:30:00Z,Karcagi,Soroksar,1:1,3:2,3,2,5,H,12,"12,21,55,66,89"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-08-03,17:00,2025-08-03T17:00:00Z,Honved,Budafoki,3:0,3:0,3,0,3,H,16,"16,28,42"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-08-03,17:00,2025-08-03T17:00:00Z,Tiszakecske,Mezokovesd-Zsory,0:0,1:1,1,1,2,D,76,"76,83"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-08-03,17:00,2025-08-03T17:00:00Z,Csakvari,BVSC-Zuglo,1:0,2:0,2,0,2,H,17,"17,79"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-08-04,18:00,2025-08-04T18:00:00Z,Kecskemeti TE,Vasas,0:2,1:2,1,2,3,A,7,"7,25,76"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-08-10,17:00,2025-08-10T17:00:00Z,Budafoki,Ajka,0:0,0:1,0,1,1,A,85,85
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-08-10,17:00,2025-08-10T17:00:00Z,BVSC-Zuglo,Kecskemeti TE,0:0,0:1,0,1,1,A,51,51
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-08-10,17:00,2025-08-10T17:00:00Z,Soroksar,Tiszakecske,2:1,2:2,2,2,4,D,9,"9,22,38,71"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-08-10,17:00,2025-08-10T17:00:00Z,Szeged,Karcagi,0:1,2:2,2,2,4,D,9,"9,50,58,89"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-08-10,15:30,2025-08-10T15:30:00Z,Mezokovesd-Zsory,Kozarmisleny SE,2:0,2:0,2,0,2,H,9,"9,13"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-08-10,15:30,2025-08-10T15:30:00Z,Videoton,Csakvari,0:0,0:0,0,0,0,D,,
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-08-10,15:30,2025-08-10T15:30:00Z,Szentlorinc,Honved,1:1,1:2,1,2,3,A,18,"18,40,73"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-08-11,18:00,2025-08-11T18:00:00Z,Vasas,Bekescsaba 1912,2:2,4:3,4,3,7,H,15,"15,20,33,45,61,74,79"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-08-17,17:00,2025-08-17T17:00:00Z,Kozarmisleny SE,Soroksar,0:1,1:1,1,1,2,D,19,"19,58"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-08-17,17:00,2025-08-17T17:00:00Z,Tiszakecske,Szeged,0:4,1:4,1,4,5,A,3,"3,19,37,39,90"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-08-17,15:30,2025-08-17T15:30:00Z,Mezokovesd-Zsory,Szentlorinc,0:1,0:3,0,3,3,A,18,"18,65,92"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-08-17,15:30,2025-08-17T15:30:00Z,Karcagi,Vasas,1:0,1:0,1,0,1,H,45,45
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-08-17,17:00,2025-08-17T17:00:00Z,Ajka,Honved,1:0,1:0,1,0,1,H,37,37
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-08-17,17:00,2025-08-17T17:00:00Z,Bekescsaba 1912,BVSC-Zuglo,2:0,2:1,2,1,3,H,3,"3,35,67"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-08-17,17:00,2025-08-17T17:00:00Z,Csakvari,Budafoki,1:0,2:0,2,0,2,H,28,"28,94"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-08-18,18:00,2025-08-18T18:00:00Z,Kecskemeti TE,Videoton,2:0,3:1,3,1,4,H,30,"30,37,59,69"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-08-24,17:00,2025-08-24T17:00:00Z,Soroksar,Mezokovesd-Zsory,0:1,1:5,1,5,6,A,43,"43,46,55,63,70,87"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-08-24,15:30,2025-08-24T15:30:00Z,Budafoki,Kecskemeti TE,1:0,2:0,2,0,2,H,32,"32,74"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-08-24,17:00,2025-08-24T17:00:00Z,Szeged,Kozarmisleny SE,1:0,1:0,1,0,1,H,32,32
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-08-24,15:45,2025-08-24T15:45:00Z,Honved,Csakvari,2:0,3:1,3,1,4,H,4,"4,45,60,70"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-08-24,17:00,2025-08-24T17:00:00Z,BVSC-Zuglo,Karcagi,1:1,1:1,1,1,2,D,12,"12,27"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-08-24,17:00,2025-08-24T17:00:00Z,Videoton,Bekescsaba 1912,1:0,2:0,2,0,2,H,29,"29,74"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-08-24,15:30,2025-08-24T15:30:00Z,Szentlorinc,Ajka,1:0,1:0,1,0,1,H,31,31
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-08-25,18:00,2025-08-25T18:00:00Z,Vasas,Tiszakecske,0:0,1:0,1,0,1,H,86,86
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-08-31,14:30,2025-08-31T14:30:00Z,Karcagi,Videoton,0:0,1:0,1,0,1,H,76,76
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-08-31,17:00,2025-08-31T17:00:00Z,Csakvari,Ajka,0:0,1:0,1,0,1,H,83,83
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-08-31,15:30,2025-08-31T15:30:00Z,Mezokovesd-Zsory,Szeged,1:0,1:0,1,0,1,H,12,12
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-08-31,17:00,2025-08-31T17:00:00Z,Bekescsaba 1912,Budafoki,1:0,2:0,2,0,2,H,25,"25,87"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-08-31,17:00,2025-08-31T17:00:00Z,Tiszakecske,BVSC-Zuglo,0:0,1:0,1,0,1,H,46,46
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-08-31,17:00,2025-08-31T17:00:00Z,Soroksar,Szentlorinc,1:0,2:1,2,1,3,H,24,"24,53,69"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-08-31,17:00,2025-08-31T17:00:00Z,Kozarmisleny SE,Vasas,0:3,0:4,0,4,4,A,13,"13,29,31,68"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-09-17,17:00,2025-09-17T17:00:00Z,Kecskemeti TE,Honved,0:0,1:0,1,0,1,H,69,69
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-09-20,17:00,2025-09-20T17:00:00Z,BVSC-Zuglo,Kozarmisleny SE,0:0,0:1,0,1,1,A,86,86
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-09-21,15:00,2025-09-21T15:00:00Z,Ajka,Kecskemeti TE,0:0,1:3,1,3,4,A,48,"48,52,80,87"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-09-21,14:00,2025-09-21T14:00:00Z,Szentlorinc,Csakvari,0:0,0:0,0,0,0,D,,
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-09-21,17:00,2025-09-21T17:00:00Z,Honved,Bekescsaba 1912,1:1,2:1,2,1,3,H,17,"17,46,69"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-09-21,15:00,2025-09-21T15:00:00Z,Szeged,Soroksar,0:0,0:3,0,3,3,A,61,"61,64,74"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-09-21,15:00,2025-09-21T15:00:00Z,Videoton,Tiszakecske,2:0,5:0,5,0,5,H,9,"9,38,51,56,68"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-09-21,14:00,2025-09-21T14:00:00Z,Budafoki,Karcagi,0:0,0:0,0,0,0,D,,
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-09-22,18:00,2025-09-22T18:00:00Z,Vasas,Mezokovesd-Zsory,2:2,4:3,4,3,7,H,14,"14,34,41,48,48,69,81"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-09-28,15:00,2025-09-28T15:00:00Z,Kozarmisleny SE,Videoton,0:0,1:1,1,1,2,D,58,"58,73"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-09-28,15:00,2025-09-28T15:00:00Z,Szeged,Szentlorinc,0:0,2:0,2,0,2,H,58,"58,78"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-09-28,14:00,2025-09-28T14:00:00Z,Mezokovesd-Zsory,BVSC-Zuglo,0:0,1:0,1,0,1,H,63,63
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-09-28,17:00,2025-09-28T17:00:00Z,Kecskemeti TE,Csakvari,1:1,2:2,2,2,4,D,37,"37,39,56,62"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-09-28,17:00,2025-09-28T17:00:00Z,Bekescsaba 1912,Ajka,0:0,0:2,0,2,2,A,55,"55,79"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-09-28,17:00,2025-09-28T17:00:00Z,Tiszakecske,Budafoki,0:1,1:2,1,2,3,A,21,"21,46,61"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-09-28,17:00,2025-09-28T17:00:00Z,Soroksar,Vasas,0:0,0:2,0,2,2,A,48,"48,56"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-09-29,18:00,2025-09-29T18:00:00Z,Honved,Karcagi,3:1,5:2,5,2,7,H,10,"10,13,40,48,54,56,65"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-10-05,13:00,2025-10-05T13:00:00Z,Videoton,Mezokovesd-Zsory,1:0,1:1,1,1,2,D,17,"17,52"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-10-05,15:00,2025-10-05T15:00:00Z,Vasas,Szeged,0:0,0:0,0,0,0,D,,
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-10-05,11:00,2025-10-05T11:00:00Z,BVSC-Zuglo,Soroksar,1:0,2:1,2,1,3,H,45,"45,60,82"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-10-05,15:00,2025-10-05T15:00:00Z,Honved,Tiszakecske,1:0,1:1,1,1,2,D,12,"12,85"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-10-05,11:00,2025-10-05T11:00:00Z,Szentlorinc,Kecskemeti TE,2:1,3:4,3,4,7,A,11,"11,44,45,49,64,84,89"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-10-05,11:00,2025-10-05T11:00:00Z,Budafoki,Kozarmisleny SE,0:1,2:2,2,2,4,D,34,"34,50,67,92"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-10-05,15:00,2025-10-05T15:00:00Z,Csakvari,Bekescsaba 1912,1:1,1:1,1,1,2,D,11,"11,41"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-10-05,15:00,2025-10-05T15:00:00Z,Ajka,Karcagi,0:0,0:1,0,1,1,A,84,84
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-10-17,16:00,2025-10-17T16:00:00Z,Mezokovesd-Zsory,Budafoki,0:0,1:0,1,0,1,H,50,50
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-10-19,15:00,2025-10-19T15:00:00Z,Soroksar,Videoton,0:0,3:1,3,1,4,H,54,"54,60,89,93"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-10-19,15:00,2025-10-19T15:00:00Z,Vasas,Szentlorinc,0:0,1:0,1,0,1,H,68,68
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-10-19,15:00,2025-10-19T15:00:00Z,Szeged,BVSC-Zuglo,1:1,2:1,2,1,3,H,36,"36,47,48"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-10-19,15:00,2025-10-19T15:00:00Z,Kozarmisleny SE,Honved,1:1,2:1,2,1,3,H,7,"7,29,58"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-10-19,15:00,2025-10-19T15:00:00Z,Tiszakecske,Ajka,0:0,2:1,2,1,3,H,60,"60,86,95"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-10-19,11:00,2025-10-19T11:00:00Z,Karcagi,Csakvari,0:0,1:0,1,0,1,H,78,78
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-10-20,18:00,2025-10-20T18:00:00Z,Bekescsaba 1912,Kecskemeti TE,1:1,1:1,1,1,2,D,10,"10,40"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-10-25,15:00,2025-10-25T15:00:00Z,Videoton,Szeged,1:0,1:0,1,0,1,H,44,44
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-10-26,12:00,2025-10-26T12:00:00Z,Szentlorinc,Bekescsaba 1912,1:2,2:2,2,2,4,D,11,"11,44,46,86"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-10-26,16:00,2025-10-26T16:00:00Z,Ajka,Kozarmisleny SE,0:1,0:2,0,2,2,A,16,"16,47"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-10-26,16:00,2025-10-26T16:00:00Z,Honved,Mezokovesd-Zsory,2:1,5:2,5,2,7,H,3,"3,12,14,59,76,79,87"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-10-26,16:00,2025-10-26T16:00:00Z,Kecskemeti TE,Karcagi,0:0,2:0,2,0,2,H,61,"61,75"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-10-26,16:00,2025-10-26T16:00:00Z,Csakvari,Tiszakecske,1:0,3:1,3,1,4,H,15,"15,49,57,83"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-10-26,12:00,2025-10-26T12:00:00Z,BVSC-Zuglo,Vasas,0:0,0:0,0,0,0,D,,
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-11-02,14:00,2025-11-02T14:00:00Z,Szeged,Budafoki,2:0,4:0,4,0,4,H,26,"26,28,65,71"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-11-02,12:00,2025-11-02T12:00:00Z,BVSC-Zuglo,Szentlorinc,0:1,2:1,2,1,3,H,11,"11,76,78"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-11-02,16:00,2025-11-02T16:00:00Z,Ajka,Mezokovesd-Zsory,0:2,1:2,1,2,3,A,13,"13,25,86"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-11-02,12:00,2025-11-02T12:00:00Z,Karcagi,Bekescsaba 1912,0:1,4:2,4,2,6,H,35,"35,49,58,68,79,87"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-11-02,14:00,2025-11-02T14:00:00Z,Kozarmisleny SE,Csakvari,1:0,2:2,2,2,4,D,9,"9,63,68,76"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-11-02,16:00,2025-11-02T16:00:00Z,Soroksar,Honved,0:0,0:1,0,1,1,A,93,93
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-11-02,16:00,2025-11-02T16:00:00Z,Tiszakecske,Kecskemeti TE,1:1,2:1,2,1,3,H,13,"13,33,70"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-11-03,19:00,2025-11-03T19:00:00Z,Vasas,Videoton,1:0,2:0,2,0,2,H,22,"22,93"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-11-09,16:00,2025-11-09T16:00:00Z,Honved,Szeged,0:0,0:0,0,0,0,D,,
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-11-09,14:00,2025-11-09T14:00:00Z,Videoton,BVSC-Zuglo,0:1,0:1,0,1,1,A,37,37
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-11-09,12:00,2025-11-09T12:00:00Z,Budafoki,Vasas,0:3,0:3,0,3,3,A,17,"17,28,46"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-11-09,12:00,2025-11-09T12:00:00Z,Szentlorinc,Karcagi,0:0,1:1,1,1,2,D,47,"47,57"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-11-09,16:00,2025-11-09T16:00:00Z,Kecskemeti TE,Kozarmisleny SE,3:0,3:0,3,0,3,H,3,"3,37,43"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-11-09,16:00,2025-11-09T16:00:00Z,Bekescsaba 1912,Tiszakecske,0:1,0:3,0,3,3,A,33,"33,50,88"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-11-09,16:00,2025-11-09T16:00:00Z,Ajka,Soroksar,1:0,2:1,2,1,3,H,26,"26,73,80"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-11-09,16:00,2025-11-09T16:00:00Z,Csakvari,Mezokovesd-Zsory,1:1,2:1,2,1,3,H,11,"11,38,64"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-11-15,12:00,2025-11-15T12:00:00Z,Budafoki,Soroksar,0:2,2:2,2,2,4,D,2,"2,44,60,75"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-11-23,12:00,2025-11-23T12:00:00Z,Kozarmisleny SE,Bekescsaba 1912,1:0,3:0,3,0,3,H,8,"8,55,69"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-11-23,16:00,2025-11-23T16:00:00Z,Soroksar,Csakvari,0:0,0:1,0,1,1,A,55,55
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-11-23,12:00,2025-11-23T12:00:00Z,Mezokovesd-Zsory,Kecskemeti TE,0:1,1:1,1,1,2,D,44,"44,85"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-11-23,16:00,2025-11-23T16:00:00Z,Tiszakecske,Karcagi,0:1,1:1,1,1,2,D,14,"14,46"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-11-23,14:00,2025-11-23T14:00:00Z,Szeged,Ajka,0:1,0:1,0,1,1,A,29,29
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-11-23,12:00,2025-11-23T12:00:00Z,BVSC-Zuglo,Budafoki,0:2,0:2,0,2,2,A,31,"31,42"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-11-23,13:00,2025-11-23T13:00:00Z,Videoton,Szentlorinc,0:0,0:0,0,0,0,D,,
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-11-24,19:00,2025-11-24T19:00:00Z,Vasas,Honved,0:1,1:2,1,2,3,A,44,"44,74,80"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-11-30,16:00,2025-11-30T16:00:00Z,Csakvari,Szeged,1:0,1:1,1,1,2,D,40,"40,80"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-11-30,12:00,2025-11-30T12:00:00Z,Karcagi,Kozarmisleny SE,0:1,1:1,1,1,2,D,37,"37,70"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-11-30,16:00,2025-11-30T16:00:00Z,Kecskemeti TE,Soroksar,0:0,2:1,2,1,3,H,80,"80,82,89"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-11-30,12:00,2025-11-30T12:00:00Z,Szentlorinc,Tiszakecske,1:0,1:1,1,1,2,D,7,"7,52"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-11-30,16:00,2025-11-30T16:00:00Z,Bekescsaba 1912,Mezokovesd-Zsory,0:0,0:0,0,0,0,D,,
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-11-30,12:00,2025-11-30T12:00:00Z,Budafoki,Videoton,0:1,2:2,2,2,4,D,35,"35,71,83,95"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-11-30,14:00,2025-11-30T14:00:00Z,Ajka,Vasas,1:0,1:0,1,0,1,H,11,11
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2025-11-30,16:00,2025-11-30T16:00:00Z,Honved,BVSC-Zuglo,2:0,3:0,3,0,3,H,23,"23,47,92"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-02-01,14:00,2026-02-01T14:00:00Z,Csakvari,Vasas,0:1,2:2,2,2,4,D,4,"4,66,86,92"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-02-01,14:00,2026-02-01T14:00:00Z,Kecskemeti TE,Szeged,1:0,4:0,4,0,4,H,5,"5,74,77,86"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-02-01,13:00,2026-02-01T13:00:00Z,Tiszakecske,Kozarmisleny SE,0:1,0:2,0,2,2,A,3,"3,47"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-02-01,13:00,2026-02-01T13:00:00Z,Karcagi,Mezokovesd-Zsory,0:1,0:3,0,3,3,A,34,"34,63,91"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-02-01,13:00,2026-02-01T13:00:00Z,Szentlorinc,Budafoki,2:1,5:3,5,3,8,H,14,"14,21,24,72,75,76,79,90"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-02-01,14:00,2026-02-01T14:00:00Z,Ajka,BVSC-Zuglo,0:1,0:2,0,2,2,A,16,"16,90"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-02-01,13:00,2026-02-01T13:00:00Z,Bekescsaba 1912,Soroksar,2:0,2:1,2,1,3,H,30,"30,39,61"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-02-02,19:00,2026-02-02T19:00:00Z,Honved,Videoton,1:1,2:1,2,1,3,H,13,"13,17,54"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-02-07,13:00,2026-02-07T13:00:00Z,BVSC-Zuglo,Csakvari,0:1,1:1,1,1,2,D,24,"24,55"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-02-07,14:00,2026-02-07T14:00:00Z,Videoton,Ajka,1:0,1:0,1,0,1,H,42,42
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-02-08,13:00,2026-02-08T13:00:00Z,Budafoki,Honved,0:1,1:1,1,1,2,D,7,"7,50"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-02-08,14:00,2026-02-08T14:00:00Z,Vasas,Kecskemeti TE,1:0,2:0,2,0,2,H,31,"31,87"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-02-08,13:00,2026-02-08T13:00:00Z,Mezokovesd-Zsory,Tiszakecske,0:0,1:0,1,0,1,H,61,61
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-02-08,16:00,2026-02-08T16:00:00Z,Soroksar,Karcagi,1:0,1:1,1,1,2,D,46,"46,78"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-02-08,14:00,2026-02-08T14:00:00Z,Szeged,Bekescsaba 1912,0:0,1:1,1,1,2,D,47,"47,55"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-02-08,13:00,2026-02-08T13:00:00Z,Kozarmisleny SE,Szentlorinc,0:0,0:0,0,0,0,D,,
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-02-15,14:00,2026-02-15T14:00:00Z,Ajka,Budafoki,0:0,0:1,0,1,1,A,77,77
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-02-15,13:00,2026-02-15T13:00:00Z,Tiszakecske,Soroksar,2:1,3:2,3,2,5,H,25,"25,38,49,59,75"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-02-15,13:00,2026-02-15T13:00:00Z,Kozarmisleny SE,Mezokovesd-Zsory,2:0,3:0,3,0,3,H,12,"12,26,63"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-02-15,14:00,2026-02-15T14:00:00Z,Kecskemeti TE,BVSC-Zuglo,0:1,0:2,0,2,2,A,21,"21,92"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-02-15,16:00,2026-02-15T16:00:00Z,Honved,Szentlorinc,1:1,2:1,2,1,3,H,11,"11,46,63"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-02-15,13:00,2026-02-15T13:00:00Z,Karcagi,Szeged,1:0,1:0,1,0,1,H,22,22
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-02-15,13:00,2026-02-15T13:00:00Z,Bekescsaba 1912,Vasas,0:1,0:1,0,1,1,A,20,20
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-02-15,14:00,2026-02-15T14:00:00Z,Csakvari,Videoton,1:3,1:5,1,5,6,A,5,"5,10,37,41,51,58"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-02-22,16:00,2026-02-22T16:00:00Z,Honved,Ajka,0:0,1:0,1,0,1,H,86,86
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-02-22,14:00,2026-02-22T14:00:00Z,Szeged,Tiszakecske,0:1,1:1,1,1,2,D,40,"40,52"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-02-22,13:00,2026-02-22T13:00:00Z,BVSC-Zuglo,Bekescsaba 1912,0:0,0:1,0,1,1,A,72,72
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-02-22,14:00,2026-02-22T14:00:00Z,Vasas,Karcagi,0:0,2:0,2,0,2,H,76,"76,86"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-02-22,13:00,2026-02-22T13:00:00Z,Szentlorinc,Mezokovesd-Zsory,1:0,1:1,1,1,2,D,44,"44,64"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-02-22,16:00,2026-02-22T16:00:00Z,Soroksar,Kozarmisleny SE,1:0,3:2,3,2,5,H,3,"3,49,57,67,74"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-02-22,13:00,2026-02-22T13:00:00Z,Budafoki,Csakvari,1:0,2:0,2,0,2,H,18,"18,65"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-02-23,16:45,2026-02-23T16:45:00Z,Videoton,Kecskemeti TE,1:1,2:1,2,1,3,H,27,"27,38,56"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-02-28,14:00,2026-02-28T14:00:00Z,Kecskemeti TE,Budafoki,1:0,2:1,2,1,3,H,20,"20,72,91"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-02-28,13:00,2026-02-28T13:00:00Z,Mezokovesd-Zsory,Soroksar,0:0,0:0,0,0,0,D,,
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-02-28,14:00,2026-02-28T14:00:00Z,Csakvari,Honved,0:1,0:2,0,2,2,A,10,"10,58"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-03-01,14:00,2026-03-01T14:00:00Z,Ajka,Szentlorinc,2:1,2:1,2,1,3,H,19,"19,31,44"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-03-01,13:00,2026-03-01T13:00:00Z,Karcagi,BVSC-Zuglo,1:1,1:3,1,3,4,A,34,"34,39,60,87"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-03-01,14:00,2026-03-01T14:00:00Z,Tiszakecske,Vasas,0:0,0:0,0,0,0,D,,
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-03-01,13:00,2026-03-01T13:00:00Z,Kozarmisleny SE,Szeged,1:0,2:1,2,1,3,H,40,"40,54,78"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-03-02,19:00,2026-03-02T19:00:00Z,Bekescsaba 1912,Videoton,0:0,0:1,0,1,1,A,58,58
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-03-08,14:00,2026-03-08T14:00:00Z,Videoton,Karcagi,1:0,2:0,2,0,2,H,25,"25,59"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-03-08,14:00,2026-03-08T14:00:00Z,Vasas,Kozarmisleny SE,3:0,6:0,6,0,6,H,38,"38,43,45,73,78,82"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-03-08,13:00,2026-03-08T13:00:00Z,BVSC-Zuglo,Tiszakecske,1:0,3:1,3,1,4,H,20,"20,51,59,77"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-03-08,13:00,2026-03-08T13:00:00Z,Szentlorinc,Soroksar,0:0,2:2,2,2,4,D,56,"56,59,70,95"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-03-08,13:00,2026-03-08T13:00:00Z,Budafoki,Bekescsaba 1912,0:1,0:3,0,3,3,A,13,"13,83,89"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-03-08,14:00,2026-03-08T14:00:00Z,Szeged,Mezokovesd-Zsory,0:1,1:2,1,2,3,A,27,"27,85,90"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-03-08,14:00,2026-03-08T14:00:00Z,Ajka,Csakvari,1:2,1:2,1,2,3,A,3,"3,14,43"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-03-09,19:00,2026-03-09T19:00:00Z,Honved,Kecskemeti TE,0:0,0:1,0,1,1,A,71,71
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-03-14,14:00,2026-03-14T14:00:00Z,Tiszakecske,Videoton,0:1,1:1,1,1,2,D,28,"28,51"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-03-14,16:00,2026-03-14T16:00:00Z,Soroksar,Szeged,0:1,0:1,0,1,1,A,3,3
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-03-14,14:00,2026-03-14T14:00:00Z,Kozarmisleny SE,BVSC-Zuglo,0:2,0:3,0,3,3,A,5,"5,39,82"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-03-14,14:00,2026-03-14T14:00:00Z,Kecskemeti TE,Ajka,0:0,0:1,0,1,1,A,82,82
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-03-14,13:00,2026-03-14T13:00:00Z,Bekescsaba 1912,Honved,0:0,0:2,0,2,2,A,52,"52,82"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-03-14,14:00,2026-03-14T14:00:00Z,Csakvari,Szentlorinc,1:1,2:2,2,2,4,D,12,"12,17,68,89"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-03-14,13:00,2026-03-14T13:00:00Z,Karcagi,Budafoki,0:1,3:2,3,2,5,H,37,"37,81,83,87,92"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-03-16,19:00,2026-03-16T19:00:00Z,Mezokovesd-Zsory,Vasas,0:1,0:2,0,2,2,A,13,"13,75"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-03-22,13:00,2026-03-22T13:00:00Z,BVSC-Zuglo,Mezokovesd-Zsory,0:1,0:1,0,1,1,A,8,8
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-03-22,14:00,2026-03-22T14:00:00Z,Ajka,Bekescsaba 1912,1:0,1:0,1,0,1,H,20,20
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-03-22,14:00,2026-03-22T14:00:00Z,Videoton,Kozarmisleny SE,1:1,1:1,1,1,2,D,18,"18,44"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-03-22,16:00,2026-03-22T16:00:00Z,Vasas,Soroksar,1:1,3:1,3,1,4,H,3,"3,30,47,91"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-03-22,13:00,2026-03-22T13:00:00Z,Szentlorinc,Szeged,0:0,0:2,0,2,2,A,53,"53,67"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-03-22,14:00,2026-03-22T14:00:00Z,Csakvari,Kecskemeti TE,2:1,6:1,6,1,7,H,11,"11,13,20,56,61,72,86"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-03-22,13:00,2026-03-22T13:00:00Z,Budafoki,Tiszakecske,1:0,1:1,1,1,2,D,14,"14,89"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-03-22,13:00,2026-03-22T13:00:00Z,Karcagi,Honved,0:0,0:1,0,1,1,A,73,73
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-04-05,15:00,2026-04-05T15:00:00Z,Tiszakecske,Honved,0:0,1:0,1,0,1,H,89,89
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-04-05,17:00,2026-04-05T17:00:00Z,Bekescsaba 1912,Csakvari,0:2,2:2,2,2,4,D,21,"21,28,76,78"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-04-05,14:00,2026-04-05T14:00:00Z,Karcagi,Ajka,0:0,0:1,0,1,1,A,67,67
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-04-05,15:00,2026-04-05T15:00:00Z,Kecskemeti TE,Szentlorinc,1:0,3:0,3,0,3,H,7,"7,71,87"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-04-05,15:00,2026-04-05T15:00:00Z,Kozarmisleny SE,Budafoki,0:0,1:0,1,0,1,H,93,93
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-04-05,14:00,2026-04-05T14:00:00Z,Mezokovesd-Zsory,Videoton,0:0,0:2,0,2,2,A,54,"54,57"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-04-05,17:00,2026-04-05T17:00:00Z,Soroksar,BVSC-Zuglo,1:0,2:1,2,1,3,H,9,"9,46,70"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-04-05,15:00,2026-04-05T15:00:00Z,Szeged,Vasas,0:1,0:4,0,4,4,A,42,"42,60,88,93"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-04-11,14:00,2026-04-11T14:00:00Z,Budafoki,Mezokovesd-Zsory,0:1,0:2,0,2,2,A,11,"11,56"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-04-11,15:00,2026-04-11T15:00:00Z,Videoton,Soroksar,1:0,1:1,1,1,2,D,12,"12,78"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-04-11,14:00,2026-04-11T14:00:00Z,Szentlorinc,Vasas,0:1,0:4,0,4,4,A,19,"19,69,91,93"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-04-11,15:00,2026-04-11T15:00:00Z,Ajka,Tiszakecske,0:1,1:4,1,4,5,A,41,"41,48,68,73,79"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-04-11,15:00,2026-04-11T15:00:00Z,Kecskemeti TE,Bekescsaba 1912,0:0,2:0,2,0,2,H,46,"46,69"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-04-11,17:00,2026-04-11T17:00:00Z,Honved,Kozarmisleny SE,0:0,1:2,1,2,3,A,63,"63,72,78"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-04-11,15:00,2026-04-11T15:00:00Z,Csakvari,Karcagi,1:1,1:2,1,2,3,A,9,"9,45,48"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-04-11,14:00,2026-04-11T14:00:00Z,BVSC-Zuglo,Szeged,1:0,1:1,1,1,2,D,21,"21,50"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-04-18,12:00,2026-04-18T12:00:00Z,Mezokovesd-Zsory,Honved,0:0,1:2,1,2,3,A,49,"49,69,89"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-04-19,17:00,2026-04-19T17:00:00Z,Soroksar,Budafoki,1:1,2:1,2,1,3,H,40,"40,45,50"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-04-19,17:00,2026-04-19T17:00:00Z,Bekescsaba 1912,Szentlorinc,0:0,0:0,0,0,0,D,,
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-04-19,15:00,2026-04-19T15:00:00Z,Karcagi,Kecskemeti TE,0:2,1:2,1,2,3,A,42,"42,49,60"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-04-19,15:00,2026-04-19T15:00:00Z,Kozarmisleny SE,Ajka,1:1,1:1,1,1,2,D,10,"10,48"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-04-19,15:00,2026-04-19T15:00:00Z,Szeged,Videoton,0:2,0:3,0,3,3,A,30,"30,35,75"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-04-19,15:00,2026-04-19T15:00:00Z,Tiszakecske,Csakvari,0:0,1:2,1,2,3,A,61,"61,80,90"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-04-20,18:00,2026-04-20T18:00:00Z,Vasas,BVSC-Zuglo,0:0,0:2,0,2,2,A,53,"53,60"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-04-26,15:00,2026-04-26T15:00:00Z,Videoton,Vasas,0:0,0:2,0,2,2,A,76,"76,86"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-04-26,15:00,2026-04-26T15:00:00Z,Szentlorinc,BVSC-Zuglo,1:0,2:0,2,0,2,H,32,"32,62"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-04-26,15:00,2026-04-26T15:00:00Z,Mezokovesd-Zsory,Ajka,1:1,1:1,1,1,2,D,7,"7,14"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-04-26,15:00,2026-04-26T15:00:00Z,Kecskemeti TE,Tiszakecske,3:1,5:1,5,1,6,H,5,"5,11,27,38,69,72"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-04-26,15:00,2026-04-26T15:00:00Z,Csakvari,Kozarmisleny SE,0:0,0:2,0,2,2,A,81,"81,88"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-04-26,15:00,2026-04-26T15:00:00Z,Budafoki,Szeged,0:0,2:0,2,0,2,H,72,"72,90"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-04-26,17:00,2026-04-26T17:00:00Z,Bekescsaba 1912,Karcagi,0:0,0:0,0,0,0,D,,
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-04-27,18:00,2026-04-27T18:00:00Z,Honved,Soroksar,0:0,0:0,0,0,0,D,,
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-05-03,15:00,2026-05-03T15:00:00Z,Karcagi,Szentlorinc,0:0,0:1,0,1,1,A,52,52
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-05-03,15:00,2026-05-03T15:00:00Z,Mezokovesd-Zsory,Csakvari,1:0,1:0,1,0,1,H,34,34
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-05-03,15:00,2026-05-03T15:00:00Z,Tiszakecske,Bekescsaba 1912,1:0,2:0,2,0,2,H,27,"27,75"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-05-03,17:00,2026-05-03T17:00:00Z,Soroksar,Ajka,3:0,3:1,3,1,4,H,2,"2,9,34,62"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-05-03,15:00,2026-05-03T15:00:00Z,Szeged,Honved,0:0,0:0,0,0,0,D,,
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-05-03,15:00,2026-05-03T15:00:00Z,BVSC-Zuglo,Videoton,1:0,1:0,1,0,1,H,37,37
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-05-03,15:00,2026-05-03T15:00:00Z,Kozarmisleny SE,Kecskemeti TE,1:0,2:1,2,1,3,H,15,"15,53,72"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-05-04,18:00,2026-05-04T18:00:00Z,Vasas,Budafoki,2:0,3:2,3,2,5,H,29,"29,45,51,52,74"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-05-10,17:00,2026-05-10T17:00:00Z,Bekescsaba 1912,Kozarmisleny SE,0:1,1:2,1,2,3,A,24,"24,57,59"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-05-10,15:00,2026-05-10T15:00:00Z,Ajka,Szeged,0:1,0:3,0,3,3,A,43,"43,49,77"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-05-10,15:00,2026-05-10T15:00:00Z,Budafoki,BVSC-Zuglo,1:0,1:1,1,1,2,D,33,"33,85"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-05-10,14:00,2026-05-10T14:00:00Z,Honved,Vasas,1:1,3:1,3,1,4,H,28,"28,30,49,79"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-05-10,15:00,2026-05-10T15:00:00Z,Szentlorinc,Videoton,0:1,2:1,2,1,3,H,37,"37,65,92"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-05-10,17:00,2026-05-10T17:00:00Z,Csakvari,Soroksar,1:0,1:0,1,0,1,H,40,40
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-05-10,15:00,2026-05-10T15:00:00Z,Karcagi,Tiszakecske,0:0,0:1,0,1,1,A,83,83
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-05-10,15:00,2026-05-10T15:00:00Z,Kecskemeti TE,Mezokovesd-Zsory,1:1,2:1,2,1,3,H,4,"4,41,64"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-05-17,15:00,2026-05-17T15:00:00Z,Soroksar,Kecskemeti TE,1:0,3:0,3,0,3,H,19,"19,50,55"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-05-17,14:30,2026-05-17T14:30:00Z,BVSC-Zuglo,Honved,2:1,4:1,4,1,5,H,12,"12,31,33,48,86"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-05-17,15:00,2026-05-17T15:00:00Z,Videoton,Budafoki,1:1,1:3,1,3,4,A,10,"10,12,67,80"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-05-17,14:30,2026-05-17T14:30:00Z,Vasas,Ajka,1:0,2:1,2,1,3,H,32,"32,55,72"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-05-17,15:00,2026-05-17T15:00:00Z,Tiszakecske,Szentlorinc,0:2,1:2,1,2,3,A,10,"10,15,57"
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-05-17,15:00,2026-05-17T15:00:00Z,Szeged,Csakvari,0:0,0:1,0,1,1,A,88,88
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-05-17,15:00,2026-05-17T15:00:00Z,Mezokovesd-Zsory,Bekescsaba 1912,0:0,0:1,0,1,1,A,55,55
+hungary2,Merkantil Bank Liga,Hungary,2025-2026,2026-05-17,15:00,2026-05-17T15:00:00Z,Kozarmisleny SE,Karcagi,0:1,2:1,2,1,3,H,10,"10,50,69"

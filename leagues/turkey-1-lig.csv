@@ -1,0 +1,1071 @@
+league,league_name,country,season,match_date,time,kickoff_utc,home_team,away_team,ht_result,ft_result,home_goals,away_goals,total_goals,result,first_goal_time,all_goal_times
+turkey2,1. Lig,Turkey,2023-2024,2023-08-11,18:00,2023-08-11T18:00:00Z,Boluspor,Adanaspor AS,0:0,0:2,0,2,2,A,81,"81,88"
+turkey2,1. Lig,Turkey,2023-2024,2023-08-12,14:00,2023-08-12T14:00:00Z,Keciorengucu,Eyupspor,0:0,0:1,0,1,1,A,58,58
+turkey2,1. Lig,Turkey,2023-2024,2023-08-12,18:45,2023-08-12T18:45:00Z,Kocaelispor,Manisa FK,0:0,0:2,0,2,2,A,64,"64,97"
+turkey2,1. Lig,Turkey,2023-2024,2023-08-12,16:15,2023-08-12T16:15:00Z,Giresunspor,Bodrumspor,0:0,0:1,0,1,1,A,94,94
+turkey2,1. Lig,Turkey,2023-2024,2023-08-13,16:15,2023-08-13T16:15:00Z,Erzurumspor,Bandirmaspor,0:0,1:1,1,1,2,D,48,"48,95"
+turkey2,1. Lig,Turkey,2023-2024,2023-08-13,18:45,2023-08-13T18:45:00Z,Goztepe,Sakaryaspor,0:0,0:1,0,1,1,A,49,49
+turkey2,1. Lig,Turkey,2023-2024,2023-08-13,14:00,2023-08-13T14:00:00Z,Tuzlaspor,Corum,0:2,0:3,0,3,3,A,5,"5,11,50"
+turkey2,1. Lig,Turkey,2023-2024,2023-08-13,14:00,2023-08-13T14:00:00Z,Genclerbirligi,Umraniyespor,2:1,2:1,2,1,3,H,20,"20,39,43"
+turkey2,1. Lig,Turkey,2023-2024,2023-08-14,18:00,2023-08-14T18:00:00Z,Sanliurfaspor,Altay,1:0,2:1,2,1,3,H,4,"4,58,62"
+turkey2,1. Lig,Turkey,2023-2024,2023-08-18,18:00,2023-08-18T18:00:00Z,Corum,Giresunspor,0:1,0:2,0,2,2,A,25,"25,83"
+turkey2,1. Lig,Turkey,2023-2024,2023-08-19,18:45,2023-08-19T18:45:00Z,Adanaspor AS,Sanliurfaspor,1:0,1:2,1,2,3,A,31,"31,65,97"
+turkey2,1. Lig,Turkey,2023-2024,2023-08-19,14:00,2023-08-19T14:00:00Z,Bodrumspor,Erzurumspor,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2023-2024,2023-08-19,16:15,2023-08-19T16:15:00Z,Umraniyespor,Goztepe,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2023-2024,2023-08-20,14:00,2023-08-20T14:00:00Z,Manisa FK,Keciorengucu,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2023-2024,2023-08-20,18:45,2023-08-20T18:45:00Z,Altay,Tuzlaspor,0:0,1:0,1,0,1,H,73,73
+turkey2,1. Lig,Turkey,2023-2024,2023-08-20,14:00,2023-08-20T14:00:00Z,Bandirmaspor,Boluspor,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2023-2024,2023-08-20,16:15,2023-08-20T16:15:00Z,Sakaryaspor,Genclerbirligi,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2023-2024,2023-08-21,18:00,2023-08-21T18:00:00Z,Eyupspor,Kocaelispor,1:0,2:0,2,0,2,H,45,"45,87"
+turkey2,1. Lig,Turkey,2023-2024,2023-08-25,18:00,2023-08-25T18:00:00Z,Erzurumspor,Manisa FK,0:1,1:2,1,2,3,A,15,"15,52,64"
+turkey2,1. Lig,Turkey,2023-2024,2023-08-26,16:15,2023-08-26T16:15:00Z,Sakaryaspor,Umraniyespor,0:1,1:1,1,1,2,D,48,"48,72"
+turkey2,1. Lig,Turkey,2023-2024,2023-08-26,14:00,2023-08-26T14:00:00Z,Tuzlaspor,Eyupspor,0:3,0:5,0,5,5,A,16,"16,20,24,66,86"
+turkey2,1. Lig,Turkey,2023-2024,2023-08-26,18:45,2023-08-26T18:45:00Z,Goztepe,Corum,1:2,1:2,1,2,3,A,1,"1,16,18"
+turkey2,1. Lig,Turkey,2023-2024,2023-08-26,14:00,2023-08-26T14:00:00Z,Genclerbirligi,Bodrumspor,1:0,1:0,1,0,1,H,36,36
+turkey2,1. Lig,Turkey,2023-2024,2023-08-27,18:45,2023-08-27T18:45:00Z,Kocaelispor,Altay,2:0,3:2,3,2,5,H,33,"33,38,83,85,98"
+turkey2,1. Lig,Turkey,2023-2024,2023-08-27,16:15,2023-08-27T16:15:00Z,Boluspor,Sanliurfaspor,1:0,1:1,1,1,2,D,7,"7,49"
+turkey2,1. Lig,Turkey,2023-2024,2023-08-27,14:00,2023-08-27T14:00:00Z,Keciorengucu,Adanaspor AS,0:0,1:0,1,0,1,H,95,95
+turkey2,1. Lig,Turkey,2023-2024,2023-08-28,18:00,2023-08-28T18:00:00Z,Giresunspor,Bandirmaspor,0:1,0:1,0,1,1,A,16,16
+turkey2,1. Lig,Turkey,2023-2024,2023-09-01,18:00,2023-09-01T18:00:00Z,Adanaspor AS,Kocaelispor,0:1,0:2,0,2,2,A,11,"11,98"
+turkey2,1. Lig,Turkey,2023-2024,2023-09-02,16:15,2023-09-02T16:15:00Z,Boluspor,Keciorengucu,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2023-2024,2023-09-02,18:45,2023-09-02T18:45:00Z,Eyupspor,Giresunspor,1:0,3:1,3,1,4,H,42,"42,62,67,83"
+turkey2,1. Lig,Turkey,2023-2024,2023-09-02,14:00,2023-09-02T14:00:00Z,Bandirmaspor,Sakaryaspor,1:1,3:1,3,1,4,H,19,"19,47,54,99"
+turkey2,1. Lig,Turkey,2023-2024,2023-09-02,16:15,2023-09-02T16:15:00Z,Manisa FK,Tuzlaspor,0:0,4:0,4,0,4,H,51,"51,62,80,85"
+turkey2,1. Lig,Turkey,2023-2024,2023-09-03,18:45,2023-09-03T18:45:00Z,Altay,Goztepe,0:0,0:1,0,1,1,A,96,96
+turkey2,1. Lig,Turkey,2023-2024,2023-09-03,14:00,2023-09-03T14:00:00Z,Bodrumspor,Umraniyespor,3:0,4:0,4,0,4,H,21,"21,27,37,89"
+turkey2,1. Lig,Turkey,2023-2024,2023-09-03,18:45,2023-09-03T18:45:00Z,Sanliurfaspor,Erzurumspor,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2023-2024,2023-09-03,16:15,2023-09-03T16:15:00Z,Corum,Genclerbirligi,0:1,0:1,0,1,1,A,47,47
+turkey2,1. Lig,Turkey,2023-2024,2023-09-16,16:00,2023-09-16T16:00:00Z,Umraniyespor,Corum,0:1,0:3,0,3,3,A,14,"14,73,79"
+turkey2,1. Lig,Turkey,2023-2024,2023-09-16,16:00,2023-09-16T16:00:00Z,Kocaelispor,Boluspor,0:0,2:1,2,1,3,H,48,"48,51,91"
+turkey2,1. Lig,Turkey,2023-2024,2023-09-16,13:00,2023-09-16T13:00:00Z,Keciorengucu,Sanliurfaspor,1:0,2:0,2,0,2,H,16,"16,71"
+turkey2,1. Lig,Turkey,2023-2024,2023-09-16,13:00,2023-09-16T13:00:00Z,Erzurumspor,Altay,3:0,4:0,4,0,4,H,20,"20,38,47,86"
+turkey2,1. Lig,Turkey,2023-2024,2023-09-17,16:00,2023-09-17T16:00:00Z,Goztepe,Bandirmaspor,1:1,1:1,1,1,2,D,32,"32,46"
+turkey2,1. Lig,Turkey,2023-2024,2023-09-17,13:00,2023-09-17T13:00:00Z,Tuzlaspor,Adanaspor AS,0:1,2:1,2,1,3,H,32,"32,61,70"
+turkey2,1. Lig,Turkey,2023-2024,2023-09-17,13:00,2023-09-17T13:00:00Z,Giresunspor,Manisa FK,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2023-2024,2023-09-17,16:00,2023-09-17T16:00:00Z,Genclerbirligi,Eyupspor,1:2,1:3,1,3,4,A,3,"3,13,25,67"
+turkey2,1. Lig,Turkey,2023-2024,2023-09-18,17:00,2023-09-18T17:00:00Z,Sakaryaspor,Bodrumspor,0:1,0:2,0,2,2,A,9,"9,95"
+turkey2,1. Lig,Turkey,2023-2024,2023-09-22,17:00,2023-09-22T17:00:00Z,Eyupspor,Umraniyespor,0:0,2:0,2,0,2,H,60,"60,94"
+turkey2,1. Lig,Turkey,2023-2024,2023-09-22,17:00,2023-09-22T17:00:00Z,Boluspor,Tuzlaspor,1:0,2:1,2,1,3,H,23,"23,60,75"
+turkey2,1. Lig,Turkey,2023-2024,2023-09-23,16:00,2023-09-23T16:00:00Z,Corum,Sakaryaspor,1:0,1:0,1,0,1,H,30,30
+turkey2,1. Lig,Turkey,2023-2024,2023-09-23,16:00,2023-09-23T16:00:00Z,Manisa FK,Goztepe,0:0,0:1,0,1,1,A,88,88
+turkey2,1. Lig,Turkey,2023-2024,2023-09-23,13:00,2023-09-23T13:00:00Z,Keciorengucu,Giresunspor,2:1,3:1,3,1,4,H,24,"24,30,43,80"
+turkey2,1. Lig,Turkey,2023-2024,2023-09-24,13:00,2023-09-24T13:00:00Z,Bandirmaspor,Genclerbirligi,2:0,4:1,4,1,5,H,10,"10,49,59,70,82"
+turkey2,1. Lig,Turkey,2023-2024,2023-09-24,16:00,2023-09-24T16:00:00Z,Adanaspor AS,Erzurumspor,0:0,1:0,1,0,1,H,95,95
+turkey2,1. Lig,Turkey,2023-2024,2023-09-24,16:00,2023-09-24T16:00:00Z,Sanliurfaspor,Kocaelispor,0:1,0:2,0,2,2,A,50,"50,50"
+turkey2,1. Lig,Turkey,2023-2024,2023-09-25,17:00,2023-09-25T17:00:00Z,Altay,Bodrumspor,0:1,1:1,1,1,2,D,34,"34,89"
+turkey2,1. Lig,Turkey,2023-2024,2023-09-29,17:00,2023-09-29T17:00:00Z,Umraniyespor,Bandirmaspor,0:1,0:1,0,1,1,A,22,22
+turkey2,1. Lig,Turkey,2023-2024,2023-09-30,10:30,2023-09-30T10:30:00Z,Tuzlaspor,Sanliurfaspor,0:1,1:1,1,1,2,D,44,"44,57"
+turkey2,1. Lig,Turkey,2023-2024,2023-09-30,13:00,2023-09-30T13:00:00Z,Giresunspor,Altay,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2023-2024,2023-09-30,16:00,2023-09-30T16:00:00Z,Genclerbirligi,Manisa FK,1:1,1:1,1,1,2,D,16,"16,22"
+turkey2,1. Lig,Turkey,2023-2024,2023-10-01,10:30,2023-10-01T10:30:00Z,Erzurumspor,Boluspor,0:0,1:0,1,0,1,H,56,56
+turkey2,1. Lig,Turkey,2023-2024,2023-10-01,10:30,2023-10-01T10:30:00Z,Bodrumspor,Corum,2:0,2:1,2,1,3,H,34,"34,40,68"
+turkey2,1. Lig,Turkey,2023-2024,2023-10-01,16:00,2023-10-01T16:00:00Z,Sakaryaspor,Eyupspor,0:0,2:0,2,0,2,H,46,"46,56"
+turkey2,1. Lig,Turkey,2023-2024,2023-10-01,13:00,2023-10-01T13:00:00Z,Kocaelispor,Keciorengucu,2:0,3:0,3,0,3,H,8,"8,37,83"
+turkey2,1. Lig,Turkey,2023-2024,2023-10-02,17:00,2023-10-02T17:00:00Z,Goztepe,Adanaspor AS,0:0,1:0,1,0,1,H,53,53
+turkey2,1. Lig,Turkey,2023-2024,2023-10-06,17:00,2023-10-06T17:00:00Z,Kocaelispor,Erzurumspor,1:0,1:1,1,1,2,D,12,"12,49"
+turkey2,1. Lig,Turkey,2023-2024,2023-10-07,10:30,2023-10-07T10:30:00Z,Manisa FK,Sakaryaspor,1:1,1:1,1,1,2,D,38,"38,45"
+turkey2,1. Lig,Turkey,2023-2024,2023-10-07,10:30,2023-10-07T10:30:00Z,Bandirmaspor,Corum,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2023-2024,2023-10-07,16:00,2023-10-07T16:00:00Z,Eyupspor,Bodrumspor,2:0,3:0,3,0,3,H,20,"20,38,86"
+turkey2,1. Lig,Turkey,2023-2024,2023-10-07,13:00,2023-10-07T13:00:00Z,Sanliurfaspor,Genclerbirligi,1:1,1:2,1,2,3,A,24,"24,30,71"
+turkey2,1. Lig,Turkey,2023-2024,2023-10-08,16:00,2023-10-08T16:00:00Z,Altay,Umraniyespor,0:0,0:3,0,3,3,A,67,"67,78,90"
+turkey2,1. Lig,Turkey,2023-2024,2023-10-08,10:30,2023-10-08T10:30:00Z,Keciorengucu,Tuzlaspor,0:1,0:2,0,2,2,A,29,"29,97"
+turkey2,1. Lig,Turkey,2023-2024,2023-10-08,13:00,2023-10-08T13:00:00Z,Boluspor,Goztepe,0:1,0:2,0,2,2,A,39,"39,76"
+turkey2,1. Lig,Turkey,2023-2024,2023-10-08,13:00,2023-10-08T13:00:00Z,Adanaspor AS,Giresunspor,3:0,4:2,4,2,6,H,12,"12,27,35,52,55,91"
+turkey2,1. Lig,Turkey,2023-2024,2023-10-21,10:30,2023-10-21T10:30:00Z,Erzurumspor,Keciorengucu,0:0,0:1,0,1,1,A,74,74
+turkey2,1. Lig,Turkey,2023-2024,2023-10-21,10:30,2023-10-21T10:30:00Z,Tuzlaspor,Kocaelispor,1:2,1:2,1,2,3,A,13,"13,21,42"
+turkey2,1. Lig,Turkey,2023-2024,2023-10-21,13:00,2023-10-21T13:00:00Z,Sakaryaspor,Adanaspor AS,0:0,2:0,2,0,2,H,60,"60,93"
+turkey2,1. Lig,Turkey,2023-2024,2023-10-21,16:00,2023-10-21T16:00:00Z,Goztepe,Sanliurfaspor,1:0,3:0,3,0,3,H,9,"9,58,60"
+turkey2,1. Lig,Turkey,2023-2024,2023-10-22,13:00,2023-10-22T13:00:00Z,Umraniyespor,Manisa FK,1:0,3:2,3,2,5,H,13,"13,47,59,92,98"
+turkey2,1. Lig,Turkey,2023-2024,2023-10-22,13:00,2023-10-22T13:00:00Z,Giresunspor,Boluspor,0:0,0:1,0,1,1,A,60,60
+turkey2,1. Lig,Turkey,2023-2024,2023-10-22,16:00,2023-10-22T16:00:00Z,Corum,Eyupspor,1:3,2:3,2,3,5,A,9,"9,17,20,42,94"
+turkey2,1. Lig,Turkey,2023-2024,2023-10-22,10:30,2023-10-22T10:30:00Z,Bodrumspor,Bandirmaspor,0:1,2:1,2,1,3,H,2,"2,78,86"
+turkey2,1. Lig,Turkey,2023-2024,2023-10-23,17:00,2023-10-23T17:00:00Z,Genclerbirligi,Altay,1:0,3:0,3,0,3,H,12,"12,85,94"
+turkey2,1. Lig,Turkey,2023-2024,2023-10-27,17:00,2023-10-27T17:00:00Z,Sanliurfaspor,Giresunspor,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2023-2024,2023-10-28,10:30,2023-10-28T10:30:00Z,Keciorengucu,Goztepe,0:1,0:1,0,1,1,A,38,38
+turkey2,1. Lig,Turkey,2023-2024,2023-10-28,10:30,2023-10-28T10:30:00Z,Tuzlaspor,Erzurumspor,0:0,0:1,0,1,1,A,47,47
+turkey2,1. Lig,Turkey,2023-2024,2023-10-28,16:00,2023-10-28T16:00:00Z,Kocaelispor,Genclerbirligi,1:0,2:2,2,2,4,D,30,"30,77,88,90"
+turkey2,1. Lig,Turkey,2023-2024,2023-10-28,13:00,2023-10-28T13:00:00Z,Boluspor,Bodrumspor,0:1,2:1,2,1,3,H,37,"37,53,91"
+turkey2,1. Lig,Turkey,2023-2024,2023-10-29,13:00,2023-10-29T13:00:00Z,Adanaspor AS,Umraniyespor,0:0,1:0,1,0,1,H,74,74
+turkey2,1. Lig,Turkey,2023-2024,2023-10-29,16:00,2023-10-29T16:00:00Z,Eyupspor,Bandirmaspor,0:0,0:1,0,1,1,A,81,81
+turkey2,1. Lig,Turkey,2023-2024,2023-10-29,10:30,2023-10-29T10:30:00Z,Manisa FK,Corum,0:1,2:2,2,2,4,D,44,"44,91,94,98"
+turkey2,1. Lig,Turkey,2023-2024,2023-10-29,13:00,2023-10-29T13:00:00Z,Altay,Sakaryaspor,1:0,1:2,1,2,3,A,20,"20,54,85"
+turkey2,1. Lig,Turkey,2023-2024,2023-11-03,17:00,2023-11-03T17:00:00Z,Sakaryaspor,Sanliurfaspor,0:0,1:1,1,1,2,D,54,"54,87"
+turkey2,1. Lig,Turkey,2023-2024,2023-11-04,16:00,2023-11-04T16:00:00Z,Goztepe,Kocaelispor,0:1,0:1,0,1,1,A,29,29
+turkey2,1. Lig,Turkey,2023-2024,2023-11-04,13:00,2023-11-04T13:00:00Z,Genclerbirligi,Boluspor,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2023-2024,2023-11-04,10:30,2023-11-04T10:30:00Z,Corum,Keciorengucu,2:0,2:3,2,3,5,A,28,"28,40,55,57,81"
+turkey2,1. Lig,Turkey,2023-2024,2023-11-05,13:00,2023-11-05T13:00:00Z,Giresunspor,Erzurumspor,1:0,1:0,1,0,1,H,38,38
+turkey2,1. Lig,Turkey,2023-2024,2023-11-05,10:30,2023-11-05T10:30:00Z,Bandirmaspor,Altay,0:0,2:0,2,0,2,H,52,"52,66"
+turkey2,1. Lig,Turkey,2023-2024,2023-11-05,10:30,2023-11-05T10:30:00Z,Bodrumspor,Manisa FK,1:0,2:0,2,0,2,H,23,"23,55"
+turkey2,1. Lig,Turkey,2023-2024,2023-11-05,16:00,2023-11-05T16:00:00Z,Eyupspor,Adanaspor AS,2:1,4:1,4,1,5,H,13,"13,19,43,65,90"
+turkey2,1. Lig,Turkey,2023-2024,2023-11-06,17:00,2023-11-06T17:00:00Z,Umraniyespor,Tuzlaspor,1:1,1:1,1,1,2,D,14,"14,20"
+turkey2,1. Lig,Turkey,2023-2024,2023-11-10,17:00,2023-11-10T17:00:00Z,Adanaspor AS,Genclerbirligi,0:1,0:2,0,2,2,A,6,"6,80"
+turkey2,1. Lig,Turkey,2023-2024,2023-11-11,10:30,2023-11-11T10:30:00Z,Keciorengucu,Bodrumspor,0:0,1:1,1,1,2,D,48,"48,93"
+turkey2,1. Lig,Turkey,2023-2024,2023-11-11,16:00,2023-11-11T16:00:00Z,Altay,Eyupspor,1:3,1:7,1,7,8,A,5,"5,13,15,25,51,70,81,88"
+turkey2,1. Lig,Turkey,2023-2024,2023-11-11,13:00,2023-11-11T13:00:00Z,Sanliurfaspor,Umraniyespor,0:1,0:1,0,1,1,A,17,17
+turkey2,1. Lig,Turkey,2023-2024,2023-11-11,10:30,2023-11-11T10:30:00Z,Tuzlaspor,Giresunspor,1:1,3:1,3,1,4,H,20,"20,44,71,94"
+turkey2,1. Lig,Turkey,2023-2024,2023-11-12,10:30,2023-11-12T10:30:00Z,Manisa FK,Bandirmaspor,0:1,0:2,0,2,2,A,32,"32,61"
+turkey2,1. Lig,Turkey,2023-2024,2023-11-12,16:00,2023-11-12T16:00:00Z,Kocaelispor,Corum,0:0,2:1,2,1,3,H,65,"65,70,95"
+turkey2,1. Lig,Turkey,2023-2024,2023-11-12,13:00,2023-11-12T13:00:00Z,Erzurumspor,Goztepe,2:1,3:2,3,2,5,H,8,"8,21,27,66,87"
+turkey2,1. Lig,Turkey,2023-2024,2023-11-12,10:30,2023-11-12T10:30:00Z,Boluspor,Sakaryaspor,0:2,2:3,2,3,5,A,10,"10,28,53,66,84"
+turkey2,1. Lig,Turkey,2023-2024,2023-11-24,17:00,2023-11-24T17:00:00Z,Sakaryaspor,Erzurumspor,1:0,2:2,2,2,4,D,34,"34,59,74,85"
+turkey2,1. Lig,Turkey,2023-2024,2023-11-25,10:30,2023-11-25T10:30:00Z,Bodrumspor,Adanaspor AS,0:0,0:1,0,1,1,A,74,74
+turkey2,1. Lig,Turkey,2023-2024,2023-11-25,10:30,2023-11-25T10:30:00Z,Bandirmaspor,Sanliurfaspor,0:1,0:1,0,1,1,A,8,8
+turkey2,1. Lig,Turkey,2023-2024,2023-11-25,13:00,2023-11-25T13:00:00Z,Umraniyespor,Boluspor,0:0,1:2,1,2,3,A,51,"51,57,73"
+turkey2,1. Lig,Turkey,2023-2024,2023-11-25,16:00,2023-11-25T16:00:00Z,Giresunspor,Kocaelispor,0:1,1:4,1,4,5,A,12,"12,53,58,65,92"
+turkey2,1. Lig,Turkey,2023-2024,2023-11-26,13:00,2023-11-26T13:00:00Z,Eyupspor,Manisa FK,0:1,2:1,2,1,3,H,42,"42,56,63"
+turkey2,1. Lig,Turkey,2023-2024,2023-11-26,10:30,2023-11-26T10:30:00Z,Corum,Altay,0:0,3:0,3,0,3,H,62,"62,75,79"
+turkey2,1. Lig,Turkey,2023-2024,2023-11-26,16:00,2023-11-26T16:00:00Z,Goztepe,Tuzlaspor,0:0,2:0,2,0,2,H,49,"49,65"
+turkey2,1. Lig,Turkey,2023-2024,2023-11-27,17:00,2023-11-27T17:00:00Z,Genclerbirligi,Keciorengucu,0:0,1:1,1,1,2,D,82,"82,88"
+turkey2,1. Lig,Turkey,2023-2024,2023-12-01,17:00,2023-12-01T17:00:00Z,Kocaelispor,Umraniyespor,0:2,0:3,0,3,3,A,29,"29,46,91"
+turkey2,1. Lig,Turkey,2023-2024,2023-12-01,17:00,2023-12-01T17:00:00Z,Adanaspor AS,Corum,0:2,0:3,0,3,3,A,21,"21,28,55"
+turkey2,1. Lig,Turkey,2023-2024,2023-12-02,10:30,2023-12-02T10:30:00Z,Tuzlaspor,Bandirmaspor,0:0,1:1,1,1,2,D,59,"59,96"
+turkey2,1. Lig,Turkey,2023-2024,2023-12-02,13:00,2023-12-02T13:00:00Z,Boluspor,Eyupspor,0:0,0:3,0,3,3,A,53,"53,60,71"
+turkey2,1. Lig,Turkey,2023-2024,2023-12-02,16:00,2023-12-02T16:00:00Z,Sanliurfaspor,Bodrumspor,0:2,0:2,0,2,2,A,5,"5,33"
+turkey2,1. Lig,Turkey,2023-2024,2023-12-02,10:30,2023-12-02T10:30:00Z,Keciorengucu,Sakaryaspor,1:1,1:3,1,3,4,A,4,"4,24,72,92"
+turkey2,1. Lig,Turkey,2023-2024,2023-12-03,10:30,2023-12-03T10:30:00Z,Manisa FK,Altay,1:0,3:0,3,0,3,H,12,"12,78,92"
+turkey2,1. Lig,Turkey,2023-2024,2023-12-03,13:00,2023-12-03T13:00:00Z,Erzurumspor,Genclerbirligi,1:0,1:1,1,1,2,D,39,"39,80"
+turkey2,1. Lig,Turkey,2023-2024,2023-12-03,16:00,2023-12-03T16:00:00Z,Goztepe,Giresunspor,1:0,3:0,3,0,3,H,23,"23,55,72"
+turkey2,1. Lig,Turkey,2023-2024,2023-12-09,10:30,2023-12-09T10:30:00Z,Bandirmaspor,Kocaelispor,0:2,0:3,0,3,3,A,20,"20,33,51"
+turkey2,1. Lig,Turkey,2023-2024,2023-12-09,13:00,2023-12-09T13:00:00Z,Umraniyespor,Keciorengucu,1:0,2:0,2,0,2,H,42,"42,71"
+turkey2,1. Lig,Turkey,2023-2024,2023-12-09,10:30,2023-12-09T10:30:00Z,Bodrumspor,Tuzlaspor,0:0,1:1,1,1,2,D,64,"64,95"
+turkey2,1. Lig,Turkey,2023-2024,2023-12-09,16:00,2023-12-09T16:00:00Z,Sakaryaspor,Giresunspor,2:0,3:1,3,1,4,H,25,"25,38,67,92"
+turkey2,1. Lig,Turkey,2023-2024,2023-12-10,16:00,2023-12-10T16:00:00Z,Eyupspor,Sanliurfaspor,2:0,4:0,4,0,4,H,6,"6,25,62,70"
+turkey2,1. Lig,Turkey,2023-2024,2023-12-10,10:30,2023-12-10T10:30:00Z,Corum,Erzurumspor,1:1,4:1,4,1,5,H,8,"8,47,59,79,88"
+turkey2,1. Lig,Turkey,2023-2024,2023-12-10,13:00,2023-12-10T13:00:00Z,Genclerbirligi,Goztepe,0:0,0:3,0,3,3,A,72,"72,80,87"
+turkey2,1. Lig,Turkey,2023-2024,2023-12-10,10:30,2023-12-10T10:30:00Z,Manisa FK,Adanaspor AS,0:1,1:1,1,1,2,D,42,"42,75"
+turkey2,1. Lig,Turkey,2023-2024,2023-12-11,17:00,2023-12-11T17:00:00Z,Altay,Boluspor,0:0,0:1,0,1,1,A,56,56
+turkey2,1. Lig,Turkey,2023-2024,2023-12-19,17:00,2023-12-19T17:00:00Z,Kocaelispor,Bodrumspor,0:0,1:1,1,1,2,D,53,"53,74"
+turkey2,1. Lig,Turkey,2023-2024,2023-12-19,14:00,2023-12-19T14:00:00Z,Giresunspor,Genclerbirligi,0:0,0:1,0,1,1,A,89,89
+turkey2,1. Lig,Turkey,2023-2024,2023-12-19,11:00,2023-12-19T11:00:00Z,Tuzlaspor,Sakaryaspor,1:1,1:3,1,3,4,A,35,"35,38,52,94"
+turkey2,1. Lig,Turkey,2023-2024,2023-12-20,17:00,2023-12-20T17:00:00Z,Goztepe,Eyupspor,2:1,5:1,5,1,6,H,4,"4,10,44,55,70,88"
+turkey2,1. Lig,Turkey,2023-2024,2023-12-20,11:00,2023-12-20T11:00:00Z,Keciorengucu,Bandirmaspor,1:0,1:3,1,3,4,A,40,"40,50,70,75"
+turkey2,1. Lig,Turkey,2023-2024,2023-12-20,11:00,2023-12-20T11:00:00Z,Erzurumspor,Umraniyespor,0:1,1:1,1,1,2,D,40,"40,95"
+turkey2,1. Lig,Turkey,2023-2024,2023-12-20,14:00,2023-12-20T14:00:00Z,Adanaspor AS,Altay,0:1,0:1,0,1,1,A,6,6
+turkey2,1. Lig,Turkey,2023-2024,2023-12-21,11:00,2023-12-21T11:00:00Z,Boluspor,Manisa FK,1:0,1:0,1,0,1,H,20,20
+turkey2,1. Lig,Turkey,2023-2024,2023-12-21,14:00,2023-12-21T14:00:00Z,Sanliurfaspor,Corum,1:1,1:1,1,1,2,D,32,"32,38"
+turkey2,1. Lig,Turkey,2023-2024,2023-12-23,16:00,2023-12-23T16:00:00Z,Sakaryaspor,Kocaelispor,1:1,3:1,3,1,4,H,31,"31,40,68,81"
+turkey2,1. Lig,Turkey,2023-2024,2023-12-23,10:30,2023-12-23T10:30:00Z,Genclerbirligi,Tuzlaspor,0:0,0:2,0,2,2,A,64,"64,90"
+turkey2,1. Lig,Turkey,2023-2024,2023-12-24,10:30,2023-12-24T10:30:00Z,Bandirmaspor,Adanaspor AS,2:0,2:3,2,3,5,A,21,"21,51,53,55,69"
+turkey2,1. Lig,Turkey,2023-2024,2023-12-24,10:30,2023-12-24T10:30:00Z,Bodrumspor,Goztepe,2:0,3:0,3,0,3,H,34,"34,41,79"
+turkey2,1. Lig,Turkey,2023-2024,2023-12-24,13:00,2023-12-24T13:00:00Z,Umraniyespor,Giresunspor,0:0,2:1,2,1,3,H,47,"47,83,89"
+turkey2,1. Lig,Turkey,2023-2024,2023-12-24,16:00,2023-12-24T16:00:00Z,Altay,Keciorengucu,0:1,2:1,2,1,3,H,43,"43,68,73"
+turkey2,1. Lig,Turkey,2023-2024,2023-12-25,11:00,2023-12-25T11:00:00Z,Manisa FK,Sanliurfaspor,1:1,1:1,1,1,2,D,6,"6,15"
+turkey2,1. Lig,Turkey,2023-2024,2023-12-25,17:00,2023-12-25T17:00:00Z,Eyupspor,Erzurumspor,1:0,3:0,3,0,3,H,26,"26,67,87"
+turkey2,1. Lig,Turkey,2023-2024,2023-12-25,14:00,2023-12-25T14:00:00Z,Corum,Boluspor,0:0,2:0,2,0,2,H,46,"46,83"
+turkey2,1. Lig,Turkey,2023-2024,2024-01-12,17:00,2024-01-12T17:00:00Z,Sakaryaspor,Goztepe,0:1,1:2,1,2,3,A,8,"8,78,94"
+turkey2,1. Lig,Turkey,2023-2024,2024-01-13,10:30,2024-01-13T10:30:00Z,Bodrumspor,Giresunspor,2:0,4:0,4,0,4,H,4,"4,31,81,85"
+turkey2,1. Lig,Turkey,2023-2024,2024-01-13,16:00,2024-01-13T16:00:00Z,Eyupspor,Keciorengucu,1:0,2:0,2,0,2,H,34,"34,62"
+turkey2,1. Lig,Turkey,2023-2024,2024-01-13,10:30,2024-01-13T10:30:00Z,Bandirmaspor,Erzurumspor,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2023-2024,2024-01-13,13:00,2024-01-13T13:00:00Z,Adanaspor AS,Boluspor,0:1,1:1,1,1,2,D,30,"30,61"
+turkey2,1. Lig,Turkey,2023-2024,2024-01-14,16:00,2024-01-14T16:00:00Z,Umraniyespor,Genclerbirligi,0:1,1:1,1,1,2,D,32,"32,80"
+turkey2,1. Lig,Turkey,2023-2024,2024-01-14,10:30,2024-01-14T10:30:00Z,Manisa FK,Kocaelispor,1:1,2:1,2,1,3,H,19,"19,23,50"
+turkey2,1. Lig,Turkey,2023-2024,2024-01-14,13:00,2024-01-14T13:00:00Z,Corum,Tuzlaspor,0:0,2:1,2,1,3,H,72,"72,92,97"
+turkey2,1. Lig,Turkey,2023-2024,2024-01-15,17:00,2024-01-15T17:00:00Z,Altay,Sanliurfaspor,0:0,1:0,1,0,1,H,64,64
+turkey2,1. Lig,Turkey,2023-2024,2024-01-19,17:00,2024-01-19T17:00:00Z,Giresunspor,Corum,0:1,0:3,0,3,3,A,17,"17,77,91"
+turkey2,1. Lig,Turkey,2023-2024,2024-01-20,10:30,2024-01-20T10:30:00Z,Erzurumspor,Bodrumspor,0:0,1:0,1,0,1,H,96,96
+turkey2,1. Lig,Turkey,2023-2024,2024-01-20,13:00,2024-01-20T13:00:00Z,Boluspor,Bandirmaspor,1:0,2:1,2,1,3,H,46,"46,97,100"
+turkey2,1. Lig,Turkey,2023-2024,2024-01-20,16:00,2024-01-20T16:00:00Z,Kocaelispor,Eyupspor,1:1,2:1,2,1,3,H,14,"14,23,69"
+turkey2,1. Lig,Turkey,2023-2024,2024-01-21,10:30,2024-01-21T10:30:00Z,Keciorengucu,Manisa FK,1:1,1:1,1,1,2,D,4,"4,33"
+turkey2,1. Lig,Turkey,2023-2024,2024-01-21,16:00,2024-01-21T16:00:00Z,Genclerbirligi,Sakaryaspor,0:0,3:1,3,1,4,H,56,"56,64,75,82"
+turkey2,1. Lig,Turkey,2023-2024,2024-01-21,10:30,2024-01-21T10:30:00Z,Tuzlaspor,Altay,1:0,2:0,2,0,2,H,44,"44,87"
+turkey2,1. Lig,Turkey,2023-2024,2024-01-21,13:00,2024-01-21T13:00:00Z,Sanliurfaspor,Adanaspor AS,1:0,4:0,4,0,4,H,20,"20,70,79,85"
+turkey2,1. Lig,Turkey,2023-2024,2024-01-22,17:00,2024-01-22T17:00:00Z,Goztepe,Umraniyespor,2:0,4:1,4,1,5,H,8,"8,33,53,66,76"
+turkey2,1. Lig,Turkey,2023-2024,2024-01-26,17:00,2024-01-26T17:00:00Z,Adanaspor AS,Keciorengucu,1:1,1:2,1,2,3,A,8,"8,10,75"
+turkey2,1. Lig,Turkey,2023-2024,2024-01-27,16:00,2024-01-27T16:00:00Z,Eyupspor,Tuzlaspor,2:0,4:0,4,0,4,H,4,"4,42,71,90"
+turkey2,1. Lig,Turkey,2023-2024,2024-01-27,10:30,2024-01-27T10:30:00Z,Manisa FK,Erzurumspor,0:1,0:2,0,2,2,A,34,"34,89"
+turkey2,1. Lig,Turkey,2023-2024,2024-01-27,13:00,2024-01-27T13:00:00Z,Corum,Goztepe,0:0,1:1,1,1,2,D,46,"46,53"
+turkey2,1. Lig,Turkey,2023-2024,2024-01-28,10:30,2024-01-28T10:30:00Z,Bodrumspor,Genclerbirligi,0:0,1:0,1,0,1,H,95,95
+turkey2,1. Lig,Turkey,2023-2024,2024-01-28,16:00,2024-01-28T16:00:00Z,Altay,Kocaelispor,0:0,0:2,0,2,2,A,78,"78,96"
+turkey2,1. Lig,Turkey,2023-2024,2024-01-28,13:00,2024-01-28T13:00:00Z,Umraniyespor,Sakaryaspor,1:0,1:1,1,1,2,D,25,"25,89"
+turkey2,1. Lig,Turkey,2023-2024,2024-01-28,10:30,2024-01-28T10:30:00Z,Bandirmaspor,Giresunspor,4:0,6:0,6,0,6,H,11,"11,29,39,44,79,91"
+turkey2,1. Lig,Turkey,2023-2024,2024-01-29,17:00,2024-01-29T17:00:00Z,Sanliurfaspor,Boluspor,0:0,0:1,0,1,1,A,50,50
+turkey2,1. Lig,Turkey,2023-2024,2024-02-02,17:00,2024-02-02T17:00:00Z,Sakaryaspor,Bandirmaspor,0:0,1:0,1,0,1,H,68,68
+turkey2,1. Lig,Turkey,2023-2024,2024-02-03,13:00,2024-02-03T13:00:00Z,Kocaelispor,Adanaspor AS,0:0,1:0,1,0,1,H,60,60
+turkey2,1. Lig,Turkey,2023-2024,2024-02-03,10:30,2024-02-03T10:30:00Z,Umraniyespor,Bodrumspor,0:1,1:2,1,2,3,A,10,"10,63,96"
+turkey2,1. Lig,Turkey,2023-2024,2024-02-03,16:00,2024-02-03T16:00:00Z,Goztepe,Altay,1:0,4:0,4,0,4,H,47,"47,58,72,95"
+turkey2,1. Lig,Turkey,2023-2024,2024-02-03,10:30,2024-02-03T10:30:00Z,Keciorengucu,Boluspor,0:0,1:2,1,2,3,A,48,"48,67,93"
+turkey2,1. Lig,Turkey,2023-2024,2024-02-04,10:30,2024-02-04T10:30:00Z,Tuzlaspor,Manisa FK,1:1,2:1,2,1,3,H,9,"9,12,72"
+turkey2,1. Lig,Turkey,2023-2024,2024-02-04,16:00,2024-02-04T16:00:00Z,Giresunspor,Eyupspor,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2023-2024,2024-02-04,13:00,2024-02-04T13:00:00Z,Genclerbirligi,Corum,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2023-2024,2024-02-04,10:30,2024-02-04T10:30:00Z,Erzurumspor,Sanliurfaspor,2:0,2:0,2,0,2,H,3,"3,34"
+turkey2,1. Lig,Turkey,2023-2024,2024-02-09,17:00,2024-02-09T17:00:00Z,Corum,Umraniyespor,0:1,0:1,0,1,1,A,34,34
+turkey2,1. Lig,Turkey,2023-2024,2024-02-10,13:00,2024-02-10T13:00:00Z,Sanliurfaspor,Keciorengucu,0:0,0:1,0,1,1,A,81,81
+turkey2,1. Lig,Turkey,2023-2024,2024-02-10,16:00,2024-02-10T16:00:00Z,Altay,Erzurumspor,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2023-2024,2024-02-10,10:30,2024-02-10T10:30:00Z,Bodrumspor,Sakaryaspor,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2023-2024,2024-02-11,10:30,2024-02-11T10:30:00Z,Bandirmaspor,Goztepe,0:0,0:2,0,2,2,A,64,"64,91"
+turkey2,1. Lig,Turkey,2023-2024,2024-02-11,10:30,2024-02-11T10:30:00Z,Adanaspor AS,Tuzlaspor,0:1,2:1,2,1,3,H,39,"39,54,74"
+turkey2,1. Lig,Turkey,2023-2024,2024-02-11,16:00,2024-02-11T16:00:00Z,Manisa FK,Giresunspor,1:0,2:0,2,0,2,H,9,"9,62"
+turkey2,1. Lig,Turkey,2023-2024,2024-02-11,13:00,2024-02-11T13:00:00Z,Boluspor,Kocaelispor,1:1,1:1,1,1,2,D,4,"4,32"
+turkey2,1. Lig,Turkey,2023-2024,2024-02-12,17:00,2024-02-12T17:00:00Z,Eyupspor,Genclerbirligi,1:0,1:0,1,0,1,H,18,18
+turkey2,1. Lig,Turkey,2023-2024,2024-02-16,17:00,2024-02-16T17:00:00Z,Goztepe,Manisa FK,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2023-2024,2024-02-17,16:00,2024-02-17T16:00:00Z,Kocaelispor,Sanliurfaspor,0:0,0:1,0,1,1,A,72,72
+turkey2,1. Lig,Turkey,2023-2024,2024-02-17,13:00,2024-02-17T13:00:00Z,Giresunspor,Keciorengucu,0:1,0:1,0,1,1,A,34,34
+turkey2,1. Lig,Turkey,2023-2024,2024-02-17,10:30,2024-02-17T10:30:00Z,Tuzlaspor,Boluspor,1:1,1:2,1,2,3,A,10,"10,31,89"
+turkey2,1. Lig,Turkey,2023-2024,2024-02-18,10:30,2024-02-18T10:30:00Z,Erzurumspor,Adanaspor AS,1:0,1:0,1,0,1,H,42,42
+turkey2,1. Lig,Turkey,2023-2024,2024-02-18,10:30,2024-02-18T10:30:00Z,Bodrumspor,Altay,1:0,3:0,3,0,3,H,23,"23,57,78"
+turkey2,1. Lig,Turkey,2023-2024,2024-02-18,16:00,2024-02-18T16:00:00Z,Umraniyespor,Eyupspor,0:0,1:3,1,3,4,A,52,"52,58,69,94"
+turkey2,1. Lig,Turkey,2023-2024,2024-02-18,13:00,2024-02-18T13:00:00Z,Sakaryaspor,Corum,1:0,3:1,3,1,4,H,5,"5,77,89,94"
+turkey2,1. Lig,Turkey,2023-2024,2024-02-19,11:00,2024-02-19T11:00:00Z,Genclerbirligi,Bandirmaspor,0:1,0:1,0,1,1,A,45,45
+turkey2,1. Lig,Turkey,2023-2024,2024-02-23,17:00,2024-02-23T17:00:00Z,Altay,Giresunspor,1:0,1:0,1,0,1,H,24,24
+turkey2,1. Lig,Turkey,2023-2024,2024-02-24,10:30,2024-02-24T10:30:00Z,Bandirmaspor,Umraniyespor,1:1,4:1,4,1,5,H,31,"31,37,53,61,66"
+turkey2,1. Lig,Turkey,2023-2024,2024-02-24,13:00,2024-02-24T13:00:00Z,Corum,Bodrumspor,1:1,2:1,2,1,3,H,11,"11,40,81"
+turkey2,1. Lig,Turkey,2023-2024,2024-02-24,16:00,2024-02-24T16:00:00Z,Adanaspor AS,Goztepe,0:3,0:3,0,3,3,A,17,"17,21,32"
+turkey2,1. Lig,Turkey,2023-2024,2024-02-25,10:30,2024-02-25T10:30:00Z,Keciorengucu,Kocaelispor,1:1,2:2,2,2,4,D,8,"8,22,76,92"
+turkey2,1. Lig,Turkey,2023-2024,2024-02-25,16:00,2024-02-25T16:00:00Z,Eyupspor,Sakaryaspor,1:0,3:2,3,2,5,H,28,"28,56,71,80,95"
+turkey2,1. Lig,Turkey,2023-2024,2024-02-25,10:30,2024-02-25T10:30:00Z,Boluspor,Erzurumspor,0:0,1:0,1,0,1,H,50,50
+turkey2,1. Lig,Turkey,2023-2024,2024-02-25,13:00,2024-02-25T13:00:00Z,Manisa FK,Genclerbirligi,0:0,1:1,1,1,2,D,53,"53,96"
+turkey2,1. Lig,Turkey,2023-2024,2024-02-26,17:00,2024-02-26T17:00:00Z,Sanliurfaspor,Tuzlaspor,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2023-2024,2024-03-01,17:00,2024-03-01T17:00:00Z,Umraniyespor,Altay,1:0,2:0,2,0,2,H,45,"45,71"
+turkey2,1. Lig,Turkey,2023-2024,2024-03-02,10:30,2024-03-02T10:30:00Z,Bodrumspor,Eyupspor,0:1,0:1,0,1,1,A,12,12
+turkey2,1. Lig,Turkey,2023-2024,2024-03-02,13:00,2024-03-02T13:00:00Z,Erzurumspor,Kocaelispor,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2023-2024,2024-03-02,10:30,2024-03-02T10:30:00Z,Tuzlaspor,Keciorengucu,1:1,1:1,1,1,2,D,19,"19,34"
+turkey2,1. Lig,Turkey,2023-2024,2024-03-02,16:00,2024-03-02T16:00:00Z,Sakaryaspor,Manisa FK,0:0,2:0,2,0,2,H,55,"55,97"
+turkey2,1. Lig,Turkey,2023-2024,2024-03-03,16:00,2024-03-03T16:00:00Z,Corum,Bandirmaspor,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2023-2024,2024-03-03,10:30,2024-03-03T10:30:00Z,Giresunspor,Adanaspor AS,0:1,0:1,0,1,1,A,15,15
+turkey2,1. Lig,Turkey,2023-2024,2024-03-03,13:00,2024-03-03T13:00:00Z,Goztepe,Boluspor,1:0,2:0,2,0,2,H,49,"49,51"
+turkey2,1. Lig,Turkey,2023-2024,2024-03-04,11:00,2024-03-04T11:00:00Z,Genclerbirligi,Sanliurfaspor,1:1,1:1,1,1,2,D,9,"9,33"
+turkey2,1. Lig,Turkey,2023-2024,2024-03-08,17:00,2024-03-08T17:00:00Z,Boluspor,Giresunspor,1:0,2:1,2,1,3,H,12,"12,48,57"
+turkey2,1. Lig,Turkey,2023-2024,2024-03-09,16:00,2024-03-09T16:00:00Z,Eyupspor,Corum,0:0,0:1,0,1,1,A,49,49
+turkey2,1. Lig,Turkey,2023-2024,2024-03-09,13:00,2024-03-09T13:00:00Z,Adanaspor AS,Sakaryaspor,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2023-2024,2024-03-09,10:30,2024-03-09T10:30:00Z,Bandirmaspor,Bodrumspor,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2023-2024,2024-03-10,10:30,2024-03-10T10:30:00Z,Keciorengucu,Erzurumspor,0:1,0:2,0,2,2,A,20,"20,92"
+turkey2,1. Lig,Turkey,2023-2024,2024-03-10,13:00,2024-03-10T13:00:00Z,Sanliurfaspor,Goztepe,0:1,0:1,0,1,1,A,36,36
+turkey2,1. Lig,Turkey,2023-2024,2024-03-10,16:00,2024-03-10T16:00:00Z,Kocaelispor,Tuzlaspor,0:0,1:2,1,2,3,A,46,"46,60,76"
+turkey2,1. Lig,Turkey,2023-2024,2024-03-10,10:30,2024-03-10T10:30:00Z,Altay,Genclerbirligi,0:2,0:4,0,4,4,A,19,"19,47,53,59"
+turkey2,1. Lig,Turkey,2023-2024,2024-03-11,17:30,2024-03-11T17:30:00Z,Manisa FK,Umraniyespor,2:0,3:2,3,2,5,H,12,"12,22,74,80,85"
+turkey2,1. Lig,Turkey,2023-2024,2024-03-15,17:30,2024-03-15T17:30:00Z,Genclerbirligi,Kocaelispor,2:0,2:0,2,0,2,H,5,"5,47"
+turkey2,1. Lig,Turkey,2023-2024,2024-03-16,17:30,2024-03-16T17:30:00Z,Goztepe,Keciorengucu,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2023-2024,2024-03-16,13:00,2024-03-16T13:00:00Z,Corum,Manisa FK,2:2,4:3,4,3,7,H,4,"4,8,21,35,47,86,88"
+turkey2,1. Lig,Turkey,2023-2024,2024-03-16,10:30,2024-03-16T10:30:00Z,Bandirmaspor,Eyupspor,0:1,2:3,2,3,5,A,17,"17,54,72,92,96"
+turkey2,1. Lig,Turkey,2023-2024,2024-03-17,13:00,2024-03-17T13:00:00Z,Giresunspor,Sanliurfaspor,0:3,0:6,0,6,6,A,15,"15,34,37,56,77,83"
+turkey2,1. Lig,Turkey,2023-2024,2024-03-17,17:30,2024-03-17T17:30:00Z,Sakaryaspor,Altay,1:0,2:0,2,0,2,H,35,"35,58"
+turkey2,1. Lig,Turkey,2023-2024,2024-03-17,10:30,2024-03-17T10:30:00Z,Bodrumspor,Boluspor,1:1,1:1,1,1,2,D,19,"19,22"
+turkey2,1. Lig,Turkey,2023-2024,2024-03-17,13:00,2024-03-17T13:00:00Z,Umraniyespor,Adanaspor AS,0:0,2:0,2,0,2,H,85,"85,91"
+turkey2,1. Lig,Turkey,2023-2024,2024-03-17,10:30,2024-03-17T10:30:00Z,Erzurumspor,Tuzlaspor,1:0,1:0,1,0,1,H,37,37
+turkey2,1. Lig,Turkey,2023-2024,2024-04-02,17:30,2024-04-02T17:30:00Z,Manisa FK,Bodrumspor,0:0,0:1,0,1,1,A,75,75
+turkey2,1. Lig,Turkey,2023-2024,2024-04-02,11:00,2024-04-02T11:00:00Z,Sanliurfaspor,Sakaryaspor,2:0,2:0,2,0,2,H,4,"4,17"
+turkey2,1. Lig,Turkey,2023-2024,2024-04-02,14:00,2024-04-02T14:00:00Z,Boluspor,Genclerbirligi,0:0,1:2,1,2,3,A,54,"54,66,93"
+turkey2,1. Lig,Turkey,2023-2024,2024-04-02,11:00,2024-04-02T11:00:00Z,Keciorengucu,Corum,1:2,1:2,1,2,3,A,17,"17,22,43"
+turkey2,1. Lig,Turkey,2023-2024,2024-04-03,11:00,2024-04-03T11:00:00Z,Tuzlaspor,Umraniyespor,1:1,1:1,1,1,2,D,1,"1,46"
+turkey2,1. Lig,Turkey,2023-2024,2024-04-03,17:30,2024-04-03T17:30:00Z,Kocaelispor,Goztepe,0:1,3:2,3,2,5,H,44,"44,71,83,90,99"
+turkey2,1. Lig,Turkey,2023-2024,2024-04-03,14:00,2024-04-03T14:00:00Z,Adanaspor AS,Eyupspor,0:0,1:0,1,0,1,H,60,60
+turkey2,1. Lig,Turkey,2023-2024,2024-04-03,17:30,2024-04-03T17:30:00Z,Altay,Bandirmaspor,0:0,0:6,0,6,6,A,49,"49,51,57,61,76,83"
+turkey2,1. Lig,Turkey,2023-2024,2024-04-04,17:30,2024-04-04T17:30:00Z,Erzurumspor,Giresunspor,0:1,2:1,2,1,3,H,11,"11,52,69"
+turkey2,1. Lig,Turkey,2023-2024,2024-04-06,10:30,2024-04-06T10:30:00Z,Bodrumspor,Keciorengucu,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2023-2024,2024-04-06,17:30,2024-04-06T17:30:00Z,Sakaryaspor,Boluspor,2:0,2:0,2,0,2,H,3,"3,43"
+turkey2,1. Lig,Turkey,2023-2024,2024-04-06,13:00,2024-04-06T13:00:00Z,Umraniyespor,Sanliurfaspor,0:1,0:1,0,1,1,A,48,48
+turkey2,1. Lig,Turkey,2023-2024,2024-04-07,10:30,2024-04-07T10:30:00Z,Corum,Kocaelispor,1:0,1:1,1,1,2,D,3,"3,72"
+turkey2,1. Lig,Turkey,2023-2024,2024-04-07,13:00,2024-04-07T13:00:00Z,Eyupspor,Altay,2:1,4:1,4,1,5,H,8,"8,14,23,56,64"
+turkey2,1. Lig,Turkey,2023-2024,2024-04-07,13:00,2024-04-07T13:00:00Z,Genclerbirligi,Adanaspor AS,1:1,1:1,1,1,2,D,19,"19,46"
+turkey2,1. Lig,Turkey,2023-2024,2024-04-07,10:30,2024-04-07T10:30:00Z,Bandirmaspor,Manisa FK,1:0,1:1,1,1,2,D,44,"44,91"
+turkey2,1. Lig,Turkey,2023-2024,2024-04-08,14:00,2024-04-08T14:00:00Z,Giresunspor,Tuzlaspor,0:1,0:3,0,3,3,A,23,"23,92,94"
+turkey2,1. Lig,Turkey,2023-2024,2024-04-08,17:30,2024-04-08T17:30:00Z,Goztepe,Erzurumspor,1:0,3:0,3,0,3,H,1,"1,71,76"
+turkey2,1. Lig,Turkey,2023-2024,2024-04-12,17:00,2024-04-12T17:00:00Z,Manisa FK,Eyupspor,1:2,2:2,2,2,4,D,13,"13,20,32,47"
+turkey2,1. Lig,Turkey,2023-2024,2024-04-13,16:00,2024-04-13T16:00:00Z,Altay,Corum,1:2,1:3,1,3,4,A,16,"16,31,38,94"
+turkey2,1. Lig,Turkey,2023-2024,2024-04-13,13:00,2024-04-13T13:00:00Z,Boluspor,Umraniyespor,0:0,1:0,1,0,1,H,86,86
+turkey2,1. Lig,Turkey,2023-2024,2024-04-13,10:30,2024-04-13T10:30:00Z,Keciorengucu,Genclerbirligi,1:1,2:1,2,1,3,H,29,"29,48,63"
+turkey2,1. Lig,Turkey,2023-2024,2024-04-14,13:00,2024-04-14T13:00:00Z,Sanliurfaspor,Bandirmaspor,0:1,1:1,1,1,2,D,37,"37,52"
+turkey2,1. Lig,Turkey,2023-2024,2024-04-14,10:30,2024-04-14T10:30:00Z,Tuzlaspor,Goztepe,0:0,1:1,1,1,2,D,58,"58,63"
+turkey2,1. Lig,Turkey,2023-2024,2024-04-14,16:00,2024-04-14T16:00:00Z,Kocaelispor,Giresunspor,1:0,2:0,2,0,2,H,8,"8,76"
+turkey2,1. Lig,Turkey,2023-2024,2024-04-15,14:00,2024-04-15T14:00:00Z,Erzurumspor,Sakaryaspor,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2023-2024,2024-04-15,17:00,2024-04-15T17:00:00Z,Adanaspor AS,Bodrumspor,1:0,1:1,1,1,2,D,27,"27,86"
+turkey2,1. Lig,Turkey,2023-2024,2024-04-19,17:00,2024-04-19T17:00:00Z,Altay,Manisa FK,0:2,0:2,0,2,2,A,12,"12,15"
+turkey2,1. Lig,Turkey,2023-2024,2024-04-20,13:00,2024-04-20T13:00:00Z,Giresunspor,Goztepe,0:1,0:3,0,3,3,A,42,"42,49,69"
+turkey2,1. Lig,Turkey,2023-2024,2024-04-20,10:30,2024-04-20T10:30:00Z,Bandirmaspor,Tuzlaspor,1:0,1:1,1,1,2,D,39,"39,62"
+turkey2,1. Lig,Turkey,2023-2024,2024-04-20,16:00,2024-04-20T16:00:00Z,Eyupspor,Boluspor,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2023-2024,2024-04-21,10:30,2024-04-21T10:30:00Z,Bodrumspor,Sanliurfaspor,0:0,2:1,2,1,3,H,56,"56,74,91"
+turkey2,1. Lig,Turkey,2023-2024,2024-04-21,16:00,2024-04-21T16:00:00Z,Sakaryaspor,Keciorengucu,2:0,2:1,2,1,3,H,18,"18,46,66"
+turkey2,1. Lig,Turkey,2023-2024,2024-04-21,13:00,2024-04-21T13:00:00Z,Genclerbirligi,Erzurumspor,1:0,2:0,2,0,2,H,46,"46,72"
+turkey2,1. Lig,Turkey,2023-2024,2024-04-21,13:00,2024-04-21T13:00:00Z,Corum,Adanaspor AS,1:0,2:0,2,0,2,H,8,"8,88"
+turkey2,1. Lig,Turkey,2023-2024,2024-04-22,17:00,2024-04-22T17:00:00Z,Umraniyespor,Kocaelispor,0:0,1:0,1,0,1,H,67,67
+turkey2,1. Lig,Turkey,2023-2024,2024-04-28,13:00,2024-04-28T13:00:00Z,Goztepe,Genclerbirligi,0:0,2:0,2,0,2,H,77,"77,93"
+turkey2,1. Lig,Turkey,2023-2024,2024-04-28,13:00,2024-04-28T13:00:00Z,Keciorengucu,Umraniyespor,4:1,4:2,4,2,6,H,11,"11,17,34,41,44,47"
+turkey2,1. Lig,Turkey,2023-2024,2024-04-28,13:00,2024-04-28T13:00:00Z,Kocaelispor,Bandirmaspor,0:0,3:1,3,1,4,H,55,"55,66,69,74"
+turkey2,1. Lig,Turkey,2023-2024,2024-04-28,13:00,2024-04-28T13:00:00Z,Sanliurfaspor,Eyupspor,0:2,1:3,1,3,4,A,23,"23,41,49,74"
+turkey2,1. Lig,Turkey,2023-2024,2024-04-28,13:00,2024-04-28T13:00:00Z,Giresunspor,Sakaryaspor,2:1,2:3,2,3,5,A,14,"14,16,25,90,96"
+turkey2,1. Lig,Turkey,2023-2024,2024-04-28,13:00,2024-04-28T13:00:00Z,Boluspor,Altay,0:1,3:1,3,1,4,H,46,"46,54,66,94"
+turkey2,1. Lig,Turkey,2023-2024,2024-04-28,13:00,2024-04-28T13:00:00Z,Adanaspor AS,Manisa FK,1:1,1:1,1,1,2,D,6,"6,27"
+turkey2,1. Lig,Turkey,2023-2024,2024-04-28,13:00,2024-04-28T13:00:00Z,Tuzlaspor,Bodrumspor,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2023-2024,2024-04-28,13:00,2024-04-28T13:00:00Z,Erzurumspor,Corum,0:0,2:1,2,1,3,H,50,"50,86,96"
+turkey2,1. Lig,Turkey,2023-2024,2024-05-04,16:00,2024-05-04T16:00:00Z,Eyupspor,Goztepe,0:1,0:3,0,3,3,A,18,"18,67,73"
+turkey2,1. Lig,Turkey,2023-2024,2024-05-05,13:00,2024-05-05T13:00:00Z,Sakaryaspor,Tuzlaspor,0:0,0:2,0,2,2,A,57,"57,96"
+turkey2,1. Lig,Turkey,2023-2024,2024-05-05,13:00,2024-05-05T13:00:00Z,Umraniyespor,Erzurumspor,0:0,2:0,2,0,2,H,55,"55,88"
+turkey2,1. Lig,Turkey,2023-2024,2024-05-05,13:00,2024-05-05T13:00:00Z,Altay,Adanaspor AS,0:2,0:2,0,2,2,A,5,"5,30"
+turkey2,1. Lig,Turkey,2023-2024,2024-05-05,13:00,2024-05-05T13:00:00Z,Manisa FK,Boluspor,1:0,1:0,1,0,1,H,4,4
+turkey2,1. Lig,Turkey,2023-2024,2024-05-05,13:00,2024-05-05T13:00:00Z,Corum,Sanliurfaspor,0:0,1:1,1,1,2,D,63,"63,86"
+turkey2,1. Lig,Turkey,2023-2024,2024-05-05,13:00,2024-05-05T13:00:00Z,Genclerbirligi,Giresunspor,0:0,1:0,1,0,1,H,69,69
+turkey2,1. Lig,Turkey,2023-2024,2024-05-05,13:00,2024-05-05T13:00:00Z,Bandirmaspor,Keciorengucu,1:1,2:1,2,1,3,H,22,"22,41,63"
+turkey2,1. Lig,Turkey,2023-2024,2024-05-05,13:00,2024-05-05T13:00:00Z,Bodrumspor,Kocaelispor,2:0,3:0,3,0,3,H,3,"3,39,66"
+turkey2,1. Lig,Turkey,2023-2024,2024-05-10,14:00,2024-05-10T14:00:00Z,Giresunspor,Umraniyespor,0:2,1:2,1,2,3,A,21,"21,36,58"
+turkey2,1. Lig,Turkey,2023-2024,2024-05-10,11:00,2024-05-10T11:00:00Z,Keciorengucu,Altay,1:0,1:1,1,1,2,D,15,"15,70"
+turkey2,1. Lig,Turkey,2023-2024,2024-05-11,13:00,2024-05-11T13:00:00Z,Erzurumspor,Eyupspor,0:3,0:4,0,4,4,A,9,"9,30,36,79"
+turkey2,1. Lig,Turkey,2023-2024,2024-05-11,13:00,2024-05-11T13:00:00Z,Goztepe,Bodrumspor,0:1,1:1,1,1,2,D,22,"22,91"
+turkey2,1. Lig,Turkey,2023-2024,2024-05-11,13:00,2024-05-11T13:00:00Z,Sanliurfaspor,Manisa FK,1:0,2:0,2,0,2,H,34,"34,91"
+turkey2,1. Lig,Turkey,2023-2024,2024-05-11,13:00,2024-05-11T13:00:00Z,Tuzlaspor,Genclerbirligi,0:1,1:1,1,1,2,D,31,"31,92"
+turkey2,1. Lig,Turkey,2023-2024,2024-05-11,13:00,2024-05-11T13:00:00Z,Boluspor,Corum,0:0,2:1,2,1,3,H,71,"71,83,94"
+turkey2,1. Lig,Turkey,2023-2024,2024-05-11,13:00,2024-05-11T13:00:00Z,Adanaspor AS,Bandirmaspor,0:0,1:0,1,0,1,H,75,75
+turkey2,1. Lig,Turkey,2023-2024,2024-05-11,13:00,2024-05-11T13:00:00Z,Kocaelispor,Sakaryaspor,0:0,0:2,0,2,2,A,52,"52,88"
+turkey2,1. Lig,Turkey,2024-2025,2024-08-09,18:00,2024-08-09T18:00:00Z,Sakaryaspor,Keciorengucu,0:0,1:1,1,1,2,D,49,"49,55"
+turkey2,1. Lig,Turkey,2024-2025,2024-08-10,16:15,2024-08-10T16:15:00Z,Yeni Malatyaspor,Pendikspor,,0:3,0,3,3,A,,
+turkey2,1. Lig,Turkey,2024-2025,2024-08-10,16:15,2024-08-10T16:15:00Z,Istanbulspor AS,Manisa FK,2:1,3:2,3,2,5,H,16,"16,25,44,53,83"
+turkey2,1. Lig,Turkey,2024-2025,2024-08-10,18:45,2024-08-10T18:45:00Z,Adanaspor AS,Erokspor,1:0,2:1,2,1,3,H,14,"14,56,78"
+turkey2,1. Lig,Turkey,2024-2025,2024-08-10,18:45,2024-08-10T18:45:00Z,Kocaelispor,Genclerbirligi,0:1,2:1,2,1,3,H,31,"31,49,57"
+turkey2,1. Lig,Turkey,2024-2025,2024-08-11,16:15,2024-08-11T16:15:00Z,Boluspor,Igdir FK,0:1,0:1,0,1,1,A,35,35
+turkey2,1. Lig,Turkey,2024-2025,2024-08-11,18:45,2024-08-11T18:45:00Z,Ankaragucu,Sanliurfaspor,0:0,2:0,2,0,2,H,51,"51,76"
+turkey2,1. Lig,Turkey,2024-2025,2024-08-11,14:00,2024-08-11T14:00:00Z,Bandirmaspor,Erzurumspor,0:0,3:2,3,2,5,H,54,"54,60,69,72,82"
+turkey2,1. Lig,Turkey,2024-2025,2024-08-11,16:15,2024-08-11T16:15:00Z,Karagumruk,Amedspor,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2024-2025,2024-08-12,18:00,2024-08-12T18:00:00Z,Umraniyespor,Corum,1:0,3:0,3,0,3,H,28,"28,55,86"
+turkey2,1. Lig,Turkey,2024-2025,2024-08-16,18:00,2024-08-16T18:00:00Z,Pendikspor,Kocaelispor,0:1,1:2,1,2,3,A,37,"37,66,86"
+turkey2,1. Lig,Turkey,2024-2025,2024-08-17,18:45,2024-08-17T18:45:00Z,Manisa FK,Sakaryaspor,0:1,2:2,2,2,4,D,23,"23,48,61,91"
+turkey2,1. Lig,Turkey,2024-2025,2024-08-17,16:15,2024-08-17T16:15:00Z,Erzurumspor,Ankaragucu,1:0,1:0,1,0,1,H,35,35
+turkey2,1. Lig,Turkey,2024-2025,2024-08-17,14:00,2024-08-17T14:00:00Z,Keciorengucu,Bandirmaspor,1:1,1:2,1,2,3,A,2,"2,28,96"
+turkey2,1. Lig,Turkey,2024-2025,2024-08-18,16:15,2024-08-18T16:15:00Z,Genclerbirligi,Boluspor,0:1,1:1,1,1,2,D,7,"7,46"
+turkey2,1. Lig,Turkey,2024-2025,2024-08-18,14:00,2024-08-18T14:00:00Z,Igdir FK,Adanaspor AS,3:1,6:1,6,1,7,H,23,"23,27,33,42,51,85,93"
+turkey2,1. Lig,Turkey,2024-2025,2024-08-18,16:15,2024-08-18T16:15:00Z,Corum,Karagumruk,1:0,2:2,2,2,4,D,8,"8,56,69,79"
+turkey2,1. Lig,Turkey,2024-2025,2024-08-18,18:45,2024-08-18T18:45:00Z,Sanliurfaspor,Umraniyespor,2:0,3:1,3,1,4,H,3,"3,18,76,89"
+turkey2,1. Lig,Turkey,2024-2025,2024-08-19,18:00,2024-08-19T18:00:00Z,Amedspor,Istanbulspor AS,0:0,0:1,0,1,1,A,77,77
+turkey2,1. Lig,Turkey,2024-2025,2024-08-23,18:00,2024-08-23T18:00:00Z,Kocaelispor,Erzurumspor,1:0,1:0,1,0,1,H,44,44
+turkey2,1. Lig,Turkey,2024-2025,2024-08-24,18:45,2024-08-24T18:45:00Z,Boluspor,Erokspor,1:0,2:1,2,1,3,H,45,"45,72,81"
+turkey2,1. Lig,Turkey,2024-2025,2024-08-24,14:00,2024-08-24T14:00:00Z,Igdir FK,Genclerbirligi,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2024-2025,2024-08-24,16:15,2024-08-24T16:15:00Z,Karagumruk,Manisa FK,0:2,0:2,0,2,2,A,23,"23,43"
+turkey2,1. Lig,Turkey,2024-2025,2024-08-24,18:45,2024-08-24T18:45:00Z,Ankaragucu,Umraniyespor,0:1,0:1,0,1,1,A,40,40
+turkey2,1. Lig,Turkey,2024-2025,2024-08-25,14:00,2024-08-25T14:00:00Z,Bandirmaspor,Corum,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2024-2025,2024-08-25,18:45,2024-08-25T18:45:00Z,Yeni Malatyaspor,Keciorengucu,0:0,0:1,0,1,1,A,55,55
+turkey2,1. Lig,Turkey,2024-2025,2024-08-25,18:45,2024-08-25T18:45:00Z,Adanaspor AS,Pendikspor,1:2,3:4,3,4,7,A,22,"22,40,42,53,67,87,89"
+turkey2,1. Lig,Turkey,2024-2025,2024-08-26,18:00,2024-08-26T18:00:00Z,Istanbulspor AS,Sanliurfaspor,2:0,3:0,3,0,3,H,14,"14,23,96"
+turkey2,1. Lig,Turkey,2024-2025,2024-08-28,18:00,2024-08-28T18:00:00Z,Sakaryaspor,Amedspor,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2024-2025,2024-08-30,18:00,2024-08-30T18:00:00Z,Manisa FK,Adanaspor AS,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2024-2025,2024-08-30,18:00,2024-08-30T18:00:00Z,Erokspor,Genclerbirligi,1:2,1:2,1,2,3,A,4,"4,21,38"
+turkey2,1. Lig,Turkey,2024-2025,2024-08-31,14:00,2024-08-31T14:00:00Z,Keciorengucu,Boluspor,1:1,1:1,1,1,2,D,18,"18,38"
+turkey2,1. Lig,Turkey,2024-2025,2024-08-31,16:15,2024-08-31T16:15:00Z,Umraniyespor,Karagumruk,2:0,2:2,2,2,4,D,4,"4,8,53,79"
+turkey2,1. Lig,Turkey,2024-2025,2024-08-31,18:45,2024-08-31T18:45:00Z,Sanliurfaspor,Bandirmaspor,2:2,3:2,3,2,5,H,33,"33,38,45,47,77"
+turkey2,1. Lig,Turkey,2024-2025,2024-08-31,18:45,2024-08-31T18:45:00Z,Corum,Sakaryaspor,0:1,1:1,1,1,2,D,16,"16,91"
+turkey2,1. Lig,Turkey,2024-2025,2024-09-01,16:15,2024-09-01T16:15:00Z,Erzurumspor,Yeni Malatyaspor,1:0,3:0,3,0,3,H,31,"31,75,87"
+turkey2,1. Lig,Turkey,2024-2025,2024-09-01,18:45,2024-09-01T18:45:00Z,Pendikspor,Igdir FK,0:1,0:2,0,2,2,A,31,"31,83"
+turkey2,1. Lig,Turkey,2024-2025,2024-09-01,16:15,2024-09-01T16:15:00Z,Ankaragucu,Istanbulspor AS,1:0,2:1,2,1,3,H,40,"40,67,88"
+turkey2,1. Lig,Turkey,2024-2025,2024-09-02,18:00,2024-09-02T18:00:00Z,Amedspor,Kocaelispor,1:0,3:0,3,0,3,H,32,"32,63,87"
+turkey2,1. Lig,Turkey,2024-2025,2024-09-13,17:00,2024-09-13T17:00:00Z,Boluspor,Pendikspor,0:1,1:2,1,2,3,A,43,"43,49,80"
+turkey2,1. Lig,Turkey,2024-2025,2024-09-14,13:00,2024-09-14T13:00:00Z,Yeni Malatyaspor,Corum,0:2,0:4,0,4,4,A,31,"31,38,55,85"
+turkey2,1. Lig,Turkey,2024-2025,2024-09-14,16:00,2024-09-14T16:00:00Z,Sakaryaspor,Sanliurfaspor,0:0,2:0,2,0,2,H,55,"55,60"
+turkey2,1. Lig,Turkey,2024-2025,2024-09-14,13:00,2024-09-14T13:00:00Z,Bandirmaspor,Amedspor,0:1,0:1,0,1,1,A,2,2
+turkey2,1. Lig,Turkey,2024-2025,2024-09-14,16:00,2024-09-14T16:00:00Z,Istanbulspor AS,Umraniyespor,1:0,3:0,3,0,3,H,4,"4,69,84"
+turkey2,1. Lig,Turkey,2024-2025,2024-09-15,13:00,2024-09-15T13:00:00Z,Igdir FK,Erokspor,1:0,1:2,1,2,3,A,23,"23,53,88"
+turkey2,1. Lig,Turkey,2024-2025,2024-09-15,13:00,2024-09-15T13:00:00Z,Karagumruk,Ankaragucu,2:0,3:2,3,2,5,H,4,"4,12,65,81,84"
+turkey2,1. Lig,Turkey,2024-2025,2024-09-15,16:00,2024-09-15T16:00:00Z,Genclerbirligi,Erzurumspor,0:0,1:0,1,0,1,H,69,69
+turkey2,1. Lig,Turkey,2024-2025,2024-09-15,16:00,2024-09-15T16:00:00Z,Kocaelispor,Manisa FK,1:0,1:2,1,2,3,A,49,"49,58,71"
+turkey2,1. Lig,Turkey,2024-2025,2024-09-16,17:00,2024-09-16T17:00:00Z,Adanaspor AS,Keciorengucu,0:0,1:1,1,1,2,D,56,"56,81"
+turkey2,1. Lig,Turkey,2024-2025,2024-09-20,17:00,2024-09-20T17:00:00Z,Erzurumspor,Erokspor,0:0,2:0,2,0,2,H,67,"67,86"
+turkey2,1. Lig,Turkey,2024-2025,2024-09-20,17:00,2024-09-20T17:00:00Z,Manisa FK,Yeni Malatyaspor,3:1,5:1,5,1,6,H,11,"11,17,26,40,58,66"
+turkey2,1. Lig,Turkey,2024-2025,2024-09-21,16:00,2024-09-21T16:00:00Z,Amedspor,Boluspor,0:0,1:1,1,1,2,D,65,"65,95"
+turkey2,1. Lig,Turkey,2024-2025,2024-09-21,13:00,2024-09-21T13:00:00Z,Pendikspor,Genclerbirligi,0:0,0:1,0,1,1,A,48,48
+turkey2,1. Lig,Turkey,2024-2025,2024-09-21,16:00,2024-09-21T16:00:00Z,Ankaragucu,Sakaryaspor,1:1,2:1,2,1,3,H,35,"35,42,83"
+turkey2,1. Lig,Turkey,2024-2025,2024-09-22,16:00,2024-09-22T16:00:00Z,Corum,Kocaelispor,0:0,0:2,0,2,2,A,78,"78,90"
+turkey2,1. Lig,Turkey,2024-2025,2024-09-22,13:00,2024-09-22T13:00:00Z,Umraniyespor,Adanaspor AS,3:1,5:2,5,2,7,H,13,"13,18,24,35,56,79,90"
+turkey2,1. Lig,Turkey,2024-2025,2024-09-22,13:00,2024-09-22T13:00:00Z,Keciorengucu,Igdir FK,2:0,2:0,2,0,2,H,20,"20,42"
+turkey2,1. Lig,Turkey,2024-2025,2024-09-22,16:00,2024-09-22T16:00:00Z,Istanbulspor AS,Bandirmaspor,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2024-2025,2024-09-23,17:00,2024-09-23T17:00:00Z,Sanliurfaspor,Karagumruk,1:1,1:3,1,3,4,A,26,"26,28,71,79"
+turkey2,1. Lig,Turkey,2024-2025,2024-09-24,17:00,2024-09-24T17:00:00Z,Erokspor,Yeni Malatyaspor,1:0,2:1,2,1,3,H,26,"26,58,89"
+turkey2,1. Lig,Turkey,2024-2025,2024-09-27,17:00,2024-09-27T17:00:00Z,Igdir FK,Erzurumspor,0:0,1:2,1,2,3,A,64,"64,85,91"
+turkey2,1. Lig,Turkey,2024-2025,2024-09-28,16:00,2024-09-28T16:00:00Z,Boluspor,Manisa FK,0:0,2:0,2,0,2,H,64,"64,93"
+turkey2,1. Lig,Turkey,2024-2025,2024-09-28,16:00,2024-09-28T16:00:00Z,Genclerbirligi,Keciorengucu,0:1,0:1,0,1,1,A,43,43
+turkey2,1. Lig,Turkey,2024-2025,2024-09-28,13:00,2024-09-28T13:00:00Z,Bandirmaspor,Ankaragucu,1:0,2:0,2,0,2,H,36,"36,51"
+turkey2,1. Lig,Turkey,2024-2025,2024-09-29,16:00,2024-09-29T16:00:00Z,Adanaspor AS,Corum,0:2,0:2,0,2,2,A,19,"19,28"
+turkey2,1. Lig,Turkey,2024-2025,2024-09-29,13:00,2024-09-29T13:00:00Z,Sakaryaspor,Umraniyespor,0:2,1:3,1,3,4,A,14,"14,30,48,95"
+turkey2,1. Lig,Turkey,2024-2025,2024-09-29,13:00,2024-09-29T13:00:00Z,Yeni Malatyaspor,Amedspor,0:2,2:4,2,4,6,A,3,"3,39,49,82,88,90"
+turkey2,1. Lig,Turkey,2024-2025,2024-09-29,16:00,2024-09-29T16:00:00Z,Erokspor,Pendikspor,2:0,4:0,4,0,4,H,13,"13,23,77,84"
+turkey2,1. Lig,Turkey,2024-2025,2024-09-30,17:00,2024-09-30T17:00:00Z,Karagumruk,Istanbulspor AS,1:0,1:0,1,0,1,H,29,29
+turkey2,1. Lig,Turkey,2024-2025,2024-09-30,17:00,2024-09-30T17:00:00Z,Kocaelispor,Sanliurfaspor,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2024-2025,2024-10-04,17:00,2024-10-04T17:00:00Z,Erzurumspor,Boluspor,1:0,1:0,1,0,1,H,11,11
+turkey2,1. Lig,Turkey,2024-2025,2024-10-04,17:00,2024-10-04T17:00:00Z,Corum,Igdir FK,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2024-2025,2024-10-05,16:00,2024-10-05T16:00:00Z,Sanliurfaspor,Yeni Malatyaspor,0:0,3:0,3,0,3,H,52,"52,73,79"
+turkey2,1. Lig,Turkey,2024-2025,2024-10-05,13:00,2024-10-05T13:00:00Z,Ankaragucu,Adanaspor AS,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2024-2025,2024-10-05,10:30,2024-10-05T10:30:00Z,Umraniyespor,Bandirmaspor,0:0,1:1,1,1,2,D,84,"84,93"
+turkey2,1. Lig,Turkey,2024-2025,2024-10-05,16:00,2024-10-05T16:00:00Z,Karagumruk,Sakaryaspor,1:0,4:0,4,0,4,H,41,"41,54,73,86"
+turkey2,1. Lig,Turkey,2024-2025,2024-10-06,16:00,2024-10-06T16:00:00Z,Istanbulspor AS,Kocaelispor,0:2,0:3,0,3,3,A,8,"8,36,63"
+turkey2,1. Lig,Turkey,2024-2025,2024-10-06,13:00,2024-10-06T13:00:00Z,Manisa FK,Genclerbirligi,1:0,1:0,1,0,1,H,30,30
+turkey2,1. Lig,Turkey,2024-2025,2024-10-06,10:30,2024-10-06T10:30:00Z,Keciorengucu,Pendikspor,0:1,1:1,1,1,2,D,35,"35,76"
+turkey2,1. Lig,Turkey,2024-2025,2024-10-06,16:00,2024-10-06T16:00:00Z,Amedspor,Erokspor,0:2,0:4,0,4,4,A,21,"21,36,53,58"
+turkey2,1. Lig,Turkey,2024-2025,2024-10-18,17:00,2024-10-18T17:00:00Z,Yeni Malatyaspor,Ankaragucu,0:2,0:3,0,3,3,A,10,"10,39,92"
+turkey2,1. Lig,Turkey,2024-2025,2024-10-19,16:00,2024-10-19T16:00:00Z,Adanaspor AS,Sanliurfaspor,0:2,1:4,1,4,5,A,1,"1,41,51,80,86"
+turkey2,1. Lig,Turkey,2024-2025,2024-10-19,16:00,2024-10-19T16:00:00Z,Kocaelispor,Umraniyespor,0:0,1:0,1,0,1,H,57,57
+turkey2,1. Lig,Turkey,2024-2025,2024-10-19,13:00,2024-10-19T13:00:00Z,Genclerbirligi,Amedspor,1:1,1:1,1,1,2,D,28,"28,46"
+turkey2,1. Lig,Turkey,2024-2025,2024-10-19,10:30,2024-10-19T10:30:00Z,Bandirmaspor,Karagumruk,1:0,1:0,1,0,1,H,33,33
+turkey2,1. Lig,Turkey,2024-2025,2024-10-20,10:30,2024-10-20T10:30:00Z,Pendikspor,Erzurumspor,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2024-2025,2024-10-20,13:00,2024-10-20T13:00:00Z,Boluspor,Corum,1:0,2:0,2,0,2,H,20,"20,76"
+turkey2,1. Lig,Turkey,2024-2025,2024-10-20,13:00,2024-10-20T13:00:00Z,Igdir FK,Manisa FK,1:0,1:0,1,0,1,H,29,29
+turkey2,1. Lig,Turkey,2024-2025,2024-10-20,16:00,2024-10-20T16:00:00Z,Sakaryaspor,Istanbulspor AS,1:1,3:1,3,1,4,H,37,"37,42,61,93"
+turkey2,1. Lig,Turkey,2024-2025,2024-10-21,17:00,2024-10-21T17:00:00Z,Erokspor,Keciorengucu,2:1,2:2,2,2,4,D,10,"10,25,37,96"
+turkey2,1. Lig,Turkey,2024-2025,2024-10-25,17:00,2024-10-25T17:00:00Z,Karagumruk,Adanaspor AS,2:0,4:0,4,0,4,H,32,"32,38,81,92"
+turkey2,1. Lig,Turkey,2024-2025,2024-10-26,10:30,2024-10-26T10:30:00Z,Umraniyespor,Yeni Malatyaspor,1:0,2:0,2,0,2,H,8,"8,64"
+turkey2,1. Lig,Turkey,2024-2025,2024-10-26,13:00,2024-10-26T13:00:00Z,Sanliurfaspor,Igdir FK,0:0,3:3,3,3,6,D,48,"48,58,62,71,86,93"
+turkey2,1. Lig,Turkey,2024-2025,2024-10-26,16:00,2024-10-26T16:00:00Z,Ankaragucu,Kocaelispor,2:1,4:2,4,2,6,H,14,"14,23,28,56,75,88"
+turkey2,1. Lig,Turkey,2024-2025,2024-10-26,10:30,2024-10-26T10:30:00Z,Corum,Genclerbirligi,0:0,1:0,1,0,1,H,62,62
+turkey2,1. Lig,Turkey,2024-2025,2024-10-27,13:00,2024-10-27T13:00:00Z,Erzurumspor,Keciorengucu,2:0,4:0,4,0,4,H,7,"7,43,64,81"
+turkey2,1. Lig,Turkey,2024-2025,2024-10-27,16:00,2024-10-27T16:00:00Z,Istanbulspor AS,Boluspor,1:2,1:2,1,2,3,A,13,"13,16,29"
+turkey2,1. Lig,Turkey,2024-2025,2024-10-27,10:30,2024-10-27T10:30:00Z,Bandirmaspor,Sakaryaspor,2:2,3:2,3,2,5,H,29,"29,32,44,48,50"
+turkey2,1. Lig,Turkey,2024-2025,2024-10-27,13:00,2024-10-27T13:00:00Z,Amedspor,Pendikspor,0:1,0:1,0,1,1,A,15,15
+turkey2,1. Lig,Turkey,2024-2025,2024-10-28,17:00,2024-10-28T17:00:00Z,Manisa FK,Erokspor,0:1,0:1,0,1,1,A,39,39
+turkey2,1. Lig,Turkey,2024-2025,2024-11-01,17:00,2024-11-01T17:00:00Z,Boluspor,Umraniyespor,1:0,3:0,3,0,3,H,18,"18,75,97"
+turkey2,1. Lig,Turkey,2024-2025,2024-11-02,10:30,2024-11-02T10:30:00Z,Keciorengucu,Corum,2:1,2:3,2,3,5,A,11,"11,26,36,75,91"
+turkey2,1. Lig,Turkey,2024-2025,2024-11-02,16:00,2024-11-02T16:00:00Z,Kocaelispor,Karagumruk,0:0,2:1,2,1,3,H,53,"53,57,93"
+turkey2,1. Lig,Turkey,2024-2025,2024-11-02,13:00,2024-11-02T13:00:00Z,Erokspor,Sanliurfaspor,1:1,1:1,1,1,2,D,12,"12,18"
+turkey2,1. Lig,Turkey,2024-2025,2024-11-02,13:00,2024-11-02T13:00:00Z,Adanaspor AS,Bandirmaspor,0:1,0:1,0,1,1,A,28,28
+turkey2,1. Lig,Turkey,2024-2025,2024-11-03,13:00,2024-11-03T13:00:00Z,Erzurumspor,Amedspor,1:0,2:0,2,0,2,H,35,"35,53"
+turkey2,1. Lig,Turkey,2024-2025,2024-11-03,10:30,2024-11-03T10:30:00Z,Yeni Malatyaspor,Sakaryaspor,0:1,0:2,0,2,2,A,20,"20,91"
+turkey2,1. Lig,Turkey,2024-2025,2024-11-03,16:00,2024-11-03T16:00:00Z,Igdir FK,Ankaragucu,1:0,1:0,1,0,1,H,42,42
+turkey2,1. Lig,Turkey,2024-2025,2024-11-04,17:00,2024-11-04T17:00:00Z,Genclerbirligi,Istanbulspor AS,0:1,2:1,2,1,3,H,26,"26,57,93"
+turkey2,1. Lig,Turkey,2024-2025,2024-11-04,17:00,2024-11-04T17:00:00Z,Pendikspor,Manisa FK,0:0,1:0,1,0,1,H,50,50
+turkey2,1. Lig,Turkey,2024-2025,2024-11-08,17:00,2024-11-08T17:00:00Z,Umraniyespor,Igdir FK,0:1,0:1,0,1,1,A,41,41
+turkey2,1. Lig,Turkey,2024-2025,2024-11-08,17:00,2024-11-08T17:00:00Z,Ankaragucu,Erokspor,0:0,3:0,3,0,3,H,54,"54,94,96"
+turkey2,1. Lig,Turkey,2024-2025,2024-11-09,10:30,2024-11-09T10:30:00Z,Istanbulspor AS,Adanaspor AS,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2024-2025,2024-11-09,16:00,2024-11-09T16:00:00Z,Corum,Pendikspor,1:0,1:0,1,0,1,H,48,48
+turkey2,1. Lig,Turkey,2024-2025,2024-11-09,13:00,2024-11-09T13:00:00Z,Karagumruk,Yeni Malatyaspor,4:1,6:1,6,1,7,H,5,"5,12,34,36,48,49,69"
+turkey2,1. Lig,Turkey,2024-2025,2024-11-09,13:00,2024-11-09T13:00:00Z,Amedspor,Keciorengucu,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2024-2025,2024-11-10,16:00,2024-11-10T16:00:00Z,Sakaryaspor,Kocaelispor,0:1,0:1,0,1,1,A,34,34
+turkey2,1. Lig,Turkey,2024-2025,2024-11-10,10:30,2024-11-10T10:30:00Z,Sanliurfaspor,Genclerbirligi,0:0,3:1,3,1,4,H,52,"52,61,68,71"
+turkey2,1. Lig,Turkey,2024-2025,2024-11-10,10:30,2024-11-10T10:30:00Z,Bandirmaspor,Boluspor,1:0,2:0,2,0,2,H,47,"47,75"
+turkey2,1. Lig,Turkey,2024-2025,2024-11-10,13:00,2024-11-10T13:00:00Z,Manisa FK,Erzurumspor,1:0,2:0,2,0,2,H,1,"1,56"
+turkey2,1. Lig,Turkey,2024-2025,2024-11-22,17:00,2024-11-22T17:00:00Z,Pendikspor,Umraniyespor,2:0,2:2,2,2,4,D,3,"3,46,67,82"
+turkey2,1. Lig,Turkey,2024-2025,2024-11-23,10:30,2024-11-23T10:30:00Z,Yeni Malatyaspor,Istanbulspor AS,0:2,1:4,1,4,5,A,11,"11,40,49,76,90"
+turkey2,1. Lig,Turkey,2024-2025,2024-11-23,10:30,2024-11-23T10:30:00Z,Keciorengucu,Manisa FK,1:0,4:0,4,0,4,H,29,"29,47,51,92"
+turkey2,1. Lig,Turkey,2024-2025,2024-11-23,16:00,2024-11-23T16:00:00Z,Genclerbirligi,Ankaragucu,0:0,1:0,1,0,1,H,63,63
+turkey2,1. Lig,Turkey,2024-2025,2024-11-23,13:00,2024-11-23T13:00:00Z,Boluspor,Sanliurfaspor,1:0,1:0,1,0,1,H,40,40
+turkey2,1. Lig,Turkey,2024-2025,2024-11-24,16:00,2024-11-24T16:00:00Z,Kocaelispor,Bandirmaspor,1:1,2:2,2,2,4,D,32,"32,39,56,93"
+turkey2,1. Lig,Turkey,2024-2025,2024-11-24,10:30,2024-11-24T10:30:00Z,Erzurumspor,Karagumruk,0:2,1:3,1,3,4,A,31,"31,44,83,96"
+turkey2,1. Lig,Turkey,2024-2025,2024-11-24,13:00,2024-11-24T13:00:00Z,Erokspor,Corum,0:2,2:2,2,2,4,D,3,"3,27,74,96"
+turkey2,1. Lig,Turkey,2024-2025,2024-11-24,13:00,2024-11-24T13:00:00Z,Adanaspor AS,Sakaryaspor,0:0,1:1,1,1,2,D,68,"68,95"
+turkey2,1. Lig,Turkey,2024-2025,2024-11-25,17:00,2024-11-25T17:00:00Z,Igdir FK,Amedspor,1:0,1:1,1,1,2,D,4,"4,78"
+turkey2,1. Lig,Turkey,2024-2025,2024-11-29,17:00,2024-11-29T17:00:00Z,Kocaelispor,Adanaspor AS,1:0,2:0,2,0,2,H,51,"51,61"
+turkey2,1. Lig,Turkey,2024-2025,2024-11-30,13:00,2024-11-30T13:00:00Z,Istanbulspor AS,Igdir FK,2:0,4:0,4,0,4,H,4,"4,33,72,87"
+turkey2,1. Lig,Turkey,2024-2025,2024-11-30,10:30,2024-11-30T10:30:00Z,Amedspor,Manisa FK,2:0,3:2,3,2,5,H,15,"15,46,54,55,63"
+turkey2,1. Lig,Turkey,2024-2025,2024-11-30,10:30,2024-11-30T10:30:00Z,Bandirmaspor,Yeni Malatyaspor,1:0,2:0,2,0,2,H,51,"51,61"
+turkey2,1. Lig,Turkey,2024-2025,2024-11-30,16:00,2024-11-30T16:00:00Z,Corum,Erzurumspor,0:1,0:1,0,1,1,A,32,32
+turkey2,1. Lig,Turkey,2024-2025,2024-12-01,13:00,2024-12-01T13:00:00Z,Ankaragucu,Pendikspor,1:0,1:1,1,1,2,D,9,"9,56"
+turkey2,1. Lig,Turkey,2024-2025,2024-12-01,10:30,2024-12-01T10:30:00Z,Umraniyespor,Genclerbirligi,1:0,3:3,3,3,6,D,41,"41,56,63,71,84,95"
+turkey2,1. Lig,Turkey,2024-2025,2024-12-01,13:00,2024-12-01T13:00:00Z,Sanliurfaspor,Keciorengucu,0:0,0:2,0,2,2,A,60,"60,63"
+turkey2,1. Lig,Turkey,2024-2025,2024-12-01,16:00,2024-12-01T16:00:00Z,Karagumruk,Erokspor,0:0,1:0,1,0,1,H,81,81
+turkey2,1. Lig,Turkey,2024-2025,2024-12-02,17:00,2024-12-02T17:00:00Z,Sakaryaspor,Boluspor,1:1,2:1,2,1,3,H,33,"33,44,48"
+turkey2,1. Lig,Turkey,2024-2025,2024-12-07,10:30,2024-12-07T10:30:00Z,Erzurumspor,Adanaspor AS,0:0,1:0,1,0,1,H,53,53
+turkey2,1. Lig,Turkey,2024-2025,2024-12-07,13:00,2024-12-07T13:00:00Z,Manisa FK,Corum,0:1,0:1,0,1,1,A,13,13
+turkey2,1. Lig,Turkey,2024-2025,2024-12-07,16:00,2024-12-07T16:00:00Z,Igdir FK,Bandirmaspor,0:1,0:1,0,1,1,A,6,6
+turkey2,1. Lig,Turkey,2024-2025,2024-12-07,10:30,2024-12-07T10:30:00Z,Yeni Malatyaspor,Kocaelispor,0:2,1:3,1,3,4,A,13,"13,23,74,82"
+turkey2,1. Lig,Turkey,2024-2025,2024-12-08,13:00,2024-12-08T13:00:00Z,Genclerbirligi,Karagumruk,0:0,1:0,1,0,1,H,75,75
+turkey2,1. Lig,Turkey,2024-2025,2024-12-08,10:30,2024-12-08T10:30:00Z,Keciorengucu,Istanbulspor AS,2:0,2:1,2,1,3,H,21,"21,35,61"
+turkey2,1. Lig,Turkey,2024-2025,2024-12-08,13:00,2024-12-08T13:00:00Z,Boluspor,Ankaragucu,1:2,2:3,2,3,5,A,3,"3,29,35,52,93"
+turkey2,1. Lig,Turkey,2024-2025,2024-12-08,16:00,2024-12-08T16:00:00Z,Pendikspor,Sakaryaspor,3:0,3:0,3,0,3,H,21,"21,47,50"
+turkey2,1. Lig,Turkey,2024-2025,2024-12-09,17:00,2024-12-09T17:00:00Z,Erokspor,Umraniyespor,0:0,0:1,0,1,1,A,63,63
+turkey2,1. Lig,Turkey,2024-2025,2024-12-09,17:00,2024-12-09T17:00:00Z,Amedspor,Sanliurfaspor,1:1,2:1,2,1,3,H,12,"12,44,69"
+turkey2,1. Lig,Turkey,2024-2025,2024-12-13,17:00,2024-12-13T17:00:00Z,Ankaragucu,Manisa FK,0:0,0:1,0,1,1,A,76,76
+turkey2,1. Lig,Turkey,2024-2025,2024-12-13,17:00,2024-12-13T17:00:00Z,Adanaspor AS,Yeni Malatyaspor,0:1,3:1,3,1,4,H,12,"12,63,65,75"
+turkey2,1. Lig,Turkey,2024-2025,2024-12-14,10:30,2024-12-14T10:30:00Z,Istanbulspor AS,Erzurumspor,1:1,3:2,3,2,5,H,23,"23,27,72,77,93"
+turkey2,1. Lig,Turkey,2024-2025,2024-12-14,13:00,2024-12-14T13:00:00Z,Karagumruk,Boluspor,0:2,2:2,2,2,4,D,6,"6,11,48,93"
+turkey2,1. Lig,Turkey,2024-2025,2024-12-14,16:00,2024-12-14T16:00:00Z,Sakaryaspor,Igdir FK,2:1,2:1,2,1,3,H,18,"18,33,36"
+turkey2,1. Lig,Turkey,2024-2025,2024-12-14,10:30,2024-12-14T10:30:00Z,Sanliurfaspor,Pendikspor,1:1,2:1,2,1,3,H,27,"27,36,85"
+turkey2,1. Lig,Turkey,2024-2025,2024-12-15,10:30,2024-12-15T10:30:00Z,Bandirmaspor,Genclerbirligi,1:1,2:2,2,2,4,D,32,"32,45,53,81"
+turkey2,1. Lig,Turkey,2024-2025,2024-12-15,16:00,2024-12-15T16:00:00Z,Kocaelispor,Erokspor,0:1,0:2,0,2,2,A,36,"36,51"
+turkey2,1. Lig,Turkey,2024-2025,2024-12-15,13:00,2024-12-15T13:00:00Z,Umraniyespor,Keciorengucu,1:0,1:2,1,2,3,A,16,"16,65,82"
+turkey2,1. Lig,Turkey,2024-2025,2024-12-15,13:00,2024-12-15T13:00:00Z,Corum,Amedspor,0:0,1:1,1,1,2,D,68,"68,74"
+turkey2,1. Lig,Turkey,2024-2025,2024-12-21,16:00,2024-12-21T16:00:00Z,Pendikspor,Istanbulspor AS,0:1,1:1,1,1,2,D,9,"9,85"
+turkey2,1. Lig,Turkey,2024-2025,2024-12-21,10:30,2024-12-21T10:30:00Z,Erzurumspor,Sakaryaspor,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2024-2025,2024-12-21,13:00,2024-12-21T13:00:00Z,Manisa FK,Sanliurfaspor,1:0,2:1,2,1,3,H,19,"19,60,78"
+turkey2,1. Lig,Turkey,2024-2025,2024-12-21,10:30,2024-12-21T10:30:00Z,Igdir FK,Yeni Malatyaspor,2:0,3:0,3,0,3,H,8,"8,28,58"
+turkey2,1. Lig,Turkey,2024-2025,2024-12-22,10:30,2024-12-22T10:30:00Z,Keciorengucu,Karagumruk,0:1,0:1,0,1,1,A,31,31
+turkey2,1. Lig,Turkey,2024-2025,2024-12-22,13:00,2024-12-22T13:00:00Z,Boluspor,Kocaelispor,1:0,1:3,1,3,4,A,39,"39,71,96,98"
+turkey2,1. Lig,Turkey,2024-2025,2024-12-22,13:00,2024-12-22T13:00:00Z,Erokspor,Bandirmaspor,0:1,1:1,1,1,2,D,12,"12,67"
+turkey2,1. Lig,Turkey,2024-2025,2024-12-22,16:00,2024-12-22T16:00:00Z,Corum,Ankaragucu,0:0,1:1,1,1,2,D,51,"51,89"
+turkey2,1. Lig,Turkey,2024-2025,2024-12-23,17:00,2024-12-23T17:00:00Z,Genclerbirligi,Adanaspor AS,0:1,0:2,0,2,2,A,12,"12,67"
+turkey2,1. Lig,Turkey,2024-2025,2024-12-23,17:00,2024-12-23T17:00:00Z,Amedspor,Umraniyespor,2:0,2:0,2,0,2,H,2,"2,52"
+turkey2,1. Lig,Turkey,2024-2025,2025-01-03,17:00,2025-01-03T17:00:00Z,Kocaelispor,Igdir FK,2:0,3:0,3,0,3,H,34,"34,42,76"
+turkey2,1. Lig,Turkey,2024-2025,2025-01-04,16:00,2025-01-04T16:00:00Z,Karagumruk,Pendikspor,0:2,0:2,0,2,2,A,16,"16,41"
+turkey2,1. Lig,Turkey,2024-2025,2025-01-04,10:30,2025-01-04T10:30:00Z,Yeni Malatyaspor,Boluspor,1:2,2:4,2,4,6,A,10,"10,15,26,60,80,89"
+turkey2,1. Lig,Turkey,2024-2025,2025-01-04,10:30,2025-01-04T10:30:00Z,Sanliurfaspor,Corum,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2024-2025,2025-01-04,13:00,2025-01-04T13:00:00Z,Ankaragucu,Keciorengucu,1:0,2:0,2,0,2,H,39,"39,55"
+turkey2,1. Lig,Turkey,2024-2025,2025-01-05,10:30,2025-01-05T10:30:00Z,Umraniyespor,Erzurumspor,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2024-2025,2025-01-05,13:00,2025-01-05T13:00:00Z,Istanbulspor AS,Erokspor,1:0,4:0,4,0,4,H,23,"23,48,91,96"
+turkey2,1. Lig,Turkey,2024-2025,2025-01-05,10:30,2025-01-05T10:30:00Z,Bandirmaspor,Manisa FK,0:3,2:3,2,3,5,A,15,"15,29,37,67,70"
+turkey2,1. Lig,Turkey,2024-2025,2025-01-05,16:00,2025-01-05T16:00:00Z,Adanaspor AS,Amedspor,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2024-2025,2025-01-06,17:00,2025-01-06T17:00:00Z,Sakaryaspor,Genclerbirligi,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2024-2025,2025-01-10,17:00,2025-01-10T17:00:00Z,Pendikspor,Bandirmaspor,1:0,1:1,1,1,2,D,31,"31,96"
+turkey2,1. Lig,Turkey,2024-2025,2025-01-11,13:00,2025-01-11T13:00:00Z,Erokspor,Sakaryaspor,1:0,1:1,1,1,2,D,16,"16,82"
+turkey2,1. Lig,Turkey,2024-2025,2025-01-11,10:30,2025-01-11T10:30:00Z,Igdir FK,Karagumruk,0:0,0:1,0,1,1,A,53,53
+turkey2,1. Lig,Turkey,2024-2025,2025-01-12,13:00,2025-01-12T13:00:00Z,Amedspor,Ankaragucu,0:0,1:0,1,0,1,H,96,96
+turkey2,1. Lig,Turkey,2024-2025,2025-01-12,10:30,2025-01-12T10:30:00Z,Erzurumspor,Sanliurfaspor,0:0,0:1,0,1,1,A,57,57
+turkey2,1. Lig,Turkey,2024-2025,2025-01-12,13:00,2025-01-12T13:00:00Z,Boluspor,Adanaspor AS,2:0,3:1,3,1,4,H,39,"39,43,68,73"
+turkey2,1. Lig,Turkey,2024-2025,2025-01-12,16:00,2025-01-12T16:00:00Z,Genclerbirligi,Yeni Malatyaspor,1:0,3:0,3,0,3,H,28,"28,51,65"
+turkey2,1. Lig,Turkey,2024-2025,2025-01-12,10:30,2025-01-12T10:30:00Z,Keciorengucu,Kocaelispor,0:1,0:1,0,1,1,A,22,22
+turkey2,1. Lig,Turkey,2024-2025,2025-01-13,14:00,2025-01-13T14:00:00Z,Corum,Istanbulspor AS,1:0,3:1,3,1,4,H,46,"46,53,58,88"
+turkey2,1. Lig,Turkey,2024-2025,2025-01-13,17:00,2025-01-13T17:00:00Z,Manisa FK,Umraniyespor,0:3,0:3,0,3,3,A,8,"8,10,22"
+turkey2,1. Lig,Turkey,2024-2025,2025-01-17,17:00,2025-01-17T17:00:00Z,Sanliurfaspor,Ankaragucu,0:0,0:1,0,1,1,A,51,51
+turkey2,1. Lig,Turkey,2024-2025,2025-01-18,13:00,2025-01-18T13:00:00Z,Erokspor,Adanaspor AS,0:0,1:0,1,0,1,H,55,55
+turkey2,1. Lig,Turkey,2024-2025,2025-01-18,10:30,2025-01-18T10:30:00Z,Erzurumspor,Bandirmaspor,0:0,2:0,2,0,2,H,81,"81,86"
+turkey2,1. Lig,Turkey,2024-2025,2025-01-18,16:00,2025-01-18T16:00:00Z,Corum,Umraniyespor,1:0,3:1,3,1,4,H,9,"9,47,70,82"
+turkey2,1. Lig,Turkey,2024-2025,2025-01-18,13:00,2025-01-18T13:00:00Z,Amedspor,Karagumruk,0:1,1:1,1,1,2,D,24,"24,96"
+turkey2,1. Lig,Turkey,2024-2025,2025-01-19,16:00,2025-01-19T16:00:00Z,Manisa FK,Istanbulspor AS,0:0,0:1,0,1,1,A,62,62
+turkey2,1. Lig,Turkey,2024-2025,2025-01-19,10:30,2025-01-19T10:30:00Z,Keciorengucu,Sakaryaspor,1:2,2:3,2,3,5,A,12,"12,17,35,63,88"
+turkey2,1. Lig,Turkey,2024-2025,2025-01-19,10:30,2025-01-19T10:30:00Z,Igdir FK,Boluspor,0:0,0:1,0,1,1,A,92,92
+turkey2,1. Lig,Turkey,2024-2025,2025-01-19,13:00,2025-01-19T13:00:00Z,Pendikspor,Yeni Malatyaspor,0:0,4:0,4,0,4,H,55,"55,60,62,87"
+turkey2,1. Lig,Turkey,2024-2025,2025-01-20,17:00,2025-01-20T17:00:00Z,Genclerbirligi,Kocaelispor,1:0,1:0,1,0,1,H,48,48
+turkey2,1. Lig,Turkey,2024-2025,2025-01-24,17:00,2025-01-24T17:00:00Z,Umraniyespor,Sanliurfaspor,1:0,1:0,1,0,1,H,30,30
+turkey2,1. Lig,Turkey,2024-2025,2025-01-25,13:00,2025-01-25T13:00:00Z,Istanbulspor AS,Amedspor,0:0,1:0,1,0,1,H,48,48
+turkey2,1. Lig,Turkey,2024-2025,2025-01-25,16:00,2025-01-25T16:00:00Z,Adanaspor AS,Igdir FK,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2024-2025,2025-01-25,10:30,2025-01-25T10:30:00Z,Boluspor,Genclerbirligi,0:0,0:2,0,2,2,A,64,"64,86"
+turkey2,1. Lig,Turkey,2024-2025,2025-01-25,10:30,2025-01-25T10:30:00Z,Yeni Malatyaspor,Erokspor,0:1,0:1,0,1,1,A,30,30
+turkey2,1. Lig,Turkey,2024-2025,2025-01-26,10:30,2025-01-26T10:30:00Z,Bandirmaspor,Keciorengucu,0:1,1:2,1,2,3,A,17,"17,55,87"
+turkey2,1. Lig,Turkey,2024-2025,2025-01-26,10:30,2025-01-26T10:30:00Z,Ankaragucu,Erzurumspor,0:1,1:2,1,2,3,A,18,"18,57,70"
+turkey2,1. Lig,Turkey,2024-2025,2025-01-26,16:00,2025-01-26T16:00:00Z,Kocaelispor,Pendikspor,0:0,3:0,3,0,3,H,53,"53,84,93"
+turkey2,1. Lig,Turkey,2024-2025,2025-01-26,13:00,2025-01-26T13:00:00Z,Karagumruk,Corum,1:0,1:0,1,0,1,H,23,23
+turkey2,1. Lig,Turkey,2024-2025,2025-01-27,17:00,2025-01-27T17:00:00Z,Sakaryaspor,Manisa FK,0:1,1:2,1,2,3,A,28,"28,65,92"
+turkey2,1. Lig,Turkey,2024-2025,2025-01-31,17:00,2025-01-31T17:00:00Z,Corum,Bandirmaspor,2:0,4:0,4,0,4,H,17,"17,29,54,64"
+turkey2,1. Lig,Turkey,2024-2025,2025-02-01,10:30,2025-02-01T10:30:00Z,Erzurumspor,Kocaelispor,0:1,1:1,1,1,2,D,16,"16,60"
+turkey2,1. Lig,Turkey,2024-2025,2025-02-01,10:30,2025-02-01T10:30:00Z,Keciorengucu,Yeni Malatyaspor,2:0,7:0,7,0,7,H,9,"9,23,49,57,60,67,91"
+turkey2,1. Lig,Turkey,2024-2025,2025-02-01,16:00,2025-02-01T16:00:00Z,Pendikspor,Adanaspor AS,1:0,1:0,1,0,1,H,11,11
+turkey2,1. Lig,Turkey,2024-2025,2025-02-01,13:00,2025-02-01T13:00:00Z,Genclerbirligi,Igdir FK,1:0,2:0,2,0,2,H,4,"4,86"
+turkey2,1. Lig,Turkey,2024-2025,2025-02-02,10:30,2025-02-02T10:30:00Z,Sanliurfaspor,Istanbulspor AS,0:0,1:0,1,0,1,H,92,92
+turkey2,1. Lig,Turkey,2024-2025,2025-02-02,13:00,2025-02-02T13:00:00Z,Amedspor,Sakaryaspor,0:1,2:2,2,2,4,D,5,"5,49,72,94"
+turkey2,1. Lig,Turkey,2024-2025,2025-02-02,16:00,2025-02-02T16:00:00Z,Erokspor,Boluspor,1:0,1:1,1,1,2,D,19,"19,75"
+turkey2,1. Lig,Turkey,2024-2025,2025-02-02,10:30,2025-02-02T10:30:00Z,Umraniyespor,Ankaragucu,1:1,2:1,2,1,3,H,6,"6,23,48"
+turkey2,1. Lig,Turkey,2024-2025,2025-02-02,13:00,2025-02-02T13:00:00Z,Manisa FK,Karagumruk,2:2,2:2,2,2,4,D,8,"8,19,34,38"
+turkey2,1. Lig,Turkey,2024-2025,2025-02-07,17:00,2025-02-07T17:00:00Z,Genclerbirligi,Erokspor,0:1,1:1,1,1,2,D,8,"8,75"
+turkey2,1. Lig,Turkey,2024-2025,2025-02-08,10:30,2025-02-08T10:30:00Z,Yeni Malatyaspor,Erzurumspor,0:3,0:7,0,7,7,A,1,"1,20,30,46,64,80,89"
+turkey2,1. Lig,Turkey,2024-2025,2025-02-08,13:00,2025-02-08T13:00:00Z,Sakaryaspor,Corum,1:1,2:1,2,1,3,H,13,"13,33,47"
+turkey2,1. Lig,Turkey,2024-2025,2025-02-08,16:00,2025-02-08T16:00:00Z,Kocaelispor,Amedspor,1:0,1:0,1,0,1,H,21,21
+turkey2,1. Lig,Turkey,2024-2025,2025-02-08,10:30,2025-02-08T10:30:00Z,Igdir FK,Pendikspor,0:0,1:0,1,0,1,H,90,90
+turkey2,1. Lig,Turkey,2024-2025,2025-02-08,13:00,2025-02-08T13:00:00Z,Adanaspor AS,Manisa FK,1:0,2:1,2,1,3,H,19,"19,64,81"
+turkey2,1. Lig,Turkey,2024-2025,2025-02-09,10:30,2025-02-09T10:30:00Z,Bandirmaspor,Sanliurfaspor,1:2,3:2,3,2,5,H,5,"5,30,46,67,94"
+turkey2,1. Lig,Turkey,2024-2025,2025-02-09,10:30,2025-02-09T10:30:00Z,Boluspor,Keciorengucu,0:1,1:1,1,1,2,D,16,"16,82"
+turkey2,1. Lig,Turkey,2024-2025,2025-02-09,16:00,2025-02-09T16:00:00Z,Karagumruk,Umraniyespor,0:0,1:0,1,0,1,H,85,85
+turkey2,1. Lig,Turkey,2024-2025,2025-02-09,13:00,2025-02-09T13:00:00Z,Istanbulspor AS,Ankaragucu,0:0,1:0,1,0,1,H,68,68
+turkey2,1. Lig,Turkey,2024-2025,2025-02-11,14:00,2025-02-11T14:00:00Z,Corum,Yeni Malatyaspor,1:0,2:0,2,0,2,H,14,"14,49"
+turkey2,1. Lig,Turkey,2024-2025,2025-02-11,17:00,2025-02-11T17:00:00Z,Manisa FK,Kocaelispor,0:0,0:2,0,2,2,A,62,"62,91"
+turkey2,1. Lig,Turkey,2024-2025,2025-02-12,17:00,2025-02-12T17:00:00Z,Amedspor,Bandirmaspor,1:0,2:1,2,1,3,H,11,"11,81,90"
+turkey2,1. Lig,Turkey,2024-2025,2025-02-12,11:00,2025-02-12T11:00:00Z,Erzurumspor,Genclerbirligi,1:1,1:2,1,2,3,A,1,"1,34,77"
+turkey2,1. Lig,Turkey,2024-2025,2025-02-12,11:00,2025-02-12T11:00:00Z,Keciorengucu,Adanaspor AS,1:0,3:0,3,0,3,H,17,"17,55,92"
+turkey2,1. Lig,Turkey,2024-2025,2025-02-12,14:00,2025-02-12T14:00:00Z,Erokspor,Igdir FK,0:1,3:1,3,1,4,H,12,"12,48,68,88"
+turkey2,1. Lig,Turkey,2024-2025,2025-02-13,17:00,2025-02-13T17:00:00Z,Umraniyespor,Istanbulspor AS,1:1,2:1,2,1,3,H,27,"27,46,79"
+turkey2,1. Lig,Turkey,2024-2025,2025-02-13,17:00,2025-02-13T17:00:00Z,Ankaragucu,Karagumruk,0:0,0:1,0,1,1,A,81,81
+turkey2,1. Lig,Turkey,2024-2025,2025-02-13,14:00,2025-02-13T14:00:00Z,Sanliurfaspor,Sakaryaspor,0:0,0:1,0,1,1,A,63,63
+turkey2,1. Lig,Turkey,2024-2025,2025-02-13,11:00,2025-02-13T11:00:00Z,Pendikspor,Boluspor,1:0,1:0,1,0,1,H,16,16
+turkey2,1. Lig,Turkey,2024-2025,2025-02-15,16:00,2025-02-15T16:00:00Z,Kocaelispor,Corum,1:0,2:0,2,0,2,H,2,"2,71"
+turkey2,1. Lig,Turkey,2024-2025,2025-02-15,13:00,2025-02-15T13:00:00Z,Yeni Malatyaspor,Manisa FK,0:2,0:6,0,6,6,A,33,"33,43,54,58,71,74"
+turkey2,1. Lig,Turkey,2024-2025,2025-02-16,10:30,2025-02-16T10:30:00Z,Igdir FK,Keciorengucu,1:0,3:0,3,0,3,H,35,"35,52,60"
+turkey2,1. Lig,Turkey,2024-2025,2025-02-16,16:00,2025-02-16T16:00:00Z,Erokspor,Erzurumspor,0:2,1:2,1,2,3,A,3,"3,7,92"
+turkey2,1. Lig,Turkey,2024-2025,2025-02-16,10:30,2025-02-16T10:30:00Z,Boluspor,Amedspor,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2024-2025,2025-02-16,13:00,2025-02-16T13:00:00Z,Genclerbirligi,Pendikspor,2:0,3:0,3,0,3,H,35,"35,45,76"
+turkey2,1. Lig,Turkey,2024-2025,2025-02-17,11:00,2025-02-17T11:00:00Z,Bandirmaspor,Istanbulspor AS,1:0,1:0,1,0,1,H,26,26
+turkey2,1. Lig,Turkey,2024-2025,2025-02-17,17:00,2025-02-17T17:00:00Z,Karagumruk,Sanliurfaspor,1:0,1:1,1,1,2,D,21,"21,49"
+turkey2,1. Lig,Turkey,2024-2025,2025-02-17,17:00,2025-02-17T17:00:00Z,Sakaryaspor,Ankaragucu,1:0,2:2,2,2,4,D,21,"21,59,61,84"
+turkey2,1. Lig,Turkey,2024-2025,2025-02-17,14:00,2025-02-17T14:00:00Z,Adanaspor AS,Umraniyespor,0:0,1:1,1,1,2,D,49,"49,85"
+turkey2,1. Lig,Turkey,2024-2025,2025-02-21,17:00,2025-02-21T17:00:00Z,Manisa FK,Boluspor,0:1,0:2,0,2,2,A,37,"37,67"
+turkey2,1. Lig,Turkey,2024-2025,2025-02-22,10:30,2025-02-22T10:30:00Z,Sanliurfaspor,Kocaelispor,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2024-2025,2025-02-22,16:00,2025-02-22T16:00:00Z,Ankaragucu,Bandirmaspor,1:0,4:0,4,0,4,H,7,"7,75,92,94"
+turkey2,1. Lig,Turkey,2024-2025,2025-02-22,13:00,2025-02-22T13:00:00Z,Corum,Adanaspor AS,0:1,1:1,1,1,2,D,46,"46,72"
+turkey2,1. Lig,Turkey,2024-2025,2025-02-22,16:00,2025-02-22T16:00:00Z,Istanbulspor AS,Karagumruk,0:0,2:0,2,0,2,H,49,"49,83"
+turkey2,1. Lig,Turkey,2024-2025,2025-02-22,10:30,2025-02-22T10:30:00Z,Keciorengucu,Genclerbirligi,1:3,3:3,3,3,6,D,22,"22,29,38,46,57,90"
+turkey2,1. Lig,Turkey,2024-2025,2025-02-23,16:00,2025-02-23T16:00:00Z,Umraniyespor,Sakaryaspor,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2024-2025,2025-02-23,13:00,2025-02-23T13:00:00Z,Amedspor,Yeni Malatyaspor,3:0,4:0,4,0,4,H,14,"14,30,38,47"
+turkey2,1. Lig,Turkey,2024-2025,2025-02-23,10:30,2025-02-23T10:30:00Z,Erzurumspor,Igdir FK,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2024-2025,2025-02-23,10:30,2025-02-23T10:30:00Z,Pendikspor,Erokspor,2:1,2:2,2,2,4,D,10,"10,28,51,79"
+turkey2,1. Lig,Turkey,2024-2025,2025-02-28,17:00,2025-02-28T17:00:00Z,Genclerbirligi,Manisa FK,3:0,3:0,3,0,3,H,6,"6,11,23"
+turkey2,1. Lig,Turkey,2024-2025,2025-03-01,13:00,2025-03-01T13:00:00Z,Igdir FK,Corum,1:0,1:0,1,0,1,H,14,14
+turkey2,1. Lig,Turkey,2024-2025,2025-03-01,10:30,2025-03-01T10:30:00Z,Yeni Malatyaspor,Sanliurfaspor,0:3,1:4,1,4,5,A,7,"7,22,39,79,82"
+turkey2,1. Lig,Turkey,2024-2025,2025-03-01,10:30,2025-03-01T10:30:00Z,Erokspor,Amedspor,1:1,1:1,1,1,2,D,9,"9,33"
+turkey2,1. Lig,Turkey,2024-2025,2025-03-01,17:30,2025-03-01T17:30:00Z,Pendikspor,Keciorengucu,0:0,0:2,0,2,2,A,48,"48,74"
+turkey2,1. Lig,Turkey,2024-2025,2025-03-02,17:30,2025-03-02T17:30:00Z,Sakaryaspor,Karagumruk,1:0,1:3,1,3,4,A,23,"23,60,71,95"
+turkey2,1. Lig,Turkey,2024-2025,2025-03-02,10:30,2025-03-02T10:30:00Z,Boluspor,Erzurumspor,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2024-2025,2025-03-02,13:00,2025-03-02T13:00:00Z,Adanaspor AS,Ankaragucu,1:0,2:0,2,0,2,H,5,"5,82"
+turkey2,1. Lig,Turkey,2024-2025,2025-03-02,10:30,2025-03-02T10:30:00Z,Bandirmaspor,Umraniyespor,1:0,2:0,2,0,2,H,46,"46,68"
+turkey2,1. Lig,Turkey,2024-2025,2025-03-03,17:30,2025-03-03T17:30:00Z,Kocaelispor,Istanbulspor AS,1:0,1:1,1,1,2,D,44,"44,84"
+turkey2,1. Lig,Turkey,2024-2025,2025-03-04,13:00,2025-03-04T13:00:00Z,Manisa FK,Igdir FK,0:0,0:1,0,1,1,A,74,74
+turkey2,1. Lig,Turkey,2024-2025,2025-03-04,17:30,2025-03-04T17:30:00Z,Amedspor,Genclerbirligi,0:1,1:1,1,1,2,D,41,"41,77"
+turkey2,1. Lig,Turkey,2024-2025,2025-03-05,13:00,2025-03-05T13:00:00Z,Sanliurfaspor,Adanaspor AS,1:1,1:2,1,2,3,A,14,"14,33,50"
+turkey2,1. Lig,Turkey,2024-2025,2025-03-05,13:00,2025-03-05T13:00:00Z,Corum,Boluspor,0:0,0:2,0,2,2,A,56,"56,80"
+turkey2,1. Lig,Turkey,2024-2025,2025-03-05,17:30,2025-03-05T17:30:00Z,Karagumruk,Bandirmaspor,0:1,1:2,1,2,3,A,8,"8,95,96"
+turkey2,1. Lig,Turkey,2024-2025,2025-03-05,10:30,2025-03-05T10:30:00Z,Keciorengucu,Erokspor,1:0,2:2,2,2,4,D,39,"39,73,85,91"
+turkey2,1. Lig,Turkey,2024-2025,2025-03-06,13:00,2025-03-06T13:00:00Z,Istanbulspor AS,Sakaryaspor,2:0,3:0,3,0,3,H,23,"23,28,60"
+turkey2,1. Lig,Turkey,2024-2025,2025-03-06,13:00,2025-03-06T13:00:00Z,Ankaragucu,Yeni Malatyaspor,2:0,3:0,3,0,3,H,4,"4,37,52"
+turkey2,1. Lig,Turkey,2024-2025,2025-03-06,17:30,2025-03-06T17:30:00Z,Umraniyespor,Kocaelispor,1:0,1:1,1,1,2,D,44,"44,69"
+turkey2,1. Lig,Turkey,2024-2025,2025-03-06,10:30,2025-03-06T10:30:00Z,Erzurumspor,Pendikspor,2:1,2:4,2,4,6,A,2,"2,12,16,46,69,101"
+turkey2,1. Lig,Turkey,2024-2025,2025-03-08,17:30,2025-03-08T17:30:00Z,Erokspor,Manisa FK,1:1,1:1,1,1,2,D,23,"23,44"
+turkey2,1. Lig,Turkey,2024-2025,2025-03-08,10:30,2025-03-08T10:30:00Z,Igdir FK,Sanliurfaspor,0:1,2:2,2,2,4,D,42,"42,60,76,104"
+turkey2,1. Lig,Turkey,2024-2025,2025-03-09,13:00,2025-03-09T13:00:00Z,Genclerbirligi,Corum,0:1,1:2,1,2,3,A,32,"32,53,71"
+turkey2,1. Lig,Turkey,2024-2025,2025-03-09,17:30,2025-03-09T17:30:00Z,Sakaryaspor,Bandirmaspor,2:1,2:2,2,2,4,D,3,"3,8,13,69"
+turkey2,1. Lig,Turkey,2024-2025,2025-03-09,13:00,2025-03-09T13:00:00Z,Adanaspor AS,Karagumruk,0:1,1:2,1,2,3,A,38,"38,71,77"
+turkey2,1. Lig,Turkey,2024-2025,2025-03-09,10:30,2025-03-09T10:30:00Z,Yeni Malatyaspor,Umraniyespor,0:2,0:5,0,5,5,A,17,"17,24,83,87,94"
+turkey2,1. Lig,Turkey,2024-2025,2025-03-10,17:30,2025-03-10T17:30:00Z,Kocaelispor,Ankaragucu,0:1,1:1,1,1,2,D,26,"26,79"
+turkey2,1. Lig,Turkey,2024-2025,2025-03-10,13:00,2025-03-10T13:00:00Z,Pendikspor,Amedspor,0:0,0:1,0,1,1,A,94,94
+turkey2,1. Lig,Turkey,2024-2025,2025-03-10,13:00,2025-03-10T13:00:00Z,Boluspor,Istanbulspor AS,1:0,1:0,1,0,1,H,30,30
+turkey2,1. Lig,Turkey,2024-2025,2025-03-10,10:30,2025-03-10T10:30:00Z,Keciorengucu,Erzurumspor,0:2,1:3,1,3,4,A,16,"16,40,65,88"
+turkey2,1. Lig,Turkey,2024-2025,2025-03-14,13:00,2025-03-14T13:00:00Z,Bandirmaspor,Adanaspor AS,0:0,1:0,1,0,1,H,55,55
+turkey2,1. Lig,Turkey,2024-2025,2025-03-14,17:30,2025-03-14T17:30:00Z,Sanliurfaspor,Erokspor,0:1,0:2,0,2,2,A,48,"48,50"
+turkey2,1. Lig,Turkey,2024-2025,2025-03-15,17:30,2025-03-15T17:30:00Z,Sakaryaspor,Yeni Malatyaspor,3:0,5:0,5,0,5,H,12,"12,41,46,86,90"
+turkey2,1. Lig,Turkey,2024-2025,2025-03-15,13:00,2025-03-15T13:00:00Z,Umraniyespor,Boluspor,0:0,1:0,1,0,1,H,59,59
+turkey2,1. Lig,Turkey,2024-2025,2025-03-15,17:30,2025-03-15T17:30:00Z,Ankaragucu,Igdir FK,0:1,0:4,0,4,4,A,15,"15,58,62,70"
+turkey2,1. Lig,Turkey,2024-2025,2025-03-15,10:30,2025-03-15T10:30:00Z,Manisa FK,Pendikspor,1:0,2:0,2,0,2,H,24,"24,73"
+turkey2,1. Lig,Turkey,2024-2025,2025-03-16,13:00,2025-03-16T13:00:00Z,Amedspor,Erzurumspor,0:1,1:2,1,2,3,A,27,"27,54,76"
+turkey2,1. Lig,Turkey,2024-2025,2025-03-16,10:30,2025-03-16T10:30:00Z,Corum,Keciorengucu,1:2,3:2,3,2,5,H,4,"4,6,20,62,96"
+turkey2,1. Lig,Turkey,2024-2025,2025-03-16,10:30,2025-03-16T10:30:00Z,Istanbulspor AS,Genclerbirligi,2:0,5:0,5,0,5,H,15,"15,27,57,71,77"
+turkey2,1. Lig,Turkey,2024-2025,2025-03-16,17:30,2025-03-16T17:30:00Z,Karagumruk,Kocaelispor,0:0,1:1,1,1,2,D,46,"46,69"
+turkey2,1. Lig,Turkey,2024-2025,2025-03-28,17:30,2025-03-28T17:30:00Z,Genclerbirligi,Sanliurfaspor,0:0,1:0,1,0,1,H,78,78
+turkey2,1. Lig,Turkey,2024-2025,2025-03-28,13:00,2025-03-28T13:00:00Z,Erzurumspor,Manisa FK,0:0,1:0,1,0,1,H,84,84
+turkey2,1. Lig,Turkey,2024-2025,2025-03-28,13:00,2025-03-28T13:00:00Z,Boluspor,Bandirmaspor,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2024-2025,2025-03-28,17:30,2025-03-28T17:30:00Z,Igdir FK,Umraniyespor,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2024-2025,2025-03-29,10:30,2025-03-29T10:30:00Z,Yeni Malatyaspor,Karagumruk,0:1,0:2,0,2,2,A,47,"47,83"
+turkey2,1. Lig,Turkey,2024-2025,2025-03-29,13:00,2025-03-29T13:00:00Z,Adanaspor AS,Istanbulspor AS,0:0,0:2,0,2,2,A,68,"68,83"
+turkey2,1. Lig,Turkey,2024-2025,2025-03-29,10:30,2025-03-29T10:30:00Z,Keciorengucu,Amedspor,0:1,1:2,1,2,3,A,16,"16,84,91"
+turkey2,1. Lig,Turkey,2024-2025,2025-03-29,13:00,2025-03-29T13:00:00Z,Pendikspor,Corum,0:2,2:2,2,2,4,D,30,"30,38,59,80"
+turkey2,1. Lig,Turkey,2024-2025,2025-03-31,17:00,2025-03-31T17:00:00Z,Kocaelispor,Sakaryaspor,2:1,3:1,3,1,4,H,12,"12,22,36,71"
+turkey2,1. Lig,Turkey,2024-2025,2025-03-31,14:00,2025-03-31T14:00:00Z,Erokspor,Ankaragucu,2:1,3:1,3,1,4,H,19,"19,28,35,69"
+turkey2,1. Lig,Turkey,2024-2025,2025-04-04,14:00,2025-04-04T14:00:00Z,Istanbulspor AS,Yeni Malatyaspor,3:0,5:0,5,0,5,H,16,"16,26,29,60,69"
+turkey2,1. Lig,Turkey,2024-2025,2025-04-04,17:00,2025-04-04T17:00:00Z,Amedspor,Igdir FK,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2024-2025,2025-04-04,17:00,2025-04-04T17:00:00Z,Sanliurfaspor,Boluspor,2:1,3:2,3,2,5,H,6,"6,38,46,55,77"
+turkey2,1. Lig,Turkey,2024-2025,2025-04-05,16:00,2025-04-05T16:00:00Z,Corum,Erokspor,1:3,3:3,3,3,6,D,7,"7,13,23,32,47,88"
+turkey2,1. Lig,Turkey,2024-2025,2025-04-05,10:30,2025-04-05T10:30:00Z,Manisa FK,Keciorengucu,1:1,1:2,1,2,3,A,41,"41,44,74"
+turkey2,1. Lig,Turkey,2024-2025,2025-04-05,13:00,2025-04-05T13:00:00Z,Sakaryaspor,Adanaspor AS,0:0,2:1,2,1,3,H,59,"59,61,83"
+turkey2,1. Lig,Turkey,2024-2025,2025-04-05,16:00,2025-04-05T16:00:00Z,Karagumruk,Erzurumspor,0:0,1:0,1,0,1,H,95,95
+turkey2,1. Lig,Turkey,2024-2025,2025-04-06,10:30,2025-04-06T10:30:00Z,Umraniyespor,Pendikspor,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2024-2025,2025-04-06,13:00,2025-04-06T13:00:00Z,Bandirmaspor,Kocaelispor,0:0,2:2,2,2,4,D,55,"55,79,83,94"
+turkey2,1. Lig,Turkey,2024-2025,2025-04-06,16:00,2025-04-06T16:00:00Z,Ankaragucu,Genclerbirligi,0:3,0:3,0,3,3,A,15,"15,27,39"
+turkey2,1. Lig,Turkey,2024-2025,2025-04-08,11:00,2025-04-08T11:00:00Z,Keciorengucu,Sanliurfaspor,1:0,4:1,4,1,5,H,47,"47,49,51,61,65"
+turkey2,1. Lig,Turkey,2024-2025,2025-04-08,14:00,2025-04-08T14:00:00Z,Igdir FK,Istanbulspor AS,2:0,3:0,3,0,3,H,6,"6,28,92"
+turkey2,1. Lig,Turkey,2024-2025,2025-04-08,17:00,2025-04-08T17:00:00Z,Manisa FK,Amedspor,0:2,2:2,2,2,4,D,35,"35,44,62,76"
+turkey2,1. Lig,Turkey,2024-2025,2025-04-09,11:00,2025-04-09T11:00:00Z,Erzurumspor,Corum,0:0,1:1,1,1,2,D,62,"62,74"
+turkey2,1. Lig,Turkey,2024-2025,2025-04-09,17:00,2025-04-09T17:00:00Z,Boluspor,Sakaryaspor,2:0,3:1,3,1,4,H,11,"11,24,54,91"
+turkey2,1. Lig,Turkey,2024-2025,2025-04-09,17:00,2025-04-09T17:00:00Z,Pendikspor,Ankaragucu,2:1,2:1,2,1,3,H,13,"13,18,35"
+turkey2,1. Lig,Turkey,2024-2025,2025-04-09,14:00,2025-04-09T14:00:00Z,Erokspor,Karagumruk,2:1,2:1,2,1,3,H,24,"24,37,50"
+turkey2,1. Lig,Turkey,2024-2025,2025-04-10,17:00,2025-04-10T17:00:00Z,Adanaspor AS,Kocaelispor,0:3,1:4,1,4,5,A,5,"5,35,44,49,92"
+turkey2,1. Lig,Turkey,2024-2025,2025-04-10,11:00,2025-04-10T11:00:00Z,Yeni Malatyaspor,Bandirmaspor,1:2,1:3,1,3,4,A,3,"3,10,46,81"
+turkey2,1. Lig,Turkey,2024-2025,2025-04-10,14:00,2025-04-10T14:00:00Z,Genclerbirligi,Umraniyespor,0:0,2:1,2,1,3,H,60,"60,90,92"
+turkey2,1. Lig,Turkey,2024-2025,2025-04-12,13:00,2025-04-12T13:00:00Z,Istanbulspor AS,Keciorengucu,0:0,0:2,0,2,2,A,81,"81,83"
+turkey2,1. Lig,Turkey,2024-2025,2025-04-12,16:00,2025-04-12T16:00:00Z,Sanliurfaspor,Amedspor,0:1,0:1,0,1,1,A,35,35
+turkey2,1. Lig,Turkey,2024-2025,2025-04-13,10:30,2025-04-13T10:30:00Z,Sakaryaspor,Pendikspor,0:0,1:0,1,0,1,H,62,62
+turkey2,1. Lig,Turkey,2024-2025,2025-04-13,13:00,2025-04-13T13:00:00Z,Karagumruk,Genclerbirligi,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2024-2025,2025-04-13,16:00,2025-04-13T16:00:00Z,Ankaragucu,Boluspor,1:2,2:2,2,2,4,D,28,"28,37,48,63"
+turkey2,1. Lig,Turkey,2024-2025,2025-04-13,16:00,2025-04-13T16:00:00Z,Corum,Manisa FK,2:1,3:2,3,2,5,H,9,"9,15,21,71,85"
+turkey2,1. Lig,Turkey,2024-2025,2025-04-14,17:00,2025-04-14T17:00:00Z,Kocaelispor,Yeni Malatyaspor,4:0,7:1,7,1,8,H,7,"7,20,41,45,57,76,88,92"
+turkey2,1. Lig,Turkey,2024-2025,2025-04-14,14:00,2025-04-14T14:00:00Z,Umraniyespor,Erokspor,0:0,1:1,1,1,2,D,66,"66,85"
+turkey2,1. Lig,Turkey,2024-2025,2025-04-14,17:00,2025-04-14T17:00:00Z,Adanaspor AS,Erzurumspor,0:1,0:3,0,3,3,A,18,"18,61,86"
+turkey2,1. Lig,Turkey,2024-2025,2025-04-14,11:00,2025-04-14T11:00:00Z,Bandirmaspor,Igdir FK,1:1,1:1,1,1,2,D,7,"7,22"
+turkey2,1. Lig,Turkey,2024-2025,2025-04-18,17:00,2025-04-18T17:00:00Z,Manisa FK,Ankaragucu,2:0,2:1,2,1,3,H,28,"28,45,54"
+turkey2,1. Lig,Turkey,2024-2025,2025-04-19,10:30,2025-04-19T10:30:00Z,Erzurumspor,Istanbulspor AS,0:1,1:2,1,2,3,A,27,"27,65,72"
+turkey2,1. Lig,Turkey,2024-2025,2025-04-19,13:00,2025-04-19T13:00:00Z,Pendikspor,Sanliurfaspor,0:1,0:2,0,2,2,A,15,"15,88"
+turkey2,1. Lig,Turkey,2024-2025,2025-04-19,16:00,2025-04-19T16:00:00Z,Amedspor,Corum,1:0,1:0,1,0,1,H,42,42
+turkey2,1. Lig,Turkey,2024-2025,2025-04-19,16:00,2025-04-19T16:00:00Z,Boluspor,Karagumruk,0:0,1:0,1,0,1,H,66,66
+turkey2,1. Lig,Turkey,2024-2025,2025-04-20,16:00,2025-04-20T16:00:00Z,Genclerbirligi,Bandirmaspor,1:1,1:1,1,1,2,D,4,"4,32"
+turkey2,1. Lig,Turkey,2024-2025,2025-04-20,10:30,2025-04-20T10:30:00Z,Yeni Malatyaspor,Adanaspor AS,0:3,0:4,0,4,4,A,8,"8,44,46,87"
+turkey2,1. Lig,Turkey,2024-2025,2025-04-20,10:30,2025-04-20T10:30:00Z,Keciorengucu,Umraniyespor,0:0,0:1,0,1,1,A,63,63
+turkey2,1. Lig,Turkey,2024-2025,2025-04-20,13:00,2025-04-20T13:00:00Z,Erokspor,Kocaelispor,1:1,3:1,3,1,4,H,13,"13,40,75,87"
+turkey2,1. Lig,Turkey,2024-2025,2025-04-21,17:00,2025-04-21T17:00:00Z,Igdir FK,Sakaryaspor,2:0,4:0,4,0,4,H,3,"3,28,61,89"
+turkey2,1. Lig,Turkey,2024-2025,2025-04-27,13:00,2025-04-27T13:00:00Z,Sanliurfaspor,Manisa FK,0:0,1:3,1,3,4,A,47,"47,51,61,96"
+turkey2,1. Lig,Turkey,2024-2025,2025-04-27,13:00,2025-04-27T13:00:00Z,Yeni Malatyaspor,Igdir FK,0:3,0:9,0,9,9,A,7,"7,9,31,50,52,68,72,75,81"
+turkey2,1. Lig,Turkey,2024-2025,2025-04-27,13:00,2025-04-27T13:00:00Z,Umraniyespor,Amedspor,1:0,3:0,3,0,3,H,40,"40,52,58"
+turkey2,1. Lig,Turkey,2024-2025,2025-04-27,13:00,2025-04-27T13:00:00Z,Sakaryaspor,Erzurumspor,0:0,1:0,1,0,1,H,53,53
+turkey2,1. Lig,Turkey,2024-2025,2025-04-27,13:00,2025-04-27T13:00:00Z,Kocaelispor,Boluspor,1:3,3:4,3,4,7,A,7,"7,18,38,43,54,60,67"
+turkey2,1. Lig,Turkey,2024-2025,2025-04-27,13:00,2025-04-27T13:00:00Z,Istanbulspor AS,Pendikspor,3:1,5:2,5,2,7,H,11,"11,18,31,38,71,74,90"
+turkey2,1. Lig,Turkey,2024-2025,2025-04-27,13:00,2025-04-27T13:00:00Z,Karagumruk,Keciorengucu,1:0,1:0,1,0,1,H,44,44
+turkey2,1. Lig,Turkey,2024-2025,2025-04-27,13:00,2025-04-27T13:00:00Z,Bandirmaspor,Erokspor,1:0,1:0,1,0,1,H,17,17
+turkey2,1. Lig,Turkey,2024-2025,2025-04-27,13:00,2025-04-27T13:00:00Z,Ankaragucu,Corum,0:0,1:0,1,0,1,H,76,76
+turkey2,1. Lig,Turkey,2024-2025,2025-04-27,13:00,2025-04-27T13:00:00Z,Adanaspor AS,Genclerbirligi,0:1,0:5,0,5,5,A,30,"30,49,59,88,92"
+turkey2,1. Lig,Turkey,2024-2025,2025-05-04,13:00,2025-05-04T13:00:00Z,Erokspor,Istanbulspor AS,0:1,0:3,0,3,3,A,42,"42,66,92"
+turkey2,1. Lig,Turkey,2024-2025,2025-05-04,13:00,2025-05-04T13:00:00Z,Erzurumspor,Umraniyespor,1:0,2:0,2,0,2,H,24,"24,46"
+turkey2,1. Lig,Turkey,2024-2025,2025-05-04,13:00,2025-05-04T13:00:00Z,Genclerbirligi,Sakaryaspor,1:0,1:0,1,0,1,H,39,39
+turkey2,1. Lig,Turkey,2024-2025,2025-05-04,13:00,2025-05-04T13:00:00Z,Igdir FK,Kocaelispor,4:0,4:0,4,0,4,H,8,"8,14,23,36"
+turkey2,1. Lig,Turkey,2024-2025,2025-05-04,13:00,2025-05-04T13:00:00Z,Keciorengucu,Ankaragucu,1:1,2:3,2,3,5,A,42,"42,45,61,65,98"
+turkey2,1. Lig,Turkey,2024-2025,2025-05-04,13:00,2025-05-04T13:00:00Z,Manisa FK,Bandirmaspor,0:0,1:1,1,1,2,D,61,"61,79"
+turkey2,1. Lig,Turkey,2024-2025,2025-05-04,13:00,2025-05-04T13:00:00Z,Pendikspor,Karagumruk,2:0,2:0,2,0,2,H,19,"19,29"
+turkey2,1. Lig,Turkey,2024-2025,2025-05-04,13:00,2025-05-04T13:00:00Z,Amedspor,Adanaspor AS,2:0,4:0,4,0,4,H,21,"21,23,58,89"
+turkey2,1. Lig,Turkey,2024-2025,2025-05-04,13:00,2025-05-04T13:00:00Z,Boluspor,Yeni Malatyaspor,3:1,10:1,10,1,11,H,11,"11,19,27,48,60,75,78,85,90,94,97"
+turkey2,1. Lig,Turkey,2024-2025,2025-05-04,13:00,2025-05-04T13:00:00Z,Corum,Sanliurfaspor,0:1,2:1,2,1,3,H,41,"41,78,97"
+turkey2,1. Lig,Turkey,2024-2025,2025-05-10,13:00,2025-05-10T13:00:00Z,Umraniyespor,Manisa FK,0:0,0:1,0,1,1,A,74,74
+turkey2,1. Lig,Turkey,2024-2025,2025-05-10,13:00,2025-05-10T13:00:00Z,Bandirmaspor,Pendikspor,1:1,2:1,2,1,3,H,10,"10,46,54"
+turkey2,1. Lig,Turkey,2024-2025,2025-05-10,13:00,2025-05-10T13:00:00Z,Karagumruk,Igdir FK,1:1,2:1,2,1,3,H,23,"23,39,87"
+turkey2,1. Lig,Turkey,2024-2025,2025-05-10,13:00,2025-05-10T13:00:00Z,Sakaryaspor,Erokspor,1:0,2:0,2,0,2,H,14,"14,67"
+turkey2,1. Lig,Turkey,2024-2025,2025-05-10,13:00,2025-05-10T13:00:00Z,Sanliurfaspor,Erzurumspor,0:1,0:1,0,1,1,A,34,34
+turkey2,1. Lig,Turkey,2024-2025,2025-05-10,13:00,2025-05-10T13:00:00Z,Yeni Malatyaspor,Genclerbirligi,0:2,0:5,0,5,5,A,2,"2,9,50,63,88"
+turkey2,1. Lig,Turkey,2024-2025,2025-05-10,13:00,2025-05-10T13:00:00Z,Ankaragucu,Amedspor,1:0,2:0,2,0,2,H,52,"52,78"
+turkey2,1. Lig,Turkey,2024-2025,2025-05-10,13:00,2025-05-10T13:00:00Z,Adanaspor AS,Boluspor,0:6,0:7,0,7,7,A,16,"16,23,25,34,36,48,64"
+turkey2,1. Lig,Turkey,2024-2025,2025-05-10,13:00,2025-05-10T13:00:00Z,Istanbulspor AS,Corum,2:0,3:0,3,0,3,H,12,"12,25,48"
+turkey2,1. Lig,Turkey,2024-2025,2025-05-11,13:00,2025-05-11T13:00:00Z,Kocaelispor,Keciorengucu,4:1,4:1,4,1,5,H,28,"28,30,36,43,47"
+turkey2,1. Lig,Turkey,2025-2026,2025-08-08,18:30,2025-08-08T18:30:00Z,Umraniyespor,Manisa FK,1:0,2:1,2,1,3,H,51,"51,78,79"
+turkey2,1. Lig,Turkey,2025-2026,2025-08-09,18:30,2025-08-09T18:30:00Z,Hatayspor,Keciorengucu,1:0,1:3,1,3,4,A,13,"13,68,71,94"
+turkey2,1. Lig,Turkey,2025-2026,2025-08-09,16:00,2025-08-09T16:00:00Z,Erzurumspor,Sivasspor,0:0,2:0,2,0,2,H,55,"55,66"
+turkey2,1. Lig,Turkey,2025-2026,2025-08-09,16:00,2025-08-09T16:00:00Z,Istanbulspor AS,Serik Spor,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2025-2026,2025-08-09,18:30,2025-08-09T18:30:00Z,Igdir FK,Sariyer,1:1,2:1,2,1,3,H,42,"42,47,98"
+turkey2,1. Lig,Turkey,2025-2026,2025-08-10,18:30,2025-08-10T18:30:00Z,Bodrumspor,Pendikspor,1:1,1:1,1,1,2,D,36,"36,44"
+turkey2,1. Lig,Turkey,2025-2026,2025-08-10,13:30,2025-08-10T13:30:00Z,Bandirmaspor,Sakaryaspor,0:1,1:1,1,1,2,D,36,"36,75"
+turkey2,1. Lig,Turkey,2025-2026,2025-08-10,18:30,2025-08-10T18:30:00Z,Corum,Amedspor,1:0,2:0,2,0,2,H,33,"33,88"
+turkey2,1. Lig,Turkey,2025-2026,2025-08-10,16:00,2025-08-10T16:00:00Z,Boluspor,Vanspor FK,2:1,2:3,2,3,5,A,6,"6,21,41,79,91"
+turkey2,1. Lig,Turkey,2025-2026,2025-08-11,18:30,2025-08-11T18:30:00Z,Erokspor,Adana Demirspor,1:0,2:2,2,2,4,D,18,"18,55,67,79"
+turkey2,1. Lig,Turkey,2025-2026,2025-08-15,18:30,2025-08-15T18:30:00Z,Serik Spor,Umraniyespor,1:0,1:0,1,0,1,H,47,47
+turkey2,1. Lig,Turkey,2025-2026,2025-08-16,18:30,2025-08-16T18:30:00Z,Adana Demirspor,Corum,0:2,0:3,0,3,3,A,37,"37,43,78"
+turkey2,1. Lig,Turkey,2025-2026,2025-08-16,13:30,2025-08-16T13:30:00Z,Keciorengucu,Istanbulspor AS,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2025-2026,2025-08-16,18:30,2025-08-16T18:30:00Z,Pendikspor,Bandirmaspor,0:0,2:0,2,0,2,H,60,"60,94"
+turkey2,1. Lig,Turkey,2025-2026,2025-08-16,16:00,2025-08-16T16:00:00Z,Sariyer,Boluspor,0:1,1:1,1,1,2,D,36,"36,72"
+turkey2,1. Lig,Turkey,2025-2026,2025-08-17,18:30,2025-08-17T18:30:00Z,Sakaryaspor,Igdir FK,2:2,3:2,3,2,5,H,3,"3,8,19,39,72"
+turkey2,1. Lig,Turkey,2025-2026,2025-08-17,18:30,2025-08-17T18:30:00Z,Manisa FK,Hatayspor,0:0,2:1,2,1,3,H,46,"46,64,73"
+turkey2,1. Lig,Turkey,2025-2026,2025-08-17,16:00,2025-08-17T16:00:00Z,Sivasspor,Bodrumspor,0:1,1:1,1,1,2,D,20,"20,61"
+turkey2,1. Lig,Turkey,2025-2026,2025-08-17,16:00,2025-08-17T16:00:00Z,Vanspor FK,Erokspor,0:0,1:0,1,0,1,H,57,57
+turkey2,1. Lig,Turkey,2025-2026,2025-08-18,18:30,2025-08-18T18:30:00Z,Amedspor,Erzurumspor,1:1,2:2,2,2,4,D,8,"8,10,58,87"
+turkey2,1. Lig,Turkey,2025-2026,2025-08-22,18:30,2025-08-22T18:30:00Z,Corum,Sariyer,1:0,2:1,2,1,3,H,24,"24,82,98"
+turkey2,1. Lig,Turkey,2025-2026,2025-08-23,18:30,2025-08-23T18:30:00Z,Bodrumspor,Sakaryaspor,1:1,3:1,3,1,4,H,12,"12,29,60,64"
+turkey2,1. Lig,Turkey,2025-2026,2025-08-23,13:30,2025-08-23T13:30:00Z,Bandirmaspor,Adana Demirspor,2:0,4:0,4,0,4,H,26,"26,33,58,86"
+turkey2,1. Lig,Turkey,2025-2026,2025-08-23,18:30,2025-08-23T18:30:00Z,Igdir FK,Vanspor FK,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2025-2026,2025-08-23,16:00,2025-08-23T16:00:00Z,Erokspor,Serik Spor,3:0,5:0,5,0,5,H,19,"19,31,42,80,91"
+turkey2,1. Lig,Turkey,2025-2026,2025-08-24,18:30,2025-08-24T18:30:00Z,Umraniyespor,Hatayspor,0:1,1:1,1,1,2,D,48,"48,84"
+turkey2,1. Lig,Turkey,2025-2026,2025-08-24,16:00,2025-08-24T16:00:00Z,Boluspor,Keciorengucu,1:1,2:1,2,1,3,H,19,"19,41,50"
+turkey2,1. Lig,Turkey,2025-2026,2025-08-24,16:00,2025-08-24T16:00:00Z,Erzurumspor,Pendikspor,3:0,3:3,3,3,6,D,11,"11,19,24,63,71,88"
+turkey2,1. Lig,Turkey,2025-2026,2025-08-24,18:30,2025-08-24T18:30:00Z,Amedspor,Sivasspor,1:0,4:2,4,2,6,H,32,"32,46,61,71,85,89"
+turkey2,1. Lig,Turkey,2025-2026,2025-08-25,18:30,2025-08-25T18:30:00Z,Istanbulspor AS,Manisa FK,1:1,1:1,1,1,2,D,16,"16,45"
+turkey2,1. Lig,Turkey,2025-2026,2025-08-29,18:30,2025-08-29T18:30:00Z,Sariyer,Erzurumspor,0:0,0:2,0,2,2,A,49,"49,104"
+turkey2,1. Lig,Turkey,2025-2026,2025-08-29,16:00,2025-08-29T16:00:00Z,Vanspor FK,Bandirmaspor,0:2,1:2,1,2,3,A,11,"11,44,51"
+turkey2,1. Lig,Turkey,2025-2026,2025-08-30,18:30,2025-08-30T18:30:00Z,Manisa FK,Igdir FK,1:0,1:1,1,1,2,D,49,"49,54"
+turkey2,1. Lig,Turkey,2025-2026,2025-08-30,18:30,2025-08-30T18:30:00Z,Hatayspor,Istanbulspor AS,1:1,1:1,1,1,2,D,6,"6,34"
+turkey2,1. Lig,Turkey,2025-2026,2025-08-30,16:00,2025-08-30T16:00:00Z,Sakaryaspor,Boluspor,1:2,1:4,1,4,5,A,24,"24,28,30,81,92"
+turkey2,1. Lig,Turkey,2025-2026,2025-08-30,16:00,2025-08-30T16:00:00Z,Umraniyespor,Erokspor,0:1,0:2,0,2,2,A,5,"5,53"
+turkey2,1. Lig,Turkey,2025-2026,2025-08-31,16:00,2025-08-31T16:00:00Z,Pendikspor,Sivasspor,0:0,2:1,2,1,3,H,46,"46,89,95"
+turkey2,1. Lig,Turkey,2025-2026,2025-08-31,18:30,2025-08-31T18:30:00Z,Adana Demirspor,Amedspor,1:3,1:8,1,8,9,A,18,"18,28,36,49,49,62,71,85,90"
+turkey2,1. Lig,Turkey,2025-2026,2025-08-31,18:30,2025-08-31T18:30:00Z,Serik Spor,Bodrumspor,0:2,2:4,2,4,6,A,12,"12,25,57,63,68,72"
+turkey2,1. Lig,Turkey,2025-2026,2025-08-31,13:30,2025-08-31T13:30:00Z,Keciorengucu,Corum,1:1,1:2,1,2,3,A,43,"43,45,65"
+turkey2,1. Lig,Turkey,2025-2026,2025-09-12,17:00,2025-09-12T17:00:00Z,Bodrumspor,Adana Demirspor,1:1,3:1,3,1,4,H,20,"20,39,51,89"
+turkey2,1. Lig,Turkey,2025-2026,2025-09-12,14:00,2025-09-12T14:00:00Z,Erokspor,Hatayspor,2:0,4:1,4,1,5,H,8,"8,26,51,62,72"
+turkey2,1. Lig,Turkey,2025-2026,2025-09-13,13:00,2025-09-13T13:00:00Z,Boluspor,Manisa FK,1:0,2:0,2,0,2,H,32,"32,85"
+turkey2,1. Lig,Turkey,2025-2026,2025-09-13,13:00,2025-09-13T13:00:00Z,Istanbulspor AS,Umraniyespor,2:0,4:0,4,0,4,H,19,"19,42,52,92"
+turkey2,1. Lig,Turkey,2025-2026,2025-09-13,16:00,2025-09-13T16:00:00Z,Corum,Vanspor FK,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2025-2026,2025-09-13,16:00,2025-09-13T16:00:00Z,Sivasspor,Sariyer,0:0,1:0,1,0,1,H,66,66
+turkey2,1. Lig,Turkey,2025-2026,2025-09-14,16:00,2025-09-14T16:00:00Z,Amedspor,Pendikspor,1:1,2:1,2,1,3,H,24,"24,28,90"
+turkey2,1. Lig,Turkey,2025-2026,2025-09-14,13:00,2025-09-14T13:00:00Z,Bandirmaspor,Keciorengucu,1:1,1:1,1,1,2,D,11,"11,27"
+turkey2,1. Lig,Turkey,2025-2026,2025-09-14,13:00,2025-09-14T13:00:00Z,Igdir FK,Serik Spor,0:0,1:2,1,2,3,A,63,"63,71,80"
+turkey2,1. Lig,Turkey,2025-2026,2025-09-15,17:00,2025-09-15T17:00:00Z,Erzurumspor,Sakaryaspor,0:0,1:1,1,1,2,D,69,"69,76"
+turkey2,1. Lig,Turkey,2025-2026,2025-09-19,11:30,2025-09-19T11:30:00Z,Serik Spor,Bandirmaspor,1:0,1:0,1,0,1,H,40,40
+turkey2,1. Lig,Turkey,2025-2026,2025-09-19,14:00,2025-09-19T14:00:00Z,Istanbulspor AS,Corum,1:0,3:1,3,1,4,H,12,"12,57,67,94"
+turkey2,1. Lig,Turkey,2025-2026,2025-09-19,17:00,2025-09-19T17:00:00Z,Hatayspor,Boluspor,2:0,2:2,2,2,4,D,7,"7,33,60,96"
+turkey2,1. Lig,Turkey,2025-2026,2025-09-19,14:00,2025-09-19T14:00:00Z,Umraniyespor,Igdir FK,0:0,0:1,0,1,1,A,77,77
+turkey2,1. Lig,Turkey,2025-2026,2025-09-20,16:00,2025-09-20T16:00:00Z,Manisa FK,Erokspor,2:1,3:4,3,4,7,A,16,"16,18,33,55,61,75,93"
+turkey2,1. Lig,Turkey,2025-2026,2025-09-20,16:00,2025-09-20T16:00:00Z,Adana Demirspor,Erzurumspor,0:2,0:3,0,3,3,A,3,"3,25,91"
+turkey2,1. Lig,Turkey,2025-2026,2025-09-20,13:00,2025-09-20T13:00:00Z,Vanspor FK,Sivasspor,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2025-2026,2025-09-20,13:00,2025-09-20T13:00:00Z,Keciorengucu,Bodrumspor,1:0,2:1,2,1,3,H,7,"7,47,72"
+turkey2,1. Lig,Turkey,2025-2026,2025-09-21,13:00,2025-09-21T13:00:00Z,Sariyer,Pendikspor,0:1,0:2,0,2,2,A,32,"32,85"
+turkey2,1. Lig,Turkey,2025-2026,2025-09-21,16:00,2025-09-21T16:00:00Z,Sakaryaspor,Amedspor,1:1,2:1,2,1,3,H,26,"26,43,66"
+turkey2,1. Lig,Turkey,2025-2026,2025-09-23,17:00,2025-09-23T17:00:00Z,Igdir FK,Hatayspor,2:1,4:2,4,2,6,H,7,"7,9,24,60,81,98"
+turkey2,1. Lig,Turkey,2025-2026,2025-09-23,14:00,2025-09-23T14:00:00Z,Boluspor,Umraniyespor,0:0,0:1,0,1,1,A,53,53
+turkey2,1. Lig,Turkey,2025-2026,2025-09-23,17:00,2025-09-23T17:00:00Z,Corum,Serik Spor,0:0,1:1,1,1,2,D,58,"58,63"
+turkey2,1. Lig,Turkey,2025-2026,2025-09-24,11:30,2025-09-24T11:30:00Z,Bandirmaspor,Manisa FK,0:2,1:4,1,4,5,A,27,"27,41,56,67,72"
+turkey2,1. Lig,Turkey,2025-2026,2025-09-24,14:00,2025-09-24T14:00:00Z,Erzurumspor,Keciorengucu,1:0,1:1,1,1,2,D,1,"1,88"
+turkey2,1. Lig,Turkey,2025-2026,2025-09-24,17:00,2025-09-24T17:00:00Z,Erokspor,Istanbulspor AS,0:0,5:0,5,0,5,H,47,"47,60,70,75,85"
+turkey2,1. Lig,Turkey,2025-2026,2025-09-24,17:00,2025-09-24T17:00:00Z,Bodrumspor,Vanspor FK,1:0,2:0,2,0,2,H,21,"21,60"
+turkey2,1. Lig,Turkey,2025-2026,2025-09-25,17:00,2025-09-25T17:00:00Z,Amedspor,Sariyer,0:0,2:0,2,0,2,H,79,"79,96"
+turkey2,1. Lig,Turkey,2025-2026,2025-09-25,17:00,2025-09-25T17:00:00Z,Pendikspor,Sakaryaspor,1:1,4:1,4,1,5,H,19,"19,31,53,59,91"
+turkey2,1. Lig,Turkey,2025-2026,2025-09-25,14:00,2025-09-25T14:00:00Z,Sivasspor,Adana Demirspor,1:0,5:0,5,0,5,H,29,"29,56,63,80,88"
+turkey2,1. Lig,Turkey,2025-2026,2025-09-27,13:00,2025-09-27T13:00:00Z,Erokspor,Igdir FK,1:2,2:3,2,3,5,A,7,"7,10,25,51,56"
+turkey2,1. Lig,Turkey,2025-2026,2025-09-27,16:00,2025-09-27T16:00:00Z,Umraniyespor,Corum,1:1,1:1,1,1,2,D,29,"29,44"
+turkey2,1. Lig,Turkey,2025-2026,2025-09-28,16:00,2025-09-28T16:00:00Z,Serik Spor,Erzurumspor,1:0,1:1,1,1,2,D,39,"39,55"
+turkey2,1. Lig,Turkey,2025-2026,2025-09-28,13:00,2025-09-28T13:00:00Z,Manisa FK,Bodrumspor,0:1,0:4,0,4,4,A,11,"11,47,51,85"
+turkey2,1. Lig,Turkey,2025-2026,2025-09-28,13:00,2025-09-28T13:00:00Z,Istanbulspor AS,Boluspor,1:0,1:1,1,1,2,D,9,"9,68"
+turkey2,1. Lig,Turkey,2025-2026,2025-09-28,16:00,2025-09-28T16:00:00Z,Hatayspor,Bandirmaspor,0:1,0:3,0,3,3,A,33,"33,65,72"
+turkey2,1. Lig,Turkey,2025-2026,2025-09-29,11:30,2025-09-29T11:30:00Z,Keciorengucu,Pendikspor,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2025-2026,2025-09-29,14:00,2025-09-29T14:00:00Z,Vanspor FK,Amedspor,0:0,3:0,3,0,3,H,64,"64,84,97"
+turkey2,1. Lig,Turkey,2025-2026,2025-09-29,17:00,2025-09-29T17:00:00Z,Sakaryaspor,Sivasspor,,0:3,0,3,3,A,,
+turkey2,1. Lig,Turkey,2025-2026,2025-09-29,17:00,2025-09-29T17:00:00Z,Adana Demirspor,Sariyer,0:0,0:3,0,3,3,A,46,"46,53,81"
+turkey2,1. Lig,Turkey,2025-2026,2025-10-03,17:00,2025-10-03T17:00:00Z,Corum,Manisa FK,3:0,3:1,3,1,4,H,8,"8,30,39,66"
+turkey2,1. Lig,Turkey,2025-2026,2025-10-03,17:00,2025-10-03T17:00:00Z,Boluspor,Erokspor,1:1,1:3,1,3,4,A,7,"7,31,68,78"
+turkey2,1. Lig,Turkey,2025-2026,2025-10-04,10:30,2025-10-04T10:30:00Z,Pendikspor,Adana Demirspor,2:0,3:0,3,0,3,H,18,"18,42,58"
+turkey2,1. Lig,Turkey,2025-2026,2025-10-04,13:00,2025-10-04T13:00:00Z,Erzurumspor,Vanspor FK,0:0,1:1,1,1,2,D,55,"55,68"
+turkey2,1. Lig,Turkey,2025-2026,2025-10-04,10:30,2025-10-04T10:30:00Z,Bandirmaspor,Umraniyespor,1:1,2:1,2,1,3,H,14,"14,21,81"
+turkey2,1. Lig,Turkey,2025-2026,2025-10-04,16:00,2025-10-04T16:00:00Z,Amedspor,Keciorengucu,3:0,4:1,4,1,5,H,7,"7,15,29,54,90"
+turkey2,1. Lig,Turkey,2025-2026,2025-10-05,13:00,2025-10-05T13:00:00Z,Igdir FK,Istanbulspor AS,1:0,2:1,2,1,3,H,40,"40,75,86"
+turkey2,1. Lig,Turkey,2025-2026,2025-10-05,16:00,2025-10-05T16:00:00Z,Bodrumspor,Hatayspor,5:0,5:0,5,0,5,H,5,"5,20,30,39,44"
+turkey2,1. Lig,Turkey,2025-2026,2025-10-05,10:30,2025-10-05T10:30:00Z,Sariyer,Sakaryaspor,0:0,1:2,1,2,3,A,60,"60,78,91"
+turkey2,1. Lig,Turkey,2025-2026,2025-10-05,13:00,2025-10-05T13:00:00Z,Sivasspor,Serik Spor,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2025-2026,2025-10-17,17:00,2025-10-17T17:00:00Z,Umraniyespor,Sariyer,1:1,1:3,1,3,4,A,30,"30,43,61,68"
+turkey2,1. Lig,Turkey,2025-2026,2025-10-18,10:30,2025-10-18T10:30:00Z,Manisa FK,Erzurumspor,0:0,1:1,1,1,2,D,53,"53,63"
+turkey2,1. Lig,Turkey,2025-2026,2025-10-18,10:30,2025-10-18T10:30:00Z,Vanspor FK,Pendikspor,1:0,1:1,1,1,2,D,37,"37,85"
+turkey2,1. Lig,Turkey,2025-2026,2025-10-18,16:00,2025-10-18T16:00:00Z,Hatayspor,Corum,0:2,1:4,1,4,5,A,12,"12,25,63,79,93"
+turkey2,1. Lig,Turkey,2025-2026,2025-10-18,13:00,2025-10-18T13:00:00Z,Adana Demirspor,Sakaryaspor,0:2,0:6,0,6,6,A,29,"29,37,57,60,88,90"
+turkey2,1. Lig,Turkey,2025-2026,2025-10-19,16:00,2025-10-19T16:00:00Z,Erokspor,Bodrumspor,1:1,1:1,1,1,2,D,29,"29,46"
+turkey2,1. Lig,Turkey,2025-2026,2025-10-19,10:30,2025-10-19T10:30:00Z,Keciorengucu,Sivasspor,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2025-2026,2025-10-19,13:00,2025-10-19T13:00:00Z,Igdir FK,Boluspor,0:1,1:1,1,1,2,D,9,"9,89"
+turkey2,1. Lig,Turkey,2025-2026,2025-10-20,17:00,2025-10-20T17:00:00Z,Istanbulspor AS,Bandirmaspor,1:1,1:1,1,1,2,D,39,"39,45"
+turkey2,1. Lig,Turkey,2025-2026,2025-10-20,13:00,2025-10-20T13:00:00Z,Serik Spor,Amedspor,0:0,1:2,1,2,3,A,57,"57,68,87"
+turkey2,1. Lig,Turkey,2025-2026,2025-10-24,17:00,2025-10-24T17:00:00Z,Sivasspor,Hatayspor,0:1,1:1,1,1,2,D,6,"6,92"
+turkey2,1. Lig,Turkey,2025-2026,2025-10-24,14:00,2025-10-24T14:00:00Z,Erzurumspor,Umraniyespor,0:0,2:0,2,0,2,H,66,"66,83"
+turkey2,1. Lig,Turkey,2025-2026,2025-10-25,16:00,2025-10-25T16:00:00Z,Sakaryaspor,Keciorengucu,1:0,1:0,1,0,1,H,16,16
+turkey2,1. Lig,Turkey,2025-2026,2025-10-25,10:30,2025-10-25T10:30:00Z,Sariyer,Manisa FK,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2025-2026,2025-10-25,10:30,2025-10-25T10:30:00Z,Adana Demirspor,Vanspor FK,0:2,2:4,2,4,6,A,10,"10,13,50,53,74,83"
+turkey2,1. Lig,Turkey,2025-2026,2025-10-25,13:00,2025-10-25T13:00:00Z,Pendikspor,Serik Spor,1:0,4:0,4,0,4,H,27,"27,47,59,92"
+turkey2,1. Lig,Turkey,2025-2026,2025-10-26,16:00,2025-10-26T16:00:00Z,Bodrumspor,Igdir FK,0:0,2:0,2,0,2,H,51,"51,79"
+turkey2,1. Lig,Turkey,2025-2026,2025-10-26,13:00,2025-10-26T13:00:00Z,Corum,Boluspor,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2025-2026,2025-10-26,13:00,2025-10-26T13:00:00Z,Amedspor,Istanbulspor AS,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2025-2026,2025-10-26,10:30,2025-10-26T10:30:00Z,Bandirmaspor,Erokspor,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2025-2026,2025-10-31,17:00,2025-10-31T17:00:00Z,Hatayspor,Erzurumspor,0:1,0:3,0,3,3,A,35,"35,62,88"
+turkey2,1. Lig,Turkey,2025-2026,2025-11-01,10:30,2025-11-01T10:30:00Z,Keciorengucu,Sariyer,2:0,3:0,3,0,3,H,20,"20,35,60"
+turkey2,1. Lig,Turkey,2025-2026,2025-11-01,16:00,2025-11-01T16:00:00Z,Serik Spor,Adana Demirspor,2:0,4:0,4,0,4,H,12,"12,28,56,83"
+turkey2,1. Lig,Turkey,2025-2026,2025-11-01,13:00,2025-11-01T13:00:00Z,Umraniyespor,Sivasspor,1:0,1:0,1,0,1,H,2,2
+turkey2,1. Lig,Turkey,2025-2026,2025-11-02,10:30,2025-11-02T10:30:00Z,Istanbulspor AS,Pendikspor,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2025-2026,2025-11-02,13:00,2025-11-02T13:00:00Z,Boluspor,Bodrumspor,1:0,3:0,3,0,3,H,39,"39,75,89"
+turkey2,1. Lig,Turkey,2025-2026,2025-11-02,16:00,2025-11-02T16:00:00Z,Vanspor FK,Sakaryaspor,2:1,3:2,3,2,5,H,28,"28,40,46,65,88"
+turkey2,1. Lig,Turkey,2025-2026,2025-11-02,10:30,2025-11-02T10:30:00Z,Manisa FK,Amedspor,0:1,0:3,0,3,3,A,36,"36,63,89"
+turkey2,1. Lig,Turkey,2025-2026,2025-11-03,17:00,2025-11-03T17:00:00Z,Erokspor,Corum,1:1,3:1,3,1,4,H,18,"18,31,69,83"
+turkey2,1. Lig,Turkey,2025-2026,2025-11-03,14:00,2025-11-03T14:00:00Z,Igdir FK,Bandirmaspor,0:1,1:1,1,1,2,D,37,"37,68"
+turkey2,1. Lig,Turkey,2025-2026,2025-11-07,14:00,2025-11-07T14:00:00Z,Bodrumspor,Istanbulspor AS,2:0,5:0,5,0,5,H,7,"7,45,54,68,91"
+turkey2,1. Lig,Turkey,2025-2026,2025-11-07,11:30,2025-11-07T11:30:00Z,Sariyer,Vanspor FK,1:0,2:1,2,1,3,H,26,"26,50,64"
+turkey2,1. Lig,Turkey,2025-2026,2025-11-08,16:00,2025-11-08T16:00:00Z,Amedspor,Hatayspor,2:1,2:1,2,1,3,H,5,"5,23,42"
+turkey2,1. Lig,Turkey,2025-2026,2025-11-08,10:30,2025-11-08T10:30:00Z,Bandirmaspor,Boluspor,0:0,1:0,1,0,1,H,48,48
+turkey2,1. Lig,Turkey,2025-2026,2025-11-08,13:00,2025-11-08T13:00:00Z,Sakaryaspor,Serik Spor,0:1,2:3,2,3,5,A,28,"28,50,72,76,83"
+turkey2,1. Lig,Turkey,2025-2026,2025-11-08,10:30,2025-11-08T10:30:00Z,Sivasspor,Manisa FK,1:1,3:2,3,2,5,H,39,"39,48,65,82,83"
+turkey2,1. Lig,Turkey,2025-2026,2025-11-09,13:00,2025-11-09T13:00:00Z,Pendikspor,Umraniyespor,1:0,3:0,3,0,3,H,16,"16,67,90"
+turkey2,1. Lig,Turkey,2025-2026,2025-11-09,10:30,2025-11-09T10:30:00Z,Adana Demirspor,Keciorengucu,0:3,2:7,2,7,9,A,5,"5,12,24,46,55,62,70,72,89"
+turkey2,1. Lig,Turkey,2025-2026,2025-11-09,10:30,2025-11-09T10:30:00Z,Erzurumspor,Erokspor,0:0,1:1,1,1,2,D,68,"68,83"
+turkey2,1. Lig,Turkey,2025-2026,2025-11-09,16:00,2025-11-09T16:00:00Z,Corum,Igdir FK,1:1,3:1,3,1,4,H,23,"23,29,74,78"
+turkey2,1. Lig,Turkey,2025-2026,2025-11-21,17:00,2025-11-21T17:00:00Z,Manisa FK,Adana Demirspor,3:0,5:0,5,0,5,H,24,"24,33,40,68,83"
+turkey2,1. Lig,Turkey,2025-2026,2025-11-22,10:30,2025-11-22T10:30:00Z,Bandirmaspor,Corum,0:0,1:0,1,0,1,H,60,60
+turkey2,1. Lig,Turkey,2025-2026,2025-11-22,13:00,2025-11-22T13:00:00Z,Boluspor,Amedspor,4:1,4:1,4,1,5,H,7,"7,19,26,31,47"
+turkey2,1. Lig,Turkey,2025-2026,2025-11-22,10:30,2025-11-22T10:30:00Z,Hatayspor,Pendikspor,0:0,0:1,0,1,1,A,56,56
+turkey2,1. Lig,Turkey,2025-2026,2025-11-22,16:00,2025-11-22T16:00:00Z,Istanbulspor AS,Sakaryaspor,1:1,3:3,3,3,6,D,38,"38,45,53,61,94,95"
+turkey2,1. Lig,Turkey,2025-2026,2025-11-23,10:30,2025-11-23T10:30:00Z,Igdir FK,Erzurumspor,1:1,2:1,2,1,3,H,15,"15,31,61"
+turkey2,1. Lig,Turkey,2025-2026,2025-11-23,16:00,2025-11-23T16:00:00Z,Erokspor,Sivasspor,0:0,2:1,2,1,3,H,58,"58,71,83"
+turkey2,1. Lig,Turkey,2025-2026,2025-11-23,13:00,2025-11-23T13:00:00Z,Vanspor FK,Keciorengucu,0:1,1:1,1,1,2,D,28,"28,91"
+turkey2,1. Lig,Turkey,2025-2026,2025-11-23,10:30,2025-11-23T10:30:00Z,Umraniyespor,Bodrumspor,0:0,1:0,1,0,1,H,69,69
+turkey2,1. Lig,Turkey,2025-2026,2025-11-24,17:00,2025-11-24T17:00:00Z,Serik Spor,Sariyer,1:0,3:0,3,0,3,H,8,"8,58,62"
+turkey2,1. Lig,Turkey,2025-2026,2025-11-28,17:00,2025-11-28T17:00:00Z,Pendikspor,Manisa FK,0:0,2:0,2,0,2,H,90,"90,95"
+turkey2,1. Lig,Turkey,2025-2026,2025-11-28,14:00,2025-11-28T14:00:00Z,Amedspor,Erokspor,0:1,2:1,2,1,3,H,39,"39,78,87"
+turkey2,1. Lig,Turkey,2025-2026,2025-11-29,10:30,2025-11-29T10:30:00Z,Erzurumspor,Istanbulspor AS,1:0,4:0,4,0,4,H,47,"47,53,69,93"
+turkey2,1. Lig,Turkey,2025-2026,2025-11-29,16:00,2025-11-29T16:00:00Z,Sakaryaspor,Umraniyespor,0:1,1:1,1,1,2,D,13,"13,83"
+turkey2,1. Lig,Turkey,2025-2026,2025-11-29,13:00,2025-11-29T13:00:00Z,Vanspor FK,Serik Spor,0:0,0:1,0,1,1,A,49,49
+turkey2,1. Lig,Turkey,2025-2026,2025-11-29,10:30,2025-11-29T10:30:00Z,Keciorengucu,Igdir FK,1:1,1:2,1,2,3,A,14,"14,47,85"
+turkey2,1. Lig,Turkey,2025-2026,2025-11-30,10:30,2025-11-30T10:30:00Z,Sariyer,Bandirmaspor,0:0,1:0,1,0,1,H,83,83
+turkey2,1. Lig,Turkey,2025-2026,2025-11-30,10:30,2025-11-30T10:30:00Z,Sivasspor,Boluspor,1:0,1:0,1,0,1,H,47,47
+turkey2,1. Lig,Turkey,2025-2026,2025-11-30,13:00,2025-11-30T13:00:00Z,Bodrumspor,Corum,2:0,4:0,4,0,4,H,17,"17,26,75,87"
+turkey2,1. Lig,Turkey,2025-2026,2025-12-01,17:00,2025-12-01T17:00:00Z,Adana Demirspor,Hatayspor,1:1,3:3,3,3,6,D,24,"24,27,54,68,85,92"
+turkey2,1. Lig,Turkey,2025-2026,2025-12-06,10:30,2025-12-06T10:30:00Z,Serik Spor,Keciorengucu,0:2,1:3,1,3,4,A,8,"8,23,49,76"
+turkey2,1. Lig,Turkey,2025-2026,2025-12-06,16:00,2025-12-06T16:00:00Z,Erokspor,Sakaryaspor,1:1,4:1,4,1,5,H,28,"28,43,53,79,96"
+turkey2,1. Lig,Turkey,2025-2026,2025-12-06,13:00,2025-12-06T13:00:00Z,Umraniyespor,Amedspor,1:2,3:4,3,4,7,A,37,"37,41,45,53,73,79,93"
+turkey2,1. Lig,Turkey,2025-2026,2025-12-07,16:00,2025-12-07T16:00:00Z,Istanbulspor AS,Sivasspor,0:1,2:1,2,1,3,H,17,"17,58,79"
+turkey2,1. Lig,Turkey,2025-2026,2025-12-07,13:00,2025-12-07T13:00:00Z,Manisa FK,Vanspor FK,0:1,2:1,2,1,3,H,30,"30,60,78"
+turkey2,1. Lig,Turkey,2025-2026,2025-12-07,10:30,2025-12-07T10:30:00Z,Igdir FK,Adana Demirspor,2:0,4:1,4,1,5,H,7,"7,32,56,64,68"
+turkey2,1. Lig,Turkey,2025-2026,2025-12-07,10:30,2025-12-07T10:30:00Z,Boluspor,Erzurumspor,1:0,2:0,2,0,2,H,35,"35,86"
+turkey2,1. Lig,Turkey,2025-2026,2025-12-08,11:30,2025-12-08T11:30:00Z,Hatayspor,Sariyer,0:2,0:3,0,3,3,A,28,"28,32,56"
+turkey2,1. Lig,Turkey,2025-2026,2025-12-08,11:30,2025-12-08T11:30:00Z,Bandirmaspor,Bodrumspor,1:0,2:0,2,0,2,H,3,"3,62"
+turkey2,1. Lig,Turkey,2025-2026,2025-12-08,17:00,2025-12-08T17:00:00Z,Corum,Pendikspor,2:0,2:0,2,0,2,H,16,"16,42"
+turkey2,1. Lig,Turkey,2025-2026,2025-12-12,11:30,2025-12-12T11:30:00Z,Adana Demirspor,Boluspor,0:4,1:6,1,6,7,A,7,"7,21,34,37,59,76,90"
+turkey2,1. Lig,Turkey,2025-2026,2025-12-13,13:00,2025-12-13T13:00:00Z,Sivasspor,Corum,1:1,1:1,1,1,2,D,9,"9,22"
+turkey2,1. Lig,Turkey,2025-2026,2025-12-13,16:00,2025-12-13T16:00:00Z,Amedspor,Bandirmaspor,2:0,2:1,2,1,3,H,42,"42,48,68"
+turkey2,1. Lig,Turkey,2025-2026,2025-12-13,10:30,2025-12-13T10:30:00Z,Sariyer,Istanbulspor AS,1:0,1:2,1,2,3,A,40,"40,78,85"
+turkey2,1. Lig,Turkey,2025-2026,2025-12-13,10:30,2025-12-13T10:30:00Z,Serik Spor,Manisa FK,0:1,0:1,0,1,1,A,1,1
+turkey2,1. Lig,Turkey,2025-2026,2025-12-14,16:00,2025-12-14T16:00:00Z,Pendikspor,Igdir FK,1:1,1:1,1,1,2,D,37,"37,40"
+turkey2,1. Lig,Turkey,2025-2026,2025-12-14,10:30,2025-12-14T10:30:00Z,Erzurumspor,Bodrumspor,1:1,2:2,2,2,4,D,8,"8,42,47,83"
+turkey2,1. Lig,Turkey,2025-2026,2025-12-14,10:30,2025-12-14T10:30:00Z,Keciorengucu,Erokspor,0:0,1:1,1,1,2,D,66,"66,83"
+turkey2,1. Lig,Turkey,2025-2026,2025-12-14,13:00,2025-12-14T13:00:00Z,Vanspor FK,Umraniyespor,0:0,0:1,0,1,1,A,78,78
+turkey2,1. Lig,Turkey,2025-2026,2025-12-15,17:00,2025-12-15T17:00:00Z,Sakaryaspor,Hatayspor,1:0,3:0,3,0,3,H,28,"28,71,75"
+turkey2,1. Lig,Turkey,2025-2026,2025-12-19,17:00,2025-12-19T17:00:00Z,Erokspor,Sariyer,0:1,1:1,1,1,2,D,5,"5,72"
+turkey2,1. Lig,Turkey,2025-2026,2025-12-20,13:00,2025-12-20T13:00:00Z,Boluspor,Pendikspor,0:0,1:2,1,2,3,A,57,"57,72,91"
+turkey2,1. Lig,Turkey,2025-2026,2025-12-20,10:30,2025-12-20T10:30:00Z,Bandirmaspor,Erzurumspor,0:1,0:2,0,2,2,A,45,"45,94"
+turkey2,1. Lig,Turkey,2025-2026,2025-12-20,10:30,2025-12-20T10:30:00Z,Igdir FK,Sivasspor,0:1,1:1,1,1,2,D,5,"5,59"
+turkey2,1. Lig,Turkey,2025-2026,2025-12-20,16:00,2025-12-20T16:00:00Z,Manisa FK,Keciorengucu,2:2,2:2,2,2,4,D,4,"4,10,21,22"
+turkey2,1. Lig,Turkey,2025-2026,2025-12-21,13:00,2025-12-21T13:00:00Z,Umraniyespor,Adana Demirspor,3:0,5:0,5,0,5,H,3,"3,24,29,54,75"
+turkey2,1. Lig,Turkey,2025-2026,2025-12-21,16:00,2025-12-21T16:00:00Z,Istanbulspor AS,Vanspor FK,1:1,1:3,1,3,4,A,24,"24,38,47,81"
+turkey2,1. Lig,Turkey,2025-2026,2025-12-21,10:30,2025-12-21T10:30:00Z,Hatayspor,Serik Spor,1:1,1:1,1,1,2,D,4,"4,36"
+turkey2,1. Lig,Turkey,2025-2026,2025-12-21,13:00,2025-12-21T13:00:00Z,Corum,Sakaryaspor,1:0,2:0,2,0,2,H,10,"10,79"
+turkey2,1. Lig,Turkey,2025-2026,2025-12-22,17:00,2025-12-22T17:00:00Z,Bodrumspor,Amedspor,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2025-2026,2025-12-26,17:00,2025-12-26T17:00:00Z,Sakaryaspor,Manisa FK,0:1,0:2,0,2,2,A,3,"3,68"
+turkey2,1. Lig,Turkey,2025-2026,2025-12-27,10:30,2025-12-27T10:30:00Z,Sariyer,Bodrumspor,0:0,1:0,1,0,1,H,51,51
+turkey2,1. Lig,Turkey,2025-2026,2025-12-27,13:00,2025-12-27T13:00:00Z,Vanspor FK,Hatayspor,2:0,4:0,4,0,4,H,40,"40,46,67,90"
+turkey2,1. Lig,Turkey,2025-2026,2025-12-27,16:00,2025-12-27T16:00:00Z,Pendikspor,Erokspor,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2025-2026,2025-12-27,10:30,2025-12-27T10:30:00Z,Sivasspor,Bandirmaspor,0:0,2:0,2,0,2,H,71,"71,78"
+turkey2,1. Lig,Turkey,2025-2026,2025-12-28,10:30,2025-12-28T10:30:00Z,Serik Spor,Boluspor,1:2,1:4,1,4,5,A,7,"7,13,35,70,93"
+turkey2,1. Lig,Turkey,2025-2026,2025-12-28,10:30,2025-12-28T10:30:00Z,Keciorengucu,Umraniyespor,2:0,3:1,3,1,4,H,21,"21,46,60,76"
+turkey2,1. Lig,Turkey,2025-2026,2025-12-28,16:00,2025-12-28T16:00:00Z,Amedspor,Igdir FK,1:0,3:0,3,0,3,H,44,"44,56,76"
+turkey2,1. Lig,Turkey,2025-2026,2025-12-28,13:00,2025-12-28T13:00:00Z,Erzurumspor,Corum,0:0,1:0,1,0,1,H,52,52
+turkey2,1. Lig,Turkey,2025-2026,2025-12-29,11:30,2025-12-29T11:30:00Z,Adana Demirspor,Istanbulspor AS,1:2,1:5,1,5,6,A,29,"29,31,47,60,76,90"
+turkey2,1. Lig,Turkey,2025-2026,2026-01-09,17:00,2026-01-09T17:00:00Z,Amedspor,Corum,1:0,1:0,1,0,1,H,46,46
+turkey2,1. Lig,Turkey,2025-2026,2026-01-09,11:30,2026-01-09T11:30:00Z,Vanspor FK,Boluspor,0:1,0:1,0,1,1,A,31,31
+turkey2,1. Lig,Turkey,2025-2026,2026-01-10,16:00,2026-01-10T16:00:00Z,Sakaryaspor,Bandirmaspor,0:0,1:1,1,1,2,D,61,"61,87"
+turkey2,1. Lig,Turkey,2025-2026,2026-01-10,13:00,2026-01-10T13:00:00Z,Adana Demirspor,Erokspor,0:2,0:5,0,5,5,A,18,"18,27,73,77,82"
+turkey2,1. Lig,Turkey,2025-2026,2026-01-10,10:30,2026-01-10T10:30:00Z,Serik Spor,Istanbulspor AS,0:2,0:3,0,3,3,A,5,"5,30,64"
+turkey2,1. Lig,Turkey,2025-2026,2026-01-11,10:30,2026-01-11T10:30:00Z,Keciorengucu,Hatayspor,2:0,5:0,5,0,5,H,33,"33,46,63,72,88"
+turkey2,1. Lig,Turkey,2025-2026,2026-01-11,16:00,2026-01-11T16:00:00Z,Pendikspor,Bodrumspor,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2025-2026,2026-01-11,13:00,2026-01-11T13:00:00Z,Sivasspor,Erzurumspor,0:1,0:2,0,2,2,A,41,"41,93"
+turkey2,1. Lig,Turkey,2025-2026,2026-01-11,10:30,2026-01-11T10:30:00Z,Sariyer,Igdir FK,0:0,1:0,1,0,1,H,87,87
+turkey2,1. Lig,Turkey,2025-2026,2026-01-12,17:00,2026-01-12T17:00:00Z,Manisa FK,Umraniyespor,0:0,1:0,1,0,1,H,62,62
+turkey2,1. Lig,Turkey,2025-2026,2026-01-16,17:00,2026-01-16T17:00:00Z,Corum,Adana Demirspor,1:1,4:1,4,1,5,H,6,"6,22,80,83,88"
+turkey2,1. Lig,Turkey,2025-2026,2026-01-17,10:30,2026-01-17T10:30:00Z,Hatayspor,Manisa FK,0:0,2:2,2,2,4,D,52,"52,69,96,99"
+turkey2,1. Lig,Turkey,2025-2026,2026-01-17,16:00,2026-01-17T16:00:00Z,Erokspor,Vanspor FK,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2025-2026,2026-01-17,10:30,2026-01-17T10:30:00Z,Bandirmaspor,Pendikspor,1:0,4:1,4,1,5,H,40,"40,53,57,65,68"
+turkey2,1. Lig,Turkey,2025-2026,2026-01-18,13:00,2026-01-18T13:00:00Z,Boluspor,Sariyer,1:1,1:2,1,2,3,A,28,"28,46,64"
+turkey2,1. Lig,Turkey,2025-2026,2026-01-18,10:30,2026-01-18T10:30:00Z,Erzurumspor,Amedspor,0:0,2:0,2,0,2,H,63,"63,95"
+turkey2,1. Lig,Turkey,2025-2026,2026-01-18,16:00,2026-01-18T16:00:00Z,Umraniyespor,Serik Spor,3:0,5:0,5,0,5,H,3,"3,21,31,68,89"
+turkey2,1. Lig,Turkey,2025-2026,2026-01-19,11:30,2026-01-19T11:30:00Z,Igdir FK,Sakaryaspor,0:0,1:0,1,0,1,H,48,48
+turkey2,1. Lig,Turkey,2025-2026,2026-01-19,17:00,2026-01-19T17:00:00Z,Bodrumspor,Sivasspor,1:1,1:2,1,2,3,A,45,"45,46,66"
+turkey2,1. Lig,Turkey,2025-2026,2026-01-19,14:00,2026-01-19T14:00:00Z,Istanbulspor AS,Keciorengucu,1:2,2:2,2,2,4,D,29,"29,34,47,47"
+turkey2,1. Lig,Turkey,2025-2026,2026-01-23,17:00,2026-01-23T17:00:00Z,Adana Demirspor,Bandirmaspor,0:2,0:3,0,3,3,A,24,"24,34,94"
+turkey2,1. Lig,Turkey,2025-2026,2026-01-24,10:30,2026-01-24T10:30:00Z,Serik Spor,Erokspor,0:1,0:3,0,3,3,A,44,"44,60,73"
+turkey2,1. Lig,Turkey,2025-2026,2026-01-24,16:00,2026-01-24T16:00:00Z,Pendikspor,Erzurumspor,1:1,1:2,1,2,3,A,23,"23,44,85"
+turkey2,1. Lig,Turkey,2025-2026,2026-01-24,10:30,2026-01-24T10:30:00Z,Keciorengucu,Boluspor,4:0,5:1,5,1,6,H,3,"3,10,26,39,79,82"
+turkey2,1. Lig,Turkey,2025-2026,2026-01-24,13:00,2026-01-24T13:00:00Z,Vanspor FK,Igdir FK,1:0,3:0,3,0,3,H,45,"45,61,66"
+turkey2,1. Lig,Turkey,2025-2026,2026-01-25,10:30,2026-01-25T10:30:00Z,Hatayspor,Umraniyespor,0:1,0:2,0,2,2,A,11,"11,90"
+turkey2,1. Lig,Turkey,2025-2026,2026-01-25,10:30,2026-01-25T10:30:00Z,Sariyer,Corum,0:1,1:2,1,2,3,A,41,"41,96,98"
+turkey2,1. Lig,Turkey,2025-2026,2026-01-25,16:00,2026-01-25T16:00:00Z,Manisa FK,Istanbulspor AS,1:0,1:0,1,0,1,H,35,35
+turkey2,1. Lig,Turkey,2025-2026,2026-01-25,13:00,2026-01-25T13:00:00Z,Sivasspor,Amedspor,1:0,1:1,1,1,2,D,20,"20,57"
+turkey2,1. Lig,Turkey,2025-2026,2026-01-26,17:00,2026-01-26T17:00:00Z,Sakaryaspor,Bodrumspor,0:1,0:2,0,2,2,A,44,"44,69"
+turkey2,1. Lig,Turkey,2025-2026,2026-01-30,17:00,2026-01-30T17:00:00Z,Istanbulspor AS,Hatayspor,0:0,1:0,1,0,1,H,53,53
+turkey2,1. Lig,Turkey,2025-2026,2026-01-31,13:00,2026-01-31T13:00:00Z,Corum,Keciorengucu,0:0,1:0,1,0,1,H,87,87
+turkey2,1. Lig,Turkey,2025-2026,2026-01-31,10:30,2026-01-31T10:30:00Z,Erzurumspor,Sariyer,1:0,4:0,4,0,4,H,1,"1,65,71,95"
+turkey2,1. Lig,Turkey,2025-2026,2026-01-31,16:00,2026-01-31T16:00:00Z,Bodrumspor,Serik Spor,1:0,3:0,3,0,3,H,23,"23,73,78"
+turkey2,1. Lig,Turkey,2025-2026,2026-01-31,10:30,2026-01-31T10:30:00Z,Igdir FK,Manisa FK,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2025-2026,2026-02-01,13:00,2026-02-01T13:00:00Z,Boluspor,Sakaryaspor,0:0,2:0,2,0,2,H,61,"61,95"
+turkey2,1. Lig,Turkey,2025-2026,2026-02-01,10:30,2026-02-01T10:30:00Z,Sivasspor,Pendikspor,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2025-2026,2026-02-01,10:30,2026-02-01T10:30:00Z,Bandirmaspor,Vanspor FK,1:0,2:0,2,0,2,H,14,"14,94"
+turkey2,1. Lig,Turkey,2025-2026,2026-02-01,16:00,2026-02-01T16:00:00Z,Amedspor,Adana Demirspor,3:0,7:0,7,0,7,H,22,"22,43,45,52,59,76,87"
+turkey2,1. Lig,Turkey,2025-2026,2026-02-02,17:00,2026-02-02T17:00:00Z,Erokspor,Umraniyespor,1:0,1:0,1,0,1,H,32,32
+turkey2,1. Lig,Turkey,2025-2026,2026-02-07,16:00,2026-02-07T16:00:00Z,Pendikspor,Amedspor,0:0,0:2,0,2,2,A,49,"49,60"
+turkey2,1. Lig,Turkey,2025-2026,2026-02-07,13:00,2026-02-07T13:00:00Z,Vanspor FK,Corum,1:1,3:1,3,1,4,H,14,"14,40,69,95"
+turkey2,1. Lig,Turkey,2025-2026,2026-02-07,10:30,2026-02-07T10:30:00Z,Hatayspor,Erokspor,0:1,0:5,0,5,5,A,12,"12,50,53,59,91"
+turkey2,1. Lig,Turkey,2025-2026,2026-02-07,10:30,2026-02-07T10:30:00Z,Sariyer,Sivasspor,0:0,1:0,1,0,1,H,61,61
+turkey2,1. Lig,Turkey,2025-2026,2026-02-08,16:00,2026-02-08T16:00:00Z,Manisa FK,Boluspor,1:1,4:1,4,1,5,H,9,"9,39,53,81,88"
+turkey2,1. Lig,Turkey,2025-2026,2026-02-08,13:00,2026-02-08T13:00:00Z,Adana Demirspor,Bodrumspor,0:3,0:5,0,5,5,A,11,"11,43,46,69,76"
+turkey2,1. Lig,Turkey,2025-2026,2026-02-08,13:00,2026-02-08T13:00:00Z,Umraniyespor,Istanbulspor AS,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2025-2026,2026-02-08,10:30,2026-02-08T10:30:00Z,Serik Spor,Igdir FK,0:2,1:3,1,3,4,A,6,"6,48,67,86"
+turkey2,1. Lig,Turkey,2025-2026,2026-02-08,10:30,2026-02-08T10:30:00Z,Keciorengucu,Bandirmaspor,2:0,3:1,3,1,4,H,46,"46,52,63,82"
+turkey2,1. Lig,Turkey,2025-2026,2026-02-09,17:00,2026-02-09T17:00:00Z,Sakaryaspor,Erzurumspor,0:0,0:1,0,1,1,A,61,61
+turkey2,1. Lig,Turkey,2025-2026,2026-02-13,17:00,2026-02-13T17:00:00Z,Corum,Istanbulspor AS,0:1,2:3,2,3,5,A,26,"26,48,53,78,97"
+turkey2,1. Lig,Turkey,2025-2026,2026-02-13,11:30,2026-02-13T11:30:00Z,Igdir FK,Umraniyespor,1:0,1:1,1,1,2,D,7,"7,53"
+turkey2,1. Lig,Turkey,2025-2026,2026-02-13,14:00,2026-02-13T14:00:00Z,Boluspor,Hatayspor,1:0,3:1,3,1,4,H,44,"44,48,58,95"
+turkey2,1. Lig,Turkey,2025-2026,2026-02-13,17:00,2026-02-13T17:00:00Z,Erokspor,Manisa FK,1:1,3:1,3,1,4,H,2,"2,26,64,89"
+turkey2,1. Lig,Turkey,2025-2026,2026-02-14,10:30,2026-02-14T10:30:00Z,Bandirmaspor,Serik Spor,0:1,0:3,0,3,3,A,49,"49,50,97"
+turkey2,1. Lig,Turkey,2025-2026,2026-02-14,13:00,2026-02-14T13:00:00Z,Sivasspor,Vanspor FK,3:1,3:3,3,3,6,D,8,"8,28,30,32,68,95"
+turkey2,1. Lig,Turkey,2025-2026,2026-02-14,10:30,2026-02-14T10:30:00Z,Erzurumspor,Adana Demirspor,2:0,7:0,7,0,7,H,29,"29,37,51,80,86,88,90"
+turkey2,1. Lig,Turkey,2025-2026,2026-02-14,16:00,2026-02-14T16:00:00Z,Bodrumspor,Keciorengucu,3:2,4:3,4,3,7,H,8,"8,20,25,37,48,70,94"
+turkey2,1. Lig,Turkey,2025-2026,2026-02-15,13:00,2026-02-15T13:00:00Z,Amedspor,Sakaryaspor,1:0,1:1,1,1,2,D,45,"45,74"
+turkey2,1. Lig,Turkey,2025-2026,2026-02-15,16:00,2026-02-15T16:00:00Z,Pendikspor,Sariyer,2:0,2:0,2,0,2,H,4,"4,19"
+turkey2,1. Lig,Turkey,2025-2026,2026-02-17,17:00,2026-02-17T17:00:00Z,Istanbulspor AS,Erokspor,1:2,1:4,1,4,5,A,12,"12,26,31,86,102"
+turkey2,1. Lig,Turkey,2025-2026,2026-02-17,14:00,2026-02-17T14:00:00Z,Umraniyespor,Boluspor,1:0,4:2,4,2,6,H,32,"32,49,56,65,75,89"
+turkey2,1. Lig,Turkey,2025-2026,2026-02-17,11:30,2026-02-17T11:30:00Z,Hatayspor,Igdir FK,0:2,0:2,0,2,2,A,5,"5,13"
+turkey2,1. Lig,Turkey,2025-2026,2026-02-18,17:00,2026-02-18T17:00:00Z,Manisa FK,Bandirmaspor,0:1,3:2,3,2,5,H,25,"25,58,60,64,90"
+turkey2,1. Lig,Turkey,2025-2026,2026-02-18,11:30,2026-02-18T11:30:00Z,Keciorengucu,Erzurumspor,1:0,1:2,1,2,3,A,12,"12,96,99"
+turkey2,1. Lig,Turkey,2025-2026,2026-02-18,11:30,2026-02-18T11:30:00Z,Serik Spor,Corum,2:1,2:3,2,3,5,A,23,"23,32,39,49,52"
+turkey2,1. Lig,Turkey,2025-2026,2026-02-19,10:30,2026-02-19T10:30:00Z,Adana Demirspor,Sivasspor,0:1,1:1,1,1,2,D,3,"3,88"
+turkey2,1. Lig,Turkey,2025-2026,2026-02-19,10:30,2026-02-19T10:30:00Z,Sariyer,Amedspor,0:1,1:1,1,1,2,D,16,"16,85"
+turkey2,1. Lig,Turkey,2025-2026,2026-02-18,14:00,2026-02-18T14:00:00Z,Vanspor FK,Bodrumspor,0:1,3:1,3,1,4,H,21,"21,49,55,65"
+turkey2,1. Lig,Turkey,2025-2026,2026-02-19,17:00,2026-02-19T17:00:00Z,Sakaryaspor,Pendikspor,0:0,0:2,0,2,2,A,86,"86,96"
+turkey2,1. Lig,Turkey,2025-2026,2026-02-21,13:00,2026-02-21T13:00:00Z,Boluspor,Istanbulspor AS,0:0,0:1,0,1,1,A,88,88
+turkey2,1. Lig,Turkey,2025-2026,2026-02-21,10:30,2026-02-21T10:30:00Z,Igdir FK,Erokspor,0:1,0:3,0,3,3,A,10,"10,54,79"
+turkey2,1. Lig,Turkey,2025-2026,2026-02-22,13:00,2026-02-22T13:00:00Z,Corum,Umraniyespor,0:0,2:0,2,0,2,H,52,"52,79"
+turkey2,1. Lig,Turkey,2025-2026,2026-02-22,10:30,2026-02-22T10:30:00Z,Erzurumspor,Serik Spor,2:0,4:0,4,0,4,H,13,"13,38,82,83"
+turkey2,1. Lig,Turkey,2025-2026,2026-02-22,10:30,2026-02-22T10:30:00Z,Bandirmaspor,Hatayspor,0:0,4:0,4,0,4,H,50,"50,60,66,86"
+turkey2,1. Lig,Turkey,2025-2026,2026-02-22,17:00,2026-02-22T17:00:00Z,Bodrumspor,Manisa FK,0:1,1:2,1,2,3,A,16,"16,87,93"
+turkey2,1. Lig,Turkey,2025-2026,2026-02-23,13:00,2026-02-23T13:00:00Z,Pendikspor,Keciorengucu,0:1,0:1,0,1,1,A,40,40
+turkey2,1. Lig,Turkey,2025-2026,2026-02-23,10:30,2026-02-23T10:30:00Z,Sivasspor,Sakaryaspor,3:1,4:1,4,1,5,H,6,"6,16,20,26,92"
+turkey2,1. Lig,Turkey,2025-2026,2026-02-23,10:30,2026-02-23T10:30:00Z,Sariyer,Adana Demirspor,4:0,5:0,5,0,5,H,7,"7,9,21,30,72"
+turkey2,1. Lig,Turkey,2025-2026,2026-02-23,17:00,2026-02-23T17:00:00Z,Amedspor,Vanspor FK,0:0,1:0,1,0,1,H,94,94
+turkey2,1. Lig,Turkey,2025-2026,2026-02-27,13:00,2026-02-27T13:00:00Z,Erokspor,Boluspor,0:0,2:0,2,0,2,H,46,"46,95"
+turkey2,1. Lig,Turkey,2025-2026,2026-02-27,17:00,2026-02-27T17:00:00Z,Istanbulspor AS,Igdir FK,0:1,1:2,1,2,3,A,47,"47,48,52"
+turkey2,1. Lig,Turkey,2025-2026,2026-02-28,17:00,2026-02-28T17:00:00Z,Keciorengucu,Amedspor,1:2,2:2,2,2,4,D,8,"8,17,28,78"
+turkey2,1. Lig,Turkey,2025-2026,2026-02-28,10:30,2026-02-28T10:30:00Z,Hatayspor,Bodrumspor,0:0,1:3,1,3,4,A,53,"53,56,64,91"
+turkey2,1. Lig,Turkey,2025-2026,2026-02-28,10:30,2026-02-28T10:30:00Z,Vanspor FK,Erzurumspor,0:0,0:3,0,3,3,A,52,"52,63,88"
+turkey2,1. Lig,Turkey,2025-2026,2026-03-01,13:00,2026-03-01T13:00:00Z,Umraniyespor,Bandirmaspor,1:1,1:2,1,2,3,A,11,"11,41,85"
+turkey2,1. Lig,Turkey,2025-2026,2026-03-01,10:30,2026-03-01T10:30:00Z,Adana Demirspor,Pendikspor,0:3,0:5,0,5,5,A,33,"33,40,44,67,87"
+turkey2,1. Lig,Turkey,2025-2026,2026-03-01,10:30,2026-03-01T10:30:00Z,Serik Spor,Sivasspor,0:0,0:1,0,1,1,A,48,48
+turkey2,1. Lig,Turkey,2025-2026,2026-03-01,17:00,2026-03-01T17:00:00Z,Sakaryaspor,Sariyer,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2025-2026,2026-03-02,17:00,2026-03-02T17:00:00Z,Manisa FK,Corum,0:1,0:1,0,1,1,A,17,17
+turkey2,1. Lig,Turkey,2025-2026,2026-03-06,17:00,2026-03-06T17:00:00Z,Pendikspor,Vanspor FK,1:1,1:1,1,1,2,D,4,"4,16"
+turkey2,1. Lig,Turkey,2025-2026,2026-03-06,17:00,2026-03-06T17:00:00Z,Sakaryaspor,Adana Demirspor,2:0,4:0,4,0,4,H,22,"22,46,47,83"
+turkey2,1. Lig,Turkey,2025-2026,2026-03-06,13:00,2026-03-06T13:00:00Z,Sariyer,Umraniyespor,0:2,1:2,1,2,3,A,11,"11,41,64"
+turkey2,1. Lig,Turkey,2025-2026,2026-03-07,10:30,2026-03-07T10:30:00Z,Erzurumspor,Manisa FK,5:0,8:1,8,1,9,H,4,"4,8,20,28,46,73,75,83,89"
+turkey2,1. Lig,Turkey,2025-2026,2026-03-07,10:30,2026-03-07T10:30:00Z,Sivasspor,Keciorengucu,0:1,0:1,0,1,1,A,35,35
+turkey2,1. Lig,Turkey,2025-2026,2026-03-07,13:00,2026-03-07T13:00:00Z,Bandirmaspor,Istanbulspor AS,1:0,1:0,1,0,1,H,3,3
+turkey2,1. Lig,Turkey,2025-2026,2026-03-07,17:00,2026-03-07T17:00:00Z,Amedspor,Serik Spor,0:0,1:0,1,0,1,H,63,63
+turkey2,1. Lig,Turkey,2025-2026,2026-03-07,13:00,2026-03-07T13:00:00Z,Corum,Hatayspor,0:0,3:1,3,1,4,H,49,"49,62,74,88"
+turkey2,1. Lig,Turkey,2025-2026,2026-03-08,13:00,2026-03-08T13:00:00Z,Boluspor,Igdir FK,1:0,2:0,2,0,2,H,17,"17,82"
+turkey2,1. Lig,Turkey,2025-2026,2026-03-08,17:00,2026-03-08T17:00:00Z,Bodrumspor,Erokspor,2:2,3:4,3,4,7,A,10,"10,15,29,48,65,94,98"
+turkey2,1. Lig,Turkey,2025-2026,2026-03-10,17:00,2026-03-10T17:00:00Z,Manisa FK,Sariyer,1:0,3:0,3,0,3,H,11,"11,57,91"
+turkey2,1. Lig,Turkey,2025-2026,2026-03-10,10:30,2026-03-10T10:30:00Z,Vanspor FK,Adana Demirspor,0:0,1:0,1,0,1,H,57,57
+turkey2,1. Lig,Turkey,2025-2026,2026-03-10,13:00,2026-03-10T13:00:00Z,Serik Spor,Pendikspor,0:3,3:4,3,4,7,A,14,"14,21,31,74,80,88,93"
+turkey2,1. Lig,Turkey,2025-2026,2026-03-11,13:00,2026-03-11T13:00:00Z,Umraniyespor,Erzurumspor,0:0,3:1,3,1,4,H,62,"62,67,73,91"
+turkey2,1. Lig,Turkey,2025-2026,2026-03-11,10:30,2026-03-11T10:30:00Z,Hatayspor,Sivasspor,0:0,1:2,1,2,3,A,62,"62,77,86"
+turkey2,1. Lig,Turkey,2025-2026,2026-03-11,10:30,2026-03-11T10:30:00Z,Istanbulspor AS,Amedspor,0:2,0:4,0,4,4,A,34,"34,39,47,89"
+turkey2,1. Lig,Turkey,2025-2026,2026-03-11,17:00,2026-03-11T17:00:00Z,Keciorengucu,Sakaryaspor,1:1,1:1,1,1,2,D,15,"15,36"
+turkey2,1. Lig,Turkey,2025-2026,2026-03-12,13:00,2026-03-12T13:00:00Z,Boluspor,Corum,0:1,1:2,1,2,3,A,25,"25,73,94"
+turkey2,1. Lig,Turkey,2025-2026,2026-03-12,17:00,2026-03-12T17:00:00Z,Erokspor,Bandirmaspor,1:1,1:1,1,1,2,D,14,"14,54"
+turkey2,1. Lig,Turkey,2025-2026,2026-03-12,10:30,2026-03-12T10:30:00Z,Igdir FK,Bodrumspor,0:1,2:3,2,3,5,A,18,"18,54,56,63,94"
+turkey2,1. Lig,Turkey,2025-2026,2026-03-14,10:30,2026-03-14T10:30:00Z,Adana Demirspor,Serik Spor,0:3,1:4,1,4,5,A,1,"1,15,38,78,90"
+turkey2,1. Lig,Turkey,2025-2026,2026-03-14,17:00,2026-03-14T17:00:00Z,Pendikspor,Istanbulspor AS,0:1,1:1,1,1,2,D,22,"22,63"
+turkey2,1. Lig,Turkey,2025-2026,2026-03-15,17:00,2026-03-15T17:00:00Z,Amedspor,Manisa FK,0:0,2:0,2,0,2,H,79,"79,94"
+turkey2,1. Lig,Turkey,2025-2026,2026-03-15,10:30,2026-03-15T10:30:00Z,Erzurumspor,Hatayspor,2:0,3:0,3,0,3,H,30,"30,43,91"
+turkey2,1. Lig,Turkey,2025-2026,2026-03-15,13:00,2026-03-15T13:00:00Z,Sariyer,Keciorengucu,1:0,3:1,3,1,4,H,14,"14,61,79,92"
+turkey2,1. Lig,Turkey,2025-2026,2026-03-15,10:30,2026-03-15T10:30:00Z,Sivasspor,Umraniyespor,1:0,1:0,1,0,1,H,46,46
+turkey2,1. Lig,Turkey,2025-2026,2026-03-15,13:00,2026-03-15T13:00:00Z,Sakaryaspor,Vanspor FK,1:0,2:1,2,1,3,H,30,"30,62,94"
+turkey2,1. Lig,Turkey,2025-2026,2026-03-16,10:30,2026-03-16T10:30:00Z,Bandirmaspor,Igdir FK,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2025-2026,2026-03-16,13:00,2026-03-16T13:00:00Z,Corum,Erokspor,1:0,2:1,2,1,3,H,35,"35,78,93"
+turkey2,1. Lig,Turkey,2025-2026,2026-03-16,17:00,2026-03-16T17:00:00Z,Bodrumspor,Boluspor,2:0,2:0,2,0,2,H,3,"3,44"
+turkey2,1. Lig,Turkey,2025-2026,2026-03-21,16:00,2026-03-21T16:00:00Z,Umraniyespor,Pendikspor,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2025-2026,2026-03-21,10:30,2026-03-21T10:30:00Z,Boluspor,Bandirmaspor,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2025-2026,2026-03-21,10:30,2026-03-21T10:30:00Z,Serik Spor,Sakaryaspor,0:0,2:0,2,0,2,H,88,"88,99"
+turkey2,1. Lig,Turkey,2025-2026,2026-03-21,13:00,2026-03-21T13:00:00Z,Manisa FK,Sivasspor,0:1,0:1,0,1,1,A,30,30
+turkey2,1. Lig,Turkey,2025-2026,2026-03-21,13:00,2026-03-21T13:00:00Z,Keciorengucu,Adana Demirspor,3:0,7:0,7,0,7,H,15,"15,23,34,52,76,88,96"
+turkey2,1. Lig,Turkey,2025-2026,2026-03-22,16:00,2026-03-22T16:00:00Z,Erokspor,Erzurumspor,0:0,0:2,0,2,2,A,57,"57,97"
+turkey2,1. Lig,Turkey,2025-2026,2026-03-22,10:00,2026-03-22T10:00:00Z,Vanspor FK,Sariyer,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2025-2026,2026-03-22,13:00,2026-03-22T13:00:00Z,Istanbulspor AS,Bodrumspor,0:1,0:1,0,1,1,A,8,8
+turkey2,1. Lig,Turkey,2025-2026,2026-03-22,10:30,2026-03-22T10:30:00Z,Hatayspor,Amedspor,0:2,0:3,0,3,3,A,10,"10,24,58"
+turkey2,1. Lig,Turkey,2025-2026,2026-03-22,13:00,2026-03-22T13:00:00Z,Igdir FK,Corum,0:0,0:2,0,2,2,A,60,"60,84"
+turkey2,1. Lig,Turkey,2025-2026,2026-04-03,11:30,2026-04-03T11:30:00Z,Adana Demirspor,Manisa FK,1:1,2:1,2,1,3,H,4,"4,16,51"
+turkey2,1. Lig,Turkey,2025-2026,2026-04-03,14:00,2026-04-03T14:00:00Z,Pendikspor,Hatayspor,1:0,4:1,4,1,5,H,40,"40,47,53,85,88"
+turkey2,1. Lig,Turkey,2025-2026,2026-04-03,17:00,2026-04-03T17:00:00Z,Bodrumspor,Umraniyespor,1:0,1:0,1,0,1,H,30,30
+turkey2,1. Lig,Turkey,2025-2026,2026-04-03,17:00,2026-04-03T17:00:00Z,Corum,Bandirmaspor,0:1,0:1,0,1,1,A,31,31
+turkey2,1. Lig,Turkey,2025-2026,2026-04-04,10:30,2026-04-04T10:30:00Z,Sariyer,Serik Spor,3:0,3:0,3,0,3,H,9,"9,12,20"
+turkey2,1. Lig,Turkey,2025-2026,2026-04-04,16:00,2026-04-04T16:00:00Z,Sakaryaspor,Istanbulspor AS,1:1,2:2,2,2,4,D,23,"23,46,56,85"
+turkey2,1. Lig,Turkey,2025-2026,2026-04-04,13:00,2026-04-04T13:00:00Z,Erzurumspor,Igdir FK,1:1,2:1,2,1,3,H,10,"10,46,80"
+turkey2,1. Lig,Turkey,2025-2026,2026-04-04,10:30,2026-04-04T10:30:00Z,Keciorengucu,Vanspor FK,1:0,3:0,3,0,3,H,8,"8,76,80"
+turkey2,1. Lig,Turkey,2025-2026,2026-04-05,13:00,2026-04-05T13:00:00Z,Sivasspor,Erokspor,0:2,1:3,1,3,4,A,24,"24,33,88,94"
+turkey2,1. Lig,Turkey,2025-2026,2026-04-05,16:00,2026-04-05T16:00:00Z,Amedspor,Boluspor,3:0,6:1,6,1,7,H,6,"6,38,41,56,67,71,90"
+turkey2,1. Lig,Turkey,2025-2026,2026-04-07,11:30,2026-04-07T11:30:00Z,Hatayspor,Adana Demirspor,2:0,4:0,4,0,4,H,5,"5,32,83,93"
+turkey2,1. Lig,Turkey,2025-2026,2026-04-07,17:00,2026-04-07T17:00:00Z,Corum,Bodrumspor,1:1,1:1,1,1,2,D,10,"10,26"
+turkey2,1. Lig,Turkey,2025-2026,2026-04-07,11:30,2026-04-07T11:30:00Z,Bandirmaspor,Sariyer,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2025-2026,2026-04-07,14:00,2026-04-07T14:00:00Z,Manisa FK,Pendikspor,1:0,2:0,2,0,2,H,5,"5,95"
+turkey2,1. Lig,Turkey,2025-2026,2026-04-08,14:00,2026-04-08T14:00:00Z,Igdir FK,Keciorengucu,0:0,0:1,0,1,1,A,46,46
+turkey2,1. Lig,Turkey,2025-2026,2026-04-08,17:00,2026-04-08T17:00:00Z,Umraniyespor,Sakaryaspor,1:0,2:0,2,0,2,H,46,"46,47"
+turkey2,1. Lig,Turkey,2025-2026,2026-04-08,11:30,2026-04-08T11:30:00Z,Serik Spor,Vanspor FK,1:2,1:6,1,6,7,A,9,"9,26,35,55,70,73,85"
+turkey2,1. Lig,Turkey,2025-2026,2026-04-09,17:00,2026-04-09T17:00:00Z,Istanbulspor AS,Erzurumspor,0:0,0:1,0,1,1,A,84,84
+turkey2,1. Lig,Turkey,2025-2026,2026-04-09,17:00,2026-04-09T17:00:00Z,Erokspor,Amedspor,1:0,1:1,1,1,2,D,23,"23,51"
+turkey2,1. Lig,Turkey,2025-2026,2026-04-09,14:00,2026-04-09T14:00:00Z,Boluspor,Sivasspor,1:2,1:2,1,2,3,A,3,"3,28,31"
+turkey2,1. Lig,Turkey,2025-2026,2026-04-11,10:30,2026-04-11T10:30:00Z,Sariyer,Hatayspor,1:0,4:0,4,0,4,H,28,"28,53,69,83"
+turkey2,1. Lig,Turkey,2025-2026,2026-04-11,16:00,2026-04-11T16:00:00Z,Bodrumspor,Bandirmaspor,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2025-2026,2026-04-11,13:00,2026-04-11T13:00:00Z,Pendikspor,Corum,1:0,1:1,1,1,2,D,21,"21,92"
+turkey2,1. Lig,Turkey,2025-2026,2026-04-12,10:30,2026-04-12T10:30:00Z,Vanspor FK,Manisa FK,0:0,0:1,0,1,1,A,70,70
+turkey2,1. Lig,Turkey,2025-2026,2026-04-12,16:00,2026-04-12T16:00:00Z,Keciorengucu,Serik Spor,0:0,0:0,0,0,0,D,,
+turkey2,1. Lig,Turkey,2025-2026,2026-04-12,13:00,2026-04-12T13:00:00Z,Adana Demirspor,Igdir FK,1:2,1:6,1,6,7,A,25,"25,35,39,49,60,80,89"
+turkey2,1. Lig,Turkey,2025-2026,2026-04-13,17:00,2026-04-13T17:00:00Z,Sakaryaspor,Erokspor,1:0,1:2,1,2,3,A,16,"16,49,80"
+turkey2,1. Lig,Turkey,2025-2026,2026-04-13,17:00,2026-04-13T17:00:00Z,Amedspor,Umraniyespor,1:1,2:2,2,2,4,D,22,"22,27,69,93"
+turkey2,1. Lig,Turkey,2025-2026,2026-04-13,13:00,2026-04-13T13:00:00Z,Sivasspor,Istanbulspor AS,1:1,1:3,1,3,4,A,19,"19,34,49,63"
+turkey2,1. Lig,Turkey,2025-2026,2026-04-13,14:00,2026-04-13T14:00:00Z,Erzurumspor,Boluspor,2:0,2:0,2,0,2,H,6,"6,43"
+turkey2,1. Lig,Turkey,2025-2026,2026-04-18,10:30,2026-04-18T10:30:00Z,Hatayspor,Sakaryaspor,0:1,1:1,1,1,2,D,11,"11,57"
+turkey2,1. Lig,Turkey,2025-2026,2026-04-19,13:00,2026-04-19T13:00:00Z,Corum,Sivasspor,1:1,3:1,3,1,4,H,26,"26,35,56,80"
+turkey2,1. Lig,Turkey,2025-2026,2026-04-19,13:00,2026-04-19T13:00:00Z,Bodrumspor,Erzurumspor,0:1,1:1,1,1,2,D,4,"4,55"
+turkey2,1. Lig,Turkey,2025-2026,2026-04-19,13:00,2026-04-19T13:00:00Z,Igdir FK,Pendikspor,0:0,1:1,1,1,2,D,50,"50,55"
+turkey2,1. Lig,Turkey,2025-2026,2026-04-19,13:00,2026-04-19T13:00:00Z,Erokspor,Keciorengucu,0:0,1:0,1,0,1,H,46,46
+turkey2,1. Lig,Turkey,2025-2026,2026-04-19,13:00,2026-04-19T13:00:00Z,Umraniyespor,Vanspor FK,0:0,1:2,1,2,3,A,60,"60,71,84"
+turkey2,1. Lig,Turkey,2025-2026,2026-04-19,13:00,2026-04-19T13:00:00Z,Istanbulspor AS,Sariyer,0:1,3:1,3,1,4,H,45,"45,58,91,97"
+turkey2,1. Lig,Turkey,2025-2026,2026-04-19,13:00,2026-04-19T13:00:00Z,Manisa FK,Serik Spor,0:0,1:0,1,0,1,H,64,64
+turkey2,1. Lig,Turkey,2025-2026,2026-04-19,13:00,2026-04-19T13:00:00Z,Boluspor,Adana Demirspor,2:0,6:0,6,0,6,H,20,"20,24,53,58,68,82"
+turkey2,1. Lig,Turkey,2025-2026,2026-04-19,13:00,2026-04-19T13:00:00Z,Bandirmaspor,Amedspor,0:0,2:0,2,0,2,H,60,"60,63"
+turkey2,1. Lig,Turkey,2025-2026,2026-04-25,10:30,2026-04-25T10:30:00Z,Serik Spor,Hatayspor,0:1,4:2,4,2,6,H,47,"47,51,67,79,85,93"
+turkey2,1. Lig,Turkey,2025-2026,2026-04-25,13:00,2026-04-25T13:00:00Z,Adana Demirspor,Umraniyespor,1:1,1:3,1,3,4,A,3,"3,48,87,94"
+turkey2,1. Lig,Turkey,2025-2026,2026-04-25,10:30,2026-04-25T10:30:00Z,Vanspor FK,Istanbulspor AS,1:1,1:3,1,3,4,A,27,"27,36,59,75"
+turkey2,1. Lig,Turkey,2025-2026,2026-04-26,13:00,2026-04-26T13:00:00Z,Amedspor,Bodrumspor,0:0,1:1,1,1,2,D,64,"64,94"
+turkey2,1. Lig,Turkey,2025-2026,2026-04-26,13:00,2026-04-26T13:00:00Z,Sakaryaspor,Corum,0:1,0:4,0,4,4,A,11,"11,69,77,84"
+turkey2,1. Lig,Turkey,2025-2026,2026-04-26,13:00,2026-04-26T13:00:00Z,Sivasspor,Igdir FK,0:1,2:1,2,1,3,H,11,"11,49,70"
+turkey2,1. Lig,Turkey,2025-2026,2026-04-26,13:00,2026-04-26T13:00:00Z,Pendikspor,Boluspor,0:0,2:0,2,0,2,H,65,"65,90"
+turkey2,1. Lig,Turkey,2025-2026,2026-04-26,13:00,2026-04-26T13:00:00Z,Keciorengucu,Manisa FK,1:1,2:1,2,1,3,H,18,"18,48,67"
+turkey2,1. Lig,Turkey,2025-2026,2026-04-26,13:00,2026-04-26T13:00:00Z,Sariyer,Erokspor,0:0,1:0,1,0,1,H,75,75
+turkey2,1. Lig,Turkey,2025-2026,2026-04-26,13:00,2026-04-26T13:00:00Z,Erzurumspor,Bandirmaspor,0:0,1:1,1,1,2,D,83,"83,94"
+turkey2,1. Lig,Turkey,2025-2026,2026-05-01,14:00,2026-05-01T14:00:00Z,Istanbulspor AS,Adana Demirspor,4:1,8:1,8,1,9,H,8,"8,15,21,28,41,47,65,73,80"
+turkey2,1. Lig,Turkey,2025-2026,2026-05-01,11:30,2026-05-01T11:30:00Z,Hatayspor,Vanspor FK,0:0,3:1,3,1,4,H,65,"65,73,86,93"
+turkey2,1. Lig,Turkey,2025-2026,2026-05-01,17:00,2026-05-01T17:00:00Z,Manisa FK,Sakaryaspor,2:0,5:0,5,0,5,H,13,"13,26,49,53,57"
+turkey2,1. Lig,Turkey,2025-2026,2026-05-01,14:00,2026-05-01T14:00:00Z,Boluspor,Serik Spor,0:1,3:1,3,1,4,H,12,"12,69,75,92"
+turkey2,1. Lig,Turkey,2025-2026,2026-05-02,13:00,2026-05-02T13:00:00Z,Corum,Erzurumspor,1:0,1:1,1,1,2,D,10,"10,80"
+turkey2,1. Lig,Turkey,2025-2026,2026-05-02,13:00,2026-05-02T13:00:00Z,Bandirmaspor,Sivasspor,1:0,1:0,1,0,1,H,19,19
+turkey2,1. Lig,Turkey,2025-2026,2026-05-02,13:00,2026-05-02T13:00:00Z,Bodrumspor,Sariyer,0:0,0:1,0,1,1,A,81,81
+turkey2,1. Lig,Turkey,2025-2026,2026-05-02,13:00,2026-05-02T13:00:00Z,Erokspor,Pendikspor,1:1,1:1,1,1,2,D,18,"18,42"
+turkey2,1. Lig,Turkey,2025-2026,2026-05-02,13:00,2026-05-02T13:00:00Z,Igdir FK,Amedspor,2:2,3:3,3,3,6,D,6,"6,19,46,49,49,80"
+turkey2,1. Lig,Turkey,2025-2026,2026-05-02,13:00,2026-05-02T13:00:00Z,Umraniyespor,Keciorengucu,1:4,1:4,1,4,5,A,7,"7,17,23,32,48"
+turkey2,1. Lig,Turkey,2025-2026,2026-05-07,17:00,2026-05-07T17:00:00Z,Bodrumspor,Pendikspor,0:0,2:0,2,0,2,H,55,"55,81"
+turkey2,1. Lig,Turkey,2025-2026,2026-05-07,17:00,2026-05-07T17:00:00Z,Corum,Keciorengucu,1:0,1:0,1,0,1,H,20,20
+turkey2,1. Lig,Turkey,2025-2026,2026-05-11,17:00,2026-05-11T17:00:00Z,Bodrumspor,Corum,0:0,1:0,1,0,1,H,65,65
+turkey2,1. Lig,Turkey,2025-2026,2026-05-24,16:00,2026-05-24T16:00:00Z,Erokspor,Corum,0:1,0:2,0,2,2,A,37,"37,53"

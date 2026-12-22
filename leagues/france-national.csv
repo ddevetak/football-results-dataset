@@ -1,0 +1,851 @@
+league,league_name,country,season,match_date,time,kickoff_utc,home_team,away_team,ht_result,ft_result,home_goals,away_goals,total_goals,result,first_goal_time,all_goal_times
+france3,National,France,2023-2024,2023-08-11,17:30,2023-08-11T17:30:00Z,Cholet,Chateauroux,0:0,2:0,2,0,2,H,53,"53,61"
+france3,National,France,2023-2024,2023-08-11,17:30,2023-08-11T17:30:00Z,Orleans,GOAL FC,0:0,1:0,1,0,1,H,54,54
+france3,National,France,2023-2024,2023-08-11,17:30,2023-08-11T17:30:00Z,Niort,Avranches,1:1,3:2,3,2,5,H,28,"28,33,70,74,92"
+france3,National,France,2023-2024,2023-08-11,17:30,2023-08-11T17:30:00Z,Nancy,Villefranche,1:0,1:1,1,1,2,D,42,"42,95"
+france3,National,France,2023-2024,2023-08-11,17:30,2023-08-11T17:30:00Z,Marignane GCB,Le Mans,0:0,0:2,0,2,2,A,47,"47,93"
+france3,National,France,2023-2024,2023-08-11,17:30,2023-08-11T17:30:00Z,Epinal,Red Star,0:2,1:2,1,2,3,A,5,"5,41,73"
+france3,National,France,2023-2024,2023-08-11,17:30,2023-08-11T17:30:00Z,Dijon,Rouen,0:0,0:0,0,0,0,D,,
+france3,National,France,2023-2024,2023-08-14,16:30,2023-08-14T16:30:00Z,Nimes,Martigues,1:0,1:1,1,1,2,D,4,"4,76"
+france3,National,France,2023-2024,2023-08-18,17:30,2023-08-18T17:30:00Z,Nancy,Epinal,1:1,2:2,2,2,4,D,4,"4,35,50,68"
+france3,National,France,2023-2024,2023-08-18,17:30,2023-08-18T17:30:00Z,GOAL FC,Red Star,2:0,3:1,3,1,4,H,19,"19,35,61,82"
+france3,National,France,2023-2024,2023-08-18,17:30,2023-08-18T17:30:00Z,Martigues,Versailles,0:1,2:1,2,1,3,H,24,"24,49,51"
+france3,National,France,2023-2024,2023-08-18,17:30,2023-08-18T17:30:00Z,Rouen,Nimes,0:0,1:1,1,1,2,D,67,"67,76"
+france3,National,France,2023-2024,2023-08-18,17:30,2023-08-18T17:30:00Z,Villefranche,Cholet,0:1,2:1,2,1,3,H,5,"5,55,94"
+france3,National,France,2023-2024,2023-08-18,17:30,2023-08-18T17:30:00Z,Avranches,Marignane GCB,0:0,3:0,3,0,3,H,47,"47,60,76"
+france3,National,France,2023-2024,2023-08-18,17:30,2023-08-18T17:30:00Z,Chateauroux,Niort,1:0,2:0,2,0,2,H,26,"26,72"
+france3,National,France,2023-2024,2023-08-21,16:30,2023-08-21T16:30:00Z,Le Mans,Dijon,1:0,1:1,1,1,2,D,43,"43,68"
+france3,National,France,2023-2024,2023-08-25,17:30,2023-08-25T17:30:00Z,Marignane GCB,Chateauroux,1:1,1:1,1,1,2,D,27,"27,37"
+france3,National,France,2023-2024,2023-08-25,17:30,2023-08-25T17:30:00Z,Red Star,Sochaux,2:0,2:0,2,0,2,H,3,"3,13"
+france3,National,France,2023-2024,2023-08-25,17:30,2023-08-25T17:30:00Z,Dijon,Avranches,3:0,5:2,5,2,7,H,9,"9,34,41,53,55,58,63"
+france3,National,France,2023-2024,2023-08-25,17:30,2023-08-25T17:30:00Z,Orleans,Martigues,0:0,0:1,0,1,1,A,64,64
+france3,National,France,2023-2024,2023-08-25,17:30,2023-08-25T17:30:00Z,Niort,Villefranche,1:1,1:1,1,1,2,D,4,"4,9"
+france3,National,France,2023-2024,2023-08-25,17:30,2023-08-25T17:30:00Z,Nimes,Le Mans,1:0,1:1,1,1,2,D,28,"28,71"
+france3,National,France,2023-2024,2023-08-25,17:30,2023-08-25T17:30:00Z,Epinal,GOAL FC,0:0,0:0,0,0,0,D,,
+france3,National,France,2023-2024,2023-08-25,17:30,2023-08-25T17:30:00Z,Cholet,Nancy,0:1,0:2,0,2,2,A,34,"34,55"
+france3,National,France,2023-2024,2023-08-28,19:00,2023-08-28T19:00:00Z,Versailles,Rouen,2:1,2:2,2,2,4,D,22,"22,28,38,83"
+france3,National,France,2023-2024,2023-09-01,17:30,2023-09-01T17:30:00Z,Villefranche,Marignane GCB,1:1,2:1,2,1,3,H,29,"29,39,54"
+france3,National,France,2023-2024,2023-09-01,17:30,2023-09-01T17:30:00Z,Sochaux,GOAL FC,0:2,0:3,0,3,3,A,20,"20,27,47"
+france3,National,France,2023-2024,2023-09-01,17:30,2023-09-01T17:30:00Z,Rouen,Orleans,1:1,2:1,2,1,3,H,27,"27,46,47"
+france3,National,France,2023-2024,2023-09-01,17:30,2023-09-01T17:30:00Z,Le Mans,Versailles,0:0,0:0,0,0,0,D,,
+france3,National,France,2023-2024,2023-09-01,17:30,2023-09-01T17:30:00Z,Cholet,Epinal,2:1,2:1,2,1,3,H,15,"15,33,43"
+france3,National,France,2023-2024,2023-09-01,17:30,2023-09-01T17:30:00Z,Chateauroux,Dijon,1:0,2:0,2,0,2,H,35,"35,75"
+france3,National,France,2023-2024,2023-09-01,17:30,2023-09-01T17:30:00Z,Avranches,Nimes,0:0,2:0,2,0,2,H,76,"76,91"
+france3,National,France,2023-2024,2023-09-01,17:30,2023-09-01T17:30:00Z,Nancy,Niort,1:1,2:2,2,2,4,D,28,"28,39,78,92"
+france3,National,France,2023-2024,2023-09-04,19:00,2023-09-04T19:00:00Z,Martigues,Red Star,0:0,0:1,0,1,1,A,55,55
+france3,National,France,2023-2024,2023-09-08,17:30,2023-09-08T17:30:00Z,Dijon,Villefranche,1:0,2:0,2,0,2,H,37,"37,85"
+france3,National,France,2023-2024,2023-09-08,17:30,2023-09-08T17:30:00Z,Epinal,Sochaux,0:1,0:3,0,3,3,A,28,"28,72,81"
+france3,National,France,2023-2024,2023-09-08,17:30,2023-09-08T17:30:00Z,Niort,Cholet,0:0,2:0,2,0,2,H,54,"54,89"
+france3,National,France,2023-2024,2023-09-08,17:30,2023-09-08T17:30:00Z,Nimes,Chateauroux,0:1,2:2,2,2,4,D,37,"37,51,57,101"
+france3,National,France,2023-2024,2023-09-08,17:30,2023-09-08T17:30:00Z,Marignane GCB,Nancy,1:1,1:1,1,1,2,D,33,"33,48"
+france3,National,France,2023-2024,2023-09-08,17:30,2023-09-08T17:30:00Z,GOAL FC,Martigues,0:0,0:0,0,0,0,D,,
+france3,National,France,2023-2024,2023-09-09,17:00,2023-09-09T17:00:00Z,Versailles,Avranches,0:0,1:1,1,1,2,D,74,"74,81"
+france3,National,France,2023-2024,2023-09-11,19:00,2023-09-11T19:00:00Z,Orleans,Le Mans,1:1,1:3,1,3,4,A,8,"8,45,48,72"
+france3,National,France,2023-2024,2023-09-11,17:30,2023-09-11T17:30:00Z,Red Star,Rouen,0:0,3:2,3,2,5,H,51,"51,60,84,90,96"
+france3,National,France,2023-2024,2023-09-15,17:30,2023-09-15T17:30:00Z,Chateauroux,Versailles,0:0,0:2,0,2,2,A,56,"56,85"
+france3,National,France,2023-2024,2023-09-15,17:30,2023-09-15T17:30:00Z,Avranches,Orleans,0:0,1:1,1,1,2,D,72,"72,86"
+france3,National,France,2023-2024,2023-09-15,17:30,2023-09-15T17:30:00Z,Niort,Epinal,2:1,2:1,2,1,3,H,13,"13,18,39"
+france3,National,France,2023-2024,2023-09-15,17:30,2023-09-15T17:30:00Z,Le Mans,Red Star,0:1,1:2,1,2,3,A,24,"24,52,63"
+france3,National,France,2023-2024,2023-09-15,17:30,2023-09-15T17:30:00Z,Cholet,Marignane GCB,0:0,0:1,0,1,1,A,64,64
+france3,National,France,2023-2024,2023-09-15,17:30,2023-09-15T17:30:00Z,Martigues,Sochaux,0:0,1:2,1,2,3,A,48,"48,83,91"
+france3,National,France,2023-2024,2023-09-15,17:30,2023-09-15T17:30:00Z,Villefranche,Nimes,0:1,1:1,1,1,2,D,16,"16,81"
+france3,National,France,2023-2024,2023-09-15,17:30,2023-09-15T17:30:00Z,Rouen,GOAL FC,1:0,2:1,2,1,3,H,39,"39,84,86"
+france3,National,France,2023-2024,2023-09-18,16:15,2023-09-18T16:15:00Z,Nancy,Dijon,1:0,3:0,3,0,3,H,2,"2,89,93"
+france3,National,France,2023-2024,2023-09-22,17:30,2023-09-22T17:30:00Z,Marignane GCB,Niort,1:1,1:2,1,2,3,A,4,"4,13,57"
+france3,National,France,2023-2024,2023-09-22,17:30,2023-09-22T17:30:00Z,Orleans,Chateauroux,2:1,2:2,2,2,4,D,10,"10,17,30,50"
+france3,National,France,2023-2024,2023-09-22,17:30,2023-09-22T17:30:00Z,Dijon,Cholet,0:1,0:1,0,1,1,A,9,9
+france3,National,France,2023-2024,2023-09-22,17:30,2023-09-22T17:30:00Z,Epinal,Martigues,0:0,0:0,0,0,0,D,,
+france3,National,France,2023-2024,2023-09-22,17:30,2023-09-22T17:30:00Z,Red Star,Avranches,1:0,3:0,3,0,3,H,3,"3,46,89"
+france3,National,France,2023-2024,2023-09-22,17:30,2023-09-22T17:30:00Z,GOAL FC,Le Mans,1:2,1:2,1,2,3,A,3,"3,29,39"
+france3,National,France,2023-2024,2023-09-22,17:30,2023-09-22T17:30:00Z,Versailles,Villefranche,0:1,0:1,0,1,1,A,15,15
+france3,National,France,2023-2024,2023-09-22,17:30,2023-09-22T17:30:00Z,Nimes,Nancy,1:0,1:0,1,0,1,H,8,8
+france3,National,France,2023-2024,2023-09-25,19:00,2023-09-25T19:00:00Z,Sochaux,Rouen,0:1,0:1,0,1,1,A,31,31
+france3,National,France,2023-2024,2023-09-29,17:30,2023-09-29T17:30:00Z,Marignane GCB,Epinal,1:0,2:0,2,0,2,H,45,"45,82"
+france3,National,France,2023-2024,2023-09-29,17:30,2023-09-29T17:30:00Z,Villefranche,Orleans,1:0,3:0,3,0,3,H,35,"35,86,92"
+france3,National,France,2023-2024,2023-09-29,17:30,2023-09-29T17:30:00Z,Rouen,Martigues,0:0,0:0,0,0,0,D,,
+france3,National,France,2023-2024,2023-09-29,17:30,2023-09-29T17:30:00Z,Niort,Dijon,1:0,3:0,3,0,3,H,34,"34,47,84"
+france3,National,France,2023-2024,2023-09-29,17:30,2023-09-29T17:30:00Z,Nancy,Versailles,0:2,0:2,0,2,2,A,10,"10,25"
+france3,National,France,2023-2024,2023-09-29,17:30,2023-09-29T17:30:00Z,Le Mans,Sochaux,1:1,2:1,2,1,3,H,12,"12,21,51"
+france3,National,France,2023-2024,2023-09-29,17:30,2023-09-29T17:30:00Z,Cholet,Nimes,0:1,0:2,0,2,2,A,16,"16,48"
+france3,National,France,2023-2024,2023-09-29,17:30,2023-09-29T17:30:00Z,Avranches,GOAL FC,0:0,1:1,1,1,2,D,65,"65,95"
+france3,National,France,2023-2024,2023-10-02,16:30,2023-10-02T16:30:00Z,Chateauroux,Red Star,0:1,1:2,1,2,3,A,23,"23,60,74"
+france3,National,France,2023-2024,2023-10-03,17:30,2023-10-03T17:30:00Z,Versailles,Sochaux,1:1,1:1,1,1,2,D,5,"5,8"
+france3,National,France,2023-2024,2023-10-06,17:30,2023-10-06T17:30:00Z,Dijon,Marignane GCB,0:0,0:0,0,0,0,D,,
+france3,National,France,2023-2024,2023-10-06,17:30,2023-10-06T17:30:00Z,Red Star,Villefranche,1:0,2:0,2,0,2,H,46,"46,68"
+france3,National,France,2023-2024,2023-10-06,17:30,2023-10-06T17:30:00Z,GOAL FC,Chateauroux,0:1,1:1,1,1,2,D,21,"21,90"
+france3,National,France,2023-2024,2023-10-06,17:30,2023-10-06T17:30:00Z,Epinal,Rouen,1:1,1:1,1,1,2,D,8,"8,38"
+france3,National,France,2023-2024,2023-10-06,17:30,2023-10-06T17:30:00Z,Orleans,Nancy,0:0,1:0,1,0,1,H,52,52
+france3,National,France,2023-2024,2023-10-06,17:30,2023-10-06T17:30:00Z,Nimes,Niort,1:0,1:0,1,0,1,H,9,9
+france3,National,France,2023-2024,2023-10-06,17:30,2023-10-06T17:30:00Z,Martigues,Le Mans,2:0,4:0,4,0,4,H,9,"9,32,57,70"
+france3,National,France,2023-2024,2023-10-07,17:30,2023-10-07T17:30:00Z,Sochaux,Avranches,1:1,2:1,2,1,3,H,18,"18,26,72"
+france3,National,France,2023-2024,2023-10-07,17:30,2023-10-07T17:30:00Z,Versailles,Cholet,1:1,3:2,3,2,5,H,10,"10,28,63,86,89"
+france3,National,France,2023-2024,2023-10-11,17:30,2023-10-11T17:30:00Z,Avranches,Martigues,1:0,2:0,2,0,2,H,16,"16,95"
+france3,National,France,2023-2024,2023-10-11,19:00,2023-10-11T19:00:00Z,Cholet,Orleans,0:0,0:1,0,1,1,A,62,62
+france3,National,France,2023-2024,2023-10-11,19:00,2023-10-11T19:00:00Z,Villefranche,GOAL FC,2:0,2:1,2,1,3,H,2,"2,16,76"
+france3,National,France,2023-2024,2023-10-11,19:00,2023-10-11T19:00:00Z,Niort,Versailles,1:0,1:0,1,0,1,H,21,21
+france3,National,France,2023-2024,2023-10-11,19:00,2023-10-11T19:00:00Z,Nancy,Red Star,1:1,1:1,1,1,2,D,8,"8,33"
+france3,National,France,2023-2024,2023-10-11,19:00,2023-10-11T19:00:00Z,Marignane GCB,Nimes,1:1,1:1,1,1,2,D,2,"2,40"
+france3,National,France,2023-2024,2023-10-11,17:30,2023-10-11T17:30:00Z,Le Mans,Rouen,0:0,0:1,0,1,1,A,94,94
+france3,National,France,2023-2024,2023-10-11,19:00,2023-10-11T19:00:00Z,Dijon,Epinal,1:1,4:1,4,1,5,H,17,"17,24,65,69,94"
+france3,National,France,2023-2024,2023-10-11,19:00,2023-10-11T19:00:00Z,Chateauroux,Sochaux,1:1,1:1,1,1,2,D,37,"37,40"
+france3,National,France,2023-2024,2023-10-20,17:30,2023-10-20T17:30:00Z,Versailles,Marignane GCB,0:0,1:1,1,1,2,D,52,"52,87"
+france3,National,France,2023-2024,2023-10-20,17:30,2023-10-20T17:30:00Z,Sochaux,Villefranche,2:1,3:3,3,3,6,D,3,"3,23,29,70,71,90"
+france3,National,France,2023-2024,2023-10-20,17:30,2023-10-20T17:30:00Z,Orleans,Niort,4:0,4:2,4,2,6,H,9,"9,15,40,45,54,71"
+france3,National,France,2023-2024,2023-10-20,17:30,2023-10-20T17:30:00Z,Martigues,Chateauroux,0:0,1:1,1,1,2,D,55,"55,92"
+france3,National,France,2023-2024,2023-10-20,17:30,2023-10-20T17:30:00Z,GOAL FC,Nancy,1:0,1:0,1,0,1,H,11,11
+france3,National,France,2023-2024,2023-10-20,17:30,2023-10-20T17:30:00Z,Epinal,Le Mans,0:1,1:2,1,2,3,A,10,"10,53,84"
+france3,National,France,2023-2024,2023-10-20,17:30,2023-10-20T17:30:00Z,Nimes,Dijon,0:0,0:0,0,0,0,D,,
+france3,National,France,2023-2024,2023-10-23,17:30,2023-10-23T17:30:00Z,Red Star,Cholet,2:0,2:0,2,0,2,H,29,"29,40"
+france3,National,France,2023-2024,2023-10-23,16:30,2023-10-23T16:30:00Z,Rouen,Avranches,0:0,0:0,0,0,0,D,,
+france3,National,France,2023-2024,2023-10-25,17:00,2023-10-25T17:00:00Z,Sochaux,Orleans,3:1,4:2,4,2,6,H,9,"9,34,36,42,72,88"
+france3,National,France,2023-2024,2023-11-03,18:30,2023-11-03T18:30:00Z,Nancy,Sochaux,0:0,1:1,1,1,2,D,70,"70,91"
+france3,National,France,2023-2024,2023-11-03,18:45,2023-11-03T18:45:00Z,Avranches,Le Mans,2:1,2:1,2,1,3,H,6,"6,29,36"
+france3,National,France,2023-2024,2023-11-03,18:30,2023-11-03T18:30:00Z,Cholet,GOAL FC,0:0,1:0,1,0,1,H,53,53
+france3,National,France,2023-2024,2023-11-03,18:30,2023-11-03T18:30:00Z,Marignane GCB,Orleans,0:0,0:0,0,0,0,D,,
+france3,National,France,2023-2024,2023-11-03,18:30,2023-11-03T18:30:00Z,Nimes,Epinal,1:2,1:3,1,3,4,A,1,"1,10,29,95"
+france3,National,France,2023-2024,2023-11-03,18:30,2023-11-03T18:30:00Z,Villefranche,Martigues,0:1,0:1,0,1,1,A,5,5
+france3,National,France,2023-2024,2023-11-03,18:30,2023-11-03T18:30:00Z,Chateauroux,Rouen,0:1,0:3,0,3,3,A,31,"31,62,82"
+france3,National,France,2023-2024,2023-11-03,18:30,2023-11-03T18:30:00Z,Dijon,Versailles,0:0,2:1,2,1,3,H,47,"47,84,88"
+france3,National,France,2023-2024,2023-11-06,17:30,2023-11-06T17:30:00Z,Niort,Red Star,1:0,1:1,1,1,2,D,23,"23,69"
+france3,National,France,2023-2024,2023-11-10,18:30,2023-11-10T18:30:00Z,Martigues,Nancy,0:0,1:0,1,0,1,H,89,89
+france3,National,France,2023-2024,2023-11-10,18:30,2023-11-10T18:30:00Z,GOAL FC,Niort,2:0,2:3,2,3,5,A,10,"10,30,51,89,91"
+france3,National,France,2023-2024,2023-11-10,18:30,2023-11-10T18:30:00Z,Epinal,Avranches,2:0,4:0,4,0,4,H,12,"12,47,64,87"
+france3,National,France,2023-2024,2023-11-10,18:30,2023-11-10T18:30:00Z,Orleans,Dijon,1:2,1:2,1,2,3,A,2,"2,10,30"
+france3,National,France,2023-2024,2023-11-10,18:30,2023-11-10T18:30:00Z,Red Star,Marignane GCB,1:1,2:1,2,1,3,H,26,"26,37,89"
+france3,National,France,2023-2024,2023-11-10,18:30,2023-11-10T18:30:00Z,Versailles,Nimes,3:0,6:0,6,0,6,H,12,"12,19,42,70,78,87"
+france3,National,France,2023-2024,2023-11-10,18:30,2023-11-10T18:30:00Z,Sochaux,Cholet,1:0,2:0,2,0,2,H,47,"47,53"
+france3,National,France,2023-2024,2023-11-13,20:00,2023-11-13T20:00:00Z,Le Mans,Chateauroux,0:0,1:1,1,1,2,D,73,"73,91"
+france3,National,France,2023-2024,2023-11-24,18:30,2023-11-24T18:30:00Z,Marignane GCB,GOAL FC,1:1,2:2,2,2,4,D,4,"4,30,50,96"
+france3,National,France,2023-2024,2023-11-24,18:30,2023-11-24T18:30:00Z,Cholet,Martigues,0:1,0:2,0,2,2,A,5,"5,82"
+france3,National,France,2023-2024,2023-11-24,18:30,2023-11-24T18:30:00Z,Chateauroux,Avranches,0:0,1:2,1,2,3,A,57,"57,61,91"
+france3,National,France,2023-2024,2023-11-24,18:30,2023-11-24T18:30:00Z,Nancy,Rouen,1:0,1:0,1,0,1,H,5,5
+france3,National,France,2023-2024,2023-11-24,18:30,2023-11-24T18:30:00Z,Dijon,Red Star,2:0,3:1,3,1,4,H,8,"8,44,74,95"
+france3,National,France,2023-2024,2023-11-24,18:30,2023-11-24T18:30:00Z,Nimes,Orleans,1:1,2:3,2,3,5,A,13,"13,16,51,59,78"
+france3,National,France,2023-2024,2023-11-26,14:00,2023-11-26T14:00:00Z,Versailles,Epinal,1:1,4:1,4,1,5,H,15,"15,25,47,87,92"
+france3,National,France,2023-2024,2023-11-27,17:30,2023-11-27T17:30:00Z,Niort,Sochaux,2:1,4:2,4,2,6,H,28,"28,36,42,60,63,78"
+france3,National,France,2023-2024,2023-12-01,18:30,2023-12-01T18:30:00Z,Epinal,Chateauroux,2:0,4:1,4,1,5,H,5,"5,48,60,73,80"
+france3,National,France,2023-2024,2023-12-01,18:30,2023-12-01T18:30:00Z,Rouen,Cholet,3:0,5:1,5,1,6,H,5,"5,26,34,66,76,91"
+france3,National,France,2023-2024,2023-12-01,18:30,2023-12-01T18:30:00Z,Le Mans,Nancy,1:0,1:3,1,3,4,A,31,"31,47,74,91"
+france3,National,France,2023-2024,2023-12-01,18:30,2023-12-01T18:30:00Z,Sochaux,Marignane GCB,1:0,4:0,4,0,4,H,23,"23,63,78,81"
+france3,National,France,2023-2024,2023-12-02,18:30,2023-12-02T18:30:00Z,Red Star,Nimes,2:0,2:0,2,0,2,H,2,"2,10"
+france3,National,France,2023-2024,2023-12-04,20:00,2023-12-04T20:00:00Z,Martigues,Niort,0:0,1:0,1,0,1,H,94,94
+france3,National,France,2023-2024,2023-12-15,18:30,2023-12-15T18:30:00Z,Nimes,GOAL FC,1:2,1:2,1,2,3,A,14,"14,35,37"
+france3,National,France,2023-2024,2023-12-15,18:30,2023-12-15T18:30:00Z,Dijon,Sochaux,0:1,0:3,0,3,3,A,9,"9,81,89"
+france3,National,France,2023-2024,2023-12-15,18:30,2023-12-15T18:30:00Z,Cholet,Le Mans,0:0,0:1,0,1,1,A,60,60
+france3,National,France,2023-2024,2023-12-15,18:30,2023-12-15T18:30:00Z,Marignane GCB,Martigues,1:0,1:0,1,0,1,H,39,39
+france3,National,France,2023-2024,2023-12-15,18:30,2023-12-15T18:30:00Z,Nancy,Avranches,0:0,1:0,1,0,1,H,69,69
+france3,National,France,2023-2024,2023-12-15,18:30,2023-12-15T18:30:00Z,Niort,Rouen,0:0,1:2,1,2,3,A,47,"47,52,84"
+france3,National,France,2023-2024,2023-12-15,18:30,2023-12-15T18:30:00Z,Orleans,Epinal,1:0,2:0,2,0,2,H,21,"21,54"
+france3,National,France,2023-2024,2023-12-15,18:30,2023-12-15T18:30:00Z,Villefranche,Chateauroux,2:1,2:2,2,2,4,D,4,"4,31,37,58"
+france3,National,France,2023-2024,2023-12-18,20:00,2023-12-18T20:00:00Z,Versailles,Red Star,1:1,2:2,2,2,4,D,45,"45,46,46,48"
+france3,National,France,2023-2024,2024-01-12,18:30,2024-01-12T18:30:00Z,Rouen,Marignane GCB,0:0,1:0,1,0,1,H,55,55
+france3,National,France,2023-2024,2024-01-12,18:30,2024-01-12T18:30:00Z,Villefranche,Epinal,1:0,1:0,1,0,1,H,35,35
+france3,National,France,2023-2024,2024-01-12,18:30,2024-01-12T18:30:00Z,Red Star,Orleans,1:0,2:1,2,1,3,H,6,"6,54,56"
+france3,National,France,2023-2024,2024-01-12,18:30,2024-01-12T18:30:00Z,Avranches,Cholet,1:1,2:1,2,1,3,H,10,"10,41,67"
+france3,National,France,2023-2024,2024-01-12,18:30,2024-01-12T18:30:00Z,Chateauroux,Nancy,0:1,0:1,0,1,1,A,44,44
+france3,National,France,2023-2024,2024-01-12,18:30,2024-01-12T18:30:00Z,GOAL FC,Versailles,1:0,2:0,2,0,2,H,34,"34,64"
+france3,National,France,2023-2024,2024-01-12,18:30,2024-01-12T18:30:00Z,Le Mans,Niort,0:1,0:2,0,2,2,A,16,"16,60"
+france3,National,France,2023-2024,2024-01-12,18:30,2024-01-12T18:30:00Z,Martigues,Dijon,1:0,3:1,3,1,4,H,25,"25,46,62,80"
+france3,National,France,2023-2024,2024-01-15,17:15,2024-01-15T17:15:00Z,Sochaux,Nimes,1:0,1:0,1,0,1,H,43,43
+france3,National,France,2023-2024,2024-01-19,18:30,2024-01-19T18:30:00Z,Cholet,Villefranche,0:0,0:0,0,0,0,D,,
+france3,National,France,2023-2024,2024-01-19,18:30,2024-01-19T18:30:00Z,Marignane GCB,Avranches,3:0,4:1,4,1,5,H,24,"24,42,44,54,78"
+france3,National,France,2023-2024,2024-01-22,17:15,2024-01-22T17:15:00Z,Dijon,Le Mans,0:1,1:1,1,1,2,D,35,"35,57"
+france3,National,France,2023-2024,2024-01-22,18:00,2024-01-22T18:00:00Z,Versailles,Martigues,0:1,0:1,0,1,1,A,35,35
+france3,National,France,2023-2024,2024-01-26,18:30,2024-01-26T18:30:00Z,Epinal,Nancy,1:0,1:2,1,2,3,A,33,"33,82,92"
+france3,National,France,2023-2024,2024-01-26,18:30,2024-01-26T18:30:00Z,Nimes,Rouen,0:0,2:0,2,0,2,H,47,"47,50"
+france3,National,France,2023-2024,2024-01-26,18:30,2024-01-26T18:30:00Z,Niort,Chateauroux,0:0,0:0,0,0,0,D,,
+france3,National,France,2023-2024,2024-01-26,18:30,2024-01-26T18:30:00Z,Orleans,Versailles,2:1,2:1,2,1,3,H,23,"23,30,32"
+france3,National,France,2023-2024,2024-01-26,18:30,2024-01-26T18:30:00Z,GOAL FC,Dijon,0:1,1:2,1,2,3,A,16,"16,47,70"
+france3,National,France,2023-2024,2024-02-02,18:30,2024-02-02T18:30:00Z,Chateauroux,Marignane GCB,1:0,3:0,3,0,3,H,6,"6,85,91"
+france3,National,France,2023-2024,2024-02-02,18:30,2024-02-02T18:30:00Z,GOAL FC,Epinal,0:0,0:1,0,1,1,A,82,82
+france3,National,France,2023-2024,2024-02-02,18:30,2024-02-02T18:30:00Z,Avranches,Dijon,0:3,1:4,1,4,5,A,17,"17,37,39,59,80"
+france3,National,France,2023-2024,2024-02-02,18:30,2024-02-02T18:30:00Z,Le Mans,Nimes,0:0,0:0,0,0,0,D,,
+france3,National,France,2023-2024,2024-02-02,18:30,2024-02-02T18:30:00Z,Martigues,Orleans,0:0,1:1,1,1,2,D,76,"76,95"
+france3,National,France,2023-2024,2024-02-02,18:30,2024-02-02T18:30:00Z,Nancy,Cholet,0:0,1:0,1,0,1,H,92,92
+france3,National,France,2023-2024,2024-02-02,18:30,2024-02-02T18:30:00Z,Rouen,Versailles,1:1,1:2,1,2,3,A,20,"20,35,89"
+france3,National,France,2023-2024,2024-02-02,18:30,2024-02-02T18:30:00Z,Sochaux,Red Star,2:0,2:2,2,2,4,D,19,"19,48,48,96"
+france3,National,France,2023-2024,2024-02-02,18:30,2024-02-02T18:30:00Z,Villefranche,Niort,0:3,0:4,0,4,4,A,6,"6,29,31,56"
+france3,National,France,2023-2024,2024-02-09,18:30,2024-02-09T18:30:00Z,Marignane GCB,Villefranche,1:0,1:1,1,1,2,D,19,"19,58"
+france3,National,France,2023-2024,2024-02-09,18:30,2024-02-09T18:30:00Z,Nimes,Avranches,0:0,1:0,1,0,1,H,82,82
+france3,National,France,2023-2024,2024-02-09,18:30,2024-02-09T18:30:00Z,Red Star,Martigues,1:0,2:0,2,0,2,H,7,"7,48"
+france3,National,France,2023-2024,2024-02-09,18:30,2024-02-09T18:30:00Z,Versailles,Le Mans,0:0,0:0,0,0,0,D,,
+france3,National,France,2023-2024,2024-02-09,18:30,2024-02-09T18:30:00Z,Epinal,Cholet,2:0,3:1,3,1,4,H,30,"30,39,48,66"
+france3,National,France,2023-2024,2024-02-09,18:30,2024-02-09T18:30:00Z,Dijon,Chateauroux,1:0,1:1,1,1,2,D,29,"29,55"
+france3,National,France,2023-2024,2024-02-12,18:30,2024-02-12T18:30:00Z,Orleans,Rouen,0:0,0:0,0,0,0,D,,
+france3,National,France,2023-2024,2024-02-12,17:30,2024-02-12T17:30:00Z,Niort,Nancy,0:1,2:1,2,1,3,H,19,"19,60,96"
+france3,National,France,2023-2024,2024-02-16,18:30,2024-02-16T18:30:00Z,Martigues,GOAL FC,1:0,3:0,3,0,3,H,13,"13,84,88"
+france3,National,France,2023-2024,2024-02-16,18:30,2024-02-16T18:30:00Z,Le Mans,Orleans,0:0,0:1,0,1,1,A,73,73
+france3,National,France,2023-2024,2024-02-16,18:30,2024-02-16T18:30:00Z,Cholet,Niort,1:1,1:1,1,1,2,D,20,"20,44"
+france3,National,France,2023-2024,2024-02-16,18:30,2024-02-16T18:30:00Z,Chateauroux,Nimes,0:0,0:1,0,1,1,A,89,89
+france3,National,France,2023-2024,2024-02-16,18:30,2024-02-16T18:30:00Z,Avranches,Versailles,1:0,1:0,1,0,1,H,29,29
+france3,National,France,2023-2024,2024-02-16,18:30,2024-02-16T18:30:00Z,Villefranche,Dijon,3:0,4:0,4,0,4,H,13,"13,24,44,77"
+france3,National,France,2023-2024,2024-02-16,18:30,2024-02-16T18:30:00Z,Nancy,Marignane GCB,3:0,4:1,4,1,5,H,14,"14,32,47,64,72"
+france3,National,France,2023-2024,2024-02-16,18:30,2024-02-16T18:30:00Z,Sochaux,Epinal,0:1,0:1,0,1,1,A,17,17
+france3,National,France,2023-2024,2024-02-19,17:30,2024-02-19T17:30:00Z,Rouen,Red Star,0:0,1:0,1,0,1,H,62,62
+france3,National,France,2023-2024,2024-02-23,18:30,2024-02-23T18:30:00Z,Red Star,Le Mans,1:1,4:1,4,1,5,H,20,"20,47,59,70,73"
+france3,National,France,2023-2024,2024-02-23,18:30,2024-02-23T18:30:00Z,Versailles,Chateauroux,0:1,1:3,1,3,4,A,33,"33,53,73,80"
+france3,National,France,2023-2024,2024-02-23,18:30,2024-02-23T18:30:00Z,Sochaux,Martigues,0:0,1:1,1,1,2,D,47,"47,85"
+france3,National,France,2023-2024,2024-02-23,18:30,2024-02-23T18:30:00Z,Epinal,Niort,0:2,0:3,0,3,3,A,24,"24,44,48"
+france3,National,France,2023-2024,2024-02-23,18:30,2024-02-23T18:30:00Z,Orleans,Avranches,2:0,3:1,3,1,4,H,8,"8,39,50,70"
+france3,National,France,2023-2024,2024-02-23,18:30,2024-02-23T18:30:00Z,Marignane GCB,Cholet,1:1,3:2,3,2,5,H,14,"14,18,70,73,93"
+france3,National,France,2023-2024,2024-02-23,18:30,2024-02-23T18:30:00Z,GOAL FC,Rouen,0:0,1:0,1,0,1,H,81,81
+france3,National,France,2023-2024,2024-02-23,18:30,2024-02-23T18:30:00Z,Nimes,Villefranche,0:1,1:1,1,1,2,D,26,"26,90"
+france3,National,France,2023-2024,2024-02-26,17:30,2024-02-26T17:30:00Z,Dijon,Nancy,0:0,3:1,3,1,4,H,73,"73,82,90,93"
+france3,National,France,2023-2024,2024-02-27,18:30,2024-02-27T18:30:00Z,Villefranche,Le Mans,0:3,0:4,0,4,4,A,34,"34,40,46,70"
+france3,National,France,2023-2024,2024-02-27,18:30,2024-02-27T18:30:00Z,Red Star,GOAL FC,2:1,2:1,2,1,3,H,11,"11,14,23"
+france3,National,France,2023-2024,2024-02-27,18:30,2024-02-27T18:30:00Z,Orleans,Sochaux,0:0,0:0,0,0,0,D,,
+france3,National,France,2023-2024,2024-03-01,18:30,2024-03-01T18:30:00Z,Nancy,Nimes,0:1,3:1,3,1,4,H,12,"12,47,76,93"
+france3,National,France,2023-2024,2024-03-01,18:30,2024-03-01T18:30:00Z,Martigues,Epinal,0:0,2:1,2,1,3,H,52,"52,61,94"
+france3,National,France,2023-2024,2024-03-01,18:30,2024-03-01T18:30:00Z,Cholet,Dijon,0:1,2:1,2,1,3,H,3,"3,61,86"
+france3,National,France,2023-2024,2024-03-01,14:00,2024-03-01T14:00:00Z,Niort,Marignane GCB,1:1,3:2,3,2,5,H,25,"25,36,52,60,81"
+france3,National,France,2023-2024,2024-03-02,18:30,2024-03-02T18:30:00Z,Chateauroux,Orleans,0:1,2:1,2,1,3,H,31,"31,48,93"
+france3,National,France,2023-2024,2024-03-02,16:00,2024-03-02T16:00:00Z,Avranches,Red Star,0:0,0:0,0,0,0,D,,
+france3,National,France,2023-2024,2024-03-02,16:00,2024-03-02T16:00:00Z,Villefranche,Versailles,0:1,0:1,0,1,1,A,45,45
+france3,National,France,2023-2024,2024-03-02,18:30,2024-03-02T18:30:00Z,Le Mans,GOAL FC,1:0,2:0,2,0,2,H,42,"42,65"
+france3,National,France,2023-2024,2024-03-04,17:30,2024-03-04T17:30:00Z,Rouen,Sochaux,1:0,1:0,1,0,1,H,49,49
+france3,National,France,2023-2024,2024-03-08,18:30,2024-03-08T18:30:00Z,Martigues,Rouen,1:1,3:1,3,1,4,H,9,"9,39,70,92"
+france3,National,France,2023-2024,2024-03-08,18:30,2024-03-08T18:30:00Z,Versailles,Nancy,0:1,1:1,1,1,2,D,41,"41,70"
+france3,National,France,2023-2024,2024-03-08,18:30,2024-03-08T18:30:00Z,Red Star,Chateauroux,0:0,0:0,0,0,0,D,,
+france3,National,France,2023-2024,2024-03-08,18:30,2024-03-08T18:30:00Z,Orleans,Villefranche,1:0,2:0,2,0,2,H,47,"47,64"
+france3,National,France,2023-2024,2024-03-08,18:30,2024-03-08T18:30:00Z,Nimes,Cholet,0:1,2:1,2,1,3,H,45,"45,80,84"
+france3,National,France,2023-2024,2024-03-08,18:30,2024-03-08T18:30:00Z,GOAL FC,Avranches,3:0,4:1,4,1,5,H,11,"11,14,41,59,74"
+france3,National,France,2023-2024,2024-03-08,18:30,2024-03-08T18:30:00Z,Epinal,Marignane GCB,0:1,0:2,0,2,2,A,40,"40,85"
+france3,National,France,2023-2024,2024-03-09,14:00,2024-03-09T14:00:00Z,Sochaux,Le Mans,2:0,2:2,2,2,4,D,31,"31,41,61,82"
+france3,National,France,2023-2024,2024-03-11,17:30,2024-03-11T17:30:00Z,Dijon,Niort,0:0,1:0,1,0,1,H,52,52
+france3,National,France,2023-2024,2024-03-12,18:30,2024-03-12T18:30:00Z,Rouen,Villefranche,1:0,1:0,1,0,1,H,6,6
+france3,National,France,2023-2024,2024-03-15,18:30,2024-03-15T18:30:00Z,Cholet,Versailles,0:0,0:1,0,1,1,A,85,85
+france3,National,France,2023-2024,2024-03-15,18:30,2024-03-15T18:30:00Z,Marignane GCB,Dijon,1:0,2:1,2,1,3,H,27,"27,63,80"
+france3,National,France,2023-2024,2024-03-15,18:30,2024-03-15T18:30:00Z,Le Mans,Martigues,0:0,2:0,2,0,2,H,86,"86,94"
+france3,National,France,2023-2024,2024-03-15,18:30,2024-03-15T18:30:00Z,Chateauroux,GOAL FC,0:1,3:2,3,2,5,H,47,"47,50,73,93,94"
+france3,National,France,2023-2024,2024-03-15,18:30,2024-03-15T18:30:00Z,Avranches,Sochaux,0:0,0:1,0,1,1,A,91,91
+france3,National,France,2023-2024,2024-03-15,14:00,2024-03-15T14:00:00Z,Niort,Nimes,2:1,3:2,3,2,5,H,9,"9,15,23,73,87"
+france3,National,France,2023-2024,2024-03-15,18:30,2024-03-15T18:30:00Z,Nancy,Orleans,1:0,1:0,1,0,1,H,31,31
+france3,National,France,2023-2024,2024-03-17,18:30,2024-03-17T18:30:00Z,Rouen,Epinal,1:0,1:0,1,0,1,H,47,47
+france3,National,France,2023-2024,2024-03-18,20:00,2024-03-18T20:00:00Z,Villefranche,Red Star,0:1,0:2,0,2,2,A,46,"46,49"
+france3,National,France,2023-2024,2024-03-22,18:30,2024-03-22T18:30:00Z,GOAL FC,Villefranche,0:0,1:0,1,0,1,H,61,61
+france3,National,France,2023-2024,2024-03-22,18:30,2024-03-22T18:30:00Z,Nimes,Marignane GCB,0:0,1:1,1,1,2,D,65,"65,93"
+france3,National,France,2023-2024,2024-03-22,18:30,2024-03-22T18:30:00Z,Martigues,Avranches,1:0,2:0,2,0,2,H,28,"28,92"
+france3,National,France,2023-2024,2024-03-22,18:30,2024-03-22T18:30:00Z,Epinal,Dijon,0:0,1:1,1,1,2,D,81,"81,84"
+france3,National,France,2023-2024,2024-03-22,18:30,2024-03-22T18:30:00Z,Sochaux,Chateauroux,0:1,0:2,0,2,2,A,32,"32,82"
+france3,National,France,2023-2024,2024-03-22,18:30,2024-03-22T18:30:00Z,Rouen,Le Mans,0:0,0:1,0,1,1,A,84,84
+france3,National,France,2023-2024,2024-03-22,18:30,2024-03-22T18:30:00Z,Red Star,Nancy,0:0,1:1,1,1,2,D,61,"61,68"
+france3,National,France,2023-2024,2024-03-22,18:30,2024-03-22T18:30:00Z,Orleans,Cholet,0:1,1:2,1,2,3,A,35,"35,51,58"
+france3,National,France,2023-2024,2024-03-25,20:00,2024-03-25T20:00:00Z,Versailles,Niort,0:1,1:1,1,1,2,D,46,"46,93"
+france3,National,France,2023-2024,2024-03-26,18:00,2024-03-26T18:00:00Z,Avranches,Villefranche,1:2,1:3,1,3,4,A,23,"23,26,30,57"
+france3,National,France,2023-2024,2024-03-26,18:00,2024-03-26T18:00:00Z,GOAL FC,Sochaux,2:0,2:2,2,2,4,D,4,"4,28,52,54"
+france3,National,France,2023-2024,2024-03-29,18:30,2024-03-29T18:30:00Z,Le Mans,Epinal,1:0,1:0,1,0,1,H,24,24
+france3,National,France,2023-2024,2024-03-29,18:30,2024-03-29T18:30:00Z,Dijon,Nimes,1:0,1:1,1,1,2,D,33,"33,47"
+france3,National,France,2023-2024,2024-03-29,18:30,2024-03-29T18:30:00Z,Cholet,Red Star,0:0,1:1,1,1,2,D,49,"49,82"
+france3,National,France,2023-2024,2024-03-29,18:30,2024-03-29T18:30:00Z,Chateauroux,Martigues,0:0,1:0,1,0,1,H,57,57
+france3,National,France,2023-2024,2024-03-29,18:30,2024-03-29T18:30:00Z,Marignane GCB,Versailles,0:0,2:0,2,0,2,H,68,"68,94"
+france3,National,France,2023-2024,2024-03-30,18:30,2024-03-30T18:30:00Z,Villefranche,Sochaux,1:1,2:2,2,2,4,D,4,"4,39,60,96"
+france3,National,France,2023-2024,2024-03-30,18:30,2024-03-30T18:30:00Z,Avranches,Rouen,1:1,1:2,1,2,3,A,12,"12,20,93"
+france3,National,France,2023-2024,2024-03-30,18:30,2024-03-30T18:30:00Z,Nancy,GOAL FC,2:0,2:2,2,2,4,D,8,"8,19,50,64"
+france3,National,France,2023-2024,2024-04-01,14:30,2024-04-01T14:30:00Z,Niort,Orleans,0:0,0:0,0,0,0,D,,
+france3,National,France,2023-2024,2024-04-05,17:30,2024-04-05T17:30:00Z,Orleans,Marignane GCB,0:0,1:1,1,1,2,D,54,"54,94"
+france3,National,France,2023-2024,2024-04-05,17:30,2024-04-05T17:30:00Z,Epinal,Nimes,2:0,2:1,2,1,3,H,35,"35,39,67"
+france3,National,France,2023-2024,2024-04-05,17:30,2024-04-05T17:30:00Z,Versailles,Dijon,1:0,2:0,2,0,2,H,38,"38,55"
+france3,National,France,2023-2024,2024-04-05,17:30,2024-04-05T17:30:00Z,Red Star,Niort,0:1,2:1,2,1,3,H,25,"25,58,70"
+france3,National,France,2023-2024,2024-04-05,17:30,2024-04-05T17:30:00Z,GOAL FC,Cholet,2:1,3:4,3,4,7,A,10,"10,19,42,51,84,85,93"
+france3,National,France,2023-2024,2024-04-05,17:30,2024-04-05T17:30:00Z,Le Mans,Avranches,2:2,3:4,3,4,7,A,16,"16,22,30,41,47,89,93"
+france3,National,France,2023-2024,2024-04-05,17:30,2024-04-05T17:30:00Z,Martigues,Villefranche,0:0,1:0,1,0,1,H,80,80
+france3,National,France,2023-2024,2024-04-06,16:00,2024-04-06T16:00:00Z,Rouen,Chateauroux,0:1,1:1,1,1,2,D,47,"47,92"
+france3,National,France,2023-2024,2024-04-08,19:00,2024-04-08T19:00:00Z,Sochaux,Nancy,2:0,4:1,4,1,5,H,47,"47,48,54,89,94"
+france3,National,France,2023-2024,2024-04-12,15:45,2024-04-12T15:45:00Z,Niort,GOAL FC,2:0,2:0,2,0,2,H,7,"7,47"
+france3,National,France,2023-2024,2024-04-12,17:30,2024-04-12T17:30:00Z,Avranches,Epinal,0:1,0:2,0,2,2,A,30,"30,56"
+france3,National,France,2023-2024,2024-04-12,17:30,2024-04-12T17:30:00Z,Chateauroux,Le Mans,1:1,1:2,1,2,3,A,3,"3,44,69"
+france3,National,France,2023-2024,2024-04-12,17:30,2024-04-12T17:30:00Z,Cholet,Sochaux,1:0,1:0,1,0,1,H,44,44
+france3,National,France,2023-2024,2024-04-12,17:30,2024-04-12T17:30:00Z,Dijon,Orleans,0:0,1:0,1,0,1,H,86,86
+france3,National,France,2023-2024,2024-04-12,17:30,2024-04-12T17:30:00Z,Marignane GCB,Red Star,0:1,0:2,0,2,2,A,18,"18,73"
+france3,National,France,2023-2024,2024-04-12,17:30,2024-04-12T17:30:00Z,Nimes,Versailles,0:0,0:1,0,1,1,A,85,85
+france3,National,France,2023-2024,2024-04-12,17:30,2024-04-12T17:30:00Z,Villefranche,Rouen,0:0,1:1,1,1,2,D,67,"67,80"
+france3,National,France,2023-2024,2024-04-15,16:30,2024-04-15T16:30:00Z,Nancy,Martigues,2:1,3:2,3,2,5,H,16,"16,36,43,82,94"
+france3,National,France,2023-2024,2024-04-19,17:30,2024-04-19T17:30:00Z,Rouen,Nancy,1:2,2:3,2,3,5,A,4,"4,32,48,64,87"
+france3,National,France,2023-2024,2024-04-19,17:30,2024-04-19T17:30:00Z,Avranches,Chateauroux,0:0,1:0,1,0,1,H,57,57
+france3,National,France,2023-2024,2024-04-19,17:30,2024-04-19T17:30:00Z,GOAL FC,Marignane GCB,3:0,3:0,3,0,3,H,20,"20,24,48"
+france3,National,France,2023-2024,2024-04-19,17:30,2024-04-19T17:30:00Z,Epinal,Versailles,0:1,0:1,0,1,1,A,11,11
+france3,National,France,2023-2024,2024-04-19,17:30,2024-04-19T17:30:00Z,Le Mans,Villefranche,1:1,1:1,1,1,2,D,23,"23,32"
+france3,National,France,2023-2024,2024-04-19,17:30,2024-04-19T17:30:00Z,Martigues,Cholet,2:1,2:2,2,2,4,D,5,"5,17,21,61"
+france3,National,France,2023-2024,2024-04-19,17:30,2024-04-19T17:30:00Z,Orleans,Nimes,0:1,0:1,0,1,1,A,12,12
+france3,National,France,2023-2024,2024-04-19,17:30,2024-04-19T17:30:00Z,Red Star,Dijon,0:1,0:2,0,2,2,A,19,"19,50"
+france3,National,France,2023-2024,2024-04-22,19:00,2024-04-22T19:00:00Z,Sochaux,Niort,2:0,2:1,2,1,3,H,6,"6,24,68"
+france3,National,France,2023-2024,2024-04-26,17:30,2024-04-26T17:30:00Z,Cholet,Rouen,1:1,1:2,1,2,3,A,16,"16,38,88"
+france3,National,France,2023-2024,2024-04-26,17:30,2024-04-26T17:30:00Z,Chateauroux,Epinal,1:3,1:4,1,4,5,A,3,"3,5,9,32,72"
+france3,National,France,2023-2024,2024-04-26,17:30,2024-04-26T17:30:00Z,Marignane GCB,Sochaux,0:2,1:2,1,2,3,A,23,"23,38,59"
+france3,National,France,2023-2024,2024-04-26,17:30,2024-04-26T17:30:00Z,Dijon,GOAL FC,1:0,3:0,3,0,3,H,24,"24,72,84"
+france3,National,France,2023-2024,2024-04-26,17:30,2024-04-26T17:30:00Z,Villefranche,Avranches,0:0,0:1,0,1,1,A,50,50
+france3,National,France,2023-2024,2024-04-26,17:30,2024-04-26T17:30:00Z,Versailles,Orleans,0:0,0:0,0,0,0,D,,
+france3,National,France,2023-2024,2024-04-26,16:30,2024-04-26T16:30:00Z,Niort,Martigues,1:2,1:3,1,3,4,A,11,"11,36,47,68"
+france3,National,France,2023-2024,2024-04-26,17:30,2024-04-26T17:30:00Z,Nancy,Le Mans,2:2,3:6,3,6,9,A,6,"6,22,31,45,49,54,72,86,94"
+france3,National,France,2023-2024,2024-04-29,19:00,2024-04-29T19:00:00Z,Nimes,Red Star,1:0,1:0,1,0,1,H,14,14
+france3,National,France,2023-2024,2024-05-03,17:30,2024-05-03T17:30:00Z,Epinal,Orleans,0:0,0:0,0,0,0,D,,
+france3,National,France,2023-2024,2024-05-03,17:30,2024-05-03T17:30:00Z,Avranches,Nancy,0:0,0:3,0,3,3,A,82,"82,87,92"
+france3,National,France,2023-2024,2024-05-03,17:30,2024-05-03T17:30:00Z,GOAL FC,Nimes,1:1,1:2,1,2,3,A,34,"34,43,88"
+france3,National,France,2023-2024,2024-05-03,17:00,2024-05-03T17:00:00Z,Chateauroux,Villefranche,0:0,1:0,1,0,1,H,81,81
+france3,National,France,2023-2024,2024-05-03,17:30,2024-05-03T17:30:00Z,Sochaux,Dijon,0:0,0:0,0,0,0,D,,
+france3,National,France,2023-2024,2024-05-03,17:30,2024-05-03T17:30:00Z,Red Star,Versailles,1:1,1:2,1,2,3,A,19,"19,30,50"
+france3,National,France,2023-2024,2024-05-03,19:00,2024-05-03T19:00:00Z,Martigues,Marignane GCB,2:1,2:1,2,1,3,H,34,"34,40,46"
+france3,National,France,2023-2024,2024-05-03,17:30,2024-05-03T17:30:00Z,Le Mans,Cholet,2:2,3:3,3,3,6,D,7,"7,14,28,47,77,85"
+france3,National,France,2023-2024,2024-05-04,16:00,2024-05-04T16:00:00Z,Rouen,Niort,2:1,4:2,4,2,6,H,6,"6,29,46,53,62,74"
+france3,National,France,2023-2024,2024-05-10,19:00,2024-05-10T19:00:00Z,Dijon,Martigues,2:1,3:2,3,2,5,H,2,"2,11,27,57,93"
+france3,National,France,2023-2024,2024-05-10,19:00,2024-05-10T19:00:00Z,Versailles,GOAL FC,0:0,0:1,0,1,1,A,50,50
+france3,National,France,2023-2024,2024-05-10,19:00,2024-05-10T19:00:00Z,Orleans,Red Star,1:0,2:1,2,1,3,H,42,"42,66,75"
+france3,National,France,2023-2024,2024-05-10,19:00,2024-05-10T19:00:00Z,Niort,Le Mans,0:0,2:0,2,0,2,H,55,"55,88"
+france3,National,France,2023-2024,2024-05-10,19:00,2024-05-10T19:00:00Z,Nimes,Sochaux,2:0,4:2,4,2,6,H,21,"21,27,47,59,62,85"
+france3,National,France,2023-2024,2024-05-10,19:00,2024-05-10T19:00:00Z,Nancy,Chateauroux,0:3,1:3,1,3,4,A,4,"4,16,37,54"
+france3,National,France,2023-2024,2024-05-10,19:00,2024-05-10T19:00:00Z,Marignane GCB,Rouen,1:0,2:0,2,0,2,H,32,"32,91"
+france3,National,France,2023-2024,2024-05-10,19:00,2024-05-10T19:00:00Z,Epinal,Villefranche,0:2,1:2,1,2,3,A,36,"36,45,66"
+france3,National,France,2023-2024,2024-05-10,19:00,2024-05-10T19:00:00Z,Cholet,Avranches,0:0,0:2,0,2,2,A,46,"46,62"
+france3,National,France,2023-2024,2024-05-18,16:00,2024-05-18T16:00:00Z,Avranches,Niort,0:1,1:3,1,3,4,A,13,"13,83,87,96"
+france3,National,France,2023-2024,2024-05-18,16:00,2024-05-18T16:00:00Z,Villefranche,Nancy,0:0,2:1,2,1,3,H,72,"72,79,95"
+france3,National,France,2023-2024,2024-05-18,16:00,2024-05-18T16:00:00Z,Sochaux,Versailles,1:0,1:1,1,1,2,D,18,"18,81"
+france3,National,France,2023-2024,2024-05-18,16:00,2024-05-18T16:00:00Z,Red Star,Epinal,3:2,4:2,4,2,6,H,21,"21,25,34,40,46,80"
+france3,National,France,2023-2024,2024-05-18,16:00,2024-05-18T16:00:00Z,Martigues,Nimes,1:0,1:0,1,0,1,H,6,6
+france3,National,France,2023-2024,2024-05-18,16:00,2024-05-18T16:00:00Z,Le Mans,Marignane GCB,0:0,2:1,2,1,3,H,69,"69,85,94"
+france3,National,France,2023-2024,2024-05-18,16:00,2024-05-18T16:00:00Z,GOAL FC,Orleans,1:0,1:1,1,1,2,D,7,"7,56"
+france3,National,France,2023-2024,2024-05-18,16:00,2024-05-18T16:00:00Z,Chateauroux,Cholet,1:1,1:2,1,2,3,A,27,"27,31,80"
+france3,National,France,2023-2024,2024-05-18,16:00,2024-05-18T16:00:00Z,Rouen,Dijon,0:2,0:5,0,5,5,A,6,"6,17,48,55,92"
+france3,National,France,2024-2025,2024-08-16,17:30,2024-08-16T17:30:00Z,Sochaux,Quevilly Rouen,0:0,2:0,2,0,2,H,51,"51,88"
+france3,National,France,2024-2025,2024-08-16,17:30,2024-08-16T17:30:00Z,Valenciennes,Aubagne,0:0,1:0,1,0,1,H,69,69
+france3,National,France,2024-2025,2024-08-16,17:30,2024-08-16T17:30:00Z,Rouen,Nancy,2:1,2:2,2,2,4,D,12,"12,34,35,78"
+france3,National,France,2024-2025,2024-08-16,17:30,2024-08-16T17:30:00Z,Nimes,Orleans,1:0,1:2,1,2,3,A,11,"11,75,85"
+france3,National,France,2024-2025,2024-08-16,17:30,2024-08-16T17:30:00Z,Dijon,Bourg en Bresse,0:0,0:1,0,1,1,A,62,62
+france3,National,France,2024-2025,2024-08-16,17:30,2024-08-16T17:30:00Z,Concarneau,Paris 13 Atl.,1:0,2:0,2,0,2,H,40,"40,48"
+france3,National,France,2024-2025,2024-08-16,17:30,2024-08-16T17:30:00Z,Chateauroux,Boulogne,0:0,0:1,0,1,1,A,57,57
+france3,National,France,2024-2025,2024-08-19,17:00,2024-08-19T17:00:00Z,Versailles,Le Mans,0:0,1:0,1,0,1,H,84,84
+france3,National,France,2024-2025,2024-08-23,17:30,2024-08-23T17:30:00Z,Aubagne,Rouen,0:1,2:1,2,1,3,H,9,"9,86,93"
+france3,National,France,2024-2025,2024-08-23,17:30,2024-08-23T17:30:00Z,Nancy,Concarneau,1:0,3:0,3,0,3,H,22,"22,49,74"
+france3,National,France,2024-2025,2024-08-23,17:30,2024-08-23T17:30:00Z,Le Mans,Villefranche,0:0,0:0,0,0,0,D,,
+france3,National,France,2024-2025,2024-08-23,17:30,2024-08-23T17:30:00Z,Quevilly Rouen,Dijon,1:0,2:1,2,1,3,H,46,"46,77,90"
+france3,National,France,2024-2025,2024-08-23,17:30,2024-08-23T17:30:00Z,Paris 13 Atl.,Versailles,1:1,1:1,1,1,2,D,13,"13,48"
+france3,National,France,2024-2025,2024-08-23,17:30,2024-08-23T17:30:00Z,Nimes,Chateauroux,1:0,1:0,1,0,1,H,15,15
+france3,National,France,2024-2025,2024-08-24,15:00,2024-08-24T15:00:00Z,Bourg en Bresse,Boulogne,0:0,1:1,1,1,2,D,48,"48,93"
+france3,National,France,2024-2025,2024-08-30,17:30,2024-08-30T17:30:00Z,Chateauroux,Bourg en Bresse,2:0,2:0,2,0,2,H,30,"30,34"
+france3,National,France,2024-2025,2024-08-30,17:30,2024-08-30T17:30:00Z,Boulogne,Quevilly Rouen,2:0,2:0,2,0,2,H,22,"22,44"
+france3,National,France,2024-2025,2024-08-30,17:30,2024-08-30T17:30:00Z,Villefranche,Paris 13 Atl.,1:1,1:1,1,1,2,D,19,"19,38"
+france3,National,France,2024-2025,2024-08-30,17:30,2024-08-30T17:30:00Z,Valenciennes,Nimes,1:0,2:0,2,0,2,H,24,"24,71"
+france3,National,France,2024-2025,2024-08-30,17:30,2024-08-30T17:30:00Z,Sochaux,Le Mans,0:1,0:1,0,1,1,A,12,12
+france3,National,France,2024-2025,2024-08-30,17:30,2024-08-30T17:30:00Z,Rouen,Orleans,0:0,0:2,0,2,2,A,63,"63,92"
+france3,National,France,2024-2025,2024-08-30,17:30,2024-08-30T17:30:00Z,Concarneau,Aubagne,0:0,0:0,0,0,0,D,,
+france3,National,France,2024-2025,2024-08-31,16:00,2024-08-31T16:00:00Z,Versailles,Nancy,0:0,0:0,0,0,0,D,,
+france3,National,France,2024-2025,2024-09-06,16:30,2024-09-06T16:30:00Z,Nimes,Rouen,1:1,2:2,2,2,4,D,13,"13,36,50,90"
+france3,National,France,2024-2025,2024-09-06,16:30,2024-09-06T16:30:00Z,Nancy,Villefranche,1:0,2:0,2,0,2,H,20,"20,56"
+france3,National,France,2024-2025,2024-09-06,16:30,2024-09-06T16:30:00Z,Valenciennes,Chateauroux,1:0,3:1,3,1,4,H,19,"19,59,91,93"
+france3,National,France,2024-2025,2024-09-06,16:30,2024-09-06T16:30:00Z,Aubagne,Versailles,1:3,3:3,3,3,6,D,4,"4,22,32,40,48,91"
+france3,National,France,2024-2025,2024-09-06,16:30,2024-09-06T16:30:00Z,Quevilly Rouen,Bourg en Bresse,0:0,0:0,0,0,0,D,,
+france3,National,France,2024-2025,2024-09-06,16:30,2024-09-06T16:30:00Z,Paris 13 Atl.,Sochaux,0:0,1:1,1,1,2,D,48,"48,63"
+france3,National,France,2024-2025,2024-09-06,16:30,2024-09-06T16:30:00Z,Orleans,Concarneau,2:0,2:3,2,3,5,A,1,"1,44,50,62,87"
+france3,National,France,2024-2025,2024-09-06,16:30,2024-09-06T16:30:00Z,Le Mans,Dijon,0:0,0:0,0,0,0,D,,
+france3,National,France,2024-2025,2024-09-13,17:30,2024-09-13T17:30:00Z,Dijon,Paris 13 Atl.,1:0,2:0,2,0,2,H,10,"10,63"
+france3,National,France,2024-2025,2024-09-13,17:30,2024-09-13T17:30:00Z,Villefranche,Aubagne,0:0,0:1,0,1,1,A,51,51
+france3,National,France,2024-2025,2024-09-13,17:30,2024-09-13T17:30:00Z,Sochaux,Nancy,1:0,2:3,2,3,5,A,42,"42,65,73,85,88"
+france3,National,France,2024-2025,2024-09-13,17:30,2024-09-13T17:30:00Z,Concarneau,Nimes,0:0,1:0,1,0,1,H,70,70
+france3,National,France,2024-2025,2024-09-13,17:30,2024-09-13T17:30:00Z,Chateauroux,Quevilly Rouen,1:0,4:3,4,3,7,H,18,"18,52,56,59,81,86,89"
+france3,National,France,2024-2025,2024-09-13,17:30,2024-09-13T17:30:00Z,Boulogne,Le Mans,2:0,3:2,3,2,5,H,5,"5,17,54,89,92"
+france3,National,France,2024-2025,2024-09-14,16:00,2024-09-14T16:00:00Z,Rouen,Valenciennes,1:0,1:1,1,1,2,D,36,"36,88"
+france3,National,France,2024-2025,2024-09-15,16:00,2024-09-15T16:00:00Z,Versailles,Orleans,0:2,1:3,1,3,4,A,4,"4,35,49,55"
+france3,National,France,2024-2025,2024-09-20,17:30,2024-09-20T17:30:00Z,Valenciennes,Concarneau,3:0,3:3,3,3,6,D,5,"5,7,37,48,68,99"
+france3,National,France,2024-2025,2024-09-20,17:30,2024-09-20T17:30:00Z,Rouen,Chateauroux,3:0,4:0,4,0,4,H,14,"14,33,43,72"
+france3,National,France,2024-2025,2024-09-20,17:30,2024-09-20T17:30:00Z,Paris 13 Atl.,Boulogne,0:1,0:1,0,1,1,A,4,4
+france3,National,France,2024-2025,2024-09-20,17:30,2024-09-20T17:30:00Z,Orleans,Villefranche,0:0,1:1,1,1,2,D,55,"55,85"
+france3,National,France,2024-2025,2024-09-20,17:30,2024-09-20T17:30:00Z,Nimes,Versailles,0:0,1:0,1,0,1,H,52,52
+france3,National,France,2024-2025,2024-09-20,17:30,2024-09-20T17:30:00Z,Nancy,Dijon,0:1,0:1,0,1,1,A,16,16
+france3,National,France,2024-2025,2024-09-20,17:30,2024-09-20T17:30:00Z,Aubagne,Sochaux,0:0,0:1,0,1,1,A,82,82
+france3,National,France,2024-2025,2024-09-20,17:30,2024-09-20T17:30:00Z,Le Mans,Bourg en Bresse,1:1,1:2,1,2,3,A,14,"14,46,75"
+france3,National,France,2024-2025,2024-09-26,17:30,2024-09-26T17:30:00Z,Versailles,Valenciennes,1:0,1:1,1,1,2,D,29,"29,56"
+france3,National,France,2024-2025,2024-09-27,17:30,2024-09-27T17:30:00Z,Bourg en Bresse,Paris 13 Atl.,0:1,0:3,0,3,3,A,3,"3,48,69"
+france3,National,France,2024-2025,2024-09-27,17:30,2024-09-27T17:30:00Z,Villefranche,Nimes,0:0,0:0,0,0,0,D,,
+france3,National,France,2024-2025,2024-09-27,17:30,2024-09-27T17:30:00Z,Sochaux,Orleans,0:0,0:0,0,0,0,D,,
+france3,National,France,2024-2025,2024-09-27,17:30,2024-09-27T17:30:00Z,Quevilly Rouen,Le Mans,0:1,1:2,1,2,3,A,41,"41,73,78"
+france3,National,France,2024-2025,2024-09-27,17:30,2024-09-27T17:30:00Z,Dijon,Aubagne,0:0,1:0,1,0,1,H,73,73
+france3,National,France,2024-2025,2024-09-27,17:30,2024-09-27T17:30:00Z,Concarneau,Rouen,1:0,1:1,1,1,2,D,45,"45,84"
+france3,National,France,2024-2025,2024-09-27,17:30,2024-09-27T17:30:00Z,Boulogne,Nancy,0:1,1:1,1,1,2,D,17,"17,54"
+france3,National,France,2024-2025,2024-10-04,17:30,2024-10-04T17:30:00Z,Nimes,Sochaux,0:0,1:1,1,1,2,D,67,"67,93"
+france3,National,France,2024-2025,2024-10-04,17:30,2024-10-04T17:30:00Z,Aubagne,Boulogne,2:0,3:0,3,0,3,H,16,"16,33,88"
+france3,National,France,2024-2025,2024-10-04,17:30,2024-10-04T17:30:00Z,Valenciennes,Villefranche,1:1,2:2,2,2,4,D,9,"9,29,53,90"
+france3,National,France,2024-2025,2024-10-04,17:30,2024-10-04T17:30:00Z,Orleans,Dijon,0:0,1:1,1,1,2,D,57,"57,81"
+france3,National,France,2024-2025,2024-10-04,17:30,2024-10-04T17:30:00Z,Paris 13 Atl.,Quevilly Rouen,0:0,0:1,0,1,1,A,65,65
+france3,National,France,2024-2025,2024-10-04,17:30,2024-10-04T17:30:00Z,Concarneau,Chateauroux,1:0,3:1,3,1,4,H,4,"4,78,81,92"
+france3,National,France,2024-2025,2024-10-04,17:30,2024-10-04T17:30:00Z,Nancy,Bourg en Bresse,0:0,1:0,1,0,1,H,81,81
+france3,National,France,2024-2025,2024-10-05,16:00,2024-10-05T16:00:00Z,Rouen,Versailles,0:0,0:0,0,0,0,D,,
+france3,National,France,2024-2025,2024-10-09,17:30,2024-10-09T17:30:00Z,Orleans,Valenciennes,2:1,4:1,4,1,5,H,26,"26,28,32,58,77"
+france3,National,France,2024-2025,2024-10-18,17:30,2024-10-18T17:30:00Z,Sochaux,Valenciennes,1:0,2:0,2,0,2,H,29,"29,94"
+france3,National,France,2024-2025,2024-10-18,17:30,2024-10-18T17:30:00Z,Boulogne,Orleans,2:0,3:0,3,0,3,H,13,"13,25,59"
+france3,National,France,2024-2025,2024-10-18,17:30,2024-10-18T17:30:00Z,Bourg en Bresse,Aubagne,1:0,2:1,2,1,3,H,39,"39,49,92"
+france3,National,France,2024-2025,2024-10-18,17:30,2024-10-18T17:30:00Z,Chateauroux,Le Mans,1:0,1:2,1,2,3,A,26,"26,76,82"
+france3,National,France,2024-2025,2024-10-18,17:30,2024-10-18T17:30:00Z,Dijon,Nimes,0:0,0:0,0,0,0,D,,
+france3,National,France,2024-2025,2024-10-18,17:30,2024-10-18T17:30:00Z,Quevilly Rouen,Nancy,0:1,0:1,0,1,1,A,7,7
+france3,National,France,2024-2025,2024-10-18,17:30,2024-10-18T17:30:00Z,Versailles,Concarneau,1:1,1:2,1,2,3,A,11,"11,39,64"
+france3,National,France,2024-2025,2024-10-18,17:30,2024-10-18T17:30:00Z,Villefranche,Rouen,1:1,2:1,2,1,3,H,38,"38,40,46"
+france3,National,France,2024-2025,2024-10-23,17:30,2024-10-23T17:30:00Z,Versailles,Chateauroux,0:0,1:0,1,0,1,H,93,93
+france3,National,France,2024-2025,2024-10-23,17:30,2024-10-23T17:30:00Z,Aubagne,Quevilly Rouen,1:0,1:1,1,1,2,D,10,"10,61"
+france3,National,France,2024-2025,2024-10-23,17:30,2024-10-23T17:30:00Z,Concarneau,Villefranche,0:0,1:1,1,1,2,D,71,"71,95"
+france3,National,France,2024-2025,2024-10-23,17:30,2024-10-23T17:30:00Z,Orleans,Bourg en Bresse,0:0,1:0,1,0,1,H,74,74
+france3,National,France,2024-2025,2024-10-23,17:30,2024-10-23T17:30:00Z,Nimes,Boulogne,1:0,2:0,2,0,2,H,26,"26,81"
+france3,National,France,2024-2025,2024-10-23,17:30,2024-10-23T17:30:00Z,Paris 13 Atl.,Le Mans,0:1,2:3,2,3,5,A,22,"22,46,57,69,87"
+france3,National,France,2024-2025,2024-10-23,17:30,2024-10-23T17:30:00Z,Rouen,Sochaux,0:0,0:0,0,0,0,D,,
+france3,National,France,2024-2025,2024-10-23,17:30,2024-10-23T17:30:00Z,Valenciennes,Dijon,2:0,2:0,2,0,2,H,24,"24,30"
+france3,National,France,2024-2025,2024-11-01,18:30,2024-11-01T18:30:00Z,Le Mans,Nancy,0:1,0:4,0,4,4,A,17,"17,50,58,91"
+france3,National,France,2024-2025,2024-11-01,18:30,2024-11-01T18:30:00Z,Sochaux,Concarneau,1:0,1:0,1,0,1,H,34,34
+france3,National,France,2024-2025,2024-11-01,18:30,2024-11-01T18:30:00Z,Dijon,Rouen,1:0,1:0,1,0,1,H,29,29
+france3,National,France,2024-2025,2024-11-01,18:30,2024-11-01T18:30:00Z,Villefranche,Versailles,0:2,1:3,1,3,4,A,17,"17,24,82,88"
+france3,National,France,2024-2025,2024-11-01,18:30,2024-11-01T18:30:00Z,Chateauroux,Paris 13 Atl.,0:0,1:1,1,1,2,D,50,"50,61"
+france3,National,France,2024-2025,2024-11-01,18:30,2024-11-01T18:30:00Z,Bourg en Bresse,Nimes,1:0,2:1,2,1,3,H,14,"14,50,70"
+france3,National,France,2024-2025,2024-11-01,18:30,2024-11-01T18:30:00Z,Boulogne,Valenciennes,0:0,0:0,0,0,0,D,,
+france3,National,France,2024-2025,2024-11-02,18:30,2024-11-02T18:30:00Z,Quevilly Rouen,Orleans,1:0,1:1,1,1,2,D,16,"16,76"
+france3,National,France,2024-2025,2024-11-08,18:30,2024-11-08T18:30:00Z,Concarneau,Dijon,0:0,1:2,1,2,3,A,50,"50,57,66"
+france3,National,France,2024-2025,2024-11-08,18:30,2024-11-08T18:30:00Z,Rouen,Boulogne,1:1,3:1,3,1,4,H,23,"23,24,86,91"
+france3,National,France,2024-2025,2024-11-08,18:30,2024-11-08T18:30:00Z,Aubagne,Le Mans,1:0,1:0,1,0,1,H,14,14
+france3,National,France,2024-2025,2024-11-08,18:30,2024-11-08T18:30:00Z,Nancy,Paris 13 Atl.,1:1,1:2,1,2,3,A,11,"11,31,59"
+france3,National,France,2024-2025,2024-11-08,18:30,2024-11-08T18:30:00Z,Nimes,Quevilly Rouen,0:1,0:2,0,2,2,A,18,"18,92"
+france3,National,France,2024-2025,2024-11-08,18:30,2024-11-08T18:30:00Z,Valenciennes,Bourg en Bresse,0:1,1:2,1,2,3,A,6,"6,77,80"
+france3,National,France,2024-2025,2024-11-08,18:30,2024-11-08T18:30:00Z,Versailles,Sochaux,0:0,1:1,1,1,2,D,63,"63,71"
+france3,National,France,2024-2025,2024-11-08,18:30,2024-11-08T18:30:00Z,Villefranche,Chateauroux,1:1,2:2,2,2,4,D,9,"9,45,58,79"
+france3,National,France,2024-2025,2024-11-22,18:30,2024-11-22T18:30:00Z,Le Mans,Orleans,0:2,0:2,0,2,2,A,7,"7,21"
+france3,National,France,2024-2025,2024-11-22,18:30,2024-11-22T18:30:00Z,Bourg en Bresse,Rouen,0:1,0:1,0,1,1,A,47,47
+france3,National,France,2024-2025,2024-11-22,18:30,2024-11-22T18:30:00Z,Chateauroux,Nancy,0:0,0:2,0,2,2,A,75,"75,83"
+france3,National,France,2024-2025,2024-11-22,18:30,2024-11-22T18:30:00Z,Sochaux,Villefranche,0:0,2:1,2,1,3,H,60,"60,82,90"
+france3,National,France,2024-2025,2024-11-22,18:30,2024-11-22T18:30:00Z,Quevilly Rouen,Valenciennes,1:0,2:0,2,0,2,H,1,"1,86"
+france3,National,France,2024-2025,2024-11-22,18:30,2024-11-22T18:30:00Z,Paris 13 Atl.,Aubagne,0:0,1:0,1,0,1,H,80,80
+france3,National,France,2024-2025,2024-11-22,18:30,2024-11-22T18:30:00Z,Dijon,Versailles,2:0,2:0,2,0,2,H,7,"7,31"
+france3,National,France,2024-2025,2024-11-23,18:30,2024-11-23T18:30:00Z,Boulogne,Concarneau,2:0,2:1,2,1,3,H,10,"10,20,56"
+france3,National,France,2024-2025,2024-12-06,18:30,2024-12-06T18:30:00Z,Versailles,Boulogne,1:2,2:3,2,3,5,A,3,"3,18,27,72,73"
+france3,National,France,2024-2025,2024-12-06,18:30,2024-12-06T18:30:00Z,Villefranche,Dijon,0:0,1:0,1,0,1,H,57,57
+france3,National,France,2024-2025,2024-12-06,18:30,2024-12-06T18:30:00Z,Orleans,Paris 13 Atl.,1:1,3:1,3,1,4,H,3,"3,46,90,91"
+france3,National,France,2024-2025,2024-12-06,18:30,2024-12-06T18:30:00Z,Nimes,Le Mans,0:0,0:0,0,0,0,D,,
+france3,National,France,2024-2025,2024-12-06,18:30,2024-12-06T18:30:00Z,Rouen,Quevilly Rouen,0:0,2:0,2,0,2,H,67,"67,76"
+france3,National,France,2024-2025,2024-12-06,18:30,2024-12-06T18:30:00Z,Concarneau,Bourg en Bresse,1:0,2:1,2,1,3,H,7,"7,51,95"
+france3,National,France,2024-2025,2024-12-06,18:30,2024-12-06T18:30:00Z,Sochaux,Chateauroux,0:1,2:2,2,2,4,D,25,"25,51,66,73"
+france3,National,France,2024-2025,2024-12-13,18:30,2024-12-13T18:30:00Z,Nancy,Orleans,1:0,1:0,1,0,1,H,47,47
+france3,National,France,2024-2025,2024-12-13,18:30,2024-12-13T18:30:00Z,Boulogne,Villefranche,0:0,1:0,1,0,1,H,94,94
+france3,National,France,2024-2025,2024-12-13,18:30,2024-12-13T18:30:00Z,Bourg en Bresse,Versailles,0:0,1:0,1,0,1,H,72,72
+france3,National,France,2024-2025,2024-12-13,18:30,2024-12-13T18:30:00Z,Chateauroux,Aubagne,0:3,2:7,2,7,9,A,6,"6,9,43,48,62,67,83,92,94"
+france3,National,France,2024-2025,2024-12-13,18:30,2024-12-13T18:30:00Z,Dijon,Sochaux,0:0,0:0,0,0,0,D,,
+france3,National,France,2024-2025,2024-12-13,19:30,2024-12-13T19:30:00Z,Le Mans,Valenciennes,0:0,2:1,2,1,3,H,56,"56,63,68"
+france3,National,France,2024-2025,2024-12-13,18:30,2024-12-13T18:30:00Z,Paris 13 Atl.,Nimes,0:0,1:1,1,1,2,D,77,"77,89"
+france3,National,France,2024-2025,2024-12-14,17:00,2024-12-14T17:00:00Z,Quevilly Rouen,Concarneau,2:0,2:1,2,1,3,H,9,"9,36,70"
+france3,National,France,2024-2025,2025-01-10,18:30,2025-01-10T18:30:00Z,Orleans,Aubagne,1:0,2:1,2,1,3,H,41,"41,47,94"
+france3,National,France,2024-2025,2025-01-10,18:30,2025-01-10T18:30:00Z,Rouen,Le Mans,0:2,2:2,2,2,4,D,23,"23,47,78,88"
+france3,National,France,2024-2025,2025-01-10,18:30,2025-01-10T18:30:00Z,Valenciennes,Paris 13 Atl.,1:1,1:1,1,1,2,D,16,"16,20"
+france3,National,France,2024-2025,2025-01-10,18:30,2025-01-10T18:30:00Z,Versailles,Quevilly Rouen,0:1,0:1,0,1,1,A,27,27
+france3,National,France,2024-2025,2025-01-10,18:30,2025-01-10T18:30:00Z,Villefranche,Bourg en Bresse,1:1,1:1,1,1,2,D,4,"4,44"
+france3,National,France,2024-2025,2025-01-10,18:30,2025-01-10T18:30:00Z,Nimes,Nancy,0:1,1:2,1,2,3,A,33,"33,71,86"
+france3,National,France,2024-2025,2025-01-10,18:30,2025-01-10T18:30:00Z,Sochaux,Boulogne,0:0,1:1,1,1,2,D,67,"67,88"
+france3,National,France,2024-2025,2025-01-10,18:30,2025-01-10T18:30:00Z,Dijon,Chateauroux,1:0,4:0,4,0,4,H,29,"29,49,73,81"
+france3,National,France,2024-2025,2025-01-14,18:30,2025-01-14T18:30:00Z,Aubagne,Nancy,2:0,2:1,2,1,3,H,4,"4,35,76"
+france3,National,France,2024-2025,2025-01-17,18:30,2025-01-17T18:30:00Z,Boulogne,Dijon,1:0,2:2,2,2,4,D,27,"27,55,60,62"
+france3,National,France,2024-2025,2025-01-17,18:30,2025-01-17T18:30:00Z,Orleans,Chateauroux,1:0,1:1,1,1,2,D,19,"19,57"
+france3,National,France,2024-2025,2025-01-17,18:30,2025-01-17T18:30:00Z,Paris 13 Atl.,Rouen,1:0,1:0,1,0,1,H,23,23
+france3,National,France,2024-2025,2025-01-18,18:30,2025-01-18T18:30:00Z,Nancy,Valenciennes,1:1,1:2,1,2,3,A,10,"10,13,51"
+france3,National,France,2024-2025,2025-01-18,18:30,2025-01-18T18:30:00Z,Le Mans,Concarneau,1:0,3:1,3,1,4,H,10,"10,64,80,91"
+france3,National,France,2024-2025,2025-01-18,18:30,2025-01-18T18:30:00Z,Aubagne,Nimes,1:0,2:0,2,0,2,H,33,"33,83"
+france3,National,France,2024-2025,2025-01-18,18:30,2025-01-18T18:30:00Z,Bourg en Bresse,Sochaux,1:0,1:1,1,1,2,D,25,"25,59"
+france3,National,France,2024-2025,2025-01-19,13:30,2025-01-19T13:30:00Z,Quevilly Rouen,Villefranche,0:0,0:1,0,1,1,A,92,92
+france3,National,France,2024-2025,2025-01-24,18:30,2025-01-24T18:30:00Z,Chateauroux,Nimes,1:1,3:2,3,2,5,H,12,"12,44,50,60,78"
+france3,National,France,2024-2025,2025-01-24,18:30,2025-01-24T18:30:00Z,Boulogne,Bourg en Bresse,1:1,1:1,1,1,2,D,25,"25,36"
+france3,National,France,2024-2025,2025-01-24,18:30,2025-01-24T18:30:00Z,Concarneau,Nancy,0:0,0:2,0,2,2,A,71,"71,97"
+france3,National,France,2024-2025,2025-01-24,18:30,2025-01-24T18:30:00Z,Dijon,Quevilly Rouen,2:2,3:3,3,3,6,D,10,"10,35,42,44,66,85"
+france3,National,France,2024-2025,2025-01-24,18:30,2025-01-24T18:30:00Z,Rouen,Aubagne,0:1,0:1,0,1,1,A,4,4
+france3,National,France,2024-2025,2025-01-24,18:30,2025-01-24T18:30:00Z,Versailles,Paris 13 Atl.,2:0,3:3,3,3,6,D,36,"36,44,50,60,62,67"
+france3,National,France,2024-2025,2025-01-24,17:00,2025-01-24T17:00:00Z,Villefranche,Le Mans,0:0,0:3,0,3,3,A,67,"67,74,93"
+france3,National,France,2024-2025,2025-01-24,18:30,2025-01-24T18:30:00Z,Valenciennes,Orleans,0:0,1:0,1,0,1,H,50,50
+france3,National,France,2024-2025,2025-01-31,18:30,2025-01-31T18:30:00Z,Aubagne,Concarneau,0:2,0:2,0,2,2,A,12,"12,41"
+france3,National,France,2024-2025,2025-01-31,18:30,2025-01-31T18:30:00Z,Orleans,Rouen,0:1,1:3,1,3,4,A,10,"10,60,76,85"
+france3,National,France,2024-2025,2025-01-31,18:30,2025-01-31T18:30:00Z,Nimes,Valenciennes,0:0,0:0,0,0,0,D,,
+france3,National,France,2024-2025,2025-01-31,18:30,2025-01-31T18:30:00Z,Nancy,Versailles,0:2,3:2,3,2,5,H,26,"26,30,62,78,94"
+france3,National,France,2024-2025,2025-01-31,18:30,2025-01-31T18:30:00Z,Le Mans,Sochaux,1:1,1:1,1,1,2,D,9,"9,37"
+france3,National,France,2024-2025,2025-01-31,18:30,2025-01-31T18:30:00Z,Bourg en Bresse,Chateauroux,0:0,0:0,0,0,0,D,,
+france3,National,France,2024-2025,2025-01-31,18:30,2025-01-31T18:30:00Z,Paris 13 Atl.,Villefranche,1:0,1:0,1,0,1,H,38,38
+france3,National,France,2024-2025,2025-02-01,17:00,2025-02-01T17:00:00Z,Quevilly Rouen,Boulogne,0:1,0:1,0,1,1,A,9,9
+france3,National,France,2024-2025,2025-02-07,18:30,2025-02-07T18:30:00Z,Chateauroux,Valenciennes,1:1,1:2,1,2,3,A,45,"45,47,52"
+france3,National,France,2024-2025,2025-02-07,18:30,2025-02-07T18:30:00Z,Sochaux,Paris 13 Atl.,0:0,0:0,0,0,0,D,,
+france3,National,France,2024-2025,2025-02-07,18:30,2025-02-07T18:30:00Z,Concarneau,Orleans,0:1,1:2,1,2,3,A,20,"20,51,81"
+france3,National,France,2024-2025,2025-02-07,18:30,2025-02-07T18:30:00Z,Villefranche,Nancy,2:0,2:0,2,0,2,H,24,"24,27"
+france3,National,France,2024-2025,2025-02-07,18:30,2025-02-07T18:30:00Z,Bourg en Bresse,Quevilly Rouen,1:1,1:1,1,1,2,D,25,"25,51"
+france3,National,France,2024-2025,2025-02-07,18:30,2025-02-07T18:30:00Z,Rouen,Nimes,1:0,1:0,1,0,1,H,32,32
+france3,National,France,2024-2025,2025-02-08,18:30,2025-02-08T18:30:00Z,Versailles,Aubagne,2:0,2:0,2,0,2,H,20,"20,28"
+france3,National,France,2024-2025,2025-02-08,17:00,2025-02-08T17:00:00Z,Dijon,Le Mans,0:5,0:5,0,5,5,A,3,"3,8,18,21,29"
+france3,National,France,2024-2025,2025-02-14,18:30,2025-02-14T18:30:00Z,Orleans,Versailles,1:1,2:3,2,3,5,A,2,"2,11,52,57,73"
+france3,National,France,2024-2025,2025-02-14,18:30,2025-02-14T18:30:00Z,Aubagne,Villefranche,1:0,1:2,1,2,3,A,38,"38,88,93"
+france3,National,France,2024-2025,2025-02-14,18:30,2025-02-14T18:30:00Z,Le Mans,Boulogne,1:0,1:0,1,0,1,H,24,24
+france3,National,France,2024-2025,2025-02-14,18:30,2025-02-14T18:30:00Z,Nancy,Sochaux,0:0,1:0,1,0,1,H,92,92
+france3,National,France,2024-2025,2025-02-14,18:30,2025-02-14T18:30:00Z,Nimes,Concarneau,0:0,3:0,3,0,3,H,81,"81,87,93"
+france3,National,France,2024-2025,2025-02-14,18:30,2025-02-14T18:30:00Z,Paris 13 Atl.,Dijon,0:0,0:0,0,0,0,D,,
+france3,National,France,2024-2025,2025-02-14,18:30,2025-02-14T18:30:00Z,Quevilly Rouen,Chateauroux,0:2,1:2,1,2,3,A,25,"25,30,80"
+france3,National,France,2024-2025,2025-02-14,18:30,2025-02-14T18:30:00Z,Valenciennes,Rouen,0:0,0:0,0,0,0,D,,
+france3,National,France,2024-2025,2025-02-21,18:30,2025-02-21T18:30:00Z,Boulogne,Paris 13 Atl.,1:0,3:1,3,1,4,H,37,"37,50,74,86"
+france3,National,France,2024-2025,2025-02-21,18:30,2025-02-21T18:30:00Z,Sochaux,Aubagne,0:1,0:1,0,1,1,A,25,25
+france3,National,France,2024-2025,2025-02-21,18:30,2025-02-21T18:30:00Z,Bourg en Bresse,Le Mans,0:1,0:1,0,1,1,A,27,27
+france3,National,France,2024-2025,2025-02-21,18:30,2025-02-21T18:30:00Z,Chateauroux,Rouen,1:0,1:0,1,0,1,H,49,49
+france3,National,France,2024-2025,2025-02-21,18:30,2025-02-21T18:30:00Z,Concarneau,Valenciennes,1:1,1:1,1,1,2,D,17,"17,43"
+france3,National,France,2024-2025,2025-02-21,18:30,2025-02-21T18:30:00Z,Dijon,Nancy,0:0,0:1,0,1,1,A,71,71
+france3,National,France,2024-2025,2025-02-21,18:30,2025-02-21T18:30:00Z,Versailles,Nimes,0:0,2:1,2,1,3,H,48,"48,56,78"
+france3,National,France,2024-2025,2025-02-21,18:30,2025-02-21T18:30:00Z,Villefranche,Orleans,0:0,2:0,2,0,2,H,88,"88,94"
+france3,National,France,2024-2025,2025-02-28,18:30,2025-02-28T18:30:00Z,Le Mans,Quevilly Rouen,1:1,2:1,2,1,3,H,16,"16,18,86"
+france3,National,France,2024-2025,2025-02-28,18:30,2025-02-28T18:30:00Z,Valenciennes,Versailles,0:0,0:0,0,0,0,D,,
+france3,National,France,2024-2025,2025-02-28,18:30,2025-02-28T18:30:00Z,Orleans,Sochaux,2:0,4:2,4,2,6,H,20,"20,30,49,57,77,84"
+france3,National,France,2024-2025,2025-02-28,18:30,2025-02-28T18:30:00Z,Aubagne,Dijon,1:1,1:2,1,2,3,A,3,"3,32,58"
+france3,National,France,2024-2025,2025-02-28,18:30,2025-02-28T18:30:00Z,Paris 13 Atl.,Bourg en Bresse,0:1,0:1,0,1,1,A,40,40
+france3,National,France,2024-2025,2025-02-28,18:30,2025-02-28T18:30:00Z,Rouen,Concarneau,4:1,4:3,4,3,7,H,11,"11,21,32,38,44,56,91"
+france3,National,France,2024-2025,2025-02-28,18:30,2025-02-28T18:30:00Z,Nimes,Villefranche,0:0,1:0,1,0,1,H,90,90
+france3,National,France,2024-2025,2025-02-28,18:30,2025-02-28T18:30:00Z,Nancy,Boulogne,0:1,0:2,0,2,2,A,5,"5,56"
+france3,National,France,2024-2025,2025-03-07,18:30,2025-03-07T18:30:00Z,Sochaux,Nimes,0:0,1:1,1,1,2,D,62,"62,86"
+france3,National,France,2024-2025,2025-03-07,18:30,2025-03-07T18:30:00Z,Boulogne,Aubagne,0:0,1:1,1,1,2,D,53,"53,93"
+france3,National,France,2024-2025,2025-03-07,18:30,2025-03-07T18:30:00Z,Chateauroux,Concarneau,0:0,1:0,1,0,1,H,46,46
+france3,National,France,2024-2025,2025-03-07,18:30,2025-03-07T18:30:00Z,Dijon,Orleans,1:2,2:2,2,2,4,D,21,"21,36,49,54"
+france3,National,France,2024-2025,2025-03-07,18:30,2025-03-07T18:30:00Z,Quevilly Rouen,Paris 13 Atl.,1:0,1:0,1,0,1,H,35,35
+france3,National,France,2024-2025,2025-03-07,18:30,2025-03-07T18:30:00Z,Villefranche,Valenciennes,0:1,0:2,0,2,2,A,9,"9,54"
+france3,National,France,2024-2025,2025-03-07,18:30,2025-03-07T18:30:00Z,Bourg en Bresse,Nancy,1:0,1:0,1,0,1,H,19,19
+france3,National,France,2024-2025,2025-03-07,18:30,2025-03-07T18:30:00Z,Versailles,Rouen,0:0,1:1,1,1,2,D,63,"63,74"
+france3,National,France,2024-2025,2025-03-14,18:30,2025-03-14T18:30:00Z,Nancy,Quevilly Rouen,1:0,4:1,4,1,5,H,5,"5,61,68,72,76"
+france3,National,France,2024-2025,2025-03-14,18:30,2025-03-14T18:30:00Z,Orleans,Boulogne,0:1,1:1,1,1,2,D,27,"27,60"
+france3,National,France,2024-2025,2025-03-14,18:30,2025-03-14T18:30:00Z,Rouen,Villefranche,0:3,2:4,2,4,6,A,15,"15,16,48,50,64,69"
+france3,National,France,2024-2025,2025-03-14,18:30,2025-03-14T18:30:00Z,Nimes,Dijon,0:0,0:0,0,0,0,D,,
+france3,National,France,2024-2025,2025-03-14,18:30,2025-03-14T18:30:00Z,Valenciennes,Sochaux,1:0,1:0,1,0,1,H,27,27
+france3,National,France,2024-2025,2025-03-14,18:30,2025-03-14T18:30:00Z,Le Mans,Chateauroux,1:0,2:0,2,0,2,H,27,"27,47"
+france3,National,France,2024-2025,2025-03-14,18:30,2025-03-14T18:30:00Z,Concarneau,Versailles,4:1,4:2,4,2,6,H,7,"7,25,28,42,48,61"
+france3,National,France,2024-2025,2025-03-14,18:30,2025-03-14T18:30:00Z,Aubagne,Bourg en Bresse,1:0,1:0,1,0,1,H,32,32
+france3,National,France,2024-2025,2025-03-21,18:30,2025-03-21T18:30:00Z,Sochaux,Rouen,0:1,2:1,2,1,3,H,34,"34,74,84"
+france3,National,France,2024-2025,2025-03-21,18:30,2025-03-21T18:30:00Z,Dijon,Valenciennes,1:1,2:1,2,1,3,H,46,"46,49,54"
+france3,National,France,2024-2025,2025-03-21,18:30,2025-03-21T18:30:00Z,Chateauroux,Versailles,0:1,2:2,2,2,4,D,40,"40,54,72,90"
+france3,National,France,2024-2025,2025-03-21,18:30,2025-03-21T18:30:00Z,Bourg en Bresse,Orleans,0:0,0:0,0,0,0,D,,
+france3,National,France,2024-2025,2025-03-21,18:30,2025-03-21T18:30:00Z,Boulogne,Nimes,1:1,2:1,2,1,3,H,6,"6,45,83"
+france3,National,France,2024-2025,2025-03-21,18:30,2025-03-21T18:30:00Z,Le Mans,Paris 13 Atl.,1:0,1:0,1,0,1,H,21,21
+france3,National,France,2024-2025,2025-03-21,18:30,2025-03-21T18:30:00Z,Villefranche,Concarneau,0:0,1:1,1,1,2,D,51,"51,86"
+france3,National,France,2024-2025,2025-03-22,18:30,2025-03-22T18:30:00Z,Quevilly Rouen,Aubagne,1:0,1:0,1,0,1,H,40,40
+france3,National,France,2024-2025,2025-03-28,18:30,2025-03-28T18:30:00Z,Nimes,Bourg en Bresse,1:1,1:3,1,3,4,A,5,"5,29,47,94"
+france3,National,France,2024-2025,2025-03-28,18:30,2025-03-28T18:30:00Z,Versailles,Villefranche,0:0,1:1,1,1,2,D,46,"46,77"
+france3,National,France,2024-2025,2025-03-28,18:30,2025-03-28T18:30:00Z,Nancy,Le Mans,2:0,2:0,2,0,2,H,28,"28,40"
+france3,National,France,2024-2025,2025-03-28,18:30,2025-03-28T18:30:00Z,Concarneau,Sochaux,1:0,1:1,1,1,2,D,4,"4,68"
+france3,National,France,2024-2025,2025-03-28,18:30,2025-03-28T18:30:00Z,Orleans,Quevilly Rouen,0:0,0:0,0,0,0,D,,
+france3,National,France,2024-2025,2025-03-28,18:30,2025-03-28T18:30:00Z,Valenciennes,Boulogne,0:1,2:3,2,3,5,A,27,"27,55,66,77,89"
+france3,National,France,2024-2025,2025-03-28,18:30,2025-03-28T18:30:00Z,Rouen,Dijon,0:0,0:0,0,0,0,D,,
+france3,National,France,2024-2025,2025-03-28,18:30,2025-03-28T18:30:00Z,Paris 13 Atl.,Chateauroux,2:1,3:2,3,2,5,H,4,"4,39,43,62,90"
+france3,National,France,2024-2025,2025-04-04,17:30,2025-04-04T17:30:00Z,Paris 13 Atl.,Nancy,1:1,2:2,2,2,4,D,16,"16,36,49,84"
+france3,National,France,2024-2025,2025-04-04,17:30,2025-04-04T17:30:00Z,Sochaux,Versailles,0:0,0:0,0,0,0,D,,
+france3,National,France,2024-2025,2025-04-04,17:30,2025-04-04T17:30:00Z,Quevilly Rouen,Nimes,0:1,0:1,0,1,1,A,3,3
+france3,National,France,2024-2025,2025-04-04,17:30,2025-04-04T17:30:00Z,Le Mans,Aubagne,1:1,1:1,1,1,2,D,12,"12,32"
+france3,National,France,2024-2025,2025-04-04,17:30,2025-04-04T17:30:00Z,Dijon,Concarneau,0:1,0:1,0,1,1,A,38,38
+france3,National,France,2024-2025,2025-04-04,17:30,2025-04-04T17:30:00Z,Chateauroux,Villefranche,1:1,2:2,2,2,4,D,4,"4,41,53,70"
+france3,National,France,2024-2025,2025-04-04,17:30,2025-04-04T17:30:00Z,Bourg en Bresse,Valenciennes,0:0,1:0,1,0,1,H,87,87
+france3,National,France,2024-2025,2025-04-04,17:30,2025-04-04T17:30:00Z,Boulogne,Rouen,0:1,1:2,1,2,3,A,38,"38,60,76"
+france3,National,France,2024-2025,2025-04-11,17:30,2025-04-11T17:30:00Z,Orleans,Le Mans,0:0,1:2,1,2,3,A,50,"50,61,75"
+france3,National,France,2024-2025,2025-04-11,17:30,2025-04-11T17:30:00Z,Aubagne,Paris 13 Atl.,0:0,1:1,1,1,2,D,70,"70,86"
+france3,National,France,2024-2025,2025-04-11,17:30,2025-04-11T17:30:00Z,Concarneau,Boulogne,0:1,1:1,1,1,2,D,33,"33,75"
+france3,National,France,2024-2025,2025-04-11,17:30,2025-04-11T17:30:00Z,Nancy,Chateauroux,0:0,1:0,1,0,1,H,92,92
+france3,National,France,2024-2025,2025-04-11,17:30,2025-04-11T17:30:00Z,Villefranche,Sochaux,0:0,0:1,0,1,1,A,59,59
+france3,National,France,2024-2025,2025-04-11,17:30,2025-04-11T17:30:00Z,Versailles,Dijon,1:1,2:3,2,3,5,A,25,"25,30,53,66,69"
+france3,National,France,2024-2025,2025-04-11,17:30,2025-04-11T17:30:00Z,Valenciennes,Quevilly Rouen,0:0,0:0,0,0,0,D,,
+france3,National,France,2024-2025,2025-04-12,16:00,2025-04-12T16:00:00Z,Rouen,Bourg en Bresse,2:1,2:1,2,1,3,H,4,"4,5,9"
+france3,National,France,2024-2025,2025-04-18,17:30,2025-04-18T17:30:00Z,Bourg en Bresse,Concarneau,0:0,0:0,0,0,0,D,,
+france3,National,France,2024-2025,2025-04-18,17:30,2025-04-18T17:30:00Z,Chateauroux,Sochaux,1:0,1:0,1,0,1,H,41,41
+france3,National,France,2024-2025,2025-04-18,17:30,2025-04-18T17:30:00Z,Boulogne,Versailles,1:0,1:0,1,0,1,H,36,36
+france3,National,France,2024-2025,2025-04-18,17:30,2025-04-18T17:30:00Z,Le Mans,Nimes,2:0,4:0,4,0,4,H,9,"9,42,59,65"
+france3,National,France,2024-2025,2025-04-18,17:30,2025-04-18T17:30:00Z,Dijon,Villefranche,1:0,2:0,2,0,2,H,44,"44,49"
+france3,National,France,2024-2025,2025-04-18,17:30,2025-04-18T17:30:00Z,Nancy,Aubagne,0:0,2:0,2,0,2,H,66,"66,80"
+france3,National,France,2024-2025,2025-04-18,17:30,2025-04-18T17:30:00Z,Paris 13 Atl.,Orleans,0:0,0:1,0,1,1,A,55,55
+france3,National,France,2024-2025,2025-04-18,17:30,2025-04-18T17:30:00Z,Quevilly Rouen,Rouen,2:0,2:1,2,1,3,H,6,"6,34,96"
+france3,National,France,2024-2025,2025-04-25,17:30,2025-04-25T17:30:00Z,Aubagne,Chateauroux,3:1,6:2,6,2,8,H,32,"32,36,42,46,51,56,84,88"
+france3,National,France,2024-2025,2025-04-25,17:30,2025-04-25T17:30:00Z,Versailles,Bourg en Bresse,1:0,3:0,3,0,3,H,12,"12,55,86"
+france3,National,France,2024-2025,2025-04-25,17:30,2025-04-25T17:30:00Z,Valenciennes,Le Mans,0:0,0:1,0,1,1,A,87,87
+france3,National,France,2024-2025,2025-04-25,17:30,2025-04-25T17:30:00Z,Sochaux,Dijon,1:1,1:2,1,2,3,A,41,"41,47,51"
+france3,National,France,2024-2025,2025-04-25,17:30,2025-04-25T17:30:00Z,Orleans,Nancy,0:3,1:5,1,5,6,A,14,"14,25,34,63,71,81"
+france3,National,France,2024-2025,2025-04-25,17:30,2025-04-25T17:30:00Z,Nimes,Paris 13 Atl.,0:0,0:0,0,0,0,D,,
+france3,National,France,2024-2025,2025-04-25,17:30,2025-04-25T17:30:00Z,Concarneau,Quevilly Rouen,3:1,5:1,5,1,6,H,5,"5,11,19,38,60,75"
+france3,National,France,2024-2025,2025-04-25,17:30,2025-04-25T17:30:00Z,Villefranche,Boulogne,0:0,1:1,1,1,2,D,49,"49,65"
+france3,National,France,2024-2025,2025-05-02,17:30,2025-05-02T17:30:00Z,Le Mans,Rouen,1:2,2:2,2,2,4,D,20,"20,25,41,84"
+france3,National,France,2024-2025,2025-05-02,17:30,2025-05-02T17:30:00Z,Paris 13 Atl.,Valenciennes,1:0,1:1,1,1,2,D,11,"11,64"
+france3,National,France,2024-2025,2025-05-02,17:30,2025-05-02T17:30:00Z,Quevilly Rouen,Versailles,0:3,1:3,1,3,4,A,20,"20,23,26,85"
+france3,National,France,2024-2025,2025-05-02,17:30,2025-05-02T17:30:00Z,Nancy,Nimes,0:0,1:0,1,0,1,H,52,52
+france3,National,France,2024-2025,2025-05-02,17:30,2025-05-02T17:30:00Z,Aubagne,Orleans,1:0,1:0,1,0,1,H,29,29
+france3,National,France,2024-2025,2025-05-02,17:30,2025-05-02T17:30:00Z,Boulogne,Sochaux,0:2,2:3,2,3,5,A,25,"25,45,65,81,94"
+france3,National,France,2024-2025,2025-05-02,17:30,2025-05-02T17:30:00Z,Bourg en Bresse,Villefranche,0:0,0:0,0,0,0,D,,
+france3,National,France,2024-2025,2025-05-02,17:30,2025-05-02T17:30:00Z,Chateauroux,Dijon,3:2,3:3,3,3,6,D,7,"7,22,24,29,36,62"
+france3,National,France,2024-2025,2025-05-09,17:30,2025-05-09T17:30:00Z,Rouen,Paris 13 Atl.,1:1,2:2,2,2,4,D,40,"40,46,59,93"
+france3,National,France,2024-2025,2025-05-09,17:30,2025-05-09T17:30:00Z,Sochaux,Bourg en Bresse,0:1,0:1,0,1,1,A,37,37
+france3,National,France,2024-2025,2025-05-09,17:30,2025-05-09T17:30:00Z,Valenciennes,Nancy,2:2,3:4,3,4,7,A,16,"16,19,26,34,56,75,81"
+france3,National,France,2024-2025,2025-05-09,17:30,2025-05-09T17:30:00Z,Villefranche,Quevilly Rouen,0:0,0:1,0,1,1,A,72,72
+france3,National,France,2024-2025,2025-05-09,17:30,2025-05-09T17:30:00Z,Chateauroux,Orleans,2:0,2:0,2,0,2,H,16,"16,39"
+france3,National,France,2024-2025,2025-05-09,17:30,2025-05-09T17:30:00Z,Concarneau,Le Mans,2:0,5:2,5,2,7,H,6,"6,32,55,66,78,79,93"
+france3,National,France,2024-2025,2025-05-09,17:30,2025-05-09T17:30:00Z,Dijon,Boulogne,0:2,0:3,0,3,3,A,25,"25,40,63"
+france3,National,France,2024-2025,2025-05-09,17:30,2025-05-09T17:30:00Z,Nimes,Aubagne,0:1,2:4,2,4,6,A,46,"46,47,48,53,81,90"
+france3,National,France,2024-2025,2025-05-16,17:30,2025-05-16T17:30:00Z,Le Mans,Versailles,2:0,2:0,2,0,2,H,35,"35,47"
+france3,National,France,2024-2025,2025-05-16,17:30,2025-05-16T17:30:00Z,Nancy,Rouen,1:1,1:1,1,1,2,D,27,"27,32"
+france3,National,France,2024-2025,2025-05-16,17:30,2025-05-16T17:30:00Z,Paris 13 Atl.,Concarneau,1:0,2:1,2,1,3,H,22,"22,51,57"
+france3,National,France,2024-2025,2025-05-16,17:30,2025-05-16T17:30:00Z,Quevilly Rouen,Sochaux,1:0,1:0,1,0,1,H,43,43
+france3,National,France,2024-2025,2025-05-16,17:30,2025-05-16T17:30:00Z,Orleans,Nimes,1:0,3:0,3,0,3,H,28,"28,61,77"
+france3,National,France,2024-2025,2025-05-16,17:30,2025-05-16T17:30:00Z,Bourg en Bresse,Dijon,0:1,2:1,2,1,3,H,37,"37,85,89"
+france3,National,France,2024-2025,2025-05-16,17:30,2025-05-16T17:30:00Z,Boulogne,Chateauroux,0:0,1:1,1,1,2,D,67,"67,68"
+france3,National,France,2024-2025,2025-05-16,17:30,2025-05-16T17:30:00Z,Aubagne,Valenciennes,0:1,0:3,0,3,3,A,45,"45,57,85"
+france3,National,France,2025-2026,2025-08-08,17:30,2025-08-08T17:30:00Z,Orleans,Dijon,0:0,1:2,1,2,3,A,49,"49,78,86"
+france3,National,France,2025-2026,2025-08-08,17:30,2025-08-08T17:30:00Z,Chateauroux,Valenciennes,0:0,0:0,0,0,0,D,,
+france3,National,France,2025-2026,2025-08-08,17:30,2025-08-08T17:30:00Z,Le Puy-en-Velay,Sochaux,0:0,0:1,0,1,1,A,89,89
+france3,National,France,2025-2026,2025-08-08,17:30,2025-08-08T17:30:00Z,Villefranche,Concarneau,0:0,0:0,0,0,0,D,,
+france3,National,France,2025-2026,2025-08-08,17:30,2025-08-08T17:30:00Z,Stade Briochin,Versailles,0:1,0:1,0,1,1,A,4,4
+france3,National,France,2025-2026,2025-08-08,17:30,2025-08-08T17:30:00Z,Rouen,Fleury 91,0:0,0:0,0,0,0,D,,
+france3,National,France,2025-2026,2025-08-08,17:30,2025-08-08T17:30:00Z,Caen,Aubagne,1:0,3:0,3,0,3,H,38,"38,51,55"
+france3,National,France,2025-2026,2025-08-08,17:30,2025-08-08T17:30:00Z,Paris 13 Atl.,Quevilly Rouen,1:0,1:0,1,0,1,H,14,14
+france3,National,France,2025-2026,2025-08-15,17:30,2025-08-15T17:30:00Z,Aubagne,Villefranche,0:0,3:1,3,1,4,H,71,"71,76,86,93"
+france3,National,France,2025-2026,2025-08-15,17:30,2025-08-15T17:30:00Z,Quevilly Rouen,Caen,0:1,1:1,1,1,2,D,33,"33,91"
+france3,National,France,2025-2026,2025-08-15,17:30,2025-08-15T17:30:00Z,Sochaux,Orleans,4:0,5:0,5,0,5,H,12,"12,28,40,48,88"
+france3,National,France,2025-2026,2025-08-15,17:30,2025-08-15T17:30:00Z,Fleury 91,Stade Briochin,3:0,4:1,4,1,5,H,2,"2,29,41,70,89"
+france3,National,France,2025-2026,2025-08-15,17:30,2025-08-15T17:30:00Z,Valenciennes,Le Puy-en-Velay,0:0,2:1,2,1,3,H,70,"70,73,75"
+france3,National,France,2025-2026,2025-08-15,17:30,2025-08-15T17:30:00Z,Versailles,Paris 13 Atl.,1:0,2:1,2,1,3,H,40,"40,49,90"
+france3,National,France,2025-2026,2025-08-15,17:30,2025-08-15T17:30:00Z,Dijon,Rouen,1:1,1:1,1,1,2,D,2,"2,21"
+france3,National,France,2025-2026,2025-08-15,17:30,2025-08-15T17:30:00Z,Chateauroux,Bourg en Bresse,1:0,2:2,2,2,4,D,9,"9,51,79,85"
+france3,National,France,2025-2026,2025-08-22,17:30,2025-08-22T17:30:00Z,Orleans,Valenciennes,2:0,2:1,2,1,3,H,19,"19,27,89"
+france3,National,France,2025-2026,2025-08-22,17:30,2025-08-22T17:30:00Z,Bourg en Bresse,Concarneau,0:1,0:2,0,2,2,A,16,"16,62"
+france3,National,France,2025-2026,2025-08-22,17:30,2025-08-22T17:30:00Z,Paris 13 Atl.,Fleury 91,0:0,1:0,1,0,1,H,93,93
+france3,National,France,2025-2026,2025-08-22,17:30,2025-08-22T17:30:00Z,Le Puy-en-Velay,Chateauroux,0:2,2:2,2,2,4,D,1,"1,18,78,84"
+france3,National,France,2025-2026,2025-08-22,17:30,2025-08-22T17:30:00Z,Rouen,Sochaux,1:1,3:1,3,1,4,H,22,"22,44,46,87"
+france3,National,France,2025-2026,2025-08-22,17:30,2025-08-22T17:30:00Z,Stade Briochin,Dijon,0:0,0:0,0,0,0,D,,
+france3,National,France,2025-2026,2025-08-22,17:30,2025-08-22T17:30:00Z,Villefranche,Quevilly Rouen,1:1,2:1,2,1,3,H,24,"24,46,65"
+france3,National,France,2025-2026,2025-08-22,17:30,2025-08-22T17:30:00Z,Caen,Versailles,0:0,0:2,0,2,2,A,49,"49,54"
+france3,National,France,2025-2026,2025-08-29,17:30,2025-08-29T17:30:00Z,Valenciennes,Rouen,0:1,2:3,2,3,5,A,43,"43,86,89,91,94"
+france3,National,France,2025-2026,2025-08-29,17:30,2025-08-29T17:30:00Z,Fleury 91,Caen,0:1,1:2,1,2,3,A,35,"35,50,61"
+france3,National,France,2025-2026,2025-08-29,17:30,2025-08-29T17:30:00Z,Aubagne,Concarneau,0:0,1:1,1,1,2,D,63,"63,80"
+france3,National,France,2025-2026,2025-08-29,17:30,2025-08-29T17:30:00Z,Dijon,Paris 13 Atl.,2:0,4:2,4,2,6,H,10,"10,44,57,82,85,92"
+france3,National,France,2025-2026,2025-08-29,17:30,2025-08-29T17:30:00Z,Chateauroux,Orleans,0:0,0:1,0,1,1,A,59,59
+france3,National,France,2025-2026,2025-08-29,17:30,2025-08-29T17:30:00Z,Sochaux,Stade Briochin,1:0,2:0,2,0,2,H,29,"29,67"
+france3,National,France,2025-2026,2025-08-29,17:30,2025-08-29T17:30:00Z,Le Puy-en-Velay,Bourg en Bresse,0:0,1:1,1,1,2,D,67,"67,78"
+france3,National,France,2025-2026,2025-09-05,16:30,2025-09-05T16:30:00Z,Orleans,Le Puy-en-Velay,0:1,1:1,1,1,2,D,10,"10,88"
+france3,National,France,2025-2026,2025-09-05,16:30,2025-09-05T16:30:00Z,Bourg en Bresse,Aubagne,0:0,0:0,0,0,0,D,,
+france3,National,France,2025-2026,2025-09-05,16:30,2025-09-05T16:30:00Z,Caen,Dijon,0:0,0:0,0,0,0,D,,
+france3,National,France,2025-2026,2025-09-05,16:30,2025-09-05T16:30:00Z,Concarneau,Quevilly Rouen,2:0,3:1,3,1,4,H,20,"20,40,56,71"
+france3,National,France,2025-2026,2025-09-05,16:30,2025-09-05T16:30:00Z,Paris 13 Atl.,Sochaux,0:1,1:3,1,3,4,A,45,"45,48,65,87"
+france3,National,France,2025-2026,2025-09-05,16:30,2025-09-05T16:30:00Z,Stade Briochin,Valenciennes,2:0,2:1,2,1,3,H,29,"29,44,85"
+france3,National,France,2025-2026,2025-09-05,16:30,2025-09-05T16:30:00Z,Villefranche,Fleury 91,0:1,0:3,0,3,3,A,28,"28,51,88"
+france3,National,France,2025-2026,2025-09-06,16:00,2025-09-06T16:00:00Z,Rouen,Chateauroux,1:0,1:2,1,2,3,A,28,"28,50,81"
+france3,National,France,2025-2026,2025-09-12,17:30,2025-09-12T17:30:00Z,Orleans,Bourg en Bresse,1:0,1:0,1,0,1,H,17,17
+france3,National,France,2025-2026,2025-09-12,17:30,2025-09-12T17:30:00Z,Le Puy-en-Velay,Rouen,0:2,0:3,0,3,3,A,21,"21,43,72"
+france3,National,France,2025-2026,2025-09-12,17:30,2025-09-12T17:30:00Z,Chateauroux,Stade Briochin,1:1,2:2,2,2,4,D,4,"4,26,66,77"
+france3,National,France,2025-2026,2025-09-12,17:30,2025-09-12T17:30:00Z,Dijon,Villefranche,0:0,0:0,0,0,0,D,,
+france3,National,France,2025-2026,2025-09-12,17:30,2025-09-12T17:30:00Z,Quevilly Rouen,Aubagne,1:1,1:2,1,2,3,A,9,"9,11,83"
+france3,National,France,2025-2026,2025-09-12,17:30,2025-09-12T17:30:00Z,Sochaux,Caen,0:0,1:1,1,1,2,D,78,"78,82"
+france3,National,France,2025-2026,2025-09-12,17:30,2025-09-12T17:30:00Z,Valenciennes,Paris 13 Atl.,0:0,1:0,1,0,1,H,84,84
+france3,National,France,2025-2026,2025-09-12,17:30,2025-09-12T17:30:00Z,Versailles,Concarneau,2:0,4:0,4,0,4,H,14,"14,31,80,83"
+france3,National,France,2025-2026,2025-09-19,17:30,2025-09-19T17:30:00Z,Bourg en Bresse,Quevilly Rouen,0:2,0:3,0,3,3,A,12,"12,30,72"
+france3,National,France,2025-2026,2025-09-19,17:30,2025-09-19T17:30:00Z,Villefranche,Sochaux,0:0,1:0,1,0,1,H,74,74
+france3,National,France,2025-2026,2025-09-19,17:30,2025-09-19T17:30:00Z,Aubagne,Versailles,0:1,1:1,1,1,2,D,22,"22,72"
+france3,National,France,2025-2026,2025-09-19,17:30,2025-09-19T17:30:00Z,Caen,Valenciennes,0:0,0:0,0,0,0,D,,
+france3,National,France,2025-2026,2025-09-19,17:30,2025-09-19T17:30:00Z,Paris 13 Atl.,Chateauroux,0:1,1:1,1,1,2,D,24,"24,63"
+france3,National,France,2025-2026,2025-09-19,17:30,2025-09-19T17:30:00Z,Rouen,Orleans,0:0,1:0,1,0,1,H,56,56
+france3,National,France,2025-2026,2025-09-19,17:30,2025-09-19T17:30:00Z,Concarneau,Fleury 91,0:1,0:1,0,1,1,A,6,6
+france3,National,France,2025-2026,2025-09-19,17:30,2025-09-19T17:30:00Z,Stade Briochin,Le Puy-en-Velay,0:1,1:2,1,2,3,A,26,"26,62,65"
+france3,National,France,2025-2026,2025-09-26,17:30,2025-09-26T17:30:00Z,Le Puy-en-Velay,Paris 13 Atl.,0:0,1:1,1,1,2,D,55,"55,73"
+france3,National,France,2025-2026,2025-09-26,17:30,2025-09-26T17:30:00Z,Fleury 91,Aubagne,0:0,0:2,0,2,2,A,46,"46,64"
+france3,National,France,2025-2026,2025-09-26,17:30,2025-09-26T17:30:00Z,Valenciennes,Villefranche,2:0,2:0,2,0,2,H,7,"7,36"
+france3,National,France,2025-2026,2025-09-26,17:30,2025-09-26T17:30:00Z,Dijon,Concarneau,1:0,3:0,3,0,3,H,45,"45,62,83"
+france3,National,France,2025-2026,2025-09-26,17:30,2025-09-26T17:30:00Z,Rouen,Bourg en Bresse,1:0,1:0,1,0,1,H,30,30
+france3,National,France,2025-2026,2025-09-26,17:30,2025-09-26T17:30:00Z,Orleans,Stade Briochin,2:0,3:2,3,2,5,H,1,"1,4,63,89,91"
+france3,National,France,2025-2026,2025-09-26,17:30,2025-09-26T17:30:00Z,Chateauroux,Caen,0:1,2:1,2,1,3,H,11,"11,55,63"
+france3,National,France,2025-2026,2025-09-26,17:30,2025-09-26T17:30:00Z,Versailles,Quevilly Rouen,1:2,1:2,1,2,3,A,13,"13,20,48"
+france3,National,France,2025-2026,2025-10-03,17:30,2025-10-03T17:30:00Z,Caen,Le Puy-en-Velay,1:0,2:0,2,0,2,H,25,"25,92"
+france3,National,France,2025-2026,2025-10-03,17:30,2025-10-03T17:30:00Z,Villefranche,Chateauroux,0:1,2:1,2,1,3,H,7,"7,48,89"
+france3,National,France,2025-2026,2025-10-03,17:30,2025-10-03T17:30:00Z,Quevilly Rouen,Fleury 91,1:0,1:1,1,1,2,D,24,"24,69"
+france3,National,France,2025-2026,2025-10-03,17:30,2025-10-03T17:30:00Z,Aubagne,Dijon,1:1,1:1,1,1,2,D,39,"39,46"
+france3,National,France,2025-2026,2025-10-03,17:30,2025-10-03T17:30:00Z,Stade Briochin,Rouen,0:0,0:1,0,1,1,A,56,56
+france3,National,France,2025-2026,2025-10-03,17:30,2025-10-03T17:30:00Z,Paris 13 Atl.,Orleans,1:1,2:2,2,2,4,D,15,"15,45,52,67"
+france3,National,France,2025-2026,2025-10-03,17:30,2025-10-03T17:30:00Z,Concarneau,Sochaux,1:0,1:0,1,0,1,H,5,5
+france3,National,France,2025-2026,2025-10-03,17:30,2025-10-03T17:30:00Z,Bourg en Bresse,Versailles,0:1,0:1,0,1,1,A,29,29
+france3,National,France,2025-2026,2025-10-07,17:30,2025-10-07T17:30:00Z,Versailles,Villefranche,0:1,2:1,2,1,3,H,6,"6,61,63"
+france3,National,France,2025-2026,2025-10-17,17:30,2025-10-17T17:30:00Z,Orleans,Caen,1:0,2:1,2,1,3,H,30,"30,70,85"
+france3,National,France,2025-2026,2025-10-17,17:30,2025-10-17T17:30:00Z,Stade Briochin,Bourg en Bresse,0:1,1:2,1,2,3,A,25,"25,59,65"
+france3,National,France,2025-2026,2025-10-17,17:30,2025-10-17T17:30:00Z,Fleury 91,Versailles,0:0,0:0,0,0,0,D,,
+france3,National,France,2025-2026,2025-10-17,17:30,2025-10-17T17:30:00Z,Rouen,Paris 13 Atl.,2:0,3:0,3,0,3,H,35,"35,43,94"
+france3,National,France,2025-2026,2025-10-17,17:30,2025-10-17T17:30:00Z,Le Puy-en-Velay,Villefranche,0:0,3:0,3,0,3,H,48,"48,65,87"
+france3,National,France,2025-2026,2025-10-17,17:30,2025-10-17T17:30:00Z,Dijon,Quevilly Rouen,2:0,4:1,4,1,5,H,12,"12,32,48,53,80"
+france3,National,France,2025-2026,2025-10-17,17:30,2025-10-17T17:30:00Z,Sochaux,Aubagne,2:0,2:0,2,0,2,H,9,"9,20"
+france3,National,France,2025-2026,2025-10-17,17:30,2025-10-17T17:30:00Z,Valenciennes,Concarneau,1:1,1:2,1,2,3,A,14,"14,23,61"
+france3,National,France,2025-2026,2025-10-21,17:30,2025-10-21T17:30:00Z,Aubagne,Valenciennes,1:0,1:1,1,1,2,D,7,"7,87"
+france3,National,France,2025-2026,2025-10-21,18:00,2025-10-21T18:00:00Z,Caen,Rouen,1:1,1:1,1,1,2,D,13,"13,43"
+france3,National,France,2025-2026,2025-10-21,17:30,2025-10-21T17:30:00Z,Concarneau,Chateauroux,0:0,0:0,0,0,0,D,,
+france3,National,France,2025-2026,2025-10-21,17:30,2025-10-21T17:30:00Z,Paris 13 Atl.,Stade Briochin,0:0,3:0,3,0,3,H,48,"48,89,93"
+france3,National,France,2025-2026,2025-10-21,17:30,2025-10-21T17:30:00Z,Quevilly Rouen,Sochaux,1:1,1:1,1,1,2,D,21,"21,36"
+france3,National,France,2025-2026,2025-10-21,17:30,2025-10-21T17:30:00Z,Versailles,Dijon,0:2,0:2,0,2,2,A,15,"15,37"
+france3,National,France,2025-2026,2025-10-21,17:30,2025-10-21T17:30:00Z,Villefranche,Orleans,1:1,1:2,1,2,3,A,2,"2,33,51"
+france3,National,France,2025-2026,2025-10-21,17:30,2025-10-21T17:30:00Z,Bourg en Bresse,Fleury 91,1:0,2:2,2,2,4,D,19,"19,77,80,97"
+france3,National,France,2025-2026,2025-10-31,18:30,2025-10-31T18:30:00Z,Dijon,Fleury 91,0:1,0:1,0,1,1,A,7,7
+france3,National,France,2025-2026,2025-10-31,18:30,2025-10-31T18:30:00Z,Le Puy-en-Velay,Concarneau,0:1,1:1,1,1,2,D,25,"25,86"
+france3,National,France,2025-2026,2025-10-31,18:30,2025-10-31T18:30:00Z,Stade Briochin,Caen,1:0,1:1,1,1,2,D,31,"31,87"
+france3,National,France,2025-2026,2025-10-31,18:30,2025-10-31T18:30:00Z,Paris 13 Atl.,Bourg en Bresse,1:0,2:1,2,1,3,H,7,"7,48,81"
+france3,National,France,2025-2026,2025-10-31,18:30,2025-10-31T18:30:00Z,Valenciennes,Quevilly Rouen,1:0,2:0,2,0,2,H,33,"33,64"
+france3,National,France,2025-2026,2025-10-31,18:30,2025-10-31T18:30:00Z,Sochaux,Versailles,2:0,2:0,2,0,2,H,4,"4,13"
+france3,National,France,2025-2026,2025-10-31,18:30,2025-10-31T18:30:00Z,Chateauroux,Aubagne,0:1,0:3,0,3,3,A,19,"19,52,67"
+france3,National,France,2025-2026,2025-11-01,14:00,2025-11-01T14:00:00Z,Rouen,Villefranche,1:1,2:1,2,1,3,H,19,"19,42,84"
+france3,National,France,2025-2026,2025-11-07,18:30,2025-11-07T18:30:00Z,Fleury 91,Sochaux,0:0,0:0,0,0,0,D,,
+france3,National,France,2025-2026,2025-11-07,18:30,2025-11-07T18:30:00Z,Bourg en Bresse,Dijon,1:2,1:2,1,2,3,A,8,"8,17,32"
+france3,National,France,2025-2026,2025-11-07,18:30,2025-11-07T18:30:00Z,Villefranche,Stade Briochin,1:1,3:1,3,1,4,H,2,"2,11,76,79"
+france3,National,France,2025-2026,2025-11-07,18:30,2025-11-07T18:30:00Z,Versailles,Valenciennes,0:1,1:1,1,1,2,D,3,"3,69"
+france3,National,France,2025-2026,2025-11-07,18:30,2025-11-07T18:30:00Z,Caen,Paris 13 Atl.,0:0,0:0,0,0,0,D,,
+france3,National,France,2025-2026,2025-11-07,18:30,2025-11-07T18:30:00Z,Aubagne,Le Puy-en-Velay,1:4,1:4,1,4,5,A,7,"7,19,24,27,44"
+france3,National,France,2025-2026,2025-11-07,18:30,2025-11-07T18:30:00Z,Concarneau,Orleans,1:0,3:0,3,0,3,H,10,"10,71,93"
+france3,National,France,2025-2026,2025-11-07,18:30,2025-11-07T18:30:00Z,Quevilly Rouen,Chateauroux,0:0,0:3,0,3,3,A,47,"47,53,67"
+france3,National,France,2025-2026,2025-11-21,18:30,2025-11-21T18:30:00Z,Chateauroux,Versailles,1:2,1:3,1,3,4,A,16,"16,20,40,91"
+france3,National,France,2025-2026,2025-11-21,18:30,2025-11-21T18:30:00Z,Orleans,Aubagne,1:1,2:4,2,4,6,A,30,"30,40,48,60,83,95"
+france3,National,France,2025-2026,2025-11-21,18:30,2025-11-21T18:30:00Z,Caen,Bourg en Bresse,0:0,1:0,1,0,1,H,93,93
+france3,National,France,2025-2026,2025-11-21,18:30,2025-11-21T18:30:00Z,Paris 13 Atl.,Villefranche,0:0,1:0,1,0,1,H,53,53
+france3,National,France,2025-2026,2025-11-21,18:30,2025-11-21T18:30:00Z,Le Puy-en-Velay,Quevilly Rouen,1:1,2:1,2,1,3,H,8,"8,26,55"
+france3,National,France,2025-2026,2025-11-21,18:30,2025-11-21T18:30:00Z,Sochaux,Dijon,0:0,0:1,0,1,1,A,88,88
+france3,National,France,2025-2026,2025-11-21,18:30,2025-11-21T18:30:00Z,Rouen,Concarneau,0:0,0:0,0,0,0,D,,
+france3,National,France,2025-2026,2025-11-21,18:30,2025-11-21T18:30:00Z,Valenciennes,Fleury 91,0:1,0:2,0,2,2,A,11,"11,46"
+france3,National,France,2025-2026,2025-12-05,18:30,2025-12-05T18:30:00Z,Versailles,Le Puy-en-Velay,0:2,0:3,0,3,3,A,17,"17,41,86"
+france3,National,France,2025-2026,2025-12-05,18:30,2025-12-05T18:30:00Z,Aubagne,Rouen,0:1,1:1,1,1,2,D,40,"40,54"
+france3,National,France,2025-2026,2025-12-05,18:30,2025-12-05T18:30:00Z,Fleury 91,Chateauroux,0:0,0:0,0,0,0,D,,
+france3,National,France,2025-2026,2025-12-05,18:30,2025-12-05T18:30:00Z,Quevilly Rouen,Orleans,0:1,0:1,0,1,1,A,36,36
+france3,National,France,2025-2026,2025-12-05,18:30,2025-12-05T18:30:00Z,Villefranche,Caen,1:1,1:1,1,1,2,D,11,"11,45"
+france3,National,France,2025-2026,2025-12-05,18:30,2025-12-05T18:30:00Z,Bourg en Bresse,Sochaux,0:1,1:3,1,3,4,A,36,"36,54,79,93"
+france3,National,France,2025-2026,2025-12-05,18:30,2025-12-05T18:30:00Z,Concarneau,Stade Briochin,0:2,2:2,2,2,4,D,8,"8,12,53,65"
+france3,National,France,2025-2026,2025-12-05,18:30,2025-12-05T18:30:00Z,Dijon,Valenciennes,2:0,4:1,4,1,5,H,4,"4,45,48,74,89"
+france3,National,France,2025-2026,2025-12-12,18:30,2025-12-12T18:30:00Z,Orleans,Versailles,1:0,2:0,2,0,2,H,30,"30,57"
+france3,National,France,2025-2026,2025-12-12,18:30,2025-12-12T18:30:00Z,Chateauroux,Dijon,0:0,0:0,0,0,0,D,,
+france3,National,France,2025-2026,2025-12-12,19:00,2025-12-12T19:00:00Z,Rouen,Quevilly Rouen,1:0,1:0,1,0,1,H,40,40
+france3,National,France,2025-2026,2025-12-12,18:30,2025-12-12T18:30:00Z,Le Puy-en-Velay,Fleury 91,0:0,2:1,2,1,3,H,62,"62,72,82"
+france3,National,France,2025-2026,2025-12-12,18:30,2025-12-12T18:30:00Z,Paris 13 Atl.,Concarneau,0:0,0:0,0,0,0,D,,
+france3,National,France,2025-2026,2025-12-12,18:30,2025-12-12T18:30:00Z,Villefranche,Bourg en Bresse,0:0,0:1,0,1,1,A,67,67
+france3,National,France,2025-2026,2025-12-12,18:30,2025-12-12T18:30:00Z,Stade Briochin,Aubagne,1:2,1:3,1,3,4,A,8,"8,22,29,77"
+france3,National,France,2025-2026,2025-12-12,18:30,2025-12-12T18:30:00Z,Valenciennes,Sochaux,,0:3,0,3,3,A,,
+france3,National,France,2025-2026,2026-01-16,18:30,2026-01-16T18:30:00Z,Fleury 91,Orleans,1:0,3:0,3,0,3,H,21,"21,78,94"
+france3,National,France,2025-2026,2026-01-16,18:30,2026-01-16T18:30:00Z,Concarneau,Caen,2:2,3:3,3,3,6,D,8,"8,31,35,37,52,84"
+france3,National,France,2025-2026,2026-01-16,18:30,2026-01-16T18:30:00Z,Sochaux,Chateauroux,1:0,1:0,1,0,1,H,44,44
+france3,National,France,2025-2026,2026-01-16,18:30,2026-01-16T18:30:00Z,Valenciennes,Bourg en Bresse,1:0,3:1,3,1,4,H,35,"35,52,66,96"
+france3,National,France,2025-2026,2026-01-16,18:30,2026-01-16T18:30:00Z,Aubagne,Paris 13 Atl.,0:1,1:1,1,1,2,D,39,"39,92"
+france3,National,France,2025-2026,2026-01-16,18:30,2026-01-16T18:30:00Z,Dijon,Le Puy-en-Velay,0:0,2:0,2,0,2,H,77,"77,85"
+france3,National,France,2025-2026,2026-01-16,18:30,2026-01-16T18:30:00Z,Quevilly Rouen,Stade Briochin,0:0,0:0,0,0,0,D,,
+france3,National,France,2025-2026,2026-01-16,18:30,2026-01-16T18:30:00Z,Versailles,Rouen,1:1,1:3,1,3,4,A,3,"3,40,53,75"
+france3,National,France,2025-2026,2026-01-23,18:30,2026-01-23T18:30:00Z,Le Puy-en-Velay,Valenciennes,1:0,3:0,3,0,3,H,46,"46,52,87"
+france3,National,France,2025-2026,2026-01-23,18:30,2026-01-23T18:30:00Z,Orleans,Sochaux,0:2,1:2,1,2,3,A,27,"27,42,87"
+france3,National,France,2025-2026,2026-01-23,18:30,2026-01-23T18:30:00Z,Bourg en Bresse,Chateauroux,1:1,1:1,1,1,2,D,15,"15,33"
+france3,National,France,2025-2026,2026-01-23,17:00,2026-01-23T17:00:00Z,Villefranche,Aubagne,1:1,2:1,2,1,3,H,3,"3,12,50"
+france3,National,France,2025-2026,2026-01-23,18:30,2026-01-23T18:30:00Z,Paris 13 Atl.,Versailles,1:0,1:3,1,3,4,A,42,"42,48,71,90"
+france3,National,France,2025-2026,2026-01-23,18:30,2026-01-23T18:30:00Z,Caen,Quevilly Rouen,0:0,0:0,0,0,0,D,,
+france3,National,France,2025-2026,2026-01-24,17:00,2026-01-24T17:00:00Z,Rouen,Dijon,0:0,0:0,0,0,0,D,,
+france3,National,France,2025-2026,2026-01-30,18:30,2026-01-30T18:30:00Z,Chateauroux,Le Puy-en-Velay,0:0,0:2,0,2,2,A,70,"70,76"
+france3,National,France,2025-2026,2026-01-30,18:30,2026-01-30T18:30:00Z,Quevilly Rouen,Villefranche,0:1,1:2,1,2,3,A,41,"41,65,72"
+france3,National,France,2025-2026,2026-01-30,18:30,2026-01-30T18:30:00Z,Concarneau,Bourg en Bresse,0:0,0:1,0,1,1,A,53,53
+france3,National,France,2025-2026,2026-01-30,18:30,2026-01-30T18:30:00Z,Sochaux,Rouen,1:0,1:1,1,1,2,D,28,"28,78"
+france3,National,France,2025-2026,2026-01-30,18:30,2026-01-30T18:30:00Z,Versailles,Caen,1:0,2:1,2,1,3,H,42,"42,49,55"
+france3,National,France,2025-2026,2026-01-30,18:30,2026-01-30T18:30:00Z,Dijon,Stade Briochin,0:0,0:0,0,0,0,D,,
+france3,National,France,2025-2026,2026-01-30,18:30,2026-01-30T18:30:00Z,Fleury 91,Paris 13 Atl.,1:0,1:0,1,0,1,H,6,6
+france3,National,France,2025-2026,2026-01-31,16:30,2026-01-31T16:30:00Z,Valenciennes,Orleans,0:1,0:1,0,1,1,A,38,38
+france3,National,France,2025-2026,2026-02-06,18:30,2026-02-06T18:30:00Z,Villefranche,Versailles,0:0,1:0,1,0,1,H,65,65
+france3,National,France,2025-2026,2026-02-06,18:30,2026-02-06T18:30:00Z,Concarneau,Aubagne,0:0,1:0,1,0,1,H,86,86
+france3,National,France,2025-2026,2026-02-06,18:30,2026-02-06T18:30:00Z,Orleans,Chateauroux,1:1,2:2,2,2,4,D,16,"16,29,67,78"
+france3,National,France,2025-2026,2026-02-06,18:30,2026-02-06T18:30:00Z,Paris 13 Atl.,Dijon,0:2,1:4,1,4,5,A,12,"12,14,72,75,89"
+france3,National,France,2025-2026,2026-02-06,18:30,2026-02-06T18:30:00Z,Rouen,Valenciennes,0:0,1:2,1,2,3,A,62,"62,84,94"
+france3,National,France,2025-2026,2026-02-06,18:30,2026-02-06T18:30:00Z,Bourg en Bresse,Le Puy-en-Velay,1:0,1:0,1,0,1,H,36,36
+france3,National,France,2025-2026,2026-02-06,18:30,2026-02-06T18:30:00Z,Caen,Fleury 91,1:0,1:0,1,0,1,H,44,44
+france3,National,France,2025-2026,2026-02-06,18:30,2026-02-06T18:30:00Z,Stade Briochin,Sochaux,0:1,1:1,1,1,2,D,25,"25,86"
+france3,National,France,2025-2026,2026-02-12,18:00,2026-02-12T18:00:00Z,Quevilly Rouen,Concarneau,0:1,2:1,2,1,3,H,4,"4,55,61"
+france3,National,France,2025-2026,2026-02-13,18:30,2026-02-13T18:30:00Z,Le Puy-en-Velay,Orleans,0:1,1:1,1,1,2,D,13,"13,60"
+france3,National,France,2025-2026,2026-02-13,18:30,2026-02-13T18:30:00Z,Sochaux,Paris 13 Atl.,0:0,1:1,1,1,2,D,60,"60,81"
+france3,National,France,2025-2026,2026-02-13,18:30,2026-02-13T18:30:00Z,Aubagne,Bourg en Bresse,0:0,1:0,1,0,1,H,61,61
+france3,National,France,2025-2026,2026-02-13,18:30,2026-02-13T18:30:00Z,Valenciennes,Stade Briochin,0:2,1:2,1,2,3,A,14,"14,33,91"
+france3,National,France,2025-2026,2026-02-13,18:30,2026-02-13T18:30:00Z,Dijon,Caen,0:1,3:3,3,3,6,D,4,"4,55,74,91,92,94"
+france3,National,France,2025-2026,2026-02-13,18:30,2026-02-13T18:30:00Z,Fleury 91,Villefranche,0:0,2:2,2,2,4,D,64,"64,71,88,89"
+france3,National,France,2025-2026,2026-02-13,18:30,2026-02-13T18:30:00Z,Chateauroux,Rouen,1:1,1:2,1,2,3,A,3,"3,31,79"
+france3,National,France,2025-2026,2026-02-17,18:30,2026-02-17T18:30:00Z,Stade Briochin,Fleury 91,1:1,2:3,2,3,5,A,1,"1,43,63,66,94"
+france3,National,France,2025-2026,2026-02-20,18:30,2026-02-20T18:30:00Z,Concarneau,Versailles,0:0,0:2,0,2,2,A,64,"64,69"
+france3,National,France,2025-2026,2026-02-20,18:30,2026-02-20T18:30:00Z,Rouen,Le Puy-en-Velay,1:1,1:1,1,1,2,D,6,"6,24"
+france3,National,France,2025-2026,2026-02-20,18:30,2026-02-20T18:30:00Z,Aubagne,Quevilly Rouen,0:1,0:1,0,1,1,A,23,23
+france3,National,France,2025-2026,2026-02-20,18:30,2026-02-20T18:30:00Z,Caen,Sochaux,0:1,1:3,1,3,4,A,24,"24,63,83,93"
+france3,National,France,2025-2026,2026-02-20,18:30,2026-02-20T18:30:00Z,Paris 13 Atl.,Valenciennes,1:1,1:1,1,1,2,D,24,"24,35"
+france3,National,France,2025-2026,2026-02-20,18:30,2026-02-20T18:30:00Z,Villefranche,Dijon,0:1,1:2,1,2,3,A,37,"37,63,68"
+france3,National,France,2025-2026,2026-02-20,18:30,2026-02-20T18:30:00Z,Bourg en Bresse,Orleans,0:0,0:3,0,3,3,A,69,"69,83,86"
+france3,National,France,2025-2026,2026-02-27,18:30,2026-02-27T18:30:00Z,Chateauroux,Paris 13 Atl.,0:0,0:1,0,1,1,A,96,96
+france3,National,France,2025-2026,2026-02-27,18:30,2026-02-27T18:30:00Z,Sochaux,Villefranche,2:0,2:1,2,1,3,H,30,"30,40,68"
+france3,National,France,2025-2026,2026-02-27,18:30,2026-02-27T18:30:00Z,Le Puy-en-Velay,Stade Briochin,1:1,1:1,1,1,2,D,48,"48,53"
+france3,National,France,2025-2026,2026-02-27,18:30,2026-02-27T18:30:00Z,Fleury 91,Concarneau,0:2,0:4,0,4,4,A,27,"27,44,51,54"
+france3,National,France,2025-2026,2026-02-27,18:30,2026-02-27T18:30:00Z,Versailles,Aubagne,1:0,3:0,3,0,3,H,44,"44,65,87"
+france3,National,France,2025-2026,2026-02-28,14:00,2026-02-28T14:00:00Z,Valenciennes,Caen,2:0,2:1,2,1,3,H,41,"41,44,77"
+france3,National,France,2025-2026,2026-02-28,18:00,2026-02-28T18:00:00Z,Orleans,Rouen,1:1,1:1,1,1,2,D,26,"26,36"
+france3,National,France,2025-2026,2026-02-28,17:00,2026-02-28T17:00:00Z,Quevilly Rouen,Bourg en Bresse,2:1,2:2,2,2,4,D,7,"7,35,41,90"
+france3,National,France,2025-2026,2026-03-06,18:30,2026-03-06T18:30:00Z,Quevilly Rouen,Versailles,1:1,2:2,2,2,4,D,28,"28,39,68,89"
+france3,National,France,2025-2026,2026-03-06,18:30,2026-03-06T18:30:00Z,Paris 13 Atl.,Le Puy-en-Velay,0:1,0:1,0,1,1,A,21,21
+france3,National,France,2025-2026,2026-03-06,18:30,2026-03-06T18:30:00Z,Aubagne,Fleury 91,0:1,1:2,1,2,3,A,47,"47,48,52"
+france3,National,France,2025-2026,2026-03-06,18:30,2026-03-06T18:30:00Z,Bourg en Bresse,Rouen,0:1,3:1,3,1,4,H,9,"9,65,69,95"
+france3,National,France,2025-2026,2026-03-06,18:30,2026-03-06T18:30:00Z,Caen,Chateauroux,1:0,2:2,2,2,4,D,10,"10,59,74,95"
+france3,National,France,2025-2026,2026-03-06,18:30,2026-03-06T18:30:00Z,Concarneau,Dijon,0:1,1:1,1,1,2,D,14,"14,96"
+france3,National,France,2025-2026,2026-03-06,18:30,2026-03-06T18:30:00Z,Stade Briochin,Orleans,0:3,1:3,1,3,4,A,1,"1,15,26,59"
+france3,National,France,2025-2026,2026-03-06,18:30,2026-03-06T18:30:00Z,Villefranche,Valenciennes,2:1,2:3,2,3,5,A,9,"9,10,47,58,62"
+france3,National,France,2025-2026,2026-03-13,18:30,2026-03-13T18:30:00Z,Chateauroux,Villefranche,0:0,0:1,0,1,1,A,47,47
+france3,National,France,2025-2026,2026-03-13,18:30,2026-03-13T18:30:00Z,Versailles,Bourg en Bresse,0:0,1:0,1,0,1,H,69,69
+france3,National,France,2025-2026,2026-03-13,18:30,2026-03-13T18:30:00Z,Sochaux,Concarneau,1:0,2:0,2,0,2,H,15,"15,59"
+france3,National,France,2025-2026,2026-03-13,18:30,2026-03-13T18:30:00Z,Orleans,Paris 13 Atl.,0:1,2:1,2,1,3,H,45,"45,84,86"
+france3,National,France,2025-2026,2026-03-13,18:30,2026-03-13T18:30:00Z,Rouen,Stade Briochin,1:0,3:2,3,2,5,H,20,"20,62,66,81,96"
+france3,National,France,2025-2026,2026-03-13,18:30,2026-03-13T18:30:00Z,Le Puy-en-Velay,Caen,1:0,1:0,1,0,1,H,21,21
+france3,National,France,2025-2026,2026-03-13,18:30,2026-03-13T18:30:00Z,Fleury 91,Quevilly Rouen,2:0,2:1,2,1,3,H,19,"19,31,72"
+france3,National,France,2025-2026,2026-03-13,18:30,2026-03-13T18:30:00Z,Dijon,Aubagne,1:0,2:1,2,1,3,H,25,"25,65,93"
+france3,National,France,2025-2026,2026-03-17,18:30,2026-03-17T18:30:00Z,Stade Briochin,Chateauroux,1:0,2:0,2,0,2,H,17,"17,90"
+france3,National,France,2025-2026,2026-03-19,18:00,2026-03-19T18:00:00Z,Quevilly Rouen,Dijon,0:1,0:1,0,1,1,A,4,4
+france3,National,France,2025-2026,2026-03-20,18:30,2026-03-20T18:30:00Z,Paris 13 Atl.,Rouen,0:0,0:0,0,0,0,D,,
+france3,National,France,2025-2026,2026-03-20,18:30,2026-03-20T18:30:00Z,Versailles,Fleury 91,1:1,1:1,1,1,2,D,6,"6,40"
+france3,National,France,2025-2026,2026-03-20,18:30,2026-03-20T18:30:00Z,Villefranche,Le Puy-en-Velay,0:3,2:3,2,3,5,A,3,"3,5,19,47,54"
+france3,National,France,2025-2026,2026-03-20,18:30,2026-03-20T18:30:00Z,Aubagne,Sochaux,0:1,1:4,1,4,5,A,20,"20,50,69,83,85"
+france3,National,France,2025-2026,2026-03-20,18:30,2026-03-20T18:30:00Z,Concarneau,Valenciennes,0:0,1:2,1,2,3,A,56,"56,83,87"
+france3,National,France,2025-2026,2026-03-21,17:00,2026-03-21T17:00:00Z,Caen,Orleans,0:1,1:1,1,1,2,D,26,"26,47"
+france3,National,France,2025-2026,2026-03-21,17:30,2026-03-21T17:30:00Z,Bourg en Bresse,Stade Briochin,0:1,1:1,1,1,2,D,12,"12,91"
+france3,National,France,2025-2026,2026-03-27,18:30,2026-03-27T18:30:00Z,Stade Briochin,Paris 13 Atl.,0:0,0:1,0,1,1,A,91,91
+france3,National,France,2025-2026,2026-03-27,18:30,2026-03-27T18:30:00Z,Chateauroux,Concarneau,2:1,3:1,3,1,4,H,12,"12,16,24,49"
+france3,National,France,2025-2026,2026-03-27,18:30,2026-03-27T18:30:00Z,Dijon,Versailles,0:1,3:1,3,1,4,H,34,"34,57,66,78"
+france3,National,France,2025-2026,2026-03-27,18:30,2026-03-27T18:30:00Z,Orleans,Villefranche,0:0,0:0,0,0,0,D,,
+france3,National,France,2025-2026,2026-03-27,18:30,2026-03-27T18:30:00Z,Valenciennes,Aubagne,0:0,0:0,0,0,0,D,,
+france3,National,France,2025-2026,2026-03-27,18:30,2026-03-27T18:30:00Z,Fleury 91,Bourg en Bresse,1:0,3:0,3,0,3,H,17,"17,50,70"
+france3,National,France,2025-2026,2026-03-27,19:00,2026-03-27T19:00:00Z,Rouen,Caen,0:1,1:1,1,1,2,D,28,"28,55"
+france3,National,France,2025-2026,2026-03-27,18:30,2026-03-27T18:30:00Z,Sochaux,Quevilly Rouen,0:0,2:0,2,0,2,H,51,"51,61"
+france3,National,France,2025-2026,2026-04-03,17:30,2026-04-03T17:30:00Z,Versailles,Sochaux,0:0,1:0,1,0,1,H,60,60
+france3,National,France,2025-2026,2026-04-03,17:30,2026-04-03T17:30:00Z,Caen,Stade Briochin,0:0,1:1,1,1,2,D,57,"57,81"
+france3,National,France,2025-2026,2026-04-03,17:30,2026-04-03T17:30:00Z,Aubagne,Chateauroux,0:1,1:1,1,1,2,D,12,"12,77"
+france3,National,France,2025-2026,2026-04-03,17:30,2026-04-03T17:30:00Z,Concarneau,Le Puy-en-Velay,0:2,0:3,0,3,3,A,24,"24,44,77"
+france3,National,France,2025-2026,2026-04-03,17:30,2026-04-03T17:30:00Z,Bourg en Bresse,Paris 13 Atl.,1:0,1:0,1,0,1,H,44,44
+france3,National,France,2025-2026,2026-04-03,17:30,2026-04-03T17:30:00Z,Quevilly Rouen,Valenciennes,2:0,3:2,3,2,5,H,27,"27,44,56,65,93"
+france3,National,France,2025-2026,2026-04-03,17:30,2026-04-03T17:30:00Z,Fleury 91,Dijon,2:1,3:1,3,1,4,H,6,"6,35,48,86"
+france3,National,France,2025-2026,2026-04-03,17:30,2026-04-03T17:30:00Z,Villefranche,Rouen,2:0,2:1,2,1,3,H,13,"13,33,67"
+france3,National,France,2025-2026,2026-04-10,17:30,2026-04-10T17:30:00Z,Orleans,Concarneau,0:1,1:1,1,1,2,D,39,"39,63"
+france3,National,France,2025-2026,2026-04-10,17:30,2026-04-10T17:30:00Z,Sochaux,Fleury 91,1:0,2:2,2,2,4,D,24,"24,58,80,92"
+france3,National,France,2025-2026,2026-04-10,17:30,2026-04-10T17:30:00Z,Paris 13 Atl.,Caen,0:1,0:3,0,3,3,A,37,"37,60,73"
+france3,National,France,2025-2026,2026-04-10,17:30,2026-04-10T17:30:00Z,Stade Briochin,Villefranche,0:0,0:0,0,0,0,D,,
+france3,National,France,2025-2026,2026-04-10,17:30,2026-04-10T17:30:00Z,Chateauroux,Quevilly Rouen,2:3,3:5,3,5,8,A,19,"19,27,36,39,41,57,62,64"
+france3,National,France,2025-2026,2026-04-10,17:30,2026-04-10T17:30:00Z,Le Puy-en-Velay,Aubagne,1:1,1:2,1,2,3,A,24,"24,46,84"
+france3,National,France,2025-2026,2026-04-10,17:30,2026-04-10T17:30:00Z,Dijon,Bourg en Bresse,1:0,2:0,2,0,2,H,31,"31,57"
+france3,National,France,2025-2026,2026-04-10,17:30,2026-04-10T17:30:00Z,Valenciennes,Versailles,0:0,1:0,1,0,1,H,70,70
+france3,National,France,2025-2026,2026-04-17,17:30,2026-04-17T17:30:00Z,Quevilly Rouen,Le Puy-en-Velay,0:0,0:0,0,0,0,D,,
+france3,National,France,2025-2026,2026-04-17,17:30,2026-04-17T17:30:00Z,Bourg en Bresse,Caen,0:1,0:2,0,2,2,A,10,"10,70"
+france3,National,France,2025-2026,2026-04-17,17:30,2026-04-17T17:30:00Z,Villefranche,Paris 13 Atl.,2:0,3:1,3,1,4,H,19,"19,30,62,72"
+france3,National,France,2025-2026,2026-04-17,17:30,2026-04-17T17:30:00Z,Versailles,Chateauroux,3:0,4:0,4,0,4,H,21,"21,30,44,51"
+france3,National,France,2025-2026,2026-04-17,17:30,2026-04-17T17:30:00Z,Dijon,Sochaux,0:0,0:0,0,0,0,D,,
+france3,National,France,2025-2026,2026-04-17,17:30,2026-04-17T17:30:00Z,Concarneau,Rouen,0:0,0:0,0,0,0,D,,
+france3,National,France,2025-2026,2026-04-17,17:30,2026-04-17T17:30:00Z,Aubagne,Orleans,0:0,0:2,0,2,2,A,80,"80,94"
+france3,National,France,2025-2026,2026-04-17,17:30,2026-04-17T17:30:00Z,Fleury 91,Valenciennes,0:0,2:0,2,0,2,H,47,"47,94"
+france3,National,France,2025-2026,2026-04-24,17:30,2026-04-24T17:30:00Z,Orleans,Quevilly Rouen,0:0,0:3,0,3,3,A,49,"49,68,83"
+france3,National,France,2025-2026,2026-04-24,17:30,2026-04-24T17:30:00Z,Le Puy-en-Velay,Versailles,1:1,2:2,2,2,4,D,15,"15,29,54,80"
+france3,National,France,2025-2026,2026-04-24,17:30,2026-04-24T17:30:00Z,Sochaux,Bourg en Bresse,0:0,2:1,2,1,3,H,53,"53,56,71"
+france3,National,France,2025-2026,2026-04-24,17:30,2026-04-24T17:30:00Z,Chateauroux,Fleury 91,0:1,0:2,0,2,2,A,3,"3,57"
+france3,National,France,2025-2026,2026-04-24,17:30,2026-04-24T17:30:00Z,Caen,Villefranche,2:0,3:0,3,0,3,H,7,"7,19,74"
+france3,National,France,2025-2026,2026-04-24,17:30,2026-04-24T17:30:00Z,Stade Briochin,Concarneau,1:1,1:2,1,2,3,A,4,"4,10,74"
+france3,National,France,2025-2026,2026-04-24,17:30,2026-04-24T17:30:00Z,Valenciennes,Dijon,0:0,0:1,0,1,1,A,63,63
+france3,National,France,2025-2026,2026-04-24,17:30,2026-04-24T17:30:00Z,Rouen,Aubagne,2:1,3:1,3,1,4,H,18,"18,28,42,58"
+france3,National,France,2025-2026,2026-04-30,17:30,2026-04-30T17:30:00Z,Concarneau,Paris 13 Atl.,0:0,0:0,0,0,0,D,,
+france3,National,France,2025-2026,2026-04-30,17:30,2026-04-30T17:30:00Z,Dijon,Chateauroux,1:2,1:2,1,2,3,A,11,"11,26,38"
+france3,National,France,2025-2026,2026-05-01,17:30,2026-05-01T17:30:00Z,Aubagne,Stade Briochin,1:2,1:2,1,2,3,A,8,"8,11,18"
+france3,National,France,2025-2026,2026-05-01,17:30,2026-05-01T17:30:00Z,Fleury 91,Le Puy-en-Velay,3:0,4:0,4,0,4,H,18,"18,28,39,72"
+france3,National,France,2025-2026,2026-05-01,15:00,2026-05-01T15:00:00Z,Versailles,Orleans,0:0,0:0,0,0,0,D,,
+france3,National,France,2025-2026,2026-05-02,15:00,2026-05-02T15:00:00Z,Sochaux,Valenciennes,1:0,1:1,1,1,2,D,30,"30,52"
+france3,National,France,2025-2026,2026-05-02,17:30,2026-05-02T17:30:00Z,Quevilly Rouen,Rouen,0:0,0:0,0,0,0,D,,
+france3,National,France,2025-2026,2026-05-02,17:30,2026-05-02T17:30:00Z,Bourg en Bresse,Villefranche,0:0,1:0,1,0,1,H,47,47
+france3,National,France,2025-2026,2026-05-09,17:30,2026-05-09T17:30:00Z,Stade Briochin,Quevilly Rouen,2:0,3:0,3,0,3,H,1,"1,10,66"
+france3,National,France,2025-2026,2026-05-09,17:30,2026-05-09T17:30:00Z,Rouen,Versailles,0:1,1:3,1,3,4,A,44,"44,69,75,81"
+france3,National,France,2025-2026,2026-05-09,17:30,2026-05-09T17:30:00Z,Paris 13 Atl.,Aubagne,1:1,1:1,1,1,2,D,3,"3,22"
+france3,National,France,2025-2026,2026-05-09,17:30,2026-05-09T17:30:00Z,Bourg en Bresse,Valenciennes,0:0,1:0,1,0,1,H,64,64
+france3,National,France,2025-2026,2026-05-09,17:30,2026-05-09T17:30:00Z,Chateauroux,Sochaux,0:0,2:1,2,1,3,H,64,"64,71,76"
+france3,National,France,2025-2026,2026-05-09,17:30,2026-05-09T17:30:00Z,Orleans,Fleury 91,2:0,2:0,2,0,2,H,14,"14,26"
+france3,National,France,2025-2026,2026-05-09,17:30,2026-05-09T17:30:00Z,Le Puy-en-Velay,Dijon,0:1,1:2,1,2,3,A,31,"31,63,88"
+france3,National,France,2025-2026,2026-05-09,17:30,2026-05-09T17:30:00Z,Caen,Concarneau,0:0,0:0,0,0,0,D,,
+france3,National,France,2025-2026,2026-05-15,17:30,2026-05-15T17:30:00Z,Fleury 91,Rouen,0:0,1:2,1,2,3,A,61,"61,87,91"
+france3,National,France,2025-2026,2026-05-15,17:30,2026-05-15T17:30:00Z,Aubagne,Caen,1:0,3:1,3,1,4,H,28,"28,61,89,94"
+france3,National,France,2025-2026,2026-05-15,17:30,2026-05-15T17:30:00Z,Concarneau,Villefranche,1:1,2:2,2,2,4,D,3,"3,5,48,94"
+france3,National,France,2025-2026,2026-05-15,17:30,2026-05-15T17:30:00Z,Dijon,Orleans,1:0,3:2,3,2,5,H,37,"37,63,78,86,89"
+france3,National,France,2025-2026,2026-05-15,17:30,2026-05-15T17:30:00Z,Quevilly Rouen,Paris 13 Atl.,0:0,1:0,1,0,1,H,53,53
+france3,National,France,2025-2026,2026-05-15,17:30,2026-05-15T17:30:00Z,Valenciennes,Chateauroux,1:0,2:2,2,2,4,D,12,"12,80,90,95"
+france3,National,France,2025-2026,2026-05-15,17:30,2026-05-15T17:30:00Z,Versailles,Stade Briochin,1:1,2:2,2,2,4,D,7,"7,34,67,76"
+france3,National,France,2025-2026,2026-05-15,17:30,2026-05-15T17:30:00Z,Sochaux,Le Puy-en-Velay,2:0,2:2,2,2,4,D,32,"32,40,47,75"

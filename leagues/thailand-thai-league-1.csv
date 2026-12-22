@@ -1,0 +1,721 @@
+league,league_name,country,season,match_date,time,kickoff_utc,home_team,away_team,ht_result,ft_result,home_goals,away_goals,total_goals,result,first_goal_time,all_goal_times
+thai1,Thai League 1,Thailand,2023-2024,2023-08-11,12:00,2023-08-11T12:00:00Z,Nakhon Pathom,Port FC,1:1,2:2,2,2,4,D,21,"21,38,68,84"
+thai1,Thai League 1,Thailand,2023-2024,2023-08-11,12:30,2023-08-11T12:30:00Z,Police Tero,Pathum United,0:1,2:2,2,2,4,D,15,"15,48,63,78"
+thai1,Thai League 1,Thailand,2023-2024,2023-08-12,12:00,2023-08-12T12:00:00Z,Uthai Thani,Bangkok Utd,0:1,1:4,1,4,5,A,23,"23,53,81,88,92"
+thai1,Thai League 1,Thailand,2023-2024,2023-08-12,11:00,2023-08-12T11:00:00Z,Khonkaen Utd.,Buriram,0:0,0:0,0,0,0,D,,
+thai1,Thai League 1,Thailand,2023-2024,2023-08-13,11:00,2023-08-13T11:00:00Z,Muang Thong Utd,Chiangrai Utd,0:1,0:1,0,1,1,A,21,21
+thai1,Thai League 1,Thailand,2023-2024,2023-08-13,12:00,2023-08-13T12:00:00Z,Trat FC,Chonburi,2:0,2:2,2,2,4,D,11,"11,38,54,65"
+thai1,Thai League 1,Thailand,2023-2024,2023-08-13,10:30,2023-08-13T10:30:00Z,Prachuap,Ratchaburi,0:0,1:0,1,0,1,H,79,79
+thai1,Thai League 1,Thailand,2023-2024,2023-08-14,12:00,2023-08-14T12:00:00Z,Lamphun Warrior,Sukhothai,1:0,1:2,1,2,3,A,4,"4,62,64"
+thai1,Thai League 1,Thailand,2023-2024,2023-08-18,13:00,2023-08-18T13:00:00Z,Port FC,Police Tero,1:1,3:1,3,1,4,H,4,"4,22,47,84"
+thai1,Thai League 1,Thailand,2023-2024,2023-08-18,12:00,2023-08-18T12:00:00Z,Pathum United,Prachuap,0:0,0:0,0,0,0,D,,
+thai1,Thai League 1,Thailand,2023-2024,2023-08-19,11:00,2023-08-19T11:00:00Z,Bangkok Utd,Muang Thong Utd,0:0,0:0,0,0,0,D,,
+thai1,Thai League 1,Thailand,2023-2024,2023-08-19,12:00,2023-08-19T12:00:00Z,Ratchaburi,Nakhon Pathom,0:0,0:1,0,1,1,A,63,63
+thai1,Thai League 1,Thailand,2023-2024,2023-08-19,13:00,2023-08-19T13:00:00Z,Chiangrai Utd,Uthai Thani,1:0,3:0,3,0,3,H,33,"33,63,77"
+thai1,Thai League 1,Thailand,2023-2024,2023-08-20,11:00,2023-08-20T11:00:00Z,Buriram,Lamphun Warrior,2:0,3:0,3,0,3,H,6,"6,16,91"
+thai1,Thai League 1,Thailand,2023-2024,2023-08-20,11:00,2023-08-20T11:00:00Z,Sukhothai,Trat FC,0:0,0:0,0,0,0,D,,
+thai1,Thai League 1,Thailand,2023-2024,2023-08-21,11:30,2023-08-21T11:30:00Z,Chonburi,Khonkaen Utd.,0:0,0:0,0,0,0,D,,
+thai1,Thai League 1,Thailand,2023-2024,2023-08-25,12:00,2023-08-25T12:00:00Z,Lamphun Warrior,Bangkok Utd,0:1,0:2,0,2,2,A,48,"48,81"
+thai1,Thai League 1,Thailand,2023-2024,2023-08-26,11:00,2023-08-26T11:00:00Z,Sukhothai,Buriram,0:0,0:1,0,1,1,A,62,62
+thai1,Thai League 1,Thailand,2023-2024,2023-08-26,13:00,2023-08-26T13:00:00Z,Police Tero,Chonburi,0:1,3:2,3,2,5,H,38,"38,47,74,83,92"
+thai1,Thai League 1,Thailand,2023-2024,2023-08-26,12:00,2023-08-26T12:00:00Z,Trat FC,Chiangrai Utd,0:0,0:0,0,0,0,D,,
+thai1,Thai League 1,Thailand,2023-2024,2023-08-27,11:00,2023-08-27T11:00:00Z,Prachuap,Nakhon Pathom,1:1,2:2,2,2,4,D,26,"26,40,48,93"
+thai1,Thai League 1,Thailand,2023-2024,2023-08-27,12:00,2023-08-27T12:00:00Z,Khonkaen Utd.,Ratchaburi,1:1,2:2,2,2,4,D,10,"10,43,54,65"
+thai1,Thai League 1,Thailand,2023-2024,2023-08-28,11:30,2023-08-28T11:30:00Z,Uthai Thani,Pathum United,0:1,0:2,0,2,2,A,8,"8,66"
+thai1,Thai League 1,Thailand,2023-2024,2023-08-28,13:00,2023-08-28T13:00:00Z,Muang Thong Utd,Port FC,0:1,1:3,1,3,4,A,10,"10,55,66,90"
+thai1,Thai League 1,Thailand,2023-2024,2023-09-15,12:00,2023-09-15T12:00:00Z,Buriram,Trat FC,3:0,4:0,4,0,4,H,15,"15,20,44,57"
+thai1,Thai League 1,Thailand,2023-2024,2023-09-15,13:00,2023-09-15T13:00:00Z,Bangkok Utd,Sukhothai,0:0,3:0,3,0,3,H,47,"47,55,85"
+thai1,Thai League 1,Thailand,2023-2024,2023-09-16,12:00,2023-09-16T12:00:00Z,Ratchaburi,Police Tero,2:0,6:1,6,1,7,H,11,"11,29,62,77,82,85,94"
+thai1,Thai League 1,Thailand,2023-2024,2023-09-16,11:00,2023-09-16T11:00:00Z,Pathum United,Muang Thong Utd,2:1,5:2,5,2,7,H,10,"10,29,32,70,86,87,88"
+thai1,Thai League 1,Thailand,2023-2024,2023-09-16,13:00,2023-09-16T13:00:00Z,Chiangrai Utd,Khonkaen Utd.,1:0,2:0,2,0,2,H,18,"18,49"
+thai1,Thai League 1,Thailand,2023-2024,2023-09-17,11:00,2023-09-17T11:00:00Z,Chonburi,Lamphun Warrior,0:0,1:0,1,0,1,H,85,85
+thai1,Thai League 1,Thailand,2023-2024,2023-09-17,12:00,2023-09-17T12:00:00Z,Port FC,Prachuap,1:0,3:1,3,1,4,H,40,"40,88,92,94"
+thai1,Thai League 1,Thailand,2023-2024,2023-09-18,11:30,2023-09-18T11:30:00Z,Nakhon Pathom,Uthai Thani,0:1,2:1,2,1,3,H,26,"26,73,85"
+thai1,Thai League 1,Thailand,2023-2024,2023-09-22,12:00,2023-09-22T12:00:00Z,Trat FC,Port FC,2:0,2:1,2,1,3,H,13,"13,46,60"
+thai1,Thai League 1,Thailand,2023-2024,2023-09-23,11:00,2023-09-23T11:00:00Z,Muang Thong Utd,Nakhon Pathom,0:0,3:1,3,1,4,H,48,"48,87,92,96"
+thai1,Thai League 1,Thailand,2023-2024,2023-09-23,13:00,2023-09-23T13:00:00Z,Lamphun Warrior,Chiangrai Utd,2:1,2:1,2,1,3,H,25,"25,45,48"
+thai1,Thai League 1,Thailand,2023-2024,2023-09-24,12:00,2023-09-24T12:00:00Z,Khonkaen Utd.,Prachuap,1:1,4:3,4,3,7,H,14,"14,24,60,79,83,88,96"
+thai1,Thai League 1,Thailand,2023-2024,2023-09-24,11:00,2023-09-24T11:00:00Z,Uthai Thani,Ratchaburi,0:0,1:0,1,0,1,H,62,62
+thai1,Thai League 1,Thailand,2023-2024,2023-09-25,13:00,2023-09-25T13:00:00Z,Bangkok Utd,Pathum United,0:0,2:0,2,0,2,H,69,"69,92"
+thai1,Thai League 1,Thailand,2023-2024,2023-09-25,11:30,2023-09-25T11:30:00Z,Police Tero,Buriram,0:1,1:2,1,2,3,A,21,"21,57,85"
+thai1,Thai League 1,Thailand,2023-2024,2023-09-29,11:00,2023-09-29T11:00:00Z,Pathum United,Lamphun Warrior,0:0,3:0,3,0,3,H,70,"70,72,93"
+thai1,Thai League 1,Thailand,2023-2024,2023-09-30,11:00,2023-09-30T11:00:00Z,Port FC,Khonkaen Utd.,2:1,6:1,6,1,7,H,11,"11,14,34,50,75,79,93"
+thai1,Thai League 1,Thailand,2023-2024,2023-09-30,12:00,2023-09-30T12:00:00Z,Ratchaburi,Trat FC,0:0,3:1,3,1,4,H,48,"48,62,75,89"
+thai1,Thai League 1,Thailand,2023-2024,2023-09-30,13:00,2023-09-30T13:00:00Z,Prachuap,Muang Thong Utd,0:2,1:3,1,3,4,A,22,"22,48,76,88"
+thai1,Thai League 1,Thailand,2023-2024,2023-10-01,12:00,2023-10-01T12:00:00Z,Chonburi,Uthai Thani,0:0,0:2,0,2,2,A,79,"79,95"
+thai1,Thai League 1,Thailand,2023-2024,2023-10-01,10:30,2023-10-01T10:30:00Z,Nakhon Pathom,Police Tero,1:2,1:2,1,2,3,A,13,"13,26,42"
+thai1,Thai League 1,Thailand,2023-2024,2023-10-02,11:30,2023-10-02T11:30:00Z,Chiangrai Utd,Sukhothai,2:0,2:1,2,1,3,H,2,"2,19,56"
+thai1,Thai League 1,Thailand,2023-2024,2023-10-06,12:00,2023-10-06T12:00:00Z,Lamphun Warrior,Ratchaburi,0:1,1:1,1,1,2,D,32,"32,82"
+thai1,Thai League 1,Thailand,2023-2024,2023-10-06,14:00,2023-10-06T14:00:00Z,Uthai Thani,Port FC,1:2,1:5,1,5,6,A,19,"19,24,30,50,57,90"
+thai1,Thai League 1,Thailand,2023-2024,2023-10-07,12:00,2023-10-07T12:00:00Z,Police Tero,Prachuap,0:0,1:1,1,1,2,D,64,"64,93"
+thai1,Thai League 1,Thailand,2023-2024,2023-10-07,13:00,2023-10-07T13:00:00Z,Trat FC,Nakhon Pathom,1:2,4:3,4,3,7,H,21,"21,23,39,58,90,92,97"
+thai1,Thai League 1,Thailand,2023-2024,2023-10-07,11:00,2023-10-07T11:00:00Z,Sukhothai,Pathum United,0:0,1:2,1,2,3,A,50,"50,78,91"
+thai1,Thai League 1,Thailand,2023-2024,2023-10-08,11:00,2023-10-08T11:00:00Z,Buriram,Chonburi,1:0,2:2,2,2,4,D,7,"7,70,75,81"
+thai1,Thai League 1,Thailand,2023-2024,2023-10-08,10:30,2023-10-08T10:30:00Z,Khonkaen Utd.,Muang Thong Utd,0:1,0:1,0,1,1,A,34,34
+thai1,Thai League 1,Thailand,2023-2024,2023-10-08,12:00,2023-10-08T12:00:00Z,Bangkok Utd,Chiangrai Utd,0:1,2:1,2,1,3,H,45,"45,78,92"
+thai1,Thai League 1,Thailand,2023-2024,2023-10-20,11:00,2023-10-20T11:00:00Z,Chiangrai Utd,Buriram,0:0,0:0,0,0,0,D,,
+thai1,Thai League 1,Thailand,2023-2024,2023-10-20,12:00,2023-10-20T12:00:00Z,Pathum United,Trat FC,2:0,3:0,3,0,3,H,22,"22,39,63"
+thai1,Thai League 1,Thailand,2023-2024,2023-10-21,11:00,2023-10-21T11:00:00Z,Nakhon Pathom,Khonkaen Utd.,2:1,4:2,4,2,6,H,2,"2,29,33,52,63,74"
+thai1,Thai League 1,Thailand,2023-2024,2023-10-21,12:00,2023-10-21T12:00:00Z,Ratchaburi,Sukhothai,1:0,3:1,3,1,4,H,46,"46,60,86,95"
+thai1,Thai League 1,Thailand,2023-2024,2023-10-22,10:30,2023-10-22T10:30:00Z,Prachuap,Uthai Thani,1:1,1:2,1,2,3,A,2,"2,35,55"
+thai1,Thai League 1,Thailand,2023-2024,2023-10-22,12:00,2023-10-22T12:00:00Z,Port FC,Lamphun Warrior,1:0,3:2,3,2,5,H,32,"32,53,61,64,75"
+thai1,Thai League 1,Thailand,2023-2024,2023-10-22,11:00,2023-10-22T11:00:00Z,Police Tero,Muang Thong Utd,2:1,2:1,2,1,3,H,17,"17,26,43"
+thai1,Thai League 1,Thailand,2023-2024,2023-10-27,12:00,2023-10-27T12:00:00Z,Police Tero,Khonkaen Utd.,0:0,1:3,1,3,4,A,49,"49,70,95,95"
+thai1,Thai League 1,Thailand,2023-2024,2023-10-27,13:00,2023-10-27T13:00:00Z,Sukhothai,Port FC,1:1,2:1,2,1,3,H,4,"4,41,70"
+thai1,Thai League 1,Thailand,2023-2024,2023-10-28,12:00,2023-10-28T12:00:00Z,Lamphun Warrior,Nakhon Pathom,1:0,2:0,2,0,2,H,12,"12,93"
+thai1,Thai League 1,Thailand,2023-2024,2023-10-28,13:00,2023-10-28T13:00:00Z,Uthai Thani,Muang Thong Utd,0:1,4:2,4,2,6,H,5,"5,50,72,89,93,96"
+thai1,Thai League 1,Thailand,2023-2024,2023-10-28,11:00,2023-10-28T11:00:00Z,Chiangrai Utd,Chonburi,1:1,1:1,1,1,2,D,20,"20,40"
+thai1,Thai League 1,Thailand,2023-2024,2023-10-29,12:00,2023-10-29T12:00:00Z,Bangkok Utd,Ratchaburi,0:1,3:1,3,1,4,H,45,"45,85,92,97"
+thai1,Thai League 1,Thailand,2023-2024,2023-10-29,11:00,2023-10-29T11:00:00Z,Buriram,Pathum United,0:0,0:0,0,0,0,D,,
+thai1,Thai League 1,Thailand,2023-2024,2023-10-29,10:30,2023-10-29T10:30:00Z,Trat FC,Prachuap,0:0,1:0,1,0,1,H,87,87
+thai1,Thai League 1,Thailand,2023-2024,2023-11-04,11:00,2023-11-04T11:00:00Z,Port FC,Bangkok Utd,0:1,0:2,0,2,2,A,6,"6,94"
+thai1,Thai League 1,Thailand,2023-2024,2023-11-04,12:00,2023-11-04T12:00:00Z,Khonkaen Utd.,Uthai Thani,1:1,2:2,2,2,4,D,9,"9,32,72,93"
+thai1,Thai League 1,Thailand,2023-2024,2023-11-05,12:00,2023-11-05T12:00:00Z,Ratchaburi,Chonburi,1:1,1:2,1,2,3,A,4,"4,44,84"
+thai1,Thai League 1,Thailand,2023-2024,2023-11-05,10:30,2023-11-05T10:30:00Z,Nakhon Pathom,Sukhothai,2:1,2:2,2,2,4,D,6,"6,16,40,49"
+thai1,Thai League 1,Thailand,2023-2024,2023-11-06,13:00,2023-11-06T13:00:00Z,Police Tero,Lamphun Warrior,2:1,2:2,2,2,4,D,7,"7,12,18,90"
+thai1,Thai League 1,Thailand,2023-2024,2023-11-06,11:30,2023-11-06T11:30:00Z,Trat FC,Muang Thong Utd,0:1,0:1,0,1,1,A,40,40
+thai1,Thai League 1,Thailand,2023-2024,2023-11-10,11:00,2023-11-10T11:00:00Z,Sukhothai,Chonburi,3:2,3:2,3,2,5,H,10,"10,21,25,27,33"
+thai1,Thai League 1,Thailand,2023-2024,2023-11-24,12:00,2023-11-24T12:00:00Z,Bangkok Utd,Nakhon Pathom,0:0,1:1,1,1,2,D,58,"58,96"
+thai1,Thai League 1,Thailand,2023-2024,2023-11-24,11:00,2023-11-24T11:00:00Z,Buriram,Ratchaburi,0:0,0:0,0,0,0,D,,
+thai1,Thai League 1,Thailand,2023-2024,2023-11-25,13:00,2023-11-25T13:00:00Z,Lamphun Warrior,Muang Thong Utd,2:1,3:1,3,1,4,H,8,"8,20,23,76"
+thai1,Thai League 1,Thailand,2023-2024,2023-11-25,11:00,2023-11-25T11:00:00Z,Chonburi,Pathum United,0:2,1:3,1,3,4,A,1,"1,6,60,78"
+thai1,Thai League 1,Thailand,2023-2024,2023-11-25,12:00,2023-11-25T12:00:00Z,Sukhothai,Prachuap,1:0,2:0,2,0,2,H,41,"41,61"
+thai1,Thai League 1,Thailand,2023-2024,2023-11-26,12:00,2023-11-26T12:00:00Z,Chiangrai Utd,Port FC,1:0,1:1,1,1,2,D,24,"24,78"
+thai1,Thai League 1,Thailand,2023-2024,2023-11-26,10:30,2023-11-26T10:30:00Z,Uthai Thani,Police Tero,0:1,0:1,0,1,1,A,15,15
+thai1,Thai League 1,Thailand,2023-2024,2023-11-27,11:30,2023-11-27T11:30:00Z,Trat FC,Khonkaen Utd.,1:0,2:2,2,2,4,D,30,"30,65,69,94"
+thai1,Thai League 1,Thailand,2023-2024,2023-12-01,12:00,2023-12-01T12:00:00Z,Ratchaburi,Chiangrai Utd,1:0,3:0,3,0,3,H,19,"19,49,91"
+thai1,Thai League 1,Thailand,2023-2024,2023-12-01,12:00,2023-12-01T12:00:00Z,Uthai Thani,Sukhothai,0:0,0:0,0,0,0,D,,
+thai1,Thai League 1,Thailand,2023-2024,2023-12-02,12:00,2023-12-02T12:00:00Z,Police Tero,Trat FC,0:0,1:3,1,3,4,A,57,"57,66,71,94"
+thai1,Thai League 1,Thailand,2023-2024,2023-12-02,11:00,2023-12-02T11:00:00Z,Port FC,Pathum United,2:0,2:3,2,3,5,A,27,"27,32,76,85,94"
+thai1,Thai League 1,Thailand,2023-2024,2023-12-02,13:00,2023-12-02T13:00:00Z,Nakhon Pathom,Chonburi,0:0,1:0,1,0,1,H,67,67
+thai1,Thai League 1,Thailand,2023-2024,2023-12-03,12:00,2023-12-03T12:00:00Z,Prachuap,Bangkok Utd,0:0,0:1,0,1,1,A,84,84
+thai1,Thai League 1,Thailand,2023-2024,2023-12-03,11:00,2023-12-03T11:00:00Z,Muang Thong Utd,Buriram,1:1,2:2,2,2,4,D,4,"4,40,61,78"
+thai1,Thai League 1,Thailand,2023-2024,2023-12-03,10:30,2023-12-03T10:30:00Z,Khonkaen Utd.,Lamphun Warrior,1:1,2:2,2,2,4,D,36,"36,48,74,85"
+thai1,Thai League 1,Thailand,2023-2024,2023-12-09,12:00,2023-12-09T12:00:00Z,Buriram,Nakhon Pathom,1:0,4:1,4,1,5,H,29,"29,56,82,85,90"
+thai1,Thai League 1,Thailand,2023-2024,2023-12-09,11:00,2023-12-09T11:00:00Z,Bangkok Utd,Khonkaen Utd.,3:0,4:0,4,0,4,H,37,"37,41,43,83"
+thai1,Thai League 1,Thailand,2023-2024,2023-12-09,13:00,2023-12-09T13:00:00Z,Pathum United,Ratchaburi,2:0,2:1,2,1,3,H,15,"15,49,81"
+thai1,Thai League 1,Thailand,2023-2024,2023-12-10,11:00,2023-12-10T11:00:00Z,Chonburi,Port FC,0:2,0:2,0,2,2,A,23,"23,46"
+thai1,Thai League 1,Thailand,2023-2024,2023-12-10,10:30,2023-12-10T10:30:00Z,Trat FC,Uthai Thani,0:2,2:3,2,3,5,A,12,"12,46,72,75,99"
+thai1,Thai League 1,Thailand,2023-2024,2023-12-10,12:00,2023-12-10T12:00:00Z,Lamphun Warrior,Prachuap,1:1,2:1,2,1,3,H,4,"4,15,60"
+thai1,Thai League 1,Thailand,2023-2024,2023-12-11,13:00,2023-12-11T13:00:00Z,Chiangrai Utd,Police Tero,1:1,1:2,1,2,3,A,12,"12,32,78"
+thai1,Thai League 1,Thailand,2023-2024,2023-12-12,11:30,2023-12-12T11:30:00Z,Sukhothai,Muang Thong Utd,1:1,1:2,1,2,3,A,40,"40,46,62"
+thai1,Thai League 1,Thailand,2023-2024,2023-12-15,12:00,2023-12-15T12:00:00Z,Prachuap,Chonburi,2:1,3:1,3,1,4,H,8,"8,35,46,50"
+thai1,Thai League 1,Thailand,2023-2024,2023-12-16,11:00,2023-12-16T11:00:00Z,Khonkaen Utd.,Pathum United,0:1,1:1,1,1,2,D,8,"8,55"
+thai1,Thai League 1,Thailand,2023-2024,2023-12-16,12:00,2023-12-16T12:00:00Z,Uthai Thani,Lamphun Warrior,2:0,2:2,2,2,4,D,27,"27,35,75,87"
+thai1,Thai League 1,Thailand,2023-2024,2023-12-16,13:00,2023-12-16T13:00:00Z,Nakhon Pathom,Chiangrai Utd,1:1,1:2,1,2,3,A,14,"14,47,78"
+thai1,Thai League 1,Thailand,2023-2024,2023-12-16,11:30,2023-12-16T11:30:00Z,Muang Thong Utd,Ratchaburi,0:1,1:1,1,1,2,D,4,"4,64"
+thai1,Thai League 1,Thailand,2023-2024,2023-12-17,12:00,2023-12-17T12:00:00Z,Trat FC,Bangkok Utd,0:0,1:2,1,2,3,A,61,"61,75,91"
+thai1,Thai League 1,Thailand,2023-2024,2023-12-17,10:30,2023-12-17T10:30:00Z,Police Tero,Sukhothai,1:0,2:3,2,3,5,A,35,"35,58,70,81,87"
+thai1,Thai League 1,Thailand,2023-2024,2023-12-17,11:00,2023-12-17T11:00:00Z,Port FC,Buriram,1:1,4:1,4,1,5,H,10,"10,22,47,75,83"
+thai1,Thai League 1,Thailand,2023-2024,2023-12-23,11:00,2023-12-23T11:00:00Z,Chonburi,Muang Thong Utd,2:1,2:1,2,1,3,H,2,"2,23,43"
+thai1,Thai League 1,Thailand,2023-2024,2023-12-23,13:00,2023-12-23T13:00:00Z,Buriram,Uthai Thani,1:0,4:0,4,0,4,H,32,"32,62,79,84"
+thai1,Thai League 1,Thailand,2023-2024,2023-12-23,12:00,2023-12-23T12:00:00Z,Sukhothai,Khonkaen Utd.,2:2,2:3,2,3,5,A,7,"7,20,28,38,86"
+thai1,Thai League 1,Thailand,2023-2024,2023-12-24,11:30,2023-12-24T11:30:00Z,Bangkok Utd,Police Tero,0:1,1:1,1,1,2,D,4,"4,93"
+thai1,Thai League 1,Thailand,2023-2024,2023-12-24,11:00,2023-12-24T11:00:00Z,Chiangrai Utd,Prachuap,1:1,1:1,1,1,2,D,16,"16,47"
+thai1,Thai League 1,Thailand,2023-2024,2023-12-24,10:30,2023-12-24T10:30:00Z,Lamphun Warrior,Trat FC,2:1,5:1,5,1,6,H,7,"7,30,37,62,84,89"
+thai1,Thai League 1,Thailand,2023-2024,2023-12-24,12:00,2023-12-24T12:00:00Z,Pathum United,Nakhon Pathom,0:0,1:2,1,2,3,A,48,"48,55,89"
+thai1,Thai League 1,Thailand,2023-2024,2023-12-25,12:00,2023-12-25T12:00:00Z,Port FC,Ratchaburi,2:0,3:0,3,0,3,H,10,"10,25,95"
+thai1,Thai League 1,Thailand,2023-2024,2023-12-28,11:00,2023-12-28T11:00:00Z,Prachuap,Buriram,0:1,1:2,1,2,3,A,10,"10,81,92"
+thai1,Thai League 1,Thailand,2023-2024,2023-12-28,12:00,2023-12-28T12:00:00Z,Chonburi,Bangkok Utd,0:0,0:0,0,0,0,D,,
+thai1,Thai League 1,Thailand,2023-2024,2023-12-28,12:00,2023-12-28T12:00:00Z,Pathum United,Chiangrai Utd,1:2,2:2,2,2,4,D,5,"5,38,45,97"
+thai1,Thai League 1,Thailand,2023-2024,2024-01-06,12:00,2024-01-06T12:00:00Z,Bangkok Utd,Buriram,0:0,0:1,0,1,1,A,91,91
+thai1,Thai League 1,Thailand,2023-2024,2024-02-09,12:00,2024-02-09T12:00:00Z,Muang Thong Utd,Bangkok Utd,0:0,1:2,1,2,3,A,56,"56,75,93"
+thai1,Thai League 1,Thailand,2023-2024,2024-02-10,13:00,2024-02-10T13:00:00Z,Nakhon Pathom,Ratchaburi,0:0,0:1,0,1,1,A,90,90
+thai1,Thai League 1,Thailand,2023-2024,2024-02-10,11:30,2024-02-10T11:30:00Z,Khonkaen Utd.,Chonburi,1:0,1:0,1,0,1,H,47,47
+thai1,Thai League 1,Thailand,2023-2024,2024-02-10,12:00,2024-02-10T12:00:00Z,Prachuap,Pathum United,0:0,1:1,1,1,2,D,56,"56,83"
+thai1,Thai League 1,Thailand,2023-2024,2024-02-11,10:30,2024-02-11T10:30:00Z,Police Tero,Port FC,0:2,0:4,0,4,4,A,15,"15,32,75,85"
+thai1,Thai League 1,Thailand,2023-2024,2024-02-11,12:00,2024-02-11T12:00:00Z,Uthai Thani,Chiangrai Utd,0:0,1:1,1,1,2,D,55,"55,95"
+thai1,Thai League 1,Thailand,2023-2024,2024-02-11,11:30,2024-02-11T11:30:00Z,Trat FC,Sukhothai,1:1,1:1,1,1,2,D,8,"8,13"
+thai1,Thai League 1,Thailand,2023-2024,2024-02-11,11:00,2024-02-11T11:00:00Z,Lamphun Warrior,Buriram,0:0,1:2,1,2,3,A,51,"51,64,72"
+thai1,Thai League 1,Thailand,2023-2024,2024-02-13,11:00,2024-02-13T11:00:00Z,Nakhon Pathom,Prachuap,0:1,1:1,1,1,2,D,17,"17,88"
+thai1,Thai League 1,Thailand,2023-2024,2024-02-13,12:00,2024-02-13T12:00:00Z,Ratchaburi,Khonkaen Utd.,0:0,1:0,1,0,1,H,56,56
+thai1,Thai League 1,Thailand,2023-2024,2024-02-14,11:00,2024-02-14T11:00:00Z,Buriram,Sukhothai,0:0,4:0,4,0,4,H,47,"47,78,80,89"
+thai1,Thai League 1,Thailand,2023-2024,2024-02-14,11:30,2024-02-14T11:30:00Z,Chonburi,Police Tero,1:0,4:2,4,2,6,H,4,"4,46,49,79,92,94"
+thai1,Thai League 1,Thailand,2023-2024,2024-02-14,12:00,2024-02-14T12:00:00Z,Port FC,Muang Thong Utd,0:2,4:3,4,3,7,H,27,"27,50,62,73,77,85,94"
+thai1,Thai League 1,Thailand,2023-2024,2024-02-15,11:00,2024-02-15T11:00:00Z,Chiangrai Utd,Trat FC,2:1,3:1,3,1,4,H,13,"13,20,45,88"
+thai1,Thai League 1,Thailand,2023-2024,2024-02-15,12:00,2024-02-15T12:00:00Z,Pathum United,Uthai Thani,0:0,2:0,2,0,2,H,54,"54,94"
+thai1,Thai League 1,Thailand,2023-2024,2024-02-17,13:00,2024-02-17T13:00:00Z,Lamphun Warrior,Chonburi,1:0,2:1,2,1,3,H,11,"11,71,85"
+thai1,Thai League 1,Thailand,2023-2024,2024-02-17,12:00,2024-02-17T12:00:00Z,Prachuap,Port FC,1:0,1:1,1,1,2,D,18,"18,57"
+thai1,Thai League 1,Thailand,2023-2024,2024-02-17,11:00,2024-02-17T11:00:00Z,Sukhothai,Bangkok Utd,0:0,0:0,0,0,0,D,,
+thai1,Thai League 1,Thailand,2023-2024,2024-02-17,11:30,2024-02-17T11:30:00Z,Police Tero,Ratchaburi,0:0,0:1,0,1,1,A,92,92
+thai1,Thai League 1,Thailand,2023-2024,2024-02-18,10:30,2024-02-18T10:30:00Z,Trat FC,Buriram,2:2,3:4,3,4,7,A,4,"4,20,31,34,68,80,85"
+thai1,Thai League 1,Thailand,2023-2024,2024-02-18,11:00,2024-02-18T11:00:00Z,Muang Thong Utd,Pathum United,1:0,2:0,2,0,2,H,39,"39,85"
+thai1,Thai League 1,Thailand,2023-2024,2024-02-18,12:00,2024-02-18T12:00:00Z,Uthai Thani,Nakhon Pathom,0:0,1:1,1,1,2,D,79,"79,99"
+thai1,Thai League 1,Thailand,2023-2024,2024-02-19,11:30,2024-02-19T11:30:00Z,Khonkaen Utd.,Chiangrai Utd,0:0,0:0,0,0,0,D,,
+thai1,Thai League 1,Thailand,2023-2024,2024-02-23,12:00,2024-02-23T12:00:00Z,Nakhon Pathom,Muang Thong Utd,2:0,2:2,2,2,4,D,31,"31,44,64,84"
+thai1,Thai League 1,Thailand,2023-2024,2024-02-24,11:30,2024-02-24T11:30:00Z,Prachuap,Khonkaen Utd.,1:0,1:0,1,0,1,H,13,13
+thai1,Thai League 1,Thailand,2023-2024,2024-02-24,13:00,2024-02-24T13:00:00Z,Chiangrai Utd,Lamphun Warrior,0:2,0:2,0,2,2,A,19,"19,32"
+thai1,Thai League 1,Thailand,2023-2024,2024-02-24,12:00,2024-02-24T12:00:00Z,Port FC,Trat FC,1:0,1:0,1,0,1,H,19,19
+thai1,Thai League 1,Thailand,2023-2024,2024-02-24,11:00,2024-02-24T11:00:00Z,Buriram,Police Tero,4:1,6:2,6,2,8,H,16,"16,21,41,46,47,47,68,75"
+thai1,Thai League 1,Thailand,2023-2024,2024-02-25,11:00,2024-02-25T11:00:00Z,Pathum United,Bangkok Utd,2:1,2:2,2,2,4,D,8,"8,12,48,70"
+thai1,Thai League 1,Thailand,2023-2024,2024-02-25,12:00,2024-02-25T12:00:00Z,Chonburi,Sukhothai,3:0,3:1,3,1,4,H,30,"30,34,43,86"
+thai1,Thai League 1,Thailand,2023-2024,2024-02-25,10:30,2024-02-25T10:30:00Z,Ratchaburi,Uthai Thani,0:0,1:0,1,0,1,H,59,59
+thai1,Thai League 1,Thailand,2023-2024,2024-03-02,13:00,2024-03-02T13:00:00Z,Police Tero,Nakhon Pathom,0:1,1:1,1,1,2,D,32,"32,74"
+thai1,Thai League 1,Thailand,2023-2024,2024-03-02,11:00,2024-03-02T11:00:00Z,Khonkaen Utd.,Port FC,0:0,0:0,0,0,0,D,,
+thai1,Thai League 1,Thailand,2023-2024,2024-03-02,11:30,2024-03-02T11:30:00Z,Sukhothai,Chiangrai Utd,0:1,2:1,2,1,3,H,37,"37,80,96"
+thai1,Thai League 1,Thailand,2023-2024,2024-03-02,12:00,2024-03-02T12:00:00Z,Lamphun Warrior,Pathum United,1:0,2:0,2,0,2,H,20,"20,66"
+thai1,Thai League 1,Thailand,2023-2024,2024-03-03,12:00,2024-03-03T12:00:00Z,Uthai Thani,Chonburi,0:0,1:1,1,1,2,D,75,"75,85"
+thai1,Thai League 1,Thailand,2023-2024,2024-03-03,11:00,2024-03-03T11:00:00Z,Buriram,Bangkok Utd,1:2,3:2,3,2,5,H,8,"8,38,44,52,77"
+thai1,Thai League 1,Thailand,2023-2024,2024-03-03,10:30,2024-03-03T10:30:00Z,Muang Thong Utd,Prachuap,1:1,2:1,2,1,3,H,11,"11,22,61"
+thai1,Thai League 1,Thailand,2023-2024,2024-03-04,11:30,2024-03-04T11:30:00Z,Trat FC,Ratchaburi,0:1,2:2,2,2,4,D,42,"42,58,90,96"
+thai1,Thai League 1,Thailand,2023-2024,2024-03-08,12:00,2024-03-08T12:00:00Z,Prachuap,Police Tero,2:0,2:0,2,0,2,H,15,"15,20"
+thai1,Thai League 1,Thailand,2023-2024,2024-03-09,12:00,2024-03-09T12:00:00Z,Ratchaburi,Lamphun Warrior,1:0,2:0,2,0,2,H,34,"34,87"
+thai1,Thai League 1,Thailand,2023-2024,2024-03-09,13:00,2024-03-09T13:00:00Z,Port FC,Uthai Thani,1:1,3:3,3,3,6,D,22,"22,47,51,61,70,76"
+thai1,Thai League 1,Thailand,2023-2024,2024-03-09,11:00,2024-03-09T11:00:00Z,Chiangrai Utd,Bangkok Utd,0:1,0:1,0,1,1,A,36,36
+thai1,Thai League 1,Thailand,2023-2024,2024-03-09,11:30,2024-03-09T11:30:00Z,Pathum United,Sukhothai,4:0,7:1,7,1,8,H,12,"12,15,24,46,63,66,86,97"
+thai1,Thai League 1,Thailand,2023-2024,2024-03-10,12:00,2024-03-10T12:00:00Z,Muang Thong Utd,Khonkaen Utd.,1:0,4:0,4,0,4,H,30,"30,66,73,87"
+thai1,Thai League 1,Thailand,2023-2024,2024-03-10,10:30,2024-03-10T10:30:00Z,Nakhon Pathom,Trat FC,0:0,2:1,2,1,3,H,68,"68,72,95"
+thai1,Thai League 1,Thailand,2023-2024,2024-03-10,11:00,2024-03-10T11:00:00Z,Chonburi,Buriram,0:1,1:1,1,1,2,D,25,"25,88"
+thai1,Thai League 1,Thailand,2023-2024,2024-03-30,13:00,2024-03-30T13:00:00Z,Trat FC,Pathum United,0:0,2:1,2,1,3,H,61,"61,68,71"
+thai1,Thai League 1,Thailand,2023-2024,2024-03-30,11:30,2024-03-30T11:30:00Z,Lamphun Warrior,Port FC,0:1,2:2,2,2,4,D,31,"31,59,70,95"
+thai1,Thai League 1,Thailand,2023-2024,2024-03-30,12:00,2024-03-30T12:00:00Z,Sukhothai,Ratchaburi,1:0,1:0,1,0,1,H,37,37
+thai1,Thai League 1,Thailand,2023-2024,2024-03-30,11:00,2024-03-30T11:00:00Z,Uthai Thani,Prachuap,2:2,2:2,2,2,4,D,12,"12,27,42,45"
+thai1,Thai League 1,Thailand,2023-2024,2024-03-31,12:00,2024-03-31T12:00:00Z,Khonkaen Utd.,Nakhon Pathom,0:0,2:1,2,1,3,H,72,"72,77,95"
+thai1,Thai League 1,Thailand,2023-2024,2024-03-31,11:30,2024-03-31T11:30:00Z,Bangkok Utd,Chonburi,1:0,6:0,6,0,6,H,19,"19,48,51,66,87,91"
+thai1,Thai League 1,Thailand,2023-2024,2024-03-31,11:00,2024-03-31T11:00:00Z,Muang Thong Utd,Police Tero,2:1,3:1,3,1,4,H,8,"8,14,35,61"
+thai1,Thai League 1,Thailand,2023-2024,2024-03-31,10:30,2024-03-31T10:30:00Z,Buriram,Chiangrai Utd,1:1,2:1,2,1,3,H,18,"18,28,61"
+thai1,Thai League 1,Thailand,2023-2024,2024-04-02,11:00,2024-04-02T11:00:00Z,Prachuap,Trat FC,2:1,2:1,2,1,3,H,20,"20,30,32"
+thai1,Thai League 1,Thailand,2023-2024,2024-04-02,12:00,2024-04-02T12:00:00Z,Port FC,Sukhothai,1:0,1:0,1,0,1,H,40,40
+thai1,Thai League 1,Thailand,2023-2024,2024-04-03,11:30,2024-04-03T11:30:00Z,Khonkaen Utd.,Police Tero,1:0,4:0,4,0,4,H,23,"23,57,92,95"
+thai1,Thai League 1,Thailand,2023-2024,2024-04-03,11:00,2024-04-03T11:00:00Z,Chonburi,Chiangrai Utd,1:0,2:0,2,0,2,H,35,"35,96"
+thai1,Thai League 1,Thailand,2023-2024,2024-04-03,12:00,2024-04-03T12:00:00Z,Muang Thong Utd,Uthai Thani,0:2,5:2,5,2,7,H,25,"25,34,49,55,60,69,77"
+thai1,Thai League 1,Thailand,2023-2024,2024-04-03,12:00,2024-04-03T12:00:00Z,Pathum United,Buriram,0:1,1:1,1,1,2,D,37,"37,56"
+thai1,Thai League 1,Thailand,2023-2024,2024-04-04,11:00,2024-04-04T11:00:00Z,Ratchaburi,Bangkok Utd,1:0,1:2,1,2,3,A,6,"6,49,79"
+thai1,Thai League 1,Thailand,2023-2024,2024-04-04,12:00,2024-04-04T12:00:00Z,Nakhon Pathom,Lamphun Warrior,0:0,1:0,1,0,1,H,48,48
+thai1,Thai League 1,Thailand,2023-2024,2024-04-06,12:00,2024-04-06T12:00:00Z,Buriram,Prachuap,0:0,1:0,1,0,1,H,80,80
+thai1,Thai League 1,Thailand,2023-2024,2024-04-06,13:00,2024-04-06T13:00:00Z,Uthai Thani,Khonkaen Utd.,1:0,2:0,2,0,2,H,17,"17,54"
+thai1,Thai League 1,Thailand,2023-2024,2024-04-06,11:30,2024-04-06T11:30:00Z,Muang Thong Utd,Trat FC,1:0,2:0,2,0,2,H,42,"42,90"
+thai1,Thai League 1,Thailand,2023-2024,2024-04-06,11:00,2024-04-06T11:00:00Z,Chiangrai Utd,Pathum United,1:3,2:3,2,3,5,A,12,"12,15,36,43,75"
+thai1,Thai League 1,Thailand,2023-2024,2024-04-07,11:30,2024-04-07T11:30:00Z,Chonburi,Ratchaburi,0:1,0:1,0,1,1,A,10,10
+thai1,Thai League 1,Thailand,2023-2024,2024-04-07,11:00,2024-04-07T11:00:00Z,Bangkok Utd,Port FC,1:2,2:2,2,2,4,D,17,"17,34,36,62"
+thai1,Thai League 1,Thailand,2023-2024,2024-04-07,12:00,2024-04-07T12:00:00Z,Sukhothai,Nakhon Pathom,0:1,3:1,3,1,4,H,13,"13,63,75,98"
+thai1,Thai League 1,Thailand,2023-2024,2024-04-07,10:30,2024-04-07T10:30:00Z,Lamphun Warrior,Police Tero,0:0,1:1,1,1,2,D,51,"51,58"
+thai1,Thai League 1,Thailand,2023-2024,2024-04-18,12:00,2024-04-18T12:00:00Z,Bangkok Utd,Lamphun Warrior,2:1,2:2,2,2,4,D,12,"12,22,36,62"
+thai1,Thai League 1,Thailand,2023-2024,2024-04-19,12:00,2024-04-19T12:00:00Z,Port FC,Chiangrai Utd,0:0,1:2,1,2,3,A,50,"50,63,68"
+thai1,Thai League 1,Thailand,2023-2024,2024-04-20,13:00,2024-04-20T13:00:00Z,Ratchaburi,Buriram,0:2,1:4,1,4,5,A,5,"5,16,50,62,85"
+thai1,Thai League 1,Thailand,2023-2024,2024-04-20,11:30,2024-04-20T11:30:00Z,Police Tero,Uthai Thani,0:0,1:0,1,0,1,H,93,93
+thai1,Thai League 1,Thailand,2023-2024,2024-04-20,11:00,2024-04-20T11:00:00Z,Pathum United,Chonburi,1:0,1:1,1,1,2,D,7,"7,81"
+thai1,Thai League 1,Thailand,2023-2024,2024-04-20,12:00,2024-04-20T12:00:00Z,Khonkaen Utd.,Trat FC,0:1,1:1,1,1,2,D,50,"50,97"
+thai1,Thai League 1,Thailand,2023-2024,2024-04-21,11:00,2024-04-21T11:00:00Z,Prachuap,Sukhothai,1:0,2:1,2,1,3,H,14,"14,60,69"
+thai1,Thai League 1,Thailand,2023-2024,2024-04-21,10:30,2024-04-21T10:30:00Z,Muang Thong Utd,Lamphun Warrior,0:0,2:1,2,1,3,H,55,"55,72,82"
+thai1,Thai League 1,Thailand,2023-2024,2024-04-21,12:00,2024-04-21T12:00:00Z,Nakhon Pathom,Bangkok Utd,1:0,1:2,1,2,3,A,39,"39,69,97"
+thai1,Thai League 1,Thailand,2023-2024,2024-04-27,13:00,2024-04-27T13:00:00Z,Pathum United,Port FC,1:2,1:3,1,3,4,A,15,"15,28,34,82"
+thai1,Thai League 1,Thailand,2023-2024,2024-04-27,11:00,2024-04-27T11:00:00Z,Buriram,Muang Thong Utd,2:0,3:1,3,1,4,H,9,"9,16,56,85"
+thai1,Thai League 1,Thailand,2023-2024,2024-04-27,11:30,2024-04-27T11:30:00Z,Chonburi,Nakhon Pathom,0:1,0:1,0,1,1,A,30,30
+thai1,Thai League 1,Thailand,2023-2024,2024-04-27,12:00,2024-04-27T12:00:00Z,Sukhothai,Uthai Thani,0:3,1:3,1,3,4,A,11,"11,33,49,97"
+thai1,Thai League 1,Thailand,2023-2024,2024-04-28,11:00,2024-04-28T11:00:00Z,Trat FC,Police Tero,2:1,4:2,4,2,6,H,6,"6,13,42,49,60,89"
+thai1,Thai League 1,Thailand,2023-2024,2024-04-28,10:30,2024-04-28T10:30:00Z,Chiangrai Utd,Ratchaburi,0:0,1:0,1,0,1,H,92,92
+thai1,Thai League 1,Thailand,2023-2024,2024-04-28,12:00,2024-04-28T12:00:00Z,Lamphun Warrior,Khonkaen Utd.,0:3,2:3,2,3,5,A,15,"15,20,47,65,70"
+thai1,Thai League 1,Thailand,2023-2024,2024-04-29,11:30,2024-04-29T11:30:00Z,Bangkok Utd,Prachuap,0:0,0:0,0,0,0,D,,
+thai1,Thai League 1,Thailand,2023-2024,2024-05-03,12:00,2024-05-03T12:00:00Z,Uthai Thani,Trat FC,2:0,3:1,3,1,4,H,10,"10,26,52,55"
+thai1,Thai League 1,Thailand,2023-2024,2024-05-04,11:30,2024-05-04T11:30:00Z,Police Tero,Chiangrai Utd,0:0,0:0,0,0,0,D,,
+thai1,Thai League 1,Thailand,2023-2024,2024-05-04,13:00,2024-05-04T13:00:00Z,Muang Thong Utd,Sukhothai,2:0,5:0,5,0,5,H,13,"13,17,66,75,84"
+thai1,Thai League 1,Thailand,2023-2024,2024-05-04,11:00,2024-05-04T11:00:00Z,Nakhon Pathom,Buriram,0:0,0:2,0,2,2,A,51,"51,76"
+thai1,Thai League 1,Thailand,2023-2024,2024-05-04,12:00,2024-05-04T12:00:00Z,Ratchaburi,Pathum United,0:1,0:1,0,1,1,A,41,41
+thai1,Thai League 1,Thailand,2023-2024,2024-05-05,12:00,2024-05-05T12:00:00Z,Prachuap,Lamphun Warrior,0:0,2:0,2,0,2,H,66,"66,78"
+thai1,Thai League 1,Thailand,2023-2024,2024-05-05,11:00,2024-05-05T11:00:00Z,Port FC,Chonburi,2:0,2:0,2,0,2,H,6,"6,31"
+thai1,Thai League 1,Thailand,2023-2024,2024-05-05,10:30,2024-05-05T10:30:00Z,Khonkaen Utd.,Bangkok Utd,0:1,2:2,2,2,4,D,27,"27,61,70,95"
+thai1,Thai League 1,Thailand,2023-2024,2024-05-10,12:00,2024-05-10T12:00:00Z,Pathum United,Khonkaen Utd.,1:1,3:2,3,2,5,H,5,"5,31,50,53,80"
+thai1,Thai League 1,Thailand,2023-2024,2024-05-11,11:00,2024-05-11T11:00:00Z,Ratchaburi,Muang Thong Utd,0:0,1:2,1,2,3,A,57,"57,59,83"
+thai1,Thai League 1,Thailand,2023-2024,2024-05-11,13:00,2024-05-11T13:00:00Z,Sukhothai,Police Tero,1:0,2:0,2,0,2,H,25,"25,61"
+thai1,Thai League 1,Thailand,2023-2024,2024-05-11,11:30,2024-05-11T11:30:00Z,Chiangrai Utd,Nakhon Pathom,0:0,0:0,0,0,0,D,,
+thai1,Thai League 1,Thailand,2023-2024,2024-05-12,10:30,2024-05-12T10:30:00Z,Chonburi,Prachuap,0:0,1:1,1,1,2,D,73,"73,95"
+thai1,Thai League 1,Thailand,2023-2024,2024-05-12,12:00,2024-05-12T12:00:00Z,Bangkok Utd,Trat FC,1:0,5:0,5,0,5,H,34,"34,56,78,83,91"
+thai1,Thai League 1,Thailand,2023-2024,2024-05-12,11:00,2024-05-12T11:00:00Z,Buriram,Port FC,0:1,1:1,1,1,2,D,21,"21,64"
+thai1,Thai League 1,Thailand,2023-2024,2024-05-13,11:30,2024-05-13T11:30:00Z,Lamphun Warrior,Uthai Thani,0:0,1:2,1,2,3,A,72,"72,85,88"
+thai1,Thai League 1,Thailand,2023-2024,2024-05-17,12:00,2024-05-17T12:00:00Z,Police Tero,Bangkok Utd,1:0,3:0,3,0,3,H,36,"36,54,83"
+thai1,Thai League 1,Thailand,2023-2024,2024-05-18,11:00,2024-05-18T11:00:00Z,Prachuap,Chiangrai Utd,1:0,1:0,1,0,1,H,25,25
+thai1,Thai League 1,Thailand,2023-2024,2024-05-18,11:30,2024-05-18T11:30:00Z,Trat FC,Lamphun Warrior,1:1,2:2,2,2,4,D,20,"20,24,70,81"
+thai1,Thai League 1,Thailand,2023-2024,2024-05-18,12:00,2024-05-18T12:00:00Z,Uthai Thani,Buriram,0:0,0:2,0,2,2,A,51,"51,58"
+thai1,Thai League 1,Thailand,2023-2024,2024-05-18,11:00,2024-05-18T11:00:00Z,Muang Thong Utd,Chonburi,1:0,6:0,6,0,6,H,33,"33,47,57,72,79,82"
+thai1,Thai League 1,Thailand,2023-2024,2024-05-19,12:00,2024-05-19T12:00:00Z,Ratchaburi,Port FC,1:2,2:2,2,2,4,D,15,"15,34,43,97"
+thai1,Thai League 1,Thailand,2023-2024,2024-05-19,11:00,2024-05-19T11:00:00Z,Nakhon Pathom,Pathum United,0:1,1:3,1,3,4,A,34,"34,78,93,96"
+thai1,Thai League 1,Thailand,2023-2024,2024-05-19,10:30,2024-05-19T10:30:00Z,Khonkaen Utd.,Sukhothai,3:1,5:1,5,1,6,H,19,"19,24,37,42,64,78"
+thai1,Thai League 1,Thailand,2023-2024,2024-05-26,11:00,2024-05-26T11:00:00Z,Bangkok Utd,Uthai Thani,1:0,3:0,3,0,3,H,15,"15,61,92"
+thai1,Thai League 1,Thailand,2023-2024,2024-05-26,11:00,2024-05-26T11:00:00Z,Chiangrai Utd,Muang Thong Utd,1:0,2:3,2,3,5,A,2,"2,56,58,94,96"
+thai1,Thai League 1,Thailand,2023-2024,2024-05-26,11:00,2024-05-26T11:00:00Z,Port FC,Nakhon Pathom,2:0,6:0,6,0,6,H,32,"32,35,60,78,86,94"
+thai1,Thai League 1,Thailand,2023-2024,2024-05-26,11:00,2024-05-26T11:00:00Z,Chonburi,Trat FC,2:0,3:2,3,2,5,H,1,"1,34,63,66,83"
+thai1,Thai League 1,Thailand,2023-2024,2024-05-26,11:00,2024-05-26T11:00:00Z,Pathum United,Police Tero,2:1,4:2,4,2,6,H,21,"21,25,33,72,76,85"
+thai1,Thai League 1,Thailand,2023-2024,2024-05-26,11:00,2024-05-26T11:00:00Z,Ratchaburi,Prachuap,1:0,3:0,3,0,3,H,5,"5,54,66"
+thai1,Thai League 1,Thailand,2023-2024,2024-05-26,11:00,2024-05-26T11:00:00Z,Sukhothai,Lamphun Warrior,0:1,0:3,0,3,3,A,13,"13,65,82"
+thai1,Thai League 1,Thailand,2023-2024,2024-05-26,11:00,2024-05-26T11:00:00Z,Buriram,Khonkaen Utd.,3:1,8:2,8,2,10,H,12,"12,19,29,39,55,62,70,86,92,93"
+thai1,Thai League 1,Thailand,2024-2025,2024-08-09,12:00,2024-08-09T12:00:00Z,Bangkok Utd,Prachuap,1:0,2:1,2,1,3,H,51,"51,54,79"
+thai1,Thai League 1,Thailand,2024-2025,2024-08-10,12:00,2024-08-10T12:00:00Z,Rayong FC,Port FC,1:0,1:3,1,3,4,A,39,"39,85,89,93"
+thai1,Thai League 1,Thailand,2024-2025,2024-08-10,11:00,2024-08-10T11:00:00Z,Nong Bua Pitchaya,Buriram,0:1,0:4,0,4,4,A,10,"10,61,76,83"
+thai1,Thai League 1,Thailand,2024-2025,2024-08-10,11:30,2024-08-10T11:30:00Z,Sukhothai,Pathum United,1:2,1:3,1,3,4,A,28,"28,32,40,84"
+thai1,Thai League 1,Thailand,2024-2025,2024-08-11,12:00,2024-08-11T12:00:00Z,Nakhon Ratchasima FC,Muang Thong Utd,1:0,2:1,2,1,3,H,13,"13,50,54"
+thai1,Thai League 1,Thailand,2024-2025,2024-08-11,11:00,2024-08-11T11:00:00Z,Ratchaburi,Nakhon Pathom,1:0,2:3,2,3,5,A,15,"15,48,56,65,88"
+thai1,Thai League 1,Thailand,2024-2025,2024-08-11,11:30,2024-08-11T11:30:00Z,Lamphun Warrior,Uthai Thani,1:0,1:0,1,0,1,H,8,8
+thai1,Thai League 1,Thailand,2024-2025,2024-08-12,12:00,2024-08-12T12:00:00Z,Chiangrai Utd,Khonkaen Utd.,0:0,2:0,2,0,2,H,69,"69,77"
+thai1,Thai League 1,Thailand,2024-2025,2024-08-16,12:00,2024-08-16T12:00:00Z,Pathum United,Rayong FC,0:1,0:1,0,1,1,A,49,49
+thai1,Thai League 1,Thailand,2024-2025,2024-08-17,11:30,2024-08-17T11:30:00Z,Uthai Thani,Ratchaburi,1:1,1:1,1,1,2,D,5,"5,40"
+thai1,Thai League 1,Thailand,2024-2025,2024-08-17,12:00,2024-08-17T12:00:00Z,Prachuap,Nong Bua Pitchaya,1:0,4:0,4,0,4,H,45,"45,60,82,91"
+thai1,Thai League 1,Thailand,2024-2025,2024-08-18,11:00,2024-08-18T11:00:00Z,Muang Thong Utd,Lamphun Warrior,0:0,1:0,1,0,1,H,78,78
+thai1,Thai League 1,Thailand,2024-2025,2024-08-18,12:00,2024-08-18T12:00:00Z,Nakhon Pathom,Nakhon Ratchasima FC,0:1,1:2,1,2,3,A,32,"32,59,96"
+thai1,Thai League 1,Thailand,2024-2025,2024-08-18,11:30,2024-08-18T11:30:00Z,Khonkaen Utd.,Sukhothai,1:0,1:1,1,1,2,D,11,"11,67"
+thai1,Thai League 1,Thailand,2024-2025,2024-08-18,12:00,2024-08-18T12:00:00Z,Buriram,Bangkok Utd,1:1,4:2,4,2,6,H,16,"16,27,53,56,76,94"
+thai1,Thai League 1,Thailand,2024-2025,2024-08-19,12:00,2024-08-19T12:00:00Z,Port FC,Chiangrai Utd,2:0,5:1,5,1,6,H,23,"23,32,46,56,69,90"
+thai1,Thai League 1,Thailand,2024-2025,2024-08-23,12:00,2024-08-23T12:00:00Z,Rayong FC,Muang Thong Utd,0:1,1:1,1,1,2,D,47,"47,64"
+thai1,Thai League 1,Thailand,2024-2025,2024-08-24,11:00,2024-08-24T11:00:00Z,Sukhothai,Prachuap,2:0,2:0,2,0,2,H,5,"5,39"
+thai1,Thai League 1,Thailand,2024-2025,2024-08-24,11:00,2024-08-24T11:00:00Z,Khonkaen Utd.,Port FC,1:1,1:2,1,2,3,A,14,"14,27,95"
+thai1,Thai League 1,Thailand,2024-2025,2024-08-24,11:30,2024-08-24T11:30:00Z,Nakhon Ratchasima FC,Lamphun Warrior,0:1,1:1,1,1,2,D,41,"41,94"
+thai1,Thai League 1,Thailand,2024-2025,2024-08-24,12:00,2024-08-24T12:00:00Z,Nong Bua Pitchaya,Nakhon Pathom,1:0,2:1,2,1,3,H,15,"15,54,84"
+thai1,Thai League 1,Thailand,2024-2025,2024-08-25,11:00,2024-08-25T11:00:00Z,Chiangrai Utd,Buriram,0:2,0:5,0,5,5,A,8,"8,20,53,67,80"
+thai1,Thai League 1,Thailand,2024-2025,2024-08-25,11:30,2024-08-25T11:30:00Z,Ratchaburi,Pathum United,3:0,4:1,4,1,5,H,1,"1,18,42,55,63"
+thai1,Thai League 1,Thailand,2024-2025,2024-08-25,12:00,2024-08-25T12:00:00Z,Bangkok Utd,Uthai Thani,0:0,0:0,0,0,0,D,,
+thai1,Thai League 1,Thailand,2024-2025,2024-08-27,11:00,2024-08-27T11:00:00Z,Lamphun Warrior,Nong Bua Pitchaya,2:0,3:3,3,3,6,D,7,"7,24,60,65,75,96"
+thai1,Thai League 1,Thailand,2024-2025,2024-08-27,12:00,2024-08-27T12:00:00Z,Port FC,Sukhothai,2:0,4:1,4,1,5,H,8,"8,16,85,88,93"
+thai1,Thai League 1,Thailand,2024-2025,2024-08-28,11:00,2024-08-28T11:00:00Z,Uthai Thani,Nakhon Ratchasima FC,0:0,1:1,1,1,2,D,73,"73,91"
+thai1,Thai League 1,Thailand,2024-2025,2024-08-28,11:30,2024-08-28T11:30:00Z,Prachuap,Rayong FC,1:0,3:0,3,0,3,H,14,"14,74,98"
+thai1,Thai League 1,Thailand,2024-2025,2024-08-28,12:00,2024-08-28T12:00:00Z,Pathum United,Chiangrai Utd,2:0,2:0,2,0,2,H,21,"21,26"
+thai1,Thai League 1,Thailand,2024-2025,2024-08-28,11:30,2024-08-28T11:30:00Z,Muang Thong Utd,Ratchaburi,0:0,2:0,2,0,2,H,68,"68,98"
+thai1,Thai League 1,Thailand,2024-2025,2024-08-29,11:00,2024-08-29T11:00:00Z,Nakhon Pathom,Bangkok Utd,0:2,0:3,0,3,3,A,34,"34,43,88"
+thai1,Thai League 1,Thailand,2024-2025,2024-08-29,12:00,2024-08-29T12:00:00Z,Khonkaen Utd.,Buriram,0:1,0:3,0,3,3,A,46,"46,65,85"
+thai1,Thai League 1,Thailand,2024-2025,2024-08-31,11:00,2024-08-31T11:00:00Z,Nong Bua Pitchaya,Muang Thong Utd,0:0,0:0,0,0,0,D,,
+thai1,Thai League 1,Thailand,2024-2025,2024-08-31,13:00,2024-08-31T13:00:00Z,Chiangrai Utd,Prachuap,1:0,1:1,1,1,2,D,31,"31,80"
+thai1,Thai League 1,Thailand,2024-2025,2024-08-31,11:30,2024-08-31T11:30:00Z,Sukhothai,Uthai Thani,0:2,2:3,2,3,5,A,30,"30,34,91,93,97"
+thai1,Thai League 1,Thailand,2024-2025,2024-08-31,12:00,2024-08-31T12:00:00Z,Rayong FC,Nakhon Ratchasima FC,0:1,1:1,1,1,2,D,20,"20,71"
+thai1,Thai League 1,Thailand,2024-2025,2024-09-01,12:00,2024-09-01T12:00:00Z,Buriram,Nakhon Pathom,1:0,3:0,3,0,3,H,45,"45,71,92"
+thai1,Thai League 1,Thailand,2024-2025,2024-09-01,11:30,2024-09-01T11:30:00Z,Khonkaen Utd.,Pathum United,0:1,0:3,0,3,3,A,24,"24,56,90"
+thai1,Thai League 1,Thailand,2024-2025,2024-09-01,11:30,2024-09-01T11:30:00Z,Bangkok Utd,Lamphun Warrior,1:0,3:2,3,2,5,H,37,"37,59,64,86,89"
+thai1,Thai League 1,Thailand,2024-2025,2024-09-01,11:00,2024-09-01T11:00:00Z,Ratchaburi,Port FC,1:1,2:2,2,2,4,D,9,"9,22,47,50"
+thai1,Thai League 1,Thailand,2024-2025,2024-09-12,11:30,2024-09-12T11:30:00Z,Port FC,Buriram,0:0,0:0,0,0,0,D,,
+thai1,Thai League 1,Thailand,2024-2025,2024-09-14,13:00,2024-09-14T13:00:00Z,Pathum United,Nong Bua Pitchaya,0:0,1:1,1,1,2,D,49,"49,70"
+thai1,Thai League 1,Thailand,2024-2025,2024-09-14,12:00,2024-09-14T12:00:00Z,Nakhon Ratchasima FC,Bangkok Utd,0:0,1:1,1,1,2,D,68,"68,86"
+thai1,Thai League 1,Thailand,2024-2025,2024-09-15,11:00,2024-09-15T11:00:00Z,Uthai Thani,Rayong FC,1:0,3:1,3,1,4,H,40,"40,49,86,91"
+thai1,Thai League 1,Thailand,2024-2025,2024-09-15,12:00,2024-09-15T12:00:00Z,Lamphun Warrior,Ratchaburi,1:0,1:0,1,0,1,H,2,2
+thai1,Thai League 1,Thailand,2024-2025,2024-09-15,11:00,2024-09-15T11:00:00Z,Muang Thong Utd,Sukhothai,0:1,4:2,4,2,6,H,47,"47,47,65,72,74,90"
+thai1,Thai League 1,Thailand,2024-2025,2024-09-15,12:00,2024-09-15T12:00:00Z,Prachuap,Khonkaen Utd.,1:0,1:0,1,0,1,H,37,37
+thai1,Thai League 1,Thailand,2024-2025,2024-09-20,12:00,2024-09-20T12:00:00Z,Khonkaen Utd.,Nakhon Pathom,0:0,0:0,0,0,0,D,,
+thai1,Thai League 1,Thailand,2024-2025,2024-09-21,12:00,2024-09-21T12:00:00Z,Ratchaburi,Nakhon Ratchasima FC,2:0,4:0,4,0,4,H,39,"39,49,55,85"
+thai1,Thai League 1,Thailand,2024-2025,2024-09-21,11:00,2024-09-21T11:00:00Z,Nong Bua Pitchaya,Uthai Thani,1:2,3:2,3,2,5,H,20,"20,23,41,59,61"
+thai1,Thai League 1,Thailand,2024-2025,2024-09-21,13:00,2024-09-21T13:00:00Z,Sukhothai,Lamphun Warrior,2:0,4:0,4,0,4,H,7,"7,17,50,95"
+thai1,Thai League 1,Thailand,2024-2025,2024-09-22,12:00,2024-09-22T12:00:00Z,Port FC,Pathum United,0:1,1:2,1,2,3,A,14,"14,56,92"
+thai1,Thai League 1,Thailand,2024-2025,2024-09-22,11:00,2024-09-22T11:00:00Z,Rayong FC,Bangkok Utd,0:3,0:3,0,3,3,A,27,"27,30,45"
+thai1,Thai League 1,Thailand,2024-2025,2024-09-22,12:00,2024-09-22T12:00:00Z,Buriram,Prachuap,2:0,6:0,6,0,6,H,9,"9,14,53,79,85,89"
+thai1,Thai League 1,Thailand,2024-2025,2024-09-27,12:00,2024-09-27T12:00:00Z,Bangkok Utd,Ratchaburi,0:0,0:0,0,0,0,D,,
+thai1,Thai League 1,Thailand,2024-2025,2024-09-27,11:00,2024-09-27T11:00:00Z,Muang Thong Utd,Khonkaen Utd.,0:0,0:0,0,0,0,D,,
+thai1,Thai League 1,Thailand,2024-2025,2024-09-28,11:00,2024-09-28T11:00:00Z,Prachuap,Port FC,0:0,0:0,0,0,0,D,,
+thai1,Thai League 1,Thailand,2024-2025,2024-09-28,12:00,2024-09-28T12:00:00Z,Nakhon Pathom,Sukhothai,0:1,0:1,0,1,1,A,17,17
+thai1,Thai League 1,Thailand,2024-2025,2024-09-28,11:00,2024-09-28T11:00:00Z,Nakhon Ratchasima FC,Nong Bua Pitchaya,0:0,2:1,2,1,3,H,56,"56,94,97"
+thai1,Thai League 1,Thailand,2024-2025,2024-09-29,12:00,2024-09-29T12:00:00Z,Uthai Thani,Chiangrai Utd,1:0,3:0,3,0,3,H,31,"31,54,74"
+thai1,Thai League 1,Thailand,2024-2025,2024-09-29,11:00,2024-09-29T11:00:00Z,Lamphun Warrior,Rayong FC,2:1,4:1,4,1,5,H,3,"3,6,39,70,73"
+thai1,Thai League 1,Thailand,2024-2025,2024-10-04,12:00,2024-10-04T12:00:00Z,Chiangrai Utd,Lamphun Warrior,1:0,2:0,2,0,2,H,39,"39,60"
+thai1,Thai League 1,Thailand,2024-2025,2024-10-05,13:00,2024-10-05T13:00:00Z,Ratchaburi,Rayong FC,1:0,2:0,2,0,2,H,13,"13,90"
+thai1,Thai League 1,Thailand,2024-2025,2024-10-05,11:00,2024-10-05T11:00:00Z,Prachuap,Pathum United,0:1,2:2,2,2,4,D,29,"29,60,82,98"
+thai1,Thai League 1,Thailand,2024-2025,2024-10-05,12:00,2024-10-05T12:00:00Z,Khonkaen Utd.,Uthai Thani,0:0,0:1,0,1,1,A,58,58
+thai1,Thai League 1,Thailand,2024-2025,2024-10-05,11:00,2024-10-05T11:00:00Z,Sukhothai,Nakhon Ratchasima FC,0:0,1:0,1,0,1,H,50,50
+thai1,Thai League 1,Thailand,2024-2025,2024-10-06,11:00,2024-10-06T11:00:00Z,Port FC,Nakhon Pathom,0:0,2:0,2,0,2,H,48,"48,88"
+thai1,Thai League 1,Thailand,2024-2025,2024-10-06,11:00,2024-10-06T11:00:00Z,Nong Bua Pitchaya,Bangkok Utd,1:0,2:3,2,3,5,A,27,"27,67,73,83,97"
+thai1,Thai League 1,Thailand,2024-2025,2024-10-17,12:00,2024-10-17T12:00:00Z,Buriram,Uthai Thani,1:0,1:0,1,0,1,H,35,35
+thai1,Thai League 1,Thailand,2024-2025,2024-10-19,11:00,2024-10-19T11:00:00Z,Nakhon Ratchasima FC,Port FC,2:1,2:3,2,3,5,A,3,"3,7,10,48,79"
+thai1,Thai League 1,Thailand,2024-2025,2024-10-19,12:00,2024-10-19T12:00:00Z,Lamphun Warrior,Khonkaen Utd.,0:1,0:1,0,1,1,A,13,13
+thai1,Thai League 1,Thailand,2024-2025,2024-10-19,13:00,2024-10-19T13:00:00Z,Muang Thong Utd,Pathum United,0:1,1:1,1,1,2,D,23,"23,50"
+thai1,Thai League 1,Thailand,2024-2025,2024-10-20,12:00,2024-10-20T12:00:00Z,Nakhon Pathom,Prachuap,1:0,1:1,1,1,2,D,48,"48,76"
+thai1,Thai League 1,Thailand,2024-2025,2024-10-20,11:00,2024-10-20T11:00:00Z,Ratchaburi,Chiangrai Utd,1:0,1:0,1,0,1,H,13,13
+thai1,Thai League 1,Thailand,2024-2025,2024-10-20,11:00,2024-10-20T11:00:00Z,Bangkok Utd,Sukhothai,1:0,4:1,4,1,5,H,17,"17,60,69,86,89"
+thai1,Thai League 1,Thailand,2024-2025,2024-10-21,12:00,2024-10-21T12:00:00Z,Rayong FC,Nong Bua Pitchaya,3:1,3:1,3,1,4,H,14,"14,21,43,46"
+thai1,Thai League 1,Thailand,2024-2025,2024-10-25,12:00,2024-10-25T12:00:00Z,Nong Bua Pitchaya,Ratchaburi,4:0,5:3,5,3,8,H,2,"2,25,34,47,51,61,70,95"
+thai1,Thai League 1,Thailand,2024-2025,2024-10-26,12:00,2024-10-26T12:00:00Z,Pathum United,Nakhon Pathom,1:1,3:1,3,1,4,H,27,"27,47,65,91"
+thai1,Thai League 1,Thailand,2024-2025,2024-10-26,11:00,2024-10-26T11:00:00Z,Sukhothai,Rayong FC,1:0,3:1,3,1,4,H,3,"3,48,50,85"
+thai1,Thai League 1,Thailand,2024-2025,2024-10-26,11:00,2024-10-26T11:00:00Z,Buriram,Lamphun Warrior,0:0,1:1,1,1,2,D,46,"46,64"
+thai1,Thai League 1,Thailand,2024-2025,2024-10-26,12:00,2024-10-26T12:00:00Z,Khonkaen Utd.,Nakhon Ratchasima FC,0:0,0:0,0,0,0,D,,
+thai1,Thai League 1,Thailand,2024-2025,2024-10-27,11:00,2024-10-27T11:00:00Z,Chiangrai Utd,Bangkok Utd,1:2,1:2,1,2,3,A,23,"23,31,34"
+thai1,Thai League 1,Thailand,2024-2025,2024-10-27,11:00,2024-10-27T11:00:00Z,Port FC,Muang Thong Utd,1:1,1:1,1,1,2,D,1,"1,23"
+thai1,Thai League 1,Thailand,2024-2025,2024-10-27,12:00,2024-10-27T12:00:00Z,Prachuap,Uthai Thani,0:0,3:0,3,0,3,H,49,"49,65,87"
+thai1,Thai League 1,Thailand,2024-2025,2024-11-02,11:00,2024-11-02T11:00:00Z,Muang Thong Utd,Prachuap,0:1,0:2,0,2,2,A,17,"17,60"
+thai1,Thai League 1,Thailand,2024-2025,2024-11-02,12:00,2024-11-02T12:00:00Z,Bangkok Utd,Port FC,1:0,2:0,2,0,2,H,11,"11,72"
+thai1,Thai League 1,Thailand,2024-2025,2024-11-02,11:00,2024-11-02T11:00:00Z,Ratchaburi,Sukhothai,2:0,2:2,2,2,4,D,29,"29,37,87,93"
+thai1,Thai League 1,Thailand,2024-2025,2024-11-03,12:00,2024-11-03T12:00:00Z,Nong Bua Pitchaya,Khonkaen Utd.,3:0,6:1,6,1,7,H,3,"3,36,48,54,68,78,95"
+thai1,Thai League 1,Thailand,2024-2025,2024-11-03,11:00,2024-11-03T11:00:00Z,Uthai Thani,Nakhon Pathom,1:1,2:1,2,1,3,H,22,"22,35,71"
+thai1,Thai League 1,Thailand,2024-2025,2024-11-03,11:00,2024-11-03T11:00:00Z,Rayong FC,Chiangrai Utd,0:0,2:0,2,0,2,H,61,"61,90"
+thai1,Thai League 1,Thailand,2024-2025,2024-11-04,12:00,2024-11-04T12:00:00Z,Lamphun Warrior,Pathum United,1:1,2:2,2,2,4,D,13,"13,35,63,81"
+thai1,Thai League 1,Thailand,2024-2025,2024-11-08,12:00,2024-11-08T12:00:00Z,Sukhothai,Nong Bua Pitchaya,2:1,5:2,5,2,7,H,4,"4,5,10,48,76,86,90"
+thai1,Thai League 1,Thailand,2024-2025,2024-11-09,11:00,2024-11-09T11:00:00Z,Prachuap,Ratchaburi,0:2,3:2,3,2,5,H,29,"29,43,52,77,82"
+thai1,Thai League 1,Thailand,2024-2025,2024-11-09,11:00,2024-11-09T11:00:00Z,Chiangrai Utd,Nakhon Ratchasima FC,0:0,0:2,0,2,2,A,79,"79,92"
+thai1,Thai League 1,Thailand,2024-2025,2024-11-09,12:00,2024-11-09T12:00:00Z,Pathum United,Uthai Thani,1:0,2:1,2,1,3,H,35,"35,54,82"
+thai1,Thai League 1,Thailand,2024-2025,2024-11-10,12:00,2024-11-10T12:00:00Z,Khonkaen Utd.,Bangkok Utd,1:3,2:3,2,3,5,A,10,"10,32,41,48,57"
+thai1,Thai League 1,Thailand,2024-2025,2024-11-10,11:00,2024-11-10T11:00:00Z,Rayong FC,Buriram,0:1,1:1,1,1,2,D,26,"26,84"
+thai1,Thai League 1,Thailand,2024-2025,2024-11-11,12:00,2024-11-11T12:00:00Z,Muang Thong Utd,Nakhon Pathom,1:0,3:1,3,1,4,H,47,"47,100,107,110"
+thai1,Thai League 1,Thailand,2024-2025,2024-11-22,11:00,2024-11-22T11:00:00Z,Buriram,Sukhothai,1:0,2:0,2,0,2,H,21,"21,83"
+thai1,Thai League 1,Thailand,2024-2025,2024-11-23,11:00,2024-11-23T11:00:00Z,Uthai Thani,Port FC,0:1,1:1,1,1,2,D,8,"8,81"
+thai1,Thai League 1,Thailand,2024-2025,2024-11-23,12:00,2024-11-23T12:00:00Z,Muang Thong Utd,Bangkok Utd,1:1,2:1,2,1,3,H,19,"19,40,76"
+thai1,Thai League 1,Thailand,2024-2025,2024-11-23,13:00,2024-11-23T13:00:00Z,Rayong FC,Nakhon Pathom,1:0,2:2,2,2,4,D,10,"10,46,67,74"
+thai1,Thai League 1,Thailand,2024-2025,2024-11-24,12:00,2024-11-24T12:00:00Z,Lamphun Warrior,Prachuap,0:0,0:0,0,0,0,D,,
+thai1,Thai League 1,Thailand,2024-2025,2024-11-24,12:00,2024-11-24T12:00:00Z,Nakhon Ratchasima FC,Pathum United,0:0,1:0,1,0,1,H,84,84
+thai1,Thai League 1,Thailand,2024-2025,2024-11-24,11:00,2024-11-24T11:00:00Z,Nong Bua Pitchaya,Chiangrai Utd,0:0,0:2,0,2,2,A,86,"86,92"
+thai1,Thai League 1,Thailand,2024-2025,2024-11-24,11:00,2024-11-24T11:00:00Z,Ratchaburi,Khonkaen Utd.,1:0,2:0,2,0,2,H,40,"40,93"
+thai1,Thai League 1,Thailand,2024-2025,2024-11-29,12:00,2024-11-29T12:00:00Z,Prachuap,Nakhon Ratchasima FC,1:1,2:2,2,2,4,D,12,"12,14,61,83"
+thai1,Thai League 1,Thailand,2024-2025,2024-11-30,11:00,2024-11-30T11:00:00Z,Nakhon Pathom,Lamphun Warrior,0:2,0:3,0,3,3,A,14,"14,16,83"
+thai1,Thai League 1,Thailand,2024-2025,2024-11-30,12:00,2024-11-30T12:00:00Z,Chiangrai Utd,Sukhothai,0:0,0:0,0,0,0,D,,
+thai1,Thai League 1,Thailand,2024-2025,2024-11-30,11:00,2024-11-30T11:00:00Z,Khonkaen Utd.,Rayong FC,0:0,0:1,0,1,1,A,64,64
+thai1,Thai League 1,Thailand,2024-2025,2024-12-01,12:00,2024-12-01T12:00:00Z,Pathum United,Bangkok Utd,0:0,1:0,1,0,1,H,91,91
+thai1,Thai League 1,Thailand,2024-2025,2024-12-01,11:00,2024-12-01T11:00:00Z,Port FC,Nong Bua Pitchaya,0:0,2:1,2,1,3,H,72,"72,74,88"
+thai1,Thai League 1,Thailand,2024-2025,2024-12-07,11:00,2024-12-07T11:00:00Z,Nakhon Pathom,Chiangrai Utd,1:1,2:1,2,1,3,H,10,"10,33,83"
+thai1,Thai League 1,Thailand,2024-2025,2024-12-08,11:00,2024-12-08T11:00:00Z,Buriram,Ratchaburi,1:0,6:0,6,0,6,H,33,"33,60,67,74,76,93"
+thai1,Thai League 1,Thailand,2024-2025,2024-12-14,12:00,2024-12-14T12:00:00Z,Nakhon Ratchasima FC,Buriram,0:2,1:5,1,5,6,A,8,"8,15,65,81,83,91"
+thai1,Thai League 1,Thailand,2024-2025,2024-12-15,11:00,2024-12-15T11:00:00Z,Chiangrai Utd,Muang Thong Utd,1:0,3:1,3,1,4,H,16,"16,52,69,76"
+thai1,Thai League 1,Thailand,2024-2025,2024-12-22,12:00,2024-12-22T12:00:00Z,Buriram,Muang Thong Utd,0:0,1:0,1,0,1,H,69,69
+thai1,Thai League 1,Thailand,2024-2025,2024-12-29,12:00,2024-12-29T12:00:00Z,Pathum United,Buriram,0:0,0:2,0,2,2,A,73,"73,77"
+thai1,Thai League 1,Thailand,2024-2025,2025-01-08,12:00,2025-01-08T12:00:00Z,Port FC,Lamphun Warrior,1:0,2:1,2,1,3,H,48,"48,56,71"
+thai1,Thai League 1,Thailand,2024-2025,2025-01-10,12:00,2025-01-10T12:00:00Z,Nong Bua Pitchaya,Prachuap,1:0,1:0,1,0,1,H,46,46
+thai1,Thai League 1,Thailand,2024-2025,2025-01-11,12:00,2025-01-11T12:00:00Z,Uthai Thani,Ratchaburi,0:1,1:2,1,2,3,A,37,"37,51,86"
+thai1,Thai League 1,Thailand,2024-2025,2025-01-11,12:00,2025-01-11T12:00:00Z,Sukhothai,Khonkaen Utd.,0:0,1:0,1,0,1,H,65,65
+thai1,Thai League 1,Thailand,2024-2025,2025-01-11,11:00,2025-01-11T11:00:00Z,Nakhon Ratchasima FC,Nakhon Pathom,0:2,0:3,0,3,3,A,28,"28,42,59"
+thai1,Thai League 1,Thailand,2024-2025,2025-01-11,11:00,2025-01-11T11:00:00Z,Lamphun Warrior,Muang Thong Utd,0:3,1:5,1,5,6,A,6,"6,22,38,59,72,79"
+thai1,Thai League 1,Thailand,2024-2025,2025-01-12,12:00,2025-01-12T12:00:00Z,Bangkok Utd,Buriram,2:1,3:2,3,2,5,H,14,"14,39,46,65,93"
+thai1,Thai League 1,Thailand,2024-2025,2025-01-12,11:00,2025-01-12T11:00:00Z,Rayong FC,Pathum United,0:0,1:1,1,1,2,D,47,"47,87"
+thai1,Thai League 1,Thailand,2024-2025,2025-01-12,11:00,2025-01-12T11:00:00Z,Chiangrai Utd,Port FC,1:0,1:0,1,0,1,H,13,13
+thai1,Thai League 1,Thailand,2024-2025,2025-01-14,12:00,2025-01-14T12:00:00Z,Nakhon Pathom,Nong Bua Pitchaya,1:1,1:1,1,1,2,D,15,"15,37"
+thai1,Thai League 1,Thailand,2024-2025,2025-01-14,11:00,2025-01-14T11:00:00Z,Lamphun Warrior,Nakhon Ratchasima FC,0:0,3:0,3,0,3,H,47,"47,54,94"
+thai1,Thai League 1,Thailand,2024-2025,2025-01-15,11:00,2025-01-15T11:00:00Z,Port FC,Khonkaen Utd.,1:1,1:2,1,2,3,A,22,"22,26,49"
+thai1,Thai League 1,Thailand,2024-2025,2025-01-15,11:00,2025-01-15T11:00:00Z,Prachuap,Sukhothai,1:0,1:1,1,1,2,D,39,"39,69"
+thai1,Thai League 1,Thailand,2024-2025,2025-01-15,12:00,2025-01-15T12:00:00Z,Pathum United,Ratchaburi,0:0,1:2,1,2,3,A,63,"63,67,69"
+thai1,Thai League 1,Thailand,2024-2025,2025-01-15,12:00,2025-01-15T12:00:00Z,Buriram,Chiangrai Utd,5:0,8:0,8,0,8,H,5,"5,21,23,30,35,73,76,91"
+thai1,Thai League 1,Thailand,2024-2025,2025-01-16,12:00,2025-01-16T12:00:00Z,Muang Thong Utd,Rayong FC,0:0,4:0,4,0,4,H,48,"48,52,63,79"
+thai1,Thai League 1,Thailand,2024-2025,2025-01-16,11:00,2025-01-16T11:00:00Z,Uthai Thani,Bangkok Utd,0:0,0:2,0,2,2,A,50,"50,63"
+thai1,Thai League 1,Thailand,2024-2025,2025-01-18,11:00,2025-01-18T11:00:00Z,Chiangrai Utd,Pathum United,1:0,1:0,1,0,1,H,38,38
+thai1,Thai League 1,Thailand,2024-2025,2025-01-18,12:00,2025-01-18T12:00:00Z,Nong Bua Pitchaya,Lamphun Warrior,0:0,0:0,0,0,0,D,,
+thai1,Thai League 1,Thailand,2024-2025,2025-01-19,11:00,2025-01-19T11:00:00Z,Buriram,Khonkaen Utd.,5:0,9:0,9,0,9,H,2,"2,6,13,31,36,78,87,91,93"
+thai1,Thai League 1,Thailand,2024-2025,2025-01-19,12:00,2025-01-19T12:00:00Z,Rayong FC,Prachuap,2:0,3:2,3,2,5,H,15,"15,36,48,60,67"
+thai1,Thai League 1,Thailand,2024-2025,2025-01-19,11:00,2025-01-19T11:00:00Z,Ratchaburi,Muang Thong Utd,1:0,1:0,1,0,1,H,3,3
+thai1,Thai League 1,Thailand,2024-2025,2025-01-19,12:00,2025-01-19T12:00:00Z,Nakhon Ratchasima FC,Uthai Thani,2:1,3:2,3,2,5,H,10,"10,17,39,73,79"
+thai1,Thai League 1,Thailand,2024-2025,2025-01-20,11:00,2025-01-20T11:00:00Z,Sukhothai,Port FC,1:1,3:2,3,2,5,H,7,"7,44,58,84,94"
+thai1,Thai League 1,Thailand,2024-2025,2025-01-20,12:00,2025-01-20T12:00:00Z,Bangkok Utd,Nakhon Pathom,1:0,1:1,1,1,2,D,9,"9,59"
+thai1,Thai League 1,Thailand,2024-2025,2025-01-24,12:00,2025-01-24T12:00:00Z,Port FC,Ratchaburi,1:2,3:3,3,3,6,D,37,"37,44,47,48,66,85"
+thai1,Thai League 1,Thailand,2024-2025,2025-01-25,11:00,2025-01-25T11:00:00Z,Lamphun Warrior,Bangkok Utd,0:1,0:1,0,1,1,A,32,32
+thai1,Thai League 1,Thailand,2024-2025,2025-01-25,12:00,2025-01-25T12:00:00Z,Muang Thong Utd,Nong Bua Pitchaya,1:0,2:1,2,1,3,H,24,"24,64,88"
+thai1,Thai League 1,Thailand,2024-2025,2025-01-25,11:00,2025-01-25T11:00:00Z,Nakhon Ratchasima FC,Rayong FC,1:1,3:3,3,3,6,D,28,"28,37,58,70,77,86"
+thai1,Thai League 1,Thailand,2024-2025,2025-01-26,11:00,2025-01-26T11:00:00Z,Uthai Thani,Sukhothai,1:0,3:0,3,0,3,H,32,"32,88,92"
+thai1,Thai League 1,Thailand,2024-2025,2025-01-26,12:00,2025-01-26T12:00:00Z,Pathum United,Khonkaen Utd.,1:0,4:1,4,1,5,H,42,"42,62,71,79,89"
+thai1,Thai League 1,Thailand,2024-2025,2025-01-26,12:00,2025-01-26T12:00:00Z,Nakhon Pathom,Buriram,1:2,1:3,1,3,4,A,24,"24,38,44,57"
+thai1,Thai League 1,Thailand,2024-2025,2025-01-26,11:00,2025-01-26T11:00:00Z,Prachuap,Chiangrai Utd,1:0,2:0,2,0,2,H,18,"18,93"
+thai1,Thai League 1,Thailand,2024-2025,2025-01-29,11:00,2025-01-29T11:00:00Z,Prachuap,Buriram,1:0,1:2,1,2,3,A,23,"23,53,68"
+thai1,Thai League 1,Thailand,2024-2025,2025-02-01,12:00,2025-02-01T12:00:00Z,Rayong FC,Uthai Thani,1:1,2:3,2,3,5,A,2,"2,38,85,89,91"
+thai1,Thai League 1,Thailand,2024-2025,2025-02-01,11:30,2025-02-01T11:30:00Z,Ratchaburi,Lamphun Warrior,1:1,1:1,1,1,2,D,24,"24,51"
+thai1,Thai League 1,Thailand,2024-2025,2025-02-01,11:30,2025-02-01T11:30:00Z,Nong Bua Pitchaya,Pathum United,0:1,1:1,1,1,2,D,27,"27,67"
+thai1,Thai League 1,Thailand,2024-2025,2025-02-02,12:00,2025-02-02T12:00:00Z,Khonkaen Utd.,Prachuap,1:1,1:4,1,4,5,A,6,"6,44,67,89,92"
+thai1,Thai League 1,Thailand,2024-2025,2025-02-02,11:00,2025-02-02T11:00:00Z,Chiangrai Utd,Nakhon Pathom,0:0,3:0,3,0,3,H,53,"53,69,91"
+thai1,Thai League 1,Thailand,2024-2025,2025-02-02,11:00,2025-02-02T11:00:00Z,Bangkok Utd,Nakhon Ratchasima FC,1:1,2:1,2,1,3,H,26,"26,42,71"
+thai1,Thai League 1,Thailand,2024-2025,2025-02-02,12:00,2025-02-02T12:00:00Z,Sukhothai,Muang Thong Utd,1:2,1:3,1,3,4,A,3,"3,38,47,75"
+thai1,Thai League 1,Thailand,2024-2025,2025-02-02,11:00,2025-02-02T11:00:00Z,Buriram,Port FC,0:1,0:1,0,1,1,A,26,26
+thai1,Thai League 1,Thailand,2024-2025,2025-02-07,12:00,2025-02-07T12:00:00Z,Bangkok Utd,Rayong FC,1:2,2:2,2,2,4,D,10,"10,28,34,58"
+thai1,Thai League 1,Thailand,2024-2025,2025-02-08,12:00,2025-02-08T12:00:00Z,Nakhon Ratchasima FC,Ratchaburi,0:1,1:1,1,1,2,D,29,"29,88"
+thai1,Thai League 1,Thailand,2024-2025,2025-02-08,11:00,2025-02-08T11:00:00Z,Muang Thong Utd,Chiangrai Utd,0:1,2:1,2,1,3,H,38,"38,91,95"
+thai1,Thai League 1,Thailand,2024-2025,2025-02-09,11:00,2025-02-09T11:00:00Z,Nakhon Pathom,Khonkaen Utd.,1:0,2:1,2,1,3,H,18,"18,69,83"
+thai1,Thai League 1,Thailand,2024-2025,2025-02-09,11:00,2025-02-09T11:00:00Z,Lamphun Warrior,Sukhothai,1:0,1:0,1,0,1,H,29,29
+thai1,Thai League 1,Thailand,2024-2025,2025-02-09,12:00,2025-02-09T12:00:00Z,Pathum United,Port FC,1:0,1:0,1,0,1,H,37,37
+thai1,Thai League 1,Thailand,2024-2025,2025-02-10,12:00,2025-02-10T12:00:00Z,Uthai Thani,Nong Bua Pitchaya,2:0,3:0,3,0,3,H,39,"39,41,78"
+thai1,Thai League 1,Thailand,2024-2025,2025-02-15,11:00,2025-02-15T11:00:00Z,Sukhothai,Nakhon Pathom,0:0,0:0,0,0,0,D,,
+thai1,Thai League 1,Thailand,2024-2025,2025-02-15,11:00,2025-02-15T11:00:00Z,Nong Bua Pitchaya,Nakhon Ratchasima FC,1:1,1:1,1,1,2,D,18,"18,41"
+thai1,Thai League 1,Thailand,2024-2025,2025-02-15,12:00,2025-02-15T12:00:00Z,Chiangrai Utd,Uthai Thani,0:0,1:0,1,0,1,H,63,63
+thai1,Thai League 1,Thailand,2024-2025,2025-02-17,12:00,2025-02-17T12:00:00Z,Rayong FC,Lamphun Warrior,1:2,2:3,2,3,5,A,7,"7,10,42,51,55"
+thai1,Thai League 1,Thailand,2024-2025,2025-02-21,12:00,2025-02-21T12:00:00Z,Nakhon Ratchasima FC,Sukhothai,1:2,2:2,2,2,4,D,4,"4,8,19,50"
+thai1,Thai League 1,Thailand,2024-2025,2025-02-22,12:00,2025-02-22T12:00:00Z,Pathum United,Prachuap,1:0,1:0,1,0,1,H,30,30
+thai1,Thai League 1,Thailand,2024-2025,2025-02-22,11:00,2025-02-22T11:00:00Z,Rayong FC,Ratchaburi,1:2,1:4,1,4,5,A,5,"5,24,50,57,68"
+thai1,Thai League 1,Thailand,2024-2025,2025-02-22,11:00,2025-02-22T11:00:00Z,Uthai Thani,Khonkaen Utd.,0:0,0:0,0,0,0,D,,
+thai1,Thai League 1,Thailand,2024-2025,2025-02-23,11:00,2025-02-23T11:00:00Z,Bangkok Utd,Nong Bua Pitchaya,0:0,1:0,1,0,1,H,69,69
+thai1,Thai League 1,Thailand,2024-2025,2025-02-23,12:00,2025-02-23T12:00:00Z,Muang Thong Utd,Buriram,1:1,1:3,1,3,4,A,12,"12,41,54,92"
+thai1,Thai League 1,Thailand,2024-2025,2025-02-23,12:00,2025-02-23T12:00:00Z,Lamphun Warrior,Chiangrai Utd,1:0,1:0,1,0,1,H,24,24
+thai1,Thai League 1,Thailand,2024-2025,2025-03-01,12:00,2025-03-01T12:00:00Z,Port FC,Nakhon Ratchasima FC,0:2,4:2,4,2,6,H,16,"16,21,55,68,87,95"
+thai1,Thai League 1,Thailand,2024-2025,2025-03-01,12:00,2025-03-01T12:00:00Z,Pathum United,Muang Thong Utd,1:0,2:0,2,0,2,H,45,"45,66"
+thai1,Thai League 1,Thailand,2024-2025,2025-03-01,11:00,2025-03-01T11:00:00Z,Nong Bua Pitchaya,Rayong FC,1:0,1:1,1,1,2,D,21,"21,95"
+thai1,Thai League 1,Thailand,2024-2025,2025-03-01,11:00,2025-03-01T11:00:00Z,Uthai Thani,Buriram,0:0,0:0,0,0,0,D,,
+thai1,Thai League 1,Thailand,2024-2025,2025-03-02,11:00,2025-03-02T11:00:00Z,Chiangrai Utd,Ratchaburi,0:0,0:1,0,1,1,A,58,58
+thai1,Thai League 1,Thailand,2024-2025,2025-03-02,11:00,2025-03-02T11:00:00Z,Sukhothai,Bangkok Utd,0:1,1:3,1,3,4,A,24,"24,65,74,78"
+thai1,Thai League 1,Thailand,2024-2025,2025-03-02,12:00,2025-03-02T12:00:00Z,Khonkaen Utd.,Lamphun Warrior,0:0,0:0,0,0,0,D,,
+thai1,Thai League 1,Thailand,2024-2025,2025-03-02,12:00,2025-03-02T12:00:00Z,Prachuap,Nakhon Pathom,1:0,1:0,1,0,1,H,10,10
+thai1,Thai League 1,Thailand,2024-2025,2025-03-08,11:00,2025-03-08T11:00:00Z,Nakhon Pathom,Pathum United,0:1,1:4,1,4,5,A,44,"44,71,80,83,97"
+thai1,Thai League 1,Thailand,2024-2025,2025-03-08,12:00,2025-03-08T12:00:00Z,Rayong FC,Sukhothai,0:1,2:1,2,1,3,H,36,"36,63,72"
+thai1,Thai League 1,Thailand,2024-2025,2025-03-08,12:00,2025-03-08T12:00:00Z,Bangkok Utd,Chiangrai Utd,2:2,3:2,3,2,5,H,24,"24,33,36,44,95"
+thai1,Thai League 1,Thailand,2024-2025,2025-03-09,11:00,2025-03-09T11:00:00Z,Ratchaburi,Nong Bua Pitchaya,1:0,4:0,4,0,4,H,24,"24,75,77,88"
+thai1,Thai League 1,Thailand,2024-2025,2025-03-09,11:00,2025-03-09T11:00:00Z,Nakhon Ratchasima FC,Khonkaen Utd.,1:0,3:1,3,1,4,H,15,"15,52,61,72"
+thai1,Thai League 1,Thailand,2024-2025,2025-03-09,12:00,2025-03-09T12:00:00Z,Muang Thong Utd,Port FC,0:1,1:2,1,2,3,A,14,"14,71,91"
+thai1,Thai League 1,Thailand,2024-2025,2025-03-09,12:00,2025-03-09T12:00:00Z,Uthai Thani,Prachuap,1:0,3:1,3,1,4,H,36,"36,49,55,93"
+thai1,Thai League 1,Thailand,2024-2025,2025-03-14,12:00,2025-03-14T12:00:00Z,Pathum United,Lamphun Warrior,0:0,1:0,1,0,1,H,48,48
+thai1,Thai League 1,Thailand,2024-2025,2025-03-15,11:00,2025-03-15T11:00:00Z,Khonkaen Utd.,Nong Bua Pitchaya,0:1,0:1,0,1,1,A,48,48
+thai1,Thai League 1,Thailand,2024-2025,2025-03-15,11:00,2025-03-15T11:00:00Z,Nakhon Pathom,Uthai Thani,0:0,1:0,1,0,1,H,60,60
+thai1,Thai League 1,Thailand,2024-2025,2025-03-15,12:00,2025-03-15T12:00:00Z,Sukhothai,Ratchaburi,2:1,2:1,2,1,3,H,8,"8,14,23"
+thai1,Thai League 1,Thailand,2024-2025,2025-03-16,12:00,2025-03-16T12:00:00Z,Port FC,Bangkok Utd,0:0,0:0,0,0,0,D,,
+thai1,Thai League 1,Thailand,2024-2025,2025-03-16,12:00,2025-03-16T12:00:00Z,Buriram,Nakhon Ratchasima FC,2:0,5:0,5,0,5,H,14,"14,38,51,67,78"
+thai1,Thai League 1,Thailand,2024-2025,2025-03-16,11:00,2025-03-16T11:00:00Z,Chiangrai Utd,Rayong FC,1:0,1:0,1,0,1,H,41,41
+thai1,Thai League 1,Thailand,2024-2025,2025-03-16,11:00,2025-03-16T11:00:00Z,Prachuap,Muang Thong Utd,3:0,5:0,5,0,5,H,2,"2,9,23,50,92"
+thai1,Thai League 1,Thailand,2024-2025,2025-03-26,11:00,2025-03-26T11:00:00Z,Lamphun Warrior,Buriram,1:0,1:2,1,2,3,A,35,"35,70,90"
+thai1,Thai League 1,Thailand,2024-2025,2025-03-28,12:00,2025-03-28T12:00:00Z,Ratchaburi,Prachuap,0:2,3:2,3,2,5,H,8,"8,11,51,81,84"
+thai1,Thai League 1,Thailand,2024-2025,2025-03-29,11:00,2025-03-29T11:00:00Z,Buriram,Rayong FC,1:0,2:1,2,1,3,H,54,"54,56,87"
+thai1,Thai League 1,Thailand,2024-2025,2025-03-29,11:00,2025-03-29T11:00:00Z,Nakhon Ratchasima FC,Chiangrai Utd,1:0,1:4,1,4,5,A,38,"38,57,72,92,93"
+thai1,Thai League 1,Thailand,2024-2025,2025-03-29,12:00,2025-03-29T12:00:00Z,Nong Bua Pitchaya,Sukhothai,0:0,1:1,1,1,2,D,84,"84,100"
+thai1,Thai League 1,Thailand,2024-2025,2025-03-29,12:00,2025-03-29T12:00:00Z,Uthai Thani,Pathum United,0:1,1:1,1,1,2,D,42,"42,95"
+thai1,Thai League 1,Thailand,2024-2025,2025-03-30,11:00,2025-03-30T11:00:00Z,Lamphun Warrior,Port FC,1:1,3:2,3,2,5,H,4,"4,24,59,81,85"
+thai1,Thai League 1,Thailand,2024-2025,2025-03-30,12:00,2025-03-30T12:00:00Z,Nakhon Pathom,Muang Thong Utd,2:3,2:4,2,4,6,A,11,"11,14,24,31,42,94"
+thai1,Thai League 1,Thailand,2024-2025,2025-03-30,11:00,2025-03-30T11:00:00Z,Bangkok Utd,Khonkaen Utd.,3:0,5:0,5,0,5,H,20,"20,42,43,60,85"
+thai1,Thai League 1,Thailand,2024-2025,2025-04-02,11:00,2025-04-02T11:00:00Z,Khonkaen Utd.,Muang Thong Utd,0:1,2:1,2,1,3,H,4,"4,53,64"
+thai1,Thai League 1,Thailand,2024-2025,2025-04-02,11:00,2025-04-02T11:00:00Z,Ratchaburi,Bangkok Utd,1:1,1:2,1,2,3,A,11,"11,13,70"
+thai1,Thai League 1,Thailand,2024-2025,2025-04-04,12:00,2025-04-04T12:00:00Z,Chiangrai Utd,Nong Bua Pitchaya,1:0,2:1,2,1,3,H,12,"12,74,86"
+thai1,Thai League 1,Thailand,2024-2025,2025-04-05,12:00,2025-04-05T12:00:00Z,Bangkok Utd,Muang Thong Utd,1:1,2:1,2,1,3,H,6,"6,42,70"
+thai1,Thai League 1,Thailand,2024-2025,2025-04-05,12:00,2025-04-05T12:00:00Z,Port FC,Uthai Thani,0:1,1:1,1,1,2,D,35,"35,99"
+thai1,Thai League 1,Thailand,2024-2025,2025-04-05,11:00,2025-04-05T11:00:00Z,Prachuap,Lamphun Warrior,2:0,2:1,2,1,3,H,26,"26,46,99"
+thai1,Thai League 1,Thailand,2024-2025,2025-04-06,11:00,2025-04-06T11:00:00Z,Khonkaen Utd.,Ratchaburi,2:5,4:7,4,7,11,A,4,"4,6,9,12,23,40,46,57,61,74,77"
+thai1,Thai League 1,Thailand,2024-2025,2025-04-06,11:00,2025-04-06T11:00:00Z,Pathum United,Nakhon Ratchasima FC,0:0,1:0,1,0,1,H,73,73
+thai1,Thai League 1,Thailand,2024-2025,2025-04-06,11:00,2025-04-06T11:00:00Z,Sukhothai,Buriram,0:0,1:2,1,2,3,A,50,"50,65,92"
+thai1,Thai League 1,Thailand,2024-2025,2025-04-06,12:00,2025-04-06T12:00:00Z,Nakhon Pathom,Rayong FC,1:0,1:2,1,2,3,A,49,"49,55,89"
+thai1,Thai League 1,Thailand,2024-2025,2025-04-10,11:00,2025-04-10T11:00:00Z,Port FC,Prachuap,0:1,0:2,0,2,2,A,18,"18,74"
+thai1,Thai League 1,Thailand,2024-2025,2025-04-12,12:00,2025-04-12T12:00:00Z,Buriram,Pathum United,1:1,1:2,1,2,3,A,10,"10,42,79"
+thai1,Thai League 1,Thailand,2024-2025,2025-04-13,11:00,2025-04-13T11:00:00Z,Nakhon Pathom,Port FC,1:2,2:2,2,2,4,D,12,"12,28,45,90"
+thai1,Thai League 1,Thailand,2024-2025,2025-04-13,12:00,2025-04-13T12:00:00Z,Muang Thong Utd,Uthai Thani,1:0,2:0,2,0,2,H,17,"17,63"
+thai1,Thai League 1,Thailand,2024-2025,2025-04-19,11:00,2025-04-19T11:00:00Z,Sukhothai,Chiangrai Utd,1:1,3:3,3,3,6,D,3,"3,46,71,82,89,91"
+thai1,Thai League 1,Thailand,2024-2025,2025-04-19,12:00,2025-04-19T12:00:00Z,Bangkok Utd,Pathum United,1:0,3:0,3,0,3,H,34,"34,69,96"
+thai1,Thai League 1,Thailand,2024-2025,2025-04-19,12:00,2025-04-19T12:00:00Z,Lamphun Warrior,Nakhon Pathom,1:1,1:1,1,1,2,D,39,"39,41"
+thai1,Thai League 1,Thailand,2024-2025,2025-04-19,11:00,2025-04-19T11:00:00Z,Ratchaburi,Buriram,2:1,3:2,3,2,5,H,29,"29,33,42,59,95"
+thai1,Thai League 1,Thailand,2024-2025,2025-04-20,12:00,2025-04-20T12:00:00Z,Nakhon Ratchasima FC,Prachuap,0:0,1:1,1,1,2,D,83,"83,84"
+thai1,Thai League 1,Thailand,2024-2025,2025-04-20,11:00,2025-04-20T11:00:00Z,Rayong FC,Khonkaen Utd.,2:0,4:0,4,0,4,H,22,"22,39,77,93"
+thai1,Thai League 1,Thailand,2024-2025,2025-04-20,11:00,2025-04-20T11:00:00Z,Nong Bua Pitchaya,Port FC,1:0,1:2,1,2,3,A,32,"32,57,59"
+thai1,Thai League 1,Thailand,2024-2025,2025-04-20,12:00,2025-04-20T12:00:00Z,Uthai Thani,Muang Thong Utd,1:1,1:1,1,1,2,D,7,"7,11"
+thai1,Thai League 1,Thailand,2024-2025,2025-04-27,11:00,2025-04-27T11:00:00Z,Muang Thong Utd,Nakhon Ratchasima FC,0:0,2:0,2,0,2,H,57,"57,71"
+thai1,Thai League 1,Thailand,2024-2025,2025-04-27,11:00,2025-04-27T11:00:00Z,Pathum United,Sukhothai,4:1,4:4,4,4,8,D,2,"2,22,41,44,48,55,92,94"
+thai1,Thai League 1,Thailand,2024-2025,2025-04-27,11:00,2025-04-27T11:00:00Z,Uthai Thani,Lamphun Warrior,0:1,1:1,1,1,2,D,45,"45,68"
+thai1,Thai League 1,Thailand,2024-2025,2025-04-27,11:00,2025-04-27T11:00:00Z,Khonkaen Utd.,Chiangrai Utd,3:1,3:1,3,1,4,H,4,"4,30,39,46"
+thai1,Thai League 1,Thailand,2024-2025,2025-04-30,11:00,2025-04-30T11:00:00Z,Prachuap,Bangkok Utd,2:0,2:4,2,4,6,A,14,"14,26,65,69,76,101"
+thai1,Thai League 1,Thailand,2024-2025,2025-04-30,11:00,2025-04-30T11:00:00Z,Port FC,Rayong FC,1:1,4:1,4,1,5,H,38,"38,43,62,77,81"
+thai1,Thai League 1,Thailand,2024-2025,2025-04-30,11:00,2025-04-30T11:00:00Z,Nakhon Pathom,Ratchaburi,0:2,1:6,1,6,7,A,6,"6,29,51,57,60,70,86"
+thai1,Thai League 1,Thailand,2024-2025,2025-04-30,11:00,2025-04-30T11:00:00Z,Buriram,Nong Bua Pitchaya,1:0,7:0,7,0,7,H,26,"26,47,55,61,67,79,82"
+thai1,Thai League 1,Thailand,2025-2026,2025-08-15,12:00,2025-08-15T12:00:00Z,Ratchaburi,Kanchanaburi,0:1,1:1,1,1,2,D,18,"18,57"
+thai1,Thai League 1,Thailand,2025-2026,2025-08-16,12:00,2025-08-16T12:00:00Z,Lamphun Warrior,Buriram,2:1,2:3,2,3,5,A,20,"20,32,42,51,77"
+thai1,Thai League 1,Thailand,2025-2026,2025-08-16,11:00,2025-08-16T11:00:00Z,Prachuap,Pathum United,1:0,2:2,2,2,4,D,15,"15,53,55,93"
+thai1,Thai League 1,Thailand,2025-2026,2025-08-16,11:30,2025-08-16T11:30:00Z,Nakhon Ratchasima FC,Chonburi,0:0,0:0,0,0,0,D,,
+thai1,Thai League 1,Thailand,2025-2026,2025-08-16,12:30,2025-08-16T12:30:00Z,Muang Thong Utd,Sukhothai,0:0,1:0,1,0,1,H,85,85
+thai1,Thai League 1,Thailand,2025-2026,2025-08-17,11:00,2025-08-17T11:00:00Z,Uthai Thani,Chiangrai Utd,0:1,1:1,1,1,2,D,46,"46,92"
+thai1,Thai League 1,Thailand,2025-2026,2025-08-17,11:30,2025-08-17T11:30:00Z,Port FC,Ayutthaya Utd,3:0,3:1,3,1,4,H,9,"9,14,29,85"
+thai1,Thai League 1,Thailand,2025-2026,2025-08-17,12:00,2025-08-17T12:00:00Z,Bangkok Utd,Rayong FC,0:0,3:2,3,2,5,H,69,"69,71,75,85,88"
+thai1,Thai League 1,Thailand,2025-2026,2025-08-22,12:00,2025-08-22T12:00:00Z,Rayong FC,Nakhon Ratchasima FC,1:1,1:2,1,2,3,A,8,"8,16,49"
+thai1,Thai League 1,Thailand,2025-2026,2025-08-23,12:00,2025-08-23T12:00:00Z,Chonburi,Ratchaburi,0:0,0:1,0,1,1,A,72,72
+thai1,Thai League 1,Thailand,2025-2026,2025-08-23,11:30,2025-08-23T11:30:00Z,Ayutthaya Utd,Muang Thong Utd,2:0,2:2,2,2,4,D,5,"5,12,80,101"
+thai1,Thai League 1,Thailand,2025-2026,2025-08-23,11:00,2025-08-23T11:00:00Z,Chiangrai Utd,Prachuap,1:0,2:1,2,1,3,H,25,"25,52,64"
+thai1,Thai League 1,Thailand,2025-2026,2025-08-23,12:30,2025-08-23T12:30:00Z,Pathum United,Lamphun Warrior,0:1,2:1,2,1,3,H,25,"25,77,87"
+thai1,Thai League 1,Thailand,2025-2026,2025-08-24,11:30,2025-08-24T11:30:00Z,Sukhothai,Port FC,0:0,1:0,1,0,1,H,46,46
+thai1,Thai League 1,Thailand,2025-2026,2025-08-24,11:00,2025-08-24T11:00:00Z,Kanchanaburi,Bangkok Utd,1:2,3:3,3,3,6,D,27,"27,45,52,76,79,83"
+thai1,Thai League 1,Thailand,2025-2026,2025-08-24,12:00,2025-08-24T12:00:00Z,Buriram,Uthai Thani,1:0,5:1,5,1,6,H,37,"37,53,55,64,75,94"
+thai1,Thai League 1,Thailand,2025-2026,2025-08-29,12:00,2025-08-29T12:00:00Z,Uthai Thani,Ayutthaya Utd,0:0,1:4,1,4,5,A,66,"66,70,73,89,92"
+thai1,Thai League 1,Thailand,2025-2026,2025-08-30,11:30,2025-08-30T11:30:00Z,Lamphun Warrior,Chonburi,0:1,2:2,2,2,4,D,6,"6,55,60,63"
+thai1,Thai League 1,Thailand,2025-2026,2025-08-30,12:00,2025-08-30T12:00:00Z,Bangkok Utd,Pathum United,0:0,2:1,2,1,3,H,65,"65,88,90"
+thai1,Thai League 1,Thailand,2025-2026,2025-08-30,11:00,2025-08-30T11:00:00Z,Nakhon Ratchasima FC,Ratchaburi,0:0,0:2,0,2,2,A,46,"46,79"
+thai1,Thai League 1,Thailand,2025-2026,2025-08-30,12:30,2025-08-30T12:30:00Z,Port FC,Rayong FC,0:0,1:1,1,1,2,D,50,"50,80"
+thai1,Thai League 1,Thailand,2025-2026,2025-08-31,11:00,2025-08-31T11:00:00Z,Chiangrai Utd,Buriram,1:1,1:2,1,2,3,A,20,"20,33,55"
+thai1,Thai League 1,Thailand,2025-2026,2025-08-31,11:30,2025-08-31T11:30:00Z,Prachuap,Sukhothai,0:0,0:0,0,0,0,D,,
+thai1,Thai League 1,Thailand,2025-2026,2025-08-31,12:00,2025-08-31T12:00:00Z,Muang Thong Utd,Kanchanaburi,0:0,2:0,2,0,2,H,72,"72,92"
+thai1,Thai League 1,Thailand,2025-2026,2025-09-12,12:00,2025-09-12T12:00:00Z,Buriram,Prachuap,0:0,2:0,2,0,2,H,95,"95,98"
+thai1,Thai League 1,Thailand,2025-2026,2025-09-12,12:00,2025-09-12T12:00:00Z,Uthai Thani,Pathum United,0:0,0:1,0,1,1,A,64,64
+thai1,Thai League 1,Thailand,2025-2026,2025-09-13,12:00,2025-09-13T12:00:00Z,Ratchaburi,Port FC,1:0,1:0,1,0,1,H,26,26
+thai1,Thai League 1,Thailand,2025-2026,2025-09-13,11:30,2025-09-13T11:30:00Z,Sukhothai,Lamphun Warrior,0:0,1:2,1,2,3,A,59,"59,66,77"
+thai1,Thai League 1,Thailand,2025-2026,2025-09-13,11:00,2025-09-13T11:00:00Z,Chonburi,Bangkok Utd,0:0,0:1,0,1,1,A,107,107
+thai1,Thai League 1,Thailand,2025-2026,2025-09-14,11:00,2025-09-14T11:00:00Z,Rayong FC,Muang Thong Utd,1:0,2:0,2,0,2,H,26,"26,69"
+thai1,Thai League 1,Thailand,2025-2026,2025-09-14,12:00,2025-09-14T12:00:00Z,Kanchanaburi,Nakhon Ratchasima FC,0:0,0:0,0,0,0,D,,
+thai1,Thai League 1,Thailand,2025-2026,2025-09-14,11:30,2025-09-14T11:30:00Z,Ayutthaya Utd,Chiangrai Utd,1:1,1:1,1,1,2,D,5,"5,15"
+thai1,Thai League 1,Thailand,2025-2026,2025-09-19,12:00,2025-09-19T12:00:00Z,Port FC,Chonburi,2:0,3:0,3,0,3,H,3,"3,25,55"
+thai1,Thai League 1,Thailand,2025-2026,2025-09-20,12:00,2025-09-20T12:00:00Z,Prachuap,Kanchanaburi,1:0,2:0,2,0,2,H,37,"37,83"
+thai1,Thai League 1,Thailand,2025-2026,2025-09-20,11:00,2025-09-20T11:00:00Z,Lamphun Warrior,Nakhon Ratchasima FC,1:1,2:2,2,2,4,D,18,"18,33,54,91"
+thai1,Thai League 1,Thailand,2025-2026,2025-09-20,11:30,2025-09-20T11:30:00Z,Uthai Thani,Sukhothai,0:0,1:1,1,1,2,D,58,"58,85"
+thai1,Thai League 1,Thailand,2025-2026,2025-09-21,12:00,2025-09-21T12:00:00Z,Bangkok Utd,Buriram,1:2,1:2,1,2,3,A,8,"8,23,48"
+thai1,Thai League 1,Thailand,2025-2026,2025-09-21,11:00,2025-09-21T11:00:00Z,Chiangrai Utd,Pathum United,1:0,1:0,1,0,1,H,16,16
+thai1,Thai League 1,Thailand,2025-2026,2025-09-21,11:30,2025-09-21T11:30:00Z,Rayong FC,Ayutthaya Utd,1:1,2:2,2,2,4,D,17,"17,29,54,94"
+thai1,Thai League 1,Thailand,2025-2026,2025-09-21,11:30,2025-09-21T11:30:00Z,Muang Thong Utd,Ratchaburi,0:0,1:3,1,3,4,A,53,"53,74,78,98"
+thai1,Thai League 1,Thailand,2025-2026,2025-09-26,12:00,2025-09-26T12:00:00Z,Sukhothai,Chiangrai Utd,0:0,1:1,1,1,2,D,63,"63,96"
+thai1,Thai League 1,Thailand,2025-2026,2025-09-27,12:00,2025-09-27T12:00:00Z,Chonburi,Prachuap,0:0,1:1,1,1,2,D,80,"80,86"
+thai1,Thai League 1,Thailand,2025-2026,2025-09-27,11:30,2025-09-27T11:30:00Z,Rayong FC,Uthai Thani,1:1,2:1,2,1,3,H,26,"26,28,87"
+thai1,Thai League 1,Thailand,2025-2026,2025-09-27,12:30,2025-09-27T12:30:00Z,Kanchanaburi,Lamphun Warrior,2:0,4:0,4,0,4,H,14,"14,47,53,64"
+thai1,Thai League 1,Thailand,2025-2026,2025-09-27,10:00,2025-09-27T10:00:00Z,Ayutthaya Utd,Buriram,0:3,1:4,1,4,5,A,28,"28,40,49,54,86"
+thai1,Thai League 1,Thailand,2025-2026,2025-09-28,12:00,2025-09-28T12:00:00Z,Pathum United,Port FC,1:0,2:0,2,0,2,H,47,"47,58"
+thai1,Thai League 1,Thailand,2025-2026,2025-09-28,11:30,2025-09-28T11:30:00Z,Nakhon Ratchasima FC,Muang Thong Utd,0:0,1:1,1,1,2,D,59,"59,82"
+thai1,Thai League 1,Thailand,2025-2026,2025-09-28,11:00,2025-09-28T11:00:00Z,Ratchaburi,Bangkok Utd,0:1,0:1,0,1,1,A,19,19
+thai1,Thai League 1,Thailand,2025-2026,2025-10-03,12:00,2025-10-03T12:00:00Z,Lamphun Warrior,Muang Thong Utd,1:2,2:2,2,2,4,D,9,"9,13,41,51"
+thai1,Thai League 1,Thailand,2025-2026,2025-10-04,12:00,2025-10-04T12:00:00Z,Port FC,Kanchanaburi,2:0,8:0,8,0,8,H,10,"10,45,62,66,75,79,83,86"
+thai1,Thai League 1,Thailand,2025-2026,2025-10-04,12:30,2025-10-04T12:30:00Z,Ayutthaya Utd,Sukhothai,1:0,1:1,1,1,2,D,32,"32,91"
+thai1,Thai League 1,Thailand,2025-2026,2025-10-04,11:00,2025-10-04T11:00:00Z,Chiangrai Utd,Rayong FC,0:0,0:1,0,1,1,A,83,83
+thai1,Thai League 1,Thailand,2025-2026,2025-10-04,11:30,2025-10-04T11:30:00Z,Uthai Thani,Chonburi,0:0,1:1,1,1,2,D,61,"61,92"
+thai1,Thai League 1,Thailand,2025-2026,2025-10-05,11:00,2025-10-05T11:00:00Z,Bangkok Utd,Nakhon Ratchasima FC,1:1,3:1,3,1,4,H,36,"36,44,83,88"
+thai1,Thai League 1,Thailand,2025-2026,2025-10-05,11:30,2025-10-05T11:30:00Z,Prachuap,Ratchaburi,0:0,1:0,1,0,1,H,84,84
+thai1,Thai League 1,Thailand,2025-2026,2025-10-05,12:00,2025-10-05T12:00:00Z,Buriram,Pathum United,2:2,2:2,2,2,4,D,25,"25,31,33,48"
+thai1,Thai League 1,Thailand,2025-2026,2025-10-18,11:00,2025-10-18T11:00:00Z,Nakhon Ratchasima FC,Port FC,0:0,0:2,0,2,2,A,51,"51,56"
+thai1,Thai League 1,Thailand,2025-2026,2025-10-18,12:30,2025-10-18T12:30:00Z,Pathum United,Ayutthaya Utd,1:0,1:0,1,0,1,H,15,15
+thai1,Thai League 1,Thailand,2025-2026,2025-10-18,12:00,2025-10-18T12:00:00Z,Muang Thong Utd,Bangkok Utd,0:0,0:0,0,0,0,D,,
+thai1,Thai League 1,Thailand,2025-2026,2025-10-18,11:30,2025-10-18T11:30:00Z,Ratchaburi,Lamphun Warrior,2:0,5:0,5,0,5,H,23,"23,41,53,83,91"
+thai1,Thai League 1,Thailand,2025-2026,2025-10-19,11:00,2025-10-19T11:00:00Z,Rayong FC,Prachuap,0:1,1:1,1,1,2,D,7,"7,84"
+thai1,Thai League 1,Thailand,2025-2026,2025-10-19,11:30,2025-10-19T11:30:00Z,Chonburi,Chiangrai Utd,0:1,1:1,1,1,2,D,27,"27,61"
+thai1,Thai League 1,Thailand,2025-2026,2025-10-19,12:00,2025-10-19T12:00:00Z,Kanchanaburi,Uthai Thani,1:0,1:1,1,1,2,D,19,"19,64"
+thai1,Thai League 1,Thailand,2025-2026,2025-10-24,12:00,2025-10-24T12:00:00Z,Port FC,Muang Thong Utd,0:0,1:0,1,0,1,H,79,79
+thai1,Thai League 1,Thailand,2025-2026,2025-10-25,11:30,2025-10-25T11:30:00Z,Chiangrai Utd,Kanchanaburi,1:0,2:0,2,0,2,H,27,"27,61"
+thai1,Thai League 1,Thailand,2025-2026,2025-10-25,11:00,2025-10-25T11:00:00Z,Ayutthaya Utd,Chonburi,0:1,1:2,1,2,3,A,28,"28,51,89"
+thai1,Thai League 1,Thailand,2025-2026,2025-10-25,12:00,2025-10-25T12:00:00Z,Prachuap,Nakhon Ratchasima FC,1:0,2:0,2,0,2,H,46,"46,97"
+thai1,Thai League 1,Thailand,2025-2026,2025-10-26,11:30,2025-10-26T11:30:00Z,Sukhothai,Pathum United,1:1,3:1,3,1,4,H,2,"2,13,77,94"
+thai1,Thai League 1,Thailand,2025-2026,2025-10-26,11:30,2025-10-26T11:30:00Z,Bangkok Utd,Lamphun Warrior,2:1,4:3,4,3,7,H,4,"4,32,46,47,77,94,96"
+thai1,Thai League 1,Thailand,2025-2026,2025-10-26,11:00,2025-10-26T11:00:00Z,Buriram,Rayong FC,1:1,2:1,2,1,3,H,8,"8,49,54"
+thai1,Thai League 1,Thailand,2025-2026,2025-10-26,12:00,2025-10-26T12:00:00Z,Uthai Thani,Ratchaburi,2:2,2:3,2,3,5,A,13,"13,20,29,44,48"
+thai1,Thai League 1,Thailand,2025-2026,2025-11-01,11:30,2025-11-01T11:30:00Z,Kanchanaburi,Ayutthaya Utd,1:0,1:2,1,2,3,A,7,"7,85,89"
+thai1,Thai League 1,Thailand,2025-2026,2025-11-01,12:00,2025-11-01T12:00:00Z,Buriram,Nakhon Ratchasima FC,0:1,2:1,2,1,3,H,18,"18,56,77"
+thai1,Thai League 1,Thailand,2025-2026,2025-11-01,12:30,2025-11-01T12:30:00Z,Rayong FC,Sukhothai,1:0,2:0,2,0,2,H,28,"28,93"
+thai1,Thai League 1,Thailand,2025-2026,2025-11-02,11:30,2025-11-02T11:30:00Z,Lamphun Warrior,Port FC,0:0,0:2,0,2,2,A,82,"82,92"
+thai1,Thai League 1,Thailand,2025-2026,2025-11-02,11:00,2025-11-02T11:00:00Z,Muang Thong Utd,Prachuap,0:2,1:4,1,4,5,A,2,"2,20,46,61,90"
+thai1,Thai League 1,Thailand,2025-2026,2025-11-02,12:00,2025-11-02T12:00:00Z,Chonburi,Pathum United,1:0,1:2,1,2,3,A,29,"29,53,63"
+thai1,Thai League 1,Thailand,2025-2026,2025-11-02,11:30,2025-11-02T11:30:00Z,Bangkok Utd,Uthai Thani,1:0,1:2,1,2,3,A,43,"43,51,83"
+thai1,Thai League 1,Thailand,2025-2026,2025-11-07,12:00,2025-11-07T12:00:00Z,Prachuap,Lamphun Warrior,0:0,1:1,1,1,2,D,85,"85,105"
+thai1,Thai League 1,Thailand,2025-2026,2025-11-08,11:00,2025-11-08T11:00:00Z,Sukhothai,Kanchanaburi,0:0,1:1,1,1,2,D,46,"46,80"
+thai1,Thai League 1,Thailand,2025-2026,2025-11-08,12:00,2025-11-08T12:00:00Z,Uthai Thani,Muang Thong Utd,2:1,3:1,3,1,4,H,37,"37,43,46,85"
+thai1,Thai League 1,Thailand,2025-2026,2025-11-08,11:30,2025-11-08T11:30:00Z,Chiangrai Utd,Nakhon Ratchasima FC,1:0,2:0,2,0,2,H,11,"11,67"
+thai1,Thai League 1,Thailand,2025-2026,2025-11-09,11:30,2025-11-09T11:30:00Z,Ayutthaya Utd,Ratchaburi,0:1,1:3,1,3,4,A,31,"31,61,78,92"
+thai1,Thai League 1,Thailand,2025-2026,2025-11-09,11:30,2025-11-09T11:30:00Z,Chonburi,Buriram,1:0,4:2,4,2,6,H,16,"16,48,53,61,86,102"
+thai1,Thai League 1,Thailand,2025-2026,2025-11-09,11:00,2025-11-09T11:00:00Z,Pathum United,Rayong FC,1:0,1:1,1,1,2,D,38,"38,59"
+thai1,Thai League 1,Thailand,2025-2026,2025-11-09,12:00,2025-11-09T12:00:00Z,Port FC,Bangkok Utd,0:0,0:0,0,0,0,D,,
+thai1,Thai League 1,Thailand,2025-2026,2025-11-22,12:00,2025-11-22T12:00:00Z,Muang Thong Utd,Buriram,0:2,0:5,0,5,5,A,17,"17,44,50,53,83"
+thai1,Thai League 1,Thailand,2025-2026,2025-11-22,11:00,2025-11-22T11:00:00Z,Port FC,Chiangrai Utd,1:0,1:1,1,1,2,D,17,"17,65"
+thai1,Thai League 1,Thailand,2025-2026,2025-11-22,11:30,2025-11-22T11:30:00Z,Bangkok Utd,Prachuap,2:0,4:1,4,1,5,H,12,"12,47,64,88,96"
+thai1,Thai League 1,Thailand,2025-2026,2025-11-22,12:30,2025-11-22T12:30:00Z,Ratchaburi,Pathum United,0:0,0:0,0,0,0,D,,
+thai1,Thai League 1,Thailand,2025-2026,2025-11-23,11:30,2025-11-23T11:30:00Z,Sukhothai,Chonburi,1:0,2:1,2,1,3,H,10,"10,62,65"
+thai1,Thai League 1,Thailand,2025-2026,2025-11-23,11:00,2025-11-23T11:00:00Z,Nakhon Ratchasima FC,Ayutthaya Utd,0:1,0:1,0,1,1,A,32,32
+thai1,Thai League 1,Thailand,2025-2026,2025-11-23,11:30,2025-11-23T11:30:00Z,Kanchanaburi,Rayong FC,1:0,1:1,1,1,2,D,40,"40,71"
+thai1,Thai League 1,Thailand,2025-2026,2025-11-23,12:00,2025-11-23T12:00:00Z,Lamphun Warrior,Uthai Thani,0:0,2:2,2,2,4,D,56,"56,59,68,86"
+thai1,Thai League 1,Thailand,2025-2026,2025-11-28,12:00,2025-11-28T12:00:00Z,Prachuap,Port FC,0:1,0:1,0,1,1,A,32,32
+thai1,Thai League 1,Thailand,2025-2026,2025-11-29,11:00,2025-11-29T11:00:00Z,Uthai Thani,Nakhon Ratchasima FC,4:0,7:0,7,0,7,H,12,"12,16,31,43,49,68,79"
+thai1,Thai League 1,Thailand,2025-2026,2025-11-29,12:30,2025-11-29T12:30:00Z,Chiangrai Utd,Muang Thong Utd,0:1,0:2,0,2,2,A,5,"5,50"
+thai1,Thai League 1,Thailand,2025-2026,2025-11-29,11:30,2025-11-29T11:30:00Z,Ayutthaya Utd,Lamphun Warrior,0:0,1:1,1,1,2,D,53,"53,89"
+thai1,Thai League 1,Thailand,2025-2026,2025-11-29,12:00,2025-11-29T12:00:00Z,Rayong FC,Chonburi,0:0,1:0,1,0,1,H,49,49
+thai1,Thai League 1,Thailand,2025-2026,2025-11-30,12:00,2025-11-30T12:00:00Z,Buriram,Ratchaburi,1:0,2:0,2,0,2,H,31,"31,70"
+thai1,Thai League 1,Thailand,2025-2026,2025-11-30,11:00,2025-11-30T11:00:00Z,Sukhothai,Bangkok Utd,0:0,0:0,0,0,0,D,,
+thai1,Thai League 1,Thailand,2025-2026,2025-12-05,12:00,2025-12-05T12:00:00Z,Ratchaburi,Sukhothai,1:0,1:0,1,0,1,H,53,53
+thai1,Thai League 1,Thailand,2025-2026,2025-12-06,11:30,2025-12-06T11:30:00Z,Buriram,Kanchanaburi,0:0,3:1,3,1,4,H,65,"65,72,91,95"
+thai1,Thai League 1,Thailand,2025-2026,2025-12-06,12:00,2025-12-06T12:00:00Z,Muang Thong Utd,Chonburi,0:1,2:3,2,3,5,A,40,"40,56,60,69,88"
+thai1,Thai League 1,Thailand,2025-2026,2025-12-06,11:00,2025-12-06T11:00:00Z,Lamphun Warrior,Rayong FC,1:0,2:2,2,2,4,D,9,"9,51,80,90"
+thai1,Thai League 1,Thailand,2025-2026,2025-12-06,12:30,2025-12-06T12:30:00Z,Prachuap,Ayutthaya Utd,1:3,4:4,4,4,8,D,6,"6,11,15,41,48,70,78,94"
+thai1,Thai League 1,Thailand,2025-2026,2025-12-07,11:00,2025-12-07T11:00:00Z,Bangkok Utd,Chiangrai Utd,0:0,1:1,1,1,2,D,83,"83,93"
+thai1,Thai League 1,Thailand,2025-2026,2025-12-07,12:00,2025-12-07T12:00:00Z,Port FC,Uthai Thani,1:0,3:1,3,1,4,H,24,"24,74,76,83"
+thai1,Thai League 1,Thailand,2025-2026,2025-12-07,11:30,2025-12-07T11:30:00Z,Nakhon Ratchasima FC,Pathum United,0:0,0:1,0,1,1,A,78,78
+thai1,Thai League 1,Thailand,2025-2026,2025-12-12,12:00,2025-12-12T12:00:00Z,Chonburi,Kanchanaburi,0:0,1:1,1,1,2,D,74,"74,76"
+thai1,Thai League 1,Thailand,2025-2026,2025-12-13,11:30,2025-12-13T11:30:00Z,Uthai Thani,Prachuap,1:0,4:0,4,0,4,H,13,"13,55,68,80"
+thai1,Thai League 1,Thailand,2025-2026,2025-12-13,11:00,2025-12-13T11:00:00Z,Sukhothai,Nakhon Ratchasima FC,0:0,2:1,2,1,3,H,69,"69,73,87"
+thai1,Thai League 1,Thailand,2025-2026,2025-12-13,12:00,2025-12-13T12:00:00Z,Chiangrai Utd,Lamphun Warrior,1:0,1:1,1,1,2,D,48,"48,68"
+thai1,Thai League 1,Thailand,2025-2026,2025-12-14,11:00,2025-12-14T11:00:00Z,Ayutthaya Utd,Bangkok Utd,0:1,3:1,3,1,4,H,43,"43,47,66,102"
+thai1,Thai League 1,Thailand,2025-2026,2025-12-14,11:30,2025-12-14T11:30:00Z,Buriram,Port FC,0:0,1:0,1,0,1,H,91,91
+thai1,Thai League 1,Thailand,2025-2026,2025-12-14,12:00,2025-12-14T12:00:00Z,Pathum United,Muang Thong Utd,2:0,3:0,3,0,3,H,20,"20,41,65"
+thai1,Thai League 1,Thailand,2025-2026,2025-12-16,12:00,2025-12-16T12:00:00Z,Rayong FC,Ratchaburi,0:2,2:4,2,4,6,A,18,"18,46,63,65,73,80"
+thai1,Thai League 1,Thailand,2025-2026,2025-12-24,11:00,2025-12-24T11:00:00Z,Sukhothai,Buriram,0:0,0:1,0,1,1,A,61,61
+thai1,Thai League 1,Thailand,2025-2026,2025-12-24,12:00,2025-12-24T12:00:00Z,Pathum United,Kanchanaburi,1:0,2:1,2,1,3,H,23,"23,52,72"
+thai1,Thai League 1,Thailand,2025-2026,2025-12-24,11:00,2025-12-24T11:00:00Z,Ratchaburi,Chiangrai Utd,1:0,1:2,1,2,3,A,30,"30,84,95"
+thai1,Thai League 1,Thailand,2025-2026,2026-01-04,11:00,2026-01-04T11:00:00Z,Prachuap,Buriram,0:0,1:1,1,1,2,D,46,"46,78"
+thai1,Thai League 1,Thailand,2025-2026,2026-01-09,12:00,2026-01-09T12:00:00Z,Uthai Thani,Buriram,0:1,0:1,0,1,1,A,7,7
+thai1,Thai League 1,Thailand,2025-2026,2026-01-10,12:00,2026-01-10T12:00:00Z,Bangkok Utd,Kanchanaburi,0:1,1:1,1,1,2,D,29,"29,55"
+thai1,Thai League 1,Thailand,2025-2026,2026-01-10,11:00,2026-01-10T11:00:00Z,Lamphun Warrior,Pathum United,0:1,1:1,1,1,2,D,31,"31,87"
+thai1,Thai League 1,Thailand,2025-2026,2026-01-10,12:30,2026-01-10T12:30:00Z,Prachuap,Chiangrai Utd,0:2,3:2,3,2,5,H,42,"42,45,64,82,89"
+thai1,Thai League 1,Thailand,2025-2026,2026-01-10,11:30,2026-01-10T11:30:00Z,Port FC,Sukhothai,3:0,5:0,5,0,5,H,10,"10,17,21,85,96"
+thai1,Thai League 1,Thailand,2025-2026,2026-01-11,11:00,2026-01-11T11:00:00Z,Muang Thong Utd,Ayutthaya Utd,0:0,0:1,0,1,1,A,56,56
+thai1,Thai League 1,Thailand,2025-2026,2026-01-11,12:00,2026-01-11T12:00:00Z,Ratchaburi,Chonburi,0:0,1:0,1,0,1,H,51,51
+thai1,Thai League 1,Thailand,2025-2026,2026-01-17,11:30,2026-01-17T11:30:00Z,Chonburi,Lamphun Warrior,0:0,1:0,1,0,1,H,64,64
+thai1,Thai League 1,Thailand,2025-2026,2026-01-17,12:30,2026-01-17T12:30:00Z,Kanchanaburi,Muang Thong Utd,1:0,3:0,3,0,3,H,25,"25,53,89"
+thai1,Thai League 1,Thailand,2025-2026,2026-01-17,11:00,2026-01-17T11:00:00Z,Ayutthaya Utd,Uthai Thani,0:1,0:1,0,1,1,A,14,14
+thai1,Thai League 1,Thailand,2025-2026,2026-01-17,12:00,2026-01-17T12:00:00Z,Sukhothai,Prachuap,0:0,0:0,0,0,0,D,,
+thai1,Thai League 1,Thailand,2025-2026,2026-01-18,11:30,2026-01-18T11:30:00Z,Ratchaburi,Nakhon Ratchasima FC,1:0,1:0,1,0,1,H,39,39
+thai1,Thai League 1,Thailand,2025-2026,2026-01-18,12:00,2026-01-18T12:00:00Z,Pathum United,Bangkok Utd,0:0,0:1,0,1,1,A,54,54
+thai1,Thai League 1,Thailand,2025-2026,2026-01-18,11:30,2026-01-18T11:30:00Z,Rayong FC,Port FC,4:2,5:2,5,2,7,H,6,"6,16,30,32,34,43,96"
+thai1,Thai League 1,Thailand,2025-2026,2026-01-18,11:00,2026-01-18T11:00:00Z,Buriram,Chiangrai Utd,4:1,8:1,8,1,9,H,16,"16,28,31,33,47,72,82,85,89"
+thai1,Thai League 1,Thailand,2025-2026,2026-01-24,11:30,2026-01-24T11:30:00Z,Bangkok Utd,Chonburi,0:0,1:0,1,0,1,H,49,49
+thai1,Thai League 1,Thailand,2025-2026,2026-01-24,12:00,2026-01-24T12:00:00Z,Chiangrai Utd,Ayutthaya Utd,0:0,0:0,0,0,0,D,,
+thai1,Thai League 1,Thailand,2025-2026,2026-01-24,12:30,2026-01-24T12:30:00Z,Port FC,Ratchaburi,2:0,2:1,2,1,3,H,1,"1,33,52"
+thai1,Thai League 1,Thailand,2025-2026,2026-01-25,11:00,2026-01-25T11:00:00Z,Nakhon Ratchasima FC,Kanchanaburi,1:0,3:0,3,0,3,H,12,"12,49,88"
+thai1,Thai League 1,Thailand,2025-2026,2026-01-25,12:00,2026-01-25T12:00:00Z,Muang Thong Utd,Rayong FC,0:1,1:3,1,3,4,A,12,"12,60,87,92"
+thai1,Thai League 1,Thailand,2025-2026,2026-01-25,11:00,2026-01-25T11:00:00Z,Lamphun Warrior,Sukhothai,0:0,3:0,3,0,3,H,58,"58,60,78"
+thai1,Thai League 1,Thailand,2025-2026,2026-01-25,11:30,2026-01-25T11:30:00Z,Pathum United,Uthai Thani,3:0,4:0,4,0,4,H,6,"6,13,24,86"
+thai1,Thai League 1,Thailand,2025-2026,2026-01-31,12:00,2026-01-31T12:00:00Z,Chonburi,Port FC,1:2,3:2,3,2,5,H,9,"9,23,41,53,96"
+thai1,Thai League 1,Thailand,2025-2026,2026-01-31,11:30,2026-01-31T11:30:00Z,Kanchanaburi,Prachuap,0:0,0:0,0,0,0,D,,
+thai1,Thai League 1,Thailand,2025-2026,2026-01-31,11:00,2026-01-31T11:00:00Z,Pathum United,Chiangrai Utd,1:0,2:2,2,2,4,D,47,"47,50,75,85"
+thai1,Thai League 1,Thailand,2025-2026,2026-01-31,12:30,2026-01-31T12:30:00Z,Ayutthaya Utd,Rayong FC,0:0,1:0,1,0,1,H,72,72
+thai1,Thai League 1,Thailand,2025-2026,2026-02-01,12:00,2026-02-01T12:00:00Z,Buriram,Bangkok Utd,0:1,0:2,0,2,2,A,8,"8,88"
+thai1,Thai League 1,Thailand,2025-2026,2026-02-01,11:00,2026-02-01T11:00:00Z,Nakhon Ratchasima FC,Lamphun Warrior,0:1,0:1,0,1,1,A,42,42
+thai1,Thai League 1,Thailand,2025-2026,2026-02-01,11:30,2026-02-01T11:30:00Z,Sukhothai,Uthai Thani,0:0,1:1,1,1,2,D,56,"56,77"
+thai1,Thai League 1,Thailand,2025-2026,2026-02-01,11:30,2026-02-01T11:30:00Z,Ratchaburi,Muang Thong Utd,1:1,3:2,3,2,5,H,23,"23,51,53,66,90"
+thai1,Thai League 1,Thailand,2025-2026,2026-02-09,11:30,2026-02-09T11:30:00Z,Lamphun Warrior,Kanchanaburi,1:0,1:1,1,1,2,D,44,"44,74"
+thai1,Thai League 1,Thailand,2025-2026,2026-02-13,12:00,2026-02-13T12:00:00Z,Chonburi,Uthai Thani,1:0,1:1,1,1,2,D,39,"39,87"
+thai1,Thai League 1,Thailand,2025-2026,2026-02-14,11:00,2026-02-14T11:00:00Z,Ratchaburi,Prachuap,0:1,1:1,1,1,2,D,34,"34,56"
+thai1,Thai League 1,Thailand,2025-2026,2026-02-14,12:00,2026-02-14T12:00:00Z,Pathum United,Buriram,1:2,1:3,1,3,4,A,4,"4,32,36,76"
+thai1,Thai League 1,Thailand,2025-2026,2026-02-14,11:00,2026-02-14T11:00:00Z,Kanchanaburi,Port FC,0:2,1:4,1,4,5,A,36,"36,40,53,77,82"
+thai1,Thai League 1,Thailand,2025-2026,2026-02-14,11:30,2026-02-14T11:30:00Z,Sukhothai,Ayutthaya Utd,1:0,1:1,1,1,2,D,6,"6,59"
+thai1,Thai League 1,Thailand,2025-2026,2026-02-15,12:00,2026-02-15T12:00:00Z,Rayong FC,Chiangrai Utd,0:1,1:1,1,1,2,D,33,"33,88"
+thai1,Thai League 1,Thailand,2025-2026,2026-02-15,11:00,2026-02-15T11:00:00Z,Muang Thong Utd,Lamphun Warrior,0:0,1:1,1,1,2,D,82,"82,88"
+thai1,Thai League 1,Thailand,2025-2026,2026-02-20,12:00,2026-02-20T12:00:00Z,Prachuap,Rayong FC,2:0,2:0,2,0,2,H,14,"14,45"
+thai1,Thai League 1,Thailand,2025-2026,2026-02-21,11:30,2026-02-21T11:30:00Z,Buriram,Sukhothai,2:0,6:0,6,0,6,H,5,"5,34,48,86,91,92"
+thai1,Thai League 1,Thailand,2025-2026,2026-02-21,11:00,2026-02-21T11:00:00Z,Chiangrai Utd,Chonburi,0:1,1:3,1,3,4,A,37,"37,58,61,62"
+thai1,Thai League 1,Thailand,2025-2026,2026-02-21,12:00,2026-02-21T12:00:00Z,Uthai Thani,Kanchanaburi,0:1,2:1,2,1,3,H,41,"41,58,96"
+thai1,Thai League 1,Thailand,2025-2026,2026-02-21,12:30,2026-02-21T12:30:00Z,Port FC,Nakhon Ratchasima FC,1:0,2:0,2,0,2,H,13,"13,82"
+thai1,Thai League 1,Thailand,2025-2026,2026-02-22,12:00,2026-02-22T12:00:00Z,Bangkok Utd,Muang Thong Utd,1:0,2:0,2,0,2,H,3,"3,47"
+thai1,Thai League 1,Thailand,2025-2026,2026-02-22,11:00,2026-02-22T11:00:00Z,Ayutthaya Utd,Pathum United,0:0,0:2,0,2,2,A,49,"49,63"
+thai1,Thai League 1,Thailand,2025-2026,2026-02-25,11:30,2026-02-25T11:30:00Z,Nakhon Ratchasima FC,Rayong FC,1:0,2:1,2,1,3,H,7,"7,54,74"
+thai1,Thai League 1,Thailand,2025-2026,2026-02-28,11:00,2026-02-28T11:00:00Z,Chonburi,Ayutthaya Utd,0:1,0:1,0,1,1,A,37,37
+thai1,Thai League 1,Thailand,2025-2026,2026-02-28,11:30,2026-02-28T11:30:00Z,Lamphun Warrior,Bangkok Utd,1:0,1:1,1,1,2,D,12,"12,98"
+thai1,Thai League 1,Thailand,2025-2026,2026-02-28,12:00,2026-02-28T12:00:00Z,Ratchaburi,Uthai Thani,2:0,3:1,3,1,4,H,3,"3,31,64,97"
+thai1,Thai League 1,Thailand,2025-2026,2026-03-01,11:30,2026-03-01T11:30:00Z,Nakhon Ratchasima FC,Prachuap,0:0,1:2,1,2,3,A,62,"62,77,98"
+thai1,Thai League 1,Thailand,2025-2026,2026-03-01,11:00,2026-03-01T11:00:00Z,Kanchanaburi,Chiangrai Utd,0:2,0:4,0,4,4,A,17,"17,37,70,91"
+thai1,Thai League 1,Thailand,2025-2026,2026-03-01,12:00,2026-03-01T12:00:00Z,Muang Thong Utd,Port FC,0:0,0:0,0,0,0,D,,
+thai1,Thai League 1,Thailand,2025-2026,2026-03-01,11:30,2026-03-01T11:30:00Z,Pathum United,Sukhothai,2:1,2:1,2,1,3,H,6,"6,23,48"
+thai1,Thai League 1,Thailand,2025-2026,2026-03-06,12:00,2026-03-06T12:00:00Z,Port FC,Lamphun Warrior,3:0,3:0,3,0,3,H,4,"4,11,23"
+thai1,Thai League 1,Thailand,2025-2026,2026-03-07,11:30,2026-03-07T11:30:00Z,Ayutthaya Utd,Kanchanaburi,0:1,0:2,0,2,2,A,6,"6,75"
+thai1,Thai League 1,Thailand,2025-2026,2026-03-07,11:00,2026-03-07T11:00:00Z,Sukhothai,Rayong FC,0:1,2:1,2,1,3,H,37,"37,54,67"
+thai1,Thai League 1,Thailand,2025-2026,2026-03-07,12:00,2026-03-07T12:00:00Z,Prachuap,Muang Thong Utd,2:0,2:1,2,1,3,H,8,"8,35,82"
+thai1,Thai League 1,Thailand,2025-2026,2026-03-07,12:30,2026-03-07T12:30:00Z,Nakhon Ratchasima FC,Buriram,0:2,0:3,0,3,3,A,12,"12,37,60"
+thai1,Thai League 1,Thailand,2025-2026,2026-03-08,12:00,2026-03-08T12:00:00Z,Pathum United,Chonburi,1:1,2:3,2,3,5,A,19,"19,33,57,75,93"
+thai1,Thai League 1,Thailand,2025-2026,2026-03-13,12:00,2026-03-13T12:00:00Z,Nakhon Ratchasima FC,Chiangrai Utd,1:1,1:1,1,1,2,D,4,"4,47"
+thai1,Thai League 1,Thailand,2025-2026,2026-03-14,12:00,2026-03-14T12:00:00Z,Rayong FC,Pathum United,0:1,1:1,1,1,2,D,21,"21,48"
+thai1,Thai League 1,Thailand,2025-2026,2026-03-14,11:00,2026-03-14T11:00:00Z,Buriram,Chonburi,3:0,5:0,5,0,5,H,16,"16,33,47,48,93"
+thai1,Thai League 1,Thailand,2025-2026,2026-03-14,11:30,2026-03-14T11:30:00Z,Muang Thong Utd,Uthai Thani,1:0,1:0,1,0,1,H,7,7
+thai1,Thai League 1,Thailand,2025-2026,2026-03-14,12:30,2026-03-14T12:30:00Z,Lamphun Warrior,Prachuap,1:0,1:1,1,1,2,D,32,"32,70"
+thai1,Thai League 1,Thailand,2025-2026,2026-03-15,11:00,2026-03-15T11:00:00Z,Bangkok Utd,Port FC,1:0,1:1,1,1,2,D,49,"49,94"
+thai1,Thai League 1,Thailand,2025-2026,2026-03-15,12:00,2026-03-15T12:00:00Z,Ratchaburi,Ayutthaya Utd,0:1,1:2,1,2,3,A,36,"36,55,83"
+thai1,Thai League 1,Thailand,2025-2026,2026-03-15,11:30,2026-03-15T11:30:00Z,Kanchanaburi,Sukhothai,0:0,1:0,1,0,1,H,51,51
+thai1,Thai League 1,Thailand,2025-2026,2026-03-21,11:30,2026-03-21T11:30:00Z,Chonburi,Sukhothai,2:0,2:0,2,0,2,H,38,"38,43"
+thai1,Thai League 1,Thailand,2025-2026,2026-03-21,12:30,2026-03-21T12:30:00Z,Rayong FC,Kanchanaburi,1:0,2:1,2,1,3,H,21,"21,48,68"
+thai1,Thai League 1,Thailand,2025-2026,2026-03-21,12:00,2026-03-21T12:00:00Z,Uthai Thani,Lamphun Warrior,0:0,0:0,0,0,0,D,,
+thai1,Thai League 1,Thailand,2025-2026,2026-03-21,11:00,2026-03-21T11:00:00Z,Ayutthaya Utd,Nakhon Ratchasima FC,0:1,0:1,0,1,1,A,20,20
+thai1,Thai League 1,Thailand,2025-2026,2026-03-22,11:00,2026-03-22T11:00:00Z,Chiangrai Utd,Port FC,0:1,1:2,1,2,3,A,8,"8,70,91"
+thai1,Thai League 1,Thailand,2025-2026,2026-03-22,11:30,2026-03-22T11:30:00Z,Pathum United,Ratchaburi,1:2,2:2,2,2,4,D,8,"8,27,42,60"
+thai1,Thai League 1,Thailand,2025-2026,2026-03-22,11:30,2026-03-22T11:30:00Z,Prachuap,Bangkok Utd,0:0,0:0,0,0,0,D,,
+thai1,Thai League 1,Thailand,2025-2026,2026-03-22,12:00,2026-03-22T12:00:00Z,Buriram,Muang Thong Utd,2:1,2:1,2,1,3,H,12,"12,33,44"
+thai1,Thai League 1,Thailand,2025-2026,2026-04-03,11:00,2026-04-03T11:00:00Z,Bangkok Utd,Sukhothai,1:0,2:0,2,0,2,H,14,"14,57"
+thai1,Thai League 1,Thailand,2025-2026,2026-04-04,11:00,2026-04-04T11:00:00Z,Kanchanaburi,Pathum United,0:1,0:2,0,2,2,A,23,"23,70"
+thai1,Thai League 1,Thailand,2025-2026,2026-04-04,12:30,2026-04-04T12:30:00Z,Port FC,Prachuap,2:0,3:0,3,0,3,H,28,"28,31,96"
+thai1,Thai League 1,Thailand,2025-2026,2026-04-04,12:00,2026-04-04T12:00:00Z,Ratchaburi,Buriram,1:1,2:2,2,2,4,D,8,"8,21,48,88"
+thai1,Thai League 1,Thailand,2025-2026,2026-04-05,12:00,2026-04-05T12:00:00Z,Nakhon Ratchasima FC,Uthai Thani,0:0,0:0,0,0,0,D,,
+thai1,Thai League 1,Thailand,2025-2026,2026-04-05,11:30,2026-04-05T11:30:00Z,Chonburi,Rayong FC,1:1,4:1,4,1,5,H,4,"4,48,60,63,84"
+thai1,Thai League 1,Thailand,2025-2026,2026-04-05,11:30,2026-04-05T11:30:00Z,Lamphun Warrior,Ayutthaya Utd,1:0,2:0,2,0,2,H,20,"20,51"
+thai1,Thai League 1,Thailand,2025-2026,2026-04-05,11:00,2026-04-05T11:00:00Z,Muang Thong Utd,Chiangrai Utd,0:1,2:1,2,1,3,H,12,"12,71,75"
+thai1,Thai League 1,Thailand,2025-2026,2026-04-11,11:30,2026-04-11T11:30:00Z,Nakhon Ratchasima FC,Bangkok Utd,0:0,1:0,1,0,1,H,77,77
+thai1,Thai League 1,Thailand,2025-2026,2026-04-11,11:00,2026-04-11T11:00:00Z,Lamphun Warrior,Ratchaburi,1:1,1:2,1,2,3,A,20,"20,23,98"
+thai1,Thai League 1,Thailand,2025-2026,2026-04-11,12:30,2026-04-11T12:30:00Z,Chiangrai Utd,Sukhothai,0:1,1:1,1,1,2,D,3,"3,92"
+thai1,Thai League 1,Thailand,2025-2026,2026-04-12,12:00,2026-04-12T12:00:00Z,Buriram,Ayutthaya Utd,1:0,2:0,2,0,2,H,11,"11,95"
+thai1,Thai League 1,Thailand,2025-2026,2026-04-18,11:00,2026-04-18T11:00:00Z,Bangkok Utd,Ratchaburi,0:2,1:4,1,4,5,A,3,"3,15,65,92,96"
+thai1,Thai League 1,Thailand,2025-2026,2026-04-18,12:00,2026-04-18T12:00:00Z,Uthai Thani,Rayong FC,3:1,4:1,4,1,5,H,15,"15,17,24,31,46"
+thai1,Thai League 1,Thailand,2025-2026,2026-04-18,11:00,2026-04-18T11:00:00Z,Prachuap,Chonburi,1:0,2:0,2,0,2,H,28,"28,94"
+thai1,Thai League 1,Thailand,2025-2026,2026-04-18,11:30,2026-04-18T11:30:00Z,Muang Thong Utd,Nakhon Ratchasima FC,0:0,2:1,2,1,3,H,48,"48,81,99"
+thai1,Thai League 1,Thailand,2025-2026,2026-04-19,12:00,2026-04-19T12:00:00Z,Port FC,Pathum United,0:0,0:0,0,0,0,D,,
+thai1,Thai League 1,Thailand,2025-2026,2026-04-24,12:00,2026-04-24T12:00:00Z,Sukhothai,Ratchaburi,1:0,1:2,1,2,3,A,38,"38,59,71"
+thai1,Thai League 1,Thailand,2025-2026,2026-04-25,11:30,2026-04-25T11:30:00Z,Pathum United,Nakhon Ratchasima FC,0:0,1:0,1,0,1,H,83,83
+thai1,Thai League 1,Thailand,2025-2026,2026-04-25,11:00,2026-04-25T11:00:00Z,Chiangrai Utd,Bangkok Utd,2:0,2:0,2,0,2,H,41,"41,48"
+thai1,Thai League 1,Thailand,2025-2026,2026-04-25,12:00,2026-04-25T12:00:00Z,Uthai Thani,Port FC,0:0,0:1,0,1,1,A,56,56
+thai1,Thai League 1,Thailand,2025-2026,2026-04-26,11:30,2026-04-26T11:30:00Z,Chonburi,Muang Thong Utd,0:0,0:0,0,0,0,D,,
+thai1,Thai League 1,Thailand,2025-2026,2026-04-26,11:00,2026-04-26T11:00:00Z,Rayong FC,Lamphun Warrior,0:1,1:1,1,1,2,D,35,"35,79"
+thai1,Thai League 1,Thailand,2025-2026,2026-04-26,11:30,2026-04-26T11:30:00Z,Kanchanaburi,Buriram,1:0,1:3,1,3,4,A,23,"23,47,73,79"
+thai1,Thai League 1,Thailand,2025-2026,2026-04-26,12:00,2026-04-26T12:00:00Z,Ayutthaya Utd,Prachuap,1:0,1:3,1,3,4,A,39,"39,51,74,86"
+thai1,Thai League 1,Thailand,2025-2026,2026-04-29,11:00,2026-04-29T11:00:00Z,Chiangrai Utd,Ratchaburi,0:0,1:0,1,0,1,H,62,62
+thai1,Thai League 1,Thailand,2025-2026,2026-04-29,12:00,2026-04-29T12:00:00Z,Rayong FC,Buriram,1:0,3:0,3,0,3,H,38,"38,50,57"
+thai1,Thai League 1,Thailand,2025-2026,2026-04-29,11:30,2026-04-29T11:30:00Z,Uthai Thani,Bangkok Utd,1:0,1:1,1,1,2,D,43,"43,80"
+thai1,Thai League 1,Thailand,2025-2026,2026-05-01,12:00,2026-05-01T12:00:00Z,Muang Thong Utd,Pathum United,0:1,1:1,1,1,2,D,21,"21,64"
+thai1,Thai League 1,Thailand,2025-2026,2026-05-02,12:30,2026-05-02T12:30:00Z,Port FC,Buriram,3:0,3:1,3,1,4,H,4,"4,22,48,95"
+thai1,Thai League 1,Thailand,2025-2026,2026-05-02,11:30,2026-05-02T11:30:00Z,Bangkok Utd,Ayutthaya Utd,0:0,4:1,4,1,5,H,49,"49,58,85,88,95"
+thai1,Thai League 1,Thailand,2025-2026,2026-05-02,12:00,2026-05-02T12:00:00Z,Kanchanaburi,Chonburi,0:1,2:2,2,2,4,D,40,"40,62,84,95"
+thai1,Thai League 1,Thailand,2025-2026,2026-05-02,11:00,2026-05-02T11:00:00Z,Nakhon Ratchasima FC,Sukhothai,0:0,1:0,1,0,1,H,80,80
+thai1,Thai League 1,Thailand,2025-2026,2026-05-03,11:30,2026-05-03T11:30:00Z,Ratchaburi,Rayong FC,3:0,6:1,6,1,7,H,4,"4,10,46,59,72,80,85"
+thai1,Thai League 1,Thailand,2025-2026,2026-05-03,11:00,2026-05-03T11:00:00Z,Prachuap,Uthai Thani,1:0,2:0,2,0,2,H,11,"11,68"
+thai1,Thai League 1,Thailand,2025-2026,2026-05-03,12:00,2026-05-03T12:00:00Z,Lamphun Warrior,Chiangrai Utd,0:0,0:0,0,0,0,D,,
+thai1,Thai League 1,Thailand,2025-2026,2026-05-10,11:00,2026-05-10T11:00:00Z,Sukhothai,Muang Thong Utd,1:0,3:0,3,0,3,H,35,"35,57,66"
+thai1,Thai League 1,Thailand,2025-2026,2026-05-10,11:00,2026-05-10T11:00:00Z,Ayutthaya Utd,Port FC,0:1,1:4,1,4,5,A,7,"7,49,62,68,75"
+thai1,Thai League 1,Thailand,2025-2026,2026-05-10,11:00,2026-05-10T11:00:00Z,Kanchanaburi,Ratchaburi,0:0,0:1,0,1,1,A,94,94
+thai1,Thai League 1,Thailand,2025-2026,2026-05-10,11:00,2026-05-10T11:00:00Z,Pathum United,Prachuap,2:0,3:0,3,0,3,H,1,"1,50,94"
+thai1,Thai League 1,Thailand,2025-2026,2026-05-10,11:00,2026-05-10T11:00:00Z,Rayong FC,Bangkok Utd,0:1,1:1,1,1,2,D,48,"48,68"
+thai1,Thai League 1,Thailand,2025-2026,2026-05-10,11:00,2026-05-10T11:00:00Z,Chonburi,Nakhon Ratchasima FC,0:0,2:1,2,1,3,H,86,"86,92,94"
+thai1,Thai League 1,Thailand,2025-2026,2026-05-10,11:00,2026-05-10T11:00:00Z,Buriram,Lamphun Warrior,0:0,1:1,1,1,2,D,79,"79,96"
+thai1,Thai League 1,Thailand,2025-2026,2026-05-10,11:00,2026-05-10T11:00:00Z,Chiangrai Utd,Uthai Thani,0:0,1:0,1,0,1,H,69,69

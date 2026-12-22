@@ -1,0 +1,1661 @@
+league,league_name,country,season,match_date,time,kickoff_utc,home_team,away_team,ht_result,ft_result,home_goals,away_goals,total_goals,result,first_goal_time,all_goal_times
+cha,Championship,England,2023-2024,2023-08-04,19:00,2023-08-04T19:00:00Z,Sheffield Wed,Southampton,0:1,1:2,1,2,3,A,8,"8,54,87"
+cha,Championship,England,2023-2024,2023-08-05,14:00,2023-08-05T14:00:00Z,Middlesbrough,Millwall,0:0,0:1,0,1,1,A,79,79
+cha,Championship,England,2023-2024,2023-08-05,14:00,2023-08-05T14:00:00Z,Watford,QPR,4:0,4:0,4,0,4,H,1,"1,20,38,43"
+cha,Championship,England,2023-2024,2023-08-05,14:00,2023-08-05T14:00:00Z,Swansea,Birmingham,0:1,1:1,1,1,2,D,45,"45,76"
+cha,Championship,England,2023-2024,2023-08-05,14:00,2023-08-05T14:00:00Z,Stoke,Rotherham,3:0,4:1,4,1,5,H,5,"5,46,48,53,90"
+cha,Championship,England,2023-2024,2023-08-05,14:00,2023-08-05T14:00:00Z,Plymouth,Huddersfield,1:1,3:1,3,1,4,H,6,"6,51,73,76"
+cha,Championship,England,2023-2024,2023-08-05,14:00,2023-08-05T14:00:00Z,Norwich,Hull,1:1,2:1,2,1,3,H,17,"17,48,96"
+cha,Championship,England,2023-2024,2023-08-05,14:00,2023-08-05T14:00:00Z,Bristol City,Preston,0:0,1:1,1,1,2,D,47,"47,86"
+cha,Championship,England,2023-2024,2023-08-05,14:00,2023-08-05T14:00:00Z,Blackburn,West Brom,2:0,2:1,2,1,3,H,20,"20,22,50"
+cha,Championship,England,2023-2024,2023-08-06,13:30,2023-08-06T13:30:00Z,Leeds,Cardiff,0:2,2:2,2,2,4,D,23,"23,39,49,95"
+cha,Championship,England,2023-2024,2023-08-06,16:00,2023-08-06T16:00:00Z,Sunderland,Ipswich,0:1,1:2,1,2,3,A,46,"46,53,86"
+cha,Championship,England,2023-2024,2023-08-06,11:00,2023-08-06T11:00:00Z,Leicester,Coventry,0:0,2:1,2,1,3,H,47,"47,77,87"
+cha,Championship,England,2023-2024,2023-08-12,14:00,2023-08-12T14:00:00Z,Hull,Sheffield Wed,1:1,4:2,4,2,6,H,36,"36,50,58,70,85,94"
+cha,Championship,England,2023-2024,2023-08-12,14:00,2023-08-12T14:00:00Z,Ipswich,Stoke,1:0,2:0,2,0,2,H,23,"23,81"
+cha,Championship,England,2023-2024,2023-08-12,14:00,2023-08-12T14:00:00Z,Millwall,Bristol City,0:0,0:1,0,1,1,A,94,94
+cha,Championship,England,2023-2024,2023-08-12,14:00,2023-08-12T14:00:00Z,Preston,Sunderland,1:1,2:1,2,1,3,H,25,"25,31,59"
+cha,Championship,England,2023-2024,2023-08-12,14:00,2023-08-12T14:00:00Z,Rotherham,Blackburn,1:0,2:2,2,2,4,D,23,"23,48,75,78"
+cha,Championship,England,2023-2024,2023-08-12,14:00,2023-08-12T14:00:00Z,Southampton,Norwich,2:3,4:4,4,4,8,D,7,"7,17,21,23,47,57,84,97"
+cha,Championship,England,2023-2024,2023-08-12,14:00,2023-08-12T14:00:00Z,Watford,Plymouth,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2023-2024,2023-08-12,14:00,2023-08-12T14:00:00Z,West Brom,Swansea,1:0,3:2,3,2,5,H,18,"18,50,64,74,80"
+cha,Championship,England,2023-2024,2023-08-12,14:00,2023-08-12T14:00:00Z,Birmingham,Leeds,0:0,1:0,1,0,1,H,91,91
+cha,Championship,England,2023-2024,2023-08-12,14:00,2023-08-12T14:00:00Z,Cardiff,QPR,0:1,1:2,1,2,3,A,34,"34,65,78"
+cha,Championship,England,2023-2024,2023-08-12,11:30,2023-08-12T11:30:00Z,Coventry,Middlesbrough,1:0,3:0,3,0,3,H,11,"11,70,91"
+cha,Championship,England,2023-2024,2023-08-12,14:00,2023-08-12T14:00:00Z,Huddersfield,Leicester,0:0,0:1,0,1,1,A,73,73
+cha,Championship,England,2023-2024,2023-08-18,19:00,2023-08-18T19:00:00Z,Leeds,West Brom,0:0,1:1,1,1,2,D,52,"52,72"
+cha,Championship,England,2023-2024,2023-08-19,14:00,2023-08-19T14:00:00Z,QPR,Ipswich,0:0,0:1,0,1,1,A,75,75
+cha,Championship,England,2023-2024,2023-08-19,14:00,2023-08-19T14:00:00Z,Blackburn,Hull,0:0,1:2,1,2,3,A,74,"74,81,88"
+cha,Championship,England,2023-2024,2023-08-19,14:00,2023-08-19T14:00:00Z,Bristol City,Birmingham,0:1,0:2,0,2,2,A,48,"48,84"
+cha,Championship,England,2023-2024,2023-08-19,14:00,2023-08-19T14:00:00Z,Leicester,Cardiff,1:1,2:1,2,1,3,H,36,"36,46,92"
+cha,Championship,England,2023-2024,2023-08-19,14:00,2023-08-19T14:00:00Z,Swansea,Coventry,1:1,1:1,1,1,2,D,39,"39,41"
+cha,Championship,England,2023-2024,2023-08-19,14:00,2023-08-19T14:00:00Z,Sunderland,Rotherham,1:1,2:1,2,1,3,H,20,"20,22,52"
+cha,Championship,England,2023-2024,2023-08-19,14:00,2023-08-19T14:00:00Z,Stoke,Watford,0:0,1:0,1,0,1,H,53,53
+cha,Championship,England,2023-2024,2023-08-19,11:30,2023-08-19T11:30:00Z,Plymouth,Southampton,0:0,1:2,1,2,3,A,49,"49,51,94"
+cha,Championship,England,2023-2024,2023-08-19,14:00,2023-08-19T14:00:00Z,Sheffield Wed,Preston,0:0,0:1,0,1,1,A,49,49
+cha,Championship,England,2023-2024,2023-08-19,14:00,2023-08-19T14:00:00Z,Middlesbrough,Huddersfield,0:0,1:1,1,1,2,D,47,"47,61"
+cha,Championship,England,2023-2024,2023-08-20,11:00,2023-08-20T11:00:00Z,Norwich,Millwall,1:0,3:1,3,1,4,H,25,"25,49,56,91"
+cha,Championship,England,2023-2024,2023-08-25,18:30,2023-08-25T18:30:00Z,Hull,Bristol City,1:0,1:1,1,1,2,D,17,"17,62"
+cha,Championship,England,2023-2024,2023-08-26,14:00,2023-08-26T14:00:00Z,Birmingham,Plymouth,1:0,2:1,2,1,3,H,8,"8,60,95"
+cha,Championship,England,2023-2024,2023-08-26,14:00,2023-08-26T14:00:00Z,Millwall,Stoke,1:0,1:0,1,0,1,H,38,38
+cha,Championship,England,2023-2024,2023-08-26,14:00,2023-08-26T14:00:00Z,Rotherham,Leicester,0:1,1:2,1,2,3,A,12,"12,53,84"
+cha,Championship,England,2023-2024,2023-08-26,14:00,2023-08-26T14:00:00Z,Southampton,QPR,1:1,2:1,2,1,3,H,30,"30,32,64"
+cha,Championship,England,2023-2024,2023-08-26,14:00,2023-08-26T14:00:00Z,West Brom,Middlesbrough,2:1,4:2,4,2,6,H,22,"22,28,29,47,85,91"
+cha,Championship,England,2023-2024,2023-08-26,14:00,2023-08-26T14:00:00Z,Ipswich,Leeds,2:3,3:4,3,4,7,A,7,"7,10,14,19,52,75,97"
+cha,Championship,England,2023-2024,2023-08-26,14:00,2023-08-26T14:00:00Z,Cardiff,Sheffield Wed,0:0,2:1,2,1,3,H,48,"48,76,98"
+cha,Championship,England,2023-2024,2023-08-26,14:00,2023-08-26T14:00:00Z,Huddersfield,Norwich,0:2,0:4,0,4,4,A,11,"11,17,48,84"
+cha,Championship,England,2023-2024,2023-08-26,14:00,2023-08-26T14:00:00Z,Coventry,Sunderland,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2023-2024,2023-08-26,14:00,2023-08-26T14:00:00Z,Preston,Swansea,0:1,2:1,2,1,3,H,33,"33,67,79"
+cha,Championship,England,2023-2024,2023-08-27,11:00,2023-08-27T11:00:00Z,Watford,Blackburn,0:0,0:1,0,1,1,A,72,72
+cha,Championship,England,2023-2024,2023-09-02,14:00,2023-09-02T14:00:00Z,Stoke,Preston,0:0,0:2,0,2,2,A,51,"51,57"
+cha,Championship,England,2023-2024,2023-09-02,14:00,2023-09-02T14:00:00Z,Ipswich,Cardiff,0:1,3:2,3,2,5,H,30,"30,52,59,68,78"
+cha,Championship,England,2023-2024,2023-09-02,14:00,2023-09-02T14:00:00Z,Leicester,Hull,0:1,0:1,0,1,1,A,15,15
+cha,Championship,England,2023-2024,2023-09-02,14:00,2023-09-02T14:00:00Z,West Brom,Huddersfield,0:1,1:2,1,2,3,A,33,"33,52,96"
+cha,Championship,England,2023-2024,2023-09-02,11:30,2023-09-02T11:30:00Z,Swansea,Bristol City,1:0,1:2,1,2,3,A,10,"10,48,59"
+cha,Championship,England,2023-2024,2023-09-02,11:30,2023-09-02T11:30:00Z,Sunderland,Southampton,3:0,5:0,5,0,5,H,1,"1,7,45,48,95"
+cha,Championship,England,2023-2024,2023-09-02,14:00,2023-09-02T14:00:00Z,Rotherham,Norwich,2:0,2:1,2,1,3,H,22,"22,40,50"
+cha,Championship,England,2023-2024,2023-09-02,14:00,2023-09-02T14:00:00Z,Plymouth,Blackburn,1:0,3:0,3,0,3,H,27,"27,77,80"
+cha,Championship,England,2023-2024,2023-09-02,14:00,2023-09-02T14:00:00Z,Middlesbrough,QPR,0:1,0:2,0,2,2,A,43,"43,71"
+cha,Championship,England,2023-2024,2023-09-02,14:00,2023-09-02T14:00:00Z,Leeds,Sheffield Wed,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2023-2024,2023-09-02,14:00,2023-09-02T14:00:00Z,Coventry,Watford,1:1,3:3,3,3,6,D,35,"35,41,52,64,79,87"
+cha,Championship,England,2023-2024,2023-09-02,11:30,2023-09-02T11:30:00Z,Birmingham,Millwall,0:1,1:1,1,1,2,D,6,"6,53"
+cha,Championship,England,2023-2024,2023-09-15,18:45,2023-09-15T18:45:00Z,Hull,Coventry,0:1,1:1,1,1,2,D,27,"27,87"
+cha,Championship,England,2023-2024,2023-09-15,19:00,2023-09-15T19:00:00Z,Southampton,Leicester,1:3,1:4,1,4,5,A,1,"1,18,25,48,67"
+cha,Championship,England,2023-2024,2023-09-16,14:00,2023-09-16T14:00:00Z,Blackburn,Middlesbrough,1:0,2:1,2,1,3,H,31,"31,49,55"
+cha,Championship,England,2023-2024,2023-09-16,14:00,2023-09-16T14:00:00Z,Watford,Birmingham,0:0,2:0,2,0,2,H,91,"91,96"
+cha,Championship,England,2023-2024,2023-09-16,14:00,2023-09-16T14:00:00Z,Sheffield Wed,Ipswich,0:1,0:1,0,1,1,A,45,45
+cha,Championship,England,2023-2024,2023-09-16,14:00,2023-09-16T14:00:00Z,QPR,Sunderland,1:1,1:3,1,3,4,A,12,"12,53,57,81"
+cha,Championship,England,2023-2024,2023-09-16,14:00,2023-09-16T14:00:00Z,Preston,Plymouth,2:0,2:1,2,1,3,H,1,"1,25,61"
+cha,Championship,England,2023-2024,2023-09-16,14:00,2023-09-16T14:00:00Z,Norwich,Stoke,1:0,1:0,1,0,1,H,44,44
+cha,Championship,England,2023-2024,2023-09-16,14:00,2023-09-16T14:00:00Z,Huddersfield,Rotherham,1:0,2:0,2,0,2,H,18,"18,70"
+cha,Championship,England,2023-2024,2023-09-16,18:45,2023-09-16T18:45:00Z,Cardiff,Swansea,0:0,2:0,2,0,2,H,71,"71,86"
+cha,Championship,England,2023-2024,2023-09-16,14:00,2023-09-16T14:00:00Z,Bristol City,West Brom,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2023-2024,2023-09-17,11:00,2023-09-17T11:00:00Z,Millwall,Leeds,0:1,0:3,0,3,3,A,15,"15,77,81"
+cha,Championship,England,2023-2024,2023-09-19,18:45,2023-09-19T18:45:00Z,QPR,Swansea,0:1,1:1,1,1,2,D,7,"7,92"
+cha,Championship,England,2023-2024,2023-09-19,18:45,2023-09-19T18:45:00Z,Cardiff,Coventry,1:1,3:2,3,2,5,H,8,"8,35,61,84,96"
+cha,Championship,England,2023-2024,2023-09-19,18:45,2023-09-19T18:45:00Z,Preston,Birmingham,0:0,2:1,2,1,3,H,46,"46,51,67"
+cha,Championship,England,2023-2024,2023-09-19,19:00,2023-09-19T19:00:00Z,Sheffield Wed,Middlesbrough,1:0,1:1,1,1,2,D,38,"38,53"
+cha,Championship,England,2023-2024,2023-09-19,18:45,2023-09-19T18:45:00Z,Bristol City,Plymouth,3:1,4:1,4,1,5,H,3,"3,8,26,33,80"
+cha,Championship,England,2023-2024,2023-09-19,18:45,2023-09-19T18:45:00Z,Southampton,Ipswich,0:1,0:1,0,1,1,A,30,30
+cha,Championship,England,2023-2024,2023-09-20,18:45,2023-09-20T18:45:00Z,Hull,Leeds,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2023-2024,2023-09-20,18:45,2023-09-20T18:45:00Z,Huddersfield,Stoke,1:1,2:2,2,2,4,D,31,"31,33,62,68"
+cha,Championship,England,2023-2024,2023-09-20,18:45,2023-09-20T18:45:00Z,Blackburn,Sunderland,1:2,1:3,1,3,4,A,28,"28,35,46,78"
+cha,Championship,England,2023-2024,2023-09-20,18:45,2023-09-20T18:45:00Z,Watford,West Brom,2:2,2:2,2,2,4,D,3,"3,14,17,23"
+cha,Championship,England,2023-2024,2023-09-20,19:00,2023-09-20T19:00:00Z,Norwich,Leicester,0:1,0:2,0,2,2,A,45,"45,87"
+cha,Championship,England,2023-2024,2023-09-20,18:45,2023-09-20T18:45:00Z,Millwall,Rotherham,1:0,3:0,3,0,3,H,27,"27,58,93"
+cha,Championship,England,2023-2024,2023-09-22,19:00,2023-09-22T19:00:00Z,Birmingham,QPR,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2023-2024,2023-09-23,14:00,2023-09-23T14:00:00Z,Middlesbrough,Southampton,1:1,2:1,2,1,3,H,17,"17,44,66"
+cha,Championship,England,2023-2024,2023-09-23,14:00,2023-09-23T14:00:00Z,Swansea,Sheffield Wed,1:0,3:0,3,0,3,H,28,"28,64,67"
+cha,Championship,England,2023-2024,2023-09-23,14:00,2023-09-23T14:00:00Z,West Brom,Millwall,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2023-2024,2023-09-23,14:00,2023-09-23T14:00:00Z,Ipswich,Blackburn,3:1,4:3,4,3,7,H,4,"4,9,18,25,52,65,79"
+cha,Championship,England,2023-2024,2023-09-23,14:00,2023-09-23T14:00:00Z,Rotherham,Preston,1:1,1:1,1,1,2,D,35,"35,45"
+cha,Championship,England,2023-2024,2023-09-23,14:00,2023-09-23T14:00:00Z,Leeds,Watford,0:0,3:0,3,0,3,H,67,"67,70,89"
+cha,Championship,England,2023-2024,2023-09-23,14:00,2023-09-23T14:00:00Z,Leicester,Bristol City,0:0,1:0,1,0,1,H,67,67
+cha,Championship,England,2023-2024,2023-09-23,14:00,2023-09-23T14:00:00Z,Plymouth,Norwich,4:0,6:2,6,2,8,H,15,"15,35,48,50,59,72,78,97"
+cha,Championship,England,2023-2024,2023-09-24,14:00,2023-09-24T14:00:00Z,Sunderland,Cardiff,0:0,0:1,0,1,1,A,87,87
+cha,Championship,England,2023-2024,2023-09-24,11:00,2023-09-24T11:00:00Z,Stoke,Hull,0:2,1:3,1,3,4,A,30,"30,32,73,77"
+cha,Championship,England,2023-2024,2023-09-25,19:00,2023-09-25T19:00:00Z,Coventry,Huddersfield,1:0,1:1,1,1,2,D,27,"27,94"
+cha,Championship,England,2023-2024,2023-09-29,19:00,2023-09-29T19:00:00Z,Sheffield Wed,Sunderland,0:3,0:3,0,3,3,A,5,"5,8,31"
+cha,Championship,England,2023-2024,2023-09-30,14:00,2023-09-30T14:00:00Z,Preston,West Brom,0:2,0:4,0,4,4,A,4,"4,29,62,87"
+cha,Championship,England,2023-2024,2023-09-30,11:30,2023-09-30T11:30:00Z,Southampton,Leeds,3:0,3:1,3,1,4,H,2,"2,31,35,58"
+cha,Championship,England,2023-2024,2023-09-30,14:00,2023-09-30T14:00:00Z,Bristol City,Stoke,2:1,2:3,2,3,5,A,5,"5,15,20,47,89"
+cha,Championship,England,2023-2024,2023-09-30,14:00,2023-09-30T14:00:00Z,Millwall,Swansea,0:1,0:3,0,3,3,A,23,"23,57,79"
+cha,Championship,England,2023-2024,2023-09-30,14:00,2023-09-30T14:00:00Z,Cardiff,Rotherham,0:0,2:0,2,0,2,H,56,"56,90"
+cha,Championship,England,2023-2024,2023-09-30,14:00,2023-09-30T14:00:00Z,Huddersfield,Ipswich,0:0,1:1,1,1,2,D,61,"61,87"
+cha,Championship,England,2023-2024,2023-09-30,14:00,2023-09-30T14:00:00Z,Hull,Plymouth,1:1,1:1,1,1,2,D,22,"22,44"
+cha,Championship,England,2023-2024,2023-09-30,14:00,2023-09-30T14:00:00Z,Norwich,Birmingham,0:0,2:0,2,0,2,H,55,"55,60"
+cha,Championship,England,2023-2024,2023-09-30,14:00,2023-09-30T14:00:00Z,Watford,Middlesbrough,1:2,2:3,2,3,5,A,5,"5,12,19,52,63"
+cha,Championship,England,2023-2024,2023-09-30,14:00,2023-09-30T14:00:00Z,QPR,Coventry,0:0,1:3,1,3,4,A,56,"56,60,68,90"
+cha,Championship,England,2023-2024,2023-10-01,11:00,2023-10-01T11:00:00Z,Blackburn,Leicester,1:2,1:4,1,4,5,A,4,"4,9,28,82,88"
+cha,Championship,England,2023-2024,2023-10-03,19:00,2023-10-03T19:00:00Z,West Brom,Sheffield Wed,1:0,1:0,1,0,1,H,13,13
+cha,Championship,England,2023-2024,2023-10-03,19:00,2023-10-03T19:00:00Z,Stoke,Southampton,0:1,0:1,0,1,1,A,41,41
+cha,Championship,England,2023-2024,2023-10-03,18:45,2023-10-03T18:45:00Z,Plymouth,Millwall,0:0,0:2,0,2,2,A,59,"59,97"
+cha,Championship,England,2023-2024,2023-10-03,18:45,2023-10-03T18:45:00Z,Middlesbrough,Cardiff,0:0,2:0,2,0,2,H,56,"56,84"
+cha,Championship,England,2023-2024,2023-10-03,18:45,2023-10-03T18:45:00Z,Ipswich,Hull,2:0,3:0,3,0,3,H,5,"5,41,65"
+cha,Championship,England,2023-2024,2023-10-03,18:45,2023-10-03T18:45:00Z,Birmingham,Huddersfield,2:0,4:1,4,1,5,H,3,"3,23,64,92,95"
+cha,Championship,England,2023-2024,2023-10-04,18:45,2023-10-04T18:45:00Z,Leicester,Preston,0:0,3:0,3,0,3,H,60,"60,76,90"
+cha,Championship,England,2023-2024,2023-10-04,18:45,2023-10-04T18:45:00Z,Swansea,Norwich,1:1,2:1,2,1,3,H,3,"3,22,83"
+cha,Championship,England,2023-2024,2023-10-04,18:45,2023-10-04T18:45:00Z,Sunderland,Watford,1:0,2:0,2,0,2,H,43,"43,62"
+cha,Championship,England,2023-2024,2023-10-04,19:00,2023-10-04T19:00:00Z,Rotherham,Bristol City,0:0,1:2,1,2,3,A,81,"81,86,95"
+cha,Championship,England,2023-2024,2023-10-04,18:45,2023-10-04T18:45:00Z,Leeds,QPR,1:0,1:0,1,0,1,H,9,9
+cha,Championship,England,2023-2024,2023-10-04,18:45,2023-10-04T18:45:00Z,Coventry,Blackburn,0:0,1:0,1,0,1,H,85,85
+cha,Championship,England,2023-2024,2023-10-06,19:00,2023-10-06T19:00:00Z,Birmingham,West Brom,2:1,3:1,3,1,4,H,5,"5,23,38,87"
+cha,Championship,England,2023-2024,2023-10-07,14:00,2023-10-07T14:00:00Z,Sheffield Wed,Huddersfield,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2023-2024,2023-10-07,14:00,2023-10-07T14:00:00Z,Cardiff,Watford,1:0,1:1,1,1,2,D,26,"26,54"
+cha,Championship,England,2023-2024,2023-10-07,11:30,2023-10-07T11:30:00Z,Sunderland,Middlesbrough,0:0,0:4,0,4,4,A,58,"58,60,72,90"
+cha,Championship,England,2023-2024,2023-10-07,14:00,2023-10-07T14:00:00Z,Southampton,Rotherham,1:0,1:1,1,1,2,D,2,"2,74"
+cha,Championship,England,2023-2024,2023-10-07,14:00,2023-10-07T14:00:00Z,QPR,Blackburn,0:2,0:4,0,4,4,A,19,"19,23,59,66"
+cha,Championship,England,2023-2024,2023-10-07,14:00,2023-10-07T14:00:00Z,Plymouth,Swansea,1:0,1:3,1,3,4,A,18,"18,56,68,90"
+cha,Championship,England,2023-2024,2023-10-07,14:00,2023-10-07T14:00:00Z,Millwall,Hull,1:2,2:2,2,2,4,D,8,"8,25,30,54"
+cha,Championship,England,2023-2024,2023-10-07,14:00,2023-10-07T14:00:00Z,Leicester,Stoke,1:0,2:0,2,0,2,H,24,"24,79"
+cha,Championship,England,2023-2024,2023-10-07,14:00,2023-10-07T14:00:00Z,Leeds,Bristol City,1:1,2:1,2,1,3,H,37,"37,49,53"
+cha,Championship,England,2023-2024,2023-10-07,14:00,2023-10-07T14:00:00Z,Ipswich,Preston,3:1,4:2,4,2,6,H,18,"18,27,35,46,52,78"
+cha,Championship,England,2023-2024,2023-10-07,14:00,2023-10-07T14:00:00Z,Coventry,Norwich,0:1,1:1,1,1,2,D,41,"41,88"
+cha,Championship,England,2023-2024,2023-10-21,14:00,2023-10-21T14:00:00Z,Stoke,Sunderland,1:1,2:1,2,1,3,H,7,"7,10,47"
+cha,Championship,England,2023-2024,2023-10-21,14:00,2023-10-21T14:00:00Z,Norwich,Leeds,2:0,2:3,2,3,5,A,4,"4,43,63,77,85"
+cha,Championship,England,2023-2024,2023-10-21,14:00,2023-10-21T14:00:00Z,West Brom,Plymouth,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2023-2024,2023-10-21,14:00,2023-10-21T14:00:00Z,Watford,Sheffield Wed,0:0,1:0,1,0,1,H,82,82
+cha,Championship,England,2023-2024,2023-10-21,11:30,2023-10-21T11:30:00Z,Preston,Millwall,1:1,1:1,1,1,2,D,3,"3,30"
+cha,Championship,England,2023-2024,2023-10-21,14:00,2023-10-21T14:00:00Z,Swansea,Leicester,1:1,1:3,1,3,4,A,20,"20,44,63,87"
+cha,Championship,England,2023-2024,2023-10-21,14:00,2023-10-21T14:00:00Z,Middlesbrough,Birmingham,0:0,1:0,1,0,1,H,89,89
+cha,Championship,England,2023-2024,2023-10-21,14:00,2023-10-21T14:00:00Z,Hull,Southampton,1:1,1:2,1,2,3,A,20,"20,25,95"
+cha,Championship,England,2023-2024,2023-10-21,14:00,2023-10-21T14:00:00Z,Huddersfield,QPR,2:1,2:1,2,1,3,H,8,"8,14,42"
+cha,Championship,England,2023-2024,2023-10-21,14:00,2023-10-21T14:00:00Z,Bristol City,Coventry,1:0,1:0,1,0,1,H,45,45
+cha,Championship,England,2023-2024,2023-10-21,14:00,2023-10-21T14:00:00Z,Blackburn,Cardiff,0:0,1:0,1,0,1,H,53,53
+cha,Championship,England,2023-2024,2023-10-24,18:45,2023-10-24T18:45:00Z,Millwall,Blackburn,1:1,1:2,1,2,3,A,3,"3,22,51"
+cha,Championship,England,2023-2024,2023-10-24,18:45,2023-10-24T18:45:00Z,Swansea,Watford,0:0,0:1,0,1,1,A,82,82
+cha,Championship,England,2023-2024,2023-10-24,18:45,2023-10-24T18:45:00Z,Norwich,Middlesbrough,0:0,1:2,1,2,3,A,46,"46,92,99"
+cha,Championship,England,2023-2024,2023-10-24,19:00,2023-10-24T19:00:00Z,Leicester,Sunderland,1:0,1:0,1,0,1,H,12,12
+cha,Championship,England,2023-2024,2023-10-24,18:45,2023-10-24T18:45:00Z,Huddersfield,Cardiff,0:3,0:4,0,4,4,A,2,"2,12,43,55"
+cha,Championship,England,2023-2024,2023-10-24,19:00,2023-10-24T19:00:00Z,West Brom,QPR,0:0,2:0,2,0,2,H,59,"59,68"
+cha,Championship,England,2023-2024,2023-10-25,18:45,2023-10-25T18:45:00Z,Plymouth,Sheffield Wed,2:0,3:0,3,0,3,H,44,"44,48,76"
+cha,Championship,England,2023-2024,2023-10-25,18:45,2023-10-25T18:45:00Z,Bristol City,Ipswich,0:1,0:1,0,1,1,A,16,16
+cha,Championship,England,2023-2024,2023-10-25,18:45,2023-10-25T18:45:00Z,Rotherham,Coventry,0:0,2:0,2,0,2,H,51,"51,93"
+cha,Championship,England,2023-2024,2023-10-25,19:00,2023-10-25T19:00:00Z,Stoke,Leeds,0:0,1:0,1,0,1,H,80,80
+cha,Championship,England,2023-2024,2023-10-25,18:45,2023-10-25T18:45:00Z,Preston,Southampton,0:1,2:2,2,2,4,D,33,"33,52,55,96"
+cha,Championship,England,2023-2024,2023-10-25,18:45,2023-10-25T18:45:00Z,Birmingham,Hull,0:1,0:2,0,2,2,A,12,"12,74"
+cha,Championship,England,2023-2024,2023-10-28,14:00,2023-10-28T14:00:00Z,Blackburn,Swansea,0:1,0:1,0,1,1,A,28,28
+cha,Championship,England,2023-2024,2023-10-28,14:00,2023-10-28T14:00:00Z,Watford,Millwall,1:1,2:2,2,2,4,D,7,"7,12,85,92"
+cha,Championship,England,2023-2024,2023-10-28,14:00,2023-10-28T14:00:00Z,Sunderland,Norwich,2:1,3:1,3,1,4,H,23,"23,37,45,80"
+cha,Championship,England,2023-2024,2023-10-28,11:30,2023-10-28T11:30:00Z,Southampton,Birmingham,2:0,3:1,3,1,4,H,9,"9,22,58,86"
+cha,Championship,England,2023-2024,2023-10-28,14:00,2023-10-28T14:00:00Z,QPR,Leicester,1:1,1:2,1,2,3,A,30,"30,40,80"
+cha,Championship,England,2023-2024,2023-10-28,14:00,2023-10-28T14:00:00Z,Middlesbrough,Stoke,0:2,0:2,0,2,2,A,8,"8,37"
+cha,Championship,England,2023-2024,2023-10-28,11:30,2023-10-28T11:30:00Z,Leeds,Huddersfield,4:0,4:1,4,1,5,H,20,"20,31,34,49,70"
+cha,Championship,England,2023-2024,2023-10-28,14:00,2023-10-28T14:00:00Z,Ipswich,Plymouth,1:1,3:2,3,2,5,H,7,"7,46,54,86,91"
+cha,Championship,England,2023-2024,2023-10-28,14:00,2023-10-28T14:00:00Z,Hull,Preston,0:0,1:0,1,0,1,H,68,68
+cha,Championship,England,2023-2024,2023-10-28,14:00,2023-10-28T14:00:00Z,Cardiff,Bristol City,1:0,2:0,2,0,2,H,33,"33,91"
+cha,Championship,England,2023-2024,2023-10-29,13:00,2023-10-29T13:00:00Z,Sheffield Wed,Rotherham,2:0,2:0,2,0,2,H,11,"11,36"
+cha,Championship,England,2023-2024,2023-10-30,20:00,2023-10-30T20:00:00Z,Coventry,West Brom,0:1,0:2,0,2,2,A,17,"17,69"
+cha,Championship,England,2023-2024,2023-11-03,20:00,2023-11-03T20:00:00Z,Leicester,Leeds,0:0,0:1,0,1,1,A,58,58
+cha,Championship,England,2023-2024,2023-11-04,15:00,2023-11-04T15:00:00Z,Preston,Coventry,2:1,3:2,3,2,5,H,33,"33,38,41,71,82"
+cha,Championship,England,2023-2024,2023-11-04,15:00,2023-11-04T15:00:00Z,Plymouth,Middlesbrough,2:1,3:3,3,3,6,D,23,"23,34,38,60,64,77"
+cha,Championship,England,2023-2024,2023-11-04,15:00,2023-11-04T15:00:00Z,Millwall,Southampton,0:0,0:1,0,1,1,A,93,93
+cha,Championship,England,2023-2024,2023-11-04,15:00,2023-11-04T15:00:00Z,Huddersfield,Watford,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2023-2024,2023-11-04,15:00,2023-11-04T15:00:00Z,Bristol City,Sheffield Wed,0:0,1:0,1,0,1,H,64,64
+cha,Championship,England,2023-2024,2023-11-04,15:00,2023-11-04T15:00:00Z,Swansea,Sunderland,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2023-2024,2023-11-04,15:00,2023-11-04T15:00:00Z,West Brom,Hull,1:1,3:1,3,1,4,H,14,"14,41,65,71"
+cha,Championship,England,2023-2024,2023-11-04,15:00,2023-11-04T15:00:00Z,Birmingham,Ipswich,1:0,2:2,2,2,4,D,13,"13,51,79,89"
+cha,Championship,England,2023-2024,2023-11-04,15:00,2023-11-04T15:00:00Z,Stoke,Cardiff,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2023-2024,2023-11-04,15:00,2023-11-04T15:00:00Z,Rotherham,QPR,0:0,1:1,1,1,2,D,50,"50,70"
+cha,Championship,England,2023-2024,2023-11-05,12:00,2023-11-05T12:00:00Z,Norwich,Blackburn,0:2,1:3,1,3,4,A,8,"8,15,49,92"
+cha,Championship,England,2023-2024,2023-11-07,20:00,2023-11-07T20:00:00Z,Rotherham,Ipswich,1:1,2:2,2,2,4,D,4,"4,19,87,91"
+cha,Championship,England,2023-2024,2023-11-10,20:00,2023-11-10T20:00:00Z,Blackburn,Preston,0:1,1:2,1,2,3,A,35,"35,49,90"
+cha,Championship,England,2023-2024,2023-11-11,15:00,2023-11-11T15:00:00Z,QPR,Bristol City,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2023-2024,2023-11-11,12:30,2023-11-11T12:30:00Z,Sunderland,Birmingham,1:1,3:1,3,1,4,H,17,"17,30,57,76"
+cha,Championship,England,2023-2024,2023-11-11,15:00,2023-11-11T15:00:00Z,Sheffield Wed,Millwall,0:2,0:4,0,4,4,A,31,"31,42,52,72"
+cha,Championship,England,2023-2024,2023-11-11,15:00,2023-11-11T15:00:00Z,Southampton,West Brom,1:0,2:1,2,1,3,H,5,"5,65,79"
+cha,Championship,England,2023-2024,2023-11-11,15:00,2023-11-11T15:00:00Z,Cardiff,Norwich,2:1,2:3,2,3,5,A,22,"22,39,43,82,84"
+cha,Championship,England,2023-2024,2023-11-11,15:00,2023-11-11T15:00:00Z,Coventry,Stoke,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2023-2024,2023-11-11,15:00,2023-11-11T15:00:00Z,Hull,Huddersfield,0:0,1:0,1,0,1,H,92,92
+cha,Championship,England,2023-2024,2023-11-11,15:00,2023-11-11T15:00:00Z,Ipswich,Swansea,2:1,3:2,3,2,5,H,7,"7,17,22,53,95"
+cha,Championship,England,2023-2024,2023-11-11,15:00,2023-11-11T15:00:00Z,Leeds,Plymouth,2:0,2:1,2,1,3,H,21,"21,28,84"
+cha,Championship,England,2023-2024,2023-11-11,15:00,2023-11-11T15:00:00Z,Middlesbrough,Leicester,0:0,1:0,1,0,1,H,83,83
+cha,Championship,England,2023-2024,2023-11-11,15:00,2023-11-11T15:00:00Z,Watford,Rotherham,2:0,5:0,5,0,5,H,10,"10,49,54,86,94"
+cha,Championship,England,2023-2024,2023-11-24,20:00,2023-11-24T20:00:00Z,Rotherham,Leeds,1:1,1:1,1,1,2,D,6,"6,46"
+cha,Championship,England,2023-2024,2023-11-25,17:30,2023-11-25T17:30:00Z,West Brom,Ipswich,1:0,2:0,2,0,2,H,5,"5,47"
+cha,Championship,England,2023-2024,2023-11-25,15:00,2023-11-25T15:00:00Z,Millwall,Coventry,0:1,0:3,0,3,3,A,30,"30,67,88"
+cha,Championship,England,2023-2024,2023-11-25,15:00,2023-11-25T15:00:00Z,Birmingham,Sheffield Wed,1:1,2:1,2,1,3,H,45,"45,48,81"
+cha,Championship,England,2023-2024,2023-11-25,15:00,2023-11-25T15:00:00Z,Swansea,Hull,2:0,2:2,2,2,4,D,17,"17,23,48,68"
+cha,Championship,England,2023-2024,2023-11-25,15:00,2023-11-25T15:00:00Z,Stoke,Blackburn,0:1,0:3,0,3,3,A,4,"4,86,91"
+cha,Championship,England,2023-2024,2023-11-25,15:00,2023-11-25T15:00:00Z,Preston,Cardiff,0:0,1:2,1,2,3,A,48,"48,96,99"
+cha,Championship,England,2023-2024,2023-11-25,15:00,2023-11-25T15:00:00Z,Plymouth,Sunderland,2:0,2:0,2,0,2,H,24,"24,40"
+cha,Championship,England,2023-2024,2023-11-25,15:00,2023-11-25T15:00:00Z,Norwich,QPR,1:0,1:0,1,0,1,H,21,21
+cha,Championship,England,2023-2024,2023-11-25,15:00,2023-11-25T15:00:00Z,Leicester,Watford,0:0,2:0,2,0,2,H,76,"76,95"
+cha,Championship,England,2023-2024,2023-11-25,15:00,2023-11-25T15:00:00Z,Huddersfield,Southampton,0:1,1:1,1,1,2,D,46,"46,87"
+cha,Championship,England,2023-2024,2023-11-25,15:00,2023-11-25T15:00:00Z,Bristol City,Middlesbrough,2:0,3:2,3,2,5,H,37,"37,46,50,52,67"
+cha,Championship,England,2023-2024,2023-11-28,19:45,2023-11-28T19:45:00Z,Coventry,Plymouth,0:0,1:0,1,0,1,H,75,75
+cha,Championship,England,2023-2024,2023-11-28,19:45,2023-11-28T19:45:00Z,Cardiff,West Brom,0:0,0:1,0,1,1,A,50,50
+cha,Championship,England,2023-2024,2023-11-28,19:45,2023-11-28T19:45:00Z,QPR,Stoke,1:1,4:2,4,2,6,H,11,"11,45,59,79,89,94"
+cha,Championship,England,2023-2024,2023-11-28,19:45,2023-11-28T19:45:00Z,Middlesbrough,Preston,3:0,4:0,4,0,4,H,16,"16,26,37,94"
+cha,Championship,England,2023-2024,2023-11-28,19:45,2023-11-28T19:45:00Z,Hull,Rotherham,3:0,4:1,4,1,5,H,5,"5,9,20,48,59"
+cha,Championship,England,2023-2024,2023-11-28,20:00,2023-11-28T20:00:00Z,Watford,Norwich,2:2,3:2,3,2,5,H,3,"3,12,30,33,77"
+cha,Championship,England,2023-2024,2023-11-29,19:45,2023-11-29T19:45:00Z,Blackburn,Birmingham,0:0,4:2,4,2,6,H,47,"47,52,59,63,78,92"
+cha,Championship,England,2023-2024,2023-11-29,20:00,2023-11-29T20:00:00Z,Ipswich,Millwall,3:0,3:1,3,1,4,H,5,"5,12,39,78"
+cha,Championship,England,2023-2024,2023-11-29,19:45,2023-11-29T19:45:00Z,Sunderland,Huddersfield,1:1,1:2,1,2,3,A,28,"28,40,67"
+cha,Championship,England,2023-2024,2023-11-29,19:45,2023-11-29T19:45:00Z,Southampton,Bristol City,0:0,1:0,1,0,1,H,47,47
+cha,Championship,England,2023-2024,2023-11-29,19:45,2023-11-29T19:45:00Z,Sheffield Wed,Leicester,0:1,1:1,1,1,2,D,23,"23,93"
+cha,Championship,England,2023-2024,2023-11-29,19:45,2023-11-29T19:45:00Z,Leeds,Swansea,2:1,3:1,3,1,4,H,1,"1,4,48,61"
+cha,Championship,England,2023-2024,2023-12-01,20:00,2023-12-01T20:00:00Z,Preston,QPR,0:0,0:2,0,2,2,A,55,"55,87"
+cha,Championship,England,2023-2024,2023-12-02,15:00,2023-12-02T15:00:00Z,Swansea,Huddersfield,0:1,1:1,1,1,2,D,3,"3,94"
+cha,Championship,England,2023-2024,2023-12-02,12:30,2023-12-02T12:30:00Z,West Brom,Leicester,0:0,1:2,1,2,3,A,72,"72,89,94"
+cha,Championship,England,2023-2024,2023-12-02,15:00,2023-12-02T15:00:00Z,Southampton,Cardiff,2:0,2:0,2,0,2,H,11,"11,15"
+cha,Championship,England,2023-2024,2023-12-02,15:00,2023-12-02T15:00:00Z,Sheffield Wed,Blackburn,1:0,3:1,3,1,4,H,5,"5,65,78,91"
+cha,Championship,England,2023-2024,2023-12-02,15:00,2023-12-02T15:00:00Z,Plymouth,Stoke,1:1,2:1,2,1,3,H,23,"23,43,97"
+cha,Championship,England,2023-2024,2023-12-02,15:00,2023-12-02T15:00:00Z,Millwall,Sunderland,1:0,1:1,1,1,2,D,44,"44,78"
+cha,Championship,England,2023-2024,2023-12-02,15:00,2023-12-02T15:00:00Z,Leeds,Middlesbrough,3:2,3:2,3,2,5,H,3,"3,5,7,38,45"
+cha,Championship,England,2023-2024,2023-12-02,15:00,2023-12-02T15:00:00Z,Ipswich,Coventry,2:0,2:1,2,1,3,H,6,"6,41,96"
+cha,Championship,England,2023-2024,2023-12-02,15:00,2023-12-02T15:00:00Z,Hull,Watford,1:1,1:2,1,2,3,A,8,"8,10,74"
+cha,Championship,England,2023-2024,2023-12-02,15:00,2023-12-02T15:00:00Z,Birmingham,Rotherham,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2023-2024,2023-12-03,13:30,2023-12-03T13:30:00Z,Bristol City,Norwich,1:0,1:2,1,2,3,A,34,"34,59,95"
+cha,Championship,England,2023-2024,2023-12-08,20:00,2023-12-08T20:00:00Z,Coventry,Birmingham,1:0,2:0,2,0,2,H,30,"30,77"
+cha,Championship,England,2023-2024,2023-12-09,15:00,2023-12-09T15:00:00Z,Stoke,Sheffield Wed,0:0,0:1,0,1,1,A,91,91
+cha,Championship,England,2023-2024,2023-12-09,15:00,2023-12-09T15:00:00Z,Rotherham,Swansea,0:1,1:2,1,2,3,A,45,"45,64,73"
+cha,Championship,England,2023-2024,2023-12-09,15:00,2023-12-09T15:00:00Z,QPR,Hull,1:0,2:0,2,0,2,H,46,"46,73"
+cha,Championship,England,2023-2024,2023-12-09,15:00,2023-12-09T15:00:00Z,Norwich,Preston,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2023-2024,2023-12-09,15:00,2023-12-09T15:00:00Z,Leicester,Plymouth,1:0,4:0,4,0,4,H,14,"14,49,52,55"
+cha,Championship,England,2023-2024,2023-12-09,15:00,2023-12-09T15:00:00Z,Middlesbrough,Ipswich,0:1,0:2,0,2,2,A,36,"36,67"
+cha,Championship,England,2023-2024,2023-12-09,15:00,2023-12-09T15:00:00Z,Huddersfield,Bristol City,1:0,1:1,1,1,2,D,24,"24,46"
+cha,Championship,England,2023-2024,2023-12-09,15:00,2023-12-09T15:00:00Z,Watford,Southampton,0:0,1:1,1,1,2,D,56,"56,96"
+cha,Championship,England,2023-2024,2023-12-09,12:30,2023-12-09T12:30:00Z,Sunderland,West Brom,0:0,2:1,2,1,3,H,69,"69,84,86"
+cha,Championship,England,2023-2024,2023-12-09,15:00,2023-12-09T15:00:00Z,Cardiff,Millwall,0:0,1:0,1,0,1,H,78,78
+cha,Championship,England,2023-2024,2023-12-09,12:30,2023-12-09T12:30:00Z,Blackburn,Leeds,0:1,0:2,0,2,2,A,27,"27,75"
+cha,Championship,England,2023-2024,2023-12-12,19:45,2023-12-12T19:45:00Z,Huddersfield,Preston,0:2,1:3,1,3,4,A,3,"3,39,54,66"
+cha,Championship,England,2023-2024,2023-12-12,19:45,2023-12-12T19:45:00Z,Watford,Ipswich,1:1,1:2,1,2,3,A,12,"12,24,80"
+cha,Championship,England,2023-2024,2023-12-12,20:00,2023-12-12T20:00:00Z,Sunderland,Leeds,0:0,1:0,1,0,1,H,78,78
+cha,Championship,England,2023-2024,2023-12-12,19:45,2023-12-12T19:45:00Z,Blackburn,Bristol City,1:0,2:1,2,1,3,H,35,"35,52,60"
+cha,Championship,England,2023-2024,2023-12-12,19:45,2023-12-12T19:45:00Z,Stoke,Swansea,0:0,1:1,1,1,2,D,70,"70,89"
+cha,Championship,England,2023-2024,2023-12-12,19:45,2023-12-12T19:45:00Z,Rotherham,West Brom,0:0,0:2,0,2,2,A,54,"54,90"
+cha,Championship,England,2023-2024,2023-12-13,19:45,2023-12-13T19:45:00Z,Coventry,Southampton,0:0,1:1,1,1,2,D,50,"50,67"
+cha,Championship,England,2023-2024,2023-12-13,19:45,2023-12-13T19:45:00Z,Cardiff,Birmingham,0:1,0:1,0,1,1,A,48,48
+cha,Championship,England,2023-2024,2023-12-13,19:45,2023-12-13T19:45:00Z,QPR,Plymouth,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2023-2024,2023-12-13,19:45,2023-12-13T19:45:00Z,Norwich,Sheffield Wed,1:1,3:1,3,1,4,H,7,"7,32,48,72"
+cha,Championship,England,2023-2024,2023-12-13,20:00,2023-12-13T20:00:00Z,Middlesbrough,Hull,1:0,1:2,1,2,3,A,6,"6,69,82"
+cha,Championship,England,2023-2024,2023-12-13,19:45,2023-12-13T19:45:00Z,Leicester,Millwall,0:1,3:2,3,2,5,H,10,"10,48,52,78,93"
+cha,Championship,England,2023-2024,2023-12-16,15:00,2023-12-16T15:00:00Z,Southampton,Blackburn,1:0,4:0,4,0,4,H,44,"44,64,97,99"
+cha,Championship,England,2023-2024,2023-12-16,15:00,2023-12-16T15:00:00Z,Hull,Cardiff,1:0,3:0,3,0,3,H,32,"32,56,59"
+cha,Championship,England,2023-2024,2023-12-16,12:30,2023-12-16T12:30:00Z,Ipswich,Norwich,1:1,2:2,2,2,4,D,34,"34,40,49,60"
+cha,Championship,England,2023-2024,2023-12-16,15:00,2023-12-16T15:00:00Z,Leeds,Coventry,0:0,1:1,1,1,2,D,58,"58,66"
+cha,Championship,England,2023-2024,2023-12-16,15:00,2023-12-16T15:00:00Z,Millwall,Huddersfield,0:0,1:1,1,1,2,D,57,"57,97"
+cha,Championship,England,2023-2024,2023-12-16,15:00,2023-12-16T15:00:00Z,Plymouth,Rotherham,1:1,3:2,3,2,5,H,16,"16,50,52,77,96"
+cha,Championship,England,2023-2024,2023-12-16,15:00,2023-12-16T15:00:00Z,Preston,Watford,1:1,1:5,1,5,6,A,27,"27,42,46,53,71,77"
+cha,Championship,England,2023-2024,2023-12-16,15:00,2023-12-16T15:00:00Z,Sheffield Wed,QPR,0:1,2:1,2,1,3,H,37,"37,86,94"
+cha,Championship,England,2023-2024,2023-12-16,15:00,2023-12-16T15:00:00Z,Swansea,Middlesbrough,0:1,1:2,1,2,3,A,43,"43,59,78"
+cha,Championship,England,2023-2024,2023-12-16,15:00,2023-12-16T15:00:00Z,Bristol City,Sunderland,1:0,1:0,1,0,1,H,20,20
+cha,Championship,England,2023-2024,2023-12-17,12:00,2023-12-17T12:00:00Z,West Brom,Stoke,1:1,1:1,1,1,2,D,12,"12,35"
+cha,Championship,England,2023-2024,2023-12-18,20:00,2023-12-18T20:00:00Z,Birmingham,Leicester,1:2,2:3,2,3,5,A,10,"10,14,21,50,74"
+cha,Championship,England,2023-2024,2023-12-22,19:45,2023-12-22T19:45:00Z,Bristol City,Hull,1:2,3:2,3,2,5,H,25,"25,33,42,76,84"
+cha,Championship,England,2023-2024,2023-12-22,19:45,2023-12-22T19:45:00Z,Swansea,Preston,0:0,2:1,2,1,3,H,60,"60,67,95"
+cha,Championship,England,2023-2024,2023-12-23,15:00,2023-12-23T15:00:00Z,Middlesbrough,West Brom,1:0,1:0,1,0,1,H,40,40
+cha,Championship,England,2023-2024,2023-12-23,15:00,2023-12-23T15:00:00Z,Leicester,Rotherham,0:0,3:0,3,0,3,H,60,"60,65,72"
+cha,Championship,England,2023-2024,2023-12-23,12:30,2023-12-23T12:30:00Z,Leeds,Ipswich,3:0,4:0,4,0,4,H,8,"8,25,45,52"
+cha,Championship,England,2023-2024,2023-12-23,15:00,2023-12-23T15:00:00Z,Blackburn,Watford,1:0,1:2,1,2,3,A,3,"3,83,87"
+cha,Championship,England,2023-2024,2023-12-23,15:00,2023-12-23T15:00:00Z,Stoke,Millwall,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2023-2024,2023-12-23,15:00,2023-12-23T15:00:00Z,QPR,Southampton,0:1,0:1,0,1,1,A,42,42
+cha,Championship,England,2023-2024,2023-12-23,15:00,2023-12-23T15:00:00Z,Sheffield Wed,Cardiff,1:0,1:2,1,2,3,A,28,"28,74,88"
+cha,Championship,England,2023-2024,2023-12-23,15:00,2023-12-23T15:00:00Z,Plymouth,Birmingham,1:2,3:3,3,3,6,D,15,"15,39,43,62,68,86"
+cha,Championship,England,2023-2024,2023-12-23,15:00,2023-12-23T15:00:00Z,Norwich,Huddersfield,0:0,2:0,2,0,2,H,47,"47,73"
+cha,Championship,England,2023-2024,2023-12-23,15:00,2023-12-23T15:00:00Z,Sunderland,Coventry,0:1,0:3,0,3,3,A,46,"46,67,70"
+cha,Championship,England,2023-2024,2023-12-26,15:00,2023-12-26T15:00:00Z,Southampton,Swansea,1:0,5:0,5,0,5,H,17,"17,48,74,87,93"
+cha,Championship,England,2023-2024,2023-12-26,15:00,2023-12-26T15:00:00Z,Rotherham,Middlesbrough,0:0,1:0,1,0,1,H,72,72
+cha,Championship,England,2023-2024,2023-12-26,15:00,2023-12-26T15:00:00Z,Cardiff,Plymouth,1:1,2:2,2,2,4,D,18,"18,31,47,66"
+cha,Championship,England,2023-2024,2023-12-26,15:00,2023-12-26T15:00:00Z,Watford,Bristol City,0:2,1:4,1,4,5,A,28,"28,47,49,50,83"
+cha,Championship,England,2023-2024,2023-12-26,15:00,2023-12-26T15:00:00Z,West Brom,Norwich,0:0,1:0,1,0,1,H,50,50
+cha,Championship,England,2023-2024,2023-12-26,12:30,2023-12-26T12:30:00Z,Preston,Leeds,0:0,2:1,2,1,3,H,57,"57,83,89"
+cha,Championship,England,2023-2024,2023-12-26,13:00,2023-12-26T13:00:00Z,Millwall,QPR,1:0,2:0,2,0,2,H,48,"48,91"
+cha,Championship,England,2023-2024,2023-12-26,19:45,2023-12-26T19:45:00Z,Ipswich,Leicester,0:1,1:1,1,1,2,D,24,"24,93"
+cha,Championship,England,2023-2024,2023-12-26,15:00,2023-12-26T15:00:00Z,Hull,Sunderland,0:0,0:1,0,1,1,A,82,82
+cha,Championship,England,2023-2024,2023-12-26,15:00,2023-12-26T15:00:00Z,Huddersfield,Blackburn,1:0,3:0,3,0,3,H,28,"28,55,68"
+cha,Championship,England,2023-2024,2023-12-26,15:00,2023-12-26T15:00:00Z,Coventry,Sheffield Wed,1:0,2:0,2,0,2,H,20,"20,89"
+cha,Championship,England,2023-2024,2023-12-26,17:15,2023-12-26T17:15:00Z,Birmingham,Stoke,0:2,1:3,1,3,4,A,12,"12,31,53,69"
+cha,Championship,England,2023-2024,2023-12-29,19:45,2023-12-29T19:45:00Z,Coventry,Swansea,1:1,2:2,2,2,4,D,7,"7,10,65,93"
+cha,Championship,England,2023-2024,2023-12-29,19:45,2023-12-29T19:45:00Z,Birmingham,Bristol City,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2023-2024,2023-12-29,19:45,2023-12-29T19:45:00Z,Cardiff,Leicester,0:1,0:2,0,2,2,A,18,"18,55"
+cha,Championship,England,2023-2024,2023-12-29,19:45,2023-12-29T19:45:00Z,Huddersfield,Middlesbrough,0:0,1:2,1,2,3,A,54,"54,60,84"
+cha,Championship,England,2023-2024,2023-12-29,19:45,2023-12-29T19:45:00Z,Hull,Blackburn,2:2,3:2,3,2,5,H,11,"11,18,33,48,63"
+cha,Championship,England,2023-2024,2023-12-29,19:45,2023-12-29T19:45:00Z,Ipswich,QPR,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2023-2024,2023-12-29,19:45,2023-12-29T19:45:00Z,Millwall,Norwich,1:0,1:0,1,0,1,H,18,18
+cha,Championship,England,2023-2024,2023-12-29,19:45,2023-12-29T19:45:00Z,Preston,Sheffield Wed,0:1,0:1,0,1,1,A,27,27
+cha,Championship,England,2023-2024,2023-12-29,18:00,2023-12-29T18:00:00Z,Southampton,Plymouth,0:0,2:1,2,1,3,H,56,"56,63,91"
+cha,Championship,England,2023-2024,2023-12-29,19:45,2023-12-29T19:45:00Z,Watford,Stoke,1:1,1:1,1,1,2,D,15,"15,34"
+cha,Championship,England,2023-2024,2023-12-29,20:15,2023-12-29T20:15:00Z,West Brom,Leeds,1:0,1:0,1,0,1,H,37,37
+cha,Championship,England,2023-2024,2023-12-29,19:45,2023-12-29T19:45:00Z,Rotherham,Sunderland,0:0,1:1,1,1,2,D,48,"48,73"
+cha,Championship,England,2023-2024,2024-01-01,15:00,2024-01-01T15:00:00Z,Plymouth,Watford,3:2,3:3,3,3,6,D,11,"11,20,27,38,42,57"
+cha,Championship,England,2023-2024,2024-01-01,15:00,2024-01-01T15:00:00Z,QPR,Cardiff,0:1,1:2,1,2,3,A,16,"16,52,74"
+cha,Championship,England,2023-2024,2024-01-01,15:00,2024-01-01T15:00:00Z,Swansea,West Brom,0:0,1:0,1,0,1,H,55,55
+cha,Championship,England,2023-2024,2024-01-01,15:00,2024-01-01T15:00:00Z,Middlesbrough,Coventry,1:1,1:3,1,3,4,A,31,"31,34,58,69"
+cha,Championship,England,2023-2024,2024-01-01,15:00,2024-01-01T15:00:00Z,Leicester,Huddersfield,1:0,4:1,4,1,5,H,40,"40,47,61,63,77"
+cha,Championship,England,2023-2024,2024-01-01,17:15,2024-01-01T17:15:00Z,Sheffield Wed,Hull,0:0,3:1,3,1,4,H,49,"49,55,72,76"
+cha,Championship,England,2023-2024,2024-01-01,15:00,2024-01-01T15:00:00Z,Leeds,Birmingham,2:0,3:0,3,0,3,H,34,"34,46,67"
+cha,Championship,England,2023-2024,2024-01-01,15:00,2024-01-01T15:00:00Z,Bristol City,Millwall,0:0,0:1,0,1,1,A,92,92
+cha,Championship,England,2023-2024,2024-01-01,12:30,2024-01-01T12:30:00Z,Sunderland,Preston,2:0,2:0,2,0,2,H,10,"10,44"
+cha,Championship,England,2023-2024,2024-01-01,15:00,2024-01-01T15:00:00Z,Blackburn,Rotherham,1:1,2:2,2,2,4,D,8,"8,31,46,82"
+cha,Championship,England,2023-2024,2024-01-01,15:00,2024-01-01T15:00:00Z,Stoke,Ipswich,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2023-2024,2024-01-01,15:00,2024-01-01T15:00:00Z,Norwich,Southampton,0:0,1:1,1,1,2,D,70,"70,78"
+cha,Championship,England,2023-2024,2024-01-12,20:00,2024-01-12T20:00:00Z,Hull,Norwich,0:1,1:2,1,2,3,A,36,"36,88,91"
+cha,Championship,England,2023-2024,2024-01-13,15:00,2024-01-13T15:00:00Z,Millwall,Middlesbrough,1:1,1:3,1,3,4,A,10,"10,38,58,95"
+cha,Championship,England,2023-2024,2024-01-13,15:00,2024-01-13T15:00:00Z,Birmingham,Swansea,1:1,2:2,2,2,4,D,36,"36,38,58,95"
+cha,Championship,England,2023-2024,2024-01-13,15:00,2024-01-13T15:00:00Z,West Brom,Blackburn,3:0,4:1,4,1,5,H,11,"11,30,33,60,63"
+cha,Championship,England,2023-2024,2024-01-13,15:00,2024-01-13T15:00:00Z,Southampton,Sheffield Wed,1:0,4:0,4,0,4,H,35,"35,63,75,85"
+cha,Championship,England,2023-2024,2024-01-13,15:00,2024-01-13T15:00:00Z,Rotherham,Stoke,0:1,0:1,0,1,1,A,49,49
+cha,Championship,England,2023-2024,2024-01-13,15:00,2024-01-13T15:00:00Z,Preston,Bristol City,0:0,2:0,2,0,2,H,65,"65,77"
+cha,Championship,England,2023-2024,2024-01-13,17:30,2024-01-13T17:30:00Z,Ipswich,Sunderland,1:1,2:1,2,1,3,H,26,"26,33,75"
+cha,Championship,England,2023-2024,2024-01-13,15:00,2024-01-13T15:00:00Z,Huddersfield,Plymouth,1:1,1:1,1,1,2,D,12,"12,38"
+cha,Championship,England,2023-2024,2024-01-13,12:30,2024-01-13T12:30:00Z,Coventry,Leicester,0:1,3:1,3,1,4,H,44,"44,79,88,94"
+cha,Championship,England,2023-2024,2024-01-13,15:00,2024-01-13T15:00:00Z,Cardiff,Leeds,0:2,0:3,0,3,3,A,13,"13,31,88"
+cha,Championship,England,2023-2024,2024-01-14,12:00,2024-01-14T12:00:00Z,QPR,Watford,0:0,1:2,1,2,3,A,60,"60,65,77"
+cha,Championship,England,2023-2024,2024-01-19,20:00,2024-01-19T20:00:00Z,Sunderland,Hull,0:0,0:1,0,1,1,A,71,71
+cha,Championship,England,2023-2024,2024-01-20,15:00,2024-01-20T15:00:00Z,Norwich,West Brom,1:0,2:0,2,0,2,H,13,"13,71"
+cha,Championship,England,2023-2024,2024-01-20,15:00,2024-01-20T15:00:00Z,Middlesbrough,Rotherham,0:0,1:1,1,1,2,D,59,"59,82"
+cha,Championship,England,2023-2024,2024-01-20,15:00,2024-01-20T15:00:00Z,Bristol City,Watford,1:1,1:1,1,1,2,D,13,"13,25"
+cha,Championship,England,2023-2024,2024-01-20,15:00,2024-01-20T15:00:00Z,Blackburn,Huddersfield,1:1,1:1,1,1,2,D,7,"7,23"
+cha,Championship,England,2023-2024,2024-01-20,15:00,2024-01-20T15:00:00Z,QPR,Millwall,1:0,2:0,2,0,2,H,27,"27,85"
+cha,Championship,England,2023-2024,2024-01-20,15:00,2024-01-20T15:00:00Z,Plymouth,Cardiff,1:1,3:1,3,1,4,H,10,"10,31,52,81"
+cha,Championship,England,2023-2024,2024-01-20,15:00,2024-01-20T15:00:00Z,Sheffield Wed,Coventry,0:1,1:2,1,2,3,A,40,"40,57,68"
+cha,Championship,England,2023-2024,2024-01-20,15:00,2024-01-20T15:00:00Z,Stoke,Birmingham,0:1,1:2,1,2,3,A,10,"10,49,70"
+cha,Championship,England,2023-2024,2024-01-20,12:30,2024-01-20T12:30:00Z,Swansea,Southampton,1:3,1:3,1,3,4,A,6,"6,20,40,45"
+cha,Championship,England,2023-2024,2024-01-21,12:00,2024-01-21T12:00:00Z,Leeds,Preston,1:1,2:1,2,1,3,H,2,"2,6,94"
+cha,Championship,England,2023-2024,2024-01-22,20:00,2024-01-22T20:00:00Z,Leicester,Ipswich,1:0,1:1,1,1,2,D,31,"31,89"
+cha,Championship,England,2023-2024,2024-01-24,19:45,2024-01-24T19:45:00Z,Leeds,Norwich,1:0,1:0,1,0,1,H,16,16
+cha,Championship,England,2023-2024,2024-01-27,15:00,2024-01-27T15:00:00Z,Millwall,Preston,1:1,1:1,1,1,2,D,5,"5,33"
+cha,Championship,England,2023-2024,2024-01-27,15:00,2024-01-27T15:00:00Z,Sunderland,Stoke,1:0,3:1,3,1,4,H,43,"43,49,70,74"
+cha,Championship,England,2023-2024,2024-01-28,13:30,2024-01-28T13:30:00Z,QPR,Huddersfield,0:0,1:1,1,1,2,D,86,"86,95"
+cha,Championship,England,2023-2024,2024-01-30,19:45,2024-01-30T19:45:00Z,Leicester,Swansea,1:0,3:1,3,1,4,H,3,"3,69,72,95"
+cha,Championship,England,2023-2024,2024-01-30,19:45,2024-01-30T19:45:00Z,Coventry,Bristol City,1:1,2:2,2,2,4,D,27,"27,46,83,86"
+cha,Championship,England,2023-2024,2024-01-31,19:45,2024-01-31T19:45:00Z,Sheffield Wed,Watford,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2023-2024,2024-02-02,20:00,2024-02-02T20:00:00Z,Bristol City,Leeds,0:0,0:1,0,1,1,A,47,47
+cha,Championship,England,2023-2024,2024-02-03,15:00,2024-02-03T15:00:00Z,Hull,Millwall,1:0,1:0,1,0,1,H,5,5
+cha,Championship,England,2023-2024,2024-02-03,15:00,2024-02-03T15:00:00Z,Huddersfield,Sheffield Wed,0:0,4:0,4,0,4,H,68,"68,70,76,80"
+cha,Championship,England,2023-2024,2024-02-03,15:00,2024-02-03T15:00:00Z,Blackburn,QPR,0:0,1:2,1,2,3,A,61,"61,64,73"
+cha,Championship,England,2023-2024,2024-02-03,15:00,2024-02-03T15:00:00Z,Stoke,Leicester,0:2,0:5,0,5,5,A,26,"26,30,66,73,98"
+cha,Championship,England,2023-2024,2024-02-03,15:00,2024-02-03T15:00:00Z,Swansea,Plymouth,0:1,0:1,0,1,1,A,18,18
+cha,Championship,England,2023-2024,2024-02-03,15:00,2024-02-03T15:00:00Z,Watford,Cardiff,0:1,0:1,0,1,1,A,43,43
+cha,Championship,England,2023-2024,2024-02-03,15:00,2024-02-03T15:00:00Z,Rotherham,Southampton,0:2,0:2,0,2,2,A,4,"4,38"
+cha,Championship,England,2023-2024,2024-02-03,15:00,2024-02-03T15:00:00Z,Norwich,Coventry,0:0,2:1,2,1,3,H,48,"48,60,84"
+cha,Championship,England,2023-2024,2024-02-03,15:00,2024-02-03T15:00:00Z,West Brom,Birmingham,0:0,1:0,1,0,1,H,85,85
+cha,Championship,England,2023-2024,2024-02-03,15:00,2024-02-03T15:00:00Z,Preston,Ipswich,3:0,3:2,3,2,5,H,5,"5,8,39,75,87"
+cha,Championship,England,2023-2024,2024-02-04,12:00,2024-02-04T12:00:00Z,Middlesbrough,Sunderland,0:0,1:1,1,1,2,D,61,"61,83"
+cha,Championship,England,2023-2024,2024-02-09,20:00,2024-02-09T20:00:00Z,Sheffield Wed,Birmingham,1:0,2:0,2,0,2,H,15,"15,53"
+cha,Championship,England,2023-2024,2024-02-10,15:00,2024-02-10T15:00:00Z,Hull,Swansea,0:1,0:1,0,1,1,A,11,11
+cha,Championship,England,2023-2024,2024-02-10,15:00,2024-02-10T15:00:00Z,Watford,Leicester,0:1,1:2,1,2,3,A,11,"11,55,63"
+cha,Championship,England,2023-2024,2024-02-10,15:00,2024-02-10T15:00:00Z,Sunderland,Plymouth,0:1,3:1,3,1,4,H,39,"39,52,59,67"
+cha,Championship,England,2023-2024,2024-02-10,15:00,2024-02-10T15:00:00Z,QPR,Norwich,1:0,2:2,2,2,4,D,27,"27,48,62,77"
+cha,Championship,England,2023-2024,2024-02-10,15:00,2024-02-10T15:00:00Z,Middlesbrough,Bristol City,0:2,1:2,1,2,3,A,16,"16,17,92"
+cha,Championship,England,2023-2024,2024-02-10,15:00,2024-02-10T15:00:00Z,Leeds,Rotherham,1:0,3:0,3,0,3,H,10,"10,52,60"
+cha,Championship,England,2023-2024,2024-02-10,12:30,2024-02-10T12:30:00Z,Ipswich,West Brom,0:1,2:2,2,2,4,D,18,"18,46,76,93"
+cha,Championship,England,2023-2024,2024-02-10,15:00,2024-02-10T15:00:00Z,Cardiff,Preston,0:2,0:2,0,2,2,A,31,"31,40"
+cha,Championship,England,2023-2024,2024-02-10,15:00,2024-02-10T15:00:00Z,Blackburn,Stoke,3:1,3:1,3,1,4,H,7,"7,20,37,39"
+cha,Championship,England,2023-2024,2024-02-10,15:00,2024-02-10T15:00:00Z,Southampton,Huddersfield,0:2,5:3,5,3,8,H,36,"36,45,49,50,65,80,84,90"
+cha,Championship,England,2023-2024,2024-02-11,12:00,2024-02-11T12:00:00Z,Coventry,Millwall,0:1,2:1,2,1,3,H,12,"12,67,70"
+cha,Championship,England,2023-2024,2024-02-13,19:45,2024-02-13T19:45:00Z,Rotherham,Hull,1:0,1:2,1,2,3,A,4,"4,71,75"
+cha,Championship,England,2023-2024,2024-02-13,19:45,2024-02-13T19:45:00Z,Leicester,Sheffield Wed,2:0,2:0,2,0,2,H,4,"4,36"
+cha,Championship,England,2023-2024,2024-02-13,20:00,2024-02-13T20:00:00Z,Bristol City,Southampton,0:0,3:1,3,1,4,H,52,"52,72,82,95"
+cha,Championship,England,2023-2024,2024-02-13,20:00,2024-02-13T20:00:00Z,West Brom,Cardiff,1:0,2:0,2,0,2,H,1,"1,80"
+cha,Championship,England,2023-2024,2024-02-13,19:45,2024-02-13T19:45:00Z,Norwich,Watford,2:1,4:2,4,2,6,H,20,"20,28,42,71,77,82"
+cha,Championship,England,2023-2024,2024-02-13,19:45,2024-02-13T19:45:00Z,Birmingham,Blackburn,0:0,1:0,1,0,1,H,77,77
+cha,Championship,England,2023-2024,2024-02-13,19:45,2024-02-13T19:45:00Z,Swansea,Leeds,0:3,0:4,0,4,4,A,8,"8,10,35,72"
+cha,Championship,England,2023-2024,2024-02-14,19:45,2024-02-14T19:45:00Z,Plymouth,Coventry,0:0,2:2,2,2,4,D,54,"54,65,68,96"
+cha,Championship,England,2023-2024,2024-02-14,19:45,2024-02-14T19:45:00Z,Huddersfield,Sunderland,1:0,1:0,1,0,1,H,37,37
+cha,Championship,England,2023-2024,2024-02-14,20:00,2024-02-14T20:00:00Z,Millwall,Ipswich,0:3,0:4,0,4,4,A,24,"24,32,46,93"
+cha,Championship,England,2023-2024,2024-02-14,19:45,2024-02-14T19:45:00Z,Preston,Middlesbrough,1:0,2:1,2,1,3,H,23,"23,57,60"
+cha,Championship,England,2023-2024,2024-02-14,19:45,2024-02-14T19:45:00Z,Stoke,QPR,1:0,1:0,1,0,1,H,45,45
+cha,Championship,England,2023-2024,2024-02-16,20:00,2024-02-16T20:00:00Z,West Brom,Southampton,0:1,0:2,0,2,2,A,14,"14,73"
+cha,Championship,England,2023-2024,2024-02-17,15:00,2024-02-17T15:00:00Z,Huddersfield,Hull,0:1,1:2,1,2,3,A,7,"7,92,94"
+cha,Championship,England,2023-2024,2024-02-17,15:00,2024-02-17T15:00:00Z,Swansea,Ipswich,1:2,1:2,1,2,3,A,13,"13,31,35"
+cha,Championship,England,2023-2024,2024-02-17,15:00,2024-02-17T15:00:00Z,Stoke,Coventry,0:0,0:1,0,1,1,A,51,51
+cha,Championship,England,2023-2024,2024-02-17,15:00,2024-02-17T15:00:00Z,Rotherham,Watford,0:0,0:1,0,1,1,A,58,58
+cha,Championship,England,2023-2024,2024-02-17,15:00,2024-02-17T15:00:00Z,Preston,Blackburn,2:2,2:2,2,2,4,D,7,"7,23,39,43"
+cha,Championship,England,2023-2024,2024-02-17,12:30,2024-02-17T12:30:00Z,Plymouth,Leeds,0:1,0:2,0,2,2,A,10,"10,72"
+cha,Championship,England,2023-2024,2024-02-17,15:00,2024-02-17T15:00:00Z,Norwich,Cardiff,2:1,4:1,4,1,5,H,19,"19,39,44,54,77"
+cha,Championship,England,2023-2024,2024-02-17,15:00,2024-02-17T15:00:00Z,Leicester,Middlesbrough,0:2,1:2,1,2,3,A,24,"24,37,85"
+cha,Championship,England,2023-2024,2024-02-17,15:00,2024-02-17T15:00:00Z,Birmingham,Sunderland,0:1,2:1,2,1,3,H,22,"22,60,80"
+cha,Championship,England,2023-2024,2024-02-17,15:00,2024-02-17T15:00:00Z,Bristol City,QPR,0:1,0:1,0,1,1,A,41,41
+cha,Championship,England,2023-2024,2024-02-17,15:00,2024-02-17T15:00:00Z,Millwall,Sheffield Wed,0:2,0:2,0,2,2,A,31,"31,41"
+cha,Championship,England,2023-2024,2024-02-20,19:45,2024-02-20T19:45:00Z,Plymouth,West Brom,0:0,0:3,0,3,3,A,61,"61,76,91"
+cha,Championship,England,2023-2024,2024-02-20,19:45,2024-02-20T19:45:00Z,Cardiff,Blackburn,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2023-2024,2024-02-20,19:45,2024-02-20T19:45:00Z,Southampton,Hull,0:2,1:2,1,2,3,A,11,"11,36,88"
+cha,Championship,England,2023-2024,2024-02-20,19:45,2024-02-20T19:45:00Z,Ipswich,Rotherham,3:1,4:3,4,3,7,H,2,"2,9,14,29,60,94,95"
+cha,Championship,England,2023-2024,2024-02-23,19:45,2024-02-23T19:45:00Z,Coventry,Preston,0:3,0:3,0,3,3,A,1,"1,20,38"
+cha,Championship,England,2023-2024,2024-02-23,20:00,2024-02-23T20:00:00Z,Leeds,Leicester,0:1,3:1,3,1,4,H,15,"15,80,83,94"
+cha,Championship,England,2023-2024,2024-02-24,15:00,2024-02-24T15:00:00Z,Ipswich,Birmingham,1:1,3:1,3,1,4,H,31,"31,46,81,92"
+cha,Championship,England,2023-2024,2024-02-24,15:00,2024-02-24T15:00:00Z,Watford,Huddersfield,0:0,1:2,1,2,3,A,55,"55,71,83"
+cha,Championship,England,2023-2024,2024-02-24,15:00,2024-02-24T15:00:00Z,Cardiff,Stoke,2:1,2:1,2,1,3,H,5,"5,32,41"
+cha,Championship,England,2023-2024,2024-02-24,15:00,2024-02-24T15:00:00Z,Middlesbrough,Plymouth,0:2,0:2,0,2,2,A,7,"7,31"
+cha,Championship,England,2023-2024,2024-02-24,15:00,2024-02-24T15:00:00Z,QPR,Rotherham,0:1,2:1,2,1,3,H,7,"7,61,75"
+cha,Championship,England,2023-2024,2024-02-24,15:00,2024-02-24T15:00:00Z,Sheffield Wed,Bristol City,2:1,2:1,2,1,3,H,16,"16,25,45"
+cha,Championship,England,2023-2024,2024-02-24,15:00,2024-02-24T15:00:00Z,Southampton,Millwall,1:2,1:2,1,2,3,A,5,"5,34,44"
+cha,Championship,England,2023-2024,2024-02-24,15:00,2024-02-24T15:00:00Z,Sunderland,Swansea,0:2,1:2,1,2,3,A,19,"19,28,77"
+cha,Championship,England,2023-2024,2024-02-24,15:00,2024-02-24T15:00:00Z,Blackburn,Norwich,0:1,1:1,1,1,2,D,22,"22,56"
+cha,Championship,England,2023-2024,2024-02-24,12:30,2024-02-24T12:30:00Z,Hull,West Brom,1:1,1:1,1,1,2,D,35,"35,43"
+cha,Championship,England,2023-2024,2024-03-01,20:00,2024-03-01T20:00:00Z,West Brom,Coventry,2:0,2:1,2,1,3,H,6,"6,36,73"
+cha,Championship,England,2023-2024,2024-03-02,12:30,2024-03-02T12:30:00Z,Huddersfield,Leeds,1:0,1:1,1,1,2,D,46,"46,67"
+cha,Championship,England,2023-2024,2024-03-02,15:00,2024-03-02T15:00:00Z,Swansea,Blackburn,2:0,2:1,2,1,3,H,7,"7,19,67"
+cha,Championship,England,2023-2024,2024-03-02,15:00,2024-03-02T15:00:00Z,Stoke,Middlesbrough,1:0,2:0,2,0,2,H,40,"40,71"
+cha,Championship,England,2023-2024,2024-03-02,15:00,2024-03-02T15:00:00Z,Rotherham,Sheffield Wed,0:0,0:1,0,1,1,A,66,66
+cha,Championship,England,2023-2024,2024-03-02,15:00,2024-03-02T15:00:00Z,Preston,Hull,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2023-2024,2024-03-02,15:00,2024-03-02T15:00:00Z,Plymouth,Ipswich,0:0,0:2,0,2,2,A,63,"63,74"
+cha,Championship,England,2023-2024,2024-03-02,15:00,2024-03-02T15:00:00Z,Norwich,Sunderland,0:0,1:0,1,0,1,H,81,81
+cha,Championship,England,2023-2024,2024-03-02,15:00,2024-03-02T15:00:00Z,Millwall,Watford,1:0,1:0,1,0,1,H,3,3
+cha,Championship,England,2023-2024,2024-03-02,15:00,2024-03-02T15:00:00Z,Leicester,QPR,0:1,1:2,1,2,3,A,38,"38,57,60"
+cha,Championship,England,2023-2024,2024-03-02,12:30,2024-03-02T12:30:00Z,Bristol City,Cardiff,0:0,0:1,0,1,1,A,66,66
+cha,Championship,England,2023-2024,2024-03-02,15:00,2024-03-02T15:00:00Z,Birmingham,Southampton,2:1,3:4,3,4,7,A,2,"2,18,41,55,59,77,96"
+cha,Championship,England,2023-2024,2024-03-05,19:45,2024-03-05T19:45:00Z,Hull,Birmingham,1:0,1:1,1,1,2,D,25,"25,82"
+cha,Championship,England,2023-2024,2024-03-05,19:45,2024-03-05T19:45:00Z,Sunderland,Leicester,0:1,0:1,0,1,1,A,13,13
+cha,Championship,England,2023-2024,2024-03-05,19:45,2024-03-05T19:45:00Z,Blackburn,Millwall,0:0,1:1,1,1,2,D,54,"54,63"
+cha,Championship,England,2023-2024,2024-03-05,19:45,2024-03-05T19:45:00Z,Coventry,Rotherham,4:0,5:0,5,0,5,H,5,"5,23,27,37,91"
+cha,Championship,England,2023-2024,2024-03-05,20:00,2024-03-05T20:00:00Z,Ipswich,Bristol City,0:0,3:2,3,2,5,H,54,"54,62,77,80,89"
+cha,Championship,England,2023-2024,2024-03-05,19:45,2024-03-05T19:45:00Z,Leeds,Stoke,1:0,1:0,1,0,1,H,33,33
+cha,Championship,England,2023-2024,2024-03-05,19:45,2024-03-05T19:45:00Z,Sheffield Wed,Plymouth,0:0,1:0,1,0,1,H,60,60
+cha,Championship,England,2023-2024,2024-03-06,19:45,2024-03-06T19:45:00Z,Middlesbrough,Norwich,2:1,3:1,3,1,4,H,17,"17,37,43,62"
+cha,Championship,England,2023-2024,2024-03-06,19:45,2024-03-06T19:45:00Z,Cardiff,Huddersfield,1:0,1:0,1,0,1,H,30,30
+cha,Championship,England,2023-2024,2024-03-06,19:45,2024-03-06T19:45:00Z,Watford,Swansea,0:1,1:1,1,1,2,D,18,"18,57"
+cha,Championship,England,2023-2024,2024-03-06,20:00,2024-03-06T20:00:00Z,QPR,West Brom,1:2,2:2,2,2,4,D,17,"17,25,27,81"
+cha,Championship,England,2023-2024,2024-03-08,20:00,2024-03-08T20:00:00Z,Sheffield Wed,Leeds,0:1,0:2,0,2,2,A,50,"50,58"
+cha,Championship,England,2023-2024,2024-03-09,12:30,2024-03-09T12:30:00Z,Cardiff,Ipswich,0:0,2:1,2,1,3,H,79,"79,95,100"
+cha,Championship,England,2023-2024,2024-03-09,15:00,2024-03-09T15:00:00Z,Blackburn,Plymouth,1:0,1:1,1,1,2,D,7,"7,74"
+cha,Championship,England,2023-2024,2024-03-09,15:00,2024-03-09T15:00:00Z,Millwall,Birmingham,0:0,1:0,1,0,1,H,90,90
+cha,Championship,England,2023-2024,2024-03-09,15:00,2024-03-09T15:00:00Z,Norwich,Rotherham,4:0,5:0,5,0,5,H,13,"13,21,32,46,47"
+cha,Championship,England,2023-2024,2024-03-09,15:00,2024-03-09T15:00:00Z,Preston,Stoke,0:0,1:2,1,2,3,A,64,"64,68,87"
+cha,Championship,England,2023-2024,2024-03-09,15:00,2024-03-09T15:00:00Z,QPR,Middlesbrough,0:0,0:2,0,2,2,A,64,"64,76"
+cha,Championship,England,2023-2024,2024-03-09,15:00,2024-03-09T15:00:00Z,Southampton,Sunderland,2:0,4:2,4,2,6,H,9,"9,37,62,71,77,80"
+cha,Championship,England,2023-2024,2024-03-09,15:00,2024-03-09T15:00:00Z,Watford,Coventry,1:1,1:2,1,2,3,A,20,"20,40,72"
+cha,Championship,England,2023-2024,2024-03-09,15:00,2024-03-09T15:00:00Z,Hull,Leicester,1:1,2:2,2,2,4,D,16,"16,31,60,62"
+cha,Championship,England,2023-2024,2024-03-10,12:00,2024-03-10T12:00:00Z,Huddersfield,West Brom,1:0,1:4,1,4,5,A,30,"30,51,60,66,73"
+cha,Championship,England,2023-2024,2024-03-10,12:30,2024-03-10T12:30:00Z,Bristol City,Swansea,0:0,1:0,1,0,1,H,73,73
+cha,Championship,England,2023-2024,2024-03-12,19:45,2024-03-12T19:45:00Z,Birmingham,Middlesbrough,0:1,0:1,0,1,1,A,17,17
+cha,Championship,England,2023-2024,2024-03-16,15:00,2024-03-16T15:00:00Z,Rotherham,Huddersfield,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2023-2024,2024-03-16,15:00,2024-03-16T15:00:00Z,West Brom,Bristol City,1:0,2:0,2,0,2,H,45,"45,50"
+cha,Championship,England,2023-2024,2024-03-16,12:30,2024-03-16T12:30:00Z,Swansea,Cardiff,1:0,2:0,2,0,2,H,34,"34,96"
+cha,Championship,England,2023-2024,2024-03-16,15:00,2024-03-16T15:00:00Z,Sunderland,QPR,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2023-2024,2024-03-16,15:00,2024-03-16T15:00:00Z,Stoke,Norwich,0:2,0:3,0,3,3,A,24,"24,28,60"
+cha,Championship,England,2023-2024,2024-03-16,15:00,2024-03-16T15:00:00Z,Plymouth,Preston,0:1,0:1,0,1,1,A,43,43
+cha,Championship,England,2023-2024,2024-03-16,15:00,2024-03-16T15:00:00Z,Middlesbrough,Blackburn,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2023-2024,2024-03-16,15:00,2024-03-16T15:00:00Z,Ipswich,Sheffield Wed,3:0,6:0,6,0,6,H,15,"15,37,46,48,80,90"
+cha,Championship,England,2023-2024,2024-03-16,15:00,2024-03-16T15:00:00Z,Birmingham,Watford,0:1,0:1,0,1,1,A,44,44
+cha,Championship,England,2023-2024,2024-03-17,15:00,2024-03-17T15:00:00Z,Leeds,Millwall,1:0,2:0,2,0,2,H,33,"33,79"
+cha,Championship,England,2023-2024,2024-03-29,12:30,2024-03-29T12:30:00Z,Bristol City,Leicester,0:0,1:0,1,0,1,H,73,73
+cha,Championship,England,2023-2024,2024-03-29,17:30,2024-03-29T17:30:00Z,Blackburn,Ipswich,0:1,0:1,0,1,1,A,9,9
+cha,Championship,England,2023-2024,2024-03-29,15:00,2024-03-29T15:00:00Z,Southampton,Middlesbrough,1:0,1:1,1,1,2,D,12,"12,90"
+cha,Championship,England,2023-2024,2024-03-29,15:00,2024-03-29T15:00:00Z,Sheffield Wed,Swansea,1:0,1:1,1,1,2,D,41,"41,76"
+cha,Championship,England,2023-2024,2024-03-29,20:00,2024-03-29T20:00:00Z,Watford,Leeds,2:1,2:2,2,2,4,D,31,"31,37,44,85"
+cha,Championship,England,2023-2024,2024-03-29,15:00,2024-03-29T15:00:00Z,QPR,Birmingham,0:0,2:1,2,1,3,H,62,"62,65,92"
+cha,Championship,England,2023-2024,2024-03-29,15:00,2024-03-29T15:00:00Z,Preston,Rotherham,3:0,3:0,3,0,3,H,22,"22,37,42"
+cha,Championship,England,2023-2024,2024-03-29,15:00,2024-03-29T15:00:00Z,Norwich,Plymouth,0:1,2:1,2,1,3,H,10,"10,67,74"
+cha,Championship,England,2023-2024,2024-03-29,13:00,2024-03-29T13:00:00Z,Millwall,West Brom,1:0,1:1,1,1,2,D,21,"21,67"
+cha,Championship,England,2023-2024,2024-03-29,15:00,2024-03-29T15:00:00Z,Hull,Stoke,0:0,0:2,0,2,2,A,69,"69,93"
+cha,Championship,England,2023-2024,2024-03-29,15:00,2024-03-29T15:00:00Z,Cardiff,Sunderland,0:2,0:2,0,2,2,A,12,"12,27"
+cha,Championship,England,2023-2024,2024-03-29,15:00,2024-03-29T15:00:00Z,Huddersfield,Coventry,0:2,1:3,1,3,4,A,16,"16,22,79,94"
+cha,Championship,England,2023-2024,2024-04-01,19:00,2024-04-01T19:00:00Z,Leeds,Hull,1:1,3:1,3,1,4,H,9,"9,34,88,97"
+cha,Championship,England,2023-2024,2024-04-01,14:00,2024-04-01T14:00:00Z,Coventry,Cardiff,1:1,1:2,1,2,3,A,22,"22,29,67"
+cha,Championship,England,2023-2024,2024-04-01,14:00,2024-04-01T14:00:00Z,Birmingham,Preston,0:0,1:0,1,0,1,H,68,68
+cha,Championship,England,2023-2024,2024-04-01,11:30,2024-04-01T11:30:00Z,Leicester,Norwich,1:1,3:1,3,1,4,H,20,"20,33,61,93"
+cha,Championship,England,2023-2024,2024-04-01,14:00,2024-04-01T14:00:00Z,Middlesbrough,Sheffield Wed,1:0,2:0,2,0,2,H,41,"41,73"
+cha,Championship,England,2023-2024,2024-04-01,14:00,2024-04-01T14:00:00Z,Plymouth,Bristol City,0:0,0:1,0,1,1,A,57,57
+cha,Championship,England,2023-2024,2024-04-01,14:00,2024-04-01T14:00:00Z,Rotherham,Millwall,0:0,2:1,2,1,3,H,71,"71,78,86"
+cha,Championship,England,2023-2024,2024-04-01,14:00,2024-04-01T14:00:00Z,Swansea,QPR,0:0,0:1,0,1,1,A,71,71
+cha,Championship,England,2023-2024,2024-04-01,14:00,2024-04-01T14:00:00Z,West Brom,Watford,0:0,2:2,2,2,4,D,51,"51,66,70,91"
+cha,Championship,England,2023-2024,2024-04-01,14:00,2024-04-01T14:00:00Z,Stoke,Huddersfield,0:1,1:1,1,1,2,D,45,"45,50"
+cha,Championship,England,2023-2024,2024-04-01,14:00,2024-04-01T14:00:00Z,Sunderland,Blackburn,0:2,1:5,1,5,6,A,29,"29,36,47,54,77,81"
+cha,Championship,England,2023-2024,2024-04-01,16:30,2024-04-01T16:30:00Z,Ipswich,Southampton,1:2,3:2,3,2,5,H,13,"13,14,23,68,97"
+cha,Championship,England,2023-2024,2024-04-05,19:00,2024-04-05T19:00:00Z,Rotherham,Plymouth,0:1,0:1,0,1,1,A,32,32
+cha,Championship,England,2023-2024,2024-04-06,11:30,2024-04-06T11:30:00Z,Norwich,Ipswich,1:0,1:0,1,0,1,H,39,39
+cha,Championship,England,2023-2024,2024-04-06,14:00,2024-04-06T14:00:00Z,Watford,Preston,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2023-2024,2024-04-06,14:00,2024-04-06T14:00:00Z,Stoke,West Brom,0:1,2:2,2,2,4,D,24,"24,57,68,78"
+cha,Championship,England,2023-2024,2024-04-06,14:00,2024-04-06T14:00:00Z,Sunderland,Bristol City,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2023-2024,2024-04-06,14:00,2024-04-06T14:00:00Z,Leicester,Birmingham,1:1,2:1,2,1,3,H,28,"28,45,87"
+cha,Championship,England,2023-2024,2024-04-06,14:00,2024-04-06T14:00:00Z,Blackburn,Southampton,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2023-2024,2024-04-06,14:00,2024-04-06T14:00:00Z,Cardiff,Hull,0:2,1:3,1,3,4,A,32,"32,44,57,59"
+cha,Championship,England,2023-2024,2024-04-06,14:00,2024-04-06T14:00:00Z,Coventry,Leeds,1:0,2:1,2,1,3,H,9,"9,49,76"
+cha,Championship,England,2023-2024,2024-04-06,14:00,2024-04-06T14:00:00Z,Huddersfield,Millwall,0:0,1:0,1,0,1,H,94,94
+cha,Championship,England,2023-2024,2024-04-06,14:00,2024-04-06T14:00:00Z,Middlesbrough,Swansea,1:0,2:0,2,0,2,H,46,"46,79"
+cha,Championship,England,2023-2024,2024-04-06,14:00,2024-04-06T14:00:00Z,QPR,Sheffield Wed,0:0,0:2,0,2,2,A,59,"59,96"
+cha,Championship,England,2023-2024,2024-04-09,19:00,2024-04-09T19:00:00Z,Leeds,Sunderland,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2023-2024,2024-04-09,18:45,2024-04-09T18:45:00Z,Preston,Huddersfield,0:1,4:1,4,1,5,H,42,"42,53,84,87,92"
+cha,Championship,England,2023-2024,2024-04-09,18:45,2024-04-09T18:45:00Z,Sheffield Wed,Norwich,0:2,2:2,2,2,4,D,11,"11,16,78,85"
+cha,Championship,England,2023-2024,2024-04-09,18:45,2024-04-09T18:45:00Z,Southampton,Coventry,2:0,2:1,2,1,3,H,18,"18,38,68"
+cha,Championship,England,2023-2024,2024-04-09,18:45,2024-04-09T18:45:00Z,Plymouth,QPR,0:0,1:1,1,1,2,D,73,"73,85"
+cha,Championship,England,2023-2024,2024-04-09,18:45,2024-04-09T18:45:00Z,Millwall,Leicester,0:0,1:0,1,0,1,H,59,59
+cha,Championship,England,2023-2024,2024-04-10,18:45,2024-04-10T18:45:00Z,Ipswich,Watford,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2023-2024,2024-04-10,18:45,2024-04-10T18:45:00Z,Bristol City,Blackburn,2:0,5:0,5,0,5,H,24,"24,32,73,78,96"
+cha,Championship,England,2023-2024,2024-04-10,18:45,2024-04-10T18:45:00Z,Birmingham,Cardiff,0:0,0:1,0,1,1,A,65,65
+cha,Championship,England,2023-2024,2024-04-10,18:45,2024-04-10T18:45:00Z,Hull,Middlesbrough,2:1,2:2,2,2,4,D,4,"4,29,41,71"
+cha,Championship,England,2023-2024,2024-04-10,19:00,2024-04-10T19:00:00Z,West Brom,Rotherham,2:0,2:0,2,0,2,H,23,"23,46"
+cha,Championship,England,2023-2024,2024-04-10,19:00,2024-04-10T19:00:00Z,Swansea,Stoke,1:0,3:0,3,0,3,H,19,"19,53,73"
+cha,Championship,England,2023-2024,2024-04-12,19:00,2024-04-12T19:00:00Z,Plymouth,Leicester,1:0,1:0,1,0,1,H,21,21
+cha,Championship,England,2023-2024,2024-04-13,14:00,2024-04-13T14:00:00Z,Hull,QPR,2:0,3:0,3,0,3,H,8,"8,27,52"
+cha,Championship,England,2023-2024,2024-04-13,14:00,2024-04-13T14:00:00Z,West Brom,Sunderland,0:1,0:1,0,1,1,A,47,47
+cha,Championship,England,2023-2024,2024-04-13,14:00,2024-04-13T14:00:00Z,Swansea,Rotherham,0:0,1:0,1,0,1,H,74,74
+cha,Championship,England,2023-2024,2024-04-13,14:00,2024-04-13T14:00:00Z,Southampton,Watford,2:1,3:2,3,2,5,H,1,"1,20,34,85,99"
+cha,Championship,England,2023-2024,2024-04-13,14:00,2024-04-13T14:00:00Z,Sheffield Wed,Stoke,0:0,1:1,1,1,2,D,68,"68,76"
+cha,Championship,England,2023-2024,2024-04-13,14:00,2024-04-13T14:00:00Z,Preston,Norwich,0:0,0:1,0,1,1,A,86,86
+cha,Championship,England,2023-2024,2024-04-13,14:00,2024-04-13T14:00:00Z,Millwall,Cardiff,2:1,3:1,3,1,4,H,9,"9,24,49,93"
+cha,Championship,England,2023-2024,2024-04-13,11:30,2024-04-13T11:30:00Z,Leeds,Blackburn,0:0,0:1,0,1,1,A,82,82
+cha,Championship,England,2023-2024,2024-04-13,14:00,2024-04-13T14:00:00Z,Ipswich,Middlesbrough,1:1,1:1,1,1,2,D,20,"20,30"
+cha,Championship,England,2023-2024,2024-04-13,14:00,2024-04-13T14:00:00Z,Bristol City,Huddersfield,0:0,1:1,1,1,2,D,81,"81,100"
+cha,Championship,England,2023-2024,2024-04-13,14:00,2024-04-13T14:00:00Z,Birmingham,Coventry,2:0,3:0,3,0,3,H,12,"12,41,59"
+cha,Championship,England,2023-2024,2024-04-16,19:00,2024-04-16T19:00:00Z,Southampton,Preston,3:0,3:0,3,0,3,H,19,"19,29,33"
+cha,Championship,England,2023-2024,2024-04-20,14:00,2024-04-20T14:00:00Z,Cardiff,Southampton,0:1,2:1,2,1,3,H,12,"12,68,96"
+cha,Championship,England,2023-2024,2024-04-20,14:00,2024-04-20T14:00:00Z,Stoke,Plymouth,2:0,3:0,3,0,3,H,43,"43,47,93"
+cha,Championship,England,2023-2024,2024-04-20,14:00,2024-04-20T14:00:00Z,Huddersfield,Swansea,0:0,0:4,0,4,4,A,73,"73,85,91,93"
+cha,Championship,England,2023-2024,2024-04-20,14:00,2024-04-20T14:00:00Z,Norwich,Bristol City,0:0,1:1,1,1,2,D,55,"55,58"
+cha,Championship,England,2023-2024,2024-04-20,11:30,2024-04-20T11:30:00Z,Leicester,West Brom,1:0,2:1,2,1,3,H,22,"22,65,76"
+cha,Championship,England,2023-2024,2024-04-20,14:00,2024-04-20T14:00:00Z,Watford,Hull,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2023-2024,2024-04-20,14:00,2024-04-20T14:00:00Z,Sunderland,Millwall,0:0,0:1,0,1,1,A,71,71
+cha,Championship,England,2023-2024,2024-04-20,14:00,2024-04-20T14:00:00Z,Rotherham,Birmingham,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2023-2024,2024-04-20,16:15,2024-04-20T16:15:00Z,QPR,Preston,1:0,1:0,1,0,1,H,20,20
+cha,Championship,England,2023-2024,2024-04-21,11:30,2024-04-21T11:30:00Z,Blackburn,Sheffield Wed,1:1,1:3,1,3,4,A,6,"6,9,58,64"
+cha,Championship,England,2023-2024,2024-04-22,19:00,2024-04-22T19:00:00Z,Middlesbrough,Leeds,2:3,3:4,3,4,7,A,7,"7,14,18,30,39,61,87"
+cha,Championship,England,2023-2024,2024-04-23,19:00,2024-04-23T19:00:00Z,Leicester,Southampton,1:0,5:0,5,0,5,H,25,"25,62,75,79,81"
+cha,Championship,England,2023-2024,2024-04-24,18:45,2024-04-24T18:45:00Z,Coventry,Hull,1:2,2:3,2,3,5,A,31,"31,36,46,58,78"
+cha,Championship,England,2023-2024,2024-04-26,19:00,2024-04-26T19:00:00Z,QPR,Leeds,2:0,4:0,4,0,4,H,8,"8,22,73,86"
+cha,Championship,England,2023-2024,2024-04-27,14:00,2024-04-27T14:00:00Z,Cardiff,Middlesbrough,0:1,1:4,1,4,5,A,45,"45,49,56,60,91"
+cha,Championship,England,2023-2024,2024-04-27,14:00,2024-04-27T14:00:00Z,Bristol City,Rotherham,1:0,2:0,2,0,2,H,32,"32,57"
+cha,Championship,England,2023-2024,2024-04-27,14:00,2024-04-27T14:00:00Z,Millwall,Plymouth,0:0,1:0,1,0,1,H,83,83
+cha,Championship,England,2023-2024,2024-04-27,14:00,2024-04-27T14:00:00Z,Watford,Sunderland,0:0,1:0,1,0,1,H,64,64
+cha,Championship,England,2023-2024,2024-04-27,14:00,2024-04-27T14:00:00Z,Southampton,Stoke,0:1,0:1,0,1,1,A,36,36
+cha,Championship,England,2023-2024,2024-04-27,14:00,2024-04-27T14:00:00Z,Sheffield Wed,West Brom,1:0,3:0,3,0,3,H,22,"22,50,69"
+cha,Championship,England,2023-2024,2024-04-27,14:00,2024-04-27T14:00:00Z,Norwich,Swansea,2:1,2:2,2,2,4,D,24,"24,34,48,53"
+cha,Championship,England,2023-2024,2024-04-27,19:00,2024-04-27T19:00:00Z,Hull,Ipswich,1:2,3:3,3,3,6,D,19,"19,40,47,56,67,87"
+cha,Championship,England,2023-2024,2024-04-27,14:00,2024-04-27T14:00:00Z,Huddersfield,Birmingham,0:1,1:1,1,1,2,D,45,"45,47"
+cha,Championship,England,2023-2024,2024-04-27,14:00,2024-04-27T14:00:00Z,Blackburn,Coventry,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2023-2024,2024-04-29,19:00,2024-04-29T19:00:00Z,Preston,Leicester,0:1,0:3,0,3,3,A,36,"36,52,67"
+cha,Championship,England,2023-2024,2024-04-30,19:00,2024-04-30T19:00:00Z,Coventry,Ipswich,0:1,1:2,1,2,3,A,8,"8,64,69"
+cha,Championship,England,2023-2024,2024-05-04,11:30,2024-05-04T11:30:00Z,West Brom,Preston,1:0,3:0,3,0,3,H,47,"47,61,68"
+cha,Championship,England,2023-2024,2024-05-04,11:30,2024-05-04T11:30:00Z,Leeds,Southampton,1:2,1:2,1,2,3,A,18,"18,21,35"
+cha,Championship,England,2023-2024,2024-05-04,11:30,2024-05-04T11:30:00Z,Swansea,Millwall,0:0,0:1,0,1,1,A,72,72
+cha,Championship,England,2023-2024,2024-05-04,11:30,2024-05-04T11:30:00Z,Sunderland,Sheffield Wed,0:2,0:2,0,2,2,A,29,"29,38"
+cha,Championship,England,2023-2024,2024-05-04,11:30,2024-05-04T11:30:00Z,Stoke,Bristol City,3:0,4:0,4,0,4,H,25,"25,45,47,49"
+cha,Championship,England,2023-2024,2024-05-04,11:30,2024-05-04T11:30:00Z,Rotherham,Cardiff,2:1,5:2,5,2,7,H,25,"25,38,47,47,57,63,69"
+cha,Championship,England,2023-2024,2024-05-04,11:30,2024-05-04T11:30:00Z,Plymouth,Hull,1:0,1:0,1,0,1,H,40,40
+cha,Championship,England,2023-2024,2024-05-04,11:30,2024-05-04T11:30:00Z,Middlesbrough,Watford,1:0,3:1,3,1,4,H,28,"28,73,78,84"
+cha,Championship,England,2023-2024,2024-05-04,11:30,2024-05-04T11:30:00Z,Leicester,Blackburn,0:0,0:2,0,2,2,A,68,"68,94"
+cha,Championship,England,2023-2024,2024-05-04,11:30,2024-05-04T11:30:00Z,Ipswich,Huddersfield,1:0,2:0,2,0,2,H,27,"27,48"
+cha,Championship,England,2023-2024,2024-05-04,11:30,2024-05-04T11:30:00Z,Coventry,QPR,0:2,1:2,1,2,3,A,33,"33,40,83"
+cha,Championship,England,2023-2024,2024-05-04,11:30,2024-05-04T11:30:00Z,Birmingham,Norwich,0:0,1:0,1,0,1,H,55,55
+cha,Championship,England,2024-2025,2024-08-09,19:00,2024-08-09T19:00:00Z,Blackburn,Derby,1:0,4:2,4,2,6,H,19,"19,67,72,76,84,88"
+cha,Championship,England,2024-2025,2024-08-09,19:00,2024-08-09T19:00:00Z,Preston,Sheffield Utd,0:1,0:2,0,2,2,A,12,"12,55"
+cha,Championship,England,2024-2025,2024-08-10,11:30,2024-08-10T11:30:00Z,Hull,Bristol City,0:0,1:1,1,1,2,D,84,"84,91"
+cha,Championship,England,2024-2025,2024-08-10,11:30,2024-08-10T11:30:00Z,Leeds,Portsmouth,1:2,3:3,3,3,6,D,10,"10,23,41,46,92,95"
+cha,Championship,England,2024-2025,2024-08-10,11:30,2024-08-10T11:30:00Z,Middlesbrough,Swansea,1:0,1:0,1,0,1,H,25,25
+cha,Championship,England,2024-2025,2024-08-10,11:30,2024-08-10T11:30:00Z,Oxford Utd,Norwich,1:0,2:0,2,0,2,H,28,"28,58"
+cha,Championship,England,2024-2025,2024-08-10,11:30,2024-08-10T11:30:00Z,Cardiff,Sunderland,0:1,0:2,0,2,2,A,18,"18,89"
+cha,Championship,England,2024-2025,2024-08-10,11:30,2024-08-10T11:30:00Z,Millwall,Watford,0:1,2:3,2,3,5,A,22,"22,55,74,88,90"
+cha,Championship,England,2024-2025,2024-08-10,11:30,2024-08-10T11:30:00Z,Stoke,Coventry,0:0,1:0,1,0,1,H,78,78
+cha,Championship,England,2024-2025,2024-08-10,11:30,2024-08-10T11:30:00Z,QPR,West Brom,1:1,1:3,1,3,4,A,16,"16,26,51,65"
+cha,Championship,England,2024-2025,2024-08-11,15:00,2024-08-11T15:00:00Z,Sheffield Wed,Plymouth,1:0,4:0,4,0,4,H,35,"35,52,82,96"
+cha,Championship,England,2024-2025,2024-08-12,19:00,2024-08-12T19:00:00Z,Luton,Burnley,0:2,1:4,1,4,5,A,6,"6,37,55,72,80"
+cha,Championship,England,2024-2025,2024-08-16,19:00,2024-08-16T19:00:00Z,Coventry,Oxford Utd,2:1,3:2,3,2,5,H,15,"15,22,31,55,96"
+cha,Championship,England,2024-2025,2024-08-17,11:30,2024-08-17T11:30:00Z,Derby,Middlesbrough,1:0,1:0,1,0,1,H,14,14
+cha,Championship,England,2024-2025,2024-08-17,14:00,2024-08-17T14:00:00Z,Burnley,Cardiff,2:0,5:0,5,0,5,H,9,"9,31,51,88,92"
+cha,Championship,England,2024-2025,2024-08-17,14:00,2024-08-17T14:00:00Z,Bristol City,Millwall,2:0,4:3,4,3,7,H,3,"3,12,51,54,64,78,88"
+cha,Championship,England,2024-2025,2024-08-17,14:00,2024-08-17T14:00:00Z,Plymouth,Hull,0:0,1:1,1,1,2,D,52,"52,63"
+cha,Championship,England,2024-2025,2024-08-17,11:30,2024-08-17T11:30:00Z,Portsmouth,Luton,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2024-2025,2024-08-17,14:00,2024-08-17T14:00:00Z,Norwich,Blackburn,0:1,2:2,2,2,4,D,20,"20,65,73,87"
+cha,Championship,England,2024-2025,2024-08-17,11:30,2024-08-17T11:30:00Z,West Brom,Leeds,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2024-2025,2024-08-17,14:00,2024-08-17T14:00:00Z,Watford,Stoke,0:0,3:0,3,0,3,H,47,"47,49,73"
+cha,Championship,England,2024-2025,2024-08-17,14:00,2024-08-17T14:00:00Z,Swansea,Preston,1:0,3:0,3,0,3,H,40,"40,61,83"
+cha,Championship,England,2024-2025,2024-08-17,14:00,2024-08-17T14:00:00Z,Sheffield Utd,QPR,2:0,2:2,2,2,4,D,6,"6,13,55,88"
+cha,Championship,England,2024-2025,2024-08-18,11:00,2024-08-18T11:00:00Z,Sunderland,Sheffield Wed,3:0,4:0,4,0,4,H,11,"11,15,24,47"
+cha,Championship,England,2024-2025,2024-08-23,19:00,2024-08-23T19:00:00Z,Sheffield Wed,Leeds,0:1,0:2,0,2,2,A,24,"24,48"
+cha,Championship,England,2024-2025,2024-08-24,14:00,2024-08-24T14:00:00Z,Preston,Luton,1:0,1:0,1,0,1,H,39,39
+cha,Championship,England,2024-2025,2024-08-24,11:30,2024-08-24T11:30:00Z,Hull,Millwall,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2024-2025,2024-08-24,11:30,2024-08-24T11:30:00Z,Bristol City,Coventry,1:0,1:1,1,1,2,D,47,"47,76"
+cha,Championship,England,2024-2025,2024-08-24,14:00,2024-08-24T14:00:00Z,Blackburn,Oxford Utd,1:1,2:1,2,1,3,H,44,"44,47,83"
+cha,Championship,England,2024-2025,2024-08-24,14:00,2024-08-24T14:00:00Z,Norwich,Sheffield Utd,1:1,1:1,1,1,2,D,22,"22,32"
+cha,Championship,England,2024-2025,2024-08-24,11:30,2024-08-24T11:30:00Z,QPR,Plymouth,1:1,1:1,1,1,2,D,3,"3,28"
+cha,Championship,England,2024-2025,2024-08-24,14:00,2024-08-24T14:00:00Z,Watford,Derby,1:1,2:1,2,1,3,H,2,"2,31,76"
+cha,Championship,England,2024-2025,2024-08-24,14:00,2024-08-24T14:00:00Z,Sunderland,Burnley,1:0,1:0,1,0,1,H,26,26
+cha,Championship,England,2024-2025,2024-08-24,14:00,2024-08-24T14:00:00Z,Stoke,West Brom,1:2,1:2,1,2,3,A,18,"18,29,31"
+cha,Championship,England,2024-2025,2024-08-24,14:00,2024-08-24T14:00:00Z,Middlesbrough,Portsmouth,1:2,2:2,2,2,4,D,2,"2,11,25,90"
+cha,Championship,England,2024-2025,2024-08-25,14:00,2024-08-25T14:00:00Z,Swansea,Cardiff,1:0,1:1,1,1,2,D,10,"10,79"
+cha,Championship,England,2024-2025,2024-08-30,19:00,2024-08-30T19:00:00Z,Luton,QPR,1:0,1:2,1,2,3,A,18,"18,59,62"
+cha,Championship,England,2024-2025,2024-08-31,14:00,2024-08-31T14:00:00Z,Derby,Bristol City,1:0,3:0,3,0,3,H,28,"28,60,89"
+cha,Championship,England,2024-2025,2024-08-31,14:00,2024-08-31T14:00:00Z,Leeds,Hull,0:0,2:0,2,0,2,H,63,"63,81"
+cha,Championship,England,2024-2025,2024-08-31,11:30,2024-08-31T11:30:00Z,Cardiff,Middlesbrough,0:0,0:2,0,2,2,A,55,"55,82"
+cha,Championship,England,2024-2025,2024-08-31,11:30,2024-08-31T11:30:00Z,Burnley,Blackburn,1:1,1:1,1,1,2,D,10,"10,23"
+cha,Championship,England,2024-2025,2024-08-31,11:30,2024-08-31T11:30:00Z,Coventry,Norwich,0:0,0:1,0,1,1,A,49,49
+cha,Championship,England,2024-2025,2024-08-31,14:00,2024-08-31T14:00:00Z,West Brom,Swansea,1:0,1:0,1,0,1,H,46,46
+cha,Championship,England,2024-2025,2024-08-31,14:00,2024-08-31T14:00:00Z,Portsmouth,Sunderland,0:1,1:3,1,3,4,A,31,"31,51,56,91"
+cha,Championship,England,2024-2025,2024-08-31,14:00,2024-08-31T14:00:00Z,Plymouth,Stoke,0:0,0:1,0,1,1,A,83,83
+cha,Championship,England,2024-2025,2024-08-31,14:00,2024-08-31T14:00:00Z,Oxford Utd,Preston,1:1,3:1,3,1,4,H,3,"3,20,53,71"
+cha,Championship,England,2024-2025,2024-08-31,14:00,2024-08-31T14:00:00Z,Millwall,Sheffield Wed,0:0,3:0,3,0,3,H,58,"58,71,88"
+cha,Championship,England,2024-2025,2024-09-01,14:00,2024-09-01T14:00:00Z,Sheffield Utd,Watford,1:0,1:0,1,0,1,H,2,2
+cha,Championship,England,2024-2025,2024-09-13,19:00,2024-09-13T19:00:00Z,Hull,Sheffield Utd,0:1,0:2,0,2,2,A,15,"15,66"
+cha,Championship,England,2024-2025,2024-09-14,14:00,2024-09-14T14:00:00Z,Derby,Cardiff,1:0,1:0,1,0,1,H,28,28
+cha,Championship,England,2024-2025,2024-09-14,11:30,2024-09-14T11:30:00Z,Leeds,Burnley,0:1,0:1,0,1,1,A,18,18
+cha,Championship,England,2024-2025,2024-09-14,14:00,2024-09-14T14:00:00Z,Blackburn,Bristol City,1:0,3:0,3,0,3,H,17,"17,55,70"
+cha,Championship,England,2024-2025,2024-09-14,14:00,2024-09-14T14:00:00Z,Watford,Coventry,0:1,1:1,1,1,2,D,4,"4,67"
+cha,Championship,England,2024-2025,2024-09-14,14:00,2024-09-14T14:00:00Z,Swansea,Norwich,1:0,1:0,1,0,1,H,4,4
+cha,Championship,England,2024-2025,2024-09-14,14:00,2024-09-14T14:00:00Z,Sheffield Wed,QPR,0:0,1:1,1,1,2,D,93,"93,96"
+cha,Championship,England,2024-2025,2024-09-14,14:00,2024-09-14T14:00:00Z,Plymouth,Sunderland,0:1,3:2,3,2,5,H,24,"24,54,73,86,93"
+cha,Championship,England,2024-2025,2024-09-14,11:30,2024-09-14T11:30:00Z,Oxford Utd,Stoke,0:0,1:0,1,0,1,H,48,48
+cha,Championship,England,2024-2025,2024-09-14,11:30,2024-09-14T11:30:00Z,Millwall,Luton,0:1,0:1,0,1,1,A,10,10
+cha,Championship,England,2024-2025,2024-09-14,14:00,2024-09-14T14:00:00Z,Middlesbrough,Preston,1:1,1:1,1,1,2,D,16,"16,43"
+cha,Championship,England,2024-2025,2024-09-15,14:00,2024-09-15T14:00:00Z,Portsmouth,West Brom,0:1,0:3,0,3,3,A,1,"1,51,92"
+cha,Championship,England,2024-2025,2024-09-20,19:00,2024-09-20T19:00:00Z,Stoke,Hull,1:0,1:3,1,3,4,A,30,"30,63,77,79"
+cha,Championship,England,2024-2025,2024-09-21,14:00,2024-09-21T14:00:00Z,Bristol City,Oxford Utd,0:1,2:1,2,1,3,H,28,"28,57,76"
+cha,Championship,England,2024-2025,2024-09-21,14:00,2024-09-21T14:00:00Z,Cardiff,Leeds,0:1,0:2,0,2,2,A,30,"30,87"
+cha,Championship,England,2024-2025,2024-09-21,14:00,2024-09-21T14:00:00Z,Burnley,Portsmouth,0:1,2:1,2,1,3,H,42,"42,63,94"
+cha,Championship,England,2024-2025,2024-09-21,14:00,2024-09-21T14:00:00Z,West Brom,Plymouth,0:0,1:0,1,0,1,H,62,62
+cha,Championship,England,2024-2025,2024-09-21,11:30,2024-09-21T11:30:00Z,Sunderland,Middlesbrough,1:0,1:0,1,0,1,H,24,24
+cha,Championship,England,2024-2025,2024-09-21,14:00,2024-09-21T14:00:00Z,Sheffield Utd,Derby,0:0,1:0,1,0,1,H,53,53
+cha,Championship,England,2024-2025,2024-09-21,11:30,2024-09-21T11:30:00Z,QPR,Millwall,1:1,1:1,1,1,2,D,34,"34,40"
+cha,Championship,England,2024-2025,2024-09-21,11:30,2024-09-21T11:30:00Z,Norwich,Watford,2:1,4:1,4,1,5,H,3,"3,26,48,54,89"
+cha,Championship,England,2024-2025,2024-09-21,14:00,2024-09-21T14:00:00Z,Luton,Sheffield Wed,0:0,2:1,2,1,3,H,52,"52,77,88"
+cha,Championship,England,2024-2025,2024-09-21,14:00,2024-09-21T14:00:00Z,Coventry,Swansea,1:2,1:2,1,2,3,A,8,"8,32,34"
+cha,Championship,England,2024-2025,2024-09-22,11:00,2024-09-22T11:00:00Z,Preston,Blackburn,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2024-2025,2024-09-27,19:00,2024-09-27T19:00:00Z,Plymouth,Luton,1:0,3:1,3,1,4,H,8,"8,69,71,93"
+cha,Championship,England,2024-2025,2024-09-28,14:00,2024-09-28T14:00:00Z,Portsmouth,Sheffield Utd,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2024-2025,2024-09-28,14:00,2024-09-28T14:00:00Z,Watford,Sunderland,1:0,2:1,2,1,3,H,28,"28,49,84"
+cha,Championship,England,2024-2025,2024-09-28,11:30,2024-09-28T11:30:00Z,Sheffield Wed,West Brom,2:0,3:2,3,2,5,H,9,"9,23,65,84,86"
+cha,Championship,England,2024-2025,2024-09-28,14:00,2024-09-28T14:00:00Z,Oxford Utd,Burnley,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2024-2025,2024-09-28,14:00,2024-09-28T14:00:00Z,Millwall,Preston,2:0,3:1,3,1,4,H,24,"24,38,47,87"
+cha,Championship,England,2024-2025,2024-09-28,14:00,2024-09-28T14:00:00Z,Middlesbrough,Stoke,1:0,2:0,2,0,2,H,34,"34,73"
+cha,Championship,England,2024-2025,2024-09-28,14:00,2024-09-28T14:00:00Z,Leeds,Coventry,1:0,3:0,3,0,3,H,16,"16,49,79"
+cha,Championship,England,2024-2025,2024-09-28,14:00,2024-09-28T14:00:00Z,Hull,Cardiff,2:1,4:1,4,1,5,H,18,"18,22,35,51,91"
+cha,Championship,England,2024-2025,2024-09-28,11:30,2024-09-28T11:30:00Z,Derby,Norwich,0:1,2:3,2,3,5,A,48,"48,60,65,87,91"
+cha,Championship,England,2024-2025,2024-09-28,11:30,2024-09-28T11:30:00Z,Blackburn,QPR,0:0,2:0,2,0,2,H,52,"52,63"
+cha,Championship,England,2024-2025,2024-09-29,14:00,2024-09-29T14:00:00Z,Swansea,Bristol City,1:0,1:1,1,1,2,D,15,"15,76"
+cha,Championship,England,2024-2025,2024-10-01,18:45,2024-10-01T18:45:00Z,Burnley,Plymouth,1:0,1:0,1,0,1,H,26,26
+cha,Championship,England,2024-2025,2024-10-01,19:00,2024-10-01T19:00:00Z,West Brom,Middlesbrough,0:0,0:1,0,1,1,A,73,73
+cha,Championship,England,2024-2025,2024-10-01,18:45,2024-10-01T18:45:00Z,Sunderland,Derby,1:0,2:0,2,0,2,H,40,"40,55"
+cha,Championship,England,2024-2025,2024-10-01,18:45,2024-10-01T18:45:00Z,QPR,Hull,1:2,1:3,1,3,4,A,25,"25,36,44,71"
+cha,Championship,England,2024-2025,2024-10-01,18:45,2024-10-01T18:45:00Z,Norwich,Leeds,1:0,1:1,1,1,2,D,15,"15,60"
+cha,Championship,England,2024-2025,2024-10-01,18:45,2024-10-01T18:45:00Z,Luton,Oxford Utd,2:1,2:2,2,2,4,D,10,"10,37,45,54"
+cha,Championship,England,2024-2025,2024-10-01,18:45,2024-10-01T18:45:00Z,Cardiff,Millwall,1:0,1:0,1,0,1,H,39,39
+cha,Championship,England,2024-2025,2024-10-01,18:45,2024-10-01T18:45:00Z,Coventry,Blackburn,1:0,3:0,3,0,3,H,11,"11,48,84"
+cha,Championship,England,2024-2025,2024-10-02,19:00,2024-10-02T19:00:00Z,Bristol City,Sheffield Wed,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2024-2025,2024-10-02,18:45,2024-10-02T18:45:00Z,Stoke,Portsmouth,3:1,6:1,6,1,7,H,13,"13,29,43,46,48,51,53"
+cha,Championship,England,2024-2025,2024-10-02,18:45,2024-10-02T18:45:00Z,Sheffield Utd,Swansea,1:0,1:0,1,0,1,H,44,44
+cha,Championship,England,2024-2025,2024-10-02,18:45,2024-10-02T18:45:00Z,Preston,Watford,0:0,3:0,3,0,3,H,53,"53,65,75"
+cha,Championship,England,2024-2025,2024-10-04,19:00,2024-10-04T19:00:00Z,Sunderland,Leeds,1:1,2:2,2,2,4,D,9,"9,22,56,97"
+cha,Championship,England,2024-2025,2024-10-05,14:00,2024-10-05T14:00:00Z,West Brom,Millwall,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2024-2025,2024-10-05,14:00,2024-10-05T14:00:00Z,Watford,Middlesbrough,0:0,2:1,2,1,3,H,54,"54,75,87"
+cha,Championship,England,2024-2025,2024-10-05,14:00,2024-10-05T14:00:00Z,Swansea,Stoke,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2024-2025,2024-10-05,14:00,2024-10-05T14:00:00Z,Sheffield Utd,Luton,1:0,2:0,2,0,2,H,12,"12,52"
+cha,Championship,England,2024-2025,2024-10-05,11:30,2024-10-05T11:30:00Z,Portsmouth,Oxford Utd,0:0,1:1,1,1,2,D,58,"58,72"
+cha,Championship,England,2024-2025,2024-10-05,14:00,2024-10-05T14:00:00Z,Plymouth,Blackburn,1:0,2:1,2,1,3,H,15,"15,86,97"
+cha,Championship,England,2024-2025,2024-10-05,11:30,2024-10-05T11:30:00Z,Norwich,Hull,2:0,4:0,4,0,4,H,16,"16,20,66,78"
+cha,Championship,England,2024-2025,2024-10-05,14:00,2024-10-05T14:00:00Z,Derby,QPR,0:0,2:0,2,0,2,H,54,"54,55"
+cha,Championship,England,2024-2025,2024-10-05,11:30,2024-10-05T11:30:00Z,Burnley,Preston,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2024-2025,2024-10-05,14:00,2024-10-05T14:00:00Z,Coventry,Sheffield Wed,1:1,1:2,1,2,3,A,26,"26,47,93"
+cha,Championship,England,2024-2025,2024-10-06,14:00,2024-10-06T14:00:00Z,Bristol City,Cardiff,0:0,1:1,1,1,2,D,54,"54,73"
+cha,Championship,England,2024-2025,2024-10-18,19:00,2024-10-18T19:00:00Z,Leeds,Sheffield Utd,0:0,2:0,2,0,2,H,69,"69,90"
+cha,Championship,England,2024-2025,2024-10-19,11:30,2024-10-19T11:30:00Z,Luton,Watford,1:0,3:0,3,0,3,H,11,"11,47,91"
+cha,Championship,England,2024-2025,2024-10-19,14:00,2024-10-19T14:00:00Z,Blackburn,Swansea,1:0,1:0,1,0,1,H,13,13
+cha,Championship,England,2024-2025,2024-10-19,14:00,2024-10-19T14:00:00Z,Stoke,Norwich,1:1,1:1,1,1,2,D,45,"45,51"
+cha,Championship,England,2024-2025,2024-10-19,14:00,2024-10-19T14:00:00Z,Sheffield Wed,Burnley,0:1,0:2,0,2,2,A,37,"37,50"
+cha,Championship,England,2024-2025,2024-10-19,14:00,2024-10-19T14:00:00Z,QPR,Portsmouth,1:1,1:2,1,2,3,A,9,"9,18,57"
+cha,Championship,England,2024-2025,2024-10-19,11:30,2024-10-19T11:30:00Z,Preston,Coventry,0:0,1:0,1,0,1,H,72,72
+cha,Championship,England,2024-2025,2024-10-19,11:30,2024-10-19T11:30:00Z,Oxford Utd,West Brom,0:1,1:1,1,1,2,D,29,"29,92"
+cha,Championship,England,2024-2025,2024-10-19,14:00,2024-10-19T14:00:00Z,Millwall,Derby,0:0,1:1,1,1,2,D,78,"78,85"
+cha,Championship,England,2024-2025,2024-10-19,14:00,2024-10-19T14:00:00Z,Middlesbrough,Bristol City,0:2,0:2,0,2,2,A,27,"27,47"
+cha,Championship,England,2024-2025,2024-10-19,11:30,2024-10-19T11:30:00Z,Cardiff,Plymouth,2:0,5:0,5,0,5,H,16,"16,24,52,75,80"
+cha,Championship,England,2024-2025,2024-10-20,14:00,2024-10-20T14:00:00Z,Hull,Sunderland,0:0,0:1,0,1,1,A,63,63
+cha,Championship,England,2024-2025,2024-10-22,19:00,2024-10-22T19:00:00Z,QPR,Coventry,0:1,1:1,1,1,2,D,4,"4,63"
+cha,Championship,England,2024-2025,2024-10-22,18:45,2024-10-22T18:45:00Z,Sheffield Wed,Swansea,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2024-2025,2024-10-22,18:45,2024-10-22T18:45:00Z,Stoke,Bristol City,2:0,2:2,2,2,4,D,2,"2,14,50,52"
+cha,Championship,England,2024-2025,2024-10-22,18:45,2024-10-22T18:45:00Z,Cardiff,Portsmouth,2:0,2:0,2,0,2,H,6,"6,13"
+cha,Championship,England,2024-2025,2024-10-22,18:45,2024-10-22T18:45:00Z,Leeds,Watford,2:0,2:1,2,1,3,H,4,"4,7,47"
+cha,Championship,England,2024-2025,2024-10-22,18:45,2024-10-22T18:45:00Z,Oxford Utd,Derby,1:0,1:1,1,1,2,D,12,"12,55"
+cha,Championship,England,2024-2025,2024-10-22,18:45,2024-10-22T18:45:00Z,Preston,Norwich,2:1,2:2,2,2,4,D,6,"6,12,47,61"
+cha,Championship,England,2024-2025,2024-10-23,18:45,2024-10-23T18:45:00Z,Blackburn,West Brom,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2024-2025,2024-10-23,18:45,2024-10-23T18:45:00Z,Hull,Burnley,1:0,1:1,1,1,2,D,45,"45,77"
+cha,Championship,England,2024-2025,2024-10-23,18:45,2024-10-23T18:45:00Z,Luton,Sunderland,0:0,1:2,1,2,3,A,55,"55,63,66"
+cha,Championship,England,2024-2025,2024-10-23,19:00,2024-10-23T19:00:00Z,Middlesbrough,Sheffield Utd,0:0,1:0,1,0,1,H,80,80
+cha,Championship,England,2024-2025,2024-10-23,18:45,2024-10-23T18:45:00Z,Millwall,Plymouth,1:0,1:0,1,0,1,H,13,13
+cha,Championship,England,2024-2025,2024-10-25,19:00,2024-10-25T19:00:00Z,Portsmouth,Sheffield Wed,1:0,1:2,1,2,3,A,44,"44,55,70"
+cha,Championship,England,2024-2025,2024-10-26,11:30,2024-10-26T11:30:00Z,Watford,Blackburn,0:0,1:0,1,0,1,H,71,71
+cha,Championship,England,2024-2025,2024-10-26,14:00,2024-10-26T14:00:00Z,Sheffield Utd,Stoke,1:0,2:0,2,0,2,H,14,"14,50"
+cha,Championship,England,2024-2025,2024-10-26,11:30,2024-10-26T11:30:00Z,Bristol City,Leeds,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2024-2025,2024-10-26,14:00,2024-10-26T14:00:00Z,Burnley,QPR,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2024-2025,2024-10-26,11:30,2024-10-26T11:30:00Z,Coventry,Luton,0:2,3:2,3,2,5,H,15,"15,37,59,76,92"
+cha,Championship,England,2024-2025,2024-10-26,14:00,2024-10-26T14:00:00Z,Derby,Hull,0:0,1:1,1,1,2,D,57,"57,66"
+cha,Championship,England,2024-2025,2024-10-26,14:00,2024-10-26T14:00:00Z,Plymouth,Preston,0:2,3:3,3,3,6,D,16,"16,48,48,55,82,92"
+cha,Championship,England,2024-2025,2024-10-26,14:00,2024-10-26T14:00:00Z,Sunderland,Oxford Utd,1:0,2:0,2,0,2,H,16,"16,63"
+cha,Championship,England,2024-2025,2024-10-26,14:00,2024-10-26T14:00:00Z,West Brom,Cardiff,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2024-2025,2024-10-26,14:00,2024-10-26T14:00:00Z,Swansea,Millwall,0:0,0:1,0,1,1,A,90,90
+cha,Championship,England,2024-2025,2024-10-27,15:00,2024-10-27T15:00:00Z,Norwich,Middlesbrough,1:3,3:3,3,3,6,D,9,"9,13,40,47,71,80"
+cha,Championship,England,2024-2025,2024-11-01,20:00,2024-11-01T20:00:00Z,Luton,West Brom,0:1,1:1,1,1,2,D,49,"49,60"
+cha,Championship,England,2024-2025,2024-11-02,15:00,2024-11-02T15:00:00Z,Hull,Portsmouth,1:0,1:1,1,1,2,D,11,"11,46"
+cha,Championship,England,2024-2025,2024-11-02,15:00,2024-11-02T15:00:00Z,QPR,Sunderland,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2024-2025,2024-11-02,15:00,2024-11-02T15:00:00Z,Preston,Bristol City,0:1,1:3,1,3,4,A,6,"6,48,51,81"
+cha,Championship,England,2024-2025,2024-11-02,12:30,2024-11-02T12:30:00Z,Oxford Utd,Swansea,0:1,1:2,1,2,3,A,38,"38,80,88"
+cha,Championship,England,2024-2025,2024-11-02,12:30,2024-11-02T12:30:00Z,Stoke,Derby,1:0,2:1,2,1,3,H,9,"9,68,82"
+cha,Championship,England,2024-2025,2024-11-02,15:00,2024-11-02T15:00:00Z,Leeds,Plymouth,3:0,3:0,3,0,3,H,30,"30,33,38"
+cha,Championship,England,2024-2025,2024-11-02,15:00,2024-11-02T15:00:00Z,Cardiff,Norwich,0:0,2:1,2,1,3,H,52,"52,89,93"
+cha,Championship,England,2024-2025,2024-11-02,12:30,2024-11-02T12:30:00Z,Blackburn,Sheffield Utd,0:1,0:2,0,2,2,A,16,"16,64"
+cha,Championship,England,2024-2025,2024-11-02,15:00,2024-11-02T15:00:00Z,Middlesbrough,Coventry,0:1,0:3,0,3,3,A,42,"42,76,81"
+cha,Championship,England,2024-2025,2024-11-02,15:00,2024-11-02T15:00:00Z,Sheffield Wed,Watford,1:1,2:6,2,6,8,A,29,"29,34,52,58,67,82,85,88"
+cha,Championship,England,2024-2025,2024-11-03,15:00,2024-11-03T15:00:00Z,Millwall,Burnley,0:0,1:0,1,0,1,H,52,52
+cha,Championship,England,2024-2025,2024-11-05,19:45,2024-11-05T19:45:00Z,Sheffield Wed,Norwich,2:0,2:0,2,0,2,H,12,"12,34"
+cha,Championship,England,2024-2025,2024-11-05,19:45,2024-11-05T19:45:00Z,QPR,Middlesbrough,0:2,1:4,1,4,5,A,31,"31,35,69,87,95"
+cha,Championship,England,2024-2025,2024-11-05,19:45,2024-11-05T19:45:00Z,Bristol City,Sheffield Utd,0:0,1:2,1,2,3,A,75,"75,86,98"
+cha,Championship,England,2024-2025,2024-11-05,19:45,2024-11-05T19:45:00Z,Oxford Utd,Hull,0:0,1:0,1,0,1,H,55,55
+cha,Championship,England,2024-2025,2024-11-05,20:00,2024-11-05T20:00:00Z,Plymouth,Portsmouth,0:0,1:0,1,0,1,H,82,82
+cha,Championship,England,2024-2025,2024-11-05,20:00,2024-11-05T20:00:00Z,Swansea,Watford,1:0,1:0,1,0,1,H,35,35
+cha,Championship,England,2024-2025,2024-11-06,20:00,2024-11-06T20:00:00Z,Preston,Sunderland,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2024-2025,2024-11-06,19:45,2024-11-06T19:45:00Z,Blackburn,Stoke,0:0,0:2,0,2,2,A,57,"57,85"
+cha,Championship,England,2024-2025,2024-11-06,19:45,2024-11-06T19:45:00Z,Coventry,Derby,0:1,1:2,1,2,3,A,11,"11,73,77"
+cha,Championship,England,2024-2025,2024-11-06,20:00,2024-11-06T20:00:00Z,Luton,Cardiff,0:0,1:0,1,0,1,H,57,57
+cha,Championship,England,2024-2025,2024-11-06,19:45,2024-11-06T19:45:00Z,Millwall,Leeds,1:0,1:0,1,0,1,H,40,40
+cha,Championship,England,2024-2025,2024-11-07,20:00,2024-11-07T20:00:00Z,West Brom,Burnley,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2024-2025,2024-11-08,20:00,2024-11-08T20:00:00Z,Watford,Oxford Utd,0:0,1:0,1,0,1,H,54,54
+cha,Championship,England,2024-2025,2024-11-09,12:30,2024-11-09T12:30:00Z,Stoke,Millwall,0:1,1:1,1,1,2,D,42,"42,60"
+cha,Championship,England,2024-2025,2024-11-09,12:30,2024-11-09T12:30:00Z,Middlesbrough,Luton,2:0,5:1,5,1,6,H,30,"30,42,51,54,77,87"
+cha,Championship,England,2024-2025,2024-11-09,15:00,2024-11-09T15:00:00Z,Leeds,QPR,1:0,2:0,2,0,2,H,19,"19,95"
+cha,Championship,England,2024-2025,2024-11-09,15:00,2024-11-09T15:00:00Z,Derby,Plymouth,1:1,1:1,1,1,2,D,8,"8,41"
+cha,Championship,England,2024-2025,2024-11-09,12:30,2024-11-09T12:30:00Z,Cardiff,Blackburn,0:1,1:3,1,3,4,A,15,"15,54,73,86"
+cha,Championship,England,2024-2025,2024-11-09,15:00,2024-11-09T15:00:00Z,Sunderland,Coventry,2:0,2:2,2,2,4,D,17,"17,35,62,84"
+cha,Championship,England,2024-2025,2024-11-09,15:00,2024-11-09T15:00:00Z,Portsmouth,Preston,2:0,3:1,3,1,4,H,36,"36,45,50,89"
+cha,Championship,England,2024-2025,2024-11-09,15:00,2024-11-09T15:00:00Z,Norwich,Bristol City,0:1,0:2,0,2,2,A,16,"16,63"
+cha,Championship,England,2024-2025,2024-11-10,15:00,2024-11-10T15:00:00Z,Burnley,Swansea,0:0,1:0,1,0,1,H,94,94
+cha,Championship,England,2024-2025,2024-11-10,13:00,2024-11-10T13:00:00Z,Hull,West Brom,1:2,1:2,1,2,3,A,12,"12,17,40"
+cha,Championship,England,2024-2025,2024-11-10,12:30,2024-11-10T12:30:00Z,Sheffield Utd,Sheffield Wed,0:0,1:0,1,0,1,H,50,50
+cha,Championship,England,2024-2025,2024-11-22,20:00,2024-11-22T20:00:00Z,Plymouth,Watford,1:2,2:2,2,2,4,D,8,"8,23,41,96"
+cha,Championship,England,2024-2025,2024-11-23,15:00,2024-11-23T15:00:00Z,QPR,Stoke,0:1,1:1,1,1,2,D,24,"24,62"
+cha,Championship,England,2024-2025,2024-11-23,15:00,2024-11-23T15:00:00Z,Millwall,Sunderland,0:1,1:1,1,1,2,D,10,"10,93"
+cha,Championship,England,2024-2025,2024-11-23,15:00,2024-11-23T15:00:00Z,Preston,Derby,1:1,1:1,1,1,2,D,23,"23,29"
+cha,Championship,England,2024-2025,2024-11-23,12:30,2024-11-23T12:30:00Z,Coventry,Sheffield Utd,1:2,2:2,2,2,4,D,13,"13,22,34,80"
+cha,Championship,England,2024-2025,2024-11-23,15:00,2024-11-23T15:00:00Z,Oxford Utd,Middlesbrough,1:3,2:6,2,6,8,A,24,"24,37,42,45,49,72,80,83"
+cha,Championship,England,2024-2025,2024-11-23,15:00,2024-11-23T15:00:00Z,Luton,Hull,1:0,1:0,1,0,1,H,33,33
+cha,Championship,England,2024-2025,2024-11-23,12:30,2024-11-23T12:30:00Z,Bristol City,Burnley,0:1,0:1,0,1,1,A,23,23
+cha,Championship,England,2024-2025,2024-11-23,15:00,2024-11-23T15:00:00Z,West Brom,Norwich,2:2,2:2,2,2,4,D,11,"11,20,41,43"
+cha,Championship,England,2024-2025,2024-11-23,12:30,2024-11-23T12:30:00Z,Sheffield Wed,Cardiff,1:1,1:1,1,1,2,D,34,"34,36"
+cha,Championship,England,2024-2025,2024-11-24,15:00,2024-11-24T15:00:00Z,Swansea,Leeds,2:1,3:4,3,4,7,A,8,"8,20,48,55,73,90,91"
+cha,Championship,England,2024-2025,2024-11-26,19:45,2024-11-26T19:45:00Z,Stoke,Preston,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2024-2025,2024-11-26,20:00,2024-11-26T20:00:00Z,Sunderland,West Brom,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2024-2025,2024-11-26,19:45,2024-11-26T19:45:00Z,Watford,Bristol City,0:0,1:0,1,0,1,H,53,53
+cha,Championship,England,2024-2025,2024-11-26,19:45,2024-11-26T19:45:00Z,Sheffield Utd,Oxford Utd,2:0,3:0,3,0,3,H,10,"10,26,58"
+cha,Championship,England,2024-2025,2024-11-26,19:45,2024-11-26T19:45:00Z,Burnley,Coventry,0:0,2:0,2,0,2,H,47,"47,80"
+cha,Championship,England,2024-2025,2024-11-26,19:45,2024-11-26T19:45:00Z,Hull,Sheffield Wed,0:1,0:2,0,2,2,A,37,"37,81"
+cha,Championship,England,2024-2025,2024-11-26,19:45,2024-11-26T19:45:00Z,Norwich,Plymouth,2:1,6:1,6,1,7,H,2,"2,17,39,51,72,80,82"
+cha,Championship,England,2024-2025,2024-11-27,19:45,2024-11-27T19:45:00Z,Leeds,Luton,2:0,3:0,3,0,3,H,10,"10,46,81"
+cha,Championship,England,2024-2025,2024-11-27,19:45,2024-11-27T19:45:00Z,Cardiff,QPR,0:1,0:2,0,2,2,A,40,"40,91"
+cha,Championship,England,2024-2025,2024-11-27,20:00,2024-11-27T20:00:00Z,Derby,Swansea,0:2,1:2,1,2,3,A,2,"2,14,65"
+cha,Championship,England,2024-2025,2024-11-27,19:45,2024-11-27T19:45:00Z,Middlesbrough,Blackburn,0:0,0:1,0,1,1,A,77,77
+cha,Championship,England,2024-2025,2024-11-29,20:00,2024-11-29T20:00:00Z,Sheffield Utd,Sunderland,0:0,1:0,1,0,1,H,83,83
+cha,Championship,England,2024-2025,2024-11-30,15:00,2024-11-30T15:00:00Z,Coventry,Cardiff,1:1,2:2,2,2,4,D,4,"4,7,48,88"
+cha,Championship,England,2024-2025,2024-11-30,12:30,2024-11-30T12:30:00Z,Middlesbrough,Hull,2:0,3:1,3,1,4,H,24,"24,41,71,79"
+cha,Championship,England,2024-2025,2024-11-30,13:30,2024-11-30T13:30:00Z,Blackburn,Leeds,1:0,1:0,1,0,1,H,22,22
+cha,Championship,England,2024-2025,2024-11-30,15:00,2024-11-30T15:00:00Z,Bristol City,Plymouth,0:0,4:0,4,0,4,H,57,"57,62,70,90"
+cha,Championship,England,2024-2025,2024-11-30,12:30,2024-11-30T12:30:00Z,Watford,QPR,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2024-2025,2024-11-30,15:00,2024-11-30T15:00:00Z,Swansea,Portsmouth,1:2,2:2,2,2,4,D,25,"25,45,47,53"
+cha,Championship,England,2024-2025,2024-11-30,15:00,2024-11-30T15:00:00Z,Stoke,Burnley,0:0,0:2,0,2,2,A,52,"52,78"
+cha,Championship,England,2024-2025,2024-11-30,15:00,2024-11-30T15:00:00Z,Preston,West Brom,0:1,1:1,1,1,2,D,13,"13,55"
+cha,Championship,England,2024-2025,2024-11-30,12:30,2024-11-30T12:30:00Z,Oxford Utd,Millwall,0:1,1:1,1,1,2,D,45,"45,85"
+cha,Championship,England,2024-2025,2024-11-30,15:00,2024-11-30T15:00:00Z,Norwich,Luton,2:1,4:2,4,2,6,H,20,"20,25,33,48,81,86"
+cha,Championship,England,2024-2025,2024-12-01,15:00,2024-12-01T15:00:00Z,Derby,Sheffield Wed,1:0,1:2,1,2,3,A,9,"9,64,94"
+cha,Championship,England,2024-2025,2024-12-06,20:00,2024-12-06T20:00:00Z,Burnley,Middlesbrough,1:1,1:1,1,1,2,D,13,"13,37"
+cha,Championship,England,2024-2025,2024-12-07,12:30,2024-12-07T12:30:00Z,Sunderland,Stoke,1:1,2:1,2,1,3,H,6,"6,7,86"
+cha,Championship,England,2024-2025,2024-12-07,12:30,2024-12-07T12:30:00Z,Sheffield Wed,Preston,0:1,1:1,1,1,2,D,14,"14,76"
+cha,Championship,England,2024-2025,2024-12-07,15:00,2024-12-07T15:00:00Z,Luton,Swansea,1:0,1:1,1,1,2,D,17,"17,64"
+cha,Championship,England,2024-2025,2024-12-07,15:00,2024-12-07T15:00:00Z,Millwall,Coventry,0:0,0:1,0,1,1,A,63,63
+cha,Championship,England,2024-2025,2024-12-07,15:00,2024-12-07T15:00:00Z,Hull,Blackburn,0:1,0:1,0,1,1,A,20,20
+cha,Championship,England,2024-2025,2024-12-07,12:30,2024-12-07T12:30:00Z,Leeds,Derby,2:0,2:0,2,0,2,H,39,"39,44"
+cha,Championship,England,2024-2025,2024-12-07,15:00,2024-12-07T15:00:00Z,Portsmouth,Bristol City,1:0,3:0,3,0,3,H,20,"20,62,71"
+cha,Championship,England,2024-2025,2024-12-07,15:00,2024-12-07T15:00:00Z,QPR,Norwich,2:0,3:0,3,0,3,H,22,"22,49,49"
+cha,Championship,England,2024-2025,2024-12-08,15:00,2024-12-08T15:00:00Z,West Brom,Sheffield Utd,1:2,2:2,2,2,4,D,24,"24,35,37,62"
+cha,Championship,England,2024-2025,2024-12-10,20:00,2024-12-10T20:00:00Z,Leeds,Middlesbrough,1:0,3:1,3,1,4,H,14,"14,54,74,92"
+cha,Championship,England,2024-2025,2024-12-10,19:45,2024-12-10T19:45:00Z,Luton,Stoke,1:1,2:1,2,1,3,H,6,"6,24,90"
+cha,Championship,England,2024-2025,2024-12-10,19:45,2024-12-10T19:45:00Z,Plymouth,Swansea,0:1,1:2,1,2,3,A,44,"44,60,79"
+cha,Championship,England,2024-2025,2024-12-10,19:45,2024-12-10T19:45:00Z,Burnley,Derby,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2024-2025,2024-12-10,19:45,2024-12-10T19:45:00Z,Sunderland,Bristol City,0:0,1:1,1,1,2,D,62,"62,93"
+cha,Championship,England,2024-2025,2024-12-10,19:45,2024-12-10T19:45:00Z,Sheffield Wed,Blackburn,0:0,0:1,0,1,1,A,68,68
+cha,Championship,England,2024-2025,2024-12-10,19:45,2024-12-10T19:45:00Z,Portsmouth,Norwich,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2024-2025,2024-12-11,20:00,2024-12-11T20:00:00Z,West Brom,Coventry,1:0,2:0,2,0,2,H,11,"11,74"
+cha,Championship,England,2024-2025,2024-12-11,19:45,2024-12-11T19:45:00Z,Millwall,Sheffield Utd,0:1,0:1,0,1,1,A,42,42
+cha,Championship,England,2024-2025,2024-12-11,19:45,2024-12-11T19:45:00Z,Hull,Watford,0:0,1:1,1,1,2,D,82,"82,88"
+cha,Championship,England,2024-2025,2024-12-11,19:45,2024-12-11T19:45:00Z,QPR,Oxford Utd,0:0,2:0,2,0,2,H,53,"53,68"
+cha,Championship,England,2024-2025,2024-12-11,19:45,2024-12-11T19:45:00Z,Cardiff,Preston,0:0,0:2,0,2,2,A,48,"48,93"
+cha,Championship,England,2024-2025,2024-12-13,20:00,2024-12-13T20:00:00Z,Derby,Portsmouth,3:0,4:0,4,0,4,H,8,"8,23,29,65"
+cha,Championship,England,2024-2025,2024-12-14,15:00,2024-12-14T15:00:00Z,Blackburn,Luton,2:0,2:0,2,0,2,H,32,"32,40"
+cha,Championship,England,2024-2025,2024-12-14,15:00,2024-12-14T15:00:00Z,Stoke,Cardiff,1:1,2:2,2,2,4,D,17,"17,32,72,95"
+cha,Championship,England,2024-2025,2024-12-14,15:00,2024-12-14T15:00:00Z,Swansea,Sunderland,2:1,2:3,2,3,5,A,5,"5,17,28,73,75"
+cha,Championship,England,2024-2025,2024-12-14,12:30,2024-12-14T12:30:00Z,Preston,Leeds,1:0,1:1,1,1,2,D,23,"23,93"
+cha,Championship,England,2024-2025,2024-12-14,15:00,2024-12-14T15:00:00Z,Oxford Utd,Sheffield Wed,1:1,1:3,1,3,4,A,17,"17,28,49,61"
+cha,Championship,England,2024-2025,2024-12-14,15:00,2024-12-14T15:00:00Z,Middlesbrough,Millwall,1:0,1:0,1,0,1,H,10,10
+cha,Championship,England,2024-2025,2024-12-14,12:30,2024-12-14T12:30:00Z,Coventry,Hull,0:1,2:1,2,1,3,H,43,"43,52,72"
+cha,Championship,England,2024-2025,2024-12-14,12:30,2024-12-14T12:30:00Z,Bristol City,QPR,0:0,1:1,1,1,2,D,60,"60,65"
+cha,Championship,England,2024-2025,2024-12-14,15:00,2024-12-14T15:00:00Z,Sheffield Utd,Plymouth,1:0,2:0,2,0,2,H,19,"19,88"
+cha,Championship,England,2024-2025,2024-12-15,15:00,2024-12-15T15:00:00Z,Norwich,Burnley,1:0,1:2,1,2,3,A,2,"2,68,76"
+cha,Championship,England,2024-2025,2024-12-15,14:00,2024-12-15T14:00:00Z,Watford,West Brom,1:0,2:1,2,1,3,H,35,"35,50,67"
+cha,Championship,England,2024-2025,2024-12-20,20:00,2024-12-20T20:00:00Z,Luton,Derby,0:0,2:1,2,1,3,H,58,"58,89,92"
+cha,Championship,England,2024-2025,2024-12-21,12:30,2024-12-21T12:30:00Z,Portsmouth,Coventry,2:1,4:1,4,1,5,H,3,"3,14,43,48,55"
+cha,Championship,England,2024-2025,2024-12-21,15:00,2024-12-21T15:00:00Z,QPR,Preston,0:1,2:1,2,1,3,H,21,"21,50,89"
+cha,Championship,England,2024-2025,2024-12-21,15:00,2024-12-21T15:00:00Z,Plymouth,Middlesbrough,1:0,3:3,3,3,6,D,38,"38,50,72,77,81,84"
+cha,Championship,England,2024-2025,2024-12-21,12:30,2024-12-21T12:30:00Z,Sheffield Wed,Stoke,0:0,2:0,2,0,2,H,52,"52,76"
+cha,Championship,England,2024-2025,2024-12-21,15:00,2024-12-21T15:00:00Z,Sunderland,Norwich,0:1,2:1,2,1,3,H,21,"21,47,72"
+cha,Championship,England,2024-2025,2024-12-21,15:00,2024-12-21T15:00:00Z,Burnley,Watford,1:0,2:1,2,1,3,H,9,"9,62,80"
+cha,Championship,England,2024-2025,2024-12-21,15:00,2024-12-21T15:00:00Z,Cardiff,Sheffield Utd,0:0,0:2,0,2,2,A,65,"65,73"
+cha,Championship,England,2024-2025,2024-12-21,12:30,2024-12-21T12:30:00Z,Hull,Swansea,1:1,2:1,2,1,3,H,34,"34,42,80"
+cha,Championship,England,2024-2025,2024-12-21,15:00,2024-12-21T15:00:00Z,Leeds,Oxford Utd,1:0,4:0,4,0,4,H,9,"9,57,67,73"
+cha,Championship,England,2024-2025,2024-12-21,15:00,2024-12-21T15:00:00Z,Millwall,Blackburn,0:0,1:0,1,0,1,H,96,96
+cha,Championship,England,2024-2025,2024-12-22,15:00,2024-12-22T15:00:00Z,West Brom,Bristol City,2:0,2:0,2,0,2,H,34,"34,43"
+cha,Championship,England,2024-2025,2024-12-26,15:00,2024-12-26T15:00:00Z,Norwich,Millwall,2:0,2:1,2,1,3,H,4,"4,39,65"
+cha,Championship,England,2024-2025,2024-12-26,15:00,2024-12-26T15:00:00Z,Preston,Hull,0:0,1:0,1,0,1,H,60,60
+cha,Championship,England,2024-2025,2024-12-26,15:00,2024-12-26T15:00:00Z,Sheffield Utd,Burnley,0:1,0:2,0,2,2,A,43,"43,53"
+cha,Championship,England,2024-2025,2024-12-26,20:00,2024-12-26T20:00:00Z,Stoke,Leeds,0:1,0:2,0,2,2,A,42,"42,63"
+cha,Championship,England,2024-2025,2024-12-26,15:00,2024-12-26T15:00:00Z,Swansea,QPR,3:0,3:0,3,0,3,H,12,"12,28,33"
+cha,Championship,England,2024-2025,2024-12-26,15:00,2024-12-26T15:00:00Z,Blackburn,Sunderland,1:0,2:2,2,2,4,D,13,"13,51,55,90"
+cha,Championship,England,2024-2025,2024-12-26,15:00,2024-12-26T15:00:00Z,Watford,Portsmouth,0:1,2:1,2,1,3,H,10,"10,57,95"
+cha,Championship,England,2024-2025,2024-12-26,15:00,2024-12-26T15:00:00Z,Bristol City,Luton,0:0,1:0,1,0,1,H,47,47
+cha,Championship,England,2024-2025,2024-12-26,15:00,2024-12-26T15:00:00Z,Coventry,Plymouth,4:0,4:0,4,0,4,H,5,"5,20,39,45"
+cha,Championship,England,2024-2025,2024-12-26,17:30,2024-12-26T17:30:00Z,Derby,West Brom,1:0,2:1,2,1,3,H,28,"28,68,81"
+cha,Championship,England,2024-2025,2024-12-26,15:00,2024-12-26T15:00:00Z,Middlesbrough,Sheffield Wed,3:0,3:3,3,3,6,D,5,"5,15,30,47,54,61"
+cha,Championship,England,2024-2025,2024-12-26,15:00,2024-12-26T15:00:00Z,Oxford Utd,Cardiff,1:0,3:2,3,2,5,H,41,"41,53,57,82,95"
+cha,Championship,England,2024-2025,2024-12-29,20:00,2024-12-29T20:00:00Z,Middlesbrough,Burnley,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2024-2025,2024-12-29,15:00,2024-12-29T15:00:00Z,Oxford Utd,Plymouth,1:0,2:0,2,0,2,H,14,"14,61"
+cha,Championship,England,2024-2025,2024-12-29,12:30,2024-12-29T12:30:00Z,Preston,Sheffield Wed,1:0,3:1,3,1,4,H,29,"29,59,64,79"
+cha,Championship,England,2024-2025,2024-12-29,12:30,2024-12-29T12:30:00Z,Sheffield Utd,West Brom,1:1,1:1,1,1,2,D,23,"23,46"
+cha,Championship,England,2024-2025,2024-12-29,15:00,2024-12-29T15:00:00Z,Stoke,Sunderland,0:0,1:0,1,0,1,H,92,92
+cha,Championship,England,2024-2025,2024-12-29,15:00,2024-12-29T15:00:00Z,Swansea,Luton,1:1,2:1,2,1,3,H,5,"5,38,91"
+cha,Championship,England,2024-2025,2024-12-29,15:00,2024-12-29T15:00:00Z,Watford,Cardiff,1:2,1:2,1,2,3,A,1,"1,38,42"
+cha,Championship,England,2024-2025,2024-12-29,15:00,2024-12-29T15:00:00Z,Coventry,Millwall,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2024-2025,2024-12-29,15:00,2024-12-29T15:00:00Z,Bristol City,Portsmouth,3:0,3:0,3,0,3,H,15,"15,32,35"
+cha,Championship,England,2024-2025,2024-12-29,15:00,2024-12-29T15:00:00Z,Blackburn,Hull,0:0,0:1,0,1,1,A,77,77
+cha,Championship,England,2024-2025,2024-12-29,17:45,2024-12-29T17:45:00Z,Derby,Leeds,0:0,0:1,0,1,1,A,79,79
+cha,Championship,England,2024-2025,2024-12-29,12:30,2024-12-29T12:30:00Z,Norwich,QPR,0:1,1:1,1,1,2,D,49,"49,89"
+cha,Championship,England,2024-2025,2025-01-01,15:00,2025-01-01T15:00:00Z,Luton,Norwich,0:0,0:1,0,1,1,A,73,73
+cha,Championship,England,2024-2025,2025-01-01,15:00,2025-01-01T15:00:00Z,Burnley,Stoke,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2024-2025,2025-01-01,15:00,2025-01-01T15:00:00Z,Cardiff,Coventry,1:0,1:1,1,1,2,D,6,"6,46"
+cha,Championship,England,2024-2025,2025-01-01,17:30,2025-01-01T17:30:00Z,Hull,Middlesbrough,0:0,0:1,0,1,1,A,93,93
+cha,Championship,England,2024-2025,2025-01-01,15:00,2025-01-01T15:00:00Z,Leeds,Blackburn,0:0,1:1,1,1,2,D,88,"88,90"
+cha,Championship,England,2024-2025,2025-01-01,13:00,2025-01-01T13:00:00Z,Millwall,Oxford Utd,0:0,0:1,0,1,1,A,57,57
+cha,Championship,England,2024-2025,2025-01-01,12:30,2025-01-01T12:30:00Z,Plymouth,Bristol City,0:1,2:2,2,2,4,D,32,"32,50,56,91"
+cha,Championship,England,2024-2025,2025-01-01,15:00,2025-01-01T15:00:00Z,Portsmouth,Swansea,2:0,4:0,4,0,4,H,22,"22,29,61,78"
+cha,Championship,England,2024-2025,2025-01-01,12:30,2025-01-01T12:30:00Z,QPR,Watford,2:0,3:1,3,1,4,H,5,"5,37,55,56"
+cha,Championship,England,2024-2025,2025-01-01,15:00,2025-01-01T15:00:00Z,Sheffield Wed,Derby,1:0,4:2,4,2,6,H,8,"8,61,63,68,74,91"
+cha,Championship,England,2024-2025,2025-01-01,20:00,2025-01-01T20:00:00Z,Sunderland,Sheffield Utd,2:1,2:1,2,1,3,H,27,"27,32,35"
+cha,Championship,England,2024-2025,2025-01-01,15:00,2025-01-01T15:00:00Z,West Brom,Preston,3:0,3:1,3,1,4,H,18,"18,35,40,70"
+cha,Championship,England,2024-2025,2025-01-04,15:00,2025-01-04T15:00:00Z,Watford,Sheffield Utd,1:1,1:2,1,2,3,A,13,"13,20,53"
+cha,Championship,England,2024-2025,2025-01-04,12:30,2025-01-04T12:30:00Z,Swansea,West Brom,0:0,1:1,1,1,2,D,66,"66,92"
+cha,Championship,England,2024-2025,2025-01-04,12:30,2025-01-04T12:30:00Z,Stoke,Plymouth,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2024-2025,2025-01-04,15:00,2025-01-04T15:00:00Z,Sheffield Wed,Millwall,1:0,2:2,2,2,4,D,6,"6,65,83,85"
+cha,Championship,England,2024-2025,2025-01-04,15:00,2025-01-04T15:00:00Z,Preston,Oxford Utd,0:1,1:1,1,1,2,D,21,"21,69"
+cha,Championship,England,2024-2025,2025-01-04,15:00,2025-01-04T15:00:00Z,Norwich,Coventry,0:1,2:1,2,1,3,H,24,"24,91,95"
+cha,Championship,England,2024-2025,2025-01-04,15:00,2025-01-04T15:00:00Z,Middlesbrough,Cardiff,1:1,1:1,1,1,2,D,11,"11,21"
+cha,Championship,England,2024-2025,2025-01-04,15:00,2025-01-04T15:00:00Z,Hull,Leeds,1:0,3:3,3,3,6,D,5,"5,46,62,72,81,89"
+cha,Championship,England,2024-2025,2025-01-04,12:30,2025-01-04T12:30:00Z,Blackburn,Burnley,0:0,0:1,0,1,1,A,60,60
+cha,Championship,England,2024-2025,2025-01-04,15:00,2025-01-04T15:00:00Z,Bristol City,Derby,1:0,1:0,1,0,1,H,19,19
+cha,Championship,England,2024-2025,2025-01-05,15:00,2025-01-05T15:00:00Z,Sunderland,Portsmouth,1:0,1:0,1,0,1,H,7,7
+cha,Championship,England,2024-2025,2025-01-06,20:00,2025-01-06T20:00:00Z,QPR,Luton,1:1,2:1,2,1,3,H,24,"24,47,62"
+cha,Championship,England,2024-2025,2025-01-14,19:45,2025-01-14T19:45:00Z,Plymouth,Oxford Utd,0:1,1:1,1,1,2,D,44,"44,63"
+cha,Championship,England,2024-2025,2025-01-14,19:45,2025-01-14T19:45:00Z,Cardiff,Watford,0:0,1:1,1,1,2,D,65,"65,87"
+cha,Championship,England,2024-2025,2025-01-15,19:45,2025-01-15T19:45:00Z,Blackburn,Portsmouth,0:0,3:0,3,0,3,H,61,"61,71,76"
+cha,Championship,England,2024-2025,2025-01-17,20:00,2025-01-17T20:00:00Z,Burnley,Sunderland,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2024-2025,2025-01-18,15:00,2025-01-18T15:00:00Z,Coventry,Bristol City,0:0,1:0,1,0,1,H,62,62
+cha,Championship,England,2024-2025,2025-01-18,12:30,2025-01-18T12:30:00Z,Cardiff,Swansea,0:0,3:0,3,0,3,H,47,"47,51,67"
+cha,Championship,England,2024-2025,2025-01-18,12:30,2025-01-18T12:30:00Z,Plymouth,QPR,0:0,0:1,0,1,1,A,65,65
+cha,Championship,England,2024-2025,2025-01-18,15:00,2025-01-18T15:00:00Z,Oxford Utd,Blackburn,0:0,1:0,1,0,1,H,67,67
+cha,Championship,England,2024-2025,2025-01-18,12:30,2025-01-18T12:30:00Z,Millwall,Hull,0:0,0:1,0,1,1,A,58,58
+cha,Championship,England,2024-2025,2025-01-18,15:00,2025-01-18T15:00:00Z,Luton,Preston,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2024-2025,2025-01-18,15:00,2025-01-18T15:00:00Z,Derby,Watford,0:1,0:2,0,2,2,A,4,"4,66"
+cha,Championship,England,2024-2025,2025-01-18,15:00,2025-01-18T15:00:00Z,Portsmouth,Middlesbrough,0:1,2:1,2,1,3,H,30,"30,54,82"
+cha,Championship,England,2024-2025,2025-01-18,15:00,2025-01-18T15:00:00Z,West Brom,Stoke,0:1,1:1,1,1,2,D,9,"9,71"
+cha,Championship,England,2024-2025,2025-01-18,15:00,2025-01-18T15:00:00Z,Sheffield Utd,Norwich,1:0,2:0,2,0,2,H,22,"22,59"
+cha,Championship,England,2024-2025,2025-01-19,12:00,2025-01-19T12:00:00Z,Leeds,Sheffield Wed,1:0,3:0,3,0,3,H,3,"3,88,96"
+cha,Championship,England,2024-2025,2025-01-21,19:45,2025-01-21T19:45:00Z,Swansea,Sheffield Utd,1:0,1:2,1,2,3,A,7,"7,47,68"
+cha,Championship,England,2024-2025,2025-01-21,19:45,2025-01-21T19:45:00Z,Watford,Preston,0:1,1:2,1,2,3,A,17,"17,56,90"
+cha,Championship,England,2024-2025,2025-01-21,20:00,2025-01-21T20:00:00Z,Millwall,Cardiff,2:1,2:2,2,2,4,D,2,"2,19,46,97"
+cha,Championship,England,2024-2025,2025-01-21,19:45,2025-01-21T19:45:00Z,Oxford Utd,Luton,1:2,3:2,3,2,5,H,11,"11,22,26,59,69"
+cha,Championship,England,2024-2025,2025-01-21,19:45,2025-01-21T19:45:00Z,Middlesbrough,West Brom,1:0,2:0,2,0,2,H,29,"29,83"
+cha,Championship,England,2024-2025,2025-01-21,19:45,2025-01-21T19:45:00Z,Derby,Sunderland,0:1,0:1,0,1,1,A,28,28
+cha,Championship,England,2024-2025,2025-01-21,19:45,2025-01-21T19:45:00Z,Hull,QPR,0:0,1:2,1,2,3,A,64,"64,70,84"
+cha,Championship,England,2024-2025,2025-01-21,19:45,2025-01-21T19:45:00Z,Blackburn,Coventry,0:1,0:2,0,2,2,A,41,"41,48"
+cha,Championship,England,2024-2025,2025-01-22,19:45,2025-01-22T19:45:00Z,Portsmouth,Stoke,2:1,3:1,3,1,4,H,5,"5,9,27,49"
+cha,Championship,England,2024-2025,2025-01-22,19:45,2025-01-22T19:45:00Z,Leeds,Norwich,1:0,2:0,2,0,2,H,1,"1,65"
+cha,Championship,England,2024-2025,2025-01-22,20:00,2025-01-22T20:00:00Z,Plymouth,Burnley,0:5,0:5,0,5,5,A,11,"11,31,34,45,47"
+cha,Championship,England,2024-2025,2025-01-22,19:45,2025-01-22T19:45:00Z,Sheffield Wed,Bristol City,1:0,2:2,2,2,4,D,16,"16,51,53,86"
+cha,Championship,England,2024-2025,2025-01-24,20:00,2025-01-24T20:00:00Z,Sheffield Utd,Hull,0:1,0:3,0,3,3,A,6,"6,63,88"
+cha,Championship,England,2024-2025,2025-01-25,12:30,2025-01-25T12:30:00Z,Norwich,Swansea,1:0,5:1,5,1,6,H,44,"44,62,63,76,84,86"
+cha,Championship,England,2024-2025,2025-01-25,12:30,2025-01-25T12:30:00Z,Luton,Millwall,0:0,0:1,0,1,1,A,61,61
+cha,Championship,England,2024-2025,2025-01-25,15:00,2025-01-25T15:00:00Z,Cardiff,Derby,0:0,2:1,2,1,3,H,62,"62,64,70"
+cha,Championship,England,2024-2025,2025-01-25,15:00,2025-01-25T15:00:00Z,West Brom,Portsmouth,4:0,5:1,5,1,6,H,25,"25,32,37,44,56,93"
+cha,Championship,England,2024-2025,2025-01-25,15:00,2025-01-25T15:00:00Z,Coventry,Watford,1:0,2:1,2,1,3,H,32,"32,75,82"
+cha,Championship,England,2024-2025,2025-01-25,15:00,2025-01-25T15:00:00Z,Preston,Middlesbrough,1:0,2:1,2,1,3,H,28,"28,52,78"
+cha,Championship,England,2024-2025,2025-01-25,15:00,2025-01-25T15:00:00Z,Sunderland,Plymouth,0:0,2:2,2,2,4,D,58,"58,60,72,90"
+cha,Championship,England,2024-2025,2025-01-25,15:00,2025-01-25T15:00:00Z,Bristol City,Blackburn,1:1,2:1,2,1,3,H,12,"12,40,77"
+cha,Championship,England,2024-2025,2025-01-25,15:00,2025-01-25T15:00:00Z,QPR,Sheffield Wed,0:0,0:2,0,2,2,A,72,"72,88"
+cha,Championship,England,2024-2025,2025-01-25,12:30,2025-01-25T12:30:00Z,Stoke,Oxford Utd,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2024-2025,2025-01-27,20:00,2025-01-27T20:00:00Z,Burnley,Leeds,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2024-2025,2025-01-28,19:45,2025-01-28T19:45:00Z,Portsmouth,Millwall,0:1,0:1,0,1,1,A,40,40
+cha,Championship,England,2024-2025,2025-01-31,20:00,2025-01-31T20:00:00Z,Blackburn,Preston,1:0,2:1,2,1,3,H,39,"39,78,93"
+cha,Championship,England,2024-2025,2025-02-01,15:00,2025-02-01T15:00:00Z,Leeds,Cardiff,2:0,7:0,7,0,7,H,6,"6,13,50,65,67,88,95"
+cha,Championship,England,2024-2025,2025-02-01,12:30,2025-02-01T12:30:00Z,Watford,Norwich,0:1,0:1,0,1,1,A,41,41
+cha,Championship,England,2024-2025,2025-02-01,15:00,2025-02-01T15:00:00Z,Swansea,Coventry,0:2,0:2,0,2,2,A,17,"17,44"
+cha,Championship,England,2024-2025,2025-02-01,15:00,2025-02-01T15:00:00Z,Sheffield Wed,Luton,0:1,1:1,1,1,2,D,31,"31,60"
+cha,Championship,England,2024-2025,2025-02-01,15:00,2025-02-01T15:00:00Z,Portsmouth,Burnley,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2024-2025,2025-02-01,12:30,2025-02-01T12:30:00Z,Plymouth,West Brom,0:0,2:1,2,1,3,H,74,"74,77,88"
+cha,Championship,England,2024-2025,2025-02-01,12:30,2025-02-01T12:30:00Z,Oxford Utd,Bristol City,0:0,1:1,1,1,2,D,59,"59,65"
+cha,Championship,England,2024-2025,2025-02-01,15:00,2025-02-01T15:00:00Z,Millwall,QPR,2:1,2:1,2,1,3,H,1,"1,3,25"
+cha,Championship,England,2024-2025,2025-02-01,15:00,2025-02-01T15:00:00Z,Hull,Stoke,1:1,1:2,1,2,3,A,6,"6,43,74"
+cha,Championship,England,2024-2025,2025-02-01,15:00,2025-02-01T15:00:00Z,Derby,Sheffield Utd,0:0,0:1,0,1,1,A,49,49
+cha,Championship,England,2024-2025,2025-02-03,20:00,2025-02-03T20:00:00Z,Middlesbrough,Sunderland,1:1,2:3,2,3,5,A,11,"11,33,51,59,87"
+cha,Championship,England,2024-2025,2025-02-04,19:45,2025-02-04T19:45:00Z,Burnley,Oxford Utd,1:0,1:0,1,0,1,H,33,33
+cha,Championship,England,2024-2025,2025-02-04,19:45,2025-02-04T19:45:00Z,QPR,Blackburn,1:0,2:1,2,1,3,H,5,"5,53,76"
+cha,Championship,England,2024-2025,2025-02-05,19:45,2025-02-05T19:45:00Z,Coventry,Leeds,0:2,0:2,0,2,2,A,17,"17,26"
+cha,Championship,England,2024-2025,2025-02-08,15:00,2025-02-08T15:00:00Z,Norwich,Derby,0:0,1:1,1,1,2,D,68,"68,92"
+cha,Championship,England,2024-2025,2025-02-08,15:00,2025-02-08T15:00:00Z,Sheffield Utd,Portsmouth,1:1,2:1,2,1,3,H,24,"24,27,73"
+cha,Championship,England,2024-2025,2025-02-08,12:30,2025-02-08T12:30:00Z,Sunderland,Watford,1:1,2:2,2,2,4,D,16,"16,43,46,89"
+cha,Championship,England,2024-2025,2025-02-08,12:30,2025-02-08T12:30:00Z,West Brom,Sheffield Wed,0:0,2:1,2,1,3,H,74,"74,93,96"
+cha,Championship,England,2024-2025,2025-02-09,12:00,2025-02-09T12:00:00Z,Bristol City,Swansea,0:0,0:1,0,1,1,A,55,55
+cha,Championship,England,2024-2025,2025-02-11,20:00,2025-02-11T20:00:00Z,Norwich,Preston,0:1,0:1,0,1,1,A,5,5
+cha,Championship,England,2024-2025,2025-02-11,19:45,2025-02-11T19:45:00Z,Derby,Oxford Utd,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2024-2025,2025-02-11,19:45,2025-02-11T19:45:00Z,Coventry,QPR,0:0,1:0,1,0,1,H,94,94
+cha,Championship,England,2024-2025,2025-02-11,19:45,2025-02-11T19:45:00Z,Watford,Leeds,0:3,0:4,0,4,4,A,20,"20,28,35,62"
+cha,Championship,England,2024-2025,2025-02-11,19:45,2025-02-11T19:45:00Z,Portsmouth,Cardiff,2:1,2:1,2,1,3,H,9,"9,17,22"
+cha,Championship,England,2024-2025,2025-02-12,19:45,2025-02-12T19:45:00Z,Sunderland,Luton,1:0,2:0,2,0,2,H,13,"13,58"
+cha,Championship,England,2024-2025,2025-02-12,19:45,2025-02-12T19:45:00Z,Plymouth,Millwall,2:0,5:1,5,1,6,H,6,"6,10,53,56,80,86"
+cha,Championship,England,2024-2025,2025-02-12,20:00,2025-02-12T20:00:00Z,Sheffield Utd,Middlesbrough,1:1,3:1,3,1,4,H,32,"32,45,75,87"
+cha,Championship,England,2024-2025,2025-02-12,20:00,2025-02-12T20:00:00Z,West Brom,Blackburn,0:0,0:2,0,2,2,A,47,"47,63"
+cha,Championship,England,2024-2025,2025-02-12,19:45,2025-02-12T19:45:00Z,Swansea,Sheffield Wed,0:0,0:1,0,1,1,A,66,66
+cha,Championship,England,2024-2025,2025-02-12,19:45,2025-02-12T19:45:00Z,Burnley,Hull,2:0,2:0,2,0,2,H,3,"3,21"
+cha,Championship,England,2024-2025,2025-02-12,19:45,2025-02-12T19:45:00Z,Bristol City,Stoke,1:0,2:0,2,0,2,H,11,"11,73"
+cha,Championship,England,2024-2025,2025-02-14,20:00,2025-02-14T20:00:00Z,QPR,Derby,2:0,4:0,4,0,4,H,21,"21,35,57,66"
+cha,Championship,England,2024-2025,2025-02-15,15:00,2025-02-15T15:00:00Z,Luton,Sheffield Utd,0:0,0:1,0,1,1,A,79,79
+cha,Championship,England,2024-2025,2025-02-15,15:00,2025-02-15T15:00:00Z,Hull,Norwich,1:0,1:1,1,1,2,D,14,"14,47"
+cha,Championship,England,2024-2025,2025-02-15,12:30,2025-02-15T12:30:00Z,Cardiff,Bristol City,0:0,1:1,1,1,2,D,60,"60,90"
+cha,Championship,England,2024-2025,2025-02-15,15:00,2025-02-15T15:00:00Z,Blackburn,Plymouth,0:0,2:0,2,0,2,H,55,"55,78"
+cha,Championship,England,2024-2025,2025-02-15,12:30,2025-02-15T12:30:00Z,Oxford Utd,Portsmouth,0:0,0:2,0,2,2,A,47,"47,96"
+cha,Championship,England,2024-2025,2025-02-15,15:00,2025-02-15T15:00:00Z,Stoke,Swansea,0:0,3:1,3,1,4,H,61,"61,64,73,93"
+cha,Championship,England,2024-2025,2025-02-15,15:00,2025-02-15T15:00:00Z,Sheffield Wed,Coventry,0:1,1:2,1,2,3,A,16,"16,62,92"
+cha,Championship,England,2024-2025,2025-02-15,12:30,2025-02-15T12:30:00Z,Preston,Burnley,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2024-2025,2025-02-15,15:00,2025-02-15T15:00:00Z,Middlesbrough,Watford,0:1,0:1,0,1,1,A,40,40
+cha,Championship,England,2024-2025,2025-02-15,15:00,2025-02-15T15:00:00Z,Millwall,West Brom,1:1,1:1,1,1,2,D,19,"19,26"
+cha,Championship,England,2024-2025,2025-02-17,20:00,2025-02-17T20:00:00Z,Leeds,Sunderland,0:1,2:1,2,1,3,H,32,"32,78,95"
+cha,Championship,England,2024-2025,2025-02-18,19:45,2025-02-18T19:45:00Z,Preston,Millwall,0:1,1:1,1,1,2,D,40,"40,47"
+cha,Championship,England,2024-2025,2025-02-19,19:45,2025-02-19T19:45:00Z,Luton,Plymouth,0:0,1:1,1,1,2,D,55,"55,70"
+cha,Championship,England,2024-2025,2025-02-21,19:45,2025-02-21T19:45:00Z,Bristol City,Middlesbrough,0:1,2:1,2,1,3,H,37,"37,72,82"
+cha,Championship,England,2024-2025,2025-02-21,20:00,2025-02-21T20:00:00Z,Burnley,Sheffield Wed,1:0,4:0,4,0,4,H,43,"43,62,70,95"
+cha,Championship,England,2024-2025,2025-02-22,15:00,2025-02-22T15:00:00Z,West Brom,Oxford Utd,1:0,2:0,2,0,2,H,11,"11,101"
+cha,Championship,England,2024-2025,2025-02-22,12:30,2025-02-22T12:30:00Z,Plymouth,Cardiff,0:1,1:1,1,1,2,D,12,"12,67"
+cha,Championship,England,2024-2025,2025-02-22,15:00,2025-02-22T15:00:00Z,Portsmouth,QPR,0:0,2:1,2,1,3,H,48,"48,51,74"
+cha,Championship,England,2024-2025,2025-02-22,12:30,2025-02-22T12:30:00Z,Sunderland,Hull,0:1,0:1,0,1,1,A,18,18
+cha,Championship,England,2024-2025,2025-02-22,15:00,2025-02-22T15:00:00Z,Swansea,Blackburn,2:0,3:0,3,0,3,H,39,"39,47,62"
+cha,Championship,England,2024-2025,2025-02-22,15:00,2025-02-22T15:00:00Z,Coventry,Preston,2:0,2:1,2,1,3,H,30,"30,37,82"
+cha,Championship,England,2024-2025,2025-02-22,12:30,2025-02-22T12:30:00Z,Derby,Millwall,0:0,0:1,0,1,1,A,95,95
+cha,Championship,England,2024-2025,2025-02-22,15:00,2025-02-22T15:00:00Z,Norwich,Stoke,1:1,4:2,4,2,6,H,32,"32,47,48,71,78,97"
+cha,Championship,England,2024-2025,2025-02-23,12:00,2025-02-23T12:00:00Z,Watford,Luton,2:0,2:0,2,0,2,H,11,"11,23"
+cha,Championship,England,2024-2025,2025-02-24,20:00,2025-02-24T20:00:00Z,Sheffield Utd,Leeds,1:0,1:3,1,3,4,A,14,"14,72,89,90"
+cha,Championship,England,2024-2025,2025-02-25,19:45,2025-02-25T19:45:00Z,Stoke,Middlesbrough,1:1,1:3,1,3,4,A,20,"20,45,52,73"
+cha,Championship,England,2024-2025,2025-02-25,19:45,2025-02-25T19:45:00Z,Cardiff,Hull,0:0,1:0,1,0,1,H,52,52
+cha,Championship,England,2024-2025,2025-02-28,20:00,2025-02-28T20:00:00Z,Sheffield Wed,Sunderland,0:1,1:2,1,2,3,A,34,"34,48,71"
+cha,Championship,England,2024-2025,2025-03-01,15:00,2025-03-01T15:00:00Z,Middlesbrough,Derby,0:0,1:0,1,0,1,H,80,80
+cha,Championship,England,2024-2025,2025-03-01,12:30,2025-03-01T12:30:00Z,Blackburn,Norwich,0:0,1:1,1,1,2,D,90,"90,96"
+cha,Championship,England,2024-2025,2025-03-01,12:30,2025-03-01T12:30:00Z,Leeds,West Brom,1:1,1:1,1,1,2,D,9,"9,39"
+cha,Championship,England,2024-2025,2025-03-01,12:30,2025-03-01T12:30:00Z,Oxford Utd,Coventry,0:1,2:3,2,3,5,A,7,"7,53,58,62,71"
+cha,Championship,England,2024-2025,2025-03-01,15:00,2025-03-01T15:00:00Z,QPR,Sheffield Utd,0:1,1:2,1,2,3,A,10,"10,54,72"
+cha,Championship,England,2024-2025,2025-03-01,15:00,2025-03-01T15:00:00Z,Stoke,Watford,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2024-2025,2025-03-01,15:00,2025-03-01T15:00:00Z,Luton,Portsmouth,1:0,1:0,1,0,1,H,25,25
+cha,Championship,England,2024-2025,2025-03-04,19:45,2025-03-04T19:45:00Z,Preston,Swansea,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2024-2025,2025-03-04,19:45,2025-03-04T19:45:00Z,Cardiff,Burnley,1:2,1:2,1,2,3,A,19,"19,40,42"
+cha,Championship,England,2024-2025,2025-03-04,19:45,2025-03-04T19:45:00Z,Hull,Plymouth,0:0,2:0,2,0,2,H,48,"48,61"
+cha,Championship,England,2024-2025,2025-03-04,19:45,2025-03-04T19:45:00Z,Millwall,Bristol City,0:0,0:2,0,2,2,A,53,"53,83"
+cha,Championship,England,2024-2025,2025-03-07,20:00,2025-03-07T20:00:00Z,Norwich,Oxford Utd,1:1,1:1,1,1,2,D,5,"5,18"
+cha,Championship,England,2024-2025,2025-03-08,15:00,2025-03-08T15:00:00Z,Derby,Blackburn,2:1,2:1,2,1,3,H,3,"3,7,40"
+cha,Championship,England,2024-2025,2025-03-08,12:30,2025-03-08T12:30:00Z,Coventry,Stoke,2:0,3:2,3,2,5,H,22,"22,31,65,86,97"
+cha,Championship,England,2024-2025,2025-03-08,15:00,2025-03-08T15:00:00Z,Burnley,Luton,2:0,4:0,4,0,4,H,30,"30,39,53,94"
+cha,Championship,England,2024-2025,2025-03-08,15:00,2025-03-08T15:00:00Z,Bristol City,Hull,0:1,1:1,1,1,2,D,13,"13,54"
+cha,Championship,England,2024-2025,2025-03-08,15:00,2025-03-08T15:00:00Z,Plymouth,Sheffield Wed,0:2,0:3,0,3,3,A,15,"15,41,68"
+cha,Championship,England,2024-2025,2025-03-08,15:00,2025-03-08T15:00:00Z,West Brom,QPR,1:0,1:0,1,0,1,H,40,40
+cha,Championship,England,2024-2025,2025-03-08,12:30,2025-03-08T12:30:00Z,Watford,Millwall,1:0,1:2,1,2,3,A,30,"30,59,81"
+cha,Championship,England,2024-2025,2025-03-08,15:00,2025-03-08T15:00:00Z,Sunderland,Cardiff,1:1,2:1,2,1,3,H,2,"2,41,77"
+cha,Championship,England,2024-2025,2025-03-08,15:00,2025-03-08T15:00:00Z,Swansea,Middlesbrough,1:0,1:0,1,0,1,H,26,26
+cha,Championship,England,2024-2025,2025-03-08,15:00,2025-03-08T15:00:00Z,Sheffield Utd,Preston,0:0,1:0,1,0,1,H,56,56
+cha,Championship,England,2024-2025,2025-03-09,12:00,2025-03-09T12:00:00Z,Portsmouth,Leeds,0:0,1:0,1,0,1,H,61,61
+cha,Championship,England,2024-2025,2025-03-11,19:45,2025-03-11T19:45:00Z,Cardiff,Luton,0:0,1:2,1,2,3,A,50,"50,57,80"
+cha,Championship,England,2024-2025,2025-03-11,19:45,2025-03-11T19:45:00Z,Sunderland,Preston,0:0,1:1,1,1,2,D,65,"65,86"
+cha,Championship,England,2024-2025,2025-03-11,20:00,2025-03-11T20:00:00Z,Sheffield Utd,Bristol City,0:0,1:1,1,1,2,D,61,"61,90"
+cha,Championship,England,2024-2025,2025-03-11,19:45,2025-03-11T19:45:00Z,Norwich,Sheffield Wed,2:0,2:3,2,3,5,A,16,"16,35,64,72,76"
+cha,Championship,England,2024-2025,2025-03-11,19:45,2025-03-11T19:45:00Z,Middlesbrough,QPR,1:0,2:1,2,1,3,H,11,"11,58,80"
+cha,Championship,England,2024-2025,2025-03-11,19:45,2025-03-11T19:45:00Z,Derby,Coventry,1:0,2:0,2,0,2,H,23,"23,48"
+cha,Championship,England,2024-2025,2025-03-11,19:45,2025-03-11T19:45:00Z,Burnley,West Brom,1:1,1:1,1,1,2,D,20,"20,23"
+cha,Championship,England,2024-2025,2025-03-12,20:00,2025-03-12T20:00:00Z,Stoke,Blackburn,1:0,1:0,1,0,1,H,19,19
+cha,Championship,England,2024-2025,2025-03-12,19:45,2025-03-12T19:45:00Z,Portsmouth,Plymouth,0:1,1:2,1,2,3,A,44,"44,49,89"
+cha,Championship,England,2024-2025,2025-03-12,19:45,2025-03-12T19:45:00Z,Watford,Swansea,1:0,1:0,1,0,1,H,27,27
+cha,Championship,England,2024-2025,2025-03-12,19:45,2025-03-12T19:45:00Z,Leeds,Millwall,1:0,2:0,2,0,2,H,3,"3,85"
+cha,Championship,England,2024-2025,2025-03-12,19:45,2025-03-12T19:45:00Z,Hull,Oxford Utd,0:0,2:1,2,1,3,H,66,"66,73,76"
+cha,Championship,England,2024-2025,2025-03-14,20:00,2025-03-14T20:00:00Z,Bristol City,Norwich,2:0,2:1,2,1,3,H,6,"6,23,82"
+cha,Championship,England,2024-2025,2025-03-15,15:00,2025-03-15T15:00:00Z,Luton,Middlesbrough,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2024-2025,2025-03-15,12:30,2025-03-15T12:30:00Z,Millwall,Stoke,0:0,1:0,1,0,1,H,94,94
+cha,Championship,England,2024-2025,2025-03-15,15:00,2025-03-15T15:00:00Z,Oxford Utd,Watford,0:0,1:0,1,0,1,H,82,82
+cha,Championship,England,2024-2025,2025-03-15,15:00,2025-03-15T15:00:00Z,Plymouth,Derby,1:2,2:3,2,3,5,A,11,"11,26,38,46,88"
+cha,Championship,England,2024-2025,2025-03-15,15:00,2025-03-15T15:00:00Z,Swansea,Burnley,0:2,0:2,0,2,2,A,4,"4,22"
+cha,Championship,England,2024-2025,2025-03-15,12:30,2025-03-15T12:30:00Z,QPR,Leeds,2:1,2:2,2,2,4,D,17,"17,30,40,51"
+cha,Championship,England,2024-2025,2025-03-15,15:00,2025-03-15T15:00:00Z,West Brom,Hull,0:0,1:1,1,1,2,D,67,"67,79"
+cha,Championship,England,2024-2025,2025-03-15,15:00,2025-03-15T15:00:00Z,Coventry,Sunderland,2:0,3:0,3,0,3,H,21,"21,29,73"
+cha,Championship,England,2024-2025,2025-03-15,15:00,2025-03-15T15:00:00Z,Preston,Portsmouth,0:0,2:1,2,1,3,H,76,"76,83,87"
+cha,Championship,England,2024-2025,2025-03-15,15:00,2025-03-15T15:00:00Z,Blackburn,Cardiff,1:1,1:2,1,2,3,A,4,"4,16,73"
+cha,Championship,England,2024-2025,2025-03-16,12:30,2025-03-16T12:30:00Z,Sheffield Wed,Sheffield Utd,0:0,0:1,0,1,1,A,64,64
+cha,Championship,England,2024-2025,2025-03-28,20:00,2025-03-28T20:00:00Z,Sheffield Utd,Coventry,2:0,3:1,3,1,4,H,19,"19,30,62,92"
+cha,Championship,England,2024-2025,2025-03-29,15:00,2025-03-29T15:00:00Z,Leeds,Swansea,1:0,2:2,2,2,4,D,1,"1,64,86,96"
+cha,Championship,England,2024-2025,2025-03-29,15:00,2025-03-29T15:00:00Z,Middlesbrough,Oxford Utd,0:1,2:1,2,1,3,H,38,"38,48,80"
+cha,Championship,England,2024-2025,2025-03-29,15:00,2025-03-29T15:00:00Z,Norwich,West Brom,0:0,1:0,1,0,1,H,92,92
+cha,Championship,England,2024-2025,2025-03-29,15:00,2025-03-29T15:00:00Z,Portsmouth,Blackburn,1:0,1:0,1,0,1,H,20,20
+cha,Championship,England,2024-2025,2025-03-29,15:00,2025-03-29T15:00:00Z,Burnley,Bristol City,1:0,1:0,1,0,1,H,16,16
+cha,Championship,England,2024-2025,2025-03-29,12:30,2025-03-29T12:30:00Z,Hull,Luton,0:0,0:1,0,1,1,A,46,46
+cha,Championship,England,2024-2025,2025-03-29,12:30,2025-03-29T12:30:00Z,Watford,Plymouth,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2024-2025,2025-03-29,15:00,2025-03-29T15:00:00Z,Cardiff,Sheffield Wed,1:0,1:1,1,1,2,D,21,"21,61"
+cha,Championship,England,2024-2025,2025-03-29,15:00,2025-03-29T15:00:00Z,Stoke,QPR,2:0,3:1,3,1,4,H,21,"21,44,54,78"
+cha,Championship,England,2024-2025,2025-03-29,15:00,2025-03-29T15:00:00Z,Sunderland,Millwall,1:0,1:0,1,0,1,H,20,20
+cha,Championship,England,2024-2025,2025-04-02,18:45,2025-04-02T18:45:00Z,Derby,Preston,0:0,2:0,2,0,2,H,48,"48,52"
+cha,Championship,England,2024-2025,2025-04-04,19:00,2025-04-04T19:00:00Z,Blackburn,Middlesbrough,0:2,0:2,0,2,2,A,2,"2,8"
+cha,Championship,England,2024-2025,2025-04-05,11:30,2025-04-05T11:30:00Z,Luton,Leeds,1:1,1:1,1,1,2,D,15,"15,28"
+cha,Championship,England,2024-2025,2025-04-05,14:00,2025-04-05T14:00:00Z,Bristol City,Watford,2:0,2:1,2,1,3,H,24,"24,29,80"
+cha,Championship,England,2024-2025,2025-04-05,14:00,2025-04-05T14:00:00Z,Preston,Stoke,1:0,1:1,1,1,2,D,10,"10,75"
+cha,Championship,England,2024-2025,2025-04-05,14:00,2025-04-05T14:00:00Z,QPR,Cardiff,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2024-2025,2025-04-05,14:00,2025-04-05T14:00:00Z,Swansea,Derby,0:0,1:0,1,0,1,H,79,79
+cha,Championship,England,2024-2025,2025-04-05,11:30,2025-04-05T11:30:00Z,West Brom,Sunderland,0:1,0:1,0,1,1,A,35,35
+cha,Championship,England,2024-2025,2025-04-05,14:00,2025-04-05T14:00:00Z,Sheffield Wed,Hull,0:0,0:1,0,1,1,A,94,94
+cha,Championship,England,2024-2025,2025-04-05,14:00,2025-04-05T14:00:00Z,Plymouth,Norwich,2:0,2:1,2,1,3,H,24,"24,29,46"
+cha,Championship,England,2024-2025,2025-04-05,14:00,2025-04-05T14:00:00Z,Oxford Utd,Sheffield Utd,1:0,1:0,1,0,1,H,38,38
+cha,Championship,England,2024-2025,2025-04-05,14:00,2025-04-05T14:00:00Z,Millwall,Portsmouth,0:0,2:1,2,1,3,H,57,"57,80,87"
+cha,Championship,England,2024-2025,2025-04-05,11:30,2025-04-05T11:30:00Z,Coventry,Burnley,1:1,1:2,1,2,3,A,5,"5,16,46"
+cha,Championship,England,2024-2025,2025-04-08,19:00,2025-04-08T19:00:00Z,Middlesbrough,Leeds,0:1,0:1,0,1,1,A,2,2
+cha,Championship,England,2024-2025,2025-04-08,18:45,2025-04-08T18:45:00Z,Watford,Hull,0:0,1:0,1,0,1,H,55,55
+cha,Championship,England,2024-2025,2025-04-08,18:45,2025-04-08T18:45:00Z,Stoke,Luton,0:0,1:1,1,1,2,D,74,"74,91"
+cha,Championship,England,2024-2025,2025-04-08,18:45,2025-04-08T18:45:00Z,Sheffield Utd,Millwall,0:1,0:1,0,1,1,A,21,21
+cha,Championship,England,2024-2025,2025-04-08,18:45,2025-04-08T18:45:00Z,Preston,Cardiff,1:0,2:2,2,2,4,D,19,"19,52,72,94"
+cha,Championship,England,2024-2025,2025-04-08,18:45,2025-04-08T18:45:00Z,Norwich,Sunderland,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2024-2025,2025-04-08,18:45,2025-04-08T18:45:00Z,Derby,Burnley,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2024-2025,2025-04-08,18:45,2025-04-08T18:45:00Z,Bristol City,West Brom,0:0,2:1,2,1,3,H,56,"56,62,96"
+cha,Championship,England,2024-2025,2025-04-08,18:45,2025-04-08T18:45:00Z,Blackburn,Sheffield Wed,0:2,2:2,2,2,4,D,16,"16,38,51,85"
+cha,Championship,England,2024-2025,2025-04-09,18:45,2025-04-09T18:45:00Z,Swansea,Plymouth,3:0,3:0,3,0,3,H,4,"4,22,35"
+cha,Championship,England,2024-2025,2025-04-09,19:00,2025-04-09T19:00:00Z,Coventry,Portsmouth,0:0,1:0,1,0,1,H,94,94
+cha,Championship,England,2024-2025,2025-04-09,18:45,2025-04-09T18:45:00Z,Oxford Utd,QPR,0:2,1:3,1,3,4,A,7,"7,42,62,91"
+cha,Championship,England,2024-2025,2025-04-11,19:00,2025-04-11T19:00:00Z,Burnley,Norwich,2:0,2:1,2,1,3,H,14,"14,24,76"
+cha,Championship,England,2024-2025,2025-04-12,14:00,2025-04-12T14:00:00Z,Portsmouth,Derby,0:0,2:2,2,2,4,D,70,"70,71,75,91"
+cha,Championship,England,2024-2025,2025-04-12,14:00,2025-04-12T14:00:00Z,Millwall,Middlesbrough,0:0,1:0,1,0,1,H,65,65
+cha,Championship,England,2024-2025,2025-04-12,14:00,2025-04-12T14:00:00Z,Luton,Blackburn,0:0,0:1,0,1,1,A,52,52
+cha,Championship,England,2024-2025,2025-04-12,14:00,2025-04-12T14:00:00Z,West Brom,Watford,1:0,2:1,2,1,3,H,11,"11,60,76"
+cha,Championship,England,2024-2025,2025-04-12,11:30,2025-04-12T11:30:00Z,Leeds,Preston,2:1,2:1,2,1,3,H,4,"4,6,13"
+cha,Championship,England,2024-2025,2025-04-12,14:00,2025-04-12T14:00:00Z,Cardiff,Stoke,0:0,0:1,0,1,1,A,85,85
+cha,Championship,England,2024-2025,2025-04-12,14:00,2025-04-12T14:00:00Z,Sunderland,Swansea,0:0,0:1,0,1,1,A,58,58
+cha,Championship,England,2024-2025,2025-04-12,14:00,2025-04-12T14:00:00Z,Sheffield Wed,Oxford Utd,0:0,0:1,0,1,1,A,79,79
+cha,Championship,England,2024-2025,2025-04-12,14:00,2025-04-12T14:00:00Z,QPR,Bristol City,1:1,1:1,1,1,2,D,21,"21,30"
+cha,Championship,England,2024-2025,2025-04-12,11:30,2025-04-12T11:30:00Z,Plymouth,Sheffield Utd,0:1,2:1,2,1,3,H,44,"44,81,88"
+cha,Championship,England,2024-2025,2025-04-14,19:00,2025-04-14T19:00:00Z,Hull,Coventry,0:0,1:1,1,1,2,D,46,"46,82"
+cha,Championship,England,2024-2025,2025-04-18,14:00,2025-04-18T14:00:00Z,Swansea,Hull,0:0,1:0,1,0,1,H,51,51
+cha,Championship,England,2024-2025,2025-04-18,14:00,2025-04-18T14:00:00Z,Stoke,Sheffield Wed,1:0,2:0,2,0,2,H,21,"21,61"
+cha,Championship,England,2024-2025,2025-04-18,14:00,2025-04-18T14:00:00Z,Preston,QPR,1:0,1:2,1,2,3,A,50,"50,80,93"
+cha,Championship,England,2024-2025,2025-04-18,14:00,2025-04-18T14:00:00Z,Coventry,West Brom,1:0,2:0,2,0,2,H,6,"6,48"
+cha,Championship,England,2024-2025,2025-04-18,14:00,2025-04-18T14:00:00Z,Blackburn,Millwall,2:1,4:1,4,1,5,H,42,"42,44,46,50,59"
+cha,Championship,England,2024-2025,2025-04-18,16:30,2025-04-18T16:30:00Z,Sheffield Utd,Cardiff,1:0,2:0,2,0,2,H,33,"33,87"
+cha,Championship,England,2024-2025,2025-04-18,11:30,2025-04-18T11:30:00Z,Derby,Luton,0:1,0:1,0,1,1,A,10,10
+cha,Championship,England,2024-2025,2025-04-18,14:00,2025-04-18T14:00:00Z,Middlesbrough,Plymouth,1:1,2:1,2,1,3,H,12,"12,17,93"
+cha,Championship,England,2024-2025,2025-04-18,14:00,2025-04-18T14:00:00Z,Norwich,Portsmouth,1:3,3:5,3,5,8,A,15,"15,21,39,49,51,64,71,90"
+cha,Championship,England,2024-2025,2025-04-18,19:00,2025-04-18T19:00:00Z,Oxford Utd,Leeds,0:1,0:1,0,1,1,A,33,33
+cha,Championship,England,2024-2025,2025-04-18,14:00,2025-04-18T14:00:00Z,Watford,Burnley,1:1,1:2,1,2,3,A,8,"8,43,58"
+cha,Championship,England,2024-2025,2025-04-18,14:00,2025-04-18T14:00:00Z,Bristol City,Sunderland,0:1,2:1,2,1,3,H,31,"31,55,76"
+cha,Championship,England,2024-2025,2025-04-21,14:00,2025-04-21T14:00:00Z,West Brom,Derby,0:2,1:3,1,3,4,A,7,"7,30,70,87"
+cha,Championship,England,2024-2025,2025-04-21,14:00,2025-04-21T14:00:00Z,Plymouth,Coventry,2:1,3:1,3,1,4,H,40,"40,43,45,65"
+cha,Championship,England,2024-2025,2025-04-21,14:00,2025-04-21T14:00:00Z,Portsmouth,Watford,1:0,1:0,1,0,1,H,25,25
+cha,Championship,England,2024-2025,2025-04-21,16:30,2025-04-21T16:30:00Z,Burnley,Sheffield Utd,2:1,2:1,2,1,3,H,28,"28,37,44"
+cha,Championship,England,2024-2025,2025-04-21,14:00,2025-04-21T14:00:00Z,Cardiff,Oxford Utd,0:0,1:1,1,1,2,D,56,"56,79"
+cha,Championship,England,2024-2025,2025-04-21,14:00,2025-04-21T14:00:00Z,Hull,Preston,0:1,2:1,2,1,3,H,34,"34,50,67"
+cha,Championship,England,2024-2025,2025-04-21,14:00,2025-04-21T14:00:00Z,Leeds,Stoke,5:0,6:0,6,0,6,H,6,"6,8,20,26,41,59"
+cha,Championship,England,2024-2025,2025-04-21,14:00,2025-04-21T14:00:00Z,Luton,Bristol City,0:0,3:1,3,1,4,H,49,"49,52,59,72"
+cha,Championship,England,2024-2025,2025-04-21,14:00,2025-04-21T14:00:00Z,Millwall,Norwich,2:1,3:1,3,1,4,H,8,"8,39,49,69"
+cha,Championship,England,2024-2025,2025-04-21,14:00,2025-04-21T14:00:00Z,QPR,Swansea,0:1,1:2,1,2,3,A,29,"29,55,72"
+cha,Championship,England,2024-2025,2025-04-21,14:00,2025-04-21T14:00:00Z,Sheffield Wed,Middlesbrough,0:1,2:1,2,1,3,H,11,"11,54,89"
+cha,Championship,England,2024-2025,2025-04-21,14:00,2025-04-21T14:00:00Z,Sunderland,Blackburn,0:1,0:1,0,1,1,A,33,33
+cha,Championship,England,2024-2025,2025-04-25,19:00,2025-04-25T19:00:00Z,Stoke,Sheffield Utd,0:1,0:2,0,2,2,A,38,"38,87"
+cha,Championship,England,2024-2025,2025-04-26,14:00,2025-04-26T14:00:00Z,Middlesbrough,Norwich,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2024-2025,2025-04-26,14:00,2025-04-26T14:00:00Z,Millwall,Swansea,1:0,1:0,1,0,1,H,38,38
+cha,Championship,England,2024-2025,2025-04-26,14:00,2025-04-26T14:00:00Z,Oxford Utd,Sunderland,1:0,2:0,2,0,2,H,29,"29,48"
+cha,Championship,England,2024-2025,2025-04-26,14:00,2025-04-26T14:00:00Z,Preston,Plymouth,0:1,1:2,1,2,3,A,14,"14,75,90"
+cha,Championship,England,2024-2025,2025-04-26,11:30,2025-04-26T11:30:00Z,QPR,Burnley,0:3,0:5,0,5,5,A,9,"9,20,28,62,92"
+cha,Championship,England,2024-2025,2025-04-26,14:00,2025-04-26T14:00:00Z,Sheffield Wed,Portsmouth,1:1,1:1,1,1,2,D,9,"9,23"
+cha,Championship,England,2024-2025,2025-04-26,14:00,2025-04-26T14:00:00Z,Blackburn,Watford,0:0,2:1,2,1,3,H,47,"47,59,74"
+cha,Championship,England,2024-2025,2025-04-26,11:30,2025-04-26T11:30:00Z,Luton,Coventry,0:0,1:0,1,0,1,H,90,90
+cha,Championship,England,2024-2025,2025-04-26,14:00,2025-04-26T14:00:00Z,Hull,Derby,0:0,0:1,0,1,1,A,84,84
+cha,Championship,England,2024-2025,2025-04-26,14:00,2025-04-26T14:00:00Z,Cardiff,West Brom,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2024-2025,2025-04-28,19:00,2025-04-28T19:00:00Z,Leeds,Bristol City,1:0,4:0,4,0,4,H,21,"21,55,82,94"
+cha,Championship,England,2024-2025,2025-05-03,11:30,2025-05-03T11:30:00Z,Derby,Stoke,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2024-2025,2025-05-03,11:30,2025-05-03T11:30:00Z,West Brom,Luton,3:1,5:3,5,3,8,H,7,"7,9,30,33,57,61,65,88"
+cha,Championship,England,2024-2025,2025-05-03,11:30,2025-05-03T11:30:00Z,Watford,Sheffield Wed,1:1,1:1,1,1,2,D,29,"29,46"
+cha,Championship,England,2024-2025,2025-05-03,11:30,2025-05-03T11:30:00Z,Swansea,Oxford Utd,1:1,3:3,3,3,6,D,23,"23,40,57,62,82,93"
+cha,Championship,England,2024-2025,2025-05-03,11:30,2025-05-03T11:30:00Z,Sunderland,QPR,0:1,0:1,0,1,1,A,5,5
+cha,Championship,England,2024-2025,2025-05-03,11:30,2025-05-03T11:30:00Z,Sheffield Utd,Blackburn,0:0,1:1,1,1,2,D,50,"50,59"
+cha,Championship,England,2024-2025,2025-05-03,11:30,2025-05-03T11:30:00Z,Portsmouth,Hull,0:1,1:1,1,1,2,D,18,"18,55"
+cha,Championship,England,2024-2025,2025-05-03,11:30,2025-05-03T11:30:00Z,Plymouth,Leeds,1:0,1:2,1,2,3,A,18,"18,53,91"
+cha,Championship,England,2024-2025,2025-05-03,11:30,2025-05-03T11:30:00Z,Norwich,Cardiff,3:0,4:2,4,2,6,H,13,"13,17,23,56,67,84"
+cha,Championship,England,2024-2025,2025-05-03,11:30,2025-05-03T11:30:00Z,Coventry,Middlesbrough,1:0,2:0,2,0,2,H,44,"44,87"
+cha,Championship,England,2024-2025,2025-05-03,11:30,2025-05-03T11:30:00Z,Burnley,Millwall,1:1,3:1,3,1,4,H,11,"11,13,65,93"
+cha,Championship,England,2024-2025,2025-05-03,11:30,2025-05-03T11:30:00Z,Bristol City,Preston,0:1,2:2,2,2,4,D,28,"28,60,69,74"
+cha,Championship,England,2025-2026,2025-08-08,19:00,2025-08-08T19:00:00Z,Birmingham,Ipswich,0:0,1:1,1,1,2,D,55,"55,95"
+cha,Championship,England,2025-2026,2025-08-09,14:00,2025-08-09T14:00:00Z,West Brom,Blackburn,1:0,1:0,1,0,1,H,15,15
+cha,Championship,England,2025-2026,2025-08-09,14:00,2025-08-09T14:00:00Z,Stoke,Derby,0:0,3:1,3,1,4,H,60,"60,70,95,99"
+cha,Championship,England,2025-2026,2025-08-09,11:30,2025-08-09T11:30:00Z,Southampton,Wrexham,0:1,2:1,2,1,3,H,22,"22,90,96"
+cha,Championship,England,2025-2026,2025-08-09,11:30,2025-08-09T11:30:00Z,Charlton,Watford,0:0,1:0,1,0,1,H,94,94
+cha,Championship,England,2025-2026,2025-08-09,11:30,2025-08-09T11:30:00Z,Coventry,Hull,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2025-2026,2025-08-09,14:00,2025-08-09T14:00:00Z,QPR,Preston,1:0,1:1,1,1,2,D,41,"41,48"
+cha,Championship,England,2025-2026,2025-08-09,14:00,2025-08-09T14:00:00Z,Oxford Utd,Portsmouth,0:1,0:1,0,1,1,A,38,38
+cha,Championship,England,2025-2026,2025-08-09,16:30,2025-08-09T16:30:00Z,Sheffield Utd,Bristol City,1:2,1:4,1,4,5,A,5,"5,14,26,46,51"
+cha,Championship,England,2025-2026,2025-08-09,14:00,2025-08-09T14:00:00Z,Middlesbrough,Swansea,0:0,1:0,1,0,1,H,51,51
+cha,Championship,England,2025-2026,2025-08-09,14:00,2025-08-09T14:00:00Z,Norwich,Millwall,0:0,1:2,1,2,3,A,52,"52,55,83"
+cha,Championship,England,2025-2026,2025-08-10,15:30,2025-08-10T15:30:00Z,Leicester,Sheffield Wed,0:1,2:1,2,1,3,H,26,"26,54,87"
+cha,Championship,England,2025-2026,2025-08-16,14:00,2025-08-16T14:00:00Z,Millwall,Middlesbrough,0:0,0:3,0,3,3,A,49,"49,87,97"
+cha,Championship,England,2025-2026,2025-08-16,14:00,2025-08-16T14:00:00Z,Blackburn,Birmingham,0:0,1:2,1,2,3,A,50,"50,90,98"
+cha,Championship,England,2025-2026,2025-08-16,11:30,2025-08-16T11:30:00Z,Wrexham,West Brom,1:1,2:3,2,3,5,A,20,"20,42,74,81,95"
+cha,Championship,England,2025-2026,2025-08-16,14:00,2025-08-16T14:00:00Z,Watford,QPR,2:1,2:1,2,1,3,H,19,"19,23,49"
+cha,Championship,England,2025-2026,2025-08-16,14:00,2025-08-16T14:00:00Z,Swansea,Sheffield Utd,0:0,1:0,1,0,1,H,66,66
+cha,Championship,England,2025-2026,2025-08-16,14:00,2025-08-16T14:00:00Z,Sheffield Wed,Stoke,0:1,0:3,0,3,3,A,1,"1,46,69"
+cha,Championship,England,2025-2026,2025-08-16,14:00,2025-08-16T14:00:00Z,Preston,Leicester,1:0,2:1,2,1,3,H,7,"7,67,85"
+cha,Championship,England,2025-2026,2025-08-16,11:30,2025-08-16T11:30:00Z,Portsmouth,Norwich,0:2,1:2,1,2,3,A,6,"6,14,84"
+cha,Championship,England,2025-2026,2025-08-16,14:00,2025-08-16T14:00:00Z,Bristol City,Charlton,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2025-2026,2025-08-16,11:30,2025-08-16T11:30:00Z,Derby,Coventry,2:2,3:5,3,5,8,A,7,"7,12,25,47,50,72,75,79"
+cha,Championship,England,2025-2026,2025-08-17,11:00,2025-08-17T11:00:00Z,Ipswich,Southampton,1:1,1:1,1,1,2,D,4,"4,29"
+cha,Championship,England,2025-2026,2025-08-17,14:00,2025-08-17T14:00:00Z,Hull,Oxford Utd,2:2,3:2,3,2,5,H,2,"2,9,20,26,93"
+cha,Championship,England,2025-2026,2025-08-22,19:00,2025-08-22T19:00:00Z,Derby,Bristol City,0:1,1:1,1,1,2,D,35,"35,86"
+cha,Championship,England,2025-2026,2025-08-23,14:00,2025-08-23T14:00:00Z,Wrexham,Sheffield Wed,2:0,2:2,2,2,4,D,15,"15,31,63,81"
+cha,Championship,England,2025-2026,2025-08-23,11:30,2025-08-23T11:30:00Z,Swansea,Watford,0:1,1:1,1,1,2,D,35,"35,82"
+cha,Championship,England,2025-2026,2025-08-23,14:00,2025-08-23T14:00:00Z,Sheffield Utd,Millwall,0:1,0:1,0,1,1,A,38,38
+cha,Championship,England,2025-2026,2025-08-23,14:00,2025-08-23T14:00:00Z,Preston,Ipswich,1:0,1:0,1,0,1,H,11,11
+cha,Championship,England,2025-2026,2025-08-23,11:30,2025-08-23T11:30:00Z,Hull,Blackburn,0:1,0:3,0,3,3,A,18,"18,47,50"
+cha,Championship,England,2025-2026,2025-08-23,14:00,2025-08-23T14:00:00Z,Southampton,Stoke,0:0,1:2,1,2,3,A,54,"54,76,79"
+cha,Championship,England,2025-2026,2025-08-23,14:00,2025-08-23T14:00:00Z,Coventry,QPR,5:0,7:1,7,1,8,H,12,"12,23,35,37,43,47,66,91"
+cha,Championship,England,2025-2026,2025-08-23,14:00,2025-08-23T14:00:00Z,West Brom,Portsmouth,1:0,1:1,1,1,2,D,26,"26,56"
+cha,Championship,England,2025-2026,2025-08-23,11:30,2025-08-23T11:30:00Z,Charlton,Leicester,0:0,0:1,0,1,1,A,48,48
+cha,Championship,England,2025-2026,2025-08-23,14:00,2025-08-23T14:00:00Z,Birmingham,Oxford Utd,1:0,1:0,1,0,1,H,40,40
+cha,Championship,England,2025-2026,2025-08-23,14:00,2025-08-23T14:00:00Z,Norwich,Middlesbrough,0:2,1:2,1,2,3,A,43,"43,45,85"
+cha,Championship,England,2025-2026,2025-08-29,19:00,2025-08-29T19:00:00Z,Leicester,Birmingham,1:0,2:0,2,0,2,H,8,"8,88"
+cha,Championship,England,2025-2026,2025-08-30,14:00,2025-08-30T14:00:00Z,Oxford Utd,Coventry,1:2,2:2,2,2,4,D,12,"12,19,37,75"
+cha,Championship,England,2025-2026,2025-08-30,11:30,2025-08-30T11:30:00Z,Stoke,West Brom,0:1,0:1,0,1,1,A,14,14
+cha,Championship,England,2025-2026,2025-08-30,14:00,2025-08-30T14:00:00Z,Watford,Southampton,0:1,2:2,2,2,4,D,10,"10,65,78,81"
+cha,Championship,England,2025-2026,2025-08-30,14:00,2025-08-30T14:00:00Z,Blackburn,Norwich,0:1,0:2,0,2,2,A,45,"45,91"
+cha,Championship,England,2025-2026,2025-08-30,11:30,2025-08-30T11:30:00Z,Middlesbrough,Sheffield Utd,0:0,1:0,1,0,1,H,64,64
+cha,Championship,England,2025-2026,2025-08-30,14:00,2025-08-30T14:00:00Z,Millwall,Wrexham,0:0,0:2,0,2,2,A,58,"58,108"
+cha,Championship,England,2025-2026,2025-08-30,14:00,2025-08-30T14:00:00Z,Portsmouth,Preston,1:0,1:0,1,0,1,H,41,41
+cha,Championship,England,2025-2026,2025-08-30,11:30,2025-08-30T11:30:00Z,QPR,Charlton,1:0,3:1,3,1,4,H,8,"8,54,84,97"
+cha,Championship,England,2025-2026,2025-08-30,14:00,2025-08-30T14:00:00Z,Sheffield Wed,Swansea,0:0,0:2,0,2,2,A,50,"50,81"
+cha,Championship,England,2025-2026,2025-08-30,14:00,2025-08-30T14:00:00Z,Bristol City,Hull,3:1,4:2,4,2,6,H,3,"3,18,32,42,78,93"
+cha,Championship,England,2025-2026,2025-08-30,14:00,2025-08-30T14:00:00Z,Ipswich,Derby,1:0,2:2,2,2,4,D,33,"33,50,70,106"
+cha,Championship,England,2025-2026,2025-09-12,19:00,2025-09-12T19:00:00Z,Ipswich,Sheffield Utd,1:0,5:0,5,0,5,H,20,"20,51,61,68,78"
+cha,Championship,England,2025-2026,2025-09-13,14:00,2025-09-13T14:00:00Z,Swansea,Hull,1:1,2:2,2,2,4,D,40,"40,45,57,97"
+cha,Championship,England,2025-2026,2025-09-13,14:00,2025-09-13T14:00:00Z,Stoke,Birmingham,1:0,1:0,1,0,1,H,21,21
+cha,Championship,England,2025-2026,2025-09-13,11:30,2025-09-13T11:30:00Z,Oxford Utd,Leicester,2:1,2:2,2,2,4,D,9,"9,13,44,55"
+cha,Championship,England,2025-2026,2025-09-13,14:00,2025-09-13T14:00:00Z,Sheffield Wed,Bristol City,0:3,0:3,0,3,3,A,6,"6,18,32"
+cha,Championship,England,2025-2026,2025-09-13,14:00,2025-09-13T14:00:00Z,Wrexham,QPR,0:2,1:3,1,3,4,A,33,"33,44,67,75"
+cha,Championship,England,2025-2026,2025-09-13,14:00,2025-09-13T14:00:00Z,West Brom,Derby,0:0,0:1,0,1,1,A,84,84
+cha,Championship,England,2025-2026,2025-09-13,11:30,2025-09-13T11:30:00Z,Preston,Middlesbrough,1:0,2:2,2,2,4,D,22,"22,72,88,92"
+cha,Championship,England,2025-2026,2025-09-13,14:00,2025-09-13T14:00:00Z,Watford,Blackburn,0:0,0:1,0,1,1,A,47,47
+cha,Championship,England,2025-2026,2025-09-13,11:30,2025-09-13T11:30:00Z,Charlton,Millwall,1:0,1:1,1,1,2,D,40,"40,88"
+cha,Championship,England,2025-2026,2025-09-13,14:00,2025-09-13T14:00:00Z,Coventry,Norwich,0:1,1:1,1,1,2,D,17,"17,96"
+cha,Championship,England,2025-2026,2025-09-14,11:00,2025-09-14T11:00:00Z,Southampton,Portsmouth,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2025-2026,2025-09-19,19:00,2025-09-19T19:00:00Z,Middlesbrough,West Brom,1:0,2:1,2,1,3,H,26,"26,61,90"
+cha,Championship,England,2025-2026,2025-09-20,11:30,2025-09-20T11:30:00Z,Birmingham,Swansea,0:0,1:0,1,0,1,H,94,94
+cha,Championship,England,2025-2026,2025-09-20,14:00,2025-09-20T14:00:00Z,Sheffield Utd,Charlton,0:0,0:1,0,1,1,A,90,90
+cha,Championship,England,2025-2026,2025-09-20,11:30,2025-09-20T11:30:00Z,QPR,Stoke,0:0,1:0,1,0,1,H,75,75
+cha,Championship,England,2025-2026,2025-09-20,14:00,2025-09-20T14:00:00Z,Portsmouth,Sheffield Wed,0:1,0:2,0,2,2,A,12,"12,50"
+cha,Championship,England,2025-2026,2025-09-20,11:30,2025-09-20T11:30:00Z,Leicester,Coventry,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2025-2026,2025-09-20,14:00,2025-09-20T14:00:00Z,Hull,Southampton,1:0,3:1,3,1,4,H,22,"22,59,70,95"
+cha,Championship,England,2025-2026,2025-09-20,14:00,2025-09-20T14:00:00Z,Derby,Preston,0:1,0:1,0,1,1,A,29,29
+cha,Championship,England,2025-2026,2025-09-20,14:00,2025-09-20T14:00:00Z,Norwich,Wrexham,1:0,2:3,2,3,5,A,39,"39,47,54,59,92"
+cha,Championship,England,2025-2026,2025-09-21,14:00,2025-09-21T14:00:00Z,Bristol City,Oxford Utd,0:2,1:3,1,3,4,A,19,"19,48,53,90"
+cha,Championship,England,2025-2026,2025-09-22,19:00,2025-09-22T19:00:00Z,Millwall,Watford,1:0,1:0,1,0,1,H,10,10
+cha,Championship,England,2025-2026,2025-09-26,19:00,2025-09-26T19:00:00Z,West Brom,Leicester,1:0,1:1,1,1,2,D,10,"10,93"
+cha,Championship,England,2025-2026,2025-09-27,11:30,2025-09-27T11:30:00Z,Coventry,Birmingham,1:0,3:0,3,0,3,H,16,"16,49,78"
+cha,Championship,England,2025-2026,2025-09-27,14:00,2025-09-27T14:00:00Z,Ipswich,Portsmouth,2:0,2:1,2,1,3,H,9,"9,41,92"
+cha,Championship,England,2025-2026,2025-09-27,11:30,2025-09-27T11:30:00Z,Wrexham,Derby,0:0,1:1,1,1,2,D,59,"59,72"
+cha,Championship,England,2025-2026,2025-09-27,14:00,2025-09-27T14:00:00Z,Stoke,Norwich,0:1,1:1,1,1,2,D,26,"26,48"
+cha,Championship,England,2025-2026,2025-09-27,14:00,2025-09-27T14:00:00Z,Southampton,Middlesbrough,0:0,1:1,1,1,2,D,61,"61,77"
+cha,Championship,England,2025-2026,2025-09-27,14:00,2025-09-27T14:00:00Z,Sheffield Wed,QPR,1:0,1:1,1,1,2,D,30,"30,48"
+cha,Championship,England,2025-2026,2025-09-27,14:00,2025-09-27T14:00:00Z,Preston,Bristol City,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2025-2026,2025-09-27,14:00,2025-09-27T14:00:00Z,Watford,Hull,0:1,2:1,2,1,3,H,25,"25,60,79"
+cha,Championship,England,2025-2026,2025-09-27,14:00,2025-09-27T14:00:00Z,Oxford Utd,Sheffield Utd,0:0,0:1,0,1,1,A,65,65
+cha,Championship,England,2025-2026,2025-09-27,11:30,2025-09-27T11:30:00Z,Swansea,Millwall,1:1,1:1,1,1,2,D,12,"12,46"
+cha,Championship,England,2025-2026,2025-09-27,14:00,2025-09-27T14:00:00Z,Charlton,Blackburn,1:0,3:0,3,0,3,H,31,"31,78,93"
+cha,Championship,England,2025-2026,2025-09-30,18:45,2025-09-30T18:45:00Z,Leicester,Wrexham,1:0,1:1,1,1,2,D,36,"36,77"
+cha,Championship,England,2025-2026,2025-09-30,18:45,2025-09-30T18:45:00Z,Bristol City,Ipswich,1:0,1:1,1,1,2,D,18,"18,52"
+cha,Championship,England,2025-2026,2025-09-30,18:45,2025-09-30T18:45:00Z,Sheffield Utd,Southampton,1:0,1:2,1,2,3,A,28,"28,51,58"
+cha,Championship,England,2025-2026,2025-09-30,19:00,2025-09-30T19:00:00Z,Derby,Charlton,0:1,1:1,1,1,2,D,37,"37,79"
+cha,Championship,England,2025-2026,2025-09-30,18:45,2025-09-30T18:45:00Z,Birmingham,Sheffield Wed,1:1,2:2,2,2,4,D,9,"9,37,77,99"
+cha,Championship,England,2025-2026,2025-09-30,18:45,2025-09-30T18:45:00Z,Hull,Preston,0:2,2:2,2,2,4,D,3,"3,10,48,74"
+cha,Championship,England,2025-2026,2025-09-30,18:45,2025-09-30T18:45:00Z,Middlesbrough,Stoke,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2025-2026,2025-09-30,18:45,2025-09-30T18:45:00Z,Blackburn,Swansea,1:1,1:2,1,2,3,A,28,"28,44,67"
+cha,Championship,England,2025-2026,2025-10-01,18:45,2025-10-01T18:45:00Z,Norwich,West Brom,0:1,0:1,0,1,1,A,20,20
+cha,Championship,England,2025-2026,2025-10-01,18:45,2025-10-01T18:45:00Z,Millwall,Coventry,0:1,0:4,0,4,4,A,29,"29,66,81,87"
+cha,Championship,England,2025-2026,2025-10-01,18:45,2025-10-01T18:45:00Z,Portsmouth,Watford,1:0,2:2,2,2,4,D,5,"5,46,56,79"
+cha,Championship,England,2025-2026,2025-10-01,19:00,2025-10-01T19:00:00Z,QPR,Oxford Utd,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2025-2026,2025-10-03,19:00,2025-10-03T19:00:00Z,Wrexham,Birmingham,1:0,1:1,1,1,2,D,13,"13,46"
+cha,Championship,England,2025-2026,2025-10-04,14:00,2025-10-04T14:00:00Z,Millwall,West Brom,1:0,3:0,3,0,3,H,18,"18,56,72"
+cha,Championship,England,2025-2026,2025-10-04,14:00,2025-10-04T14:00:00Z,Bristol City,QPR,1:0,1:2,1,2,3,A,32,"32,66,84"
+cha,Championship,England,2025-2026,2025-10-04,14:00,2025-10-04T14:00:00Z,Portsmouth,Middlesbrough,1:0,1:0,1,0,1,H,23,23
+cha,Championship,England,2025-2026,2025-10-04,14:00,2025-10-04T14:00:00Z,Preston,Charlton,0:0,2:0,2,0,2,H,67,"67,80"
+cha,Championship,England,2025-2026,2025-10-04,11:30,2025-10-04T11:30:00Z,Sheffield Wed,Coventry,0:3,0:5,0,5,5,A,3,"3,34,51,68,75"
+cha,Championship,England,2025-2026,2025-10-04,14:00,2025-10-04T14:00:00Z,Swansea,Leicester,0:1,1:3,1,3,4,A,13,"13,70,77,85"
+cha,Championship,England,2025-2026,2025-10-04,14:00,2025-10-04T14:00:00Z,Watford,Oxford Utd,2:1,2:1,2,1,3,H,3,"3,45,49"
+cha,Championship,England,2025-2026,2025-10-04,11:30,2025-10-04T11:30:00Z,Hull,Sheffield Utd,1:0,1:0,1,0,1,H,30,30
+cha,Championship,England,2025-2026,2025-10-04,14:00,2025-10-04T14:00:00Z,Derby,Southampton,1:1,1:1,1,1,2,D,7,"7,40"
+cha,Championship,England,2025-2026,2025-10-04,11:30,2025-10-04T11:30:00Z,Blackburn,Stoke,0:0,1:1,1,1,2,D,49,"49,82"
+cha,Championship,England,2025-2026,2025-10-05,11:00,2025-10-05T11:00:00Z,Ipswich,Norwich,2:1,3:1,3,1,4,H,32,"32,35,44,77"
+cha,Championship,England,2025-2026,2025-10-17,19:00,2025-10-17T19:00:00Z,Middlesbrough,Ipswich,1:0,2:1,2,1,3,H,47,"47,55,76"
+cha,Championship,England,2025-2026,2025-10-18,14:00,2025-10-18T14:00:00Z,Coventry,Blackburn,0:0,2:0,2,0,2,H,57,"57,59"
+cha,Championship,England,2025-2026,2025-10-18,14:00,2025-10-18T14:00:00Z,Charlton,Sheffield Wed,2:0,2:1,2,1,3,H,17,"17,46,69"
+cha,Championship,England,2025-2026,2025-10-18,14:00,2025-10-18T14:00:00Z,West Brom,Preston,1:0,2:1,2,1,3,H,40,"40,62,78"
+cha,Championship,England,2025-2026,2025-10-18,14:00,2025-10-18T14:00:00Z,Norwich,Bristol City,0:0,0:1,0,1,1,A,73,73
+cha,Championship,England,2025-2026,2025-10-18,14:00,2025-10-18T14:00:00Z,Stoke,Wrexham,1:0,1:0,1,0,1,H,36,36
+cha,Championship,England,2025-2026,2025-10-18,14:00,2025-10-18T14:00:00Z,Birmingham,Hull,1:2,2:3,2,3,5,A,11,"11,27,49,93,96"
+cha,Championship,England,2025-2026,2025-10-18,11:30,2025-10-18T11:30:00Z,Southampton,Swansea,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2025-2026,2025-10-18,14:00,2025-10-18T14:00:00Z,Sheffield Utd,Watford,0:0,1:0,1,0,1,H,59,59
+cha,Championship,England,2025-2026,2025-10-18,11:30,2025-10-18T11:30:00Z,QPR,Millwall,0:2,1:2,1,2,3,A,36,"36,49,85"
+cha,Championship,England,2025-2026,2025-10-18,11:30,2025-10-18T11:30:00Z,Oxford Utd,Derby,1:0,1:0,1,0,1,H,24,24
+cha,Championship,England,2025-2026,2025-10-18,18:45,2025-10-18T18:45:00Z,Leicester,Portsmouth,1:0,1:1,1,1,2,D,26,"26,58"
+cha,Championship,England,2025-2026,2025-10-21,18:45,2025-10-21T18:45:00Z,Hull,Leicester,2:0,2:1,2,1,3,H,6,"6,31,67"
+cha,Championship,England,2025-2026,2025-10-21,18:45,2025-10-21T18:45:00Z,Ipswich,Charlton,0:0,0:3,0,3,3,A,52,"52,55,64"
+cha,Championship,England,2025-2026,2025-10-21,18:45,2025-10-21T18:45:00Z,Portsmouth,Coventry,0:1,1:2,1,2,3,A,30,"30,56,96"
+cha,Championship,England,2025-2026,2025-10-21,18:45,2025-10-21T18:45:00Z,Preston,Birmingham,0:1,0:1,0,1,1,A,33,33
+cha,Championship,England,2025-2026,2025-10-21,18:45,2025-10-21T18:45:00Z,Millwall,Stoke,2:0,2:0,2,0,2,H,10,"10,21"
+cha,Championship,England,2025-2026,2025-10-21,18:45,2025-10-21T18:45:00Z,Blackburn,Sheffield Utd,1:0,1:3,1,3,4,A,40,"40,54,70,92"
+cha,Championship,England,2025-2026,2025-10-21,19:00,2025-10-21T19:00:00Z,Bristol City,Southampton,1:1,3:1,3,1,4,H,30,"30,33,57,64"
+cha,Championship,England,2025-2026,2025-10-21,18:45,2025-10-21T18:45:00Z,Derby,Norwich,0:0,1:0,1,0,1,H,55,55
+cha,Championship,England,2025-2026,2025-10-22,19:00,2025-10-22T19:00:00Z,Sheffield Wed,Middlesbrough,0:1,0:1,0,1,1,A,6,6
+cha,Championship,England,2025-2026,2025-10-22,18:45,2025-10-22T18:45:00Z,Watford,West Brom,1:1,2:1,2,1,3,H,34,"34,38,58"
+cha,Championship,England,2025-2026,2025-10-22,18:45,2025-10-22T18:45:00Z,Wrexham,Oxford Utd,1:0,1:0,1,0,1,H,14,14
+cha,Championship,England,2025-2026,2025-10-22,18:45,2025-10-22T18:45:00Z,Swansea,QPR,0:1,0:1,0,1,1,A,18,18
+cha,Championship,England,2025-2026,2025-10-24,19:00,2025-10-24T19:00:00Z,Preston,Sheffield Utd,1:2,3:2,3,2,5,H,10,"10,16,46,49,58"
+cha,Championship,England,2025-2026,2025-10-25,14:00,2025-10-25T14:00:00Z,Middlesbrough,Wrexham,0:1,1:1,1,1,2,D,7,"7,80"
+cha,Championship,England,2025-2026,2025-10-25,14:00,2025-10-25T14:00:00Z,Swansea,Norwich,1:1,2:1,2,1,3,H,6,"6,42,69"
+cha,Championship,England,2025-2026,2025-10-25,11:30,2025-10-25T11:30:00Z,Ipswich,West Brom,0:0,1:0,1,0,1,H,83,83
+cha,Championship,England,2025-2026,2025-10-25,14:00,2025-10-25T14:00:00Z,Bristol City,Birmingham,1:0,1:0,1,0,1,H,42,42
+cha,Championship,England,2025-2026,2025-10-25,11:30,2025-10-25T11:30:00Z,Portsmouth,Stoke,0:0,0:1,0,1,1,A,70,70
+cha,Championship,England,2025-2026,2025-10-25,14:00,2025-10-25T14:00:00Z,Derby,QPR,1:0,1:0,1,0,1,H,10,10
+cha,Championship,England,2025-2026,2025-10-25,14:00,2025-10-25T14:00:00Z,Hull,Charlton,0:0,1:1,1,1,2,D,46,"46,91"
+cha,Championship,England,2025-2026,2025-10-25,14:00,2025-10-25T14:00:00Z,Blackburn,Southampton,0:1,2:1,2,1,3,H,23,"23,76,86"
+cha,Championship,England,2025-2026,2025-10-25,11:30,2025-10-25T11:30:00Z,Coventry,Watford,3:0,3:1,3,1,4,H,3,"3,7,42,69"
+cha,Championship,England,2025-2026,2025-10-25,14:00,2025-10-25T14:00:00Z,Sheffield Wed,Oxford Utd,0:2,1:2,1,2,3,A,12,"12,36,53"
+cha,Championship,England,2025-2026,2025-10-25,14:00,2025-10-25T14:00:00Z,Millwall,Leicester,1:0,1:0,1,0,1,H,44,44
+cha,Championship,England,2025-2026,2025-10-31,20:00,2025-10-31T20:00:00Z,Wrexham,Coventry,0:1,3:2,3,2,5,H,22,"22,60,69,83,88"
+cha,Championship,England,2025-2026,2025-11-01,15:00,2025-11-01T15:00:00Z,QPR,Ipswich,1:1,1:4,1,4,5,A,2,"2,21,47,57,64"
+cha,Championship,England,2025-2026,2025-11-01,15:00,2025-11-01T15:00:00Z,Charlton,Swansea,0:0,1:1,1,1,2,D,46,"46,64"
+cha,Championship,England,2025-2026,2025-11-01,12:30,2025-11-01T12:30:00Z,Leicester,Blackburn,0:1,0:2,0,2,2,A,20,"20,63"
+cha,Championship,England,2025-2026,2025-11-01,12:30,2025-11-01T12:30:00Z,Norwich,Hull,0:0,0:2,0,2,2,A,49,"49,87"
+cha,Championship,England,2025-2026,2025-11-01,15:00,2025-11-01T15:00:00Z,Sheffield Utd,Derby,0:1,1:3,1,3,4,A,24,"24,46,63,73"
+cha,Championship,England,2025-2026,2025-11-01,15:00,2025-11-01T15:00:00Z,Southampton,Preston,0:1,0:2,0,2,2,A,38,"38,94"
+cha,Championship,England,2025-2026,2025-11-01,15:00,2025-11-01T15:00:00Z,Stoke,Bristol City,3:0,5:1,5,1,6,H,4,"4,22,25,47,67,82"
+cha,Championship,England,2025-2026,2025-11-01,15:00,2025-11-01T15:00:00Z,Watford,Middlesbrough,2:0,3:0,3,0,3,H,15,"15,32,49"
+cha,Championship,England,2025-2026,2025-11-01,12:30,2025-11-01T12:30:00Z,West Brom,Sheffield Wed,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2025-2026,2025-11-01,15:00,2025-11-01T15:00:00Z,Birmingham,Portsmouth,1:0,4:0,4,0,4,H,9,"9,56,61,88"
+cha,Championship,England,2025-2026,2025-11-01,15:00,2025-11-01T15:00:00Z,Oxford Utd,Millwall,1:1,2:2,2,2,4,D,11,"11,45,66,96"
+cha,Championship,England,2025-2026,2025-11-04,19:45,2025-11-04T19:45:00Z,Charlton,West Brom,0:0,1:0,1,0,1,H,95,95
+cha,Championship,England,2025-2026,2025-11-04,19:45,2025-11-04T19:45:00Z,Ipswich,Watford,1:1,1:1,1,1,2,D,16,"16,21"
+cha,Championship,England,2025-2026,2025-11-04,19:45,2025-11-04T19:45:00Z,Birmingham,Millwall,2:0,4:0,4,0,4,H,28,"28,45,49,66"
+cha,Championship,England,2025-2026,2025-11-04,20:00,2025-11-04T20:00:00Z,Coventry,Sheffield Utd,0:1,3:1,3,1,4,H,25,"25,49,60,95"
+cha,Championship,England,2025-2026,2025-11-04,19:45,2025-11-04T19:45:00Z,Bristol City,Blackburn,0:1,0:1,0,1,1,A,50,50
+cha,Championship,England,2025-2026,2025-11-04,19:45,2025-11-04T19:45:00Z,Derby,Hull,1:0,2:1,2,1,3,H,27,"27,50,83"
+cha,Championship,England,2025-2026,2025-11-04,19:45,2025-11-04T19:45:00Z,Oxford Utd,Stoke,0:2,0:3,0,3,3,A,10,"10,32,48"
+cha,Championship,England,2025-2026,2025-11-04,19:45,2025-11-04T19:45:00Z,Leicester,Middlesbrough,1:0,1:1,1,1,2,D,49,"49,96"
+cha,Championship,England,2025-2026,2025-11-05,19:45,2025-11-05T19:45:00Z,QPR,Southampton,0:0,1:2,1,2,3,A,55,"55,69,73"
+cha,Championship,England,2025-2026,2025-11-05,19:45,2025-11-05T19:45:00Z,Sheffield Wed,Norwich,1:0,1:1,1,1,2,D,4,"4,61"
+cha,Championship,England,2025-2026,2025-11-05,20:00,2025-11-05T20:00:00Z,Portsmouth,Wrexham,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2025-2026,2025-11-05,19:45,2025-11-05T19:45:00Z,Preston,Swansea,1:0,2:1,2,1,3,H,8,"8,49,80"
+cha,Championship,England,2025-2026,2025-11-07,20:00,2025-11-07T20:00:00Z,Watford,Bristol City,1:1,1:1,1,1,2,D,6,"6,29"
+cha,Championship,England,2025-2026,2025-11-08,12:30,2025-11-08T12:30:00Z,Millwall,Preston,1:1,1:1,1,1,2,D,15,"15,36"
+cha,Championship,England,2025-2026,2025-11-08,15:00,2025-11-08T15:00:00Z,Norwich,Leicester,0:0,1:2,1,2,3,A,62,"62,75,92"
+cha,Championship,England,2025-2026,2025-11-08,15:00,2025-11-08T15:00:00Z,Southampton,Sheffield Wed,2:1,3:1,3,1,4,H,9,"9,17,25,47"
+cha,Championship,England,2025-2026,2025-11-08,15:00,2025-11-08T15:00:00Z,West Brom,Oxford Utd,0:0,2:1,2,1,3,H,54,"54,56,70"
+cha,Championship,England,2025-2026,2025-11-08,15:00,2025-11-08T15:00:00Z,Swansea,Ipswich,0:1,1:4,1,4,5,A,36,"36,50,55,76,81"
+cha,Championship,England,2025-2026,2025-11-08,15:00,2025-11-08T15:00:00Z,Stoke,Coventry,0:0,0:1,0,1,1,A,86,86
+cha,Championship,England,2025-2026,2025-11-08,15:00,2025-11-08T15:00:00Z,Sheffield Utd,QPR,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2025-2026,2025-11-08,15:00,2025-11-08T15:00:00Z,Wrexham,Charlton,0:0,1:0,1,0,1,H,77,77
+cha,Championship,England,2025-2026,2025-11-08,12:30,2025-11-08T12:30:00Z,Blackburn,Derby,0:2,1:2,1,2,3,A,19,"19,45,66"
+cha,Championship,England,2025-2026,2025-11-08,12:30,2025-11-08T12:30:00Z,Hull,Portsmouth,2:2,3:2,3,2,5,H,15,"15,27,42,47,79"
+cha,Championship,England,2025-2026,2025-11-08,15:00,2025-11-08T15:00:00Z,Middlesbrough,Birmingham,2:1,2:1,2,1,3,H,17,"17,29,50"
+cha,Championship,England,2025-2026,2025-11-21,20:00,2025-11-21T20:00:00Z,Preston,Blackburn,1:1,1:2,1,2,3,A,45,"45,46,62"
+cha,Championship,England,2025-2026,2025-11-22,15:00,2025-11-22T15:00:00Z,Derby,Watford,1:0,2:3,2,3,5,A,36,"36,54,61,85,88"
+cha,Championship,England,2025-2026,2025-11-22,15:00,2025-11-22T15:00:00Z,Leicester,Stoke,2:0,2:1,2,1,3,H,23,"23,44,48"
+cha,Championship,England,2025-2026,2025-11-22,15:00,2025-11-22T15:00:00Z,Oxford Utd,Middlesbrough,1:0,1:1,1,1,2,D,28,"28,54"
+cha,Championship,England,2025-2026,2025-11-22,15:00,2025-11-22T15:00:00Z,Ipswich,Wrexham,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2025-2026,2025-11-22,15:00,2025-11-22T15:00:00Z,Birmingham,Norwich,3:1,4:1,4,1,5,H,3,"3,21,33,44,54"
+cha,Championship,England,2025-2026,2025-11-22,15:00,2025-11-22T15:00:00Z,QPR,Hull,1:1,3:2,3,2,5,H,17,"17,38,51,55,66"
+cha,Championship,England,2025-2026,2025-11-22,12:30,2025-11-22T12:30:00Z,Charlton,Southampton,1:5,1:5,1,5,6,A,14,"14,16,20,22,43,46"
+cha,Championship,England,2025-2026,2025-11-22,15:00,2025-11-22T15:00:00Z,Portsmouth,Millwall,1:0,3:1,3,1,4,H,22,"22,51,72,89"
+cha,Championship,England,2025-2026,2025-11-22,12:30,2025-11-22T12:30:00Z,Bristol City,Swansea,2:0,3:0,3,0,3,H,4,"4,31,82"
+cha,Championship,England,2025-2026,2025-11-22,12:30,2025-11-22T12:30:00Z,Coventry,West Brom,1:2,3:2,3,2,5,H,9,"9,32,41,56,61"
+cha,Championship,England,2025-2026,2025-11-23,12:00,2025-11-23T12:00:00Z,Sheffield Wed,Sheffield Utd,0:1,0:3,0,3,3,A,11,"11,48,91"
+cha,Championship,England,2025-2026,2025-11-25,19:45,2025-11-25T19:45:00Z,Swansea,Derby,0:1,1:2,1,2,3,A,34,"34,53,90"
+cha,Championship,England,2025-2026,2025-11-25,19:45,2025-11-25T19:45:00Z,Hull,Ipswich,0:0,0:2,0,2,2,A,69,"69,73"
+cha,Championship,England,2025-2026,2025-11-25,19:45,2025-11-25T19:45:00Z,Watford,Preston,1:1,1:1,1,1,2,D,22,"22,46"
+cha,Championship,England,2025-2026,2025-11-25,19:45,2025-11-25T19:45:00Z,Norwich,Oxford Utd,1:0,1:1,1,1,2,D,29,"29,95"
+cha,Championship,England,2025-2026,2025-11-25,20:00,2025-11-25T20:00:00Z,Southampton,Leicester,3:0,3:0,3,0,3,H,18,"18,23,42"
+cha,Championship,England,2025-2026,2025-11-25,19:45,2025-11-25T19:45:00Z,Stoke,Charlton,3:0,3:0,3,0,3,H,3,"3,5,34"
+cha,Championship,England,2025-2026,2025-11-25,19:45,2025-11-25T19:45:00Z,Middlesbrough,Coventry,1:2,2:4,2,4,6,A,10,"10,14,32,49,85,86"
+cha,Championship,England,2025-2026,2025-11-26,20:00,2025-11-26T20:00:00Z,West Brom,Birmingham,1:0,1:1,1,1,2,D,12,"12,78"
+cha,Championship,England,2025-2026,2025-11-26,19:45,2025-11-26T19:45:00Z,Blackburn,QPR,0:0,0:1,0,1,1,A,78,78
+cha,Championship,England,2025-2026,2025-11-26,19:45,2025-11-26T19:45:00Z,Millwall,Sheffield Wed,0:0,1:0,1,0,1,H,71,71
+cha,Championship,England,2025-2026,2025-11-26,19:45,2025-11-26T19:45:00Z,Sheffield Utd,Portsmouth,1:0,3:0,3,0,3,H,41,"41,54,73"
+cha,Championship,England,2025-2026,2025-11-26,19:45,2025-11-26T19:45:00Z,Wrexham,Bristol City,1:0,2:0,2,0,2,H,16,"16,74"
+cha,Championship,England,2025-2026,2025-11-28,20:00,2025-11-28T20:00:00Z,Oxford Utd,Ipswich,1:0,2:1,2,1,3,H,24,"24,53,77"
+cha,Championship,England,2025-2026,2025-11-29,15:00,2025-11-29T15:00:00Z,West Brom,Swansea,0:2,3:2,3,2,5,H,1,"1,11,47,52,85"
+cha,Championship,England,2025-2026,2025-11-29,15:00,2025-11-29T15:00:00Z,Sheffield Wed,Preston,2:1,2:3,2,3,5,A,3,"3,10,14,57,76"
+cha,Championship,England,2025-2026,2025-11-29,15:00,2025-11-29T15:00:00Z,Wrexham,Blackburn,0:1,1:1,1,1,2,D,13,"13,95"
+cha,Championship,England,2025-2026,2025-11-29,12:30,2025-11-29T12:30:00Z,Stoke,Hull,1:0,1:2,1,2,3,A,17,"17,48,90"
+cha,Championship,England,2025-2026,2025-11-29,15:00,2025-11-29T15:00:00Z,Coventry,Charlton,2:1,3:1,3,1,4,H,13,"13,40,44,76"
+cha,Championship,England,2025-2026,2025-11-29,12:30,2025-11-29T12:30:00Z,Leicester,Sheffield Utd,0:3,2:3,2,3,5,A,2,"2,4,32,53,83"
+cha,Championship,England,2025-2026,2025-11-29,15:00,2025-11-29T15:00:00Z,Middlesbrough,Derby,0:1,2:1,2,1,3,H,2,"2,75,84"
+cha,Championship,England,2025-2026,2025-11-29,12:30,2025-11-29T12:30:00Z,Portsmouth,Bristol City,0:1,0:1,0,1,1,A,17,17
+cha,Championship,England,2025-2026,2025-11-29,15:00,2025-11-29T15:00:00Z,Norwich,QPR,3:1,3:1,3,1,4,H,9,"9,11,33,36"
+cha,Championship,England,2025-2026,2025-11-29,15:00,2025-11-29T15:00:00Z,Millwall,Southampton,0:0,3:2,3,2,5,H,55,"55,72,81,87,97"
+cha,Championship,England,2025-2026,2025-12-01,20:00,2025-12-01T20:00:00Z,Birmingham,Watford,2:0,2:1,2,1,3,H,31,"31,43,61"
+cha,Championship,England,2025-2026,2025-12-02,19:45,2025-12-02T19:45:00Z,Blackburn,Ipswich,0:0,1:1,1,1,2,D,76,"76,94"
+cha,Championship,England,2025-2026,2025-12-05,20:00,2025-12-05T20:00:00Z,Hull,Middlesbrough,0:4,1:4,1,4,5,A,9,"9,32,35,44,62"
+cha,Championship,England,2025-2026,2025-12-06,15:00,2025-12-06T15:00:00Z,Bristol City,Millwall,0:0,0:1,0,1,1,A,59,59
+cha,Championship,England,2025-2026,2025-12-06,15:00,2025-12-06T15:00:00Z,QPR,West Brom,1:0,3:1,3,1,4,H,49,"49,59,77,87"
+cha,Championship,England,2025-2026,2025-12-06,12:30,2025-12-06T12:30:00Z,Watford,Norwich,1:2,3:2,3,2,5,H,11,"11,33,45,61,78"
+cha,Championship,England,2025-2026,2025-12-06,15:00,2025-12-06T15:00:00Z,Sheffield Utd,Stoke,3:0,4:0,4,0,4,H,10,"10,40,44,77"
+cha,Championship,England,2025-2026,2025-12-06,15:00,2025-12-06T15:00:00Z,Southampton,Birmingham,2:0,3:1,3,1,4,H,6,"6,24,54,58"
+cha,Championship,England,2025-2026,2025-12-06,15:00,2025-12-06T15:00:00Z,Ipswich,Coventry,1:0,3:0,3,0,3,H,43,"43,60,95"
+cha,Championship,England,2025-2026,2025-12-06,15:00,2025-12-06T15:00:00Z,Swansea,Oxford Utd,2:0,2:0,2,0,2,H,40,"40,49"
+cha,Championship,England,2025-2026,2025-12-06,12:30,2025-12-06T12:30:00Z,Derby,Leicester,0:3,1:3,1,3,4,A,8,"8,15,31,63"
+cha,Championship,England,2025-2026,2025-12-06,15:00,2025-12-06T15:00:00Z,Preston,Wrexham,0:1,1:1,1,1,2,D,4,"4,81"
+cha,Championship,England,2025-2026,2025-12-09,19:45,2025-12-09T19:45:00Z,Watford,Sheffield Wed,0:1,1:1,1,1,2,D,17,"17,97"
+cha,Championship,England,2025-2026,2025-12-09,19:45,2025-12-09T19:45:00Z,Swansea,Portsmouth,0:0,1:0,1,0,1,H,78,78
+cha,Championship,England,2025-2026,2025-12-09,19:45,2025-12-09T19:45:00Z,Charlton,Middlesbrough,0:2,1:2,1,2,3,A,33,"33,48,81"
+cha,Championship,England,2025-2026,2025-12-09,19:45,2025-12-09T19:45:00Z,Preston,Coventry,0:0,1:1,1,1,2,D,70,"70,76"
+cha,Championship,England,2025-2026,2025-12-09,19:45,2025-12-09T19:45:00Z,Sheffield Utd,Norwich,0:0,1:1,1,1,2,D,50,"50,65"
+cha,Championship,England,2025-2026,2025-12-09,19:45,2025-12-09T19:45:00Z,Blackburn,Oxford Utd,0:1,1:1,1,1,2,D,46,"46,78"
+cha,Championship,England,2025-2026,2025-12-09,20:00,2025-12-09T20:00:00Z,QPR,Birmingham,1:0,2:1,2,1,3,H,40,"40,93,96"
+cha,Championship,England,2025-2026,2025-12-09,19:45,2025-12-09T19:45:00Z,Southampton,West Brom,3:0,3:2,3,2,5,H,12,"12,17,35,62,86"
+cha,Championship,England,2025-2026,2025-12-10,20:00,2025-12-10T20:00:00Z,Hull,Wrexham,1:0,2:0,2,0,2,H,10,"10,67"
+cha,Championship,England,2025-2026,2025-12-10,19:45,2025-12-10T19:45:00Z,Ipswich,Stoke,1:0,1:0,1,0,1,H,2,2
+cha,Championship,England,2025-2026,2025-12-10,19:45,2025-12-10T19:45:00Z,Derby,Millwall,0:0,1:1,1,1,2,D,81,"81,88"
+cha,Championship,England,2025-2026,2025-12-10,19:45,2025-12-10T19:45:00Z,Bristol City,Leicester,0:2,2:2,2,2,4,D,17,"17,45,46,83"
+cha,Championship,England,2025-2026,2025-12-12,20:00,2025-12-12T20:00:00Z,West Brom,Sheffield Utd,0:0,2:0,2,0,2,H,50,"50,61"
+cha,Championship,England,2025-2026,2025-12-13,15:00,2025-12-13T15:00:00Z,Coventry,Bristol City,0:0,1:0,1,0,1,H,64,64
+cha,Championship,England,2025-2026,2025-12-13,15:00,2025-12-13T15:00:00Z,Middlesbrough,QPR,2:0,3:1,3,1,4,H,30,"30,36,50,70"
+cha,Championship,England,2025-2026,2025-12-13,15:00,2025-12-13T15:00:00Z,Millwall,Hull,0:2,1:3,1,3,4,A,6,"6,13,80,88"
+cha,Championship,England,2025-2026,2025-12-13,15:00,2025-12-13T15:00:00Z,Leicester,Ipswich,2:0,3:1,3,1,4,H,8,"8,43,52,71"
+cha,Championship,England,2025-2026,2025-12-13,12:30,2025-12-13T12:30:00Z,Oxford Utd,Preston,0:1,1:2,1,2,3,A,26,"26,49,53"
+cha,Championship,England,2025-2026,2025-12-13,12:30,2025-12-13T12:30:00Z,Stoke,Swansea,1:0,2:1,2,1,3,H,42,"42,60,77"
+cha,Championship,England,2025-2026,2025-12-13,15:00,2025-12-13T15:00:00Z,Birmingham,Charlton,1:0,1:1,1,1,2,D,28,"28,67"
+cha,Championship,England,2025-2026,2025-12-13,12:30,2025-12-13T12:30:00Z,Norwich,Southampton,0:0,2:1,2,1,3,H,48,"48,57,61"
+cha,Championship,England,2025-2026,2025-12-13,15:00,2025-12-13T15:00:00Z,Portsmouth,Blackburn,0:1,2:1,2,1,3,H,36,"36,62,79"
+cha,Championship,England,2025-2026,2025-12-13,15:00,2025-12-13T15:00:00Z,Wrexham,Watford,1:2,2:2,2,2,4,D,21,"21,30,42,92"
+cha,Championship,England,2025-2026,2025-12-15,20:00,2025-12-15T20:00:00Z,Sheffield Wed,Derby,0:1,0:3,0,3,3,A,32,"32,57,62"
+cha,Championship,England,2025-2026,2025-12-19,20:00,2025-12-19T20:00:00Z,Swansea,Wrexham,0:1,2:1,2,1,3,H,14,"14,70,90"
+cha,Championship,England,2025-2026,2025-12-20,15:00,2025-12-20T15:00:00Z,Sheffield Utd,Birmingham,2:0,3:0,3,0,3,H,5,"5,28,51"
+cha,Championship,England,2025-2026,2025-12-20,15:00,2025-12-20T15:00:00Z,Charlton,Oxford Utd,0:0,1:0,1,0,1,H,78,78
+cha,Championship,England,2025-2026,2025-12-20,12:30,2025-12-20T12:30:00Z,Blackburn,Millwall,2:0,2:0,2,0,2,H,3,"3,45"
+cha,Championship,England,2025-2026,2025-12-20,15:00,2025-12-20T15:00:00Z,QPR,Leicester,4:0,4:1,4,1,5,H,2,"2,29,33,48,82"
+cha,Championship,England,2025-2026,2025-12-20,15:00,2025-12-20T15:00:00Z,Derby,Portsmouth,1:1,1:1,1,1,2,D,6,"6,45"
+cha,Championship,England,2025-2026,2025-12-20,15:00,2025-12-20T15:00:00Z,Hull,West Brom,1:0,1:0,1,0,1,H,52,52
+cha,Championship,England,2025-2026,2025-12-20,12:30,2025-12-20T12:30:00Z,Preston,Norwich,0:0,1:1,1,1,2,D,85,"85,96"
+cha,Championship,England,2025-2026,2025-12-20,15:00,2025-12-20T15:00:00Z,Watford,Stoke,0:0,1:0,1,0,1,H,74,74
+cha,Championship,England,2025-2026,2025-12-20,12:30,2025-12-20T12:30:00Z,Southampton,Coventry,0:1,1:1,1,1,2,D,44,"44,56"
+cha,Championship,England,2025-2026,2025-12-20,15:00,2025-12-20T15:00:00Z,Bristol City,Middlesbrough,1:0,2:0,2,0,2,H,17,"17,62"
+cha,Championship,England,2025-2026,2025-12-20,15:00,2025-12-20T15:00:00Z,Ipswich,Sheffield Wed,1:0,3:1,3,1,4,H,33,"33,60,71,87"
+cha,Championship,England,2025-2026,2025-12-26,15:00,2025-12-26T15:00:00Z,Middlesbrough,Blackburn,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2025-2026,2025-12-26,15:00,2025-12-26T15:00:00Z,Stoke,Preston,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2025-2026,2025-12-26,15:00,2025-12-26T15:00:00Z,Sheffield Wed,Hull,1:1,2:2,2,2,4,D,21,"21,37,60,65"
+cha,Championship,England,2025-2026,2025-12-26,15:00,2025-12-26T15:00:00Z,Coventry,Swansea,1:0,1:0,1,0,1,H,44,44
+cha,Championship,England,2025-2026,2025-12-26,17:30,2025-12-26T17:30:00Z,Wrexham,Sheffield Utd,2:3,5:3,5,3,8,H,7,"7,9,15,24,28,51,76,81"
+cha,Championship,England,2025-2026,2025-12-26,15:00,2025-12-26T15:00:00Z,Leicester,Watford,1:1,1:2,1,2,3,A,7,"7,45,65"
+cha,Championship,England,2025-2026,2025-12-26,12:30,2025-12-26T12:30:00Z,Birmingham,Derby,0:1,1:1,1,1,2,D,27,"27,64"
+cha,Championship,England,2025-2026,2025-12-26,13:00,2025-12-26T13:00:00Z,Millwall,Ipswich,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2025-2026,2025-12-26,15:00,2025-12-26T15:00:00Z,Norwich,Charlton,0:0,1:0,1,0,1,H,61,61
+cha,Championship,England,2025-2026,2025-12-26,15:00,2025-12-26T15:00:00Z,Oxford Utd,Southampton,1:1,2:1,2,1,3,H,23,"23,29,89"
+cha,Championship,England,2025-2026,2025-12-26,15:00,2025-12-26T15:00:00Z,Portsmouth,QPR,1:0,1:1,1,1,2,D,45,"45,61"
+cha,Championship,England,2025-2026,2025-12-26,15:00,2025-12-26T15:00:00Z,West Brom,Bristol City,0:2,1:2,1,2,3,A,4,"4,22,85"
+cha,Championship,England,2025-2026,2025-12-29,20:15,2025-12-29T20:15:00Z,Birmingham,Southampton,0:0,1:1,1,1,2,D,49,"49,71"
+cha,Championship,England,2025-2026,2025-12-29,19:45,2025-12-29T19:45:00Z,Wrexham,Preston,1:0,2:1,2,1,3,H,39,"39,77,84"
+cha,Championship,England,2025-2026,2025-12-29,19:45,2025-12-29T19:45:00Z,Middlesbrough,Hull,0:1,0:1,0,1,1,A,12,12
+cha,Championship,England,2025-2026,2025-12-29,19:45,2025-12-29T19:45:00Z,Leicester,Derby,2:1,2:1,2,1,3,H,6,"6,9,41"
+cha,Championship,England,2025-2026,2025-12-29,19:45,2025-12-29T19:45:00Z,Sheffield Wed,Blackburn,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2025-2026,2025-12-29,19:45,2025-12-29T19:45:00Z,Stoke,Sheffield Utd,0:0,1:2,1,2,3,A,47,"47,53,65"
+cha,Championship,England,2025-2026,2025-12-29,19:45,2025-12-29T19:45:00Z,West Brom,QPR,1:1,2:1,2,1,3,H,24,"24,35,55"
+cha,Championship,England,2025-2026,2025-12-29,19:45,2025-12-29T19:45:00Z,Portsmouth,Charlton,0:0,2:1,2,1,3,H,69,"69,96,98"
+cha,Championship,England,2025-2026,2025-12-29,19:45,2025-12-29T19:45:00Z,Norwich,Watford,0:0,0:1,0,1,1,A,90,90
+cha,Championship,England,2025-2026,2025-12-29,19:45,2025-12-29T19:45:00Z,Millwall,Bristol City,1:0,2:1,2,1,3,H,16,"16,49,81"
+cha,Championship,England,2025-2026,2025-12-29,19:45,2025-12-29T19:45:00Z,Oxford Utd,Swansea,0:1,0:1,0,1,1,A,13,13
+cha,Championship,England,2025-2026,2025-12-29,18:00,2025-12-29T18:00:00Z,Coventry,Ipswich,0:0,0:2,0,2,2,A,72,"72,83"
+cha,Championship,England,2025-2026,2026-01-01,12:30,2026-01-01T12:30:00Z,Blackburn,Wrexham,0:2,0:2,0,2,2,A,11,"11,38"
+cha,Championship,England,2025-2026,2026-01-01,15:00,2026-01-01T15:00:00Z,QPR,Norwich,0:0,1:2,1,2,3,A,46,"46,96,99"
+cha,Championship,England,2025-2026,2026-01-01,17:30,2026-01-01T17:30:00Z,Sheffield Utd,Leicester,1:0,3:1,3,1,4,H,36,"36,52,88,92"
+cha,Championship,England,2025-2026,2026-01-01,15:00,2026-01-01T15:00:00Z,Southampton,Millwall,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2025-2026,2026-01-01,15:00,2026-01-01T15:00:00Z,Bristol City,Portsmouth,2:0,5:0,5,0,5,H,11,"11,24,50,59,93"
+cha,Championship,England,2025-2026,2026-01-01,15:00,2026-01-01T15:00:00Z,Charlton,Coventry,0:1,1:1,1,1,2,D,3,"3,69"
+cha,Championship,England,2025-2026,2026-01-01,15:00,2026-01-01T15:00:00Z,Derby,Middlesbrough,0:0,1:0,1,0,1,H,70,70
+cha,Championship,England,2025-2026,2026-01-01,15:00,2026-01-01T15:00:00Z,Hull,Stoke,0:1,0:1,0,1,1,A,39,39
+cha,Championship,England,2025-2026,2026-01-01,15:00,2026-01-01T15:00:00Z,Swansea,West Brom,0:0,1:0,1,0,1,H,74,74
+cha,Championship,England,2025-2026,2026-01-01,15:00,2026-01-01T15:00:00Z,Watford,Birmingham,2:0,3:0,3,0,3,H,9,"9,38,60"
+cha,Championship,England,2025-2026,2026-01-01,15:00,2026-01-01T15:00:00Z,Ipswich,Oxford Utd,2:1,2:1,2,1,3,H,17,"17,34,40"
+cha,Championship,England,2025-2026,2026-01-01,15:00,2026-01-01T15:00:00Z,Preston,Sheffield Wed,1:0,3:0,3,0,3,H,28,"28,61,85"
+cha,Championship,England,2025-2026,2026-01-04,15:00,2026-01-04T15:00:00Z,Norwich,Stoke,0:0,0:2,0,2,2,A,75,"75,82"
+cha,Championship,England,2025-2026,2026-01-04,15:00,2026-01-04T15:00:00Z,Middlesbrough,Southampton,0:0,4:0,4,0,4,H,54,"54,61,66,76"
+cha,Championship,England,2025-2026,2026-01-04,15:00,2026-01-04T15:00:00Z,Millwall,Swansea,1:0,2:1,2,1,3,H,38,"38,47,92"
+cha,Championship,England,2025-2026,2026-01-04,12:00,2026-01-04T12:00:00Z,Birmingham,Coventry,2:1,3:2,3,2,5,H,6,"6,8,17,60,63"
+cha,Championship,England,2025-2026,2026-01-04,15:00,2026-01-04T15:00:00Z,Bristol City,Preston,0:1,0:2,0,2,2,A,8,"8,70"
+cha,Championship,England,2025-2026,2026-01-04,12:00,2026-01-04T12:00:00Z,QPR,Sheffield Wed,1:0,3:0,3,0,3,H,14,"14,81,88"
+cha,Championship,England,2025-2026,2026-01-04,15:00,2026-01-04T15:00:00Z,Derby,Wrexham,1:1,1:2,1,2,3,A,25,"25,34,48"
+cha,Championship,England,2025-2026,2026-01-04,15:00,2026-01-04T15:00:00Z,Blackburn,Charlton,1:2,2:2,2,2,4,D,28,"28,34,37,77"
+cha,Championship,England,2025-2026,2026-01-05,20:00,2026-01-05T20:00:00Z,Leicester,West Brom,1:1,2:1,2,1,3,H,18,"18,34,94"
+cha,Championship,England,2025-2026,2026-01-16,20:00,2026-01-16T20:00:00Z,West Brom,Middlesbrough,0:1,2:3,2,3,5,A,42,"42,58,75,80,90"
+cha,Championship,England,2025-2026,2026-01-17,17:30,2026-01-17T17:30:00Z,Swansea,Birmingham,1:0,1:1,1,1,2,D,21,"21,72"
+cha,Championship,England,2025-2026,2026-01-17,15:00,2026-01-17T15:00:00Z,Preston,Derby,0:0,0:1,0,1,1,A,82,82
+cha,Championship,England,2025-2026,2026-01-17,15:00,2026-01-17T15:00:00Z,Stoke,QPR,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2025-2026,2026-01-17,15:00,2026-01-17T15:00:00Z,Oxford Utd,Bristol City,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2025-2026,2026-01-17,15:00,2026-01-17T15:00:00Z,Southampton,Hull,0:2,1:2,1,2,3,A,20,"20,34,71"
+cha,Championship,England,2025-2026,2026-01-17,15:00,2026-01-17T15:00:00Z,Sheffield Wed,Portsmouth,0:0,0:1,0,1,1,A,65,65
+cha,Championship,England,2025-2026,2026-01-17,12:30,2026-01-17T12:30:00Z,Coventry,Leicester,0:1,2:1,2,1,3,H,10,"10,47,85"
+cha,Championship,England,2025-2026,2026-01-17,15:00,2026-01-17T15:00:00Z,Charlton,Sheffield Utd,0:0,1:0,1,0,1,H,46,46
+cha,Championship,England,2025-2026,2026-01-17,12:30,2026-01-17T12:30:00Z,Ipswich,Blackburn,2:0,3:0,3,0,3,H,3,"3,12,88"
+cha,Championship,England,2025-2026,2026-01-17,12:30,2026-01-17T12:30:00Z,Watford,Millwall,0:0,0:2,0,2,2,A,69,"69,81"
+cha,Championship,England,2025-2026,2026-01-17,15:00,2026-01-17T15:00:00Z,Wrexham,Norwich,1:1,1:2,1,2,3,A,9,"9,24,59"
+cha,Championship,England,2025-2026,2026-01-20,19:45,2026-01-20T19:45:00Z,Ipswich,Bristol City,1:0,2:0,2,0,2,H,8,"8,55"
+cha,Championship,England,2025-2026,2026-01-20,19:45,2026-01-20T19:45:00Z,West Brom,Norwich,0:1,0:5,0,5,5,A,16,"16,49,69,73,89"
+cha,Championship,England,2025-2026,2026-01-20,20:00,2026-01-20T20:00:00Z,Wrexham,Leicester,0:0,1:1,1,1,2,D,63,"63,90"
+cha,Championship,England,2025-2026,2026-01-20,19:45,2026-01-20T19:45:00Z,Preston,Hull,0:2,0:3,0,3,3,A,33,"33,45,49"
+cha,Championship,England,2025-2026,2026-01-20,19:45,2026-01-20T19:45:00Z,Coventry,Millwall,1:1,2:1,2,1,3,H,11,"11,29,78"
+cha,Championship,England,2025-2026,2026-01-20,19:45,2026-01-20T19:45:00Z,Charlton,Derby,0:1,1:2,1,2,3,A,17,"17,60,67"
+cha,Championship,England,2025-2026,2026-01-20,19:45,2026-01-20T19:45:00Z,Oxford Utd,QPR,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2025-2026,2026-01-20,19:45,2026-01-20T19:45:00Z,Swansea,Blackburn,1:1,3:1,3,1,4,H,21,"21,35,50,63"
+cha,Championship,England,2025-2026,2026-01-20,19:45,2026-01-20T19:45:00Z,Sheffield Wed,Birmingham,0:0,0:2,0,2,2,A,83,"83,92"
+cha,Championship,England,2025-2026,2026-01-21,19:45,2026-01-21T19:45:00Z,Watford,Portsmouth,0:0,1:1,1,1,2,D,73,"73,79"
+cha,Championship,England,2025-2026,2026-01-21,19:45,2026-01-21T19:45:00Z,Southampton,Sheffield Utd,1:0,1:0,1,0,1,H,7,7
+cha,Championship,England,2025-2026,2026-01-21,20:00,2026-01-21T20:00:00Z,Stoke,Middlesbrough,1:0,1:2,1,2,3,A,15,"15,48,59"
+cha,Championship,England,2025-2026,2026-01-23,20:00,2026-01-23T20:00:00Z,Derby,West Brom,1:0,1:1,1,1,2,D,44,"44,95"
+cha,Championship,England,2025-2026,2026-01-24,15:00,2026-01-24T15:00:00Z,Birmingham,Stoke,1:0,1:1,1,1,2,D,42,"42,71"
+cha,Championship,England,2025-2026,2026-01-24,15:00,2026-01-24T15:00:00Z,Leicester,Oxford Utd,0:1,1:2,1,2,3,A,4,"4,71,84"
+cha,Championship,England,2025-2026,2026-01-24,12:30,2026-01-24T12:30:00Z,Middlesbrough,Preston,3:0,4:0,4,0,4,H,9,"9,28,42,54"
+cha,Championship,England,2025-2026,2026-01-24,15:00,2026-01-24T15:00:00Z,Blackburn,Watford,1:1,1:1,1,1,2,D,26,"26,28"
+cha,Championship,England,2025-2026,2026-01-24,15:00,2026-01-24T15:00:00Z,QPR,Wrexham,1:0,2:3,2,3,5,A,6,"6,54,80,93,94"
+cha,Championship,England,2025-2026,2026-01-24,12:30,2026-01-24T12:30:00Z,Millwall,Charlton,1:0,4:0,4,0,4,H,7,"7,81,92,93"
+cha,Championship,England,2025-2026,2026-01-24,15:00,2026-01-24T15:00:00Z,Bristol City,Sheffield Wed,0:0,2:0,2,0,2,H,64,"64,78"
+cha,Championship,England,2025-2026,2026-01-24,15:00,2026-01-24T15:00:00Z,Sheffield Utd,Ipswich,2:0,3:1,3,1,4,H,38,"38,49,60,66"
+cha,Championship,England,2025-2026,2026-01-24,15:00,2026-01-24T15:00:00Z,Hull,Swansea,2:0,2:1,2,1,3,H,24,"24,39,59"
+cha,Championship,England,2025-2026,2026-01-25,12:00,2026-01-25T12:00:00Z,Portsmouth,Southampton,0:0,1:1,1,1,2,D,57,"57,77"
+cha,Championship,England,2025-2026,2026-01-26,20:00,2026-01-26T20:00:00Z,Norwich,Coventry,0:1,2:1,2,1,3,H,38,"38,46,67"
+cha,Championship,England,2025-2026,2026-01-30,20:00,2026-01-30T20:00:00Z,Bristol City,Derby,0:3,0:5,0,5,5,A,13,"13,16,36,66,88"
+cha,Championship,England,2025-2026,2026-01-31,12:30,2026-01-31T12:30:00Z,Sheffield Wed,Wrexham,0:0,0:1,0,1,1,A,58,58
+cha,Championship,England,2025-2026,2026-01-31,15:00,2026-01-31T15:00:00Z,Watford,Swansea,0:0,0:2,0,2,2,A,55,"55,80"
+cha,Championship,England,2025-2026,2026-01-31,15:00,2026-01-31T15:00:00Z,Middlesbrough,Norwich,1:0,1:0,1,0,1,H,17,17
+cha,Championship,England,2025-2026,2026-01-31,15:00,2026-01-31T15:00:00Z,QPR,Coventry,0:0,2:1,2,1,3,H,53,"53,66,73"
+cha,Championship,England,2025-2026,2026-01-31,15:00,2026-01-31T15:00:00Z,Ipswich,Preston,0:0,1:1,1,1,2,D,72,"72,92"
+cha,Championship,England,2025-2026,2026-01-31,15:00,2026-01-31T15:00:00Z,Millwall,Sheffield Utd,1:1,1:1,1,1,2,D,17,"17,19"
+cha,Championship,England,2025-2026,2026-01-31,12:30,2026-01-31T12:30:00Z,Stoke,Southampton,0:1,0:2,0,2,2,A,10,"10,52"
+cha,Championship,England,2025-2026,2026-01-31,12:30,2026-01-31T12:30:00Z,Leicester,Charlton,0:2,0:2,0,2,2,A,36,"36,49"
+cha,Championship,England,2025-2026,2026-01-31,15:00,2026-01-31T15:00:00Z,Oxford Utd,Birmingham,0:1,0:2,0,2,2,A,23,"23,66"
+cha,Championship,England,2025-2026,2026-01-31,15:00,2026-01-31T15:00:00Z,Blackburn,Hull,0:0,0:1,0,1,1,A,81,81
+cha,Championship,England,2025-2026,2026-01-31,15:00,2026-01-31T15:00:00Z,Portsmouth,West Brom,2:0,3:0,3,0,3,H,20,"20,25,49"
+cha,Championship,England,2025-2026,2026-02-03,19:45,2026-02-03T19:45:00Z,Sheffield Utd,Oxford Utd,1:1,3:1,3,1,4,H,13,"13,41,66,83"
+cha,Championship,England,2025-2026,2026-02-03,19:45,2026-02-03T19:45:00Z,Hull,Watford,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2025-2026,2026-02-03,19:45,2026-02-03T19:45:00Z,Blackburn,Sheffield Wed,1:0,1:0,1,0,1,H,12,12
+cha,Championship,England,2025-2026,2026-02-06,20:01,2026-02-06T20:01:00Z,Charlton,QPR,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2025-2026,2026-02-07,15:01,2026-02-07T15:01:00Z,Preston,Portsmouth,1:0,1:0,1,0,1,H,40,40
+cha,Championship,England,2025-2026,2026-02-07,15:01,2026-02-07T15:01:00Z,Coventry,Oxford Utd,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2025-2026,2026-02-07,12:31,2026-02-07T12:31:00Z,Norwich,Blackburn,0:0,2:0,2,0,2,H,73,"73,78"
+cha,Championship,England,2025-2026,2026-02-07,12:31,2026-02-07T12:31:00Z,Derby,Ipswich,0:1,1:2,1,2,3,A,8,"8,68,77"
+cha,Championship,England,2025-2026,2026-02-07,15:01,2026-02-07T15:01:00Z,Hull,Bristol City,1:2,2:3,2,3,5,A,24,"24,33,39,50,78"
+cha,Championship,England,2025-2026,2026-02-07,15:01,2026-02-07T15:01:00Z,Wrexham,Millwall,0:0,0:2,0,2,2,A,59,"59,85"
+cha,Championship,England,2025-2026,2026-02-07,15:01,2026-02-07T15:01:00Z,West Brom,Stoke,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2025-2026,2026-02-07,12:31,2026-02-07T12:31:00Z,Southampton,Watford,0:0,1:0,1,0,1,H,70,70
+cha,Championship,England,2025-2026,2026-02-07,15:01,2026-02-07T15:01:00Z,Birmingham,Leicester,1:1,2:1,2,1,3,H,3,"3,21,67"
+cha,Championship,England,2025-2026,2026-02-08,12:01,2026-02-08T12:01:00Z,Swansea,Sheffield Wed,1:0,4:0,4,0,4,H,19,"19,70,79,88"
+cha,Championship,England,2025-2026,2026-02-09,20:01,2026-02-09T20:01:00Z,Sheffield Utd,Middlesbrough,0:2,1:2,1,2,3,A,19,"19,45,73"
+cha,Championship,England,2025-2026,2026-02-10,19:45,2026-02-10T19:45:00Z,Leicester,Southampton,3:0,3:4,3,4,7,A,9,"9,13,29,62,83,87,96"
+cha,Championship,England,2025-2026,2026-02-10,20:00,2026-02-10T20:00:00Z,Birmingham,West Brom,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2025-2026,2026-02-10,19:45,2026-02-10T19:45:00Z,Oxford Utd,Norwich,0:2,0:3,0,3,3,A,1,"1,19,47"
+cha,Championship,England,2025-2026,2026-02-11,19:45,2026-02-11T19:45:00Z,Charlton,Stoke,0:0,1:0,1,0,1,H,81,81
+cha,Championship,England,2025-2026,2026-02-14,15:00,2026-02-14T15:00:00Z,Preston,Watford,1:0,2:2,2,2,4,D,19,"19,55,57,70"
+cha,Championship,England,2025-2026,2026-02-14,15:00,2026-02-14T15:00:00Z,Portsmouth,Sheffield Utd,0:0,0:1,0,1,1,A,90,90
+cha,Championship,England,2025-2026,2026-02-14,15:00,2026-02-14T15:00:00Z,QPR,Blackburn,1:2,1:3,1,3,4,A,21,"21,35,40,50"
+cha,Championship,England,2025-2026,2026-02-14,15:00,2026-02-14T15:00:00Z,Derby,Swansea,0:0,2:0,2,0,2,H,47,"47,67"
+cha,Championship,England,2025-2026,2026-02-14,15:00,2026-02-14T15:00:00Z,Sheffield Wed,Millwall,0:0,1:2,1,2,3,A,60,"60,72,74"
+cha,Championship,England,2025-2026,2026-02-16,20:00,2026-02-16T20:00:00Z,Coventry,Middlesbrough,1:0,3:1,3,1,4,H,21,"21,55,67,71"
+cha,Championship,England,2025-2026,2026-02-17,19:45,2026-02-17T19:45:00Z,Bristol City,Wrexham,0:1,2:2,2,2,4,D,34,"34,47,76,89"
+cha,Championship,England,2025-2026,2026-02-17,19:45,2026-02-17T19:45:00Z,Charlton,Portsmouth,0:2,1:3,1,3,4,A,22,"22,35,56,64"
+cha,Championship,England,2025-2026,2026-02-20,20:00,2026-02-20T20:00:00Z,Blackburn,Preston,0:0,1:0,1,0,1,H,95,95
+cha,Championship,England,2025-2026,2026-02-21,15:00,2026-02-21T15:00:00Z,Southampton,Charlton,0:0,1:1,1,1,2,D,48,"48,67"
+cha,Championship,England,2025-2026,2026-02-21,12:30,2026-02-21T12:30:00Z,Swansea,Bristol City,1:0,1:0,1,0,1,H,26,26
+cha,Championship,England,2025-2026,2026-02-21,15:00,2026-02-21T15:00:00Z,Millwall,Portsmouth,0:0,1:3,1,3,4,A,46,"46,55,64,67"
+cha,Championship,England,2025-2026,2026-02-21,15:00,2026-02-21T15:00:00Z,Watford,Derby,1:0,2:0,2,0,2,H,5,"5,90"
+cha,Championship,England,2025-2026,2026-02-21,15:00,2026-02-21T15:00:00Z,Wrexham,Ipswich,2:2,5:3,5,3,8,H,6,"6,20,37,47,48,66,75,86"
+cha,Championship,England,2025-2026,2026-02-21,12:30,2026-02-21T12:30:00Z,Stoke,Leicester,1:0,2:2,2,2,4,D,3,"3,52,76,89"
+cha,Championship,England,2025-2026,2026-02-21,15:00,2026-02-21T15:00:00Z,Norwich,Birmingham,0:2,1:2,1,2,3,A,5,"5,14,67"
+cha,Championship,England,2025-2026,2026-02-21,15:00,2026-02-21T15:00:00Z,Middlesbrough,Oxford Utd,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2025-2026,2026-02-21,12:30,2026-02-21T12:30:00Z,Hull,QPR,1:1,1:3,1,3,4,A,21,"21,39,84,95"
+cha,Championship,England,2025-2026,2026-02-21,12:30,2026-02-21T12:30:00Z,West Brom,Coventry,0:2,0:2,0,2,2,A,5,"5,32"
+cha,Championship,England,2025-2026,2026-02-22,12:00,2026-02-22T12:00:00Z,Sheffield Utd,Sheffield Wed,2:0,2:1,2,1,3,H,2,"2,19,52"
+cha,Championship,England,2025-2026,2026-02-24,19:45,2026-02-24T19:45:00Z,Watford,Ipswich,0:1,0:2,0,2,2,A,37,"37,77"
+cha,Championship,England,2025-2026,2026-02-24,19:45,2026-02-24T19:45:00Z,Middlesbrough,Leicester,1:1,1:1,1,1,2,D,18,"18,47"
+cha,Championship,England,2025-2026,2026-02-24,19:45,2026-02-24T19:45:00Z,Blackburn,Bristol City,1:2,1:2,1,2,3,A,6,"6,17,31"
+cha,Championship,England,2025-2026,2026-02-24,19:45,2026-02-24T19:45:00Z,Wrexham,Portsmouth,2:0,2:1,2,1,3,H,23,"23,39,49"
+cha,Championship,England,2025-2026,2026-02-24,19:45,2026-02-24T19:45:00Z,Swansea,Preston,0:1,1:1,1,1,2,D,26,"26,95"
+cha,Championship,England,2025-2026,2026-02-24,20:00,2026-02-24T20:00:00Z,Southampton,QPR,2:0,5:0,5,0,5,H,9,"9,47,50,59,70"
+cha,Championship,England,2025-2026,2026-02-24,19:45,2026-02-24T19:45:00Z,West Brom,Charlton,1:0,1:1,1,1,2,D,48,"48,70"
+cha,Championship,England,2025-2026,2026-02-24,19:45,2026-02-24T19:45:00Z,Hull,Derby,2:2,4:2,4,2,6,H,9,"9,17,39,42,75,84"
+cha,Championship,England,2025-2026,2026-02-25,19:45,2026-02-25T19:45:00Z,Millwall,Birmingham,2:0,3:0,3,0,3,H,25,"25,31,49"
+cha,Championship,England,2025-2026,2026-02-25,19:45,2026-02-25T19:45:00Z,Norwich,Sheffield Wed,2:0,2:0,2,0,2,H,31,"31,38"
+cha,Championship,England,2025-2026,2026-02-25,20:00,2026-02-25T20:00:00Z,Stoke,Oxford Utd,1:1,2:1,2,1,3,H,36,"36,44,57"
+cha,Championship,England,2025-2026,2026-02-25,19:45,2026-02-25T19:45:00Z,Sheffield Utd,Coventry,0:0,1:2,1,2,3,A,48,"48,52,57"
+cha,Championship,England,2025-2026,2026-02-27,20:00,2026-02-27T20:00:00Z,Bristol City,Watford,1:1,1:2,1,2,3,A,7,"7,36,77"
+cha,Championship,England,2025-2026,2026-02-28,15:00,2026-02-28T15:00:00Z,Ipswich,Swansea,2:0,3:0,3,0,3,H,3,"3,41,74"
+cha,Championship,England,2025-2026,2026-02-28,12:30,2026-02-28T12:30:00Z,Leicester,Norwich,0:0,0:2,0,2,2,A,68,"68,78"
+cha,Championship,England,2025-2026,2026-02-28,15:00,2026-02-28T15:00:00Z,Coventry,Stoke,1:1,2:1,2,1,3,H,12,"12,49,94"
+cha,Championship,England,2025-2026,2026-02-28,12:30,2026-02-28T12:30:00Z,Derby,Blackburn,0:1,3:1,3,1,4,H,46,"46,55,74,82"
+cha,Championship,England,2025-2026,2026-02-28,15:00,2026-02-28T15:00:00Z,QPR,Sheffield Utd,0:2,0:2,0,2,2,A,13,"13,33"
+cha,Championship,England,2025-2026,2026-02-28,12:30,2026-02-28T12:30:00Z,Portsmouth,Hull,0:0,0:1,0,1,1,A,73,73
+cha,Championship,England,2025-2026,2026-02-28,15:00,2026-02-28T15:00:00Z,Sheffield Wed,Southampton,0:2,1:3,1,3,4,A,17,"17,46,57,71"
+cha,Championship,England,2025-2026,2026-02-28,15:00,2026-02-28T15:00:00Z,Preston,Millwall,0:1,0:2,0,2,2,A,29,"29,92"
+cha,Championship,England,2025-2026,2026-02-28,15:00,2026-02-28T15:00:00Z,Oxford Utd,West Brom,2:1,2:1,2,1,3,H,14,"14,26,33"
+cha,Championship,England,2025-2026,2026-02-28,15:00,2026-02-28T15:00:00Z,Charlton,Wrexham,0:1,0:1,0,1,1,A,30,30
+cha,Championship,England,2025-2026,2026-03-02,20:00,2026-03-02T20:00:00Z,Birmingham,Middlesbrough,0:2,1:3,1,3,4,A,13,"13,26,48,60"
+cha,Championship,England,2025-2026,2026-03-03,19:45,2026-03-03T19:45:00Z,Ipswich,Hull,0:0,1:0,1,0,1,H,71,71
+cha,Championship,England,2025-2026,2026-03-06,20:00,2026-03-06T20:00:00Z,Preston,Oxford Utd,1:1,1:3,1,3,4,A,5,"5,12,55,61"
+cha,Championship,England,2025-2026,2026-03-07,15:00,2026-03-07T15:00:00Z,Sheffield Utd,West Brom,0:0,1:1,1,1,2,D,53,"53,83"
+cha,Championship,England,2025-2026,2026-03-07,15:00,2026-03-07T15:00:00Z,Swansea,Stoke,0:0,2:0,2,0,2,H,53,"53,92"
+cha,Championship,England,2025-2026,2026-03-07,15:00,2026-03-07T15:00:00Z,Derby,Sheffield Wed,2:1,2:1,2,1,3,H,11,"11,17,45"
+cha,Championship,England,2025-2026,2026-03-07,15:00,2026-03-07T15:00:00Z,Charlton,Birmingham,0:0,1:0,1,0,1,H,74,74
+cha,Championship,England,2025-2026,2026-03-07,12:30,2026-03-07T12:30:00Z,Blackburn,Portsmouth,0:0,1:1,1,1,2,D,84,"84,93"
+cha,Championship,England,2025-2026,2026-03-07,12:30,2026-03-07T12:30:00Z,Hull,Millwall,1:1,1:3,1,3,4,A,14,"14,18,70,78"
+cha,Championship,England,2025-2026,2026-03-07,15:00,2026-03-07T15:00:00Z,Bristol City,Coventry,0:2,0:2,0,2,2,A,37,"37,51"
+cha,Championship,England,2025-2026,2026-03-07,15:00,2026-03-07T15:00:00Z,Ipswich,Leicester,0:1,1:1,1,1,2,D,39,"39,76"
+cha,Championship,England,2025-2026,2026-03-08,16:30,2026-03-08T16:30:00Z,QPR,Middlesbrough,0:1,0:4,0,4,4,A,20,"20,68,72,88"
+cha,Championship,England,2025-2026,2026-03-10,19:45,2026-03-10T19:45:00Z,Millwall,Derby,1:0,1:0,1,0,1,H,43,43
+cha,Championship,England,2025-2026,2026-03-10,19:45,2026-03-10T19:45:00Z,Wrexham,Hull,0:1,1:2,1,2,3,A,40,"40,63,76"
+cha,Championship,England,2025-2026,2026-03-10,19:45,2026-03-10T19:45:00Z,Portsmouth,Swansea,0:2,1:2,1,2,3,A,26,"26,39,64"
+cha,Championship,England,2025-2026,2026-03-10,20:00,2026-03-10T20:00:00Z,Stoke,Ipswich,2:0,3:3,3,3,6,D,35,"35,44,49,64,82,96"
+cha,Championship,England,2025-2026,2026-03-10,19:45,2026-03-10T19:45:00Z,Leicester,Bristol City,2:0,2:0,2,0,2,H,13,"13,28"
+cha,Championship,England,2025-2026,2026-03-10,19:45,2026-03-10T19:45:00Z,Sheffield Wed,Watford,0:0,1:1,1,1,2,D,54,"54,90"
+cha,Championship,England,2025-2026,2026-03-11,19:45,2026-03-11T19:45:00Z,West Brom,Southampton,1:0,1:1,1,1,2,D,45,"45,91"
+cha,Championship,England,2025-2026,2026-03-11,19:45,2026-03-11T19:45:00Z,Middlesbrough,Charlton,0:0,0:1,0,1,1,A,59,59
+cha,Championship,England,2025-2026,2026-03-11,19:45,2026-03-11T19:45:00Z,Oxford Utd,Blackburn,1:0,1:0,1,0,1,H,34,34
+cha,Championship,England,2025-2026,2026-03-11,19:45,2026-03-11T19:45:00Z,Birmingham,QPR,1:0,1:0,1,0,1,H,6,6
+cha,Championship,England,2025-2026,2026-03-11,19:45,2026-03-11T19:45:00Z,Norwich,Sheffield Utd,0:1,2:1,2,1,3,H,21,"21,68,84"
+cha,Championship,England,2025-2026,2026-03-11,20:00,2026-03-11T20:00:00Z,Coventry,Preston,2:0,3:0,3,0,3,H,17,"17,34,50"
+cha,Championship,England,2025-2026,2026-03-13,20:00,2026-03-13T20:00:00Z,Wrexham,Swansea,1:0,2:0,2,0,2,H,25,"25,88"
+cha,Championship,England,2025-2026,2026-03-14,15:00,2026-03-14T15:00:00Z,Leicester,QPR,1:1,1:3,1,3,4,A,14,"14,43,50,58"
+cha,Championship,England,2025-2026,2026-03-14,15:00,2026-03-14T15:00:00Z,Norwich,Preston,2:0,2:0,2,0,2,H,17,"17,39"
+cha,Championship,England,2025-2026,2026-03-14,15:00,2026-03-14T15:00:00Z,Birmingham,Sheffield Utd,1:1,1:1,1,1,2,D,25,"25,48"
+cha,Championship,England,2025-2026,2026-03-14,12:30,2026-03-14T12:30:00Z,Coventry,Southampton,0:0,1:2,1,2,3,A,48,"48,85,92"
+cha,Championship,England,2025-2026,2026-03-14,15:00,2026-03-14T15:00:00Z,Millwall,Blackburn,0:0,1:2,1,2,3,A,54,"54,80,85"
+cha,Championship,England,2025-2026,2026-03-14,12:30,2026-03-14T12:30:00Z,Oxford Utd,Charlton,0:0,1:1,1,1,2,D,57,"57,93"
+cha,Championship,England,2025-2026,2026-03-14,15:00,2026-03-14T15:00:00Z,Stoke,Watford,1:0,3:1,3,1,4,H,28,"28,77,81,85"
+cha,Championship,England,2025-2026,2026-03-14,12:30,2026-03-14T12:30:00Z,Middlesbrough,Bristol City,0:0,1:1,1,1,2,D,65,"65,96"
+cha,Championship,England,2025-2026,2026-03-14,15:00,2026-03-14T15:00:00Z,West Brom,Hull,1:0,3:0,3,0,3,H,24,"24,67,93"
+cha,Championship,England,2025-2026,2026-03-14,15:00,2026-03-14T15:00:00Z,Sheffield Wed,Ipswich,0:0,0:2,0,2,2,A,78,"78,83"
+cha,Championship,England,2025-2026,2026-03-16,20:00,2026-03-16T20:00:00Z,Portsmouth,Derby,0:1,0:1,0,1,1,A,8,8
+cha,Championship,England,2025-2026,2026-03-17,19:45,2026-03-17T19:45:00Z,Watford,Wrexham,2:0,3:1,3,1,4,H,18,"18,38,49,94"
+cha,Championship,England,2025-2026,2026-03-18,19:45,2026-03-18T19:45:00Z,Southampton,Norwich,1:0,1:0,1,0,1,H,24,24
+cha,Championship,England,2025-2026,2026-03-20,20:00,2026-03-20T20:00:00Z,Preston,Stoke,1:1,3:1,3,1,4,H,4,"4,15,57,60"
+cha,Championship,England,2025-2026,2026-03-21,12:30,2026-03-21T12:30:00Z,Blackburn,Middlesbrough,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2025-2026,2026-03-21,15:00,2026-03-21T15:00:00Z,Charlton,Norwich,0:1,0:1,0,1,1,A,5,5
+cha,Championship,England,2025-2026,2026-03-21,15:00,2026-03-21T15:00:00Z,Watford,Leicester,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2025-2026,2026-03-21,17:15,2026-03-21T17:15:00Z,Swansea,Coventry,0:3,0:3,0,3,3,A,32,"32,38,43"
+cha,Championship,England,2025-2026,2026-03-21,15:00,2026-03-21T15:00:00Z,Southampton,Oxford Utd,2:0,2:0,2,0,2,H,6,"6,13"
+cha,Championship,England,2025-2026,2026-03-21,15:00,2026-03-21T15:00:00Z,Hull,Sheffield Wed,2:1,3:1,3,1,4,H,23,"23,24,51,58"
+cha,Championship,England,2025-2026,2026-03-21,12:30,2026-03-21T12:30:00Z,Ipswich,Millwall,1:0,1:1,1,1,2,D,41,"41,50"
+cha,Championship,England,2025-2026,2026-03-21,15:00,2026-03-21T15:00:00Z,QPR,Portsmouth,3:1,6:1,6,1,7,H,7,"7,24,29,38,55,86,87"
+cha,Championship,England,2025-2026,2026-03-21,15:00,2026-03-21T15:00:00Z,Sheffield Utd,Wrexham,0:0,1:2,1,2,3,A,49,"49,54,78"
+cha,Championship,England,2025-2026,2026-03-21,12:30,2026-03-21T12:30:00Z,Derby,Birmingham,1:0,1:0,1,0,1,H,43,43
+cha,Championship,England,2025-2026,2026-03-21,15:00,2026-03-21T15:00:00Z,Bristol City,West Brom,0:1,0:1,0,1,1,A,26,26
+cha,Championship,England,2025-2026,2026-04-03,14:00,2026-04-03T14:00:00Z,Birmingham,Blackburn,0:0,0:1,0,1,1,A,69,69
+cha,Championship,England,2025-2026,2026-04-03,14:00,2026-04-03T14:00:00Z,Sheffield Utd,Swansea,1:1,3:3,3,3,6,D,16,"16,24,53,64,75,82"
+cha,Championship,England,2025-2026,2026-04-03,14:00,2026-04-03T14:00:00Z,Leicester,Preston,1:2,2:2,2,2,4,D,4,"4,38,45,81"
+cha,Championship,England,2025-2026,2026-04-03,11:30,2026-04-03T11:30:00Z,Middlesbrough,Millwall,1:0,1:2,1,2,3,A,26,"26,58,86"
+cha,Championship,England,2025-2026,2026-04-03,14:00,2026-04-03T14:00:00Z,Norwich,Portsmouth,1:0,1:1,1,1,2,D,26,"26,84"
+cha,Championship,England,2025-2026,2026-04-03,14:00,2026-04-03T14:00:00Z,Oxford Utd,Hull,1:1,1:1,1,1,2,D,4,"4,13"
+cha,Championship,England,2025-2026,2026-04-03,14:00,2026-04-03T14:00:00Z,QPR,Watford,1:0,2:1,2,1,3,H,26,"26,63,85"
+cha,Championship,England,2025-2026,2026-04-03,14:00,2026-04-03T14:00:00Z,Stoke,Sheffield Wed,1:0,2:0,2,0,2,H,32,"32,57"
+cha,Championship,England,2025-2026,2026-04-03,19:00,2026-04-03T19:00:00Z,Coventry,Derby,1:1,3:2,3,2,5,H,12,"12,38,68,77,80"
+cha,Championship,England,2025-2026,2026-04-03,14:00,2026-04-03T14:00:00Z,Charlton,Bristol City,1:1,1:2,1,2,3,A,11,"11,30,55"
+cha,Championship,England,2025-2026,2026-04-03,14:00,2026-04-03T14:00:00Z,West Brom,Wrexham,2:0,2:2,2,2,4,D,26,"26,38,47,62"
+cha,Championship,England,2025-2026,2026-04-06,16:30,2026-04-06T16:30:00Z,Swansea,Middlesbrough,2:1,2:2,2,2,4,D,12,"12,20,49,75"
+cha,Championship,England,2025-2026,2026-04-06,14:00,2026-04-06T14:00:00Z,Bristol City,Sheffield Utd,1:0,1:0,1,0,1,H,23,23
+cha,Championship,England,2025-2026,2026-04-06,14:00,2026-04-06T14:00:00Z,Derby,Stoke,0:0,2:0,2,0,2,H,54,"54,89"
+cha,Championship,England,2025-2026,2026-04-06,14:00,2026-04-06T14:00:00Z,Watford,Charlton,0:0,1:1,1,1,2,D,62,"62,74"
+cha,Championship,England,2025-2026,2026-04-06,14:00,2026-04-06T14:00:00Z,Sheffield Wed,Leicester,1:0,1:1,1,1,2,D,2,"2,84"
+cha,Championship,England,2025-2026,2026-04-06,14:00,2026-04-06T14:00:00Z,Preston,QPR,0:0,1:1,1,1,2,D,46,"46,82"
+cha,Championship,England,2025-2026,2026-04-06,11:30,2026-04-06T11:30:00Z,Portsmouth,Oxford Utd,1:0,2:2,2,2,4,D,9,"9,48,81,87"
+cha,Championship,England,2025-2026,2026-04-06,12:00,2026-04-06T12:00:00Z,Millwall,Norwich,0:0,1:2,1,2,3,A,56,"56,62,76"
+cha,Championship,England,2025-2026,2026-04-06,14:00,2026-04-06T14:00:00Z,Ipswich,Birmingham,2:1,2:1,2,1,3,H,32,"32,41,45"
+cha,Championship,England,2025-2026,2026-04-06,19:00,2026-04-06T19:00:00Z,Hull,Coventry,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2025-2026,2026-04-06,14:00,2026-04-06T14:00:00Z,Blackburn,West Brom,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2025-2026,2026-04-07,19:00,2026-04-07T19:00:00Z,Wrexham,Southampton,1:2,1:5,1,5,6,A,12,"12,22,34,61,81,83"
+cha,Championship,England,2025-2026,2026-04-10,19:00,2026-04-10T19:00:00Z,West Brom,Millwall,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2025-2026,2026-04-11,14:00,2026-04-11T14:00:00Z,Stoke,Blackburn,0:1,1:1,1,1,2,D,21,"21,56"
+cha,Championship,England,2025-2026,2026-04-11,14:00,2026-04-11T14:00:00Z,Middlesbrough,Portsmouth,0:0,0:1,0,1,1,A,97,97
+cha,Championship,England,2025-2026,2026-04-11,14:00,2026-04-11T14:00:00Z,Leicester,Swansea,0:0,0:1,0,1,1,A,53,53
+cha,Championship,England,2025-2026,2026-04-11,14:00,2026-04-11T14:00:00Z,Southampton,Derby,0:1,2:1,2,1,3,H,38,"38,62,69"
+cha,Championship,England,2025-2026,2026-04-11,11:30,2026-04-11T11:30:00Z,Coventry,Sheffield Wed,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2025-2026,2026-04-11,14:00,2026-04-11T14:00:00Z,Charlton,Preston,1:1,1:2,1,2,3,A,18,"18,25,65"
+cha,Championship,England,2025-2026,2026-04-11,11:30,2026-04-11T11:30:00Z,Norwich,Ipswich,0:2,0:2,0,2,2,A,11,"11,46"
+cha,Championship,England,2025-2026,2026-04-11,14:00,2026-04-11T14:00:00Z,Oxford Utd,Watford,1:0,2:0,2,0,2,H,19,"19,92"
+cha,Championship,England,2025-2026,2026-04-11,11:30,2026-04-11T11:30:00Z,QPR,Bristol City,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2025-2026,2026-04-11,14:00,2026-04-11T14:00:00Z,Sheffield Utd,Hull,0:1,2:1,2,1,3,H,5,"5,85,88"
+cha,Championship,England,2025-2026,2026-04-12,11:00,2026-04-12T11:00:00Z,Birmingham,Wrexham,0:0,2:0,2,0,2,H,48,"48,71"
+cha,Championship,England,2025-2026,2026-04-14,19:00,2026-04-14T19:00:00Z,Portsmouth,Ipswich,2:0,2:0,2,0,2,H,42,"42,44"
+cha,Championship,England,2025-2026,2026-04-14,19:00,2026-04-14T19:00:00Z,Southampton,Blackburn,2:0,3:0,3,0,3,H,24,"24,43,86"
+cha,Championship,England,2025-2026,2026-04-17,19:00,2026-04-17T19:00:00Z,Blackburn,Coventry,0:0,1:1,1,1,2,D,54,"54,84"
+cha,Championship,England,2025-2026,2026-04-18,14:00,2026-04-18T14:00:00Z,Bristol City,Norwich,1:0,2:4,2,4,6,A,2,"2,51,70,75,79,93"
+cha,Championship,England,2025-2026,2026-04-18,14:00,2026-04-18T14:00:00Z,Watford,Sheffield Utd,0:0,0:2,0,2,2,A,50,"50,59"
+cha,Championship,England,2025-2026,2026-04-18,14:00,2026-04-18T14:00:00Z,Preston,West Brom,0:1,0:2,0,2,2,A,11,"11,77"
+cha,Championship,England,2025-2026,2026-04-18,14:00,2026-04-18T14:00:00Z,Swansea,Southampton,1:0,1:2,1,2,3,A,20,"20,57,90"
+cha,Championship,England,2025-2026,2026-04-18,11:30,2026-04-18T11:30:00Z,Portsmouth,Leicester,0:0,1:0,1,0,1,H,63,63
+cha,Championship,England,2025-2026,2026-04-18,11:30,2026-04-18T11:30:00Z,Millwall,QPR,2:0,2:0,2,0,2,H,3,"3,17"
+cha,Championship,England,2025-2026,2026-04-18,14:00,2026-04-18T14:00:00Z,Hull,Birmingham,1:0,1:1,1,1,2,D,24,"24,77"
+cha,Championship,England,2025-2026,2026-04-18,14:00,2026-04-18T14:00:00Z,Wrexham,Stoke,2:0,2:0,2,0,2,H,31,"31,33"
+cha,Championship,England,2025-2026,2026-04-18,14:00,2026-04-18T14:00:00Z,Sheffield Wed,Charlton,0:0,1:1,1,1,2,D,49,"49,76"
+cha,Championship,England,2025-2026,2026-04-18,11:30,2026-04-18T11:30:00Z,Derby,Oxford Utd,1:0,1:0,1,0,1,H,22,22
+cha,Championship,England,2025-2026,2026-04-19,11:00,2026-04-19T11:00:00Z,Ipswich,Middlesbrough,1:1,2:2,2,2,4,D,25,"25,30,64,86"
+cha,Championship,England,2025-2026,2026-04-21,18:45,2026-04-21T18:45:00Z,West Brom,Watford,2:0,3:0,3,0,3,H,21,"21,41,69"
+cha,Championship,England,2025-2026,2026-04-21,18:45,2026-04-21T18:45:00Z,Coventry,Portsmouth,1:0,5:1,5,1,6,H,12,"12,47,50,69,76,91"
+cha,Championship,England,2025-2026,2026-04-21,18:45,2026-04-21T18:45:00Z,Leicester,Hull,0:1,2:2,2,2,4,D,18,"18,52,54,63"
+cha,Championship,England,2025-2026,2026-04-21,18:45,2026-04-21T18:45:00Z,Norwich,Derby,1:0,2:1,2,1,3,H,33,"33,54,60"
+cha,Championship,England,2025-2026,2026-04-21,18:45,2026-04-21T18:45:00Z,Oxford Utd,Wrexham,0:1,0:1,0,1,1,A,40,40
+cha,Championship,England,2025-2026,2026-04-21,18:45,2026-04-21T18:45:00Z,QPR,Swansea,0:1,1:2,1,2,3,A,2,"2,80,90"
+cha,Championship,England,2025-2026,2026-04-21,18:45,2026-04-21T18:45:00Z,Stoke,Millwall,0:1,1:3,1,3,4,A,20,"20,55,60,69"
+cha,Championship,England,2025-2026,2026-04-21,18:45,2026-04-21T18:45:00Z,Southampton,Bristol City,1:1,2:2,2,2,4,D,5,"5,29,63,74"
+cha,Championship,England,2025-2026,2026-04-22,18:45,2026-04-22T18:45:00Z,Sheffield Utd,Blackburn,0:3,1:3,1,3,4,A,12,"12,32,45,57"
+cha,Championship,England,2025-2026,2026-04-22,18:45,2026-04-22T18:45:00Z,Middlesbrough,Sheffield Wed,1:0,1:0,1,0,1,H,11,11
+cha,Championship,England,2025-2026,2026-04-22,18:45,2026-04-22T18:45:00Z,Charlton,Ipswich,1:1,1:2,1,2,3,A,1,"1,36,58"
+cha,Championship,England,2025-2026,2026-04-22,18:45,2026-04-22T18:45:00Z,Birmingham,Preston,2:1,2:1,2,1,3,H,10,"10,16,25"
+cha,Championship,England,2025-2026,2026-04-24,19:00,2026-04-24T19:00:00Z,Leicester,Millwall,0:0,1:1,1,1,2,D,78,"78,90"
+cha,Championship,England,2025-2026,2026-04-25,14:00,2026-04-25T14:00:00Z,QPR,Derby,1:1,2:3,2,3,5,A,13,"13,25,55,76,88"
+cha,Championship,England,2025-2026,2026-04-25,14:00,2026-04-25T14:00:00Z,Birmingham,Bristol City,2:0,2:1,2,1,3,H,8,"8,29,82"
+cha,Championship,England,2025-2026,2026-04-25,11:30,2026-04-25T11:30:00Z,Charlton,Hull,1:1,2:1,2,1,3,H,20,"20,52,68"
+cha,Championship,England,2025-2026,2026-04-25,11:30,2026-04-25T11:30:00Z,Middlesbrough,Watford,2:0,5:1,5,1,6,H,6,"6,46,48,58,75,92"
+cha,Championship,England,2025-2026,2026-04-25,14:00,2026-04-25T14:00:00Z,Norwich,Swansea,0:0,1:1,1,1,2,D,53,"53,83"
+cha,Championship,England,2025-2026,2026-04-25,14:00,2026-04-25T14:00:00Z,Oxford Utd,Sheffield Wed,2:0,4:1,4,1,5,H,5,"5,27,67,72,73"
+cha,Championship,England,2025-2026,2026-04-25,14:00,2026-04-25T14:00:00Z,Stoke,Portsmouth,0:1,1:3,1,3,4,A,32,"32,48,66,82"
+cha,Championship,England,2025-2026,2026-04-25,11:30,2026-04-25T11:30:00Z,West Brom,Ipswich,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2025-2026,2026-04-25,14:00,2026-04-25T14:00:00Z,Sheffield Utd,Preston,0:2,2:3,2,3,5,A,5,"5,20,71,76,82"
+cha,Championship,England,2025-2026,2026-04-26,11:00,2026-04-26T11:00:00Z,Coventry,Wrexham,1:1,3:1,3,1,4,H,19,"19,25,80,94"
+cha,Championship,England,2025-2026,2026-04-28,18:45,2026-04-28T18:45:00Z,Southampton,Ipswich,0:0,2:2,2,2,4,D,48,"48,58,80,87"
+cha,Championship,England,2025-2026,2026-05-02,11:30,2026-05-02T11:30:00Z,Swansea,Charlton,0:0,3:1,3,1,4,H,74,"74,79,82,88"
+cha,Championship,England,2025-2026,2026-05-02,11:30,2026-05-02T11:30:00Z,Preston,Southampton,0:1,1:3,1,3,4,A,12,"12,47,60,91"
+cha,Championship,England,2025-2026,2026-05-02,11:30,2026-05-02T11:30:00Z,Derby,Sheffield Utd,1:0,1:2,1,2,3,A,5,"5,62,69"
+cha,Championship,England,2025-2026,2026-05-02,11:30,2026-05-02T11:30:00Z,Bristol City,Stoke,1:0,2:0,2,0,2,H,1,"1,88"
+cha,Championship,England,2025-2026,2026-05-02,11:30,2026-05-02T11:30:00Z,Watford,Coventry,0:2,0:4,0,4,4,A,19,"19,43,58,85"
+cha,Championship,England,2025-2026,2026-05-02,11:30,2026-05-02T11:30:00Z,Sheffield Wed,West Brom,2:0,2:1,2,1,3,H,36,"36,40,82"
+cha,Championship,England,2025-2026,2026-05-02,11:30,2026-05-02T11:30:00Z,Portsmouth,Birmingham,1:1,1:1,1,1,2,D,8,"8,19"
+cha,Championship,England,2025-2026,2026-05-02,11:30,2026-05-02T11:30:00Z,Millwall,Oxford Utd,1:0,2:0,2,0,2,H,34,"34,48"
+cha,Championship,England,2025-2026,2026-05-02,11:30,2026-05-02T11:30:00Z,Ipswich,QPR,2:0,3:0,3,0,3,H,3,"3,9,85"
+cha,Championship,England,2025-2026,2026-05-02,11:30,2026-05-02T11:30:00Z,Hull,Norwich,1:1,2:1,2,1,3,H,26,"26,28,67"
+cha,Championship,England,2025-2026,2026-05-02,11:30,2026-05-02T11:30:00Z,Blackburn,Leicester,0:0,0:1,0,1,1,A,78,78
+cha,Championship,England,2025-2026,2026-05-02,11:30,2026-05-02T11:30:00Z,Wrexham,Middlesbrough,2:2,2:2,2,2,4,D,4,"4,28,41,44"
+cha,Championship,England,2025-2026,2026-05-08,19:00,2026-05-08T19:00:00Z,Hull,Millwall,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2025-2026,2026-05-09,11:30,2026-05-09T11:30:00Z,Middlesbrough,Southampton,0:0,0:0,0,0,0,D,,
+cha,Championship,England,2025-2026,2026-05-11,19:00,2026-05-11T19:00:00Z,Millwall,Hull,0:0,0:2,0,2,2,A,64,"64,79"
+cha,Championship,England,2025-2026,2026-05-23,14:30,2026-05-23T14:30:00Z,Hull,Middlesbrough,0:0,1:0,1,0,1,H,95,95

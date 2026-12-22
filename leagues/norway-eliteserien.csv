@@ -1,0 +1,721 @@
+league,league_name,country,season,match_date,time,kickoff_utc,home_team,away_team,ht_result,ft_result,home_goals,away_goals,total_goals,result,first_goal_time,all_goal_times
+norway,Eliteserien,Norway,2023,2023-04-10,15:00,2023-04-10T15:00:00Z,Sarpsborg 08,Bodo/Glimt,0:2,0:2,0,2,2,A,5,"5,13"
+norway,Eliteserien,Norway,2023,2023-04-10,15:00,2023-04-10T15:00:00Z,Aalesund,Valerenga,0:0,0:1,0,1,1,A,79,79
+norway,Eliteserien,Norway,2023,2023-04-10,15:00,2023-04-10T15:00:00Z,HamKam,Sandefjord,2:0,2:0,2,0,2,H,29,"29,48"
+norway,Eliteserien,Norway,2023,2023-04-10,15:00,2023-04-10T15:00:00Z,Stabaek,Odd,0:0,0:0,0,0,0,D,,
+norway,Eliteserien,Norway,2023,2023-04-10,15:00,2023-04-10T15:00:00Z,Tromso,Molde,0:0,1:0,1,0,1,H,54,54
+norway,Eliteserien,Norway,2023,2023-04-10,17:15,2023-04-10T17:15:00Z,Brann,Haugesund,2:0,3:0,3,0,3,H,32,"32,34,48"
+norway,Eliteserien,Norway,2023,2023-04-10,12:30,2023-04-10T12:30:00Z,Rosenborg,Viking,0:0,1:0,1,0,1,H,57,57
+norway,Eliteserien,Norway,2023,2023-04-15,16:00,2023-04-15T16:00:00Z,Viking,Lillestrom,0:0,2:0,2,0,2,H,76,"76,95"
+norway,Eliteserien,Norway,2023,2023-04-16,15:00,2023-04-16T15:00:00Z,Sandefjord,Tromso,0:0,0:0,0,0,0,D,,
+norway,Eliteserien,Norway,2023,2023-04-16,15:00,2023-04-16T15:00:00Z,Bodo/Glimt,Stabaek,3:0,4:0,4,0,4,H,3,"3,9,23,54"
+norway,Eliteserien,Norway,2023,2023-04-16,15:00,2023-04-16T15:00:00Z,Haugesund,HamKam,1:0,3:2,3,2,5,H,45,"45,49,84,89,92"
+norway,Eliteserien,Norway,2023,2023-04-16,15:00,2023-04-16T15:00:00Z,Molde,Rosenborg,1:1,1:1,1,1,2,D,18,"18,34"
+norway,Eliteserien,Norway,2023,2023-04-16,15:00,2023-04-16T15:00:00Z,Odd,Brann,1:0,2:0,2,0,2,H,45,"45,70"
+norway,Eliteserien,Norway,2023,2023-04-16,15:00,2023-04-16T15:00:00Z,Stromsgodset,Aalesund,1:0,1:0,1,0,1,H,42,42
+norway,Eliteserien,Norway,2023,2023-04-16,17:15,2023-04-16T17:15:00Z,Valerenga,Sarpsborg 08,0:0,0:2,0,2,2,A,60,"60,81"
+norway,Eliteserien,Norway,2023,2023-04-19,16:30,2023-04-19T16:30:00Z,Lillestrom,Stromsgodset,2:2,4:3,4,3,7,H,23,"23,25,32,39,76,84,95"
+norway,Eliteserien,Norway,2023,2023-04-22,16:00,2023-04-22T16:00:00Z,Brann,Valerenga,1:1,3:1,3,1,4,H,6,"6,15,73,79"
+norway,Eliteserien,Norway,2023,2023-04-23,17:15,2023-04-23T17:15:00Z,Lillestrom,Molde,2:1,2:1,2,1,3,H,5,"5,35,37"
+norway,Eliteserien,Norway,2023,2023-04-23,15:00,2023-04-23T15:00:00Z,Rosenborg,Sandefjord,0:1,1:1,1,1,2,D,31,"31,94"
+norway,Eliteserien,Norway,2023,2023-04-23,15:00,2023-04-23T15:00:00Z,Sarpsborg 08,Odd,0:0,0:0,0,0,0,D,,
+norway,Eliteserien,Norway,2023,2023-04-23,15:00,2023-04-23T15:00:00Z,Aalesund,Bodo/Glimt,0:2,0:3,0,3,3,A,6,"6,17,59"
+norway,Eliteserien,Norway,2023,2023-04-23,15:00,2023-04-23T15:00:00Z,HamKam,Stromsgodset,0:0,2:0,2,0,2,H,75,"75,89"
+norway,Eliteserien,Norway,2023,2023-04-23,15:00,2023-04-23T15:00:00Z,Tromso,Viking,1:0,1:1,1,1,2,D,30,"30,70"
+norway,Eliteserien,Norway,2023,2023-04-23,15:00,2023-04-23T15:00:00Z,Stabaek,Haugesund,1:0,3:0,3,0,3,H,20,"20,64,80"
+norway,Eliteserien,Norway,2023,2023-04-29,16:00,2023-04-29T16:00:00Z,Bodo/Glimt,Brann,0:2,2:2,2,2,4,D,15,"15,44,78,94"
+norway,Eliteserien,Norway,2023,2023-04-30,15:00,2023-04-30T15:00:00Z,Sandefjord,Aalesund,2:0,4:0,4,0,4,H,6,"6,43,61,94"
+norway,Eliteserien,Norway,2023,2023-04-30,15:00,2023-04-30T15:00:00Z,Molde,Stabaek,1:2,2:3,2,3,5,A,2,"2,16,23,55,95"
+norway,Eliteserien,Norway,2023,2023-04-30,17:15,2023-04-30T17:15:00Z,Odd,Rosenborg,0:0,0:0,0,0,0,D,,
+norway,Eliteserien,Norway,2023,2023-04-30,15:00,2023-04-30T15:00:00Z,Stromsgodset,Tromso,0:0,0:1,0,1,1,A,73,73
+norway,Eliteserien,Norway,2023,2023-04-30,15:00,2023-04-30T15:00:00Z,Viking,HamKam,0:1,7:3,7,3,10,H,23,"23,48,51,61,69,72,74,78,83,85"
+norway,Eliteserien,Norway,2023,2023-04-30,15:00,2023-04-30T15:00:00Z,Haugesund,Sarpsborg 08,0:0,0:0,0,0,0,D,,
+norway,Eliteserien,Norway,2023,2023-05-01,16:00,2023-05-01T16:00:00Z,Valerenga,Lillestrom,3:1,3:4,3,4,7,A,7,"7,17,27,30,46,89,96"
+norway,Eliteserien,Norway,2023,2023-05-03,16:00,2023-05-03T16:00:00Z,Molde,Aalesund,0:0,3:0,3,0,3,H,58,"58,69,91"
+norway,Eliteserien,Norway,2023,2023-05-03,16:00,2023-05-03T16:00:00Z,Rosenborg,Brann,0:1,0:2,0,2,2,A,23,"23,78"
+norway,Eliteserien,Norway,2023,2023-05-03,16:00,2023-05-03T16:00:00Z,Bodo/Glimt,Odd,0:0,2:0,2,0,2,H,55,"55,82"
+norway,Eliteserien,Norway,2023,2023-05-06,16:00,2023-05-06T16:00:00Z,Rosenborg,Valerenga,0:1,1:3,1,3,4,A,44,"44,47,50,71"
+norway,Eliteserien,Norway,2023,2023-05-07,15:00,2023-05-07T15:00:00Z,Tromso,Odd,0:0,0:1,0,1,1,A,80,80
+norway,Eliteserien,Norway,2023,2023-05-07,15:00,2023-05-07T15:00:00Z,Viking,Stromsgodset,0:0,1:1,1,1,2,D,75,"75,89"
+norway,Eliteserien,Norway,2023,2023-05-07,17:15,2023-05-07T17:15:00Z,Lillestrom,Bodo/Glimt,0:0,1:2,1,2,3,A,52,"52,60,71"
+norway,Eliteserien,Norway,2023,2023-05-07,15:00,2023-05-07T15:00:00Z,Stabaek,Sarpsborg 08,0:0,1:1,1,1,2,D,87,"87,90"
+norway,Eliteserien,Norway,2023,2023-05-07,15:00,2023-05-07T15:00:00Z,Aalesund,Haugesund,0:0,0:0,0,0,0,D,,
+norway,Eliteserien,Norway,2023,2023-05-07,15:00,2023-05-07T15:00:00Z,HamKam,Molde,0:1,0:4,0,4,4,A,7,"7,53,56,61"
+norway,Eliteserien,Norway,2023,2023-05-08,17:00,2023-05-08T17:00:00Z,Brann,Sandefjord,0:0,0:0,0,0,0,D,,
+norway,Eliteserien,Norway,2023,2023-05-12,17:00,2023-05-12T17:00:00Z,Odd,Lillestrom,0:0,0:1,0,1,1,A,93,93
+norway,Eliteserien,Norway,2023,2023-05-13,15:00,2023-05-13T15:00:00Z,Molde,Stromsgodset,1:0,3:2,3,2,5,H,37,"37,61,67,77,96"
+norway,Eliteserien,Norway,2023,2023-05-13,17:15,2023-05-13T17:15:00Z,Haugesund,Valerenga,0:0,1:1,1,1,2,D,61,"61,65"
+norway,Eliteserien,Norway,2023,2023-05-13,15:00,2023-05-13T15:00:00Z,Bodo/Glimt,Rosenborg,2:1,3:2,3,2,5,H,7,"7,11,47,58,60"
+norway,Eliteserien,Norway,2023,2023-05-13,15:00,2023-05-13T15:00:00Z,HamKam,Tromso,0:1,1:2,1,2,3,A,45,"45,72,101"
+norway,Eliteserien,Norway,2023,2023-05-13,15:00,2023-05-13T15:00:00Z,Stabaek,Aalesund,0:0,1:0,1,0,1,H,76,76
+norway,Eliteserien,Norway,2023,2023-05-13,15:00,2023-05-13T15:00:00Z,Sarpsborg 08,Brann,2:0,2:1,2,1,3,H,24,"24,40,79"
+norway,Eliteserien,Norway,2023,2023-05-13,15:00,2023-05-13T15:00:00Z,Sandefjord,Viking,1:1,1:2,1,2,3,A,12,"12,14,90"
+norway,Eliteserien,Norway,2023,2023-05-16,16:00,2023-05-16T16:00:00Z,Brann,Stabaek,2:1,4:1,4,1,5,H,30,"30,35,36,63,77"
+norway,Eliteserien,Norway,2023,2023-05-16,16:00,2023-05-16T16:00:00Z,Stromsgodset,Sandefjord,1:0,1:0,1,0,1,H,42,42
+norway,Eliteserien,Norway,2023,2023-05-16,16:00,2023-05-16T16:00:00Z,Tromso,Bodo/Glimt,1:2,2:3,2,3,5,A,3,"3,4,25,58,60"
+norway,Eliteserien,Norway,2023,2023-05-16,16:00,2023-05-16T16:00:00Z,Valerenga,HamKam,3:0,3:0,3,0,3,H,18,"18,24,47"
+norway,Eliteserien,Norway,2023,2023-05-16,16:00,2023-05-16T16:00:00Z,Rosenborg,Haugesund,0:0,1:0,1,0,1,H,57,57
+norway,Eliteserien,Norway,2023,2023-05-16,16:00,2023-05-16T16:00:00Z,Aalesund,Molde,1:0,3:1,3,1,4,H,40,"40,57,61,91"
+norway,Eliteserien,Norway,2023,2023-05-16,16:00,2023-05-16T16:00:00Z,Viking,Odd,0:2,3:2,3,2,5,H,11,"11,48,62,81,87"
+norway,Eliteserien,Norway,2023,2023-05-16,16:00,2023-05-16T16:00:00Z,Lillestrom,Sarpsborg 08,0:0,1:2,1,2,3,A,47,"47,54,94"
+norway,Eliteserien,Norway,2023,2023-05-29,15:00,2023-05-29T15:00:00Z,Bodo/Glimt,Viking,2:0,5:1,5,1,6,H,18,"18,28,78,88,91,95"
+norway,Eliteserien,Norway,2023,2023-05-29,15:00,2023-05-29T15:00:00Z,Molde,Sandefjord,2:0,5:0,5,0,5,H,18,"18,27,49,56,66"
+norway,Eliteserien,Norway,2023,2023-05-29,15:00,2023-05-29T15:00:00Z,Brann,Rosenborg,1:0,3:1,3,1,4,H,12,"12,51,71,88"
+norway,Eliteserien,Norway,2023,2023-05-29,17:15,2023-05-29T17:15:00Z,HamKam,Lillestrom,0:0,0:0,0,0,0,D,,
+norway,Eliteserien,Norway,2023,2023-05-29,15:00,2023-05-29T15:00:00Z,Odd,Stromsgodset,0:0,1:1,1,1,2,D,60,"60,61"
+norway,Eliteserien,Norway,2023,2023-05-29,15:00,2023-05-29T15:00:00Z,Stabaek,Valerenga,2:0,2:1,2,1,3,H,8,"8,34,84"
+norway,Eliteserien,Norway,2023,2023-05-29,15:00,2023-05-29T15:00:00Z,Haugesund,Tromso,1:1,1:2,1,2,3,A,18,"18,32,49"
+norway,Eliteserien,Norway,2023,2023-05-29,15:00,2023-05-29T15:00:00Z,Sarpsborg 08,Aalesund,2:1,3:1,3,1,4,H,19,"19,36,39,68"
+norway,Eliteserien,Norway,2023,2023-06-04,15:00,2023-06-04T15:00:00Z,Lillestrom,Stabaek,1:1,3:1,3,1,4,H,13,"13,21,86,92"
+norway,Eliteserien,Norway,2023,2023-06-04,15:00,2023-06-04T15:00:00Z,Stromsgodset,Haugesund,0:1,1:2,1,2,3,A,18,"18,71,75"
+norway,Eliteserien,Norway,2023,2023-06-04,15:00,2023-06-04T15:00:00Z,Sandefjord,Odd,1:0,4:1,4,1,5,H,11,"11,53,56,65,92"
+norway,Eliteserien,Norway,2023,2023-06-04,17:15,2023-06-04T17:15:00Z,Viking,Molde,1:2,3:4,3,4,7,A,3,"3,6,29,47,50,76,93"
+norway,Eliteserien,Norway,2023,2023-06-04,15:00,2023-06-04T15:00:00Z,Rosenborg,HamKam,1:0,4:0,4,0,4,H,18,"18,51,55,70"
+norway,Eliteserien,Norway,2023,2023-06-04,15:00,2023-06-04T15:00:00Z,Valerenga,Bodo/Glimt,0:1,1:3,1,3,4,A,31,"31,48,67,90"
+norway,Eliteserien,Norway,2023,2023-06-04,15:00,2023-06-04T15:00:00Z,Tromso,Sarpsborg 08,0:1,2:1,2,1,3,H,30,"30,73,92"
+norway,Eliteserien,Norway,2023,2023-06-04,15:00,2023-06-04T15:00:00Z,Aalesund,Brann,1:0,1:3,1,3,4,A,44,"44,48,80,90"
+norway,Eliteserien,Norway,2023,2023-06-11,15:00,2023-06-11T15:00:00Z,Odd,Molde,0:0,1:0,1,0,1,H,78,78
+norway,Eliteserien,Norway,2023,2023-06-11,15:00,2023-06-11T15:00:00Z,Haugesund,Sandefjord,3:0,3:2,3,2,5,H,10,"10,13,20,55,94"
+norway,Eliteserien,Norway,2023,2023-06-11,15:00,2023-06-11T15:00:00Z,Sarpsborg 08,Viking,0:1,1:3,1,3,4,A,13,"13,48,86,92"
+norway,Eliteserien,Norway,2023,2023-06-11,15:00,2023-06-11T15:00:00Z,Aalesund,Tromso,1:1,2:3,2,3,5,A,24,"24,40,54,73,81"
+norway,Eliteserien,Norway,2023,2023-06-11,15:00,2023-06-11T15:00:00Z,Bodo/Glimt,HamKam,0:0,3:0,3,0,3,H,64,"64,67,79"
+norway,Eliteserien,Norway,2023,2023-06-11,17:15,2023-06-11T17:15:00Z,Brann,Lillestrom,0:1,2:2,2,2,4,D,24,"24,57,60,74"
+norway,Eliteserien,Norway,2023,2023-06-11,15:00,2023-06-11T15:00:00Z,Stabaek,Rosenborg,2:1,2:2,2,2,4,D,8,"8,10,29,89"
+norway,Eliteserien,Norway,2023,2023-06-11,15:00,2023-06-11T15:00:00Z,Valerenga,Stromsgodset,0:0,0:1,0,1,1,A,68,68
+norway,Eliteserien,Norway,2023,2023-06-24,16:00,2023-06-24T16:00:00Z,Viking,Brann,1:1,3:1,3,1,4,H,32,"32,41,69,75"
+norway,Eliteserien,Norway,2023,2023-06-25,15:00,2023-06-25T15:00:00Z,Rosenborg,Sarpsborg 08,0:3,0:3,0,3,3,A,22,"22,24,48"
+norway,Eliteserien,Norway,2023,2023-06-25,17:15,2023-06-25T17:15:00Z,Stromsgodset,Bodo/Glimt,1:0,2:0,2,0,2,H,47,"47,95"
+norway,Eliteserien,Norway,2023,2023-06-25,15:00,2023-06-25T15:00:00Z,Molde,Haugesund,1:0,1:0,1,0,1,H,39,39
+norway,Eliteserien,Norway,2023,2023-06-25,15:00,2023-06-25T15:00:00Z,HamKam,Odd,0:0,0:1,0,1,1,A,83,83
+norway,Eliteserien,Norway,2023,2023-06-25,15:00,2023-06-25T15:00:00Z,Tromso,Stabaek,2:1,2:1,2,1,3,H,7,"7,15,35"
+norway,Eliteserien,Norway,2023,2023-07-01,16:00,2023-07-01T16:00:00Z,Valerenga,Viking,0:1,1:2,1,2,3,A,19,"19,85,96"
+norway,Eliteserien,Norway,2023,2023-07-02,15:00,2023-07-02T15:00:00Z,Haugesund,Odd,1:1,2:1,2,1,3,H,27,"27,41,80"
+norway,Eliteserien,Norway,2023,2023-07-02,17:15,2023-07-02T17:15:00Z,Bodo/Glimt,Molde,0:2,2:2,2,2,4,D,24,"24,35,66,93"
+norway,Eliteserien,Norway,2023,2023-07-02,15:00,2023-07-02T15:00:00Z,Aalesund,Rosenborg,0:0,1:0,1,0,1,H,47,47
+norway,Eliteserien,Norway,2023,2023-07-02,15:00,2023-07-02T15:00:00Z,Sarpsborg 08,Sandefjord,3:1,6:1,6,1,7,H,10,"10,11,20,45,51,67,79"
+norway,Eliteserien,Norway,2023,2023-07-02,15:00,2023-07-02T15:00:00Z,Lillestrom,Tromso,0:0,0:1,0,1,1,A,50,50
+norway,Eliteserien,Norway,2023,2023-07-02,15:00,2023-07-02T15:00:00Z,Brann,HamKam,1:0,2:1,2,1,3,H,47,"47,83,93"
+norway,Eliteserien,Norway,2023,2023-07-03,17:00,2023-07-03T17:00:00Z,Stabaek,Stromsgodset,0:1,0:1,0,1,1,A,18,18
+norway,Eliteserien,Norway,2023,2023-07-07,17:00,2023-07-07T17:00:00Z,HamKam,Aalesund,0:0,2:1,2,1,3,H,66,"66,71,80"
+norway,Eliteserien,Norway,2023,2023-07-08,16:00,2023-07-08T16:00:00Z,Viking,Haugesund,0:0,2:0,2,0,2,H,63,"63,73"
+norway,Eliteserien,Norway,2023,2023-07-09,17:15,2023-07-09T17:15:00Z,Molde,Brann,1:0,2:0,2,0,2,H,12,"12,95"
+norway,Eliteserien,Norway,2023,2023-07-09,15:00,2023-07-09T15:00:00Z,Tromso,Valerenga,0:0,0:0,0,0,0,D,,
+norway,Eliteserien,Norway,2023,2023-07-09,15:00,2023-07-09T15:00:00Z,Stromsgodset,Sarpsborg 08,3:2,5:2,5,2,7,H,4,"4,6,11,17,23,60,78"
+norway,Eliteserien,Norway,2023,2023-07-09,15:00,2023-07-09T15:00:00Z,Odd,Bodo/Glimt,0:1,0:2,0,2,2,A,27,"27,58"
+norway,Eliteserien,Norway,2023,2023-07-09,15:00,2023-07-09T15:00:00Z,Rosenborg,Lillestrom,1:0,1:2,1,2,3,A,11,"11,86,92"
+norway,Eliteserien,Norway,2023,2023-07-09,15:00,2023-07-09T15:00:00Z,Sandefjord,Stabaek,0:0,0:0,0,0,0,D,,
+norway,Eliteserien,Norway,2023,2023-07-15,16:00,2023-07-15T16:00:00Z,Valerenga,Molde,0:3,0:4,0,4,4,A,1,"1,41,45,55"
+norway,Eliteserien,Norway,2023,2023-07-16,15:00,2023-07-16T15:00:00Z,Bodo/Glimt,Haugesund,0:1,2:1,2,1,3,H,3,"3,46,56"
+norway,Eliteserien,Norway,2023,2023-07-16,17:15,2023-07-16T17:15:00Z,Brann,Stromsgodset,1:0,1:0,1,0,1,H,29,29
+norway,Eliteserien,Norway,2023,2023-07-16,15:00,2023-07-16T15:00:00Z,Lillestrom,Sandefjord,3:1,4:2,4,2,6,H,9,"9,10,18,38,68,70"
+norway,Eliteserien,Norway,2023,2023-07-16,15:00,2023-07-16T15:00:00Z,Rosenborg,Tromso,1:0,2:1,2,1,3,H,41,"41,69,91"
+norway,Eliteserien,Norway,2023,2023-07-16,15:00,2023-07-16T15:00:00Z,Sarpsborg 08,HamKam,2:3,2:3,2,3,5,A,8,"8,16,24,35,37"
+norway,Eliteserien,Norway,2023,2023-07-16,15:00,2023-07-16T15:00:00Z,Stabaek,Viking,0:0,0:1,0,1,1,A,91,91
+norway,Eliteserien,Norway,2023,2023-07-16,15:00,2023-07-16T15:00:00Z,Aalesund,Odd,0:0,0:3,0,3,3,A,46,"46,70,75"
+norway,Eliteserien,Norway,2023,2023-07-19,16:00,2023-07-19T16:00:00Z,Lillestrom,Aalesund,2:1,5:1,5,1,6,H,11,"11,30,41,56,78,81"
+norway,Eliteserien,Norway,2023,2023-07-22,16:00,2023-07-22T16:00:00Z,Molde,Sarpsborg 08,2:1,5:1,5,1,6,H,6,"6,17,42,69,81,86"
+norway,Eliteserien,Norway,2023,2023-07-23,15:00,2023-07-23T15:00:00Z,Tromso,Brann,1:0,3:1,3,1,4,H,6,"6,46,65,93"
+norway,Eliteserien,Norway,2023,2023-07-23,15:00,2023-07-23T15:00:00Z,HamKam,Stabaek,1:0,3:2,3,2,5,H,32,"32,49,51,77,94"
+norway,Eliteserien,Norway,2023,2023-07-23,15:00,2023-07-23T15:00:00Z,Haugesund,Lillestrom,0:0,1:0,1,0,1,H,76,76
+norway,Eliteserien,Norway,2023,2023-07-23,15:00,2023-07-23T15:00:00Z,Sandefjord,Bodo/Glimt,2:3,2:5,2,5,7,A,11,"11,13,21,34,41,76,88"
+norway,Eliteserien,Norway,2023,2023-07-23,17:15,2023-07-23T17:15:00Z,Stromsgodset,Rosenborg,0:1,0:1,0,1,1,A,22,22
+norway,Eliteserien,Norway,2023,2023-07-23,15:00,2023-07-23T15:00:00Z,Odd,Valerenga,1:0,2:1,2,1,3,H,33,"33,49,81"
+norway,Eliteserien,Norway,2023,2023-07-24,17:00,2023-07-24T17:00:00Z,Viking,Aalesund,1:1,3:1,3,1,4,H,24,"24,40,70,94"
+norway,Eliteserien,Norway,2023,2023-07-29,13:30,2023-07-29T13:30:00Z,Valerenga,Sandefjord,0:0,2:3,2,3,5,A,52,"52,63,72,90,94"
+norway,Eliteserien,Norway,2023,2023-07-29,16:00,2023-07-29T16:00:00Z,Stabaek,Molde,0:0,0:1,0,1,1,A,62,62
+norway,Eliteserien,Norway,2023,2023-07-30,15:00,2023-07-30T15:00:00Z,Brann,Viking,0:1,0:2,0,2,2,A,29,"29,97"
+norway,Eliteserien,Norway,2023,2023-07-30,15:00,2023-07-30T15:00:00Z,Sarpsborg 08,Haugesund,0:1,2:1,2,1,3,H,17,"17,52,79"
+norway,Eliteserien,Norway,2023,2023-07-30,15:00,2023-07-30T15:00:00Z,Rosenborg,Odd,0:2,3:2,3,2,5,H,2,"2,10,47,63,72"
+norway,Eliteserien,Norway,2023,2023-07-30,15:00,2023-07-30T15:00:00Z,Lillestrom,HamKam,2:1,3:1,3,1,4,H,23,"23,35,36,83"
+norway,Eliteserien,Norway,2023,2023-07-30,17:15,2023-07-30T17:15:00Z,Bodo/Glimt,Tromso,0:1,0:2,0,2,2,A,21,"21,62"
+norway,Eliteserien,Norway,2023,2023-07-30,15:00,2023-07-30T15:00:00Z,Aalesund,Stromsgodset,0:0,1:0,1,0,1,H,93,93
+norway,Eliteserien,Norway,2023,2023-08-05,16:00,2023-08-05T16:00:00Z,Stromsgodset,Valerenga,1:1,1:3,1,3,4,A,8,"8,47,50,77"
+norway,Eliteserien,Norway,2023,2023-08-06,17:15,2023-08-06T17:15:00Z,Viking,Bodo/Glimt,2:2,3:2,3,2,5,H,4,"4,8,21,39,75"
+norway,Eliteserien,Norway,2023,2023-08-06,15:00,2023-08-06T15:00:00Z,HamKam,Brann,0:2,0:2,0,2,2,A,22,"22,23"
+norway,Eliteserien,Norway,2023,2023-08-06,15:00,2023-08-06T15:00:00Z,Odd,Stabaek,2:0,4:0,4,0,4,H,20,"20,32,60,97"
+norway,Eliteserien,Norway,2023,2023-08-06,15:00,2023-08-06T15:00:00Z,Sandefjord,Sarpsborg 08,2:1,5:1,5,1,6,H,1,"1,32,47,74,80,90"
+norway,Eliteserien,Norway,2023,2023-08-06,15:00,2023-08-06T15:00:00Z,Tromso,Lillestrom,0:1,3:1,3,1,4,H,46,"46,66,72,89"
+norway,Eliteserien,Norway,2023,2023-08-06,15:00,2023-08-06T15:00:00Z,Haugesund,Rosenborg,1:0,1:2,1,2,3,A,3,"3,66,89"
+norway,Eliteserien,Norway,2023,2023-08-12,14:00,2023-08-12T14:00:00Z,Sandefjord,Molde,1:0,2:2,2,2,4,D,39,"39,51,85,94"
+norway,Eliteserien,Norway,2023,2023-08-12,16:00,2023-08-12T16:00:00Z,Sarpsborg 08,Stromsgodset,1:0,1:2,1,2,3,A,12,"12,63,84"
+norway,Eliteserien,Norway,2023,2023-08-13,17:15,2023-08-13T17:15:00Z,Valerenga,Haugesund,0:1,1:1,1,1,2,D,7,"7,71"
+norway,Eliteserien,Norway,2023,2023-08-13,15:00,2023-08-13T15:00:00Z,Aalesund,HamKam,0:1,0:2,0,2,2,A,39,"39,47"
+norway,Eliteserien,Norway,2023,2023-08-13,15:00,2023-08-13T15:00:00Z,Lillestrom,Viking,0:0,1:3,1,3,4,A,51,"51,68,83,91"
+norway,Eliteserien,Norway,2023,2023-08-19,16:00,2023-08-19T16:00:00Z,Molde,Valerenga,0:0,0:0,0,0,0,D,,
+norway,Eliteserien,Norway,2023,2023-08-19,16:00,2023-08-19T16:00:00Z,Odd,Sarpsborg 08,0:1,0:3,0,3,3,A,38,"38,53,92"
+norway,Eliteserien,Norway,2023,2023-08-20,15:00,2023-08-20T15:00:00Z,HamKam,Rosenborg,2:0,3:0,3,0,3,H,15,"15,43,82"
+norway,Eliteserien,Norway,2023,2023-08-20,15:00,2023-08-20T15:00:00Z,Haugesund,Bodo/Glimt,0:0,1:3,1,3,4,A,48,"48,51,62,72"
+norway,Eliteserien,Norway,2023,2023-08-20,17:15,2023-08-20T17:15:00Z,Stromsgodset,Lillestrom,0:1,1:2,1,2,3,A,34,"34,49,87"
+norway,Eliteserien,Norway,2023,2023-08-20,15:00,2023-08-20T15:00:00Z,Tromso,Sandefjord,0:0,1:0,1,0,1,H,85,85
+norway,Eliteserien,Norway,2023,2023-08-20,15:00,2023-08-20T15:00:00Z,Brann,Aalesund,3:0,5:1,5,1,6,H,18,"18,24,44,52,54,80"
+norway,Eliteserien,Norway,2023,2023-08-20,15:00,2023-08-20T15:00:00Z,Viking,Stabaek,0:0,1:0,1,0,1,H,89,89
+norway,Eliteserien,Norway,2023,2023-08-26,16:00,2023-08-26T16:00:00Z,Sarpsborg 08,Tromso,1:0,4:0,4,0,4,H,11,"11,50,77,94"
+norway,Eliteserien,Norway,2023,2023-08-27,17:15,2023-08-27T17:15:00Z,Rosenborg,Aalesund,2:0,4:0,4,0,4,H,14,"14,23,67,90"
+norway,Eliteserien,Norway,2023,2023-08-27,15:00,2023-08-27T15:00:00Z,Valerenga,Odd,2:1,2:2,2,2,4,D,8,"8,19,39,67"
+norway,Eliteserien,Norway,2023,2023-08-27,15:00,2023-08-27T15:00:00Z,Sandefjord,Haugesund,0:0,0:0,0,0,0,D,,
+norway,Eliteserien,Norway,2023,2023-09-02,16:00,2023-09-02T16:00:00Z,Viking,Valerenga,0:0,1:1,1,1,2,D,64,"64,87"
+norway,Eliteserien,Norway,2023,2023-09-03,15:00,2023-09-03T15:00:00Z,Brann,Sarpsborg 08,0:0,1:0,1,0,1,H,69,69
+norway,Eliteserien,Norway,2023,2023-09-03,15:00,2023-09-03T15:00:00Z,Stromsgodset,Stabaek,1:1,2:1,2,1,3,H,15,"15,17,80"
+norway,Eliteserien,Norway,2023,2023-09-03,15:00,2023-09-03T15:00:00Z,Odd,Sandefjord,2:2,3:2,3,2,5,H,16,"16,33,43,45,86"
+norway,Eliteserien,Norway,2023,2023-09-03,15:00,2023-09-03T15:00:00Z,Tromso,Rosenborg,1:0,3:1,3,1,4,H,15,"15,49,66,85"
+norway,Eliteserien,Norway,2023,2023-09-03,17:15,2023-09-03T17:15:00Z,HamKam,Bodo/Glimt,2:0,4:4,4,4,8,D,1,"1,25,49,61,66,68,71,74"
+norway,Eliteserien,Norway,2023,2023-09-03,15:00,2023-09-03T15:00:00Z,Haugesund,Molde,0:1,1:2,1,2,3,A,7,"7,70,82"
+norway,Eliteserien,Norway,2023,2023-09-03,15:00,2023-09-03T15:00:00Z,Aalesund,Lillestrom,0:1,1:1,1,1,2,D,12,"12,64"
+norway,Eliteserien,Norway,2023,2023-09-16,16:00,2023-09-16T16:00:00Z,Sandefjord,Stromsgodset,0:0,2:0,2,0,2,H,59,"59,89"
+norway,Eliteserien,Norway,2023,2023-09-16,16:00,2023-09-16T16:00:00Z,Molde,Odd,2:1,4:1,4,1,5,H,31,"31,38,43,70,79"
+norway,Eliteserien,Norway,2023,2023-09-16,16:00,2023-09-16T16:00:00Z,Haugesund,Viking,0:1,0:2,0,2,2,A,41,"41,65"
+norway,Eliteserien,Norway,2023,2023-09-17,15:00,2023-09-17T15:00:00Z,Sarpsborg 08,Lillestrom,2:0,3:1,3,1,4,H,32,"32,40,62,74"
+norway,Eliteserien,Norway,2023,2023-09-17,15:00,2023-09-17T15:00:00Z,Stabaek,Brann,0:1,0:1,0,1,1,A,12,12
+norway,Eliteserien,Norway,2023,2023-09-17,17:15,2023-09-17T17:15:00Z,Valerenga,Aalesund,1:1,3:1,3,1,4,H,13,"13,17,50,54"
+norway,Eliteserien,Norway,2023,2023-09-17,15:00,2023-09-17T15:00:00Z,Rosenborg,Bodo/Glimt,1:1,1:1,1,1,2,D,7,"7,44"
+norway,Eliteserien,Norway,2023,2023-09-17,15:00,2023-09-17T15:00:00Z,Tromso,HamKam,2:0,2:1,2,1,3,H,33,"33,38,53"
+norway,Eliteserien,Norway,2023,2023-09-23,16:00,2023-09-23T16:00:00Z,Aalesund,Stabaek,1:1,1:1,1,1,2,D,16,"16,45"
+norway,Eliteserien,Norway,2023,2023-09-24,15:00,2023-09-24T15:00:00Z,Lillestrom,Rosenborg,1:0,3:0,3,0,3,H,41,"41,59,65"
+norway,Eliteserien,Norway,2023,2023-09-24,15:00,2023-09-24T15:00:00Z,Viking,Sandefjord,2:2,4:3,4,3,7,H,12,"12,17,29,42,53,85,90"
+norway,Eliteserien,Norway,2023,2023-09-24,15:00,2023-09-24T15:00:00Z,Odd,Haugesund,0:0,1:1,1,1,2,D,54,"54,73"
+norway,Eliteserien,Norway,2023,2023-09-24,15:00,2023-09-24T15:00:00Z,HamKam,Sarpsborg 08,0:1,1:1,1,1,2,D,17,"17,50"
+norway,Eliteserien,Norway,2023,2023-09-24,17:15,2023-09-24T17:15:00Z,Brann,Tromso,2:0,2:1,2,1,3,H,40,"40,47,93"
+norway,Eliteserien,Norway,2023,2023-09-24,15:00,2023-09-24T15:00:00Z,Bodo/Glimt,Valerenga,2:1,4:2,4,2,6,H,2,"2,7,15,59,63,92"
+norway,Eliteserien,Norway,2023,2023-09-24,15:00,2023-09-24T15:00:00Z,Stromsgodset,Molde,1:1,1:1,1,1,2,D,8,"8,39"
+norway,Eliteserien,Norway,2023,2023-09-30,13:00,2023-09-30T13:00:00Z,Stabaek,Tromso,0:0,0:1,0,1,1,A,50,50
+norway,Eliteserien,Norway,2023,2023-10-01,13:00,2023-10-01T13:00:00Z,Lillestrom,Brann,0:1,0:2,0,2,2,A,31,"31,47"
+norway,Eliteserien,Norway,2023,2023-10-01,17:15,2023-10-01T17:15:00Z,Bodo/Glimt,Stromsgodset,1:0,2:0,2,0,2,H,2,"2,60"
+norway,Eliteserien,Norway,2023,2023-10-01,15:00,2023-10-01T15:00:00Z,Molde,Viking,2:0,4:0,4,0,4,H,10,"10,21,59,63"
+norway,Eliteserien,Norway,2023,2023-10-01,15:00,2023-10-01T15:00:00Z,Sandefjord,Valerenga,0:1,1:2,1,2,3,A,39,"39,55,68"
+norway,Eliteserien,Norway,2023,2023-10-04,17:00,2023-10-04T17:00:00Z,Stabaek,HamKam,2:1,5:2,5,2,7,H,16,"16,30,44,52,58,66,81"
+norway,Eliteserien,Norway,2023,2023-10-07,16:00,2023-10-07T16:00:00Z,Odd,Viking,1:1,1:1,1,1,2,D,4,"4,27"
+norway,Eliteserien,Norway,2023,2023-10-08,17:15,2023-10-08T17:15:00Z,Valerenga,Brann,1:1,1:2,1,2,3,A,7,"7,31,57"
+norway,Eliteserien,Norway,2023,2023-10-08,15:00,2023-10-08T15:00:00Z,Stabaek,Lillestrom,0:0,1:0,1,0,1,H,73,73
+norway,Eliteserien,Norway,2023,2023-10-08,15:00,2023-10-08T15:00:00Z,Molde,Bodo/Glimt,1:2,1:3,1,3,4,A,26,"26,30,43,48"
+norway,Eliteserien,Norway,2023,2023-10-08,15:00,2023-10-08T15:00:00Z,Haugesund,Stromsgodset,0:0,1:0,1,0,1,H,69,69
+norway,Eliteserien,Norway,2023,2023-10-08,15:00,2023-10-08T15:00:00Z,Sandefjord,HamKam,0:0,0:1,0,1,1,A,61,61
+norway,Eliteserien,Norway,2023,2023-10-08,15:00,2023-10-08T15:00:00Z,Sarpsborg 08,Rosenborg,1:0,5:2,5,2,7,H,41,"41,50,57,62,77,80,88"
+norway,Eliteserien,Norway,2023,2023-10-08,15:00,2023-10-08T15:00:00Z,Tromso,Aalesund,0:1,1:2,1,2,3,A,46,"46,52,89"
+norway,Eliteserien,Norway,2023,2023-10-21,13:00,2023-10-21T13:00:00Z,Bodo/Glimt,Sandefjord,4:2,4:3,4,3,7,H,13,"13,22,24,27,36,46,53"
+norway,Eliteserien,Norway,2023,2023-10-21,16:00,2023-10-21T16:00:00Z,Brann,Molde,0:1,3:2,3,2,5,H,5,"5,49,71,78,94"
+norway,Eliteserien,Norway,2023,2023-10-22,15:00,2023-10-22T15:00:00Z,Aalesund,Sarpsborg 08,2:2,3:2,3,2,5,H,23,"23,38,40,43,90"
+norway,Eliteserien,Norway,2023,2023-10-22,15:00,2023-10-22T15:00:00Z,Rosenborg,Stabaek,1:1,1:1,1,1,2,D,13,"13,33"
+norway,Eliteserien,Norway,2023,2023-10-22,15:00,2023-10-22T15:00:00Z,Stromsgodset,Odd,0:1,3:1,3,1,4,H,28,"28,64,70,86"
+norway,Eliteserien,Norway,2023,2023-10-22,17:15,2023-10-22T17:15:00Z,Viking,Tromso,0:0,3:4,3,4,7,A,48,"48,51,63,79,85,89,94"
+norway,Eliteserien,Norway,2023,2023-10-22,12:30,2023-10-22T12:30:00Z,Lillestrom,Valerenga,1:0,2:0,2,0,2,H,27,"27,69"
+norway,Eliteserien,Norway,2023,2023-10-22,15:00,2023-10-22T15:00:00Z,HamKam,Haugesund,0:1,0:3,0,3,3,A,30,"30,88,95"
+norway,Eliteserien,Norway,2023,2023-10-28,16:00,2023-10-28T16:00:00Z,Haugesund,Aalesund,3:0,6:1,6,1,7,H,7,"7,11,38,77,80,91,96"
+norway,Eliteserien,Norway,2023,2023-10-29,16:00,2023-10-29T16:00:00Z,Sarpsborg 08,Stabaek,1:0,2:2,2,2,4,D,30,"30,47,78,84"
+norway,Eliteserien,Norway,2023,2023-10-29,16:00,2023-10-29T16:00:00Z,Stromsgodset,Viking,1:0,1:0,1,0,1,H,29,29
+norway,Eliteserien,Norway,2023,2023-10-29,16:00,2023-10-29T16:00:00Z,Sandefjord,Brann,0:0,1:1,1,1,2,D,85,"85,90"
+norway,Eliteserien,Norway,2023,2023-10-29,16:00,2023-10-29T16:00:00Z,Odd,HamKam,1:0,2:0,2,0,2,H,2,"2,48"
+norway,Eliteserien,Norway,2023,2023-10-29,18:13,2023-10-29T18:13:00Z,Valerenga,Rosenborg,1:2,1:3,1,3,4,A,12,"12,14,31,76"
+norway,Eliteserien,Norway,2023,2023-10-30,20:00,2023-10-30T20:00:00Z,Molde,Tromso,0:1,1:4,1,4,5,A,33,"33,56,75,78,84"
+norway,Eliteserien,Norway,2023,2023-10-30,17:30,2023-10-30T17:30:00Z,Bodo/Glimt,Lillestrom,1:0,3:1,3,1,4,H,7,"7,63,68,76"
+norway,Eliteserien,Norway,2023,2023-11-04,17:00,2023-11-04T17:00:00Z,HamKam,Viking,0:0,3:0,3,0,3,H,63,"63,68,95"
+norway,Eliteserien,Norway,2023,2023-11-05,16:00,2023-11-05T16:00:00Z,Sarpsborg 08,Valerenga,3:1,3:2,3,2,5,H,7,"7,26,30,41,81"
+norway,Eliteserien,Norway,2023,2023-11-05,16:00,2023-11-05T16:00:00Z,Stabaek,Bodo/Glimt,0:3,0:4,0,4,4,A,23,"23,25,44,93"
+norway,Eliteserien,Norway,2023,2023-11-05,18:15,2023-11-05T18:15:00Z,Tromso,Stromsgodset,0:0,0:1,0,1,1,A,84,84
+norway,Eliteserien,Norway,2023,2023-11-05,16:00,2023-11-05T16:00:00Z,Rosenborg,Molde,1:1,3:1,3,1,4,H,19,"19,24,80,95"
+norway,Eliteserien,Norway,2023,2023-11-05,16:00,2023-11-05T16:00:00Z,Lillestrom,Haugesund,0:0,1:0,1,0,1,H,57,57
+norway,Eliteserien,Norway,2023,2023-11-05,16:00,2023-11-05T16:00:00Z,Brann,Odd,0:0,2:1,2,1,3,H,57,"57,62,94"
+norway,Eliteserien,Norway,2023,2023-11-06,18:00,2023-11-06T18:00:00Z,Aalesund,Sandefjord,0:0,0:3,0,3,3,A,49,"49,72,81"
+norway,Eliteserien,Norway,2023,2023-11-11,17:00,2023-11-11T17:00:00Z,Haugesund,Brann,0:2,0:2,0,2,2,A,17,"17,39"
+norway,Eliteserien,Norway,2023,2023-11-12,16:00,2023-11-12T16:00:00Z,Sandefjord,Rosenborg,3:0,3:2,3,2,5,H,5,"5,36,48,50,73"
+norway,Eliteserien,Norway,2023,2023-11-12,18:15,2023-11-12T18:15:00Z,Molde,Lillestrom,3:0,4:0,4,0,4,H,4,"4,11,23,89"
+norway,Eliteserien,Norway,2023,2023-11-12,16:00,2023-11-12T16:00:00Z,Bodo/Glimt,Aalesund,1:0,1:0,1,0,1,H,37,37
+norway,Eliteserien,Norway,2023,2023-11-12,16:00,2023-11-12T16:00:00Z,Viking,Sarpsborg 08,0:1,2:1,2,1,3,H,15,"15,56,72"
+norway,Eliteserien,Norway,2023,2023-11-12,16:00,2023-11-12T16:00:00Z,Valerenga,Stabaek,0:0,0:0,0,0,0,D,,
+norway,Eliteserien,Norway,2023,2023-11-12,16:00,2023-11-12T16:00:00Z,Stromsgodset,HamKam,0:0,0:1,0,1,1,A,49,49
+norway,Eliteserien,Norway,2023,2023-11-12,16:00,2023-11-12T16:00:00Z,Odd,Tromso,0:1,1:2,1,2,3,A,12,"12,68,77"
+norway,Eliteserien,Norway,2023,2023-11-26,16:00,2023-11-26T16:00:00Z,Brann,Bodo/Glimt,3:0,4:2,4,2,6,H,7,"7,28,39,47,53,82"
+norway,Eliteserien,Norway,2023,2023-11-26,16:00,2023-11-26T16:00:00Z,Tromso,Haugesund,1:0,2:1,2,1,3,H,35,"35,52,74"
+norway,Eliteserien,Norway,2023,2023-11-26,16:00,2023-11-26T16:00:00Z,Stabaek,Sandefjord,1:0,2:1,2,1,3,H,8,"8,63,96"
+norway,Eliteserien,Norway,2023,2023-11-26,16:00,2023-11-26T16:00:00Z,Sarpsborg 08,Molde,0:2,1:3,1,3,4,A,1,"1,44,50,90"
+norway,Eliteserien,Norway,2023,2023-11-26,16:00,2023-11-26T16:00:00Z,Rosenborg,Stromsgodset,1:2,1:3,1,3,4,A,22,"22,28,35,94"
+norway,Eliteserien,Norway,2023,2023-11-26,16:00,2023-11-26T16:00:00Z,Lillestrom,Odd,1:3,4:4,4,4,8,D,2,"2,25,31,41,74,76,82,101"
+norway,Eliteserien,Norway,2023,2023-11-26,16:00,2023-11-26T16:00:00Z,HamKam,Valerenga,0:0,0:2,0,2,2,A,82,"82,94"
+norway,Eliteserien,Norway,2023,2023-11-26,16:00,2023-11-26T16:00:00Z,Aalesund,Viking,0:2,0:4,0,4,4,A,2,"2,11,57,88"
+norway,Eliteserien,Norway,2023,2023-12-03,16:00,2023-12-03T16:00:00Z,Bodo/Glimt,Sarpsborg 08,1:0,2:0,2,0,2,H,20,"20,75"
+norway,Eliteserien,Norway,2023,2023-12-03,16:00,2023-12-03T16:00:00Z,Sandefjord,Lillestrom,1:0,1:0,1,0,1,H,43,43
+norway,Eliteserien,Norway,2023,2023-12-03,16:00,2023-12-03T16:00:00Z,Viking,Rosenborg,0:1,1:5,1,5,6,A,27,"27,47,59,71,97,100"
+norway,Eliteserien,Norway,2023,2023-12-03,16:00,2023-12-03T16:00:00Z,Valerenga,Tromso,0:0,1:1,1,1,2,D,63,"63,93"
+norway,Eliteserien,Norway,2023,2023-12-03,16:00,2023-12-03T16:00:00Z,Stromsgodset,Brann,1:0,3:0,3,0,3,H,23,"23,65,83"
+norway,Eliteserien,Norway,2023,2023-12-03,16:00,2023-12-03T16:00:00Z,Odd,Aalesund,2:1,4:1,4,1,5,H,13,"13,31,37,83,91"
+norway,Eliteserien,Norway,2023,2023-12-03,16:00,2023-12-03T16:00:00Z,Molde,HamKam,0:1,1:1,1,1,2,D,28,"28,91"
+norway,Eliteserien,Norway,2023,2023-12-03,16:00,2023-12-03T16:00:00Z,Haugesund,Stabaek,0:0,3:0,3,0,3,H,74,"74,77,92"
+norway,Eliteserien,Norway,2024,2024-03-31,16:00,2024-03-31T16:00:00Z,Odd,Haugesund,0:1,1:2,1,2,3,A,39,"39,51,92"
+norway,Eliteserien,Norway,2024,2024-04-01,15:00,2024-04-01T15:00:00Z,Rosenborg,Sandefjord,0:0,2:0,2,0,2,H,65,"65,96"
+norway,Eliteserien,Norway,2024,2024-04-01,15:00,2024-04-01T15:00:00Z,Lillestrom,Kristiansund,0:1,2:3,2,3,5,A,13,"13,49,59,66,82"
+norway,Eliteserien,Norway,2024,2024-04-01,12:30,2024-04-01T12:30:00Z,Fredrikstad,Bodo/Glimt,0:0,0:2,0,2,2,A,47,"47,70"
+norway,Eliteserien,Norway,2024,2024-04-01,17:15,2024-04-01T17:15:00Z,Viking,Sarpsborg 08,1:0,1:0,1,0,1,H,43,43
+norway,Eliteserien,Norway,2024,2024-04-01,15:00,2024-04-01T15:00:00Z,Tromso,Brann,0:2,2:4,2,4,6,A,17,"17,24,53,65,73,84"
+norway,Eliteserien,Norway,2024,2024-04-01,15:00,2024-04-01T15:00:00Z,Molde,Stromsgodset,1:0,4:0,4,0,4,H,25,"25,51,73,90"
+norway,Eliteserien,Norway,2024,2024-04-02,17:00,2024-04-02T17:00:00Z,KFUM Oslo,HamKam,0:1,1:1,1,1,2,D,12,"12,90"
+norway,Eliteserien,Norway,2024,2024-04-06,16:00,2024-04-06T16:00:00Z,Bodo/Glimt,Viking,0:0,1:0,1,0,1,H,83,83
+norway,Eliteserien,Norway,2024,2024-04-07,15:00,2024-04-07T15:00:00Z,Haugesund,Lillestrom,0:2,0:2,0,2,2,A,13,"13,34"
+norway,Eliteserien,Norway,2024,2024-04-07,17:15,2024-04-07T17:15:00Z,Brann,Fredrikstad,0:1,0:2,0,2,2,A,42,"42,72"
+norway,Eliteserien,Norway,2024,2024-04-07,15:00,2024-04-07T15:00:00Z,HamKam,Molde,0:1,0:1,0,1,1,A,45,45
+norway,Eliteserien,Norway,2024,2024-04-07,12:30,2024-04-07T12:30:00Z,Kristiansund,KFUM Oslo,1:1,1:1,1,1,2,D,45,"45,45"
+norway,Eliteserien,Norway,2024,2024-04-07,15:00,2024-04-07T15:00:00Z,Sarpsborg 08,Odd,0:1,0:1,0,1,1,A,23,23
+norway,Eliteserien,Norway,2024,2024-04-07,15:00,2024-04-07T15:00:00Z,Stromsgodset,Rosenborg,0:0,1:0,1,0,1,H,62,62
+norway,Eliteserien,Norway,2024,2024-04-13,16:00,2024-04-13T16:00:00Z,Fredrikstad,Sarpsborg 08,0:1,2:2,2,2,4,D,6,"6,50,74,92"
+norway,Eliteserien,Norway,2024,2024-04-14,12:30,2024-04-14T12:30:00Z,Viking,Brann,1:0,1:1,1,1,2,D,22,"22,71"
+norway,Eliteserien,Norway,2024,2024-04-14,15:00,2024-04-14T15:00:00Z,Tromso,Haugesund,0:1,0:1,0,1,1,A,10,10
+norway,Eliteserien,Norway,2024,2024-04-14,15:00,2024-04-14T15:00:00Z,Rosenborg,HamKam,1:0,1:0,1,0,1,H,16,16
+norway,Eliteserien,Norway,2024,2024-04-14,15:00,2024-04-14T15:00:00Z,Odd,Sandefjord,1:1,2:2,2,2,4,D,25,"25,28,58,96"
+norway,Eliteserien,Norway,2024,2024-04-14,15:00,2024-04-14T15:00:00Z,Molde,Kristiansund,1:0,2:0,2,0,2,H,27,"27,56"
+norway,Eliteserien,Norway,2024,2024-04-14,17:15,2024-04-14T17:15:00Z,Lillestrom,Bodo/Glimt,0:1,0:5,0,5,5,A,11,"11,55,59,76,82"
+norway,Eliteserien,Norway,2024,2024-04-16,17:00,2024-04-16T17:00:00Z,KFUM Oslo,Stromsgodset,0:2,1:3,1,3,4,A,7,"7,42,66,86"
+norway,Eliteserien,Norway,2024,2024-04-17,16:00,2024-04-17T16:00:00Z,Molde,Odd,1:1,1:2,1,2,3,A,33,"33,36,70"
+norway,Eliteserien,Norway,2024,2024-04-17,16:00,2024-04-17T16:00:00Z,Brann,HamKam,0:0,1:0,1,0,1,H,82,82
+norway,Eliteserien,Norway,2024,2024-04-21,15:00,2024-04-21T15:00:00Z,Kristiansund,Tromso,1:0,1:0,1,0,1,H,45,45
+norway,Eliteserien,Norway,2024,2024-04-21,17:15,2024-04-21T17:15:00Z,Bodo/Glimt,Molde,1:0,1:1,1,1,2,D,8,"8,55"
+norway,Eliteserien,Norway,2024,2024-04-21,15:00,2024-04-21T15:00:00Z,Brann,Odd,1:0,2:0,2,0,2,H,29,"29,90"
+norway,Eliteserien,Norway,2024,2024-04-21,12:30,2024-04-21T12:30:00Z,HamKam,Stromsgodset,0:1,0:1,0,1,1,A,43,43
+norway,Eliteserien,Norway,2024,2024-04-21,15:00,2024-04-21T15:00:00Z,Haugesund,Rosenborg,0:2,1:3,1,3,4,A,10,"10,43,50,96"
+norway,Eliteserien,Norway,2024,2024-04-21,15:00,2024-04-21T15:00:00Z,Sandefjord,Lillestrom,0:0,0:1,0,1,1,A,60,60
+norway,Eliteserien,Norway,2024,2024-04-21,15:00,2024-04-21T15:00:00Z,Sarpsborg 08,KFUM Oslo,0:2,0:2,0,2,2,A,16,"16,47"
+norway,Eliteserien,Norway,2024,2024-04-21,15:00,2024-04-21T15:00:00Z,Viking,Fredrikstad,1:1,1:1,1,1,2,D,7,"7,33"
+norway,Eliteserien,Norway,2024,2024-04-27,16:00,2024-04-27T16:00:00Z,Rosenborg,Bodo/Glimt,0:2,1:3,1,3,4,A,7,"7,36,51,54"
+norway,Eliteserien,Norway,2024,2024-04-28,15:00,2024-04-28T15:00:00Z,Fredrikstad,Sandefjord,1:0,1:0,1,0,1,H,30,30
+norway,Eliteserien,Norway,2024,2024-04-28,15:00,2024-04-28T15:00:00Z,Tromso,Sarpsborg 08,0:2,0:3,0,3,3,A,17,"17,27,51"
+norway,Eliteserien,Norway,2024,2024-04-28,15:00,2024-04-28T15:00:00Z,Stromsgodset,Kristiansund,0:2,2:2,2,2,4,D,22,"22,40,71,78"
+norway,Eliteserien,Norway,2024,2024-04-28,17:15,2024-04-28T17:15:00Z,Odd,Viking,2:1,3:3,3,3,6,D,25,"25,30,35,87,94,97"
+norway,Eliteserien,Norway,2024,2024-04-28,15:00,2024-04-28T15:00:00Z,Molde,Haugesund,2:0,2:1,2,1,3,H,4,"4,10,69"
+norway,Eliteserien,Norway,2024,2024-04-28,15:00,2024-04-28T15:00:00Z,Lillestrom,HamKam,1:0,1:1,1,1,2,D,39,"39,51"
+norway,Eliteserien,Norway,2024,2024-04-28,15:00,2024-04-28T15:00:00Z,KFUM Oslo,Brann,0:0,0:0,0,0,0,D,,
+norway,Eliteserien,Norway,2024,2024-05-04,16:00,2024-05-04T16:00:00Z,Brann,Rosenborg,1:0,3:0,3,0,3,H,3,"3,49,74"
+norway,Eliteserien,Norway,2024,2024-05-05,17:15,2024-05-05T17:15:00Z,Viking,Tromso,0:0,2:1,2,1,3,H,52,"52,55,96"
+norway,Eliteserien,Norway,2024,2024-05-05,15:00,2024-05-05T15:00:00Z,Sarpsborg 08,Lillestrom,0:0,1:0,1,0,1,H,68,68
+norway,Eliteserien,Norway,2024,2024-05-05,15:00,2024-05-05T15:00:00Z,Bodo/Glimt,Stromsgodset,0:0,1:0,1,0,1,H,74,74
+norway,Eliteserien,Norway,2024,2024-05-05,15:00,2024-05-05T15:00:00Z,Sandefjord,Molde,0:1,3:1,3,1,4,H,35,"35,65,79,95"
+norway,Eliteserien,Norway,2024,2024-05-05,15:00,2024-05-05T15:00:00Z,Odd,Fredrikstad,0:0,0:2,0,2,2,A,79,"79,92"
+norway,Eliteserien,Norway,2024,2024-05-05,15:00,2024-05-05T15:00:00Z,Kristiansund,HamKam,1:1,1:1,1,1,2,D,22,"22,29"
+norway,Eliteserien,Norway,2024,2024-05-05,15:00,2024-05-05T15:00:00Z,Haugesund,KFUM Oslo,0:1,0:1,0,1,1,A,44,44
+norway,Eliteserien,Norway,2024,2024-05-11,16:00,2024-05-11T16:00:00Z,Molde,Rosenborg,1:0,2:2,2,2,4,D,33,"33,59,73,80"
+norway,Eliteserien,Norway,2024,2024-05-12,15:00,2024-05-12T15:00:00Z,Tromso,Odd,0:0,4:0,4,0,4,H,49,"49,51,70,74"
+norway,Eliteserien,Norway,2024,2024-05-12,15:00,2024-05-12T15:00:00Z,Stromsgodset,Viking,0:0,0:1,0,1,1,A,53,53
+norway,Eliteserien,Norway,2024,2024-05-12,15:00,2024-05-12T15:00:00Z,Sandefjord,Sarpsborg 08,1:0,4:1,4,1,5,H,2,"2,51,60,74,75"
+norway,Eliteserien,Norway,2024,2024-05-12,17:15,2024-05-12T17:15:00Z,Lillestrom,Brann,0:0,0:2,0,2,2,A,59,"59,68"
+norway,Eliteserien,Norway,2024,2024-05-12,12:30,2024-05-12T12:30:00Z,Kristiansund,Bodo/Glimt,1:1,2:4,2,4,6,A,38,"38,44,67,84,89,93"
+norway,Eliteserien,Norway,2024,2024-05-12,15:00,2024-05-12T15:00:00Z,KFUM Oslo,Fredrikstad,0:4,1:4,1,4,5,A,3,"3,7,33,45,60"
+norway,Eliteserien,Norway,2024,2024-05-12,15:00,2024-05-12T15:00:00Z,HamKam,Haugesund,1:0,2:2,2,2,4,D,4,"4,59,61,74"
+norway,Eliteserien,Norway,2024,2024-05-16,16:00,2024-05-16T16:00:00Z,Viking,Lillestrom,0:3,1:4,1,4,5,A,5,"5,8,38,68,91"
+norway,Eliteserien,Norway,2024,2024-05-16,16:00,2024-05-16T16:00:00Z,Rosenborg,KFUM Oslo,1:1,1:3,1,3,4,A,12,"12,38,47,62"
+norway,Eliteserien,Norway,2024,2024-05-16,16:00,2024-05-16T16:00:00Z,Brann,Sandefjord,0:0,2:1,2,1,3,H,51,"51,61,95"
+norway,Eliteserien,Norway,2024,2024-05-16,16:00,2024-05-16T16:00:00Z,Odd,Molde,0:2,0:4,0,4,4,A,18,"18,33,73,81"
+norway,Eliteserien,Norway,2024,2024-05-16,16:00,2024-05-16T16:00:00Z,Sarpsborg 08,HamKam,0:5,1:7,1,7,8,A,4,"4,18,24,28,39,65,76,87"
+norway,Eliteserien,Norway,2024,2024-05-16,16:00,2024-05-16T16:00:00Z,Bodo/Glimt,Tromso,2:0,4:0,4,0,4,H,19,"19,21,63,74"
+norway,Eliteserien,Norway,2024,2024-05-16,16:00,2024-05-16T16:00:00Z,Haugesund,Kristiansund,0:0,1:0,1,0,1,H,47,47
+norway,Eliteserien,Norway,2024,2024-05-16,16:00,2024-05-16T16:00:00Z,Fredrikstad,Stromsgodset,3:1,4:1,4,1,5,H,4,"4,7,14,41,66"
+norway,Eliteserien,Norway,2024,2024-05-20,15:00,2024-05-20T15:00:00Z,Kristiansund,Brann,1:1,2:2,2,2,4,D,6,"6,13,53,79"
+norway,Eliteserien,Norway,2024,2024-05-20,15:00,2024-05-20T15:00:00Z,HamKam,Bodo/Glimt,1:0,1:0,1,0,1,H,20,20
+norway,Eliteserien,Norway,2024,2024-05-20,15:00,2024-05-20T15:00:00Z,KFUM Oslo,Odd,0:0,0:0,0,0,0,D,,
+norway,Eliteserien,Norway,2024,2024-05-20,15:00,2024-05-20T15:00:00Z,Lillestrom,Fredrikstad,0:1,0:3,0,3,3,A,41,"41,90,93"
+norway,Eliteserien,Norway,2024,2024-05-20,15:00,2024-05-20T15:00:00Z,Molde,Sarpsborg 08,1:2,2:4,2,4,6,A,10,"10,23,34,51,61,91"
+norway,Eliteserien,Norway,2024,2024-05-20,15:00,2024-05-20T15:00:00Z,Sandefjord,Viking,0:1,0:3,0,3,3,A,6,"6,54,70"
+norway,Eliteserien,Norway,2024,2024-05-20,15:00,2024-05-20T15:00:00Z,Stromsgodset,Haugesund,1:0,2:0,2,0,2,H,46,"46,53"
+norway,Eliteserien,Norway,2024,2024-05-20,17:15,2024-05-20T17:15:00Z,Tromso,Rosenborg,0:2,3:2,3,2,5,H,1,"1,43,49,51,78"
+norway,Eliteserien,Norway,2024,2024-05-24,17:00,2024-05-24T17:00:00Z,Bodo/Glimt,KFUM Oslo,1:1,2:2,2,2,4,D,41,"41,46,64,75"
+norway,Eliteserien,Norway,2024,2024-05-25,16:00,2024-05-25T16:00:00Z,Fredrikstad,Tromso,0:0,0:0,0,0,0,D,,
+norway,Eliteserien,Norway,2024,2024-05-26,15:00,2024-05-26T15:00:00Z,Haugesund,Sandefjord,0:0,2:1,2,1,3,H,50,"50,64,81"
+norway,Eliteserien,Norway,2024,2024-05-26,15:00,2024-05-26T15:00:00Z,Odd,Lillestrom,0:0,2:1,2,1,3,H,77,"77,94,95"
+norway,Eliteserien,Norway,2024,2024-05-26,15:00,2024-05-26T15:00:00Z,Viking,HamKam,2:0,3:0,3,0,3,H,16,"16,48,77"
+norway,Eliteserien,Norway,2024,2024-05-26,15:00,2024-05-26T15:00:00Z,Rosenborg,Kristiansund,0:1,2:1,2,1,3,H,35,"35,49,86"
+norway,Eliteserien,Norway,2024,2024-05-26,15:00,2024-05-26T15:00:00Z,Sarpsborg 08,Stromsgodset,0:1,1:3,1,3,4,A,36,"36,63,72,89"
+norway,Eliteserien,Norway,2024,2024-05-26,17:15,2024-05-26T17:15:00Z,Brann,Molde,1:0,1:3,1,3,4,A,36,"36,60,70,72"
+norway,Eliteserien,Norway,2024,2024-05-29,17:00,2024-05-29T17:00:00Z,Bodo/Glimt,Sandefjord,1:1,1:1,1,1,2,D,35,"35,50"
+norway,Eliteserien,Norway,2024,2024-05-29,17:00,2024-05-29T17:00:00Z,Tromso,Fredrikstad,2:0,3:0,3,0,3,H,17,"17,34,80"
+norway,Eliteserien,Norway,2024,2024-05-29,17:00,2024-05-29T17:00:00Z,Brann,Kristiansund,1:0,2:1,2,1,3,H,38,"38,69,98"
+norway,Eliteserien,Norway,2024,2024-06-01,16:00,2024-06-01T16:00:00Z,HamKam,Brann,0:1,1:2,1,2,3,A,9,"9,51,74"
+norway,Eliteserien,Norway,2024,2024-06-02,15:00,2024-06-02T15:00:00Z,Haugesund,Bodo/Glimt,0:0,0:1,0,1,1,A,66,66
+norway,Eliteserien,Norway,2024,2024-06-02,15:00,2024-06-02T15:00:00Z,Stromsgodset,Odd,1:0,1:1,1,1,2,D,15,"15,54"
+norway,Eliteserien,Norway,2024,2024-06-02,17:15,2024-06-02T17:15:00Z,Rosenborg,Fredrikstad,0:0,1:1,1,1,2,D,53,"53,95"
+norway,Eliteserien,Norway,2024,2024-06-02,12:30,2024-06-02T12:30:00Z,Molde,Viking,1:1,2:2,2,2,4,D,7,"7,20,46,74"
+norway,Eliteserien,Norway,2024,2024-06-02,15:00,2024-06-02T15:00:00Z,KFUM Oslo,Sandefjord,0:0,3:3,3,3,6,D,66,"66,68,73,75,81,89"
+norway,Eliteserien,Norway,2024,2024-06-02,15:00,2024-06-02T15:00:00Z,Tromso,Lillestrom,0:1,1:2,1,2,3,A,20,"20,51,66"
+norway,Eliteserien,Norway,2024,2024-06-02,15:00,2024-06-02T15:00:00Z,Kristiansund,Sarpsborg 08,0:0,3:1,3,1,4,H,69,"69,75,82,86"
+norway,Eliteserien,Norway,2024,2024-06-27,19:15,2024-06-27T19:15:00Z,Lillestrom,KFUM Oslo,1:0,2:1,2,1,3,H,19,"19,48,87"
+norway,Eliteserien,Norway,2024,2024-06-27,17:00,2024-06-27T17:00:00Z,Sandefjord,HamKam,1:1,1:2,1,2,3,A,9,"9,41,60"
+norway,Eliteserien,Norway,2024,2024-06-28,19:15,2024-06-28T19:15:00Z,Tromso,Molde,0:1,0:2,0,2,2,A,33,"33,61"
+norway,Eliteserien,Norway,2024,2024-06-28,17:00,2024-06-28T17:00:00Z,Brann,Stromsgodset,0:0,0:0,0,0,0,D,,
+norway,Eliteserien,Norway,2024,2024-06-28,17:00,2024-06-28T17:00:00Z,Odd,Kristiansund,0:1,1:1,1,1,2,D,34,"34,69"
+norway,Eliteserien,Norway,2024,2024-06-28,17:00,2024-06-28T17:00:00Z,Sarpsborg 08,Bodo/Glimt,1:0,1:2,1,2,3,A,23,"23,52,92"
+norway,Eliteserien,Norway,2024,2024-06-30,13:00,2024-06-30T13:00:00Z,Viking,Rosenborg,1:0,4:2,4,2,6,H,19,"19,48,69,73,84,94"
+norway,Eliteserien,Norway,2024,2024-07-03,17:00,2024-07-03T17:00:00Z,Sandefjord,Tromso,0:2,1:2,1,2,3,A,6,"6,37,75"
+norway,Eliteserien,Norway,2024,2024-07-07,15:00,2024-07-07T15:00:00Z,KFUM Oslo,Viking,1:0,1:2,1,2,3,A,22,"22,80,85"
+norway,Eliteserien,Norway,2024,2024-07-07,15:00,2024-07-07T15:00:00Z,Molde,Lillestrom,2:0,3:0,3,0,3,H,13,"13,24,67"
+norway,Eliteserien,Norway,2024,2024-07-07,17:15,2024-07-07T17:15:00Z,Rosenborg,Odd,2:0,2:1,2,1,3,H,26,"26,38,81"
+norway,Eliteserien,Norway,2024,2024-07-07,15:00,2024-07-07T15:00:00Z,HamKam,Tromso,0:0,0:0,0,0,0,D,,
+norway,Eliteserien,Norway,2024,2024-07-07,15:00,2024-07-07T15:00:00Z,Haugesund,Sarpsborg 08,0:0,1:2,1,2,3,A,68,"68,79,96"
+norway,Eliteserien,Norway,2024,2024-07-07,12:30,2024-07-07T12:30:00Z,Bodo/Glimt,Brann,2:0,5:1,5,1,6,H,20,"20,45,55,78,89,93"
+norway,Eliteserien,Norway,2024,2024-07-08,17:00,2024-07-08T17:00:00Z,Stromsgodset,Sandefjord,1:1,1:1,1,1,2,D,42,"42,45"
+norway,Eliteserien,Norway,2024,2024-07-08,17:00,2024-07-08T17:00:00Z,Kristiansund,Fredrikstad,2:1,3:1,3,1,4,H,9,"9,14,49,59"
+norway,Eliteserien,Norway,2024,2024-07-12,17:00,2024-07-12T17:00:00Z,Sarpsborg 08,Rosenborg,3:0,4:1,4,1,5,H,11,"11,26,31,70,76"
+norway,Eliteserien,Norway,2024,2024-07-13,15:00,2024-07-13T15:00:00Z,Viking,Kristiansund,0:0,2:0,2,0,2,H,46,"46,67"
+norway,Eliteserien,Norway,2024,2024-07-13,20:00,2024-07-13T20:00:00Z,Tromso,KFUM Oslo,0:0,1:2,1,2,3,A,50,"50,63,84"
+norway,Eliteserien,Norway,2024,2024-07-13,15:00,2024-07-13T15:00:00Z,Sandefjord,Bodo/Glimt,1:0,2:1,2,1,3,H,28,"28,60,61"
+norway,Eliteserien,Norway,2024,2024-07-13,15:00,2024-07-13T15:00:00Z,Odd,HamKam,1:1,1:2,1,2,3,A,24,"24,29,63"
+norway,Eliteserien,Norway,2024,2024-07-13,17:15,2024-07-13T17:15:00Z,Brann,Haugesund,0:0,1:1,1,1,2,D,72,"72,84"
+norway,Eliteserien,Norway,2024,2024-07-13,15:00,2024-07-13T15:00:00Z,Fredrikstad,Molde,0:0,0:0,0,0,0,D,,
+norway,Eliteserien,Norway,2024,2024-07-13,15:00,2024-07-13T15:00:00Z,Lillestrom,Stromsgodset,2:1,3:1,3,1,4,H,15,"15,17,32,47"
+norway,Eliteserien,Norway,2024,2024-07-19,17:00,2024-07-19T17:00:00Z,Bodo/Glimt,Odd,1:1,3:1,3,1,4,H,12,"12,39,53,66"
+norway,Eliteserien,Norway,2024,2024-07-20,18:15,2024-07-20T18:15:00Z,Molde,KFUM Oslo,1:2,2:3,2,3,5,A,20,"20,22,34,65,84"
+norway,Eliteserien,Norway,2024,2024-07-20,16:00,2024-07-20T16:00:00Z,Sarpsborg 08,Brann,0:0,1:1,1,1,2,D,91,"91,94"
+norway,Eliteserien,Norway,2024,2024-07-21,12:30,2024-07-21T12:30:00Z,Stromsgodset,Tromso,0:0,0:1,0,1,1,A,49,49
+norway,Eliteserien,Norway,2024,2024-07-21,15:00,2024-07-21T15:00:00Z,HamKam,Fredrikstad,0:0,0:1,0,1,1,A,63,63
+norway,Eliteserien,Norway,2024,2024-07-21,15:00,2024-07-21T15:00:00Z,Haugesund,Viking,0:0,1:0,1,0,1,H,47,47
+norway,Eliteserien,Norway,2024,2024-07-27,16:00,2024-07-27T16:00:00Z,Fredrikstad,Rosenborg,2:1,2:2,2,2,4,D,3,"3,15,37,69"
+norway,Eliteserien,Norway,2024,2024-07-27,14:00,2024-07-27T14:00:00Z,KFUM Oslo,Bodo/Glimt,1:0,1:1,1,1,2,D,25,"25,52"
+norway,Eliteserien,Norway,2024,2024-07-28,15:00,2024-07-28T15:00:00Z,Sandefjord,Haugesund,3:1,4:3,4,3,7,H,23,"23,25,35,38,47,74,94"
+norway,Eliteserien,Norway,2024,2024-07-28,15:00,2024-07-28T15:00:00Z,Odd,Stromsgodset,2:0,2:0,2,0,2,H,38,"38,43"
+norway,Eliteserien,Norway,2024,2024-07-28,15:00,2024-07-28T15:00:00Z,Lillestrom,Sarpsborg 08,0:2,2:2,2,2,4,D,16,"16,38,47,95"
+norway,Eliteserien,Norway,2024,2024-07-28,17:15,2024-07-28T17:15:00Z,Viking,Molde,0:0,1:0,1,0,1,H,47,47
+norway,Eliteserien,Norway,2024,2024-07-28,15:00,2024-07-28T15:00:00Z,Tromso,Kristiansund,0:0,0:0,0,0,0,D,,
+norway,Eliteserien,Norway,2024,2024-08-03,16:00,2024-08-03T16:00:00Z,Bodo/Glimt,Haugesund,1:1,4:2,4,2,6,H,19,"19,46,50,55,62,74"
+norway,Eliteserien,Norway,2024,2024-08-04,17:15,2024-08-04T17:15:00Z,Rosenborg,Tromso,0:0,1:0,1,0,1,H,64,64
+norway,Eliteserien,Norway,2024,2024-08-04,15:00,2024-08-04T15:00:00Z,Fredrikstad,KFUM Oslo,0:0,0:0,0,0,0,D,,
+norway,Eliteserien,Norway,2024,2024-08-04,15:00,2024-08-04T15:00:00Z,HamKam,Viking,0:1,3:3,3,3,6,D,26,"26,60,66,72,84,86"
+norway,Eliteserien,Norway,2024,2024-08-04,15:00,2024-08-04T15:00:00Z,Kristiansund,Lillestrom,1:1,2:1,2,1,3,H,23,"23,44,49"
+norway,Eliteserien,Norway,2024,2024-08-04,15:00,2024-08-04T15:00:00Z,Sarpsborg 08,Sandefjord,1:0,2:1,2,1,3,H,13,"13,48,68"
+norway,Eliteserien,Norway,2024,2024-08-04,15:00,2024-08-04T15:00:00Z,Stromsgodset,Brann,1:2,2:3,2,3,5,A,20,"20,22,38,63,91"
+norway,Eliteserien,Norway,2024,2024-08-09,17:00,2024-08-09T17:00:00Z,Sandefjord,Stromsgodset,0:2,2:2,2,2,4,D,5,"5,47,67,75"
+norway,Eliteserien,Norway,2024,2024-08-10,16:00,2024-08-10T16:00:00Z,Viking,Bodo/Glimt,0:0,1:1,1,1,2,D,59,"59,89"
+norway,Eliteserien,Norway,2024,2024-08-10,14:00,2024-08-10T14:00:00Z,Haugesund,HamKam,0:0,0:1,0,1,1,A,51,51
+norway,Eliteserien,Norway,2024,2024-08-11,15:00,2024-08-11T15:00:00Z,Odd,Sarpsborg 08,1:0,1:1,1,1,2,D,30,"30,51"
+norway,Eliteserien,Norway,2024,2024-08-11,15:00,2024-08-11T15:00:00Z,KFUM Oslo,Rosenborg,0:0,1:0,1,0,1,H,52,52
+norway,Eliteserien,Norway,2024,2024-08-11,17:15,2024-08-11T17:15:00Z,Lillestrom,Molde,1:1,1:2,1,2,3,A,10,"10,45,90"
+norway,Eliteserien,Norway,2024,2024-08-14,17:00,2024-08-14T17:00:00Z,Fredrikstad,Haugesund,0:0,1:0,1,0,1,H,92,92
+norway,Eliteserien,Norway,2024,2024-08-17,16:00,2024-08-17T16:00:00Z,Stromsgodset,Lillestrom,1:2,3:2,3,2,5,H,5,"5,6,37,72,94"
+norway,Eliteserien,Norway,2024,2024-08-18,15:00,2024-08-18T15:00:00Z,KFUM Oslo,Tromso,0:0,0:1,0,1,1,A,79,79
+norway,Eliteserien,Norway,2024,2024-08-18,15:00,2024-08-18T15:00:00Z,HamKam,Odd,0:0,1:0,1,0,1,H,62,62
+norway,Eliteserien,Norway,2024,2024-08-18,15:00,2024-08-18T15:00:00Z,Sarpsborg 08,Haugesund,1:1,2:2,2,2,4,D,27,"27,35,62,81"
+norway,Eliteserien,Norway,2024,2024-08-18,12:30,2024-08-18T12:30:00Z,Fredrikstad,Brann,0:1,0:4,0,4,4,A,44,"44,69,80,83"
+norway,Eliteserien,Norway,2024,2024-08-18,17:15,2024-08-18T17:15:00Z,Rosenborg,Viking,2:0,2:1,2,1,3,H,26,"26,35,79"
+norway,Eliteserien,Norway,2024,2024-08-21,17:00,2024-08-21T17:00:00Z,Rosenborg,Lillestrom,2:0,4:0,4,0,4,H,18,"18,45,72,78"
+norway,Eliteserien,Norway,2024,2024-08-24,14:00,2024-08-24T14:00:00Z,Bodo/Glimt,Sarpsborg 08,2:0,6:0,6,0,6,H,19,"19,37,72,74,79,84"
+norway,Eliteserien,Norway,2024,2024-08-25,15:00,2024-08-25T15:00:00Z,Haugesund,Fredrikstad,0:0,1:0,1,0,1,H,85,85
+norway,Eliteserien,Norway,2024,2024-08-25,15:00,2024-08-25T15:00:00Z,Viking,Stromsgodset,2:1,5:2,5,2,7,H,6,"6,29,36,59,61,74,82"
+norway,Eliteserien,Norway,2024,2024-08-25,15:00,2024-08-25T15:00:00Z,Sandefjord,Kristiansund,0:0,1:0,1,0,1,H,94,94
+norway,Eliteserien,Norway,2024,2024-08-25,17:15,2024-08-25T17:15:00Z,Odd,Rosenborg,0:1,1:3,1,3,4,A,26,"26,50,65,85"
+norway,Eliteserien,Norway,2024,2024-08-25,15:00,2024-08-25T15:00:00Z,Molde,HamKam,1:0,3:0,3,0,3,H,22,"22,68,73"
+norway,Eliteserien,Norway,2024,2024-08-25,12:30,2024-08-25T12:30:00Z,Lillestrom,Tromso,0:1,0:1,0,1,1,A,23,23
+norway,Eliteserien,Norway,2024,2024-08-30,17:00,2024-08-30T17:00:00Z,KFUM Oslo,Lillestrom,0:0,2:0,2,0,2,H,65,"65,88"
+norway,Eliteserien,Norway,2024,2024-08-31,16:00,2024-08-31T16:00:00Z,Fredrikstad,Odd,0:0,2:0,2,0,2,H,59,"59,82"
+norway,Eliteserien,Norway,2024,2024-09-01,17:15,2024-09-01T17:15:00Z,Brann,Sarpsborg 08,0:1,1:3,1,3,4,A,10,"10,57,63,78"
+norway,Eliteserien,Norway,2024,2024-09-01,15:00,2024-09-01T15:00:00Z,Tromso,Viking,2:0,2:2,2,2,4,D,16,"16,31,84,86"
+norway,Eliteserien,Norway,2024,2024-09-01,15:00,2024-09-01T15:00:00Z,Stromsgodset,Bodo/Glimt,0:0,0:1,0,1,1,A,52,52
+norway,Eliteserien,Norway,2024,2024-09-01,15:00,2024-09-01T15:00:00Z,Rosenborg,Molde,0:1,2:1,2,1,3,H,5,"5,50,92"
+norway,Eliteserien,Norway,2024,2024-09-01,15:00,2024-09-01T15:00:00Z,Kristiansund,Haugesund,1:1,2:2,2,2,4,D,15,"15,38,46,76"
+norway,Eliteserien,Norway,2024,2024-09-01,15:00,2024-09-01T15:00:00Z,HamKam,Sandefjord,0:0,1:1,1,1,2,D,62,"62,69"
+norway,Eliteserien,Norway,2024,2024-09-13,17:00,2024-09-13T17:00:00Z,Bodo/Glimt,HamKam,0:0,3:0,3,0,3,H,54,"54,64,68"
+norway,Eliteserien,Norway,2024,2024-09-14,14:00,2024-09-14T14:00:00Z,Viking,KFUM Oslo,1:0,1:0,1,0,1,H,39,39
+norway,Eliteserien,Norway,2024,2024-09-14,16:00,2024-09-14T16:00:00Z,Molde,Fredrikstad,3:1,6:1,6,1,7,H,1,"1,15,28,32,52,57,61"
+norway,Eliteserien,Norway,2024,2024-09-15,17:15,2024-09-15T17:15:00Z,Lillestrom,Rosenborg,1:1,1:1,1,1,2,D,9,"9,40"
+norway,Eliteserien,Norway,2024,2024-09-15,15:00,2024-09-15T15:00:00Z,Haugesund,Stromsgodset,0:0,0:0,0,0,0,D,,
+norway,Eliteserien,Norway,2024,2024-09-15,15:00,2024-09-15T15:00:00Z,Sarpsborg 08,Kristiansund,0:0,0:2,0,2,2,A,61,"61,81"
+norway,Eliteserien,Norway,2024,2024-09-15,15:00,2024-09-15T15:00:00Z,Sandefjord,Brann,1:1,2:2,2,2,4,D,9,"9,30,65,91"
+norway,Eliteserien,Norway,2024,2024-09-15,12:30,2024-09-15T12:30:00Z,Odd,Tromso,0:0,1:0,1,0,1,H,72,72
+norway,Eliteserien,Norway,2024,2024-09-18,16:00,2024-09-18T16:00:00Z,Kristiansund,Molde,0:2,0:4,0,4,4,A,8,"8,23,48,61"
+norway,Eliteserien,Norway,2024,2024-09-18,17:00,2024-09-18T17:00:00Z,Brann,KFUM Oslo,0:0,2:0,2,0,2,H,82,"82,96"
+norway,Eliteserien,Norway,2024,2024-09-21,16:00,2024-09-21T16:00:00Z,HamKam,Lillestrom,4:0,5:0,5,0,5,H,11,"11,16,33,46,88"
+norway,Eliteserien,Norway,2024,2024-09-21,14:00,2024-09-21T14:00:00Z,Stromsgodset,Sarpsborg 08,2:1,2:1,2,1,3,H,6,"6,27,31"
+norway,Eliteserien,Norway,2024,2024-09-22,17:15,2024-09-22T17:15:00Z,Fredrikstad,Viking,2:0,3:2,3,2,5,H,14,"14,42,55,79,84"
+norway,Eliteserien,Norway,2024,2024-09-22,12:30,2024-09-22T12:30:00Z,Brann,Bodo/Glimt,3:0,4:1,4,1,5,H,19,"19,27,48,57,96"
+norway,Eliteserien,Norway,2024,2024-09-22,15:00,2024-09-22T15:00:00Z,Rosenborg,Haugesund,2:0,4:0,4,0,4,H,12,"12,38,61,89"
+norway,Eliteserien,Norway,2024,2024-09-22,15:00,2024-09-22T15:00:00Z,Tromso,Sandefjord,3:0,3:0,3,0,3,H,25,"25,36,45"
+norway,Eliteserien,Norway,2024,2024-09-22,15:00,2024-09-22T15:00:00Z,Kristiansund,Odd,0:0,0:0,0,0,0,D,,
+norway,Eliteserien,Norway,2024,2024-09-23,17:00,2024-09-23T17:00:00Z,KFUM Oslo,Molde,0:0,1:1,1,1,2,D,79,"79,80"
+norway,Eliteserien,Norway,2024,2024-09-28,12:00,2024-09-28T12:00:00Z,Molde,Tromso,2:0,5:3,5,3,8,H,6,"6,24,56,73,76,85,92,94"
+norway,Eliteserien,Norway,2024,2024-09-28,16:00,2024-09-28T16:00:00Z,Haugesund,Brann,0:1,0:1,0,1,1,A,36,36
+norway,Eliteserien,Norway,2024,2024-09-28,18:00,2024-09-28T18:00:00Z,Sarpsborg 08,Fredrikstad,0:0,0:1,0,1,1,A,48,48
+norway,Eliteserien,Norway,2024,2024-09-29,15:00,2024-09-29T15:00:00Z,Odd,KFUM Oslo,1:2,1:3,1,3,4,A,17,"17,29,42,73"
+norway,Eliteserien,Norway,2024,2024-09-29,15:00,2024-09-29T15:00:00Z,Lillestrom,Viking,0:1,1:4,1,4,5,A,46,"46,46,59,66,68"
+norway,Eliteserien,Norway,2024,2024-09-29,15:00,2024-09-29T15:00:00Z,Bodo/Glimt,Kristiansund,3:0,4:0,4,0,4,H,25,"25,30,45,63"
+norway,Eliteserien,Norway,2024,2024-09-29,12:30,2024-09-29T12:30:00Z,Stromsgodset,HamKam,1:0,1:1,1,1,2,D,36,"36,88"
+norway,Eliteserien,Norway,2024,2024-09-29,17:15,2024-09-29T17:15:00Z,Sandefjord,Rosenborg,0:0,0:1,0,1,1,A,63,63
+norway,Eliteserien,Norway,2024,2024-10-05,13:00,2024-10-05T13:00:00Z,Kristiansund,Sandefjord,1:0,2:1,2,1,3,H,46,"46,51,58"
+norway,Eliteserien,Norway,2024,2024-10-19,14:00,2024-10-19T14:00:00Z,Molde,Sandefjord,0:0,0:1,0,1,1,A,65,65
+norway,Eliteserien,Norway,2024,2024-10-19,16:00,2024-10-19T16:00:00Z,Tromso,Bodo/Glimt,0:0,0:0,0,0,0,D,,
+norway,Eliteserien,Norway,2024,2024-10-20,15:00,2024-10-20T15:00:00Z,Viking,Odd,1:2,3:3,3,3,6,D,15,"15,19,35,79,90,94"
+norway,Eliteserien,Norway,2024,2024-10-20,12:30,2024-10-20T12:30:00Z,Rosenborg,Brann,0:1,1:2,1,2,3,A,7,"7,49,53"
+norway,Eliteserien,Norway,2024,2024-10-20,15:00,2024-10-20T15:00:00Z,Kristiansund,Stromsgodset,0:0,0:0,0,0,0,D,,
+norway,Eliteserien,Norway,2024,2024-10-20,15:00,2024-10-20T15:00:00Z,KFUM Oslo,Haugesund,0:0,0:0,0,0,0,D,,
+norway,Eliteserien,Norway,2024,2024-10-20,15:00,2024-10-20T15:00:00Z,HamKam,Sarpsborg 08,0:2,0:2,0,2,2,A,6,"6,39"
+norway,Eliteserien,Norway,2024,2024-10-20,17:15,2024-10-20T17:15:00Z,Fredrikstad,Lillestrom,0:0,2:1,2,1,3,H,50,"50,59,78"
+norway,Eliteserien,Norway,2024,2024-10-26,16:00,2024-10-26T16:00:00Z,Stromsgodset,Fredrikstad,1:0,2:0,2,0,2,H,12,"12,55"
+norway,Eliteserien,Norway,2024,2024-10-27,16:00,2024-10-27T16:00:00Z,HamKam,Kristiansund,0:0,1:0,1,0,1,H,95,95
+norway,Eliteserien,Norway,2024,2024-10-27,16:00,2024-10-27T16:00:00Z,Sarpsborg 08,Viking,1:1,1:2,1,2,3,A,21,"21,43,70"
+norway,Eliteserien,Norway,2024,2024-10-27,18:15,2024-10-27T18:15:00Z,Brann,Tromso,2:0,4:0,4,0,4,H,27,"27,38,54,94"
+norway,Eliteserien,Norway,2024,2024-10-27,16:00,2024-10-27T16:00:00Z,Haugesund,Molde,0:1,0:3,0,3,3,A,1,"1,83,93"
+norway,Eliteserien,Norway,2024,2024-10-27,16:00,2024-10-27T16:00:00Z,Sandefjord,KFUM Oslo,0:1,2:1,2,1,3,H,37,"37,76,90"
+norway,Eliteserien,Norway,2024,2024-10-27,16:00,2024-10-27T16:00:00Z,Lillestrom,Odd,2:0,3:0,3,0,3,H,39,"39,46,73"
+norway,Eliteserien,Norway,2024,2024-10-28,18:00,2024-10-28T18:00:00Z,Bodo/Glimt,Rosenborg,1:1,2:3,2,3,5,A,36,"36,40,50,56,92"
+norway,Eliteserien,Norway,2024,2024-11-02,17:00,2024-11-02T17:00:00Z,Viking,Sandefjord,2:2,3:2,3,2,5,H,7,"7,24,28,43,65"
+norway,Eliteserien,Norway,2024,2024-11-03,16:00,2024-11-03T16:00:00Z,Fredrikstad,Kristiansund,1:0,1:1,1,1,2,D,45,"45,54"
+norway,Eliteserien,Norway,2024,2024-11-03,16:00,2024-11-03T16:00:00Z,Tromso,HamKam,1:2,3:3,3,3,6,D,22,"22,25,29,51,67,94"
+norway,Eliteserien,Norway,2024,2024-11-03,18:15,2024-11-03T18:15:00Z,Rosenborg,Stromsgodset,0:0,1:0,1,0,1,H,93,93
+norway,Eliteserien,Norway,2024,2024-11-03,16:00,2024-11-03T16:00:00Z,Odd,Brann,0:2,0:3,0,3,3,A,43,"43,44,54"
+norway,Eliteserien,Norway,2024,2024-11-03,16:00,2024-11-03T16:00:00Z,Molde,Bodo/Glimt,2:1,3:3,3,3,6,D,16,"16,28,37,58,64,71"
+norway,Eliteserien,Norway,2024,2024-11-03,16:00,2024-11-03T16:00:00Z,Lillestrom,Haugesund,0:0,0:1,0,1,1,A,65,65
+norway,Eliteserien,Norway,2024,2024-11-03,16:00,2024-11-03T16:00:00Z,KFUM Oslo,Sarpsborg 08,1:0,1:2,1,2,3,A,31,"31,72,81"
+norway,Eliteserien,Norway,2024,2024-11-09,17:00,2024-11-09T17:00:00Z,Brann,Lillestrom,1:0,2:1,2,1,3,H,46,"46,58,93"
+norway,Eliteserien,Norway,2024,2024-11-10,16:00,2024-11-10T16:00:00Z,Kristiansund,Viking,0:1,0:1,0,1,1,A,12,12
+norway,Eliteserien,Norway,2024,2024-11-10,16:00,2024-11-10T16:00:00Z,Haugesund,Tromso,1:0,2:0,2,0,2,H,47,"47,65"
+norway,Eliteserien,Norway,2024,2024-11-10,16:00,2024-11-10T16:00:00Z,Stromsgodset,KFUM Oslo,0:0,1:0,1,0,1,H,58,58
+norway,Eliteserien,Norway,2024,2024-11-10,16:00,2024-11-10T16:00:00Z,Sarpsborg 08,Molde,2:2,2:2,2,2,4,D,8,"8,16,22,25"
+norway,Eliteserien,Norway,2024,2024-11-10,16:00,2024-11-10T16:00:00Z,Sandefjord,Odd,0:0,1:0,1,0,1,H,58,58
+norway,Eliteserien,Norway,2024,2024-11-10,16:00,2024-11-10T16:00:00Z,HamKam,Rosenborg,0:2,0:2,0,2,2,A,3,"3,6"
+norway,Eliteserien,Norway,2024,2024-11-10,18:15,2024-11-10T18:15:00Z,Bodo/Glimt,Fredrikstad,0:1,2:2,2,2,4,D,40,"40,75,79,89"
+norway,Eliteserien,Norway,2024,2024-11-23,16:00,2024-11-23T16:00:00Z,Odd,Bodo/Glimt,0:1,0:2,0,2,2,A,2,"2,55"
+norway,Eliteserien,Norway,2024,2024-11-23,16:00,2024-11-23T16:00:00Z,Tromso,Stromsgodset,1:0,2:0,2,0,2,H,42,"42,55"
+norway,Eliteserien,Norway,2024,2024-11-23,16:00,2024-11-23T16:00:00Z,KFUM Oslo,Kristiansund,0:1,1:2,1,2,3,A,10,"10,59,79"
+norway,Eliteserien,Norway,2024,2024-11-23,16:00,2024-11-23T16:00:00Z,Molde,Brann,2:0,2:1,2,1,3,H,41,"41,45,57"
+norway,Eliteserien,Norway,2024,2024-11-23,16:00,2024-11-23T16:00:00Z,Rosenborg,Sarpsborg 08,0:0,1:1,1,1,2,D,91,"91,93"
+norway,Eliteserien,Norway,2024,2024-11-23,16:00,2024-11-23T16:00:00Z,Lillestrom,Sandefjord,0:1,0:3,0,3,3,A,39,"39,47,89"
+norway,Eliteserien,Norway,2024,2024-11-23,16:00,2024-11-23T16:00:00Z,Viking,Haugesund,1:1,5:1,5,1,6,H,7,"7,40,55,59,73,90"
+norway,Eliteserien,Norway,2024,2024-11-23,16:00,2024-11-23T16:00:00Z,Fredrikstad,HamKam,0:0,1:0,1,0,1,H,79,79
+norway,Eliteserien,Norway,2024,2024-12-01,16:00,2024-12-01T16:00:00Z,Sarpsborg 08,Tromso,1:0,2:1,2,1,3,H,30,"30,65,92"
+norway,Eliteserien,Norway,2024,2024-12-01,16:00,2024-12-01T16:00:00Z,Brann,Viking,0:0,1:1,1,1,2,D,55,"55,76"
+norway,Eliteserien,Norway,2024,2024-12-01,16:00,2024-12-01T16:00:00Z,Stromsgodset,Molde,0:0,1:0,1,0,1,H,57,57
+norway,Eliteserien,Norway,2024,2024-12-01,16:00,2024-12-01T16:00:00Z,Bodo/Glimt,Lillestrom,2:1,5:2,5,2,7,H,12,"12,41,45,48,52,72,78"
+norway,Eliteserien,Norway,2024,2024-12-01,16:00,2024-12-01T16:00:00Z,HamKam,KFUM Oslo,0:1,0:2,0,2,2,A,24,"24,49"
+norway,Eliteserien,Norway,2024,2024-12-01,16:00,2024-12-01T16:00:00Z,Haugesund,Odd,0:1,2:1,2,1,3,H,29,"29,72,79"
+norway,Eliteserien,Norway,2024,2024-12-01,16:00,2024-12-01T16:00:00Z,Kristiansund,Rosenborg,0:1,0:4,0,4,4,A,20,"20,49,68,78"
+norway,Eliteserien,Norway,2024,2024-12-01,16:00,2024-12-01T16:00:00Z,Sandefjord,Fredrikstad,0:0,0:1,0,1,1,A,64,64
+norway,Eliteserien,Norway,2025,2025-03-29,14:00,2025-03-29T14:00:00Z,Stromsgodset,Rosenborg,0:1,1:2,1,2,3,A,39,"39,49,90"
+norway,Eliteserien,Norway,2025,2025-03-29,16:00,2025-03-29T16:00:00Z,Fredrikstad,Brann,2:0,3:0,3,0,3,H,10,"10,23,83"
+norway,Eliteserien,Norway,2025,2025-03-30,10:30,2025-03-30T10:30:00Z,Valerenga,Viking,1:0,3:1,3,1,4,H,41,"41,62,66,79"
+norway,Eliteserien,Norway,2025,2025-03-30,13:00,2025-03-30T13:00:00Z,Tromso,Haugesund,1:0,1:0,1,0,1,H,37,37
+norway,Eliteserien,Norway,2025,2025-03-30,15:15,2025-03-30T15:15:00Z,Bryne,Bodo/Glimt,0:1,0:1,0,1,1,A,35,35
+norway,Eliteserien,Norway,2025,2025-03-30,13:00,2025-03-30T13:00:00Z,HamKam,Kristiansund,1:1,2:1,2,1,3,H,2,"2,3,59"
+norway,Eliteserien,Norway,2025,2025-03-30,13:00,2025-03-30T13:00:00Z,KFUM Oslo,Sandefjord,1:1,3:1,3,1,4,H,43,"43,47,63,77"
+norway,Eliteserien,Norway,2025,2025-03-30,13:00,2025-03-30T13:00:00Z,Molde,Sarpsborg 08,0:1,0:2,0,2,2,A,5,"5,64"
+norway,Eliteserien,Norway,2025,2025-04-05,14:00,2025-04-05T14:00:00Z,Rosenborg,Fredrikstad,1:0,1:0,1,0,1,H,39,39
+norway,Eliteserien,Norway,2025,2025-04-05,12:00,2025-04-05T12:00:00Z,Bodo/Glimt,HamKam,1:0,3:0,3,0,3,H,5,"5,59,75"
+norway,Eliteserien,Norway,2025,2025-04-06,13:00,2025-04-06T13:00:00Z,Haugesund,Stromsgodset,0:2,0:5,0,5,5,A,15,"15,25,48,79,90"
+norway,Eliteserien,Norway,2025,2025-04-06,10:30,2025-04-06T10:30:00Z,Brann,Tromso,0:1,3:1,3,1,4,H,34,"34,62,74,78"
+norway,Eliteserien,Norway,2025,2025-04-06,15:15,2025-04-06T15:15:00Z,Viking,KFUM Oslo,1:1,3:1,3,1,4,H,29,"29,39,74,83"
+norway,Eliteserien,Norway,2025,2025-04-06,13:00,2025-04-06T13:00:00Z,Sandefjord,Molde,2:0,3:0,3,0,3,H,23,"23,41,81"
+norway,Eliteserien,Norway,2025,2025-04-06,13:00,2025-04-06T13:00:00Z,Kristiansund,Bryne,1:1,2:1,2,1,3,H,12,"12,43,87"
+norway,Eliteserien,Norway,2025,2025-04-06,13:00,2025-04-06T13:00:00Z,Sarpsborg 08,Valerenga,0:1,1:1,1,1,2,D,45,"45,77"
+norway,Eliteserien,Norway,2025,2025-04-09,15:00,2025-04-09T15:00:00Z,Fredrikstad,Valerenga,1:0,2:0,2,0,2,H,39,"39,76"
+norway,Eliteserien,Norway,2025,2025-04-10,15:00,2025-04-10T15:00:00Z,Brann,Stromsgodset,1:0,2:1,2,1,3,H,48,"48,50,70"
+norway,Eliteserien,Norway,2025,2025-04-10,15:00,2025-04-10T15:00:00Z,Viking,Kristiansund,0:1,3:1,3,1,4,H,27,"27,47,58,66"
+norway,Eliteserien,Norway,2025,2025-04-20,10:30,2025-04-20T10:30:00Z,Tromso,Kristiansund,1:0,2:3,2,3,5,A,37,"37,57,73,88,95"
+norway,Eliteserien,Norway,2025,2025-04-21,13:00,2025-04-21T13:00:00Z,Fredrikstad,Sandefjord,3:1,3:1,3,1,4,H,15,"15,37,44,46"
+norway,Eliteserien,Norway,2025,2025-04-21,13:00,2025-04-21T13:00:00Z,Bryne,Haugesund,2:0,3:1,3,1,4,H,4,"4,8,71,91"
+norway,Eliteserien,Norway,2025,2025-04-21,10:30,2025-04-21T10:30:00Z,Valerenga,Rosenborg,0:1,0:2,0,2,2,A,2,"2,66"
+norway,Eliteserien,Norway,2025,2025-04-21,15:15,2025-04-21T15:15:00Z,Molde,Bodo/Glimt,0:2,2:2,2,2,4,D,34,"34,44,78,85"
+norway,Eliteserien,Norway,2025,2025-04-21,13:00,2025-04-21T13:00:00Z,KFUM Oslo,Sarpsborg 08,0:2,1:3,1,3,4,A,3,"3,28,53,86"
+norway,Eliteserien,Norway,2025,2025-04-21,13:00,2025-04-21T13:00:00Z,Stromsgodset,Brann,1:0,1:2,1,2,3,A,32,"32,77,95"
+norway,Eliteserien,Norway,2025,2025-04-21,13:00,2025-04-21T13:00:00Z,HamKam,Viking,0:4,2:5,2,5,7,A,2,"2,4,13,37,53,68,96"
+norway,Eliteserien,Norway,2025,2025-04-27,13:15,2025-04-27T13:15:00Z,Sarpsborg 08,Stromsgodset,0:1,2:3,2,3,5,A,19,"19,51,86,88,90"
+norway,Eliteserien,Norway,2025,2025-04-27,13:00,2025-04-27T13:00:00Z,Kristiansund,Valerenga,0:0,0:2,0,2,2,A,72,"72,93"
+norway,Eliteserien,Norway,2025,2025-04-27,15:15,2025-04-27T15:15:00Z,Viking,Tromso,0:1,4:4,4,4,8,D,10,"10,49,53,55,57,94,96,98"
+norway,Eliteserien,Norway,2025,2025-04-27,13:00,2025-04-27T13:00:00Z,Sandefjord,HamKam,1:0,2:0,2,0,2,H,23,"23,48"
+norway,Eliteserien,Norway,2025,2025-04-27,10:30,2025-04-27T10:30:00Z,Rosenborg,Molde,0:0,0:0,0,0,0,D,,
+norway,Eliteserien,Norway,2025,2025-04-27,13:00,2025-04-27T13:00:00Z,Haugesund,Fredrikstad,0:0,0:0,0,0,0,D,,
+norway,Eliteserien,Norway,2025,2025-04-27,13:00,2025-04-27T13:00:00Z,Brann,Bryne,0:2,3:2,3,2,5,H,8,"8,15,64,76,92"
+norway,Eliteserien,Norway,2025,2025-04-27,13:00,2025-04-27T13:00:00Z,Bodo/Glimt,KFUM Oslo,0:0,3:0,3,0,3,H,80,"80,87,90"
+norway,Eliteserien,Norway,2025,2025-04-30,14:00,2025-04-30T14:00:00Z,Viking,Haugesund,2:1,5:1,5,1,6,H,20,"20,35,51,62,92,94"
+norway,Eliteserien,Norway,2025,2025-05-01,14:00,2025-05-01T14:00:00Z,Rosenborg,Kristiansund,0:0,1:1,1,1,2,D,62,"62,99"
+norway,Eliteserien,Norway,2025,2025-05-02,15:00,2025-05-02T15:00:00Z,HamKam,KFUM Oslo,0:0,0:0,0,0,0,D,,
+norway,Eliteserien,Norway,2025,2025-05-03,14:00,2025-05-03T14:00:00Z,Valerenga,Brann,0:2,2:4,2,4,6,A,4,"4,36,48,53,81,96"
+norway,Eliteserien,Norway,2025,2025-05-04,13:00,2025-05-04T13:00:00Z,Tromso,Sandefjord,0:0,0:1,0,1,1,A,62,62
+norway,Eliteserien,Norway,2025,2025-05-04,13:00,2025-05-04T13:00:00Z,Stromsgodset,Kristiansund,1:0,1:2,1,2,3,A,15,"15,55,87"
+norway,Eliteserien,Norway,2025,2025-05-04,13:00,2025-05-04T13:00:00Z,Viking,Sarpsborg 08,0:0,0:0,0,0,0,D,,
+norway,Eliteserien,Norway,2025,2025-05-04,13:00,2025-05-04T13:00:00Z,Molde,Haugesund,1:0,2:1,2,1,3,H,43,"43,90,96"
+norway,Eliteserien,Norway,2025,2025-05-04,15:15,2025-05-04T15:15:00Z,Rosenborg,Bryne,1:0,3:0,3,0,3,H,9,"9,63,77"
+norway,Eliteserien,Norway,2025,2025-05-11,15:15,2025-05-11T15:15:00Z,Haugesund,Viking,0:2,1:4,1,4,5,A,35,"35,47,79,89,97"
+norway,Eliteserien,Norway,2025,2025-05-11,13:00,2025-05-11T13:00:00Z,Bryne,Molde,0:3,0:3,0,3,3,A,18,"18,37,39"
+norway,Eliteserien,Norway,2025,2025-05-11,13:00,2025-05-11T13:00:00Z,Sarpsborg 08,HamKam,1:0,4:0,4,0,4,H,15,"15,64,88,91"
+norway,Eliteserien,Norway,2025,2025-05-11,13:00,2025-05-11T13:00:00Z,Sandefjord,Valerenga,1:1,2:1,2,1,3,H,34,"34,40,77"
+norway,Eliteserien,Norway,2025,2025-05-11,13:00,2025-05-11T13:00:00Z,Kristiansund,Fredrikstad,0:0,0:1,0,1,1,A,71,71
+norway,Eliteserien,Norway,2025,2025-05-11,13:00,2025-05-11T13:00:00Z,KFUM Oslo,Tromso,1:1,1:3,1,3,4,A,1,"1,6,91,93"
+norway,Eliteserien,Norway,2025,2025-05-11,10:30,2025-05-11T10:30:00Z,Brann,Rosenborg,0:0,0:0,0,0,0,D,,
+norway,Eliteserien,Norway,2025,2025-05-16,14:00,2025-05-16T14:00:00Z,Stromsgodset,Bryne,0:1,0:2,0,2,2,A,6,"6,69"
+norway,Eliteserien,Norway,2025,2025-05-16,14:00,2025-05-16T14:00:00Z,Viking,Sandefjord,0:0,3:1,3,1,4,H,46,"46,59,79,93"
+norway,Eliteserien,Norway,2025,2025-05-16,14:00,2025-05-16T14:00:00Z,Fredrikstad,KFUM Oslo,1:0,1:0,1,0,1,H,5,5
+norway,Eliteserien,Norway,2025,2025-05-16,14:00,2025-05-16T14:00:00Z,Tromso,Bodo/Glimt,0:1,2:1,2,1,3,H,39,"39,57,92"
+norway,Eliteserien,Norway,2025,2025-05-16,14:00,2025-05-16T14:00:00Z,Brann,Sarpsborg 08,1:1,2:2,2,2,4,D,4,"4,30,59,94"
+norway,Eliteserien,Norway,2025,2025-05-16,14:00,2025-05-16T14:00:00Z,Rosenborg,Haugesund,1:0,1:0,1,0,1,H,23,23
+norway,Eliteserien,Norway,2025,2025-05-16,14:00,2025-05-16T14:00:00Z,Molde,Kristiansund,0:1,0:1,0,1,1,A,21,21
+norway,Eliteserien,Norway,2025,2025-05-16,16:00,2025-05-16T16:00:00Z,Valerenga,HamKam,1:1,1:1,1,1,2,D,8,"8,29"
+norway,Eliteserien,Norway,2025,2025-05-24,14:00,2025-05-24T14:00:00Z,Bodo/Glimt,Rosenborg,3:0,4:0,4,0,4,H,4,"4,18,39,52"
+norway,Eliteserien,Norway,2025,2025-05-24,12:00,2025-05-24T12:00:00Z,Bryne,Fredrikstad,2:2,4:3,4,3,7,H,1,"1,13,26,33,73,74,88"
+norway,Eliteserien,Norway,2025,2025-05-25,13:00,2025-05-25T13:00:00Z,Sandefjord,Stromsgodset,2:0,3:2,3,2,5,H,17,"17,46,49,52,61"
+norway,Eliteserien,Norway,2025,2025-05-25,13:00,2025-05-25T13:00:00Z,Sarpsborg 08,Tromso,0:0,0:1,0,1,1,A,74,74
+norway,Eliteserien,Norway,2025,2025-05-25,10:30,2025-05-25T10:30:00Z,HamKam,Molde,1:1,2:1,2,1,3,H,23,"23,46,52"
+norway,Eliteserien,Norway,2025,2025-05-25,15:15,2025-05-25T15:15:00Z,Haugesund,Brann,0:0,0:2,0,2,2,A,60,"60,90"
+norway,Eliteserien,Norway,2025,2025-05-25,13:00,2025-05-25T13:00:00Z,Kristiansund,Viking,0:0,0:1,0,1,1,A,57,57
+norway,Eliteserien,Norway,2025,2025-05-26,15:00,2025-05-26T15:00:00Z,KFUM Oslo,Valerenga,0:0,0:1,0,1,1,A,65,65
+norway,Eliteserien,Norway,2025,2025-05-28,15:00,2025-05-28T15:00:00Z,Fredrikstad,Rosenborg,0:1,0:2,0,2,2,A,24,"24,92"
+norway,Eliteserien,Norway,2025,2025-05-28,17:00,2025-05-28T17:00:00Z,Bodo/Glimt,Viking,2:1,2:4,2,4,6,A,25,"25,29,44,73,83,90"
+norway,Eliteserien,Norway,2025,2025-05-29,14:00,2025-05-29T14:00:00Z,Brann,Molde,0:1,0:3,0,3,3,A,11,"11,48,72"
+norway,Eliteserien,Norway,2025,2025-05-31,12:00,2025-05-31T12:00:00Z,Stromsgodset,HamKam,0:1,0:3,0,3,3,A,7,"7,71,73"
+norway,Eliteserien,Norway,2025,2025-05-31,14:45,2025-05-31T14:45:00Z,Tromso,Valerenga,0:0,2:1,2,1,3,H,52,"52,67,68"
+norway,Eliteserien,Norway,2025,2025-06-01,15:15,2025-06-01T15:15:00Z,Molde,Viking,0:1,0:1,0,1,1,A,3,3
+norway,Eliteserien,Norway,2025,2025-06-01,13:00,2025-06-01T13:00:00Z,Haugesund,Bodo/Glimt,0:1,0:4,0,4,4,A,7,"7,50,67,87"
+norway,Eliteserien,Norway,2025,2025-06-01,13:00,2025-06-01T13:00:00Z,Rosenborg,KFUM Oslo,0:0,1:1,1,1,2,D,74,"74,83"
+norway,Eliteserien,Norway,2025,2025-06-01,10:30,2025-06-01T10:30:00Z,Fredrikstad,Sarpsborg 08,0:0,1:1,1,1,2,D,79,"79,100"
+norway,Eliteserien,Norway,2025,2025-06-01,13:00,2025-06-01T13:00:00Z,Brann,Kristiansund,4:2,4:2,4,2,6,H,4,"4,14,22,30,40,41"
+norway,Eliteserien,Norway,2025,2025-06-01,13:00,2025-06-01T13:00:00Z,Bryne,Sandefjord,2:0,3:2,3,2,5,H,24,"24,45,68,72,91"
+norway,Eliteserien,Norway,2025,2025-06-21,14:00,2025-06-21T14:00:00Z,Bodo/Glimt,Brann,2:0,3:0,3,0,3,H,5,"5,40,47"
+norway,Eliteserien,Norway,2025,2025-06-22,13:00,2025-06-22T13:00:00Z,HamKam,Tromso,0:2,1:3,1,3,4,A,21,"21,26,47,50"
+norway,Eliteserien,Norway,2025,2025-06-22,10:30,2025-06-22T10:30:00Z,Valerenga,Molde,2:1,2:3,2,3,5,A,7,"7,23,42,80,84"
+norway,Eliteserien,Norway,2025,2025-06-22,13:00,2025-06-22T13:00:00Z,Kristiansund,Rosenborg,3:1,4:1,4,1,5,H,21,"21,33,36,47,85"
+norway,Eliteserien,Norway,2025,2025-06-22,13:00,2025-06-22T13:00:00Z,KFUM Oslo,Stromsgodset,0:0,5:0,5,0,5,H,53,"53,59,69,82,91"
+norway,Eliteserien,Norway,2025,2025-06-22,13:00,2025-06-22T13:00:00Z,Sandefjord,Haugesund,1:0,4:0,4,0,4,H,9,"9,59,64,86"
+norway,Eliteserien,Norway,2025,2025-06-22,15:15,2025-06-22T15:15:00Z,Viking,Fredrikstad,1:0,3:0,3,0,3,H,8,"8,62,80"
+norway,Eliteserien,Norway,2025,2025-06-22,13:00,2025-06-22T13:00:00Z,Sarpsborg 08,Bryne,1:1,1:1,1,1,2,D,20,"20,30"
+norway,Eliteserien,Norway,2025,2025-06-28,14:00,2025-06-28T14:00:00Z,Rosenborg,Viking,0:1,1:1,1,1,2,D,29,"29,70"
+norway,Eliteserien,Norway,2025,2025-06-29,10:30,2025-06-29T10:30:00Z,Haugesund,Kristiansund,0:0,0:0,0,0,0,D,,
+norway,Eliteserien,Norway,2025,2025-06-29,13:00,2025-06-29T13:00:00Z,Bryne,HamKam,0:1,1:1,1,1,2,D,21,"21,46"
+norway,Eliteserien,Norway,2025,2025-06-29,13:00,2025-06-29T13:00:00Z,Bodo/Glimt,Sarpsborg 08,1:1,1:2,1,2,3,A,34,"34,37,93"
+norway,Eliteserien,Norway,2025,2025-06-29,13:00,2025-06-29T13:00:00Z,Molde,KFUM Oslo,0:2,2:3,2,3,5,A,34,"34,41,49,56,71"
+norway,Eliteserien,Norway,2025,2025-06-29,15:15,2025-06-29T15:15:00Z,Stromsgodset,Valerenga,0:1,0:2,0,2,2,A,39,"39,46"
+norway,Eliteserien,Norway,2025,2025-06-29,13:00,2025-06-29T13:00:00Z,Fredrikstad,Tromso,0:1,0:1,0,1,1,A,10,10
+norway,Eliteserien,Norway,2025,2025-06-30,15:00,2025-06-30T15:00:00Z,Brann,Sandefjord,0:0,1:0,1,0,1,H,89,89
+norway,Eliteserien,Norway,2025,2025-07-05,10:00,2025-07-05T10:00:00Z,HamKam,Brann,1:0,1:1,1,1,2,D,35,"35,83"
+norway,Eliteserien,Norway,2025,2025-07-05,14:00,2025-07-05T14:00:00Z,Valerenga,Fredrikstad,1:1,1:1,1,1,2,D,4,"4,45"
+norway,Eliteserien,Norway,2025,2025-07-05,12:00,2025-07-05T12:00:00Z,Viking,Stromsgodset,1:0,1:0,1,0,1,H,38,38
+norway,Eliteserien,Norway,2025,2025-07-05,18:00,2025-07-05T18:00:00Z,Tromso,Molde,0:0,1:0,1,0,1,H,80,80
+norway,Eliteserien,Norway,2025,2025-07-05,16:00,2025-07-05T16:00:00Z,Kristiansund,Bodo/Glimt,0:1,1:1,1,1,2,D,9,"9,98"
+norway,Eliteserien,Norway,2025,2025-07-06,10:30,2025-07-06T10:30:00Z,KFUM Oslo,Bryne,0:0,1:1,1,1,2,D,53,"53,79"
+norway,Eliteserien,Norway,2025,2025-07-06,10:30,2025-07-06T10:30:00Z,Sandefjord,Rosenborg,2:0,2:0,2,0,2,H,27,"27,39"
+norway,Eliteserien,Norway,2025,2025-07-06,10:30,2025-07-06T10:30:00Z,Sarpsborg 08,Haugesund,0:1,3:1,3,1,4,H,6,"6,46,75,84"
+norway,Eliteserien,Norway,2025,2025-07-12,14:00,2025-07-12T14:00:00Z,Fredrikstad,Molde,0:1,4:2,4,2,6,H,4,"4,63,81,85,88,99"
+norway,Eliteserien,Norway,2025,2025-07-12,12:00,2025-07-12T12:00:00Z,Bodo/Glimt,Sandefjord,0:0,2:0,2,0,2,H,59,"59,68"
+norway,Eliteserien,Norway,2025,2025-07-13,13:00,2025-07-13T13:00:00Z,Stromsgodset,Tromso,1:2,2:3,2,3,5,A,9,"9,14,42,68,96"
+norway,Eliteserien,Norway,2025,2025-07-13,13:00,2025-07-13T13:00:00Z,Rosenborg,HamKam,2:0,2:0,2,0,2,H,15,"15,53"
+norway,Eliteserien,Norway,2025,2025-07-13,10:30,2025-07-13T10:30:00Z,Bryne,Valerenga,0:0,1:0,1,0,1,H,76,76
+norway,Eliteserien,Norway,2025,2025-07-13,13:00,2025-07-13T13:00:00Z,Haugesund,KFUM Oslo,0:1,0:2,0,2,2,A,43,"43,86"
+norway,Eliteserien,Norway,2025,2025-07-13,15:15,2025-07-13T15:15:00Z,Brann,Viking,2:0,3:1,3,1,4,H,18,"18,28,77,92"
+norway,Eliteserien,Norway,2025,2025-07-13,13:00,2025-07-13T13:00:00Z,Kristiansund,Sarpsborg 08,0:0,0:0,0,0,0,D,,
+norway,Eliteserien,Norway,2025,2025-07-16,14:00,2025-07-16T14:00:00Z,Fredrikstad,Bodo/Glimt,0:0,0:1,0,1,1,A,87,87
+norway,Eliteserien,Norway,2025,2025-07-18,14:00,2025-07-18T14:00:00Z,Sarpsborg 08,Rosenborg,1:2,2:2,2,2,4,D,5,"5,20,34,87"
+norway,Eliteserien,Norway,2025,2025-07-19,10:00,2025-07-19T10:00:00Z,KFUM Oslo,Brann,2:0,2:0,2,0,2,H,31,"31,45"
+norway,Eliteserien,Norway,2025,2025-07-19,14:00,2025-07-19T14:00:00Z,Viking,Bodo/Glimt,2:3,2:4,2,4,6,A,1,"1,6,14,22,38,70"
+norway,Eliteserien,Norway,2025,2025-07-19,12:00,2025-07-19T12:00:00Z,Molde,Stromsgodset,3:1,4:1,4,1,5,H,11,"11,20,37,41,51"
+norway,Eliteserien,Norway,2025,2025-07-20,13:00,2025-07-20T13:00:00Z,Sandefjord,Kristiansund,4:0,6:0,6,0,6,H,8,"8,22,39,45,67,86"
+norway,Eliteserien,Norway,2025,2025-07-20,15:15,2025-07-20T15:15:00Z,HamKam,Fredrikstad,1:0,1:1,1,1,2,D,12,"12,92"
+norway,Eliteserien,Norway,2025,2025-07-20,10:30,2025-07-20T10:30:00Z,Valerenga,Haugesund,0:0,3:0,3,0,3,H,64,"64,84,91"
+norway,Eliteserien,Norway,2025,2025-07-20,13:00,2025-07-20T13:00:00Z,Tromso,Bryne,1:0,3:1,3,1,4,H,46,"46,52,55,58"
+norway,Eliteserien,Norway,2025,2025-07-25,15:00,2025-07-25T15:00:00Z,Fredrikstad,Stromsgodset,2:1,3:2,3,2,5,H,14,"14,39,49,74,88"
+norway,Eliteserien,Norway,2025,2025-07-26,12:00,2025-07-26T12:00:00Z,Haugesund,HamKam,0:2,0:3,0,3,3,A,23,"23,28,55"
+norway,Eliteserien,Norway,2025,2025-07-26,12:00,2025-07-26T12:00:00Z,Kristiansund,KFUM Oslo,0:2,0:5,0,5,5,A,3,"3,25,72,87,91"
+norway,Eliteserien,Norway,2025,2025-07-26,14:00,2025-07-26T14:00:00Z,Bodo/Glimt,Valerenga,2:1,7:2,7,2,9,H,4,"4,7,25,49,52,61,72,78,87"
+norway,Eliteserien,Norway,2025,2025-07-26,12:00,2025-07-26T12:00:00Z,Sandefjord,Sarpsborg 08,2:0,3:2,3,2,5,H,27,"27,50,64,82,104"
+norway,Eliteserien,Norway,2025,2025-07-27,10:30,2025-07-27T10:30:00Z,Bryne,Viking,0:1,1:3,1,3,4,A,3,"3,50,64,86"
+norway,Eliteserien,Norway,2025,2025-07-27,10:30,2025-07-27T10:30:00Z,Rosenborg,Tromso,2:0,4:1,4,1,5,H,29,"29,38,54,64,92"
+norway,Eliteserien,Norway,2025,2025-07-30,15:00,2025-07-30T15:00:00Z,Bodo/Glimt,Stromsgodset,1:0,1:0,1,0,1,H,13,13
+norway,Eliteserien,Norway,2025,2025-08-02,14:00,2025-08-02T14:00:00Z,Sarpsborg 08,Brann,0:1,1:4,1,4,5,A,42,"42,51,65,79,84"
+norway,Eliteserien,Norway,2025,2025-08-02,12:00,2025-08-02T12:00:00Z,Tromso,Fredrikstad,0:0,0:0,0,0,0,D,,
+norway,Eliteserien,Norway,2025,2025-08-03,13:00,2025-08-03T13:00:00Z,Molde,Bryne,0:0,2:0,2,0,2,H,60,"60,74"
+norway,Eliteserien,Norway,2025,2025-08-03,13:00,2025-08-03T13:00:00Z,KFUM Oslo,Rosenborg,1:0,4:1,4,1,5,H,17,"17,53,73,76,90"
+norway,Eliteserien,Norway,2025,2025-08-03,10:30,2025-08-03T10:30:00Z,HamKam,Bodo/Glimt,0:2,1:3,1,3,4,A,2,"2,44,63,66"
+norway,Eliteserien,Norway,2025,2025-08-03,13:00,2025-08-03T13:00:00Z,Valerenga,Sandefjord,0:0,2:1,2,1,3,H,53,"53,81,92"
+norway,Eliteserien,Norway,2025,2025-08-03,13:00,2025-08-03T13:00:00Z,Stromsgodset,Haugesund,1:0,2:0,2,0,2,H,31,"31,76"
+norway,Eliteserien,Norway,2025,2025-08-09,12:00,2025-08-09T12:00:00Z,Molde,HamKam,1:0,1:0,1,0,1,H,22,22
+norway,Eliteserien,Norway,2025,2025-08-09,15:15,2025-08-09T15:15:00Z,Bodo/Glimt,Tromso,1:1,1:1,1,1,2,D,22,"22,46"
+norway,Eliteserien,Norway,2025,2025-08-10,15:15,2025-08-10T15:15:00Z,Sandefjord,Viking,1:0,1:2,1,2,3,A,26,"26,50,92"
+norway,Eliteserien,Norway,2025,2025-08-10,13:00,2025-08-10T13:00:00Z,Bryne,KFUM Oslo,0:0,0:0,0,0,0,D,,
+norway,Eliteserien,Norway,2025,2025-08-10,13:00,2025-08-10T13:00:00Z,Haugesund,Sarpsborg 08,0:0,3:2,3,2,5,H,51,"51,76,84,91,93"
+norway,Eliteserien,Norway,2025,2025-08-15,15:00,2025-08-15T15:00:00Z,Stromsgodset,Bodo/Glimt,0:3,0:5,0,5,5,A,10,"10,39,45,59,84"
+norway,Eliteserien,Norway,2025,2025-08-17,10:30,2025-08-17T10:30:00Z,Tromso,Brann,1:0,1:2,1,2,3,A,38,"38,63,75"
+norway,Eliteserien,Norway,2025,2025-08-17,13:00,2025-08-17T13:00:00Z,KFUM Oslo,Molde,0:0,0:0,0,0,0,D,,
+norway,Eliteserien,Norway,2025,2025-08-17,13:00,2025-08-17T13:00:00Z,HamKam,Bryne,0:0,1:0,1,0,1,H,61,61
+norway,Eliteserien,Norway,2025,2025-08-17,15:15,2025-08-17T15:15:00Z,Valerenga,Sarpsborg 08,2:0,4:0,4,0,4,H,18,"18,42,75,77"
+norway,Eliteserien,Norway,2025,2025-08-17,13:00,2025-08-17T13:00:00Z,Kristiansund,Sandefjord,0:0,2:2,2,2,4,D,48,"48,53,81,88"
+norway,Eliteserien,Norway,2025,2025-08-22,15:00,2025-08-22T15:00:00Z,KFUM Oslo,HamKam,0:1,2:2,2,2,4,D,14,"14,48,64,88"
+norway,Eliteserien,Norway,2025,2025-08-24,13:00,2025-08-24T13:00:00Z,Bryne,Stromsgodset,0:1,2:2,2,2,4,D,18,"18,53,67,72"
+norway,Eliteserien,Norway,2025,2025-08-24,15:15,2025-08-24T15:15:00Z,Molde,Tromso,1:0,2:0,2,0,2,H,27,"27,73"
+norway,Eliteserien,Norway,2025,2025-08-24,10:30,2025-08-24T10:30:00Z,Haugesund,Valerenga,1:1,2:3,2,3,5,A,11,"11,33,56,68,71"
+norway,Eliteserien,Norway,2025,2025-08-25,15:00,2025-08-25T15:00:00Z,Sarpsborg 08,Kristiansund,0:1,0:1,0,1,1,A,38,38
+norway,Eliteserien,Norway,2025,2025-08-30,14:00,2025-08-30T14:00:00Z,Valerenga,Bryne,3:1,3:2,3,2,5,H,3,"3,8,28,52,52"
+norway,Eliteserien,Norway,2025,2025-08-31,13:00,2025-08-31T13:00:00Z,HamKam,Sarpsborg 08,0:1,1:3,1,3,4,A,37,"37,47,54,63"
+norway,Eliteserien,Norway,2025,2025-08-31,13:00,2025-08-31T13:00:00Z,Fredrikstad,Haugesund,2:2,2:2,2,2,4,D,2,"2,8,25,36"
+norway,Eliteserien,Norway,2025,2025-08-31,13:00,2025-08-31T13:00:00Z,Viking,Rosenborg,1:0,2:1,2,1,3,H,39,"39,56,85"
+norway,Eliteserien,Norway,2025,2025-08-31,13:00,2025-08-31T13:00:00Z,Tromso,KFUM Oslo,1:0,2:0,2,0,2,H,3,"3,68"
+norway,Eliteserien,Norway,2025,2025-08-31,15:15,2025-08-31T15:15:00Z,Stromsgodset,Molde,2:0,3:1,3,1,4,H,2,"2,3,69,85"
+norway,Eliteserien,Norway,2025,2025-08-31,13:00,2025-08-31T13:00:00Z,Sandefjord,Bodo/Glimt,0:0,1:2,1,2,3,A,51,"51,52,71"
+norway,Eliteserien,Norway,2025,2025-08-31,10:30,2025-08-31T10:30:00Z,Kristiansund,Brann,0:0,2:2,2,2,4,D,67,"67,69,75,89"
+norway,Eliteserien,Norway,2025,2025-09-12,15:00,2025-09-12T15:00:00Z,Bodo/Glimt,Kristiansund,3:0,7:1,7,1,8,H,10,"10,40,45,66,71,77,85,90"
+norway,Eliteserien,Norway,2025,2025-09-13,14:00,2025-09-13T14:00:00Z,Brann,Valerenga,1:1,3:2,3,2,5,H,8,"8,14,46,57,66"
+norway,Eliteserien,Norway,2025,2025-09-13,12:00,2025-09-13T12:00:00Z,Molde,Fredrikstad,0:2,1:2,1,2,3,A,28,"28,51,92"
+norway,Eliteserien,Norway,2025,2025-09-14,10:30,2025-09-14T10:30:00Z,Bryne,Tromso,0:1,0:2,0,2,2,A,9,"9,81"
+norway,Eliteserien,Norway,2025,2025-09-14,15:15,2025-09-14T15:15:00Z,Haugesund,Rosenborg,0:2,0:3,0,3,3,A,5,"5,35,59"
+norway,Eliteserien,Norway,2025,2025-09-14,13:00,2025-09-14T13:00:00Z,HamKam,Stromsgodset,1:0,1:2,1,2,3,A,8,"8,58,83"
+norway,Eliteserien,Norway,2025,2025-09-14,13:02,2025-09-14T13:02:00Z,KFUM Oslo,Viking,2:1,2:2,2,2,4,D,1,"1,5,19,73"
+norway,Eliteserien,Norway,2025,2025-09-14,13:00,2025-09-14T13:00:00Z,Sarpsborg 08,Sandefjord,2:0,2:1,2,1,3,H,8,"8,28,50"
+norway,Eliteserien,Norway,2025,2025-09-20,10:00,2025-09-20T10:00:00Z,Fredrikstad,Bryne,1:0,1:1,1,1,2,D,25,"25,88"
+norway,Eliteserien,Norway,2025,2025-09-20,14:00,2025-09-20T14:00:00Z,Valerenga,KFUM Oslo,0:0,1:1,1,1,2,D,63,"63,97"
+norway,Eliteserien,Norway,2025,2025-09-20,12:00,2025-09-20T12:00:00Z,Sandefjord,Brann,0:1,0:3,0,3,3,A,13,"13,56,66"
+norway,Eliteserien,Norway,2025,2025-09-21,13:00,2025-09-21T13:00:00Z,Stromsgodset,Sarpsborg 08,1:1,2:1,2,1,3,H,10,"10,33,60"
+norway,Eliteserien,Norway,2025,2025-09-21,10:30,2025-09-21T10:30:00Z,Rosenborg,Bodo/Glimt,0:1,1:1,1,1,2,D,6,"6,70"
+norway,Eliteserien,Norway,2025,2025-09-21,13:00,2025-09-21T13:00:00Z,Kristiansund,Haugesund,1:0,2:0,2,0,2,H,17,"17,71"
+norway,Eliteserien,Norway,2025,2025-09-21,15:15,2025-09-21T15:15:00Z,Viking,Molde,0:0,1:0,1,0,1,H,61,61
+norway,Eliteserien,Norway,2025,2025-09-21,13:00,2025-09-21T13:00:00Z,Tromso,HamKam,0:0,1:0,1,0,1,H,47,47
+norway,Eliteserien,Norway,2025,2025-09-27,14:00,2025-09-27T14:00:00Z,Sarpsborg 08,Viking,1:3,3:3,3,3,6,D,7,"7,17,40,43,98,99"
+norway,Eliteserien,Norway,2025,2025-09-28,13:00,2025-09-28T13:00:00Z,Bryne,Kristiansund,0:0,2:0,2,0,2,H,79,"79,86"
+norway,Eliteserien,Norway,2025,2025-09-28,13:00,2025-09-28T13:00:00Z,Tromso,Stromsgodset,2:1,3:1,3,1,4,H,13,"13,16,46,48"
+norway,Eliteserien,Norway,2025,2025-09-28,15:15,2025-09-28T15:15:00Z,Molde,Valerenga,2:1,4:1,4,1,5,H,12,"12,36,50,52,87"
+norway,Eliteserien,Norway,2025,2025-09-28,13:00,2025-09-28T13:00:00Z,HamKam,Rosenborg,3:0,4:0,4,0,4,H,5,"5,33,46,74"
+norway,Eliteserien,Norway,2025,2025-09-28,10:30,2025-09-28T10:30:00Z,Brann,Fredrikstad,1:0,1:0,1,0,1,H,35,35
+norway,Eliteserien,Norway,2025,2025-09-29,15:00,2025-09-29T15:00:00Z,Haugesund,Sandefjord,1:2,2:3,2,3,5,A,20,"20,32,51,59,81"
+norway,Eliteserien,Norway,2025,2025-10-01,15:00,2025-10-01T15:00:00Z,KFUM Oslo,Fredrikstad,2:0,2:1,2,1,3,H,27,"27,41,93"
+norway,Eliteserien,Norway,2025,2025-10-04,14:00,2025-10-04T14:00:00Z,Kristiansund,Molde,0:1,2:1,2,1,3,H,21,"21,49,60"
+norway,Eliteserien,Norway,2025,2025-10-04,10:00,2025-10-04T10:00:00Z,Valerenga,Tromso,0:0,1:0,1,0,1,H,88,88
+norway,Eliteserien,Norway,2025,2025-10-04,12:00,2025-10-04T12:00:00Z,Sandefjord,Bryne,0:0,1:0,1,0,1,H,79,79
+norway,Eliteserien,Norway,2025,2025-10-05,13:00,2025-10-05T13:00:00Z,Bodo/Glimt,Haugesund,1:0,2:0,2,0,2,H,15,"15,74"
+norway,Eliteserien,Norway,2025,2025-10-05,10:30,2025-10-05T10:30:00Z,Viking,Brann,2:0,3:0,3,0,3,H,7,"7,43,68"
+norway,Eliteserien,Norway,2025,2025-10-05,13:00,2025-10-05T13:00:00Z,Stromsgodset,KFUM Oslo,0:0,1:1,1,1,2,D,91,"91,95"
+norway,Eliteserien,Norway,2025,2025-10-05,15:15,2025-10-05T15:15:00Z,Rosenborg,Sarpsborg 08,0:1,2:3,2,3,5,A,46,"46,52,79,86,87"
+norway,Eliteserien,Norway,2025,2025-10-05,13:00,2025-10-05T13:00:00Z,Fredrikstad,HamKam,0:1,1:1,1,1,2,D,44,"44,71"
+norway,Eliteserien,Norway,2025,2025-10-18,12:00,2025-10-18T12:00:00Z,Bryne,Rosenborg,0:1,2:2,2,2,4,D,30,"30,62,86,92"
+norway,Eliteserien,Norway,2025,2025-10-18,14:00,2025-10-18T14:00:00Z,Brann,Haugesund,1:0,4:1,4,1,5,H,32,"32,47,51,71,84"
+norway,Eliteserien,Norway,2025,2025-10-18,10:00,2025-10-18T10:00:00Z,Sarpsborg 08,Bodo/Glimt,1:2,2:5,2,5,7,A,6,"6,24,41,53,66,69,72"
+norway,Eliteserien,Norway,2025,2025-10-19,13:00,2025-10-19T13:00:00Z,KFUM Oslo,Kristiansund,0:1,1:1,1,1,2,D,3,"3,80"
+norway,Eliteserien,Norway,2025,2025-10-19,15:15,2025-10-19T15:15:00Z,Stromsgodset,Fredrikstad,0:0,0:3,0,3,3,A,67,"67,71,77"
+norway,Eliteserien,Norway,2025,2025-10-19,10:30,2025-10-19T10:30:00Z,Tromso,Viking,1:1,1:3,1,3,4,A,12,"12,15,64,87"
+norway,Eliteserien,Norway,2025,2025-10-19,13:00,2025-10-19T13:00:00Z,Molde,Sandefjord,1:2,1:3,1,3,4,A,5,"5,27,43,48"
+norway,Eliteserien,Norway,2025,2025-10-19,13:00,2025-10-19T13:00:00Z,HamKam,Valerenga,1:0,2:1,2,1,3,H,22,"22,59,77"
+norway,Eliteserien,Norway,2025,2025-10-25,12:00,2025-10-25T12:00:00Z,Viking,Bryne,2:0,5:1,5,1,6,H,21,"21,46,54,62,67,89"
+norway,Eliteserien,Norway,2025,2025-10-25,14:00,2025-10-25T14:00:00Z,Sarpsborg 08,KFUM Oslo,2:0,2:1,2,1,3,H,7,"7,20,76"
+norway,Eliteserien,Norway,2025,2025-10-26,17:15,2025-10-26T17:15:00Z,Valerenga,Stromsgodset,0:1,2:1,2,1,3,H,29,"29,91,97"
+norway,Eliteserien,Norway,2025,2025-10-26,15:00,2025-10-26T15:00:00Z,Kristiansund,HamKam,0:0,1:3,1,3,4,A,64,"64,72,77,96"
+norway,Eliteserien,Norway,2025,2025-10-26,15:00,2025-10-26T15:00:00Z,Haugesund,Tromso,2:2,2:3,2,3,5,A,21,"21,23,36,43,51"
+norway,Eliteserien,Norway,2025,2025-10-26,15:00,2025-10-26T15:00:00Z,Bodo/Glimt,Molde,2:1,4:1,4,1,5,H,15,"15,38,44,65,83"
+norway,Eliteserien,Norway,2025,2025-10-26,15:00,2025-10-26T15:00:00Z,Sandefjord,Fredrikstad,0:0,0:0,0,0,0,D,,
+norway,Eliteserien,Norway,2025,2025-10-26,12:30,2025-10-26T12:30:00Z,Rosenborg,Brann,1:2,2:3,2,3,5,A,20,"20,42,47,52,78"
+norway,Eliteserien,Norway,2025,2025-10-29,17:00,2025-10-29T17:00:00Z,Brann,Bodo/Glimt,1:0,1:2,1,2,3,A,46,"46,76,86"
+norway,Eliteserien,Norway,2025,2025-10-29,19:00,2025-10-29T19:00:00Z,Rosenborg,Sandefjord,0:0,1:1,1,1,2,D,62,"62,98"
+norway,Eliteserien,Norway,2025,2025-11-01,14:00,2025-11-01T14:00:00Z,Valerenga,Bodo/Glimt,2:0,3:1,3,1,4,H,32,"32,47,47,64"
+norway,Eliteserien,Norway,2025,2025-11-01,16:00,2025-11-01T16:00:00Z,Molde,Rosenborg,3:1,4:2,4,2,6,H,11,"11,15,24,33,77,93"
+norway,Eliteserien,Norway,2025,2025-11-02,15:00,2025-11-02T15:00:00Z,Bryne,Brann,2:0,2:1,2,1,3,H,1,"1,18,59"
+norway,Eliteserien,Norway,2025,2025-11-02,17:15,2025-11-02T17:15:00Z,Tromso,Sarpsborg 08,3:0,4:0,4,0,4,H,15,"15,24,26,67"
+norway,Eliteserien,Norway,2025,2025-11-02,15:00,2025-11-02T15:00:00Z,KFUM Oslo,Haugesund,0:2,1:4,1,4,5,A,10,"10,29,46,50,67"
+norway,Eliteserien,Norway,2025,2025-11-02,15:00,2025-11-02T15:00:00Z,HamKam,Sandefjord,2:0,3:1,3,1,4,H,5,"5,8,54,79"
+norway,Eliteserien,Norway,2025,2025-11-02,15:00,2025-11-02T15:00:00Z,Fredrikstad,Kristiansund,1:1,3:1,3,1,4,H,24,"24,31,56,74"
+norway,Eliteserien,Norway,2025,2025-11-02,12:30,2025-11-02T12:30:00Z,Stromsgodset,Viking,1:2,1:2,1,2,3,A,13,"13,38,47"
+norway,Eliteserien,Norway,2025,2025-11-08,12:00,2025-11-08T12:00:00Z,Sarpsborg 08,Fredrikstad,0:0,0:2,0,2,2,A,53,"53,87"
+norway,Eliteserien,Norway,2025,2025-11-08,16:00,2025-11-08T16:00:00Z,Viking,HamKam,0:0,3:0,3,0,3,H,55,"55,75,82"
+norway,Eliteserien,Norway,2025,2025-11-09,12:30,2025-11-09T12:30:00Z,Rosenborg,Valerenga,0:0,1:0,1,0,1,H,86,86
+norway,Eliteserien,Norway,2025,2025-11-09,15:00,2025-11-09T15:00:00Z,Sandefjord,Tromso,1:0,1:0,1,0,1,H,23,23
+norway,Eliteserien,Norway,2025,2025-11-09,15:00,2025-11-09T15:00:00Z,Brann,KFUM Oslo,0:0,1:1,1,1,2,D,57,"57,74"
+norway,Eliteserien,Norway,2025,2025-11-09,15:00,2025-11-09T15:00:00Z,Bodo/Glimt,Bryne,1:0,5:0,5,0,5,H,16,"16,68,70,84,87"
+norway,Eliteserien,Norway,2025,2025-11-09,15:00,2025-11-09T15:00:00Z,Kristiansund,Stromsgodset,2:0,2:1,2,1,3,H,29,"29,46,53"
+norway,Eliteserien,Norway,2025,2025-11-09,17:15,2025-11-09T17:15:00Z,Haugesund,Molde,0:0,0:2,0,2,2,A,52,"52,92"
+norway,Eliteserien,Norway,2025,2025-11-21,17:00,2025-11-21T17:00:00Z,KFUM Oslo,Bodo/Glimt,0:1,1:2,1,2,3,A,30,"30,46,94"
+norway,Eliteserien,Norway,2025,2025-11-22,16:00,2025-11-22T16:00:00Z,Stromsgodset,Sandefjord,2:3,2:6,2,6,8,A,1,"1,17,27,33,49,71,79,81"
+norway,Eliteserien,Norway,2025,2025-11-22,14:00,2025-11-22T14:00:00Z,Valerenga,Kristiansund,,3:0,3,0,3,H,,
+norway,Eliteserien,Norway,2025,2025-11-22,12:00,2025-11-22T12:00:00Z,Tromso,Rosenborg,1:0,1:0,1,0,1,H,4,4
+norway,Eliteserien,Norway,2025,2025-11-22,16:00,2025-11-22T16:00:00Z,Molde,Brann,0:0,4:0,4,0,4,H,54,"54,65,75,93"
+norway,Eliteserien,Norway,2025,2025-11-23,12:30,2025-11-23T12:30:00Z,HamKam,Haugesund,5:0,5:0,5,0,5,H,6,"6,17,28,33,44"
+norway,Eliteserien,Norway,2025,2025-11-23,17:15,2025-11-23T17:15:00Z,Fredrikstad,Viking,0:0,0:1,0,1,1,A,72,72
+norway,Eliteserien,Norway,2025,2025-11-23,12:30,2025-11-23T12:30:00Z,Bryne,Sarpsborg 08,0:1,0:3,0,3,3,A,5,"5,56,96"
+norway,Eliteserien,Norway,2025,2025-11-30,15:00,2025-11-30T15:00:00Z,Rosenborg,Stromsgodset,2:0,6:0,6,0,6,H,33,"33,37,55,59,67,95"
+norway,Eliteserien,Norway,2025,2025-11-30,15:00,2025-11-30T15:00:00Z,Brann,HamKam,2:1,3:1,3,1,4,H,4,"4,33,49,60"
+norway,Eliteserien,Norway,2025,2025-11-30,15:00,2025-11-30T15:00:00Z,Bodo/Glimt,Fredrikstad,3:0,5:0,5,0,5,H,37,"37,42,47,61,73"
+norway,Eliteserien,Norway,2025,2025-11-30,15:00,2025-11-30T15:00:00Z,Sarpsborg 08,Molde,1:0,1:0,1,0,1,H,13,13
+norway,Eliteserien,Norway,2025,2025-11-30,15:00,2025-11-30T15:00:00Z,Kristiansund,Tromso,0:3,1:3,1,3,4,A,8,"8,14,49,71"
+norway,Eliteserien,Norway,2025,2025-11-30,15:00,2025-11-30T15:00:00Z,Sandefjord,KFUM Oslo,2:0,2:0,2,0,2,H,37,"37,48"
+norway,Eliteserien,Norway,2025,2025-11-30,15:00,2025-11-30T15:00:00Z,Haugesund,Bryne,1:2,1:4,1,4,5,A,3,"3,6,8,73,80"
+norway,Eliteserien,Norway,2025,2025-11-30,15:00,2025-11-30T15:00:00Z,Viking,Valerenga,3:0,5:1,5,1,6,H,10,"10,15,49,50,54,72"

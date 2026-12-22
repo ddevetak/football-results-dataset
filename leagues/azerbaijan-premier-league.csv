@@ -1,0 +1,560 @@
+league,league_name,country,season,match_date,time,kickoff_utc,home_team,away_team,ht_result,ft_result,home_goals,away_goals,total_goals,result,first_goal_time,all_goal_times
+azer,Premier League,Azerbaijan,2023-2024,2023-08-04,16:00,2023-08-04T16:00:00Z,Araz,Turan Tovuz,0:0,0:3,0,3,3,A,53,"53,68,87"
+azer,Premier League,Azerbaijan,2023-2024,2023-08-05,17:00,2023-08-05T17:00:00Z,Qarabag,Zira,0:0,0:1,0,1,1,A,48,48
+azer,Premier League,Azerbaijan,2023-2024,2023-08-05,14:30,2023-08-05T14:30:00Z,Sabail,Sumqayit,0:1,1:4,1,4,5,A,27,"27,62,67,69,76"
+azer,Premier League,Azerbaijan,2023-2024,2023-08-06,16:00,2023-08-06T16:00:00Z,Sabah FC,Gabala,3:0,5:0,5,0,5,H,20,"20,36,44,57,79"
+azer,Premier League,Azerbaijan,2023-2024,2023-08-06,13:00,2023-08-06T13:00:00Z,Kapaz,Neftci Baku,1:0,1:0,1,0,1,H,44,44
+azer,Premier League,Azerbaijan,2023-2024,2023-08-12,17:00,2023-08-12T17:00:00Z,Zira,Kapaz,0:0,1:0,1,0,1,H,64,64
+azer,Premier League,Azerbaijan,2023-2024,2023-08-12,14:30,2023-08-12T14:30:00Z,Araz,Gabala,1:0,2:0,2,0,2,H,17,"17,83"
+azer,Premier League,Azerbaijan,2023-2024,2023-08-13,14:30,2023-08-13T14:30:00Z,Qarabag,Turan Tovuz,1:0,3:0,3,0,3,H,30,"30,66,69"
+azer,Premier League,Azerbaijan,2023-2024,2023-08-14,16:00,2023-08-14T16:00:00Z,Neftci Baku,Sabail,0:1,1:1,1,1,2,D,34,"34,82"
+azer,Premier League,Azerbaijan,2023-2024,2023-08-18,13:00,2023-08-18T13:00:00Z,Kapaz,Turan Tovuz,0:2,0:2,0,2,2,A,18,"18,21"
+azer,Premier League,Azerbaijan,2023-2024,2023-08-19,14:00,2023-08-19T14:00:00Z,Gabala,Sumqayit,0:2,1:2,1,2,3,A,3,"3,31,53"
+azer,Premier League,Azerbaijan,2023-2024,2023-08-19,16:00,2023-08-19T16:00:00Z,Sabail,Zira,1:1,1:2,1,2,3,A,16,"16,31,82"
+azer,Premier League,Azerbaijan,2023-2024,2023-08-20,16:00,2023-08-20T16:00:00Z,Sabah FC,Neftci Baku,1:0,1:1,1,1,2,D,44,"44,49"
+azer,Premier League,Azerbaijan,2023-2024,2023-08-20,14:00,2023-08-20T14:00:00Z,Qarabag,Araz,1:0,2:1,2,1,3,H,15,"15,57,95"
+azer,Premier League,Azerbaijan,2023-2024,2023-08-25,16:00,2023-08-25T16:00:00Z,Araz,Sumqayit,0:0,1:1,1,1,2,D,63,"63,73"
+azer,Premier League,Azerbaijan,2023-2024,2023-08-26,15:30,2023-08-26T15:30:00Z,Zira,Sabah FC,1:0,1:0,1,0,1,H,2,2
+azer,Premier League,Azerbaijan,2023-2024,2023-08-26,13:00,2023-08-26T13:00:00Z,Turan Tovuz,Sabail,0:1,1:3,1,3,4,A,5,"5,62,84,90"
+azer,Premier League,Azerbaijan,2023-2024,2023-08-27,14:30,2023-08-27T14:30:00Z,Neftci Baku,Gabala,1:0,2:0,2,0,2,H,48,"48,80"
+azer,Premier League,Azerbaijan,2023-2024,2023-08-27,16:45,2023-08-27T16:45:00Z,Qarabag,Kapaz,1:0,1:1,1,1,2,D,9,"9,86"
+azer,Premier League,Azerbaijan,2023-2024,2023-09-01,15:00,2023-09-01T15:00:00Z,Sabah FC,Turan Tovuz,0:1,0:3,0,3,3,A,19,"19,57,79"
+azer,Premier League,Azerbaijan,2023-2024,2023-09-02,16:30,2023-09-02T16:30:00Z,Sumqayit,Neftci Baku,0:0,0:1,0,1,1,A,74,74
+azer,Premier League,Azerbaijan,2023-2024,2023-09-02,14:00,2023-09-02T14:00:00Z,Gabala,Zira,1:0,1:0,1,0,1,H,20,20
+azer,Premier League,Azerbaijan,2023-2024,2023-09-03,13:00,2023-09-03T13:00:00Z,Kapaz,Araz,0:2,1:2,1,2,3,A,40,"40,45,78"
+azer,Premier League,Azerbaijan,2023-2024,2023-09-03,15:30,2023-09-03T15:30:00Z,Sabail,Qarabag,2:1,2:1,2,1,3,H,3,"3,17,42"
+azer,Premier League,Azerbaijan,2023-2024,2023-09-15,13:00,2023-09-15T13:00:00Z,Zira,Sumqayit,1:0,1:0,1,0,1,H,46,46
+azer,Premier League,Azerbaijan,2023-2024,2023-09-16,14:00,2023-09-16T14:00:00Z,Araz,Neftci Baku,0:0,1:0,1,0,1,H,81,81
+azer,Premier League,Azerbaijan,2023-2024,2023-09-16,12:00,2023-09-16T12:00:00Z,Kapaz,Sabail,0:2,0:3,0,3,3,A,2,"2,16,54"
+azer,Premier League,Azerbaijan,2023-2024,2023-09-17,12:30,2023-09-17T12:30:00Z,Turan Tovuz,Gabala,0:0,2:2,2,2,4,D,56,"56,59,71,78"
+azer,Premier League,Azerbaijan,2023-2024,2023-09-17,15:30,2023-09-17T15:30:00Z,Qarabag,Sabah FC,0:0,2:0,2,0,2,H,56,"56,88"
+azer,Premier League,Azerbaijan,2023-2024,2023-09-23,16:30,2023-09-23T16:30:00Z,Zira,Neftci Baku,1:1,1:1,1,1,2,D,22,"22,44"
+azer,Premier League,Azerbaijan,2023-2024,2023-09-23,14:00,2023-09-23T14:00:00Z,Sumqayit,Turan Tovuz,0:0,0:0,0,0,0,D,,
+azer,Premier League,Azerbaijan,2023-2024,2023-09-24,13:00,2023-09-24T13:00:00Z,Sabah FC,Kapaz,1:1,2:2,2,2,4,D,9,"9,24,51,60"
+azer,Premier League,Azerbaijan,2023-2024,2023-09-24,15:30,2023-09-24T15:30:00Z,Sabail,Araz,1:0,1:0,1,0,1,H,46,46
+azer,Premier League,Azerbaijan,2023-2024,2023-09-25,15:00,2023-09-25T15:00:00Z,Gabala,Qarabag,0:2,1:2,1,2,3,A,2,"2,11,76"
+azer,Premier League,Azerbaijan,2023-2024,2023-09-29,16:00,2023-09-29T16:00:00Z,Qarabag,Sumqayit,4:0,5:0,5,0,5,H,22,"22,27,42,44,50"
+azer,Premier League,Azerbaijan,2023-2024,2023-09-30,12:00,2023-09-30T12:00:00Z,Turan Tovuz,Neftci Baku,0:0,0:1,0,1,1,A,87,87
+azer,Premier League,Azerbaijan,2023-2024,2023-09-30,14:00,2023-09-30T14:00:00Z,Sabail,Sabah FC,1:1,2:2,2,2,4,D,29,"29,41,84,87"
+azer,Premier League,Azerbaijan,2023-2024,2023-10-01,12:00,2023-10-01T12:00:00Z,Kapaz,Gabala,0:0,0:1,0,1,1,A,52,52
+azer,Premier League,Azerbaijan,2023-2024,2023-10-01,14:30,2023-10-01T14:30:00Z,Araz,Zira,0:0,1:0,1,0,1,H,78,78
+azer,Premier League,Azerbaijan,2023-2024,2023-10-06,14:00,2023-10-06T14:00:00Z,Zira,Turan Tovuz,1:0,2:1,2,1,3,H,34,"34,74,77"
+azer,Premier League,Azerbaijan,2023-2024,2023-10-07,12:00,2023-10-07T12:00:00Z,Gabala,Sabail,0:0,0:1,0,1,1,A,95,95
+azer,Premier League,Azerbaijan,2023-2024,2023-10-07,14:00,2023-10-07T14:00:00Z,Sabah FC,Araz,0:0,1:1,1,1,2,D,76,"76,82"
+azer,Premier League,Azerbaijan,2023-2024,2023-10-08,15:30,2023-10-08T15:30:00Z,Neftci Baku,Qarabag,0:0,0:2,0,2,2,A,47,"47,87"
+azer,Premier League,Azerbaijan,2023-2024,2023-10-08,12:30,2023-10-08T12:30:00Z,Sumqayit,Kapaz,0:0,1:0,1,0,1,H,62,62
+azer,Premier League,Azerbaijan,2023-2024,2023-10-20,14:30,2023-10-20T14:30:00Z,Turan Tovuz,Qarabag,0:1,2:2,2,2,4,D,7,"7,46,90,94"
+azer,Premier League,Azerbaijan,2023-2024,2023-10-20,16:30,2023-10-20T16:30:00Z,Sabail,Neftci Baku,1:2,2:4,2,4,6,A,2,"2,12,48,81,88,95"
+azer,Premier League,Azerbaijan,2023-2024,2023-10-21,14:00,2023-10-21T14:00:00Z,Sabah FC,Sumqayit,0:1,3:1,3,1,4,H,9,"9,54,81,96"
+azer,Premier League,Azerbaijan,2023-2024,2023-10-21,11:00,2023-10-21T11:00:00Z,Kapaz,Zira,0:0,0:0,0,0,0,D,,
+azer,Premier League,Azerbaijan,2023-2024,2023-10-22,12:30,2023-10-22T12:30:00Z,Gabala,Araz,1:2,1:4,1,4,5,A,32,"32,37,45,69,72"
+azer,Premier League,Azerbaijan,2023-2024,2023-10-25,14:30,2023-10-25T14:30:00Z,Sumqayit,Sabah FC,1:0,1:0,1,0,1,H,4,4
+azer,Premier League,Azerbaijan,2023-2024,2023-10-28,12:00,2023-10-28T12:00:00Z,Zira,Sabail,1:2,2:2,2,2,4,D,19,"19,31,34,79"
+azer,Premier League,Azerbaijan,2023-2024,2023-10-28,15:00,2023-10-28T15:00:00Z,Turan Tovuz,Kapaz,1:0,4:0,4,0,4,H,45,"45,54,58,67"
+azer,Premier League,Azerbaijan,2023-2024,2023-10-29,12:00,2023-10-29T12:00:00Z,Sumqayit,Gabala,0:0,0:0,0,0,0,D,,
+azer,Premier League,Azerbaijan,2023-2024,2023-10-29,14:30,2023-10-29T14:30:00Z,Neftci Baku,Sabah FC,0:0,0:1,0,1,1,A,95,95
+azer,Premier League,Azerbaijan,2023-2024,2023-10-30,15:00,2023-10-30T15:00:00Z,Araz,Qarabag,0:0,2:1,2,1,3,H,75,"75,91,97"
+azer,Premier League,Azerbaijan,2023-2024,2023-11-03,15:00,2023-11-03T15:00:00Z,Sabail,Turan Tovuz,0:1,2:1,2,1,3,H,27,"27,47,78"
+azer,Premier League,Azerbaijan,2023-2024,2023-11-04,14:00,2023-11-04T14:00:00Z,Sumqayit,Araz,1:0,2:0,2,0,2,H,16,"16,69"
+azer,Premier League,Azerbaijan,2023-2024,2023-11-04,12:00,2023-11-04T12:00:00Z,Qarabag,Kapaz,5:1,7:1,7,1,8,H,2,"2,13,16,18,37,43,52,63"
+azer,Premier League,Azerbaijan,2023-2024,2023-11-05,12:00,2023-11-05T12:00:00Z,Gabala,Neftci Baku,0:0,0:2,0,2,2,A,60,"60,94"
+azer,Premier League,Azerbaijan,2023-2024,2023-11-05,14:30,2023-11-05T14:30:00Z,Sabah FC,Zira,0:0,0:1,0,1,1,A,91,91
+azer,Premier League,Azerbaijan,2023-2024,2023-11-10,15:00,2023-11-10T15:00:00Z,Araz,Kapaz,0:0,0:1,0,1,1,A,75,75
+azer,Premier League,Azerbaijan,2023-2024,2023-11-11,12:30,2023-11-11T12:30:00Z,Neftci Baku,Sumqayit,1:0,1:2,1,2,3,A,35,"35,56,69"
+azer,Premier League,Azerbaijan,2023-2024,2023-11-11,15:00,2023-11-11T15:00:00Z,Turan Tovuz,Sabah FC,2:3,2:3,2,3,5,A,9,"9,25,35,38,42"
+azer,Premier League,Azerbaijan,2023-2024,2023-11-12,15:00,2023-11-12T15:00:00Z,Qarabag,Sabail,2:0,3:1,3,1,4,H,8,"8,43,54,77"
+azer,Premier League,Azerbaijan,2023-2024,2023-11-12,12:30,2023-11-12T12:30:00Z,Zira,Gabala,0:0,1:0,1,0,1,H,65,65
+azer,Premier League,Azerbaijan,2023-2024,2023-11-24,16:00,2023-11-24T16:00:00Z,Sabah FC,Qarabag,0:0,1:2,1,2,3,A,58,"58,61,64"
+azer,Premier League,Azerbaijan,2023-2024,2023-11-25,10:00,2023-11-25T10:00:00Z,Sabail,Kapaz,0:0,0:0,0,0,0,D,,
+azer,Premier League,Azerbaijan,2023-2024,2023-11-25,12:00,2023-11-25T12:00:00Z,Gabala,Turan Tovuz,1:0,4:0,4,0,4,H,42,"42,49,53,85"
+azer,Premier League,Azerbaijan,2023-2024,2023-11-26,14:00,2023-11-26T14:00:00Z,Sumqayit,Zira,0:0,0:0,0,0,0,D,,
+azer,Premier League,Azerbaijan,2023-2024,2023-11-26,11:30,2023-11-26T11:30:00Z,Neftci Baku,Araz,1:0,1:1,1,1,2,D,40,"40,93"
+azer,Premier League,Azerbaijan,2023-2024,2023-12-02,12:00,2023-12-02T12:00:00Z,Araz,Sabail,1:0,1:1,1,1,2,D,18,"18,93"
+azer,Premier League,Azerbaijan,2023-2024,2023-12-02,14:30,2023-12-02T14:30:00Z,Turan Tovuz,Sumqayit,0:2,2:2,2,2,4,D,6,"6,36,49,53"
+azer,Premier League,Azerbaijan,2023-2024,2023-12-03,13:00,2023-12-03T13:00:00Z,Neftci Baku,Zira,0:0,1:0,1,0,1,H,60,60
+azer,Premier League,Azerbaijan,2023-2024,2023-12-03,11:00,2023-12-03T11:00:00Z,Kapaz,Sabah FC,0:2,0:2,0,2,2,A,6,"6,15"
+azer,Premier League,Azerbaijan,2023-2024,2023-12-04,15:30,2023-12-04T15:30:00Z,Qarabag,Gabala,1:0,3:0,3,0,3,H,8,"8,64,92"
+azer,Premier League,Azerbaijan,2023-2024,2023-12-08,15:30,2023-12-08T15:30:00Z,Sumqayit,Qarabag,1:3,1:6,1,6,7,A,21,"21,29,34,43,58,73,86"
+azer,Premier League,Azerbaijan,2023-2024,2023-12-09,11:00,2023-12-09T11:00:00Z,Gabala,Kapaz,0:1,0:3,0,3,3,A,6,"6,70,72"
+azer,Premier League,Azerbaijan,2023-2024,2023-12-09,13:00,2023-12-09T13:00:00Z,Zira,Araz,0:0,0:0,0,0,0,D,,
+azer,Premier League,Azerbaijan,2023-2024,2023-12-10,14:00,2023-12-10T14:00:00Z,Neftci Baku,Turan Tovuz,1:1,3:2,3,2,5,H,5,"5,9,56,59,73"
+azer,Premier League,Azerbaijan,2023-2024,2023-12-10,11:00,2023-12-10T11:00:00Z,Sabah FC,Sabail,3:0,4:0,4,0,4,H,8,"8,22,28,59"
+azer,Premier League,Azerbaijan,2023-2024,2023-12-14,11:30,2023-12-14T11:30:00Z,Kapaz,Sumqayit,1:1,1:1,1,1,2,D,20,"20,43"
+azer,Premier League,Azerbaijan,2023-2024,2023-12-15,09:00,2023-12-15T09:00:00Z,Sabail,Gabala,1:0,3:0,3,0,3,H,18,"18,52,60"
+azer,Premier League,Azerbaijan,2023-2024,2023-12-15,11:00,2023-12-15T11:00:00Z,Araz,Sabah FC,1:0,2:0,2,0,2,H,40,"40,71"
+azer,Premier League,Azerbaijan,2023-2024,2023-12-16,14:00,2023-12-16T14:00:00Z,Turan Tovuz,Zira,0:0,1:0,1,0,1,H,76,76
+azer,Premier League,Azerbaijan,2023-2024,2023-12-18,16:00,2023-12-18T16:00:00Z,Qarabag,Neftci Baku,0:0,2:0,2,0,2,H,71,"71,92"
+azer,Premier League,Azerbaijan,2023-2024,2023-12-22,12:00,2023-12-22T12:00:00Z,Gabala,Sabah FC,1:0,1:0,1,0,1,H,47,47
+azer,Premier League,Azerbaijan,2023-2024,2023-12-23,14:30,2023-12-23T14:30:00Z,Sumqayit,Sabail,0:0,1:0,1,0,1,H,70,70
+azer,Premier League,Azerbaijan,2023-2024,2023-12-24,12:00,2023-12-24T12:00:00Z,Neftci Baku,Kapaz,1:0,2:0,2,0,2,H,8,"8,71"
+azer,Premier League,Azerbaijan,2023-2024,2023-12-24,14:30,2023-12-24T14:30:00Z,Zira,Qarabag,0:1,0:1,0,1,1,A,30,30
+azer,Premier League,Azerbaijan,2023-2024,2023-12-24,08:00,2023-12-24T08:00:00Z,Turan Tovuz,Araz,2:0,3:1,3,1,4,H,4,"4,16,58,90"
+azer,Premier League,Azerbaijan,2023-2024,2024-01-21,12:00,2024-01-21T12:00:00Z,Sabah FC,Neftci Baku,0:0,0:0,0,0,0,D,,
+azer,Premier League,Azerbaijan,2023-2024,2024-01-22,11:00,2024-01-22T11:00:00Z,Sabail,Zira,0:0,0:0,0,0,0,D,,
+azer,Premier League,Azerbaijan,2023-2024,2024-01-22,13:30,2024-01-22T13:30:00Z,Kapaz,Turan Tovuz,1:1,2:1,2,1,3,H,4,"4,25,71"
+azer,Premier League,Azerbaijan,2023-2024,2024-01-23,15:00,2024-01-23T15:00:00Z,Qarabag,Araz,2:0,3:1,3,1,4,H,6,"6,22,62,71"
+azer,Premier League,Azerbaijan,2023-2024,2024-01-23,12:30,2024-01-23T12:30:00Z,Gabala,Sumqayit,0:0,0:1,0,1,1,A,74,74
+azer,Premier League,Azerbaijan,2023-2024,2024-01-26,11:00,2024-01-26T11:00:00Z,Turan Tovuz,Sabail,1:0,3:1,3,1,4,H,24,"24,73,81,86"
+azer,Premier League,Azerbaijan,2023-2024,2024-01-27,13:30,2024-01-27T13:30:00Z,Zira,Sabah FC,0:0,0:1,0,1,1,A,99,99
+azer,Premier League,Azerbaijan,2023-2024,2024-01-27,11:00,2024-01-27T11:00:00Z,Kapaz,Qarabag,0:0,1:2,1,2,3,A,72,"72,80,95"
+azer,Premier League,Azerbaijan,2023-2024,2024-01-28,13:30,2024-01-28T13:30:00Z,Neftci Baku,Gabala,0:0,3:1,3,1,4,H,61,"61,67,87,95"
+azer,Premier League,Azerbaijan,2023-2024,2024-01-28,11:00,2024-01-28T11:00:00Z,Araz,Sumqayit,0:1,1:1,1,1,2,D,45,"45,59"
+azer,Premier League,Azerbaijan,2023-2024,2024-02-03,11:00,2024-02-03T11:00:00Z,Sabail,Qarabag,0:1,1:2,1,2,3,A,14,"14,59,67"
+azer,Premier League,Azerbaijan,2023-2024,2024-02-03,13:30,2024-02-03T13:30:00Z,Sabah FC,Turan Tovuz,1:1,1:1,1,1,2,D,11,"11,23"
+azer,Premier League,Azerbaijan,2023-2024,2024-02-04,13:30,2024-02-04T13:30:00Z,Gabala,Zira,1:1,1:1,1,1,2,D,14,"14,19"
+azer,Premier League,Azerbaijan,2023-2024,2024-02-04,11:00,2024-02-04T11:00:00Z,Sumqayit,Neftci Baku,2:0,2:1,2,1,3,H,8,"8,37,96"
+azer,Premier League,Azerbaijan,2023-2024,2024-02-05,11:00,2024-02-05T11:00:00Z,Kapaz,Araz,2:1,3:1,3,1,4,H,19,"19,28,34,69"
+azer,Premier League,Azerbaijan,2023-2024,2024-02-11,15:00,2024-02-11T15:00:00Z,Qarabag,Sabah FC,1:1,3:3,3,3,6,D,31,"31,46,54,64,95,98"
+azer,Premier League,Azerbaijan,2023-2024,2024-02-12,11:00,2024-02-12T11:00:00Z,Kapaz,Sabail,1:1,1:4,1,4,5,A,29,"29,50,52,60,90"
+azer,Premier League,Azerbaijan,2023-2024,2024-02-13,13:15,2024-02-13T13:15:00Z,Zira,Sumqayit,0:0,0:0,0,0,0,D,,
+azer,Premier League,Azerbaijan,2023-2024,2024-02-13,15:30,2024-02-13T15:30:00Z,Araz,Neftci Baku,0:0,1:0,1,0,1,H,92,92
+azer,Premier League,Azerbaijan,2023-2024,2024-02-13,11:00,2024-02-13T11:00:00Z,Turan Tovuz,Gabala,1:0,2:1,2,1,3,H,43,"43,53,77"
+azer,Premier League,Azerbaijan,2023-2024,2024-02-17,14:30,2024-02-17T14:30:00Z,Sabail,Araz,1:2,2:2,2,2,4,D,13,"13,30,35,61"
+azer,Premier League,Azerbaijan,2023-2024,2024-02-17,12:00,2024-02-17T12:00:00Z,Sabah FC,Kapaz,1:1,3:2,3,2,5,H,6,"6,37,55,79,83"
+azer,Premier League,Azerbaijan,2023-2024,2024-02-18,14:00,2024-02-18T14:00:00Z,Neftci Baku,Zira,1:0,1:0,1,0,1,H,11,11
+azer,Premier League,Azerbaijan,2023-2024,2024-02-18,11:30,2024-02-18T11:30:00Z,Sumqayit,Turan Tovuz,0:0,0:0,0,0,0,D,,
+azer,Premier League,Azerbaijan,2023-2024,2024-02-23,13:00,2024-02-23T13:00:00Z,Kapaz,Gabala,1:1,2:1,2,1,3,H,19,"19,44,66"
+azer,Premier League,Azerbaijan,2023-2024,2024-02-24,11:00,2024-02-24T11:00:00Z,Turan Tovuz,Neftci Baku,0:0,1:1,1,1,2,D,72,"72,89"
+azer,Premier League,Azerbaijan,2023-2024,2024-02-24,13:30,2024-02-24T13:30:00Z,Sabail,Sabah FC,0:0,2:0,2,0,2,H,52,"52,92"
+azer,Premier League,Azerbaijan,2023-2024,2024-02-25,15:00,2024-02-25T15:00:00Z,Qarabag,Sumqayit,0:0,2:0,2,0,2,H,52,"52,83"
+azer,Premier League,Azerbaijan,2023-2024,2024-02-25,12:30,2024-02-25T12:30:00Z,Araz,Zira,0:1,0:3,0,3,3,A,20,"20,75,77"
+azer,Premier League,Azerbaijan,2023-2024,2024-02-28,15:00,2024-02-28T15:00:00Z,Gabala,Qarabag,0:0,0:4,0,4,4,A,48,"48,59,65,81"
+azer,Premier League,Azerbaijan,2023-2024,2024-03-01,15:00,2024-03-01T15:00:00Z,Sumqayit,Kapaz,0:1,1:3,1,3,4,A,20,"20,63,80,95"
+azer,Premier League,Azerbaijan,2023-2024,2024-03-02,12:00,2024-03-02T12:00:00Z,Zira,Turan Tovuz,0:1,1:1,1,1,2,D,12,"12,62"
+azer,Premier League,Azerbaijan,2023-2024,2024-03-02,14:30,2024-03-02T14:30:00Z,Sabah FC,Araz,0:0,2:0,2,0,2,H,54,"54,96"
+azer,Premier League,Azerbaijan,2023-2024,2024-03-03,12:00,2024-03-03T12:00:00Z,Gabala,Sabail,2:0,2:3,2,3,5,A,14,"14,27,59,65,91"
+azer,Premier League,Azerbaijan,2023-2024,2024-03-03,15:00,2024-03-03T15:00:00Z,Neftci Baku,Qarabag,0:0,1:4,1,4,5,A,47,"47,60,71,93,97"
+azer,Premier League,Azerbaijan,2023-2024,2024-03-08,15:00,2024-03-08T15:00:00Z,Sabail,Sumqayit,0:1,0:1,0,1,1,A,10,10
+azer,Premier League,Azerbaijan,2023-2024,2024-03-09,11:00,2024-03-09T11:00:00Z,Kapaz,Neftci Baku,1:1,3:3,3,3,6,D,6,"6,32,47,57,62,77"
+azer,Premier League,Azerbaijan,2023-2024,2024-03-09,13:30,2024-03-09T13:30:00Z,Sabah FC,Gabala,2:1,2:1,2,1,3,H,20,"20,41,48"
+azer,Premier League,Azerbaijan,2023-2024,2024-03-10,14:00,2024-03-10T14:00:00Z,Qarabag,Zira,1:0,3:1,3,1,4,H,43,"43,76,79,81"
+azer,Premier League,Azerbaijan,2023-2024,2024-03-10,11:30,2024-03-10T11:30:00Z,Turan Tovuz,Araz,0:0,2:0,2,0,2,H,78,"78,80"
+azer,Premier League,Azerbaijan,2023-2024,2024-03-15,15:00,2024-03-15T15:00:00Z,Neftci Baku,Sabail,2:0,3:0,3,0,3,H,24,"24,27,85"
+azer,Premier League,Azerbaijan,2023-2024,2024-03-16,14:30,2024-03-16T14:30:00Z,Araz,Gabala,1:0,1:1,1,1,2,D,43,"43,67"
+azer,Premier League,Azerbaijan,2023-2024,2024-03-16,12:00,2024-03-16T12:00:00Z,Zira,Kapaz,0:0,2:1,2,1,3,H,60,"60,76,94"
+azer,Premier League,Azerbaijan,2023-2024,2024-03-17,12:00,2024-03-17T12:00:00Z,Turan Tovuz,Qarabag,1:0,1:3,1,3,4,A,9,"9,56,73,95"
+azer,Premier League,Azerbaijan,2023-2024,2024-03-17,15:00,2024-03-17T15:00:00Z,Sumqayit,Sabah FC,0:1,1:2,1,2,3,A,25,"25,62,84"
+azer,Premier League,Azerbaijan,2023-2024,2024-03-29,12:30,2024-03-29T12:30:00Z,Gabala,Neftci Baku,0:1,0:1,0,1,1,A,42,42
+azer,Premier League,Azerbaijan,2023-2024,2024-03-29,15:00,2024-03-29T15:00:00Z,Kapaz,Qarabag,0:1,1:6,1,6,7,A,21,"21,52,56,64,69,88,90"
+azer,Premier League,Azerbaijan,2023-2024,2024-03-30,15:00,2024-03-30T15:00:00Z,Sabah FC,Zira,0:1,0:1,0,1,1,A,25,25
+azer,Premier League,Azerbaijan,2023-2024,2024-03-30,12:30,2024-03-30T12:30:00Z,Sabail,Turan Tovuz,1:1,1:1,1,1,2,D,21,"21,49"
+azer,Premier League,Azerbaijan,2023-2024,2024-03-31,14:00,2024-03-31T14:00:00Z,Sumqayit,Araz,1:0,1:0,1,0,1,H,7,7
+azer,Premier League,Azerbaijan,2023-2024,2024-04-05,16:00,2024-04-05T16:00:00Z,Araz,Kapaz,1:0,1:2,1,2,3,A,16,"16,54,62"
+azer,Premier League,Azerbaijan,2023-2024,2024-04-06,12:00,2024-04-06T12:00:00Z,Turan Tovuz,Sabah FC,1:0,2:0,2,0,2,H,26,"26,82"
+azer,Premier League,Azerbaijan,2023-2024,2024-04-06,16:00,2024-04-06T16:00:00Z,Qarabag,Sabail,2:1,4:2,4,2,6,H,7,"7,15,40,69,88,90"
+azer,Premier League,Azerbaijan,2023-2024,2024-04-07,16:00,2024-04-07T16:00:00Z,Neftci Baku,Sumqayit,0:1,1:1,1,1,2,D,13,"13,74"
+azer,Premier League,Azerbaijan,2023-2024,2024-04-07,12:30,2024-04-07T12:30:00Z,Zira,Gabala,3:0,4:0,4,0,4,H,4,"4,25,28,57"
+azer,Premier League,Azerbaijan,2023-2024,2024-04-12,15:00,2024-04-12T15:00:00Z,Sumqayit,Zira,0:0,0:0,0,0,0,D,,
+azer,Premier League,Azerbaijan,2023-2024,2024-04-13,12:30,2024-04-13T12:30:00Z,Gabala,Turan Tovuz,0:0,1:2,1,2,3,A,49,"49,81,95"
+azer,Premier League,Azerbaijan,2023-2024,2024-04-13,15:00,2024-04-13T15:00:00Z,Neftci Baku,Araz,2:0,3:0,3,0,3,H,1,"1,45,87"
+azer,Premier League,Azerbaijan,2023-2024,2024-04-14,12:30,2024-04-14T12:30:00Z,Sabail,Kapaz,0:2,3:3,3,3,6,D,25,"25,29,49,53,73,95"
+azer,Premier League,Azerbaijan,2023-2024,2024-04-14,15:00,2024-04-14T15:00:00Z,Sabah FC,Qarabag,2:1,3:2,3,2,5,H,7,"7,16,38,56,76"
+azer,Premier League,Azerbaijan,2023-2024,2024-04-19,12:30,2024-04-19T12:30:00Z,Turan Tovuz,Sumqayit,0:2,1:4,1,4,5,A,16,"16,24,51,88,95"
+azer,Premier League,Azerbaijan,2023-2024,2024-04-20,15:00,2024-04-20T15:00:00Z,Zira,Neftci Baku,1:1,3:1,3,1,4,H,19,"19,43,79,84"
+azer,Premier League,Azerbaijan,2023-2024,2024-04-20,12:30,2024-04-20T12:30:00Z,Qarabag,Gabala,0:1,2:2,2,2,4,D,19,"19,66,71,84"
+azer,Premier League,Azerbaijan,2023-2024,2024-04-21,12:30,2024-04-21T12:30:00Z,Kapaz,Sabah FC,0:2,1:2,1,2,3,A,12,"12,34,61"
+azer,Premier League,Azerbaijan,2023-2024,2024-04-21,15:00,2024-04-21T15:00:00Z,Araz,Sabail,0:1,0:2,0,2,2,A,32,"32,75"
+azer,Premier League,Azerbaijan,2023-2024,2024-04-27,14:00,2024-04-27T14:00:00Z,Sabah FC,Sabail,2:0,2:0,2,0,2,H,22,"22,40"
+azer,Premier League,Azerbaijan,2023-2024,2024-04-28,16:00,2024-04-28T16:00:00Z,Sumqayit,Qarabag,0:0,1:0,1,0,1,H,70,70
+azer,Premier League,Azerbaijan,2023-2024,2024-04-28,13:45,2024-04-28T13:45:00Z,Neftci Baku,Turan Tovuz,2:0,3:0,3,0,3,H,15,"15,31,70"
+azer,Premier League,Azerbaijan,2023-2024,2024-04-28,11:30,2024-04-28T11:30:00Z,Gabala,Kapaz,0:1,0:1,0,1,1,A,7,7
+azer,Premier League,Azerbaijan,2023-2024,2024-04-29,15:00,2024-04-29T15:00:00Z,Zira,Araz,0:0,0:1,0,1,1,A,89,89
+azer,Premier League,Azerbaijan,2023-2024,2024-05-04,15:30,2024-05-04T15:30:00Z,Qarabag,Neftci Baku,2:0,5:0,5,0,5,H,13,"13,41,65,77,85"
+azer,Premier League,Azerbaijan,2023-2024,2024-05-04,12:30,2024-05-04T12:30:00Z,Kapaz,Sumqayit,0:0,1:1,1,1,2,D,80,"80,95"
+azer,Premier League,Azerbaijan,2023-2024,2024-05-05,12:30,2024-05-05T12:30:00Z,Turan Tovuz,Zira,0:1,1:2,1,2,3,A,14,"14,53,70"
+azer,Premier League,Azerbaijan,2023-2024,2024-05-05,15:00,2024-05-05T15:00:00Z,Araz,Sabah FC,0:1,0:1,0,1,1,A,1,1
+azer,Premier League,Azerbaijan,2023-2024,2024-05-06,15:00,2024-05-06T15:00:00Z,Sabail,Gabala,2:2,2:3,2,3,5,A,17,"17,20,32,40,56"
+azer,Premier League,Azerbaijan,2023-2024,2024-05-10,15:00,2024-05-10T15:00:00Z,Neftci Baku,Kapaz,2:1,5:1,5,1,6,H,36,"36,45,47,47,76,86"
+azer,Premier League,Azerbaijan,2023-2024,2024-05-11,13:00,2024-05-11T13:00:00Z,Araz,Turan Tovuz,0:0,0:1,0,1,1,A,63,63
+azer,Premier League,Azerbaijan,2023-2024,2024-05-11,15:30,2024-05-11T15:30:00Z,Zira,Qarabag,0:1,0:1,0,1,1,A,34,34
+azer,Premier League,Azerbaijan,2023-2024,2024-05-12,15:30,2024-05-12T15:30:00Z,Sumqayit,Sabail,2:0,2:1,2,1,3,H,41,"41,45,95"
+azer,Premier League,Azerbaijan,2023-2024,2024-05-12,13:00,2024-05-12T13:00:00Z,Gabala,Sabah FC,2:0,2:0,2,0,2,H,34,"34,47"
+azer,Premier League,Azerbaijan,2023-2024,2024-05-17,16:30,2024-05-17T16:30:00Z,Qarabag,Turan Tovuz,1:0,4:3,4,3,7,H,19,"19,48,53,69,75,86,90"
+azer,Premier League,Azerbaijan,2023-2024,2024-05-18,13:00,2024-05-18T13:00:00Z,Sabail,Neftci Baku,0:0,0:3,0,3,3,A,69,"69,77,82"
+azer,Premier League,Azerbaijan,2023-2024,2024-05-18,13:00,2024-05-18T13:00:00Z,Kapaz,Zira,0:0,0:1,0,1,1,A,50,50
+azer,Premier League,Azerbaijan,2023-2024,2024-05-18,13:00,2024-05-18T13:00:00Z,Sabah FC,Sumqayit,1:0,2:0,2,0,2,H,35,"35,91"
+azer,Premier League,Azerbaijan,2023-2024,2024-05-19,12:00,2024-05-19T12:00:00Z,Gabala,Araz,0:0,2:0,2,0,2,H,51,"51,87"
+azer,Premier League,Azerbaijan,2023-2024,2024-05-25,15:00,2024-05-25T15:00:00Z,Sumqayit,Gabala,0:0,1:0,1,0,1,H,52,52
+azer,Premier League,Azerbaijan,2023-2024,2024-05-25,15:00,2024-05-25T15:00:00Z,Zira,Sabail,0:0,1:0,1,0,1,H,57,57
+azer,Premier League,Azerbaijan,2023-2024,2024-05-25,15:00,2024-05-25T15:00:00Z,Neftci Baku,Sabah FC,0:0,0:1,0,1,1,A,87,87
+azer,Premier League,Azerbaijan,2023-2024,2024-05-26,13:00,2024-05-26T13:00:00Z,Turan Tovuz,Kapaz,0:0,1:0,1,0,1,H,74,74
+azer,Premier League,Azerbaijan,2023-2024,2024-05-26,15:30,2024-05-26T15:30:00Z,Araz,Qarabag,1:2,2:2,2,2,4,D,3,"3,28,32,59"
+azer,Premier League,Azerbaijan,2024-2025,2024-08-02,16:00,2024-08-02T16:00:00Z,Araz,Qarabag,0:2,1:4,1,4,5,A,7,"7,9,47,86,88"
+azer,Premier League,Azerbaijan,2024-2025,2024-08-03,16:45,2024-08-03T16:45:00Z,Sumqayit,Kapaz,1:0,2:0,2,0,2,H,14,"14,72"
+azer,Premier League,Azerbaijan,2024-2025,2024-08-03,14:30,2024-08-03T14:30:00Z,Neftci Baku,Turan Tovuz,0:0,0:0,0,0,0,D,,
+azer,Premier League,Azerbaijan,2024-2025,2024-08-04,13:30,2024-08-04T13:30:00Z,Sabah FC,Shamakhi,2:1,2:2,2,2,4,D,16,"16,37,44,52"
+azer,Premier League,Azerbaijan,2024-2025,2024-08-04,16:00,2024-08-04T16:00:00Z,Zira,Sabail,3:0,4:1,4,1,5,H,12,"12,27,45,49,94"
+azer,Premier League,Azerbaijan,2024-2025,2024-08-09,16:00,2024-08-09T16:00:00Z,Qarabag,Kapaz,0:0,3:0,3,0,3,H,48,"48,72,84"
+azer,Premier League,Azerbaijan,2024-2025,2024-08-10,17:00,2024-08-10T17:00:00Z,Sabail,Neftci Baku,0:1,1:1,1,1,2,D,23,"23,48"
+azer,Premier League,Azerbaijan,2024-2025,2024-08-10,14:45,2024-08-10T14:45:00Z,Araz,Shamakhi,0:0,1:0,1,0,1,H,60,60
+azer,Premier League,Azerbaijan,2024-2025,2024-08-11,17:00,2024-08-11T17:00:00Z,Sabah FC,Zira,0:0,0:2,0,2,2,A,50,"50,52"
+azer,Premier League,Azerbaijan,2024-2025,2024-08-11,14:45,2024-08-11T14:45:00Z,Turan Tovuz,Sumqayit,1:0,1:0,1,0,1,H,34,34
+azer,Premier League,Azerbaijan,2024-2025,2024-08-17,16:30,2024-08-17T16:30:00Z,Sumqayit,Sabail,0:0,2:1,2,1,3,H,87,"87,89,92"
+azer,Premier League,Azerbaijan,2024-2025,2024-08-17,14:15,2024-08-17T14:15:00Z,Kapaz,Turan Tovuz,0:2,0:3,0,3,3,A,15,"15,19,62"
+azer,Premier League,Azerbaijan,2024-2025,2024-08-18,16:30,2024-08-18T16:30:00Z,Neftci Baku,Sabah FC,0:0,0:2,0,2,2,A,54,"54,76"
+azer,Premier League,Azerbaijan,2024-2025,2024-08-23,15:00,2024-08-23T15:00:00Z,Sabail,Kapaz,2:0,4:0,4,0,4,H,12,"12,34,50,54"
+azer,Premier League,Azerbaijan,2024-2025,2024-08-24,14:15,2024-08-24T14:15:00Z,Qarabag,Turan Tovuz,0:1,0:1,0,1,1,A,18,18
+azer,Premier League,Azerbaijan,2024-2025,2024-08-24,16:30,2024-08-24T16:30:00Z,Araz,Neftci Baku,1:0,1:1,1,1,2,D,16,"16,94"
+azer,Premier League,Azerbaijan,2024-2025,2024-08-25,16:30,2024-08-25T16:30:00Z,Zira,Shamakhi,0:1,0:1,0,1,1,A,16,16
+azer,Premier League,Azerbaijan,2024-2025,2024-08-25,14:15,2024-08-25T14:15:00Z,Sabah FC,Sumqayit,1:1,3:1,3,1,4,H,13,"13,44,54,77"
+azer,Premier League,Azerbaijan,2024-2025,2024-08-30,16:00,2024-08-30T16:00:00Z,Sumqayit,Araz,0:0,0:1,0,1,1,A,56,56
+azer,Premier League,Azerbaijan,2024-2025,2024-08-30,13:45,2024-08-30T13:45:00Z,Turan Tovuz,Sabail,1:0,1:0,1,0,1,H,34,34
+azer,Premier League,Azerbaijan,2024-2025,2024-08-31,15:30,2024-08-31T15:30:00Z,Kapaz,Sabah FC,2:0,2:3,2,3,5,A,10,"10,17,53,70,85"
+azer,Premier League,Azerbaijan,2024-2025,2024-08-31,13:00,2024-08-31T13:00:00Z,Shamakhi,Neftci Baku,0:0,0:0,0,0,0,D,,
+azer,Premier League,Azerbaijan,2024-2025,2024-09-01,16:45,2024-09-01T16:45:00Z,Zira,Qarabag,1:2,1:3,1,3,4,A,18,"18,33,40,88"
+azer,Premier League,Azerbaijan,2024-2025,2024-09-13,15:30,2024-09-13T15:30:00Z,Araz,Kapaz,0:0,1:0,1,0,1,H,76,76
+azer,Premier League,Azerbaijan,2024-2025,2024-09-14,12:30,2024-09-14T12:30:00Z,Shamakhi,Sumqayit,1:0,1:0,1,0,1,H,2,2
+azer,Premier League,Azerbaijan,2024-2025,2024-09-14,15:00,2024-09-14T15:00:00Z,Qarabag,Sabail,1:0,2:1,2,1,3,H,5,"5,56,58"
+azer,Premier League,Azerbaijan,2024-2025,2024-09-15,16:30,2024-09-15T16:30:00Z,Sabah FC,Turan Tovuz,1:1,2:2,2,2,4,D,6,"6,35,46,76"
+azer,Premier League,Azerbaijan,2024-2025,2024-09-15,14:00,2024-09-15T14:00:00Z,Zira,Neftci Baku,1:0,2:0,2,0,2,H,1,"1,60"
+azer,Premier League,Azerbaijan,2024-2025,2024-09-20,16:00,2024-09-20T16:00:00Z,Qarabag,Neftci Baku,3:0,4:0,4,0,4,H,18,"18,29,47,91"
+azer,Premier League,Azerbaijan,2024-2025,2024-09-20,13:00,2024-09-20T13:00:00Z,Kapaz,Shamakhi,0:2,0:2,0,2,2,A,16,"16,19"
+azer,Premier League,Azerbaijan,2024-2025,2024-09-21,14:00,2024-09-21T14:00:00Z,Turan Tovuz,Araz,0:1,1:2,1,2,3,A,44,"44,48,57"
+azer,Premier League,Azerbaijan,2024-2025,2024-09-22,16:30,2024-09-22T16:30:00Z,Sumqayit,Zira,0:1,0:2,0,2,2,A,22,"22,69"
+azer,Premier League,Azerbaijan,2024-2025,2024-09-22,14:00,2024-09-22T14:00:00Z,Sabail,Sabah FC,2:3,2:4,2,4,6,A,4,"4,8,21,27,39,76"
+azer,Premier League,Azerbaijan,2024-2025,2024-09-27,15:00,2024-09-27T15:00:00Z,Araz,Sabail,0:1,3:2,3,2,5,H,47,"47,52,57,84,89"
+azer,Premier League,Azerbaijan,2024-2025,2024-09-28,15:30,2024-09-28T15:30:00Z,Neftci Baku,Sumqayit,0:0,1:1,1,1,2,D,70,"70,76"
+azer,Premier League,Azerbaijan,2024-2025,2024-09-28,13:00,2024-09-28T13:00:00Z,Zira,Kapaz,1:0,3:0,3,0,3,H,42,"42,51,57"
+azer,Premier League,Azerbaijan,2024-2025,2024-09-29,15:00,2024-09-29T15:00:00Z,Qarabag,Sabah FC,3:1,3:2,3,2,5,H,6,"6,8,17,46,51"
+azer,Premier League,Azerbaijan,2024-2025,2024-09-29,12:00,2024-09-29T12:00:00Z,Shamakhi,Turan Tovuz,0:1,2:2,2,2,4,D,6,"6,48,90,95"
+azer,Premier League,Azerbaijan,2024-2025,2024-10-04,13:00,2024-10-04T13:00:00Z,Kapaz,Neftci Baku,3:2,4:3,4,3,7,H,4,"4,24,31,32,41,48,95"
+azer,Premier League,Azerbaijan,2024-2025,2024-10-05,15:30,2024-10-05T15:30:00Z,Sabah FC,Araz,1:1,1:1,1,1,2,D,5,"5,8"
+azer,Premier League,Azerbaijan,2024-2025,2024-10-05,13:00,2024-10-05T13:00:00Z,Sabail,Shamakhi,1:0,2:0,2,0,2,H,27,"27,68"
+azer,Premier League,Azerbaijan,2024-2025,2024-10-06,13:45,2024-10-06T13:45:00Z,Turan Tovuz,Zira,0:0,1:0,1,0,1,H,89,89
+azer,Premier League,Azerbaijan,2024-2025,2024-10-06,16:00,2024-10-06T16:00:00Z,Sumqayit,Qarabag,0:0,0:1,0,1,1,A,74,74
+azer,Premier League,Azerbaijan,2024-2025,2024-10-18,14:00,2024-10-18T14:00:00Z,Kapaz,Qarabag,0:1,0:5,0,5,5,A,17,"17,51,52,67,78"
+azer,Premier League,Azerbaijan,2024-2025,2024-10-19,14:00,2024-10-19T14:00:00Z,Neftci Baku,Sabail,1:0,3:1,3,1,4,H,48,"48,58,67,93"
+azer,Premier League,Azerbaijan,2024-2025,2024-10-19,11:30,2024-10-19T11:30:00Z,Shamakhi,Araz,0:0,0:1,0,1,1,A,72,72
+azer,Premier League,Azerbaijan,2024-2025,2024-10-20,13:30,2024-10-20T13:30:00Z,Zira,Sabah FC,0:1,1:1,1,1,2,D,7,"7,91"
+azer,Premier League,Azerbaijan,2024-2025,2024-10-20,16:00,2024-10-20T16:00:00Z,Sumqayit,Turan Tovuz,1:3,2:4,2,4,6,A,17,"17,26,28,33,78,87"
+azer,Premier League,Azerbaijan,2024-2025,2024-10-25,15:00,2024-10-25T15:00:00Z,Turan Tovuz,Kapaz,1:0,2:1,2,1,3,H,15,"15,76,94"
+azer,Premier League,Azerbaijan,2024-2025,2024-10-26,12:00,2024-10-26T12:00:00Z,Araz,Zira,0:1,1:1,1,1,2,D,30,"30,89"
+azer,Premier League,Azerbaijan,2024-2025,2024-10-26,14:30,2024-10-26T14:30:00Z,Sabail,Sumqayit,0:0,0:1,0,1,1,A,51,51
+azer,Premier League,Azerbaijan,2024-2025,2024-10-27,13:00,2024-10-27T13:00:00Z,Sabah FC,Neftci Baku,0:0,0:0,0,0,0,D,,
+azer,Premier League,Azerbaijan,2024-2025,2024-10-27,15:00,2024-10-27T15:00:00Z,Qarabag,Shamakhi,0:0,3:0,3,0,3,H,50,"50,66,84"
+azer,Premier League,Azerbaijan,2024-2025,2024-11-01,16:30,2024-11-01T16:30:00Z,Neftci Baku,Araz,0:1,0:1,0,1,1,A,30,30
+azer,Premier League,Azerbaijan,2024-2025,2024-11-01,14:30,2024-11-01T14:30:00Z,Turan Tovuz,Qarabag,0:0,0:0,0,0,0,D,,
+azer,Premier League,Azerbaijan,2024-2025,2024-11-02,11:00,2024-11-02T11:00:00Z,Shamakhi,Zira,0:1,0:2,0,2,2,A,33,"33,63"
+azer,Premier League,Azerbaijan,2024-2025,2024-11-03,15:00,2024-11-03T15:00:00Z,Sumqayit,Sabah FC,0:0,1:0,1,0,1,H,94,94
+azer,Premier League,Azerbaijan,2024-2025,2024-11-03,12:00,2024-11-03T12:00:00Z,Kapaz,Sabail,0:0,1:0,1,0,1,H,95,95
+azer,Premier League,Azerbaijan,2024-2025,2024-11-06,15:00,2024-11-06T15:00:00Z,Zira,Araz,0:0,0:1,0,1,1,A,48,48
+azer,Premier League,Azerbaijan,2024-2025,2024-11-08,11:00,2024-11-08T11:00:00Z,Neftci Baku,Shamakhi,2:2,2:2,2,2,4,D,1,"1,3,29,43"
+azer,Premier League,Azerbaijan,2024-2025,2024-11-09,13:00,2024-11-09T13:00:00Z,Sabail,Turan Tovuz,1:0,1:1,1,1,2,D,40,"40,86"
+azer,Premier League,Azerbaijan,2024-2025,2024-11-09,15:30,2024-11-09T15:30:00Z,Sabah FC,Kapaz,1:1,2:2,2,2,4,D,4,"4,32,73,89"
+azer,Premier League,Azerbaijan,2024-2025,2024-11-10,15:00,2024-11-10T15:00:00Z,Qarabag,Zira,1:0,4:0,4,0,4,H,2,"2,52,59,68"
+azer,Premier League,Azerbaijan,2024-2025,2024-11-10,12:00,2024-11-10T12:00:00Z,Araz,Sumqayit,0:0,1:0,1,0,1,H,87,87
+azer,Premier League,Azerbaijan,2024-2025,2024-11-22,13:00,2024-11-22T13:00:00Z,Kapaz,Araz,0:1,0:2,0,2,2,A,25,"25,86"
+azer,Premier League,Azerbaijan,2024-2025,2024-11-23,13:00,2024-11-23T13:00:00Z,Sabail,Qarabag,0:0,0:3,0,3,3,A,47,"47,66,88"
+azer,Premier League,Azerbaijan,2024-2025,2024-11-23,15:00,2024-11-23T15:00:00Z,Neftci Baku,Zira,1:0,2:1,2,1,3,H,28,"28,51,68"
+azer,Premier League,Azerbaijan,2024-2025,2024-11-24,13:00,2024-11-24T13:00:00Z,Turan Tovuz,Sabah FC,0:0,1:1,1,1,2,D,46,"46,67"
+azer,Premier League,Azerbaijan,2024-2025,2024-11-24,15:00,2024-11-24T15:00:00Z,Sumqayit,Shamakhi,1:1,2:1,2,1,3,H,25,"25,46,77"
+azer,Premier League,Azerbaijan,2024-2025,2024-11-29,15:00,2024-11-29T15:00:00Z,Sabah FC,Sabail,1:0,1:0,1,0,1,H,29,29
+azer,Premier League,Azerbaijan,2024-2025,2024-11-29,12:00,2024-11-29T12:00:00Z,Araz,Turan Tovuz,0:0,1:0,1,0,1,H,75,75
+azer,Premier League,Azerbaijan,2024-2025,2024-11-30,10:30,2024-11-30T10:30:00Z,Shamakhi,Kapaz,0:0,0:1,0,1,1,A,69,69
+azer,Premier League,Azerbaijan,2024-2025,2024-11-30,13:00,2024-11-30T13:00:00Z,Zira,Sumqayit,1:1,4:1,4,1,5,H,9,"9,37,55,66,76"
+azer,Premier League,Azerbaijan,2024-2025,2024-12-01,15:00,2024-12-01T15:00:00Z,Neftci Baku,Qarabag,0:1,0:3,0,3,3,A,27,"27,53,55"
+azer,Premier League,Azerbaijan,2024-2025,2024-12-07,11:00,2024-12-07T11:00:00Z,Sabail,Araz,0:1,0:2,0,2,2,A,45,"45,56"
+azer,Premier League,Azerbaijan,2024-2025,2024-12-07,14:00,2024-12-07T14:00:00Z,Sabah FC,Qarabag,0:0,1:1,1,1,2,D,49,"49,68"
+azer,Premier League,Azerbaijan,2024-2025,2024-12-08,12:00,2024-12-08T12:00:00Z,Kapaz,Zira,0:2,0:4,0,4,4,A,32,"32,47,48,73"
+azer,Premier League,Azerbaijan,2024-2025,2024-12-08,14:00,2024-12-08T14:00:00Z,Sumqayit,Neftci Baku,2:0,2:0,2,0,2,H,20,"20,43"
+azer,Premier League,Azerbaijan,2024-2025,2024-12-09,15:00,2024-12-09T15:00:00Z,Turan Tovuz,Shamakhi,1:2,3:2,3,2,5,H,12,"12,21,39,60,94"
+azer,Premier League,Azerbaijan,2024-2025,2024-12-14,12:30,2024-12-14T12:30:00Z,Araz,Sabah FC,0:0,0:1,0,1,1,A,78,78
+azer,Premier League,Azerbaijan,2024-2025,2024-12-14,10:00,2024-12-14T10:00:00Z,Shamakhi,Sabail,0:0,0:0,0,0,0,D,,
+azer,Premier League,Azerbaijan,2024-2025,2024-12-15,14:30,2024-12-15T14:30:00Z,Neftci Baku,Kapaz,2:0,2:1,2,1,3,H,4,"4,22,77"
+azer,Premier League,Azerbaijan,2024-2025,2024-12-15,12:00,2024-12-15T12:00:00Z,Zira,Turan Tovuz,0:0,0:0,0,0,0,D,,
+azer,Premier League,Azerbaijan,2024-2025,2024-12-16,15:00,2024-12-16T15:00:00Z,Qarabag,Sumqayit,3:0,5:0,5,0,5,H,7,"7,33,46,75,92"
+azer,Premier League,Azerbaijan,2024-2025,2024-12-19,10:00,2024-12-19T10:00:00Z,Shamakhi,Qarabag,0:0,0:1,0,1,1,A,94,94
+azer,Premier League,Azerbaijan,2024-2025,2024-12-20,12:00,2024-12-20T12:00:00Z,Kapaz,Sumqayit,0:0,0:0,0,0,0,D,,
+azer,Premier League,Azerbaijan,2024-2025,2024-12-21,12:00,2024-12-21T12:00:00Z,Turan Tovuz,Neftci Baku,0:1,1:1,1,1,2,D,45,"45,54"
+azer,Premier League,Azerbaijan,2024-2025,2024-12-21,14:30,2024-12-21T14:30:00Z,Sabail,Zira,0:0,0:1,0,1,1,A,77,77
+azer,Premier League,Azerbaijan,2024-2025,2024-12-22,10:00,2024-12-22T10:00:00Z,Shamakhi,Sabah FC,1:1,3:1,3,1,4,H,23,"23,38,55,62"
+azer,Premier League,Azerbaijan,2024-2025,2024-12-22,12:30,2024-12-22T12:30:00Z,Qarabag,Araz,1:0,2:0,2,0,2,H,41,"41,71"
+azer,Premier League,Azerbaijan,2024-2025,2025-01-17,15:00,2025-01-17T15:00:00Z,Qarabag,Shamakhi,2:2,3:2,3,2,5,H,4,"4,14,29,39,72"
+azer,Premier League,Azerbaijan,2024-2025,2025-01-18,12:00,2025-01-18T12:00:00Z,Zira,Araz,1:0,1:0,1,0,1,H,4,4
+azer,Premier League,Azerbaijan,2024-2025,2025-01-18,14:30,2025-01-18T14:30:00Z,Sumqayit,Sabail,0:0,0:2,0,2,2,A,48,"48,79"
+azer,Premier League,Azerbaijan,2024-2025,2025-01-19,12:00,2025-01-19T12:00:00Z,Kapaz,Turan Tovuz,2:2,5:2,5,2,7,H,5,"5,17,35,42,56,75,92"
+azer,Premier League,Azerbaijan,2024-2025,2025-01-19,14:30,2025-01-19T14:30:00Z,Neftci Baku,Sabah FC,0:0,1:1,1,1,2,D,77,"77,79"
+azer,Premier League,Azerbaijan,2024-2025,2025-01-24,10:00,2025-01-24T10:00:00Z,Shamakhi,Zira,1:1,1:2,1,2,3,A,38,"38,47,49"
+azer,Premier League,Azerbaijan,2024-2025,2025-01-25,14:30,2025-01-25T14:30:00Z,Sabah FC,Sumqayit,0:0,0:0,0,0,0,D,,
+azer,Premier League,Azerbaijan,2024-2025,2025-01-25,12:00,2025-01-25T12:00:00Z,Sabail,Kapaz,1:0,1:0,1,0,1,H,11,11
+azer,Premier League,Azerbaijan,2024-2025,2025-01-26,12:00,2025-01-26T12:00:00Z,Araz,Neftci Baku,1:0,2:1,2,1,3,H,29,"29,64,68"
+azer,Premier League,Azerbaijan,2024-2025,2025-01-26,14:30,2025-01-26T14:30:00Z,Qarabag,Turan Tovuz,1:0,1:2,1,2,3,A,7,"7,89,94"
+azer,Premier League,Azerbaijan,2024-2025,2025-01-31,14:30,2025-01-31T14:30:00Z,Neftci Baku,Shamakhi,1:0,1:0,1,0,1,H,49,49
+azer,Premier League,Azerbaijan,2024-2025,2025-01-31,12:00,2025-01-31T12:00:00Z,Kapaz,Sabah FC,1:2,3:2,3,2,5,H,6,"6,11,49,54,64"
+azer,Premier League,Azerbaijan,2024-2025,2025-02-01,14:30,2025-02-01T14:30:00Z,Sumqayit,Araz,0:0,0:0,0,0,0,D,,
+azer,Premier League,Azerbaijan,2024-2025,2025-02-01,12:00,2025-02-01T12:00:00Z,Turan Tovuz,Sabail,1:0,1:1,1,1,2,D,29,"29,82"
+azer,Premier League,Azerbaijan,2024-2025,2025-02-02,15:00,2025-02-02T15:00:00Z,Zira,Qarabag,0:2,3:2,3,2,5,H,20,"20,42,56,67,90"
+azer,Premier League,Azerbaijan,2024-2025,2025-02-09,10:30,2025-02-09T10:30:00Z,Shamakhi,Sumqayit,0:0,1:0,1,0,1,H,60,60
+azer,Premier League,Azerbaijan,2024-2025,2025-02-09,13:00,2025-02-09T13:00:00Z,Sabah FC,Turan Tovuz,0:1,2:1,2,1,3,H,15,"15,50,61"
+azer,Premier League,Azerbaijan,2024-2025,2025-02-10,12:00,2025-02-10T12:00:00Z,Araz,Kapaz,0:0,0:0,0,0,0,D,,
+azer,Premier League,Azerbaijan,2024-2025,2025-02-10,15:00,2025-02-10T15:00:00Z,Zira,Neftci Baku,0:0,1:2,1,2,3,A,88,"88,91,93"
+azer,Premier League,Azerbaijan,2024-2025,2025-02-11,15:00,2025-02-11T15:00:00Z,Qarabag,Sabail,0:0,5:0,5,0,5,H,76,"76,79,85,88,92"
+azer,Premier League,Azerbaijan,2024-2025,2025-02-15,15:00,2025-02-15T15:00:00Z,Sumqayit,Zira,0:2,0:3,0,3,3,A,14,"14,36,65"
+azer,Premier League,Azerbaijan,2024-2025,2025-02-16,15:00,2025-02-16T15:00:00Z,Neftci Baku,Qarabag,0:0,0:1,0,1,1,A,89,89
+azer,Premier League,Azerbaijan,2024-2025,2025-02-16,12:00,2025-02-16T12:00:00Z,Turan Tovuz,Araz,0:0,1:0,1,0,1,H,86,86
+azer,Premier League,Azerbaijan,2024-2025,2025-02-17,15:00,2025-02-17T15:00:00Z,Sabail,Sabah FC,0:0,0:0,0,0,0,D,,
+azer,Premier League,Azerbaijan,2024-2025,2025-02-17,12:00,2025-02-17T12:00:00Z,Kapaz,Shamakhi,0:0,1:1,1,1,2,D,49,"49,55"
+azer,Premier League,Azerbaijan,2024-2025,2025-02-21,15:00,2025-02-21T15:00:00Z,Neftci Baku,Sumqayit,0:0,1:0,1,0,1,H,93,93
+azer,Premier League,Azerbaijan,2024-2025,2025-02-22,12:00,2025-02-22T12:00:00Z,Araz,Sabail,0:0,0:0,0,0,0,D,,
+azer,Premier League,Azerbaijan,2024-2025,2025-02-22,15:00,2025-02-22T15:00:00Z,Qarabag,Sabah FC,1:1,1:1,1,1,2,D,17,"17,35"
+azer,Premier League,Azerbaijan,2024-2025,2025-02-23,10:30,2025-02-23T10:30:00Z,Shamakhi,Turan Tovuz,0:1,0:1,0,1,1,A,30,30
+azer,Premier League,Azerbaijan,2024-2025,2025-02-24,15:00,2025-02-24T15:00:00Z,Zira,Kapaz,0:0,2:0,2,0,2,H,62,"62,93"
+azer,Premier League,Azerbaijan,2024-2025,2025-03-03,13:00,2025-03-03T13:00:00Z,Sabail,Shamakhi,0:1,0:2,0,2,2,A,41,"41,63"
+azer,Premier League,Azerbaijan,2024-2025,2025-03-03,15:30,2025-03-03T15:30:00Z,Sumqayit,Qarabag,0:2,0:2,0,2,2,A,31,"31,38"
+azer,Premier League,Azerbaijan,2024-2025,2025-03-04,13:30,2025-03-04T13:30:00Z,Turan Tovuz,Zira,0:1,0:2,0,2,2,A,5,"5,56"
+azer,Premier League,Azerbaijan,2024-2025,2025-03-04,15:30,2025-03-04T15:30:00Z,Sabah FC,Araz,1:1,2:2,2,2,4,D,7,"7,11,64,72"
+azer,Premier League,Azerbaijan,2024-2025,2025-03-05,13:00,2025-03-05T13:00:00Z,Kapaz,Neftci Baku,0:0,1:0,1,0,1,H,50,50
+azer,Premier League,Azerbaijan,2024-2025,2025-03-08,15:00,2025-03-08T15:00:00Z,Araz,Qarabag,1:1,1:3,1,3,4,A,35,"35,44,77,96"
+azer,Premier League,Azerbaijan,2024-2025,2025-03-09,13:30,2025-03-09T13:30:00Z,Zira,Sabail,0:0,1:0,1,0,1,H,95,95
+azer,Premier League,Azerbaijan,2024-2025,2025-03-09,11:00,2025-03-09T11:00:00Z,Shamakhi,Sabah FC,1:0,1:0,1,0,1,H,31,31
+azer,Premier League,Azerbaijan,2024-2025,2025-03-10,15:30,2025-03-10T15:30:00Z,Neftci Baku,Turan Tovuz,0:0,1:1,1,1,2,D,88,"88,95"
+azer,Premier League,Azerbaijan,2024-2025,2025-03-10,13:00,2025-03-10T13:00:00Z,Sumqayit,Kapaz,1:0,3:0,3,0,3,H,20,"20,51,93"
+azer,Premier League,Azerbaijan,2024-2025,2025-03-14,15:00,2025-03-14T15:00:00Z,Araz,Shamakhi,1:0,1:1,1,1,2,D,39,"39,68"
+azer,Premier League,Azerbaijan,2024-2025,2025-03-15,15:30,2025-03-15T15:30:00Z,Sabah FC,Zira,1:0,1:1,1,1,2,D,34,"34,63"
+azer,Premier League,Azerbaijan,2024-2025,2025-03-15,13:00,2025-03-15T13:00:00Z,Kapaz,Qarabag,0:0,0:0,0,0,0,D,,
+azer,Premier League,Azerbaijan,2024-2025,2025-03-16,14:30,2025-03-16T14:30:00Z,Turan Tovuz,Sumqayit,1:1,1:2,1,2,3,A,8,"8,18,64"
+azer,Premier League,Azerbaijan,2024-2025,2025-03-16,12:00,2025-03-16T12:00:00Z,Sabail,Neftci Baku,1:2,1:2,1,2,3,A,17,"17,29,44"
+azer,Premier League,Azerbaijan,2024-2025,2025-03-28,15:30,2025-03-28T15:30:00Z,Turan Tovuz,Qarabag,1:2,1:4,1,4,5,A,16,"16,30,32,84,91"
+azer,Premier League,Azerbaijan,2024-2025,2025-03-29,15:00,2025-03-29T15:00:00Z,Sumqayit,Sabah FC,1:1,3:3,3,3,6,D,6,"6,18,46,71,77,87"
+azer,Premier League,Azerbaijan,2024-2025,2025-03-29,12:45,2025-03-29T12:45:00Z,Neftci Baku,Araz,1:1,1:1,1,1,2,D,3,"3,7"
+azer,Premier League,Azerbaijan,2024-2025,2025-03-30,14:00,2025-03-30T14:00:00Z,Zira,Shamakhi,0:0,3:0,3,0,3,H,53,"53,71,93"
+azer,Premier League,Azerbaijan,2024-2025,2025-03-30,12:00,2025-03-30T12:00:00Z,Kapaz,Sabail,1:0,1:1,1,1,2,D,41,"41,68"
+azer,Premier League,Azerbaijan,2024-2025,2025-04-05,13:00,2025-04-05T13:00:00Z,Sabail,Turan Tovuz,0:0,0:0,0,0,0,D,,
+azer,Premier League,Azerbaijan,2024-2025,2025-04-06,15:30,2025-04-06T15:30:00Z,Qarabag,Zira,1:0,1:0,1,0,1,H,15,15
+azer,Premier League,Azerbaijan,2024-2025,2025-04-06,13:00,2025-04-06T13:00:00Z,Sabah FC,Kapaz,0:1,0:1,0,1,1,A,41,41
+azer,Premier League,Azerbaijan,2024-2025,2025-04-07,11:30,2025-04-07T11:30:00Z,Shamakhi,Neftci Baku,0:1,0:2,0,2,2,A,42,"42,89"
+azer,Premier League,Azerbaijan,2024-2025,2025-04-07,14:00,2025-04-07T14:00:00Z,Araz,Sumqayit,1:0,2:0,2,0,2,H,21,"21,66"
+azer,Premier League,Azerbaijan,2024-2025,2025-04-11,15:00,2025-04-11T15:00:00Z,Sabail,Qarabag,0:2,1:4,1,4,5,A,17,"17,19,53,65,72"
+azer,Premier League,Azerbaijan,2024-2025,2025-04-12,13:00,2025-04-12T13:00:00Z,Turan Tovuz,Sabah FC,0:1,2:1,2,1,3,H,14,"14,56,57"
+azer,Premier League,Azerbaijan,2024-2025,2025-04-12,15:15,2025-04-12T15:15:00Z,Sumqayit,Shamakhi,1:0,1:2,1,2,3,A,9,"9,57,60"
+azer,Premier League,Azerbaijan,2024-2025,2025-04-13,13:00,2025-04-13T13:00:00Z,Kapaz,Araz,0:0,0:0,0,0,0,D,,
+azer,Premier League,Azerbaijan,2024-2025,2025-04-13,15:15,2025-04-13T15:15:00Z,Neftci Baku,Zira,2:1,2:4,2,4,6,A,9,"9,24,43,61,75,77"
+azer,Premier League,Azerbaijan,2024-2025,2025-04-18,15:00,2025-04-18T15:00:00Z,Araz,Turan Tovuz,0:1,1:1,1,1,2,D,34,"34,53"
+azer,Premier League,Azerbaijan,2024-2025,2025-04-19,16:00,2025-04-19T16:00:00Z,Qarabag,Neftci Baku,3:0,3:0,3,0,3,H,22,"22,40,41"
+azer,Premier League,Azerbaijan,2024-2025,2025-04-19,13:30,2025-04-19T13:30:00Z,Sabah FC,Sabail,1:1,3:2,3,2,5,H,22,"22,31,74,82,93"
+azer,Premier League,Azerbaijan,2024-2025,2025-04-20,15:00,2025-04-20T15:00:00Z,Zira,Sumqayit,2:0,3:1,3,1,4,H,6,"6,46,52,89"
+azer,Premier League,Azerbaijan,2024-2025,2025-04-20,12:30,2025-04-20T12:30:00Z,Shamakhi,Kapaz,1:1,2:1,2,1,3,H,27,"27,35,67"
+azer,Premier League,Azerbaijan,2024-2025,2025-04-25,15:00,2025-04-25T15:00:00Z,Turan Tovuz,Shamakhi,0:0,1:1,1,1,2,D,54,"54,56"
+azer,Premier League,Azerbaijan,2024-2025,2025-04-26,15:00,2025-04-26T15:00:00Z,Kapaz,Zira,0:0,0:1,0,1,1,A,64,64
+azer,Premier League,Azerbaijan,2024-2025,2025-04-27,13:30,2025-04-27T13:30:00Z,Sabail,Araz,0:1,1:1,1,1,2,D,30,"30,76"
+azer,Premier League,Azerbaijan,2024-2025,2025-04-27,16:00,2025-04-27T16:00:00Z,Sabah FC,Qarabag,0:1,1:1,1,1,2,D,42,"42,73"
+azer,Premier League,Azerbaijan,2024-2025,2025-04-28,16:00,2025-04-28T16:00:00Z,Sumqayit,Neftci Baku,1:0,2:2,2,2,4,D,22,"22,52,60,87"
+azer,Premier League,Azerbaijan,2024-2025,2025-05-02,16:00,2025-05-02T16:00:00Z,Zira,Turan Tovuz,0:0,1:0,1,0,1,H,48,48
+azer,Premier League,Azerbaijan,2024-2025,2025-05-03,13:00,2025-05-03T13:00:00Z,Shamakhi,Sabail,1:0,1:1,1,1,2,D,33,"33,67"
+azer,Premier League,Azerbaijan,2024-2025,2025-05-03,15:30,2025-05-03T15:30:00Z,Araz,Sabah FC,1:1,1:1,1,1,2,D,20,"20,43"
+azer,Premier League,Azerbaijan,2024-2025,2025-05-04,14:00,2025-05-04T14:00:00Z,Qarabag,Sumqayit,0:0,2:0,2,0,2,H,59,"59,82"
+azer,Premier League,Azerbaijan,2024-2025,2025-05-04,16:00,2025-05-04T16:00:00Z,Neftci Baku,Kapaz,1:0,2:2,2,2,4,D,24,"24,50,62,93"
+azer,Premier League,Azerbaijan,2024-2025,2025-05-09,15:00,2025-05-09T15:00:00Z,Sabah FC,Shamakhi,1:1,3:1,3,1,4,H,12,"12,26,72,93"
+azer,Premier League,Azerbaijan,2024-2025,2025-05-10,15:30,2025-05-10T15:30:00Z,Turan Tovuz,Neftci Baku,1:2,1:2,1,2,3,A,10,"10,16,33"
+azer,Premier League,Azerbaijan,2024-2025,2025-05-10,13:00,2025-05-10T13:00:00Z,Sabail,Zira,0:0,0:1,0,1,1,A,91,91
+azer,Premier League,Azerbaijan,2024-2025,2025-05-11,14:00,2025-05-11T14:00:00Z,Kapaz,Sumqayit,1:0,1:0,1,0,1,H,11,11
+azer,Premier League,Azerbaijan,2024-2025,2025-05-11,16:00,2025-05-11T16:00:00Z,Qarabag,Araz,1:0,2:0,2,0,2,H,32,"32,59"
+azer,Premier League,Azerbaijan,2024-2025,2025-05-17,13:00,2025-05-17T13:00:00Z,Shamakhi,Araz,0:1,0:1,0,1,1,A,44,44
+azer,Premier League,Azerbaijan,2024-2025,2025-05-17,13:00,2025-05-17T13:00:00Z,Sumqayit,Turan Tovuz,0:1,0:1,0,1,1,A,30,30
+azer,Premier League,Azerbaijan,2024-2025,2025-05-17,13:00,2025-05-17T13:00:00Z,Zira,Sabah FC,1:0,1:1,1,1,2,D,26,"26,68"
+azer,Premier League,Azerbaijan,2024-2025,2025-05-18,13:00,2025-05-18T13:00:00Z,Neftci Baku,Sabail,2:0,3:0,3,0,3,H,1,"1,25,79"
+azer,Premier League,Azerbaijan,2024-2025,2025-05-18,15:00,2025-05-18T15:00:00Z,Qarabag,Kapaz,1:0,3:0,3,0,3,H,31,"31,72,82"
+azer,Premier League,Azerbaijan,2024-2025,2025-05-23,15:30,2025-05-23T15:30:00Z,Sabail,Sumqayit,1:1,1:4,1,4,5,A,21,"21,28,59,79,91"
+azer,Premier League,Azerbaijan,2024-2025,2025-05-24,13:00,2025-05-24T13:00:00Z,Shamakhi,Qarabag,0:0,0:1,0,1,1,A,86,86
+azer,Premier League,Azerbaijan,2024-2025,2025-05-24,15:30,2025-05-24T15:30:00Z,Sabah FC,Neftci Baku,0:0,1:0,1,0,1,H,64,64
+azer,Premier League,Azerbaijan,2024-2025,2025-05-25,15:30,2025-05-25T15:30:00Z,Araz,Zira,0:0,0:1,0,1,1,A,58,58
+azer,Premier League,Azerbaijan,2024-2025,2025-05-25,13:00,2025-05-25T13:00:00Z,Turan Tovuz,Kapaz,4:0,4:0,4,0,4,H,10,"10,23,42,44"
+azer,Premier League,Azerbaijan,2025-2026,2025-08-15,13:00,2025-08-15T13:00:00Z,Karvan,Gabala,0:0,1:1,1,1,2,D,54,"54,78"
+azer,Premier League,Azerbaijan,2025-2026,2025-08-16,16:00,2025-08-16T16:00:00Z,Neftci Baku,Shamakhi,1:1,1:1,1,1,2,D,23,"23,47"
+azer,Premier League,Azerbaijan,2025-2026,2025-08-16,13:00,2025-08-16T13:00:00Z,Imisli FK,Turan Tovuz,0:0,0:1,0,1,1,A,99,99
+azer,Premier League,Azerbaijan,2025-2026,2025-08-17,16:30,2025-08-17T16:30:00Z,Sumqayit,Kapaz,3:0,3:0,3,0,3,H,14,"14,26,37"
+azer,Premier League,Azerbaijan,2025-2026,2025-08-19,16:00,2025-08-19T16:00:00Z,Zira,Araz,1:0,1:1,1,1,2,D,46,"46,65"
+azer,Premier League,Azerbaijan,2025-2026,2025-08-22,15:30,2025-08-22T15:30:00Z,Qarabag,Sumqayit,0:0,0:1,0,1,1,A,72,72
+azer,Premier League,Azerbaijan,2025-2026,2025-08-22,13:00,2025-08-22T13:00:00Z,Imisli FK,Neftci Baku,0:0,0:0,0,0,0,D,,
+azer,Premier League,Azerbaijan,2025-2026,2025-08-23,15:00,2025-08-23T15:00:00Z,Kapaz,Karvan,0:1,2:3,2,3,5,A,38,"38,52,77,89,95"
+azer,Premier League,Azerbaijan,2025-2026,2025-08-24,15:30,2025-08-24T15:30:00Z,Turan Tovuz,Araz,0:1,1:2,1,2,3,A,38,"38,52,77"
+azer,Premier League,Azerbaijan,2025-2026,2025-08-24,13:00,2025-08-24T13:00:00Z,Shamakhi,Sabah FC,0:1,1:2,1,2,3,A,1,"1,58,76"
+azer,Premier League,Azerbaijan,2025-2026,2025-08-25,15:00,2025-08-25T15:00:00Z,Gabala,Zira,1:2,1:2,1,2,3,A,17,"17,32,46"
+azer,Premier League,Azerbaijan,2025-2026,2025-08-29,14:30,2025-08-29T14:30:00Z,Sumqayit,Shamakhi,0:0,1:1,1,1,2,D,63,"63,76"
+azer,Premier League,Azerbaijan,2025-2026,2025-08-29,16:30,2025-08-29T16:30:00Z,Neftci Baku,Turan Tovuz,0:1,0:1,0,1,1,A,6,6
+azer,Premier League,Azerbaijan,2025-2026,2025-08-30,16:30,2025-08-30T16:30:00Z,Araz,Gabala,2:1,2:1,2,1,3,H,9,"9,30,33"
+azer,Premier League,Azerbaijan,2025-2026,2025-08-30,14:00,2025-08-30T14:00:00Z,Zira,Kapaz,3:0,5:0,5,0,5,H,13,"13,32,37,71,83"
+azer,Premier League,Azerbaijan,2025-2026,2025-08-31,15:30,2025-08-31T15:30:00Z,Sabah FC,Imisli FK,0:0,0:1,0,1,1,A,68,68
+azer,Premier League,Azerbaijan,2025-2026,2025-08-31,13:00,2025-08-31T13:00:00Z,Karvan,Qarabag,0:1,0:2,0,2,2,A,11,"11,73"
+azer,Premier League,Azerbaijan,2025-2026,2025-09-12,16:00,2025-09-12T16:00:00Z,Qarabag,Zira,0:1,1:1,1,1,2,D,39,"39,81"
+azer,Premier League,Azerbaijan,2025-2026,2025-09-12,13:45,2025-09-12T13:45:00Z,Kapaz,Araz,0:0,0:2,0,2,2,A,65,"65,86"
+azer,Premier League,Azerbaijan,2025-2026,2025-09-13,15:00,2025-09-13T15:00:00Z,Turan Tovuz,Gabala,0:0,1:0,1,0,1,H,54,54
+azer,Premier League,Azerbaijan,2025-2026,2025-09-13,,,Imisli FK,Sumqayit,,0:3,0,3,3,A,,
+azer,Premier League,Azerbaijan,2025-2026,2025-09-14,15:00,2025-09-14T15:00:00Z,Neftci Baku,Sabah FC,0:0,0:0,0,0,0,D,,
+azer,Premier League,Azerbaijan,2025-2026,2025-09-14,12:30,2025-09-14T12:30:00Z,Shamakhi,Karvan,2:0,3:0,3,0,3,H,38,"38,45,71"
+azer,Premier League,Azerbaijan,2025-2026,2025-09-19,12:00,2025-09-19T12:00:00Z,Karvan,Imisli FK,0:2,0:3,0,3,3,A,13,"13,15,80"
+azer,Premier League,Azerbaijan,2025-2026,2025-09-19,14:30,2025-09-19T14:30:00Z,Zira,Shamakhi,0:1,2:1,2,1,3,H,25,"25,83,87"
+azer,Premier League,Azerbaijan,2025-2026,2025-09-20,15:30,2025-09-20T15:30:00Z,Sabah FC,Turan Tovuz,0:0,2:0,2,0,2,H,56,"56,96"
+azer,Premier League,Azerbaijan,2025-2026,2025-09-20,13:00,2025-09-20T13:00:00Z,Gabala,Kapaz,1:0,3:0,3,0,3,H,44,"44,59,67"
+azer,Premier League,Azerbaijan,2025-2026,2025-09-21,13:00,2025-09-21T13:00:00Z,Araz,Qarabag,0:2,0:5,0,5,5,A,4,"4,28,52,65,86"
+azer,Premier League,Azerbaijan,2025-2026,2025-09-21,15:30,2025-09-21T15:30:00Z,Sumqayit,Neftci Baku,0:0,0:2,0,2,2,A,79,"79,92"
+azer,Premier League,Azerbaijan,2025-2026,2025-09-26,15:00,2025-09-26T15:00:00Z,Qarabag,Gabala,1:0,2:0,2,0,2,H,16,"16,93"
+azer,Premier League,Azerbaijan,2025-2026,2025-09-26,11:30,2025-09-26T11:30:00Z,Imisli FK,Zira,1:0,1:1,1,1,2,D,26,"26,80"
+azer,Premier League,Azerbaijan,2025-2026,2025-09-27,11:30,2025-09-27T11:30:00Z,Shamakhi,Araz,1:0,1:1,1,1,2,D,28,"28,73"
+azer,Premier League,Azerbaijan,2025-2026,2025-09-27,15:00,2025-09-27T15:00:00Z,Neftci Baku,Karvan,0:0,0:0,0,0,0,D,,
+azer,Premier League,Azerbaijan,2025-2026,2025-09-28,15:00,2025-09-28T15:00:00Z,Sabah FC,Sumqayit,1:1,1:1,1,1,2,D,26,"26,35"
+azer,Premier League,Azerbaijan,2025-2026,2025-09-28,12:30,2025-09-28T12:30:00Z,Turan Tovuz,Kapaz,2:0,3:0,3,0,3,H,33,"33,35,46"
+azer,Premier League,Azerbaijan,2025-2026,2025-10-03,13:00,2025-10-03T13:00:00Z,Araz,Imisli FK,1:0,2:0,2,0,2,H,33,"33,95"
+azer,Premier League,Azerbaijan,2025-2026,2025-10-03,15:30,2025-10-03T15:30:00Z,Zira,Neftci Baku,1:0,2:2,2,2,4,D,28,"28,66,88,95"
+azer,Premier League,Azerbaijan,2025-2026,2025-10-04,13:00,2025-10-04T13:00:00Z,Qarabag,Kapaz,1:0,1:0,1,0,1,H,38,38
+azer,Premier League,Azerbaijan,2025-2026,2025-10-04,15:30,2025-10-04T15:30:00Z,Sumqayit,Turan Tovuz,0:1,0:3,0,3,3,A,35,"35,59,93"
+azer,Premier League,Azerbaijan,2025-2026,2025-10-05,11:00,2025-10-05T11:00:00Z,Karvan,Sabah FC,0:2,0:2,0,2,2,A,31,"31,37"
+azer,Premier League,Azerbaijan,2025-2026,2025-10-05,13:30,2025-10-05T13:30:00Z,Gabala,Shamakhi,0:1,0:1,0,1,1,A,8,8
+azer,Premier League,Azerbaijan,2025-2026,2025-10-17,15:00,2025-10-17T15:00:00Z,Turan Tovuz,Qarabag,1:0,1:2,1,2,3,A,40,"40,55,63"
+azer,Premier League,Azerbaijan,2025-2026,2025-10-17,10:30,2025-10-17T10:30:00Z,Shamakhi,Kapaz,1:2,1:4,1,4,5,A,11,"11,34,39,67,86"
+azer,Premier League,Azerbaijan,2025-2026,2025-10-18,14:00,2025-10-18T14:00:00Z,Sumqayit,Karvan,1:1,4:1,4,1,5,H,12,"12,44,54,59,65"
+azer,Premier League,Azerbaijan,2025-2026,2025-10-18,10:30,2025-10-18T10:30:00Z,Imisli FK,Gabala,0:1,2:2,2,2,4,D,43,"43,47,74,80"
+azer,Premier League,Azerbaijan,2025-2026,2025-10-19,12:00,2025-10-19T12:00:00Z,Sabah FC,Zira,2:0,3:0,3,0,3,H,42,"42,47,75"
+azer,Premier League,Azerbaijan,2025-2026,2025-10-19,14:30,2025-10-19T14:30:00Z,Neftci Baku,Araz,1:1,2:2,2,2,4,D,19,"19,36,47,55"
+azer,Premier League,Azerbaijan,2025-2026,2025-10-24,13:00,2025-10-24T13:00:00Z,Kapaz,Imisli FK,0:1,0:3,0,3,3,A,48,"48,60,85"
+azer,Premier League,Azerbaijan,2025-2026,2025-10-24,10:30,2025-10-24T10:30:00Z,Karvan,Turan Tovuz,0:0,1:2,1,2,3,A,69,"69,71,77"
+azer,Premier League,Azerbaijan,2025-2026,2025-10-25,12:00,2025-10-25T12:00:00Z,Araz,Sabah FC,0:0,2:2,2,2,4,D,55,"55,59,73,99"
+azer,Premier League,Azerbaijan,2025-2026,2025-10-25,14:30,2025-10-25T14:30:00Z,Zira,Sumqayit,1:0,1:0,1,0,1,H,37,37
+azer,Premier League,Azerbaijan,2025-2026,2025-10-26,14:30,2025-10-26T14:30:00Z,Qarabag,Shamakhi,0:0,0:0,0,0,0,D,,
+azer,Premier League,Azerbaijan,2025-2026,2025-10-26,12:00,2025-10-26T12:00:00Z,Gabala,Neftci Baku,0:0,0:2,0,2,2,A,71,"71,81"
+azer,Premier League,Azerbaijan,2025-2026,2025-10-31,13:00,2025-10-31T13:00:00Z,Qarabag,Imisli FK,0:0,2:0,2,0,2,H,52,"52,82"
+azer,Premier League,Azerbaijan,2025-2026,2025-11-01,13:00,2025-11-01T13:00:00Z,Neftci Baku,Kapaz,2:0,5:1,5,1,6,H,18,"18,23,74,78,87,91"
+azer,Premier League,Azerbaijan,2025-2026,2025-11-01,10:00,2025-11-01T10:00:00Z,Karvan,Zira,1:0,2:3,2,3,5,A,29,"29,57,62,74,87"
+azer,Premier League,Azerbaijan,2025-2026,2025-11-02,14:30,2025-11-02T14:30:00Z,Sumqayit,Araz,1:1,3:2,3,2,5,H,17,"17,41,51,69,78"
+azer,Premier League,Azerbaijan,2025-2026,2025-11-02,12:00,2025-11-02T12:00:00Z,Turan Tovuz,Shamakhi,1:1,2:1,2,1,3,H,45,"45,47,49"
+azer,Premier League,Azerbaijan,2025-2026,2025-11-03,15:30,2025-11-03T15:30:00Z,Sabah FC,Gabala,1:0,1:0,1,0,1,H,28,28
+azer,Premier League,Azerbaijan,2025-2026,2025-11-07,12:44,2025-11-07T12:44:00Z,Gabala,Sumqayit,0:0,0:2,0,2,2,A,55,"55,82"
+azer,Premier League,Azerbaijan,2025-2026,2025-11-07,09:44,2025-11-07T09:44:00Z,Shamakhi,Imisli FK,0:0,1:0,1,0,1,H,78,78
+azer,Premier League,Azerbaijan,2025-2026,2025-11-08,14:44,2025-11-08T14:44:00Z,Zira,Turan Tovuz,0:0,0:0,0,0,0,D,,
+azer,Premier League,Azerbaijan,2025-2026,2025-11-08,11:44,2025-11-08T11:44:00Z,Araz,Karvan,0:1,2:1,2,1,3,H,17,"17,65,92"
+azer,Premier League,Azerbaijan,2025-2026,2025-11-09,11:44,2025-11-09T11:44:00Z,Kapaz,Sabah FC,1:2,1:3,1,3,4,A,22,"22,28,50,54"
+azer,Premier League,Azerbaijan,2025-2026,2025-11-09,14:44,2025-11-09T14:44:00Z,Qarabag,Neftci Baku,0:0,2:0,2,0,2,H,50,"50,84"
+azer,Premier League,Azerbaijan,2025-2026,2025-11-21,15:00,2025-11-21T15:00:00Z,Sumqayit,Qarabag,1:2,2:4,2,4,6,A,6,"6,31,42,63,84,93"
+azer,Premier League,Azerbaijan,2025-2026,2025-11-21,10:00,2025-11-21T10:00:00Z,Karvan,Kapaz,1:1,1:2,1,2,3,A,14,"14,31,76"
+azer,Premier League,Azerbaijan,2025-2026,2025-11-22,13:30,2025-11-22T13:30:00Z,Zira,Gabala,1:0,1:0,1,0,1,H,48,48
+azer,Premier League,Azerbaijan,2025-2026,2025-11-22,11:00,2025-11-22T11:00:00Z,Araz,Turan Tovuz,1:0,1:1,1,1,2,D,21,"21,79"
+azer,Premier League,Azerbaijan,2025-2026,2025-11-23,13:30,2025-11-23T13:30:00Z,Neftci Baku,Imisli FK,1:1,2:3,2,3,5,A,11,"11,13,60,64,88"
+azer,Premier League,Azerbaijan,2025-2026,2025-11-23,11:00,2025-11-23T11:00:00Z,Sabah FC,Shamakhi,0:0,0:0,0,0,0,D,,
+azer,Premier League,Azerbaijan,2025-2026,2025-11-28,14:30,2025-11-28T14:30:00Z,Turan Tovuz,Neftci Baku,0:0,0:0,0,0,0,D,,
+azer,Premier League,Azerbaijan,2025-2026,2025-11-28,10:00,2025-11-28T10:00:00Z,Kapaz,Zira,0:0,0:2,0,2,2,A,62,"62,84"
+azer,Premier League,Azerbaijan,2025-2026,2025-11-29,13:00,2025-11-29T13:00:00Z,Qarabag,Karvan,0:0,2:0,2,0,2,H,79,"79,89"
+azer,Premier League,Azerbaijan,2025-2026,2025-11-29,10:30,2025-11-29T10:30:00Z,Imisli FK,Sabah FC,0:0,0:3,0,3,3,A,54,"54,60,93"
+azer,Premier League,Azerbaijan,2025-2026,2025-11-30,10:00,2025-11-30T10:00:00Z,Shamakhi,Sumqayit,0:0,1:2,1,2,3,A,70,"70,88,91"
+azer,Premier League,Azerbaijan,2025-2026,2025-11-30,12:30,2025-11-30T12:30:00Z,Gabala,Araz,1:1,2:1,2,1,3,H,15,"15,34,59"
+azer,Premier League,Azerbaijan,2025-2026,2025-12-06,13:00,2025-12-06T13:00:00Z,Zira,Qarabag,1:1,1:1,1,1,2,D,31,"31,44"
+azer,Premier League,Azerbaijan,2025-2026,2025-12-07,10:00,2025-12-07T10:00:00Z,Karvan,Shamakhi,0:0,0:3,0,3,3,A,59,"59,70,82"
+azer,Premier League,Azerbaijan,2025-2026,2025-12-08,16:00,2025-12-08T16:00:00Z,Sabah FC,Neftci Baku,0:0,2:0,2,0,2,H,58,"58,77"
+azer,Premier League,Azerbaijan,2025-2026,2025-12-09,13:00,2025-12-09T13:00:00Z,Araz,Kapaz,1:0,2:0,2,0,2,H,38,"38,64"
+azer,Premier League,Azerbaijan,2025-2026,2025-12-09,15:30,2025-12-09T15:30:00Z,Sumqayit,Imisli FK,0:0,1:0,1,0,1,H,82,82
+azer,Premier League,Azerbaijan,2025-2026,2025-12-13,12:30,2025-12-13T12:30:00Z,Turan Tovuz,Sabah FC,0:1,1:3,1,3,4,A,31,"31,68,79,82"
+azer,Premier League,Azerbaijan,2025-2026,2025-12-13,10:00,2025-12-13T10:00:00Z,Shamakhi,Zira,0:1,2:1,2,1,3,H,8,"8,54,62"
+azer,Premier League,Azerbaijan,2025-2026,2025-12-14,13:30,2025-12-14T13:30:00Z,Qarabag,Araz,2:0,5:1,5,1,6,H,31,"31,41,57,72,76,94"
+azer,Premier League,Azerbaijan,2025-2026,2025-12-14,10:00,2025-12-14T10:00:00Z,Kapaz,Gabala,0:0,1:0,1,0,1,H,54,54
+azer,Premier League,Azerbaijan,2025-2026,2025-12-15,10:00,2025-12-15T10:00:00Z,Imisli FK,Karvan,1:1,1:1,1,1,2,D,29,"29,39"
+azer,Premier League,Azerbaijan,2025-2026,2025-12-15,15:00,2025-12-15T15:00:00Z,Neftci Baku,Sumqayit,1:0,2:2,2,2,4,D,34,"34,49,74,81"
+azer,Premier League,Azerbaijan,2025-2026,2025-12-18,15:30,2025-12-18T15:30:00Z,Sabah FC,Qarabag,0:1,2:1,2,1,3,H,9,"9,52,88"
+azer,Premier League,Azerbaijan,2025-2026,2025-12-19,10:00,2025-12-19T10:00:00Z,Kapaz,Turan Tovuz,0:1,0:2,0,2,2,A,6,"6,47"
+azer,Premier League,Azerbaijan,2025-2026,2025-12-20,10:00,2025-12-20T10:00:00Z,Karvan,Neftci Baku,1:0,1:2,1,2,3,A,54,"54,61,97"
+azer,Premier League,Azerbaijan,2025-2026,2025-12-20,12:30,2025-12-20T12:30:00Z,Zira,Imisli FK,0:0,0:0,0,0,0,D,,
+azer,Premier League,Azerbaijan,2025-2026,2025-12-21,13:30,2025-12-21T13:30:00Z,Araz,Shamakhi,0:0,2:0,2,0,2,H,54,"54,87"
+azer,Premier League,Azerbaijan,2025-2026,2025-12-21,11:00,2025-12-21T11:00:00Z,Gabala,Qarabag,1:1,1:2,1,2,3,A,6,"6,27,79"
+azer,Premier League,Azerbaijan,2025-2026,2025-12-22,15:30,2025-12-22T15:30:00Z,Sumqayit,Sabah FC,0:1,1:3,1,3,4,A,27,"27,50,62,66"
+azer,Premier League,Azerbaijan,2025-2026,2026-01-23,15:00,2026-01-23T15:00:00Z,Neftci Baku,Zira,0:0,0:0,0,0,0,D,,
+azer,Premier League,Azerbaijan,2025-2026,2026-01-23,10:30,2026-01-23T10:30:00Z,Imisli FK,Araz,1:1,2:2,2,2,4,D,5,"5,14,84,91"
+azer,Premier League,Azerbaijan,2025-2026,2026-01-24,10:00,2026-01-24T10:00:00Z,Shamakhi,Gabala,0:1,0:4,0,4,4,A,45,"45,47,81,94"
+azer,Premier League,Azerbaijan,2025-2026,2026-01-24,12:30,2026-01-24T12:30:00Z,Qarabag,Kapaz,0:1,0:2,0,2,2,A,24,"24,55"
+azer,Premier League,Azerbaijan,2025-2026,2026-01-25,12:00,2026-01-25T12:00:00Z,Turan Tovuz,Sumqayit,1:0,2:1,2,1,3,H,13,"13,61,69"
+azer,Premier League,Azerbaijan,2025-2026,2026-01-25,14:30,2026-01-25T14:30:00Z,Sabah FC,Karvan,3:0,4:1,4,1,5,H,11,"11,22,32,83,84"
+azer,Premier League,Azerbaijan,2025-2026,2026-01-30,10:30,2026-01-30T10:30:00Z,Karvan,Sumqayit,0:2,0:2,0,2,2,A,20,"20,33"
+azer,Premier League,Azerbaijan,2025-2026,2026-01-30,13:00,2026-01-30T13:00:00Z,Gabala,Imisli FK,2:1,3:2,3,2,5,H,7,"7,27,46,60,87"
+azer,Premier League,Azerbaijan,2025-2026,2026-01-31,13:00,2026-01-31T13:00:00Z,Zira,Sabah FC,0:3,1:3,1,3,4,A,10,"10,22,27,83"
+azer,Premier League,Azerbaijan,2025-2026,2026-01-31,10:30,2026-01-31T10:30:00Z,Kapaz,Shamakhi,0:2,0:2,0,2,2,A,12,"12,46"
+azer,Premier League,Azerbaijan,2025-2026,2026-02-01,12:00,2026-02-01T12:00:00Z,Araz,Neftci Baku,0:2,0:4,0,4,4,A,4,"4,40,84,92"
+azer,Premier League,Azerbaijan,2025-2026,2026-02-01,14:30,2026-02-01T14:30:00Z,Qarabag,Turan Tovuz,1:0,1:0,1,0,1,H,41,41
+azer,Premier League,Azerbaijan,2025-2026,2026-02-08,12:00,2026-02-08T12:00:00Z,Sabah FC,Araz,3:0,4:1,4,1,5,H,9,"9,11,16,68,86"
+azer,Premier League,Azerbaijan,2025-2026,2026-02-08,14:30,2026-02-08T14:30:00Z,Sumqayit,Zira,1:2,2:3,2,3,5,A,24,"24,27,36,50,89"
+azer,Premier League,Azerbaijan,2025-2026,2026-02-09,14:30,2026-02-09T14:30:00Z,Turan Tovuz,Karvan,1:0,1:0,1,0,1,H,15,15
+azer,Premier League,Azerbaijan,2025-2026,2026-02-09,10:30,2026-02-09T10:30:00Z,Imisli FK,Kapaz,0:0,0:0,0,0,0,D,,
+azer,Premier League,Azerbaijan,2025-2026,2026-02-10,15:00,2026-02-10T15:00:00Z,Neftci Baku,Gabala,1:0,1:0,1,0,1,H,12,12
+azer,Premier League,Azerbaijan,2025-2026,2026-02-10,10:30,2026-02-10T10:30:00Z,Shamakhi,Qarabag,1:1,1:2,1,2,3,A,14,"14,18,94"
+azer,Premier League,Azerbaijan,2025-2026,2026-02-14,13:00,2026-02-14T13:00:00Z,Zira,Karvan,1:0,1:0,1,0,1,H,20,20
+azer,Premier League,Azerbaijan,2025-2026,2026-02-14,14:00,2026-02-14T14:00:00Z,Imisli FK,Qarabag,0:0,0:1,0,1,1,A,79,79
+azer,Premier League,Azerbaijan,2025-2026,2026-02-15,13:00,2026-02-15T13:00:00Z,Araz,Sumqayit,1:0,1:0,1,0,1,H,50,50
+azer,Premier League,Azerbaijan,2025-2026,2026-02-15,10:30,2026-02-15T10:30:00Z,Kapaz,Neftci Baku,1:3,1:3,1,3,4,A,27,"27,35,38,40"
+azer,Premier League,Azerbaijan,2025-2026,2026-02-16,10:30,2026-02-16T10:30:00Z,Shamakhi,Turan Tovuz,0:0,0:0,0,0,0,D,,
+azer,Premier League,Azerbaijan,2025-2026,2026-02-16,13:00,2026-02-16T13:00:00Z,Gabala,Sabah FC,0:0,0:1,0,1,1,A,54,54
+azer,Premier League,Azerbaijan,2025-2026,2026-02-20,13:00,2026-02-20T13:00:00Z,Turan Tovuz,Zira,2:0,2:0,2,0,2,H,11,"11,18"
+azer,Premier League,Azerbaijan,2025-2026,2026-02-20,15:30,2026-02-20T15:30:00Z,Sumqayit,Gabala,0:0,0:0,0,0,0,D,,
+azer,Premier League,Azerbaijan,2025-2026,2026-02-21,10:30,2026-02-21T10:30:00Z,Karvan,Araz,0:1,0:2,0,2,2,A,32,"32,50"
+azer,Premier League,Azerbaijan,2025-2026,2026-02-22,10:30,2026-02-22T10:30:00Z,Imisli FK,Shamakhi,0:0,0:0,0,0,0,D,,
+azer,Premier League,Azerbaijan,2025-2026,2026-02-22,13:00,2026-02-22T13:00:00Z,Sabah FC,Kapaz,0:0,1:0,1,0,1,H,87,87
+azer,Premier League,Azerbaijan,2025-2026,2026-02-24,11:00,2026-02-24T11:00:00Z,Gabala,Turan Tovuz,0:2,0:3,0,3,3,A,9,"9,18,47"
+azer,Premier League,Azerbaijan,2025-2026,2026-02-27,10:30,2026-02-27T10:30:00Z,Kapaz,Sumqayit,3:0,3:0,3,0,3,H,2,"2,19,40"
+azer,Premier League,Azerbaijan,2025-2026,2026-02-27,14:00,2026-02-27T14:00:00Z,Araz,Zira,0:0,0:1,0,1,1,A,67,67
+azer,Premier League,Azerbaijan,2025-2026,2026-02-28,10:30,2026-02-28T10:30:00Z,Shamakhi,Neftci Baku,0:0,2:2,2,2,4,D,60,"60,75,91,98"
+azer,Premier League,Azerbaijan,2025-2026,2026-02-28,13:00,2026-02-28T13:00:00Z,Gabala,Karvan,1:1,1:1,1,1,2,D,26,"26,36"
+azer,Premier League,Azerbaijan,2025-2026,2026-03-01,12:30,2026-03-01T12:30:00Z,Turan Tovuz,Imisli FK,0:0,0:0,0,0,0,D,,
+azer,Premier League,Azerbaijan,2025-2026,2026-03-01,15:00,2026-03-01T15:00:00Z,Qarabag,Sabah FC,0:1,3:3,3,3,6,D,13,"13,54,60,73,79,84"
+azer,Premier League,Azerbaijan,2025-2026,2026-03-07,11:00,2026-03-07T11:00:00Z,Karvan,Sumqayit,0:0,1:1,1,1,2,D,51,"51,94"
+azer,Premier League,Azerbaijan,2025-2026,2026-03-08,15:15,2026-03-08T15:15:00Z,Qarabag,Araz,3:0,6:0,6,0,6,H,15,"15,33,36,64,83,89"
+azer,Premier League,Azerbaijan,2025-2026,2026-03-08,11:00,2026-03-08T11:00:00Z,Shamakhi,Imisli FK,0:0,0:0,0,0,0,D,,
+azer,Premier League,Azerbaijan,2025-2026,2026-03-09,16:30,2026-03-09T16:30:00Z,Neftci Baku,Turan Tovuz,0:0,0:1,0,1,1,A,56,56
+azer,Premier League,Azerbaijan,2025-2026,2026-03-09,14:30,2026-03-09T14:30:00Z,Zira,Kapaz,1:1,2:2,2,2,4,D,5,"5,32,51,97"
+azer,Premier League,Azerbaijan,2025-2026,2026-03-10,15:15,2026-03-10T15:15:00Z,Sabah FC,Gabala,4:0,7:1,7,1,8,H,11,"11,24,33,40,53,63,77,87"
+azer,Premier League,Azerbaijan,2025-2026,2026-03-13,16:30,2026-03-13T16:30:00Z,Sumqayit,Shamakhi,0:0,0:1,0,1,1,A,78,78
+azer,Premier League,Azerbaijan,2025-2026,2026-03-13,14:30,2026-03-13T14:30:00Z,Araz,Karvan,2:0,2:1,2,1,3,H,38,"38,40,51"
+azer,Premier League,Azerbaijan,2025-2026,2026-03-14,11:00,2026-03-14T11:00:00Z,Imisli FK,Sabah FC,0:3,0:5,0,5,5,A,11,"11,14,35,49,73"
+azer,Premier League,Azerbaijan,2025-2026,2026-03-14,15:15,2026-03-14T15:15:00Z,Zira,Qarabag,0:1,1:3,1,3,4,A,22,"22,55,70,72"
+azer,Premier League,Azerbaijan,2025-2026,2026-03-15,14:00,2026-03-15T14:00:00Z,Gabala,Neftci Baku,1:1,1:3,1,3,4,A,19,"19,22,69,77"
+azer,Premier League,Azerbaijan,2025-2026,2026-03-15,11:00,2026-03-15T11:00:00Z,Kapaz,Turan Tovuz,0:0,1:1,1,1,2,D,55,"55,61"
+azer,Premier League,Azerbaijan,2025-2026,2026-03-18,11:00,2026-03-18T11:00:00Z,Shamakhi,Araz,0:0,0:1,0,1,1,A,56,56
+azer,Premier League,Azerbaijan,2025-2026,2026-03-19,15:15,2026-03-19T15:15:00Z,Sabah FC,Sumqayit,1:0,3:1,3,1,4,H,24,"24,49,71,92"
+azer,Premier League,Azerbaijan,2025-2026,2026-03-19,11:00,2026-03-19T11:00:00Z,Karvan,Zira,0:0,0:1,0,1,1,A,79,79
+azer,Premier League,Azerbaijan,2025-2026,2026-03-20,15:15,2026-03-20T15:15:00Z,Neftci Baku,Imisli FK,3:0,6:0,6,0,6,H,12,"12,15,19,51,55,60"
+azer,Premier League,Azerbaijan,2025-2026,2026-03-20,11:00,2026-03-20T11:00:00Z,Kapaz,Qarabag,1:0,1:0,1,0,1,H,46,46
+azer,Premier League,Azerbaijan,2025-2026,2026-03-21,12:00,2026-03-21T12:00:00Z,Turan Tovuz,Gabala,1:1,3:2,3,2,5,H,3,"3,27,49,59,96"
+azer,Premier League,Azerbaijan,2025-2026,2026-04-05,14:00,2026-04-05T14:00:00Z,Sumqayit,Neftci Baku,0:1,1:3,1,3,4,A,36,"36,53,65,89"
+azer,Premier League,Azerbaijan,2025-2026,2026-04-05,11:30,2026-04-05T11:30:00Z,Kapaz,Gabala,0:0,0:2,0,2,2,A,74,"74,90"
+azer,Premier League,Azerbaijan,2025-2026,2026-04-06,15:00,2026-04-06T15:00:00Z,Qarabag,Karvan,5:0,7:0,7,0,7,H,23,"23,31,40,43,45,48,64"
+azer,Premier League,Azerbaijan,2025-2026,2026-04-07,15:30,2026-04-07T15:30:00Z,Araz,Sabah FC,2:2,2:4,2,4,6,A,7,"7,14,26,37,63,81"
+azer,Premier League,Azerbaijan,2025-2026,2026-04-07,13:15,2026-04-07T13:15:00Z,Zira,Shamakhi,0:0,1:1,1,1,2,D,69,"69,92"
+azer,Premier League,Azerbaijan,2025-2026,2026-04-07,11:00,2026-04-07T11:00:00Z,Imisli FK,Turan Tovuz,1:0,1:1,1,1,2,D,45,"45,53"
+azer,Premier League,Azerbaijan,2025-2026,2026-04-10,11:30,2026-04-10T11:30:00Z,Karvan,Kapaz,2:0,4:1,4,1,5,H,38,"38,46,48,65,94"
+azer,Premier League,Azerbaijan,2025-2026,2026-04-11,11:30,2026-04-11T11:30:00Z,Shamakhi,Qarabag,0:0,0:0,0,0,0,D,,
+azer,Premier League,Azerbaijan,2025-2026,2026-04-11,16:00,2026-04-11T16:00:00Z,Neftci Baku,Araz,1:0,2:1,2,1,3,H,32,"32,57,65"
+azer,Premier League,Azerbaijan,2025-2026,2026-04-11,14:00,2026-04-11T14:00:00Z,Sabah FC,Zira,1:2,2:2,2,2,4,D,16,"16,32,41,51"
+azer,Premier League,Azerbaijan,2025-2026,2026-04-12,14:00,2026-04-12T14:00:00Z,Turan Tovuz,Sumqayit,1:0,2:1,2,1,3,H,9,"9,50,64"
+azer,Premier League,Azerbaijan,2025-2026,2026-04-12,11:30,2026-04-12T11:30:00Z,Gabala,Imisli FK,0:1,0:1,0,1,1,A,45,45
+azer,Premier League,Azerbaijan,2025-2026,2026-04-17,13:00,2026-04-17T13:00:00Z,Araz,Turan Tovuz,0:0,0:3,0,3,3,A,72,"72,82,92"
+azer,Premier League,Azerbaijan,2025-2026,2026-04-17,15:30,2026-04-17T15:30:00Z,Zira,Neftci Baku,0:0,1:1,1,1,2,D,63,"63,94"
+azer,Premier League,Azerbaijan,2025-2026,2026-04-18,11:30,2026-04-18T11:30:00Z,Karvan,Shamakhi,1:0,1:0,1,0,1,H,39,39
+azer,Premier League,Azerbaijan,2025-2026,2026-04-18,15:30,2026-04-18T15:30:00Z,Qarabag,Sabah FC,0:1,0:1,0,1,1,A,45,45
+azer,Premier League,Azerbaijan,2025-2026,2026-04-19,11:30,2026-04-19T11:30:00Z,Kapaz,Imisli FK,0:1,0:1,0,1,1,A,38,38
+azer,Premier League,Azerbaijan,2025-2026,2026-04-19,14:00,2026-04-19T14:00:00Z,Sumqayit,Gabala,1:0,1:0,1,0,1,H,19,19
+azer,Premier League,Azerbaijan,2025-2026,2026-04-25,12:00,2026-04-25T12:00:00Z,Imisli FK,Sumqayit,0:1,0:2,0,2,2,A,35,"35,85"
+azer,Premier League,Azerbaijan,2025-2026,2026-04-25,14:30,2026-04-25T14:30:00Z,Gabala,Araz,0:0,1:1,1,1,2,D,75,"75,82"
+azer,Premier League,Azerbaijan,2025-2026,2026-04-26,15:00,2026-04-26T15:00:00Z,Neftci Baku,Qarabag,1:3,1:5,1,5,6,A,9,"9,20,32,38,68,93"
+azer,Premier League,Azerbaijan,2025-2026,2026-04-26,12:00,2026-04-26T12:00:00Z,Shamakhi,Kapaz,0:0,2:0,2,0,2,H,68,"68,75"
+azer,Premier League,Azerbaijan,2025-2026,2026-04-27,14:00,2026-04-27T14:00:00Z,Turan Tovuz,Zira,1:0,1:1,1,1,2,D,22,"22,63"
+azer,Premier League,Azerbaijan,2025-2026,2026-04-27,16:00,2026-04-27T16:00:00Z,Sabah FC,Karvan,0:0,2:0,2,0,2,H,49,"49,55"
+azer,Premier League,Azerbaijan,2025-2026,2026-04-30,16:00,2026-04-30T16:00:00Z,Neftci Baku,Qarabag,0:0,2:1,2,1,3,H,55,"55,85,92"
+azer,Premier League,Azerbaijan,2025-2026,2026-05-02,12:00,2026-05-02T12:00:00Z,Kapaz,Sumqayit,0:0,2:1,2,1,3,H,64,"64,86,89"
+azer,Premier League,Azerbaijan,2025-2026,2026-05-02,14:30,2026-05-02T14:30:00Z,Araz,Imisli FK,0:1,0:1,0,1,1,A,18,18
+azer,Premier League,Azerbaijan,2025-2026,2026-05-03,12:00,2026-05-03T12:00:00Z,Shamakhi,Sabah FC,0:1,0:3,0,3,3,A,37,"37,78,91"
+azer,Premier League,Azerbaijan,2025-2026,2026-05-03,14:30,2026-05-03T14:30:00Z,Zira,Gabala,0:0,1:0,1,0,1,H,78,78
+azer,Premier League,Azerbaijan,2025-2026,2026-05-04,15:30,2026-05-04T15:30:00Z,Qarabag,Turan Tovuz,0:0,2:1,2,1,3,H,50,"50,54,77"
+azer,Premier League,Azerbaijan,2025-2026,2026-05-05,12:00,2026-05-05T12:00:00Z,Karvan,Neftci Baku,0:1,0:3,0,3,3,A,31,"31,50,57"
+azer,Premier League,Azerbaijan,2025-2026,2026-05-08,12:30,2026-05-08T12:30:00Z,Imisli FK,Zira,0:0,0:0,0,0,0,D,,
+azer,Premier League,Azerbaijan,2025-2026,2026-05-08,15:30,2026-05-08T15:30:00Z,Sabah FC,Kapaz,0:0,0:1,0,1,1,A,46,46
+azer,Premier League,Azerbaijan,2025-2026,2026-05-09,13:00,2026-05-09T13:00:00Z,Gabala,Qarabag,0:1,1:1,1,1,2,D,29,"29,57"
+azer,Premier League,Azerbaijan,2025-2026,2026-05-09,15:30,2026-05-09T15:30:00Z,Sumqayit,Araz,1:0,2:1,2,1,3,H,47,"47,63,93"
+azer,Premier League,Azerbaijan,2025-2026,2026-05-10,13:00,2026-05-10T13:00:00Z,Turan Tovuz,Karvan,1:0,1:0,1,0,1,H,46,46
+azer,Premier League,Azerbaijan,2025-2026,2026-05-10,15:30,2026-05-10T15:30:00Z,Neftci Baku,Shamakhi,1:0,3:0,3,0,3,H,1,"1,47,83"
+azer,Premier League,Azerbaijan,2025-2026,2026-05-15,13:00,2026-05-15T13:00:00Z,Karvan,Gabala,0:0,1:2,1,2,3,A,54,"54,56,67"
+azer,Premier League,Azerbaijan,2025-2026,2026-05-15,15:30,2026-05-15T15:30:00Z,Araz,Kapaz,1:0,2:0,2,0,2,H,36,"36,76"
+azer,Premier League,Azerbaijan,2025-2026,2026-05-16,13:00,2026-05-16T13:00:00Z,Shamakhi,Turan Tovuz,2:0,3:2,3,2,5,H,10,"10,28,65,72,83"
+azer,Premier League,Azerbaijan,2025-2026,2026-05-16,13:00,2026-05-16T13:00:00Z,Qarabag,Imisli FK,0:0,3:0,3,0,3,H,46,"46,66,78"
+azer,Premier League,Azerbaijan,2025-2026,2026-05-17,14:00,2026-05-17T14:00:00Z,Sabah FC,Neftci Baku,1:1,1:2,1,2,3,A,3,"3,10,70"
+azer,Premier League,Azerbaijan,2025-2026,2026-05-17,14:00,2026-05-17T14:00:00Z,Zira,Sumqayit,1:1,2:1,2,1,3,H,19,"19,45,98"
+azer,Premier League,Azerbaijan,2025-2026,2026-05-21,14:30,2026-05-21T14:30:00Z,Gabala,Shamakhi,3:1,3:1,3,1,4,H,4,"4,15,33,36"
+azer,Premier League,Azerbaijan,2025-2026,2026-05-22,13:00,2026-05-22T13:00:00Z,Turan Tovuz,Sabah FC,0:1,1:2,1,2,3,A,15,"15,64,86"
+azer,Premier League,Azerbaijan,2025-2026,2026-05-22,15:30,2026-05-22T15:30:00Z,Sumqayit,Qarabag,0:2,3:4,3,4,7,A,3,"3,22,53,64,76,85,93"
+azer,Premier League,Azerbaijan,2025-2026,2026-05-23,15:00,2026-05-23T15:00:00Z,Araz,Zira,2:0,3:2,3,2,5,H,15,"15,33,69,73,83"
+azer,Premier League,Azerbaijan,2025-2026,2026-05-23,11:00,2026-05-23T11:00:00Z,Kapaz,Neftci Baku,0:0,0:1,0,1,1,A,54,54
+azer,Premier League,Azerbaijan,2025-2026,2026-05-24,12:00,2026-05-24T12:00:00Z,Imisli FK,Karvan,0:1,1:1,1,1,2,D,28,"28,94"
+azer,Premier League,Azerbaijan,2025-2026,2026-05-28,14:30,2026-05-28T14:30:00Z,Gabala,Mingachevir,2:0,2:0,2,0,2,H,36,"36,46"

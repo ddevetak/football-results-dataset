@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it."
+type: dataset
+title: "Football Match Results and Goal Timing, 92 Leagues (2023-2026)"
+version: "2026.12"
+date-released: "2026-12-22"
+license: CC-BY-4.0
+doi: 10.5281/zenodo.22295583
+url: "https://www.football-charts.com/dataset"
+authors:
+  - family-names: Devetak
+    given-names: Damir
+    affiliation: "Football Charts"
+    orcid: "https://orcid.org/0000-0002-4450-2390"

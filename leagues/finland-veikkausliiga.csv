@@ -1,0 +1,397 @@
+league,league_name,country,season,match_date,time,kickoff_utc,home_team,away_team,ht_result,ft_result,home_goals,away_goals,total_goals,result,first_goal_time,all_goal_times
+finland1,Veikkausliiga,Finland,2023,2023-04-05,15:00,2023-04-05T15:00:00Z,SJK,Haka,1:0,2:1,2,1,3,H,2,"2,53,67"
+finland1,Veikkausliiga,Finland,2023,2023-04-05,15:00,2023-04-05T15:00:00Z,VPS,Lahti,0:0,0:0,0,0,0,D,,
+finland1,Veikkausliiga,Finland,2023,2023-04-05,15:00,2023-04-05T15:00:00Z,Mariehamn,Ilves,1:0,1:1,1,1,2,D,36,"36,54"
+finland1,Veikkausliiga,Finland,2023,2023-04-05,15:00,2023-04-05T15:00:00Z,KuPS,Inter Turku,1:1,1:2,1,2,3,A,12,"12,42,73"
+finland1,Veikkausliiga,Finland,2023,2023-04-05,15:00,2023-04-05T15:00:00Z,KTP,AC Oulu,0:1,0:2,0,2,2,A,28,"28,66"
+finland1,Veikkausliiga,Finland,2023,2023-04-05,15:15,2023-04-05T15:15:00Z,HJK,Honka,1:0,2:0,2,0,2,H,38,"38,54"
+finland1,Veikkausliiga,Finland,2023,2023-04-14,15:00,2023-04-14T15:00:00Z,KTP,KuPS,0:0,0:0,0,0,0,D,,
+finland1,Veikkausliiga,Finland,2023,2023-04-14,15:00,2023-04-14T15:00:00Z,Haka,AC Oulu,2:0,2:2,2,2,4,D,14,"14,32,66,87"
+finland1,Veikkausliiga,Finland,2023,2023-04-15,14:00,2023-04-15T14:00:00Z,Honka,SJK,0:0,0:0,0,0,0,D,,
+finland1,Veikkausliiga,Finland,2023,2023-04-15,15:30,2023-04-15T15:30:00Z,VPS,HJK,0:0,0:1,0,1,1,A,82,82
+finland1,Veikkausliiga,Finland,2023,2023-04-15,10:00,2023-04-15T10:00:00Z,Ilves,Inter Turku,2:1,2:1,2,1,3,H,16,"16,37,44"
+finland1,Veikkausliiga,Finland,2023,2023-04-16,15:30,2023-04-16T15:30:00Z,Mariehamn,Lahti,1:0,2:3,2,3,5,A,19,"19,50,55,77,81"
+finland1,Veikkausliiga,Finland,2023,2023-04-19,15:00,2023-04-19T15:00:00Z,HJK,VPS,2:0,4:0,4,0,4,H,20,"20,32,73,81"
+finland1,Veikkausliiga,Finland,2023,2023-04-19,15:00,2023-04-19T15:00:00Z,KuPS,Honka,0:0,0:1,0,1,1,A,67,67
+finland1,Veikkausliiga,Finland,2023,2023-04-22,14:00,2023-04-22T14:00:00Z,KTP,Mariehamn,1:0,2:1,2,1,3,H,47,"47,48,65"
+finland1,Veikkausliiga,Finland,2023,2023-04-22,14:00,2023-04-22T14:00:00Z,SJK,Lahti,0:0,0:0,0,0,0,D,,
+finland1,Veikkausliiga,Finland,2023,2023-04-23,13:00,2023-04-23T13:00:00Z,KuPS,Ilves,0:0,1:0,1,0,1,H,83,83
+finland1,Veikkausliiga,Finland,2023,2023-04-23,15:30,2023-04-23T15:30:00Z,HJK,AC Oulu,0:0,1:1,1,1,2,D,52,"52,78"
+finland1,Veikkausliiga,Finland,2023,2023-04-24,15:00,2023-04-24T15:00:00Z,Haka,Honka,0:0,1:1,1,1,2,D,57,"57,90"
+finland1,Veikkausliiga,Finland,2023,2023-04-29,14:00,2023-04-29T14:00:00Z,AC Oulu,SJK,0:2,0:3,0,3,3,A,9,"9,31,73"
+finland1,Veikkausliiga,Finland,2023,2023-04-29,12:00,2023-04-29T12:00:00Z,HJK,Haka,2:0,2:0,2,0,2,H,38,"38,42"
+finland1,Veikkausliiga,Finland,2023,2023-04-29,14:00,2023-04-29T14:00:00Z,Ilves,KTP,1:0,1:0,1,0,1,H,29,29
+finland1,Veikkausliiga,Finland,2023,2023-04-29,14:00,2023-04-29T14:00:00Z,VPS,Honka,0:0,0:0,0,0,0,D,,
+finland1,Veikkausliiga,Finland,2023,2023-04-30,13:00,2023-04-30T13:00:00Z,Mariehamn,KuPS,0:0,0:2,0,2,2,A,52,"52,59"
+finland1,Veikkausliiga,Finland,2023,2023-05-05,15:00,2023-05-05T15:00:00Z,SJK,Inter Turku,1:0,2:1,2,1,3,H,37,"37,91,92"
+finland1,Veikkausliiga,Finland,2023,2023-05-05,15:00,2023-05-05T15:00:00Z,Ilves,AC Oulu,1:0,1:2,1,2,3,A,16,"16,54,94"
+finland1,Veikkausliiga,Finland,2023,2023-05-05,15:00,2023-05-05T15:00:00Z,VPS,Mariehamn,1:0,2:1,2,1,3,H,1,"1,53,71"
+finland1,Veikkausliiga,Finland,2023,2023-05-05,15:00,2023-05-05T15:00:00Z,Honka,Lahti,2:0,3:0,3,0,3,H,36,"36,45,82"
+finland1,Veikkausliiga,Finland,2023,2023-05-05,15:15,2023-05-05T15:15:00Z,KuPS,HJK,1:1,2:1,2,1,3,H,18,"18,45,80"
+finland1,Veikkausliiga,Finland,2023,2023-05-05,15:00,2023-05-05T15:00:00Z,Haka,KTP,1:2,4:2,4,2,6,H,1,"1,21,39,49,60,75"
+finland1,Veikkausliiga,Finland,2023,2023-05-09,15:00,2023-05-09T15:00:00Z,KTP,HJK,0:2,3:3,3,3,6,D,3,"3,23,58,78,84,92"
+finland1,Veikkausliiga,Finland,2023,2023-05-09,15:00,2023-05-09T15:00:00Z,AC Oulu,KuPS,0:0,0:2,0,2,2,A,52,"52,60"
+finland1,Veikkausliiga,Finland,2023,2023-05-09,15:00,2023-05-09T15:00:00Z,Honka,Haka,0:2,0:2,0,2,2,A,30,"30,43"
+finland1,Veikkausliiga,Finland,2023,2023-05-13,14:00,2023-05-13T14:00:00Z,HJK,Inter Turku,0:1,4:1,4,1,5,H,6,"6,54,63,83,90"
+finland1,Veikkausliiga,Finland,2023,2023-05-13,12:00,2023-05-13T12:00:00Z,Honka,KuPS,0:0,0:1,0,1,1,A,52,52
+finland1,Veikkausliiga,Finland,2023,2023-05-13,14:00,2023-05-13T14:00:00Z,SJK,Ilves,1:0,1:0,1,0,1,H,20,20
+finland1,Veikkausliiga,Finland,2023,2023-05-13,15:30,2023-05-13T15:30:00Z,Mariehamn,Haka,1:1,2:1,2,1,3,H,25,"25,27,64"
+finland1,Veikkausliiga,Finland,2023,2023-05-13,11:00,2023-05-13T11:00:00Z,Lahti,KTP,0:0,0:0,0,0,0,D,,
+finland1,Veikkausliiga,Finland,2023,2023-05-13,14:00,2023-05-13T14:00:00Z,AC Oulu,VPS,0:1,2:1,2,1,3,H,37,"37,66,79"
+finland1,Veikkausliiga,Finland,2023,2023-05-20,11:00,2023-05-20T11:00:00Z,KuPS,Lahti,2:0,2:0,2,0,2,H,22,"22,45"
+finland1,Veikkausliiga,Finland,2023,2023-05-21,13:00,2023-05-21T13:00:00Z,Ilves,HJK,0:0,1:1,1,1,2,D,48,"48,94"
+finland1,Veikkausliiga,Finland,2023,2023-05-22,15:00,2023-05-22T15:00:00Z,Inter Turku,Mariehamn,0:0,1:1,1,1,2,D,77,"77,84"
+finland1,Veikkausliiga,Finland,2023,2023-05-22,15:00,2023-05-22T15:00:00Z,AC Oulu,Honka,1:1,1:3,1,3,4,A,12,"12,31,47,64"
+finland1,Veikkausliiga,Finland,2023,2023-05-22,15:00,2023-05-22T15:00:00Z,Haka,VPS,2:2,2:2,2,2,4,D,3,"3,11,13,34"
+finland1,Veikkausliiga,Finland,2023,2023-05-22,15:00,2023-05-22T15:00:00Z,KTP,SJK,0:1,0:2,0,2,2,A,44,"44,62"
+finland1,Veikkausliiga,Finland,2023,2023-05-26,15:00,2023-05-26T15:00:00Z,Inter Turku,Haka,1:0,3:0,3,0,3,H,21,"21,53,63"
+finland1,Veikkausliiga,Finland,2023,2023-05-26,15:00,2023-05-26T15:00:00Z,Lahti,AC Oulu,1:0,1:2,1,2,3,A,18,"18,65,75"
+finland1,Veikkausliiga,Finland,2023,2023-05-26,15:00,2023-05-26T15:00:00Z,Honka,KTP,0:1,0:1,0,1,1,A,31,31
+finland1,Veikkausliiga,Finland,2023,2023-05-26,15:00,2023-05-26T15:00:00Z,VPS,Ilves,0:0,0:2,0,2,2,A,75,"75,88"
+finland1,Veikkausliiga,Finland,2023,2023-05-26,15:00,2023-05-26T15:00:00Z,SJK,KuPS,0:0,1:0,1,0,1,H,76,76
+finland1,Veikkausliiga,Finland,2023,2023-05-27,15:30,2023-05-27T15:30:00Z,Mariehamn,HJK,0:0,0:0,0,0,0,D,,
+finland1,Veikkausliiga,Finland,2023,2023-06-03,14:00,2023-06-03T14:00:00Z,AC Oulu,Mariehamn,2:0,3:2,3,2,5,H,44,"44,46,53,81,85"
+finland1,Veikkausliiga,Finland,2023,2023-06-03,12:00,2023-06-03T12:00:00Z,Inter Turku,Honka,1:0,2:0,2,0,2,H,22,"22,53"
+finland1,Veikkausliiga,Finland,2023,2023-06-03,15:00,2023-06-03T15:00:00Z,Ilves,Lahti,2:0,2:2,2,2,4,D,11,"11,42,54,62"
+finland1,Veikkausliiga,Finland,2023,2023-06-03,14:00,2023-06-03T14:00:00Z,HJK,SJK,0:0,0:0,0,0,0,D,,
+finland1,Veikkausliiga,Finland,2023,2023-06-03,14:00,2023-06-03T14:00:00Z,KuPS,Haka,2:0,3:0,3,0,3,H,10,"10,24,49"
+finland1,Veikkausliiga,Finland,2023,2023-06-03,14:00,2023-06-03T14:00:00Z,KTP,VPS,0:0,1:0,1,0,1,H,79,79
+finland1,Veikkausliiga,Finland,2023,2023-06-07,15:00,2023-06-07T15:00:00Z,KuPS,AC Oulu,1:0,1:0,1,0,1,H,2,2
+finland1,Veikkausliiga,Finland,2023,2023-06-07,15:00,2023-06-07T15:00:00Z,Haka,Ilves,0:1,1:1,1,1,2,D,24,"24,67"
+finland1,Veikkausliiga,Finland,2023,2023-06-07,15:00,2023-06-07T15:00:00Z,Honka,Mariehamn,2:1,2:1,2,1,3,H,2,"2,30,37"
+finland1,Veikkausliiga,Finland,2023,2023-06-07,15:00,2023-06-07T15:00:00Z,Inter Turku,KTP,1:0,2:1,2,1,3,H,22,"22,53,71"
+finland1,Veikkausliiga,Finland,2023,2023-06-07,15:00,2023-06-07T15:00:00Z,Lahti,HJK,1:0,1:2,1,2,3,A,3,"3,48,74"
+finland1,Veikkausliiga,Finland,2023,2023-06-08,15:15,2023-06-08T15:15:00Z,SJK,VPS,1:0,2:1,2,1,3,H,2,"2,70,92"
+finland1,Veikkausliiga,Finland,2023,2023-06-11,15:30,2023-06-11T15:30:00Z,HJK,KTP,0:0,1:0,1,0,1,H,64,64
+finland1,Veikkausliiga,Finland,2023,2023-06-11,15:30,2023-06-11T15:30:00Z,VPS,KuPS,0:1,0:2,0,2,2,A,25,"25,47"
+finland1,Veikkausliiga,Finland,2023,2023-06-11,13:00,2023-06-11T13:00:00Z,AC Oulu,Inter Turku,0:1,1:1,1,1,2,D,30,"30,58"
+finland1,Veikkausliiga,Finland,2023,2023-06-11,13:00,2023-06-11T13:00:00Z,Ilves,Honka,0:0,1:1,1,1,2,D,91,"91,98"
+finland1,Veikkausliiga,Finland,2023,2023-06-11,15:30,2023-06-11T15:30:00Z,Lahti,Haka,0:0,1:0,1,0,1,H,62,62
+finland1,Veikkausliiga,Finland,2023,2023-06-11,15:30,2023-06-11T15:30:00Z,Mariehamn,SJK,0:1,0:2,0,2,2,A,27,"27,84"
+finland1,Veikkausliiga,Finland,2023,2023-06-27,15:00,2023-06-27T15:00:00Z,KuPS,Mariehamn,0:1,0:1,0,1,1,A,46,46
+finland1,Veikkausliiga,Finland,2023,2023-06-27,15:00,2023-06-27T15:00:00Z,SJK,AC Oulu,0:1,1:4,1,4,5,A,35,"35,46,64,82,86"
+finland1,Veikkausliiga,Finland,2023,2023-06-27,15:00,2023-06-27T15:00:00Z,KTP,Lahti,0:0,2:0,2,0,2,H,47,"47,76"
+finland1,Veikkausliiga,Finland,2023,2023-06-27,15:00,2023-06-27T15:00:00Z,Haka,HJK,0:1,1:1,1,1,2,D,9,"9,57"
+finland1,Veikkausliiga,Finland,2023,2023-06-27,15:00,2023-06-27T15:00:00Z,Honka,VPS,0:0,1:0,1,0,1,H,88,88
+finland1,Veikkausliiga,Finland,2023,2023-06-27,15:00,2023-06-27T15:00:00Z,Inter Turku,Ilves,1:0,2:1,2,1,3,H,5,"5,82,95"
+finland1,Veikkausliiga,Finland,2023,2023-07-01,11:00,2023-07-01T11:00:00Z,Honka,HJK,0:0,1:1,1,1,2,D,55,"55,91"
+finland1,Veikkausliiga,Finland,2023,2023-07-01,16:00,2023-07-01T16:00:00Z,Lahti,KuPS,1:2,3:4,3,4,7,A,8,"8,11,18,56,61,69,75"
+finland1,Veikkausliiga,Finland,2023,2023-07-01,15:30,2023-07-01T15:30:00Z,Mariehamn,KTP,0:0,0:0,0,0,0,D,,
+finland1,Veikkausliiga,Finland,2023,2023-07-01,14:00,2023-07-01T14:00:00Z,VPS,Inter Turku,2:0,3:0,3,0,3,H,8,"8,23,63"
+finland1,Veikkausliiga,Finland,2023,2023-07-01,14:00,2023-07-01T14:00:00Z,AC Oulu,Haka,3:0,3:0,3,0,3,H,19,"19,22,25"
+finland1,Veikkausliiga,Finland,2023,2023-07-01,14:00,2023-07-01T14:00:00Z,Ilves,SJK,0:0,1:1,1,1,2,D,55,"55,70"
+finland1,Veikkausliiga,Finland,2023,2023-07-08,14:00,2023-07-08T14:00:00Z,KTP,Ilves,0:0,0:0,0,0,0,D,,
+finland1,Veikkausliiga,Finland,2023,2023-07-08,11:00,2023-07-08T11:00:00Z,HJK,Lahti,0:1,0:1,0,1,1,A,33,33
+finland1,Veikkausliiga,Finland,2023,2023-07-08,14:00,2023-07-08T14:00:00Z,SJK,Honka,1:0,1:0,1,0,1,H,25,25
+finland1,Veikkausliiga,Finland,2023,2023-07-08,14:00,2023-07-08T14:00:00Z,Haka,Inter Turku,2:2,2:2,2,2,4,D,3,"3,16,25,40"
+finland1,Veikkausliiga,Finland,2023,2023-07-08,14:00,2023-07-08T14:00:00Z,KuPS,VPS,0:0,0:1,0,1,1,A,61,61
+finland1,Veikkausliiga,Finland,2023,2023-07-09,15:30,2023-07-09T15:30:00Z,Mariehamn,AC Oulu,1:1,1:2,1,2,3,A,23,"23,41,54"
+finland1,Veikkausliiga,Finland,2023,2023-07-12,15:00,2023-07-12T15:00:00Z,Inter Turku,VPS,0:1,0:2,0,2,2,A,28,"28,51"
+finland1,Veikkausliiga,Finland,2023,2023-07-15,14:00,2023-07-15T14:00:00Z,VPS,AC Oulu,1:0,3:0,3,0,3,H,17,"17,67,90"
+finland1,Veikkausliiga,Finland,2023,2023-07-15,12:00,2023-07-15T12:00:00Z,Ilves,Mariehamn,0:0,0:0,0,0,0,D,,
+finland1,Veikkausliiga,Finland,2023,2023-07-16,15:30,2023-07-16T15:30:00Z,Lahti,SJK,1:1,1:1,1,1,2,D,25,"25,46"
+finland1,Veikkausliiga,Finland,2023,2023-07-17,15:00,2023-07-17T15:00:00Z,Inter Turku,KuPS,0:0,1:1,1,1,2,D,70,"70,82"
+finland1,Veikkausliiga,Finland,2023,2023-07-22,14:00,2023-07-22T14:00:00Z,AC Oulu,KTP,1:0,3:1,3,1,4,H,12,"12,68,71,80"
+finland1,Veikkausliiga,Finland,2023,2023-07-22,14:00,2023-07-22T14:00:00Z,HJK,Ilves,0:0,1:0,1,0,1,H,53,53
+finland1,Veikkausliiga,Finland,2023,2023-07-22,14:00,2023-07-22T14:00:00Z,Inter Turku,SJK,0:0,1:2,1,2,3,A,47,"47,66,95"
+finland1,Veikkausliiga,Finland,2023,2023-07-23,15:30,2023-07-23T15:30:00Z,VPS,Haka,2:1,4:1,4,1,5,H,39,"39,41,45,77,91"
+finland1,Veikkausliiga,Finland,2023,2023-07-23,12:00,2023-07-23T12:00:00Z,Lahti,Mariehamn,0:1,0:2,0,2,2,A,32,"32,90"
+finland1,Veikkausliiga,Finland,2023,2023-07-28,15:00,2023-07-28T15:00:00Z,Ilves,VPS,0:2,0:2,0,2,2,A,11,"11,16"
+finland1,Veikkausliiga,Finland,2023,2023-07-29,14:00,2023-07-29T14:00:00Z,SJK,HJK,1:0,1:2,1,2,3,A,47,"47,55,60"
+finland1,Veikkausliiga,Finland,2023,2023-07-30,15:30,2023-07-30T15:30:00Z,Mariehamn,Inter Turku,0:2,0:2,0,2,2,A,5,"5,25"
+finland1,Veikkausliiga,Finland,2023,2023-07-30,13:00,2023-07-30T13:00:00Z,KuPS,KTP,1:0,2:0,2,0,2,H,3,"3,55"
+finland1,Veikkausliiga,Finland,2023,2023-07-30,13:00,2023-07-30T13:00:00Z,Honka,AC Oulu,1:0,4:1,4,1,5,H,26,"26,53,66,87,89"
+finland1,Veikkausliiga,Finland,2023,2023-07-30,12:00,2023-07-30T12:00:00Z,Haka,Lahti,1:0,1:1,1,1,2,D,29,"29,71"
+finland1,Veikkausliiga,Finland,2023,2023-08-04,15:00,2023-08-04T15:00:00Z,Ilves,Haka,0:1,1:2,1,2,3,A,37,"37,55,79"
+finland1,Veikkausliiga,Finland,2023,2023-08-05,12:00,2023-08-05T12:00:00Z,HJK,Mariehamn,2:1,4:2,4,2,6,H,9,"9,19,35,77,85,90"
+finland1,Veikkausliiga,Finland,2023,2023-08-07,15:00,2023-08-07T15:00:00Z,KTP,Inter Turku,1:3,1:4,1,4,5,A,13,"13,25,31,40,74"
+finland1,Veikkausliiga,Finland,2023,2023-08-07,15:00,2023-08-07T15:00:00Z,Lahti,Honka,0:0,1:0,1,0,1,H,59,59
+finland1,Veikkausliiga,Finland,2023,2023-08-09,16:00,2023-08-09T16:00:00Z,VPS,SJK,1:0,3:2,3,2,5,H,46,"46,47,60,68,89"
+finland1,Veikkausliiga,Finland,2023,2023-08-11,15:00,2023-08-11T15:00:00Z,Haka,Mariehamn,0:1,1:1,1,1,2,D,8,"8,55"
+finland1,Veikkausliiga,Finland,2023,2023-08-12,14:00,2023-08-12T14:00:00Z,AC Oulu,Lahti,1:0,1:1,1,1,2,D,29,"29,63"
+finland1,Veikkausliiga,Finland,2023,2023-08-13,13:00,2023-08-13T13:00:00Z,Honka,Inter Turku,1:0,1:0,1,0,1,H,28,28
+finland1,Veikkausliiga,Finland,2023,2023-08-13,13:00,2023-08-13T13:00:00Z,Ilves,KuPS,0:2,0:3,0,3,3,A,2,"2,46,91"
+finland1,Veikkausliiga,Finland,2023,2023-08-15,15:00,2023-08-15T15:00:00Z,SJK,KTP,1:0,2:3,2,3,5,A,1,"1,47,49,56,92"
+finland1,Veikkausliiga,Finland,2023,2023-08-18,15:30,2023-08-18T15:30:00Z,Mariehamn,Honka,0:1,0:1,0,1,1,A,13,13
+finland1,Veikkausliiga,Finland,2023,2023-08-18,15:00,2023-08-18T15:00:00Z,Lahti,VPS,0:0,0:2,0,2,2,A,54,"54,76"
+finland1,Veikkausliiga,Finland,2023,2023-08-19,14:00,2023-08-19T14:00:00Z,AC Oulu,Ilves,0:1,0:3,0,3,3,A,18,"18,48,67"
+finland1,Veikkausliiga,Finland,2023,2023-08-20,13:00,2023-08-20T13:00:00Z,KuPS,SJK,1:0,3:0,3,0,3,H,25,"25,90,94"
+finland1,Veikkausliiga,Finland,2023,2023-08-20,11:00,2023-08-20T11:00:00Z,Inter Turku,HJK,1:0,1:3,1,3,4,A,15,"15,62,64,68"
+finland1,Veikkausliiga,Finland,2023,2023-08-21,15:00,2023-08-21T15:00:00Z,KTP,Haka,0:1,1:2,1,2,3,A,19,"19,77,86"
+finland1,Veikkausliiga,Finland,2023,2023-08-25,15:00,2023-08-25T15:00:00Z,VPS,KTP,1:0,2:1,2,1,3,H,33,"33,51,66"
+finland1,Veikkausliiga,Finland,2023,2023-08-26,14:00,2023-08-26T14:00:00Z,SJK,Mariehamn,0:1,3:2,3,2,5,H,43,"43,48,50,53,93"
+finland1,Veikkausliiga,Finland,2023,2023-08-26,12:00,2023-08-26T12:00:00Z,Inter Turku,Lahti,1:0,2:1,2,1,3,H,40,"40,60,73"
+finland1,Veikkausliiga,Finland,2023,2023-08-27,13:00,2023-08-27T13:00:00Z,Honka,Ilves,0:0,2:0,2,0,2,H,61,"61,72"
+finland1,Veikkausliiga,Finland,2023,2023-08-27,13:00,2023-08-27T13:00:00Z,Haka,KuPS,2:1,2:2,2,2,4,D,14,"14,37,48,49"
+finland1,Veikkausliiga,Finland,2023,2023-08-27,15:00,2023-08-27T15:00:00Z,AC Oulu,HJK,0:1,1:3,1,3,4,A,27,"27,68,78,82"
+finland1,Veikkausliiga,Finland,2023,2023-08-30,15:00,2023-08-30T15:00:00Z,Lahti,Inter Turku,0:1,1:2,1,2,3,A,27,"27,53,65"
+finland1,Veikkausliiga,Finland,2023,2023-09-03,13:00,2023-09-03T13:00:00Z,HJK,KuPS,1:1,2:2,2,2,4,D,14,"14,44,50,58"
+finland1,Veikkausliiga,Finland,2023,2023-09-03,13:00,2023-09-03T13:00:00Z,KTP,Honka,1:0,1:2,1,2,3,A,13,"13,55,71"
+finland1,Veikkausliiga,Finland,2023,2023-09-03,13:00,2023-09-03T13:00:00Z,Inter Turku,AC Oulu,1:1,2:1,2,1,3,H,5,"5,25,60"
+finland1,Veikkausliiga,Finland,2023,2023-09-03,13:00,2023-09-03T13:00:00Z,Haka,SJK,0:0,1:0,1,0,1,H,56,56
+finland1,Veikkausliiga,Finland,2023,2023-09-03,13:00,2023-09-03T13:00:00Z,Lahti,Ilves,0:1,3:2,3,2,5,H,15,"15,58,63,67,84"
+finland1,Veikkausliiga,Finland,2023,2023-09-03,13:00,2023-09-03T13:00:00Z,Mariehamn,VPS,1:2,1:2,1,2,3,A,7,"7,14,30"
+finland1,Veikkausliiga,Finland,2024,2024-04-06,14:00,2024-04-06T14:00:00Z,SJK,AC Oulu,1:0,2:1,2,1,3,H,10,"10,49,68"
+finland1,Veikkausliiga,Finland,2024,2024-04-06,14:00,2024-04-06T14:00:00Z,Haka,VPS,0:2,1:2,1,2,3,A,8,"8,18,68"
+finland1,Veikkausliiga,Finland,2024,2024-04-06,12:00,2024-04-06T12:00:00Z,Gnistan,Inter Turku,2:1,2:1,2,1,3,H,4,"4,10,36"
+finland1,Veikkausliiga,Finland,2024,2024-04-06,14:00,2024-04-06T14:00:00Z,Mariehamn,Ekenas,2:2,3:2,3,2,5,H,6,"6,8,9,18,85"
+finland1,Veikkausliiga,Finland,2024,2024-04-06,16:00,2024-04-06T16:00:00Z,KuPS,HJK,1:0,3:1,3,1,4,H,25,"25,67,77,98"
+finland1,Veikkausliiga,Finland,2024,2024-04-06,14:00,2024-04-06T14:00:00Z,Ilves,Lahti,0:0,0:0,0,0,0,D,,
+finland1,Veikkausliiga,Finland,2024,2024-04-11,15:00,2024-04-11T15:00:00Z,HJK,Lahti,2:0,4:0,4,0,4,H,20,"20,44,57,69"
+finland1,Veikkausliiga,Finland,2024,2024-04-12,15:00,2024-04-12T15:00:00Z,Haka,Ekenas,1:0,2:1,2,1,3,H,4,"4,46,78"
+finland1,Veikkausliiga,Finland,2024,2024-04-12,17:00,2024-04-12T17:00:00Z,Inter Turku,AC Oulu,1:1,3:3,3,3,6,D,3,"3,13,61,69,78,96"
+finland1,Veikkausliiga,Finland,2024,2024-04-12,16:00,2024-04-12T16:00:00Z,VPS,SJK,0:0,1:1,1,1,2,D,46,"46,66"
+finland1,Veikkausliiga,Finland,2024,2024-04-13,14:00,2024-04-13T14:00:00Z,Mariehamn,KuPS,1:1,2:2,2,2,4,D,43,"43,46,47,92"
+finland1,Veikkausliiga,Finland,2024,2024-04-13,11:00,2024-04-13T11:00:00Z,Ilves,Gnistan,2:0,4:6,4,6,10,A,36,"36,40,60,66,68,73,79,81,85,95"
+finland1,Veikkausliiga,Finland,2024,2024-04-19,15:00,2024-04-19T15:00:00Z,Inter Turku,KuPS,1:0,1:1,1,1,2,D,40,"40,79"
+finland1,Veikkausliiga,Finland,2024,2024-04-19,15:00,2024-04-19T15:00:00Z,SJK,Ilves,1:0,1:0,1,0,1,H,34,34
+finland1,Veikkausliiga,Finland,2024,2024-04-20,13:15,2024-04-20T13:15:00Z,Lahti,Haka,0:1,1:1,1,1,2,D,25,"25,69"
+finland1,Veikkausliiga,Finland,2024,2024-04-20,15:30,2024-04-20T15:30:00Z,VPS,Gnistan,2:1,3:2,3,2,5,H,24,"24,30,35,47,86"
+finland1,Veikkausliiga,Finland,2024,2024-04-20,12:00,2024-04-20T12:00:00Z,HJK,Mariehamn,1:0,2:1,2,1,3,H,11,"11,66,89"
+finland1,Veikkausliiga,Finland,2024,2024-04-21,15:30,2024-04-21T15:30:00Z,Ekenas,AC Oulu,1:0,1:1,1,1,2,D,18,"18,75"
+finland1,Veikkausliiga,Finland,2024,2024-04-24,16:00,2024-04-24T16:00:00Z,SJK,HJK,1:1,3:3,3,3,6,D,7,"7,48,53,57,62,88"
+finland1,Veikkausliiga,Finland,2024,2024-04-26,15:00,2024-04-26T15:00:00Z,Inter Turku,Ekenas,1:0,2:1,2,1,3,H,34,"34,62,75"
+finland1,Veikkausliiga,Finland,2024,2024-04-27,12:00,2024-04-27T12:00:00Z,Haka,HJK,1:0,1:1,1,1,2,D,13,"13,54"
+finland1,Veikkausliiga,Finland,2024,2024-04-27,15:30,2024-04-27T15:30:00Z,AC Oulu,VPS,0:0,1:2,1,2,3,A,60,"60,71,82"
+finland1,Veikkausliiga,Finland,2024,2024-04-27,14:00,2024-04-27T14:00:00Z,Lahti,KuPS,0:1,0:1,0,1,1,A,19,19
+finland1,Veikkausliiga,Finland,2024,2024-04-28,15:30,2024-04-28T15:30:00Z,Mariehamn,Ilves,0:0,0:1,0,1,1,A,49,49
+finland1,Veikkausliiga,Finland,2024,2024-04-28,13:00,2024-04-28T13:00:00Z,Gnistan,SJK,0:0,0:1,0,1,1,A,90,90
+finland1,Veikkausliiga,Finland,2024,2024-05-03,15:00,2024-05-03T15:00:00Z,VPS,Lahti,0:0,3:0,3,0,3,H,54,"54,58,63"
+finland1,Veikkausliiga,Finland,2024,2024-05-04,12:00,2024-05-04T12:00:00Z,Ilves,AC Oulu,1:1,3:2,3,2,5,H,9,"9,18,63,67,70"
+finland1,Veikkausliiga,Finland,2024,2024-05-04,16:00,2024-05-04T16:00:00Z,SJK,KuPS,1:0,1:1,1,1,2,D,25,"25,78"
+finland1,Veikkausliiga,Finland,2024,2024-05-04,14:00,2024-05-04T14:00:00Z,HJK,Ekenas,0:0,0:0,0,0,0,D,,
+finland1,Veikkausliiga,Finland,2024,2024-05-05,15:30,2024-05-05T15:30:00Z,Mariehamn,Inter Turku,0:1,3:1,3,1,4,H,27,"27,46,50,87"
+finland1,Veikkausliiga,Finland,2024,2024-05-05,13:00,2024-05-05T13:00:00Z,Gnistan,Haka,0:2,0:3,0,3,3,A,2,"2,23,71"
+finland1,Veikkausliiga,Finland,2024,2024-05-10,15:00,2024-05-10T15:00:00Z,KuPS,VPS,0:0,2:1,2,1,3,H,47,"47,56,71"
+finland1,Veikkausliiga,Finland,2024,2024-05-11,12:00,2024-05-11T12:00:00Z,Haka,SJK,1:0,2:0,2,0,2,H,31,"31,64"
+finland1,Veikkausliiga,Finland,2024,2024-05-11,14:00,2024-05-11T14:00:00Z,AC Oulu,Gnistan,1:1,1:1,1,1,2,D,32,"32,40"
+finland1,Veikkausliiga,Finland,2024,2024-05-11,16:00,2024-05-11T16:00:00Z,Inter Turku,HJK,0:1,0:1,0,1,1,A,39,39
+finland1,Veikkausliiga,Finland,2024,2024-05-12,15:30,2024-05-12T15:30:00Z,Lahti,Mariehamn,2:0,3:0,3,0,3,H,4,"4,41,60"
+finland1,Veikkausliiga,Finland,2024,2024-05-12,15:30,2024-05-12T15:30:00Z,Ekenas,Ilves,0:1,0:2,0,2,2,A,40,"40,81"
+finland1,Veikkausliiga,Finland,2024,2024-05-17,16:00,2024-05-17T16:00:00Z,SJK,Inter Turku,2:1,3:1,3,1,4,H,4,"4,16,44,78"
+finland1,Veikkausliiga,Finland,2024,2024-05-17,15:00,2024-05-17T15:00:00Z,AC Oulu,Mariehamn,1:0,1:1,1,1,2,D,24,"24,78"
+finland1,Veikkausliiga,Finland,2024,2024-05-17,17:00,2024-05-17T17:00:00Z,Ilves,Haka,2:0,5:0,5,0,5,H,34,"34,38,49,72,86"
+finland1,Veikkausliiga,Finland,2024,2024-05-17,15:00,2024-05-17T15:00:00Z,HJK,VPS,0:1,1:2,1,2,3,A,29,"29,66,91"
+finland1,Veikkausliiga,Finland,2024,2024-05-19,15:30,2024-05-19T15:30:00Z,Ekenas,Lahti,1:0,1:1,1,1,2,D,35,"35,73"
+finland1,Veikkausliiga,Finland,2024,2024-05-19,13:00,2024-05-19T13:00:00Z,Gnistan,KuPS,0:0,0:0,0,0,0,D,,
+finland1,Veikkausliiga,Finland,2024,2024-05-22,15:00,2024-05-22T15:00:00Z,VPS,KuPS,0:1,1:3,1,3,4,A,21,"21,49,59,63"
+finland1,Veikkausliiga,Finland,2024,2024-05-22,15:00,2024-05-22T15:00:00Z,HJK,Gnistan,1:0,1:0,1,0,1,H,13,13
+finland1,Veikkausliiga,Finland,2024,2024-05-22,17:00,2024-05-22T17:00:00Z,Ilves,Inter Turku,2:0,3:0,3,0,3,H,15,"15,34,95"
+finland1,Veikkausliiga,Finland,2024,2024-05-24,15:00,2024-05-24T15:00:00Z,Haka,AC Oulu,1:0,4:3,4,3,7,H,42,"42,58,62,78,83,86,91"
+finland1,Veikkausliiga,Finland,2024,2024-05-25,14:00,2024-05-25T14:00:00Z,HJK,Ilves,0:1,1:1,1,1,2,D,24,"24,66"
+finland1,Veikkausliiga,Finland,2024,2024-05-26,15:30,2024-05-26T15:30:00Z,KuPS,Ekenas,2:1,4:1,4,1,5,H,22,"22,30,45,58,70"
+finland1,Veikkausliiga,Finland,2024,2024-05-26,15:30,2024-05-26T15:30:00Z,Mariehamn,Gnistan,1:1,1:1,1,1,2,D,16,"16,26"
+finland1,Veikkausliiga,Finland,2024,2024-05-27,15:00,2024-05-27T15:00:00Z,Lahti,SJK,0:4,0:4,0,4,4,A,9,"9,15,28,43"
+finland1,Veikkausliiga,Finland,2024,2024-05-27,15:00,2024-05-27T15:00:00Z,VPS,Inter Turku,2:0,3:1,3,1,4,H,17,"17,26,92,93"
+finland1,Veikkausliiga,Finland,2024,2024-05-31,15:00,2024-05-31T15:00:00Z,Ilves,KuPS,1:1,1:2,1,2,3,A,6,"6,34,94"
+finland1,Veikkausliiga,Finland,2024,2024-05-31,17:00,2024-05-31T17:00:00Z,AC Oulu,HJK,1:0,1:0,1,0,1,H,35,35
+finland1,Veikkausliiga,Finland,2024,2024-05-31,15:00,2024-05-31T15:00:00Z,SJK,Mariehamn,0:0,0:2,0,2,2,A,54,"54,58"
+finland1,Veikkausliiga,Finland,2024,2024-05-31,15:00,2024-05-31T15:00:00Z,Inter Turku,Haka,2:0,3:1,3,1,4,H,3,"3,40,66,77"
+finland1,Veikkausliiga,Finland,2024,2024-06-02,15:30,2024-06-02T15:30:00Z,Ekenas,VPS,0:0,1:2,1,2,3,A,63,"63,70,75"
+finland1,Veikkausliiga,Finland,2024,2024-06-02,13:00,2024-06-02T13:00:00Z,Gnistan,Lahti,1:1,2:1,2,1,3,H,31,"31,32,64"
+finland1,Veikkausliiga,Finland,2024,2024-06-07,15:00,2024-06-07T15:00:00Z,Lahti,Inter Turku,0:1,0:2,0,2,2,A,34,"34,89"
+finland1,Veikkausliiga,Finland,2024,2024-06-07,15:00,2024-06-07T15:00:00Z,Haka,Mariehamn,1:0,2:0,2,0,2,H,23,"23,53"
+finland1,Veikkausliiga,Finland,2024,2024-06-07,17:00,2024-06-07T17:00:00Z,HJK,SJK,1:1,4:1,4,1,5,H,5,"5,33,78,83,94"
+finland1,Veikkausliiga,Finland,2024,2024-06-07,15:00,2024-06-07T15:00:00Z,VPS,Ilves,1:0,1:1,1,1,2,D,41,"41,73"
+finland1,Veikkausliiga,Finland,2024,2024-06-08,14:00,2024-06-08T14:00:00Z,KuPS,AC Oulu,1:0,4:1,4,1,5,H,43,"43,47,49,57,76"
+finland1,Veikkausliiga,Finland,2024,2024-06-08,14:00,2024-06-08T14:00:00Z,Ekenas,Gnistan,0:0,1:0,1,0,1,H,90,90
+finland1,Veikkausliiga,Finland,2024,2024-06-12,15:00,2024-06-12T15:00:00Z,Mariehamn,VPS,0:0,0:0,0,0,0,D,,
+finland1,Veikkausliiga,Finland,2024,2024-06-12,15:00,2024-06-12T15:00:00Z,AC Oulu,Lahti,1:1,2:2,2,2,4,D,6,"6,45,46,95"
+finland1,Veikkausliiga,Finland,2024,2024-06-12,16:00,2024-06-12T16:00:00Z,Gnistan,HJK,0:2,0:4,0,4,4,A,3,"3,36,82,92"
+finland1,Veikkausliiga,Finland,2024,2024-06-12,15:00,2024-06-12T15:00:00Z,Inter Turku,Ilves,0:0,0:2,0,2,2,A,57,"57,95"
+finland1,Veikkausliiga,Finland,2024,2024-06-12,15:00,2024-06-12T15:00:00Z,KuPS,Haka,0:1,0:1,0,1,1,A,13,13
+finland1,Veikkausliiga,Finland,2024,2024-06-12,15:00,2024-06-12T15:00:00Z,SJK,Ekenas,1:1,3:1,3,1,4,H,16,"16,36,50,91"
+finland1,Veikkausliiga,Finland,2024,2024-06-19,18:00,2024-06-19T18:00:00Z,Lahti,Gnistan,1:2,3:3,3,3,6,D,5,"5,21,29,51,62,90"
+finland1,Veikkausliiga,Finland,2024,2024-06-19,18:00,2024-06-19T18:00:00Z,Haka,Inter Turku,0:0,0:0,0,0,0,D,,
+finland1,Veikkausliiga,Finland,2024,2024-06-19,18:00,2024-06-19T18:00:00Z,HJK,KuPS,0:1,3:1,3,1,4,H,38,"38,81,82,93"
+finland1,Veikkausliiga,Finland,2024,2024-06-19,18:00,2024-06-19T18:00:00Z,Ilves,SJK,1:1,2:2,2,2,4,D,13,"13,30,78,81"
+finland1,Veikkausliiga,Finland,2024,2024-06-19,18:00,2024-06-19T18:00:00Z,VPS,AC Oulu,1:1,1:1,1,1,2,D,14,"14,28"
+finland1,Veikkausliiga,Finland,2024,2024-06-19,18:00,2024-06-19T18:00:00Z,Ekenas,Mariehamn,1:1,1:2,1,2,3,A,31,"31,39,65"
+finland1,Veikkausliiga,Finland,2024,2024-06-28,17:00,2024-06-28T17:00:00Z,AC Oulu,KuPS,0:0,1:0,1,0,1,H,79,79
+finland1,Veikkausliiga,Finland,2024,2024-06-28,15:00,2024-06-28T15:00:00Z,Inter Turku,VPS,2:0,3:1,3,1,4,H,11,"11,22,76,81"
+finland1,Veikkausliiga,Finland,2024,2024-06-29,16:00,2024-06-29T16:00:00Z,Lahti,Ilves,1:2,2:2,2,2,4,D,3,"3,14,31,83"
+finland1,Veikkausliiga,Finland,2024,2024-06-29,09:00,2024-06-29T09:00:00Z,SJK,Haka,2:0,2:1,2,1,3,H,33,"33,41,57"
+finland1,Veikkausliiga,Finland,2024,2024-06-30,13:00,2024-06-30T13:00:00Z,Mariehamn,HJK,1:1,1:2,1,2,3,A,6,"6,28,64"
+finland1,Veikkausliiga,Finland,2024,2024-06-30,13:00,2024-06-30T13:00:00Z,Gnistan,Ekenas,0:1,1:2,1,2,3,A,35,"35,68,93"
+finland1,Veikkausliiga,Finland,2024,2024-07-06,12:00,2024-07-06T12:00:00Z,Ilves,HJK,2:0,3:0,3,0,3,H,4,"4,13,77"
+finland1,Veikkausliiga,Finland,2024,2024-07-06,14:00,2024-07-06T14:00:00Z,VPS,Ekenas,1:1,2:3,2,3,5,A,22,"22,36,68,87,98"
+finland1,Veikkausliiga,Finland,2024,2024-07-07,15:30,2024-07-07T15:30:00Z,Mariehamn,Haka,0:2,0:3,0,3,3,A,19,"19,24,81"
+finland1,Veikkausliiga,Finland,2024,2024-07-07,15:30,2024-07-07T15:30:00Z,KuPS,Gnistan,3:1,3:1,3,1,4,H,14,"14,20,29,32"
+finland1,Veikkausliiga,Finland,2024,2024-07-08,15:00,2024-07-08T15:00:00Z,Inter Turku,Lahti,2:0,3:0,3,0,3,H,3,"3,36,64"
+finland1,Veikkausliiga,Finland,2024,2024-07-08,15:00,2024-07-08T15:00:00Z,AC Oulu,SJK,1:2,1:2,1,2,3,A,8,"8,41,48"
+finland1,Veikkausliiga,Finland,2024,2024-07-14,15:30,2024-07-14T15:30:00Z,Lahti,AC Oulu,0:0,1:2,1,2,3,A,46,"46,74,79"
+finland1,Veikkausliiga,Finland,2024,2024-07-14,14:00,2024-07-14T14:00:00Z,Ekenas,Inter Turku,0:2,0:7,0,7,7,A,25,"25,34,55,78,81,86,91"
+finland1,Veikkausliiga,Finland,2024,2024-07-15,16:00,2024-07-15T16:00:00Z,Haka,Ilves,1:2,4:3,4,3,7,H,30,"30,31,41,46,80,86,91"
+finland1,Veikkausliiga,Finland,2024,2024-07-20,14:00,2024-07-20T14:00:00Z,AC Oulu,Ekenas,0:0,2:0,2,0,2,H,68,"68,80"
+finland1,Veikkausliiga,Finland,2024,2024-07-20,14:00,2024-07-20T14:00:00Z,HJK,Haka,1:0,2:0,2,0,2,H,23,"23,53"
+finland1,Veikkausliiga,Finland,2024,2024-07-21,14:00,2024-07-21T14:00:00Z,Ilves,VPS,1:2,3:2,3,2,5,H,10,"10,34,45,77,90"
+finland1,Veikkausliiga,Finland,2024,2024-07-21,15:30,2024-07-21T15:30:00Z,KuPS,Lahti,0:0,1:0,1,0,1,H,73,73
+finland1,Veikkausliiga,Finland,2024,2024-07-21,12:00,2024-07-21T12:00:00Z,Mariehamn,SJK,0:0,0:4,0,4,4,A,59,"59,67,82,87"
+finland1,Veikkausliiga,Finland,2024,2024-07-22,15:00,2024-07-22T15:00:00Z,Inter Turku,Gnistan,1:1,2:2,2,2,4,D,27,"27,32,71,82"
+finland1,Veikkausliiga,Finland,2024,2024-07-27,14:00,2024-07-27T14:00:00Z,SJK,Lahti,2:2,5:5,5,5,10,D,2,"2,15,23,34,47,54,59,71,87,94"
+finland1,Veikkausliiga,Finland,2024,2024-07-27,14:00,2024-07-27T14:00:00Z,HJK,AC Oulu,1:0,3:0,3,0,3,H,49,"49,66,72"
+finland1,Veikkausliiga,Finland,2024,2024-07-28,12:00,2024-07-28T12:00:00Z,Haka,Gnistan,0:1,1:2,1,2,3,A,9,"9,69,71"
+finland1,Veikkausliiga,Finland,2024,2024-07-28,15:30,2024-07-28T15:30:00Z,VPS,Mariehamn,1:0,2:1,2,1,3,H,44,"44,51,79"
+finland1,Veikkausliiga,Finland,2024,2024-07-28,14:00,2024-07-28T14:00:00Z,Ekenas,KuPS,1:0,1:2,1,2,3,A,21,"21,74,87"
+finland1,Veikkausliiga,Finland,2024,2024-08-02,15:00,2024-08-02T15:00:00Z,Inter Turku,Mariehamn,1:0,3:0,3,0,3,H,44,"44,72,79"
+finland1,Veikkausliiga,Finland,2024,2024-08-03,16:00,2024-08-03T16:00:00Z,Lahti,HJK,1:1,2:1,2,1,3,H,26,"26,34,56"
+finland1,Veikkausliiga,Finland,2024,2024-08-04,15:30,2024-08-04T15:30:00Z,Gnistan,VPS,2:0,3:0,3,0,3,H,18,"18,31,69"
+finland1,Veikkausliiga,Finland,2024,2024-08-04,13:00,2024-08-04T13:00:00Z,AC Oulu,Ilves,0:0,0:1,0,1,1,A,55,55
+finland1,Veikkausliiga,Finland,2024,2024-08-04,15:30,2024-08-04T15:30:00Z,KuPS,SJK,1:0,2:1,2,1,3,H,28,"28,57,84"
+finland1,Veikkausliiga,Finland,2024,2024-08-04,15:30,2024-08-04T15:30:00Z,Ekenas,Haka,1:0,1:2,1,2,3,A,46,"46,59,78"
+finland1,Veikkausliiga,Finland,2024,2024-08-09,15:00,2024-08-09T15:00:00Z,Lahti,Ekenas,2:0,4:0,4,0,4,H,6,"6,38,89,91"
+finland1,Veikkausliiga,Finland,2024,2024-08-10,14:00,2024-08-10T14:00:00Z,AC Oulu,Inter Turku,1:0,1:0,1,0,1,H,12,12
+finland1,Veikkausliiga,Finland,2024,2024-08-11,14:00,2024-08-11T14:00:00Z,Haka,KuPS,0:2,2:2,2,2,4,D,29,"29,32,71,81"
+finland1,Veikkausliiga,Finland,2024,2024-08-11,12:00,2024-08-11T12:00:00Z,Ilves,Mariehamn,1:0,2:0,2,0,2,H,25,"25,49"
+finland1,Veikkausliiga,Finland,2024,2024-08-12,16:00,2024-08-12T16:00:00Z,SJK,VPS,2:0,3:1,3,1,4,H,19,"19,29,51,69"
+finland1,Veikkausliiga,Finland,2024,2024-08-16,15:15,2024-08-16T15:15:00Z,Inter Turku,SJK,0:0,3:0,3,0,3,H,76,"76,88,91"
+finland1,Veikkausliiga,Finland,2024,2024-08-18,15:30,2024-08-18T15:30:00Z,VPS,Haka,0:0,3:2,3,2,5,H,50,"50,56,71,90,93"
+finland1,Veikkausliiga,Finland,2024,2024-08-18,13:00,2024-08-18T13:00:00Z,Ekenas,HJK,0:0,0:3,0,3,3,A,56,"56,72,79"
+finland1,Veikkausliiga,Finland,2024,2024-08-18,13:00,2024-08-18T13:00:00Z,Gnistan,AC Oulu,2:0,2:0,2,0,2,H,9,"9,43"
+finland1,Veikkausliiga,Finland,2024,2024-08-18,13:00,2024-08-18T13:00:00Z,KuPS,Ilves,0:0,1:0,1,0,1,H,73,73
+finland1,Veikkausliiga,Finland,2024,2024-08-18,15:30,2024-08-18T15:30:00Z,Mariehamn,Lahti,0:0,0:0,0,0,0,D,,
+finland1,Veikkausliiga,Finland,2024,2024-08-21,15:00,2024-08-21T15:00:00Z,Gnistan,Mariehamn,0:1,2:1,2,1,3,H,7,"7,47,85"
+finland1,Veikkausliiga,Finland,2024,2024-08-24,14:00,2024-08-24T14:00:00Z,AC Oulu,Haka,0:1,0:1,0,1,1,A,19,19
+finland1,Veikkausliiga,Finland,2024,2024-08-24,14:00,2024-08-24T14:00:00Z,Ilves,Ekenas,4:0,5:0,5,0,5,H,11,"11,18,31,34,52"
+finland1,Veikkausliiga,Finland,2024,2024-08-25,15:30,2024-08-25T15:30:00Z,Lahti,VPS,0:0,0:0,0,0,0,D,,
+finland1,Veikkausliiga,Finland,2024,2024-08-25,13:00,2024-08-25T13:00:00Z,KuPS,Mariehamn,1:0,3:0,3,0,3,H,35,"35,51,86"
+finland1,Veikkausliiga,Finland,2024,2024-08-25,13:00,2024-08-25T13:00:00Z,HJK,Inter Turku,0:0,1:0,1,0,1,H,71,71
+finland1,Veikkausliiga,Finland,2024,2024-08-26,16:00,2024-08-26T16:00:00Z,SJK,Gnistan,0:1,0:1,0,1,1,A,16,16
+finland1,Veikkausliiga,Finland,2024,2024-09-01,13:00,2024-09-01T13:00:00Z,Ekenas,SJK,0:0,1:1,1,1,2,D,68,"68,82"
+finland1,Veikkausliiga,Finland,2024,2024-09-01,13:00,2024-09-01T13:00:00Z,Mariehamn,AC Oulu,0:1,2:1,2,1,3,H,28,"28,47,53"
+finland1,Veikkausliiga,Finland,2024,2024-09-01,13:00,2024-09-01T13:00:00Z,Haka,Lahti,0:1,1:1,1,1,2,D,43,"43,72"
+finland1,Veikkausliiga,Finland,2024,2024-09-01,13:00,2024-09-01T13:00:00Z,Gnistan,Ilves,0:0,1:1,1,1,2,D,62,"62,78"
+finland1,Veikkausliiga,Finland,2024,2024-09-01,13:00,2024-09-01T13:00:00Z,KuPS,Inter Turku,1:2,1:2,1,2,3,A,12,"12,26,38"
+finland1,Veikkausliiga,Finland,2024,2024-09-01,13:00,2024-09-01T13:00:00Z,VPS,HJK,1:1,1:3,1,3,4,A,5,"5,10,50,84"
+finland1,Veikkausliiga,Finland,2025,2025-04-05,14:00,2025-04-05T14:00:00Z,Haka,Gnistan,1:0,3:2,3,2,5,H,19,"19,56,71,90,100"
+finland1,Veikkausliiga,Finland,2025,2025-04-05,12:00,2025-04-05T12:00:00Z,VPS,AC Oulu,0:2,4:3,4,3,7,H,33,"33,41,57,69,73,90,91"
+finland1,Veikkausliiga,Finland,2025,2025-04-05,12:00,2025-04-05T12:00:00Z,KTP,SJK,0:0,0:1,0,1,1,A,73,73
+finland1,Veikkausliiga,Finland,2025,2025-04-05,12:00,2025-04-05T12:00:00Z,Inter Turku,KuPS,0:0,1:1,1,1,2,D,53,"53,76"
+finland1,Veikkausliiga,Finland,2025,2025-04-05,10:00,2025-04-05T10:00:00Z,Ilves,HJK,1:2,3:2,3,2,5,H,4,"4,14,38,68,77"
+finland1,Veikkausliiga,Finland,2025,2025-04-05,12:00,2025-04-05T12:00:00Z,Mariehamn,Jaro,0:1,0:2,0,2,2,A,6,"6,55"
+finland1,Veikkausliiga,Finland,2025,2025-04-11,15:00,2025-04-11T15:00:00Z,SJK,HJK,0:0,1:0,1,0,1,H,60,60
+finland1,Veikkausliiga,Finland,2025,2025-04-11,13:00,2025-04-11T13:00:00Z,KTP,VPS,1:1,2:2,2,2,4,D,34,"34,39,65,95"
+finland1,Veikkausliiga,Finland,2025,2025-04-12,10:00,2025-04-12T10:00:00Z,Haka,Mariehamn,0:1,0:1,0,1,1,A,28,28
+finland1,Veikkausliiga,Finland,2025,2025-04-12,14:23,2025-04-12T14:23:00Z,KuPS,AC Oulu,1:0,1:0,1,0,1,H,23,23
+finland1,Veikkausliiga,Finland,2025,2025-04-12,09:30,2025-04-12T09:30:00Z,Ilves,Jaro,2:0,2:1,2,1,3,H,15,"15,23,81"
+finland1,Veikkausliiga,Finland,2025,2025-04-12,12:00,2025-04-12T12:00:00Z,Inter Turku,Gnistan,1:0,3:0,3,0,3,H,37,"37,89,93"
+finland1,Veikkausliiga,Finland,2025,2025-04-19,10:00,2025-04-19T10:00:00Z,VPS,Inter Turku,0:1,0:2,0,2,2,A,31,"31,57"
+finland1,Veikkausliiga,Finland,2025,2025-04-19,12:00,2025-04-19T12:00:00Z,KTP,Ilves,0:1,0:5,0,5,5,A,27,"27,55,57,64,72"
+finland1,Veikkausliiga,Finland,2025,2025-04-19,14:00,2025-04-19T14:00:00Z,KuPS,Jaro,0:0,1:0,1,0,1,H,84,84
+finland1,Veikkausliiga,Finland,2025,2025-04-19,12:00,2025-04-19T12:00:00Z,Haka,AC Oulu,0:1,2:1,2,1,3,H,19,"19,56,77"
+finland1,Veikkausliiga,Finland,2025,2025-04-19,12:00,2025-04-19T12:00:00Z,Mariehamn,SJK,1:0,1:2,1,2,3,A,46,"46,57,84"
+finland1,Veikkausliiga,Finland,2025,2025-04-22,14:00,2025-04-22T14:00:00Z,HJK,Gnistan,0:0,0:1,0,1,1,A,60,60
+finland1,Veikkausliiga,Finland,2025,2025-04-23,13:00,2025-04-23T13:00:00Z,KuPS,Mariehamn,2:0,4:1,4,1,5,H,37,"37,43,72,80,83"
+finland1,Veikkausliiga,Finland,2025,2025-04-23,14:00,2025-04-23T14:00:00Z,SJK,AC Oulu,1:1,3:1,3,1,4,H,38,"38,42,53,65"
+finland1,Veikkausliiga,Finland,2025,2025-04-26,10:00,2025-04-26T10:00:00Z,AC Oulu,Inter Turku,1:2,1:4,1,4,5,A,17,"17,28,36,81,88"
+finland1,Veikkausliiga,Finland,2025,2025-04-26,12:00,2025-04-26T12:00:00Z,Jaro,KTP,1:1,2:3,2,3,5,A,33,"33,34,63,74,77"
+finland1,Veikkausliiga,Finland,2025,2025-04-26,14:00,2025-04-26T14:00:00Z,HJK,VPS,2:0,3:1,3,1,4,H,4,"4,46,62,88"
+finland1,Veikkausliiga,Finland,2025,2025-04-27,11:00,2025-04-27T11:00:00Z,Gnistan,KuPS,1:0,1:2,1,2,3,A,28,"28,47,77"
+finland1,Veikkausliiga,Finland,2025,2025-04-27,13:30,2025-04-27T13:30:00Z,Mariehamn,Ilves,2:0,3:2,3,2,5,H,17,"17,29,55,60,61"
+finland1,Veikkausliiga,Finland,2025,2025-04-28,14:00,2025-04-28T14:00:00Z,SJK,Haka,1:0,2:2,2,2,4,D,22,"22,76,90,96"
+finland1,Veikkausliiga,Finland,2025,2025-05-02,13:00,2025-05-02T13:00:00Z,VPS,Ilves,0:0,1:0,1,0,1,H,93,93
+finland1,Veikkausliiga,Finland,2025,2025-05-02,13:00,2025-05-02T13:00:00Z,Haka,Jaro,0:0,0:1,0,1,1,A,88,88
+finland1,Veikkausliiga,Finland,2025,2025-05-02,13:00,2025-05-02T13:00:00Z,KTP,AC Oulu,0:1,1:3,1,3,4,A,4,"4,78,88,92"
+finland1,Veikkausliiga,Finland,2025,2025-05-02,15:00,2025-05-02T15:00:00Z,KuPS,SJK,1:0,1:0,1,0,1,H,46,46
+finland1,Veikkausliiga,Finland,2025,2025-05-03,12:00,2025-05-03T12:00:00Z,Inter Turku,HJK,0:1,1:1,1,1,2,D,24,"24,73"
+finland1,Veikkausliiga,Finland,2025,2025-05-03,10:00,2025-05-03T10:00:00Z,Gnistan,Mariehamn,2:0,2:0,2,0,2,H,3,"3,6"
+finland1,Veikkausliiga,Finland,2025,2025-05-09,14:31,2025-05-09T14:31:00Z,Ilves,Haka,2:1,3:2,3,2,5,H,1,"1,36,41,87,90"
+finland1,Veikkausliiga,Finland,2025,2025-05-10,14:00,2025-05-10T14:00:00Z,AC Oulu,Gnistan,0:0,2:3,2,3,5,A,47,"47,50,58,65,87"
+finland1,Veikkausliiga,Finland,2025,2025-05-10,12:00,2025-05-10T12:00:00Z,Mariehamn,Inter Turku,1:0,2:2,2,2,4,D,12,"12,70,72,83"
+finland1,Veikkausliiga,Finland,2025,2025-05-10,10:00,2025-05-10T10:00:00Z,KuPS,KTP,2:0,3:0,3,0,3,H,26,"26,44,57"
+finland1,Veikkausliiga,Finland,2025,2025-05-11,11:00,2025-05-11T11:00:00Z,Jaro,HJK,0:0,0:3,0,3,3,A,65,"65,72,82"
+finland1,Veikkausliiga,Finland,2025,2025-05-12,14:00,2025-05-12T14:00:00Z,SJK,VPS,1:1,2:3,2,3,5,A,5,"5,23,50,63,91"
+finland1,Veikkausliiga,Finland,2025,2025-05-16,13:00,2025-05-16T13:00:00Z,Gnistan,SJK,1:1,2:2,2,2,4,D,14,"14,25,60,72"
+finland1,Veikkausliiga,Finland,2025,2025-05-16,15:00,2025-05-16T15:00:00Z,Haka,KuPS,0:1,1:3,1,3,4,A,17,"17,75,89,93"
+finland1,Veikkausliiga,Finland,2025,2025-05-17,12:00,2025-05-17T12:00:00Z,HJK,KTP,1:1,4:1,4,1,5,H,8,"8,34,66,70,91"
+finland1,Veikkausliiga,Finland,2025,2025-05-17,12:00,2025-05-17T12:00:00Z,Inter Turku,Ilves,1:1,3:1,3,1,4,H,6,"6,10,81,89"
+finland1,Veikkausliiga,Finland,2025,2025-05-17,12:00,2025-05-17T12:00:00Z,AC Oulu,Mariehamn,0:0,0:1,0,1,1,A,56,56
+finland1,Veikkausliiga,Finland,2025,2025-05-17,14:00,2025-05-17T14:00:00Z,VPS,Jaro,0:0,0:0,0,0,0,D,,
+finland1,Veikkausliiga,Finland,2025,2025-05-20,13:00,2025-05-20T13:00:00Z,HJK,SJK,3:0,4:2,4,2,6,H,8,"8,15,35,56,68,88"
+finland1,Veikkausliiga,Finland,2025,2025-05-21,13:00,2025-05-21T13:00:00Z,Ilves,KuPS,0:0,3:0,3,0,3,H,56,"56,70,89"
+finland1,Veikkausliiga,Finland,2025,2025-05-23,13:00,2025-05-23T13:00:00Z,KTP,Haka,0:0,0:0,0,0,0,D,,
+finland1,Veikkausliiga,Finland,2025,2025-05-24,12:00,2025-05-24T12:00:00Z,Ilves,AC Oulu,0:0,0:0,0,0,0,D,,
+finland1,Veikkausliiga,Finland,2025,2025-05-24,10:00,2025-05-24T10:00:00Z,Jaro,Gnistan,1:1,1:1,1,1,2,D,1,"1,42"
+finland1,Veikkausliiga,Finland,2025,2025-05-24,14:00,2025-05-24T14:00:00Z,Mariehamn,HJK,0:1,0:4,0,4,4,A,31,"31,53,76,87"
+finland1,Veikkausliiga,Finland,2025,2025-05-25,13:30,2025-05-25T13:30:00Z,SJK,Inter Turku,0:1,0:1,0,1,1,A,11,11
+finland1,Veikkausliiga,Finland,2025,2025-05-25,11:00,2025-05-25T11:00:00Z,KuPS,VPS,0:1,0:2,0,2,2,A,26,"26,65"
+finland1,Veikkausliiga,Finland,2025,2025-05-31,14:00,2025-05-31T14:00:00Z,HJK,KuPS,0:0,0:0,0,0,0,D,,
+finland1,Veikkausliiga,Finland,2025,2025-05-31,12:00,2025-05-31T12:00:00Z,AC Oulu,SJK,0:0,2:2,2,2,4,D,62,"62,66,88,94"
+finland1,Veikkausliiga,Finland,2025,2025-05-31,12:00,2025-05-31T12:00:00Z,Haka,VPS,1:0,2:1,2,1,3,H,46,"46,70,76"
+finland1,Veikkausliiga,Finland,2025,2025-05-31,10:00,2025-05-31T10:00:00Z,KTP,Mariehamn,0:1,2:2,2,2,4,D,22,"22,49,68,93"
+finland1,Veikkausliiga,Finland,2025,2025-06-01,13:30,2025-06-01T13:30:00Z,Jaro,Inter Turku,0:0,0:1,0,1,1,A,62,62
+finland1,Veikkausliiga,Finland,2025,2025-06-01,11:00,2025-06-01T11:00:00Z,Gnistan,Ilves,0:0,0:2,0,2,2,A,87,"87,94"
+finland1,Veikkausliiga,Finland,2025,2025-06-14,14:00,2025-06-14T14:00:00Z,SJK,Jaro,2:0,3:1,3,1,4,H,11,"11,29,87,94"
+finland1,Veikkausliiga,Finland,2025,2025-06-14,14:00,2025-06-14T14:00:00Z,KuPS,Ilves,0:2,0:3,0,3,3,A,31,"31,44,56"
+finland1,Veikkausliiga,Finland,2025,2025-06-14,09:00,2025-06-14T09:00:00Z,Inter Turku,Haka,1:0,1:1,1,1,2,D,14,"14,54"
+finland1,Veikkausliiga,Finland,2025,2025-06-14,12:00,2025-06-14T12:00:00Z,AC Oulu,HJK,0:1,0:4,0,4,4,A,21,"21,71,78,91"
+finland1,Veikkausliiga,Finland,2025,2025-06-14,14:00,2025-06-14T14:00:00Z,Gnistan,KTP,0:1,2:1,2,1,3,H,34,"34,65,92"
+finland1,Veikkausliiga,Finland,2025,2025-06-14,14:00,2025-06-14T14:00:00Z,Mariehamn,VPS,0:1,1:5,1,5,6,A,6,"6,54,57,67,72,80"
+finland1,Veikkausliiga,Finland,2025,2025-06-18,12:00,2025-06-18T12:00:00Z,Ilves,SJK,0:1,2:3,2,3,5,A,47,"47,61,69,90,93"
+finland1,Veikkausliiga,Finland,2025,2025-06-18,16:00,2025-06-18T16:00:00Z,Jaro,AC Oulu,0:0,2:1,2,1,3,H,49,"49,71,88"
+finland1,Veikkausliiga,Finland,2025,2025-06-18,12:00,2025-06-18T12:00:00Z,Mariehamn,KuPS,0:0,1:0,1,0,1,H,79,79
+finland1,Veikkausliiga,Finland,2025,2025-06-18,16:00,2025-06-18T16:00:00Z,VPS,Gnistan,0:0,0:0,0,0,0,D,,
+finland1,Veikkausliiga,Finland,2025,2025-06-18,16:00,2025-06-18T16:00:00Z,HJK,Haka,2:1,3:1,3,1,4,H,13,"13,23,26,58"
+finland1,Veikkausliiga,Finland,2025,2025-06-19,13:00,2025-06-19T13:00:00Z,Inter Turku,KTP,2:0,5:0,5,0,5,H,18,"18,44,61,82,92"
+finland1,Veikkausliiga,Finland,2025,2025-06-27,13:00,2025-06-27T13:00:00Z,Gnistan,Inter Turku,2:1,2:2,2,2,4,D,12,"12,26,45,92"
+finland1,Veikkausliiga,Finland,2025,2025-06-27,15:00,2025-06-27T15:00:00Z,KuPS,HJK,2:0,3:0,3,0,3,H,3,"3,8,71"
+finland1,Veikkausliiga,Finland,2025,2025-06-28,07:00,2025-06-28T07:00:00Z,SJK,Mariehamn,3:0,4:1,4,1,5,H,6,"6,17,18,64,93"
+finland1,Veikkausliiga,Finland,2025,2025-06-28,13:00,2025-06-28T13:00:00Z,Haka,Ilves,0:1,0:4,0,4,4,A,21,"21,49,89,93"
+finland1,Veikkausliiga,Finland,2025,2025-06-28,18:00,2025-06-28T18:00:00Z,AC Oulu,VPS,1:1,2:1,2,1,3,H,33,"33,43,57"
+finland1,Veikkausliiga,Finland,2025,2025-06-28,15:00,2025-06-28T15:00:00Z,KTP,Jaro,2:1,3:2,3,2,5,H,21,"21,34,43,49,94"
+finland1,Veikkausliiga,Finland,2025,2025-07-01,13:00,2025-07-01T13:00:00Z,KuPS,Gnistan,3:1,6:2,6,2,8,H,16,"16,37,41,46,48,51,64,80"
+finland1,Veikkausliiga,Finland,2025,2025-07-02,13:00,2025-07-02T13:00:00Z,HJK,Jaro,1:0,2:3,2,3,5,A,16,"16,54,56,61,96"
+finland1,Veikkausliiga,Finland,2025,2025-07-02,13:00,2025-07-02T13:00:00Z,VPS,Haka,1:2,1:2,1,2,3,A,6,"6,13,33"
+finland1,Veikkausliiga,Finland,2025,2025-07-02,13:00,2025-07-02T13:00:00Z,Inter Turku,Mariehamn,0:0,0:0,0,0,0,D,,
+finland1,Veikkausliiga,Finland,2025,2025-07-02,13:00,2025-07-02T13:00:00Z,Ilves,KTP,1:0,2:1,2,1,3,H,14,"14,46,85"
+finland1,Veikkausliiga,Finland,2025,2025-07-04,13:00,2025-07-04T13:00:00Z,AC Oulu,KuPS,1:0,2:2,2,2,4,D,5,"5,52,65,78"
+finland1,Veikkausliiga,Finland,2025,2025-07-05,14:00,2025-07-05T14:00:00Z,VPS,HJK,0:0,0:2,0,2,2,A,54,"54,70"
+finland1,Veikkausliiga,Finland,2025,2025-07-05,12:00,2025-07-05T12:00:00Z,SJK,Ilves,1:0,1:1,1,1,2,D,14,"14,64"
+finland1,Veikkausliiga,Finland,2025,2025-07-06,13:30,2025-07-06T13:30:00Z,Haka,Inter Turku,0:1,0:1,0,1,1,A,23,23
+finland1,Veikkausliiga,Finland,2025,2025-07-06,11:00,2025-07-06T11:00:00Z,Jaro,Mariehamn,1:0,1:1,1,1,2,D,35,"35,50"
+finland1,Veikkausliiga,Finland,2025,2025-07-07,13:00,2025-07-07T13:00:00Z,KTP,Gnistan,0:0,0:0,0,0,0,D,,
+finland1,Veikkausliiga,Finland,2025,2025-07-12,12:00,2025-07-12T12:00:00Z,Inter Turku,Jaro,3:0,3:1,3,1,4,H,21,"21,40,46,77"
+finland1,Veikkausliiga,Finland,2025,2025-07-13,13:30,2025-07-13T13:30:00Z,AC Oulu,KTP,0:1,3:2,3,2,5,H,43,"43,55,58,75,89"
+finland1,Veikkausliiga,Finland,2025,2025-07-13,11:00,2025-07-13T11:00:00Z,Gnistan,Haka,0:0,2:0,2,0,2,H,56,"56,71"
+finland1,Veikkausliiga,Finland,2025,2025-07-14,13:00,2025-07-14T13:00:00Z,Ilves,VPS,1:0,3:2,3,2,5,H,23,"23,48,75,85,89"
+finland1,Veikkausliiga,Finland,2025,2025-07-18,13:00,2025-07-18T13:00:00Z,KTP,Inter Turku,2:2,2:2,2,2,4,D,7,"7,28,31,33"
+finland1,Veikkausliiga,Finland,2025,2025-07-19,12:00,2025-07-19T12:00:00Z,VPS,KuPS,0:0,1:1,1,1,2,D,80,"80,89"
+finland1,Veikkausliiga,Finland,2025,2025-07-20,13:30,2025-07-20T13:30:00Z,Jaro,Ilves,0:0,0:1,0,1,1,A,58,58
+finland1,Veikkausliiga,Finland,2025,2025-07-20,11:00,2025-07-20T11:00:00Z,SJK,Gnistan,0:1,3:1,3,1,4,H,11,"11,59,63,85"
+finland1,Veikkausliiga,Finland,2025,2025-07-20,13:30,2025-07-20T13:30:00Z,HJK,AC Oulu,2:0,3:1,3,1,4,H,24,"24,32,56,90"
+finland1,Veikkausliiga,Finland,2025,2025-07-21,13:00,2025-07-21T13:00:00Z,Mariehamn,Haka,0:1,1:1,1,1,2,D,8,"8,57"
+finland1,Veikkausliiga,Finland,2025,2025-07-25,14:00,2025-07-25T14:00:00Z,Jaro,VPS,0:0,2:2,2,2,4,D,50,"50,62,68,71"
+finland1,Veikkausliiga,Finland,2025,2025-07-26,10:00,2025-07-26T10:00:00Z,Haka,KTP,1:1,2:3,2,3,5,A,22,"22,24,51,53,61"
+finland1,Veikkausliiga,Finland,2025,2025-07-26,11:00,2025-07-26T11:00:00Z,Mariehamn,AC Oulu,0:0,0:1,0,1,1,A,85,85
+finland1,Veikkausliiga,Finland,2025,2025-07-27,12:00,2025-07-27T12:00:00Z,Inter Turku,SJK,3:1,4:1,4,1,5,H,1,"1,27,38,46,95"
+finland1,Veikkausliiga,Finland,2025,2025-07-28,14:00,2025-07-28T14:00:00Z,Gnistan,HJK,0:1,2:4,2,4,6,A,38,"38,54,57,65,74,81"
+finland1,Veikkausliiga,Finland,2025,2025-08-01,13:00,2025-08-01T13:00:00Z,VPS,Mariehamn,0:0,1:1,1,1,2,D,63,"63,95"
+finland1,Veikkausliiga,Finland,2025,2025-08-02,12:00,2025-08-02T12:00:00Z,KuPS,Haka,2:0,3:2,3,2,5,H,11,"11,31,51,59,77"
+finland1,Veikkausliiga,Finland,2025,2025-08-02,14:00,2025-08-02T14:00:00Z,AC Oulu,Jaro,0:1,0:1,0,1,1,A,38,38
+finland1,Veikkausliiga,Finland,2025,2025-08-03,11:00,2025-08-03T11:00:00Z,SJK,KTP,2:0,3:0,3,0,3,H,19,"19,45,73"
+finland1,Veikkausliiga,Finland,2025,2025-08-04,14:00,2025-08-04T14:00:00Z,HJK,Inter Turku,0:2,1:4,1,4,5,A,18,"18,27,70,86,91"
+finland1,Veikkausliiga,Finland,2025,2025-08-04,13:00,2025-08-04T13:00:00Z,Ilves,Gnistan,1:1,2:2,2,2,4,D,10,"10,12,54,75"
+finland1,Veikkausliiga,Finland,2025,2025-08-08,13:00,2025-08-08T13:00:00Z,Inter Turku,AC Oulu,1:0,3:2,3,2,5,H,28,"28,47,58,64,88"
+finland1,Veikkausliiga,Finland,2025,2025-08-09,10:00,2025-08-09T10:00:00Z,Jaro,Haka,0:0,2:1,2,1,3,H,62,"62,73,77"
+finland1,Veikkausliiga,Finland,2025,2025-08-09,11:00,2025-08-09T11:00:00Z,KTP,KuPS,0:1,0:2,0,2,2,A,7,"7,85"
+finland1,Veikkausliiga,Finland,2025,2025-08-09,14:00,2025-08-09T14:00:00Z,Mariehamn,Gnistan,0:2,2:5,2,5,7,A,11,"11,15,51,53,62,68,71"
+finland1,Veikkausliiga,Finland,2025,2025-08-10,13:30,2025-08-10T13:30:00Z,VPS,SJK,1:0,1:2,1,2,3,A,29,"29,52,78"
+finland1,Veikkausliiga,Finland,2025,2025-08-11,14:00,2025-08-11T14:00:00Z,HJK,Ilves,0:0,5:1,5,1,6,H,65,"65,70,72,86,89,93"
+finland1,Veikkausliiga,Finland,2025,2025-08-15,13:00,2025-08-15T13:00:00Z,Gnistan,VPS,0:0,0:0,0,0,0,D,,
+finland1,Veikkausliiga,Finland,2025,2025-08-16,14:00,2025-08-16T14:00:00Z,Mariehamn,KTP,0:0,3:0,3,0,3,H,52,"52,63,89"
+finland1,Veikkausliiga,Finland,2025,2025-08-16,12:00,2025-08-16T12:00:00Z,AC Oulu,Ilves,0:0,0:4,0,4,4,A,49,"49,54,81,86"
+finland1,Veikkausliiga,Finland,2025,2025-08-17,10:00,2025-08-17T10:00:00Z,Haka,HJK,1:0,1:2,1,2,3,A,10,"10,51,67"
+finland1,Veikkausliiga,Finland,2025,2025-08-17,12:00,2025-08-17T12:00:00Z,KuPS,Inter Turku,0:0,2:1,2,1,3,H,57,"57,78,85"
+finland1,Veikkausliiga,Finland,2025,2025-08-18,14:00,2025-08-18T14:00:00Z,Jaro,SJK,0:3,0:4,0,4,4,A,10,"10,29,34,77"
+finland1,Veikkausliiga,Finland,2025,2025-08-22,13:00,2025-08-22T13:00:00Z,VPS,KTP,1:2,3:2,3,2,5,H,12,"12,22,47,48,57"
+finland1,Veikkausliiga,Finland,2025,2025-08-23,10:00,2025-08-23T10:00:00Z,Ilves,Inter Turku,1:0,1:0,1,0,1,H,16,16
+finland1,Veikkausliiga,Finland,2025,2025-08-24,10:00,2025-08-24T10:00:00Z,HJK,Mariehamn,3:1,8:2,8,2,10,H,7,"7,15,29,43,46,63,70,73,77,89"
+finland1,Veikkausliiga,Finland,2025,2025-08-24,13:30,2025-08-24T13:30:00Z,Jaro,KuPS,1:1,1:3,1,3,4,A,26,"26,39,67,73"
+finland1,Veikkausliiga,Finland,2025,2025-08-25,13:00,2025-08-25T13:00:00Z,Haka,SJK,0:1,2:3,2,3,5,A,11,"11,51,59,66,91"
+finland1,Veikkausliiga,Finland,2025,2025-08-25,14:00,2025-08-25T14:00:00Z,Gnistan,AC Oulu,1:1,3:2,3,2,5,H,7,"7,21,74,82,83"
+finland1,Veikkausliiga,Finland,2025,2025-08-31,12:00,2025-08-31T12:00:00Z,Inter Turku,VPS,0:0,2:1,2,1,3,H,52,"52,85,98"
+finland1,Veikkausliiga,Finland,2025,2025-08-31,12:00,2025-08-31T12:00:00Z,Gnistan,Jaro,0:1,1:2,1,2,3,A,16,"16,53,56"
+finland1,Veikkausliiga,Finland,2025,2025-08-31,12:00,2025-08-31T12:00:00Z,Ilves,Mariehamn,0:0,2:1,2,1,3,H,50,"50,75,84"
+finland1,Veikkausliiga,Finland,2025,2025-08-31,12:00,2025-08-31T12:00:00Z,SJK,KuPS,1:1,1:1,1,1,2,D,11,"11,24"
+finland1,Veikkausliiga,Finland,2025,2025-08-31,12:00,2025-08-31T12:00:00Z,KTP,HJK,1:2,1:4,1,4,5,A,8,"8,31,35,54,76"
+finland1,Veikkausliiga,Finland,2025,2025-08-31,12:00,2025-08-31T12:00:00Z,AC Oulu,Haka,3:1,3:2,3,2,5,H,11,"11,16,40,45,90"

@@ -1,0 +1,721 @@
+league,league_name,country,season,match_date,time,kickoff_utc,home_team,away_team,ht_result,ft_result,home_goals,away_goals,total_goals,result,first_goal_time,all_goal_times
+sweden2,Superettan,Sweden,2023,2023-04-01,13:00,2023-04-01T13:00:00Z,Sundsvall,Landskrona,0:0,2:0,2,0,2,H,62,"62,95"
+sweden2,Superettan,Sweden,2023,2023-04-01,13:00,2023-04-01T13:00:00Z,Brage,Vasteras SK,0:0,1:2,1,2,3,A,50,"50,51,80"
+sweden2,Superettan,Sweden,2023,2023-04-02,13:00,2023-04-02T13:00:00Z,Ostersund,GAIS,0:1,1:1,1,1,2,D,36,"36,89"
+sweden2,Superettan,Sweden,2023,2023-04-02,11:00,2023-04-02T11:00:00Z,Utsikten,Skovde AIK,0:0,1:0,1,0,1,H,69,69
+sweden2,Superettan,Sweden,2023,2023-04-02,11:00,2023-04-02T11:00:00Z,Trelleborg,Gefle,0:1,0:1,0,1,1,A,3,3
+sweden2,Superettan,Sweden,2023,2023-04-03,17:00,2023-04-03T17:00:00Z,Jonkoping,Orebro,0:0,0:0,0,0,0,D,,
+sweden2,Superettan,Sweden,2023,2023-04-03,17:00,2023-04-03T17:00:00Z,Orgryte,AFC Eskilstuna,1:1,2:2,2,2,4,D,35,"35,39,60,71"
+sweden2,Superettan,Sweden,2023,2023-04-04,17:00,2023-04-04T17:00:00Z,Helsingborg,Oster,0:0,0:1,0,1,1,A,89,89
+sweden2,Superettan,Sweden,2023,2023-04-07,13:00,2023-04-07T13:00:00Z,GAIS,Brage,1:0,3:0,3,0,3,H,41,"41,49,65"
+sweden2,Superettan,Sweden,2023,2023-04-09,11:00,2023-04-09T11:00:00Z,Landskrona,Utsikten,0:1,1:3,1,3,4,A,48,"48,49,53,57"
+sweden2,Superettan,Sweden,2023,2023-04-09,15:00,2023-04-09T15:00:00Z,Orebro,Ostersund,0:0,0:0,0,0,0,D,,
+sweden2,Superettan,Sweden,2023,2023-04-09,15:00,2023-04-09T15:00:00Z,Skovde AIK,Jonkoping,2:3,3:3,3,3,6,D,18,"18,26,30,34,39,75"
+sweden2,Superettan,Sweden,2023,2023-04-10,13:00,2023-04-10T13:00:00Z,Oster,Trelleborg,3:1,5:2,5,2,7,H,10,"10,24,41,43,48,55,94"
+sweden2,Superettan,Sweden,2023,2023-04-10,15:00,2023-04-10T15:00:00Z,AFC Eskilstuna,Sundsvall,0:1,0:1,0,1,1,A,9,9
+sweden2,Superettan,Sweden,2023,2023-04-10,13:00,2023-04-10T13:00:00Z,Vasteras SK,Orgryte,0:0,0:0,0,0,0,D,,
+sweden2,Superettan,Sweden,2023,2023-04-10,11:00,2023-04-10T11:00:00Z,Gefle,Helsingborg,0:0,1:0,1,0,1,H,80,80
+sweden2,Superettan,Sweden,2023,2023-04-15,13:00,2023-04-15T13:00:00Z,Landskrona,Skovde AIK,1:0,2:0,2,0,2,H,42,"42,54"
+sweden2,Superettan,Sweden,2023,2023-04-15,11:00,2023-04-15T11:00:00Z,Helsingborg,Vasteras SK,0:0,0:1,0,1,1,A,83,83
+sweden2,Superettan,Sweden,2023,2023-04-15,11:00,2023-04-15T11:00:00Z,Oster,AFC Eskilstuna,2:0,3:0,3,0,3,H,30,"30,35,55"
+sweden2,Superettan,Sweden,2023,2023-04-15,15:00,2023-04-15T15:00:00Z,Orebro,Brage,0:0,0:2,0,2,2,A,56,"56,73"
+sweden2,Superettan,Sweden,2023,2023-04-16,13:00,2023-04-16T13:00:00Z,Utsikten,GAIS,1:1,1:2,1,2,3,A,17,"17,48,80"
+sweden2,Superettan,Sweden,2023,2023-04-17,17:00,2023-04-17T17:00:00Z,Trelleborg,Orgryte,1:0,2:0,2,0,2,H,32,"32,94"
+sweden2,Superettan,Sweden,2023,2023-04-17,17:00,2023-04-17T17:00:00Z,Jonkoping,Gefle,1:1,2:1,2,1,3,H,10,"10,13,63"
+sweden2,Superettan,Sweden,2023,2023-04-18,17:00,2023-04-18T17:00:00Z,Sundsvall,Ostersund,0:1,0:3,0,3,3,A,30,"30,68,92"
+sweden2,Superettan,Sweden,2023,2023-04-22,11:00,2023-04-22T11:00:00Z,AFC Eskilstuna,Trelleborg,0:0,1:0,1,0,1,H,78,78
+sweden2,Superettan,Sweden,2023,2023-04-22,13:00,2023-04-22T13:00:00Z,GAIS,Landskrona,1:0,2:0,2,0,2,H,5,"5,81"
+sweden2,Superettan,Sweden,2023,2023-04-22,13:00,2023-04-22T13:00:00Z,Brage,Helsingborg,1:0,1:0,1,0,1,H,38,38
+sweden2,Superettan,Sweden,2023,2023-04-23,13:00,2023-04-23T13:00:00Z,Gefle,Utsikten,0:1,1:1,1,1,2,D,35,"35,63"
+sweden2,Superettan,Sweden,2023,2023-04-24,17:00,2023-04-24T17:00:00Z,Orgryte,Jonkoping,1:1,2:2,2,2,4,D,38,"38,47,48,86"
+sweden2,Superettan,Sweden,2023,2023-04-24,17:00,2023-04-24T17:00:00Z,Ostersund,Skovde AIK,1:1,2:1,2,1,3,H,18,"18,25,68"
+sweden2,Superettan,Sweden,2023,2023-04-24,11:00,2023-04-24T11:00:00Z,Sundsvall,Oster,1:1,2:3,2,3,5,A,17,"17,25,57,64,67"
+sweden2,Superettan,Sweden,2023,2023-04-25,17:00,2023-04-25T17:00:00Z,Vasteras SK,Orebro,2:0,3:0,3,0,3,H,8,"8,41,89"
+sweden2,Superettan,Sweden,2023,2023-04-29,11:00,2023-04-29T11:00:00Z,Oster,Ostersund,0:0,0:1,0,1,1,A,83,83
+sweden2,Superettan,Sweden,2023,2023-04-29,13:00,2023-04-29T13:00:00Z,Landskrona,Gefle,1:0,1:0,1,0,1,H,46,46
+sweden2,Superettan,Sweden,2023,2023-04-29,13:00,2023-04-29T13:00:00Z,Jonkoping,Vasteras SK,1:0,2:1,2,1,3,H,43,"43,54,58"
+sweden2,Superettan,Sweden,2023,2023-04-30,11:00,2023-04-30T11:00:00Z,Skovde AIK,Brage,0:0,0:0,0,0,0,D,,
+sweden2,Superettan,Sweden,2023,2023-04-30,13:00,2023-04-30T13:00:00Z,Orebro,AFC Eskilstuna,3:0,3:0,3,0,3,H,2,"2,6,10"
+sweden2,Superettan,Sweden,2023,2023-05-01,13:00,2023-05-01T13:00:00Z,Utsikten,Orgryte,1:1,2:1,2,1,3,H,3,"3,26,47"
+sweden2,Superettan,Sweden,2023,2023-05-01,13:00,2023-05-01T13:00:00Z,Trelleborg,Sundsvall,3:1,3:4,3,4,7,A,10,"10,24,25,35,70,78,86"
+sweden2,Superettan,Sweden,2023,2023-05-02,17:00,2023-05-02T17:00:00Z,Helsingborg,GAIS,1:1,2:1,2,1,3,H,12,"12,39,76"
+sweden2,Superettan,Sweden,2023,2023-05-05,17:00,2023-05-05T17:00:00Z,AFC Eskilstuna,Utsikten,0:0,1:1,1,1,2,D,57,"57,58"
+sweden2,Superettan,Sweden,2023,2023-05-06,13:00,2023-05-06T13:00:00Z,Ostersund,Jonkoping,2:2,3:3,3,3,6,D,2,"2,22,27,48,67,80"
+sweden2,Superettan,Sweden,2023,2023-05-06,13:00,2023-05-06T13:00:00Z,Gefle,Vasteras SK,0:1,0:3,0,3,3,A,7,"7,47,53"
+sweden2,Superettan,Sweden,2023,2023-05-07,11:00,2023-05-07T11:00:00Z,Skovde AIK,Orebro,0:0,1:2,1,2,3,A,60,"60,82,93"
+sweden2,Superettan,Sweden,2023,2023-05-07,13:00,2023-05-07T13:00:00Z,GAIS,Trelleborg,1:1,2:1,2,1,3,H,29,"29,36,54"
+sweden2,Superettan,Sweden,2023,2023-05-08,17:00,2023-05-08T17:00:00Z,Brage,Sundsvall,2:0,2:0,2,0,2,H,17,"17,35"
+sweden2,Superettan,Sweden,2023,2023-05-08,17:00,2023-05-08T17:00:00Z,Orgryte,Oster,1:2,2:2,2,2,4,D,5,"5,31,40,46"
+sweden2,Superettan,Sweden,2023,2023-05-09,17:00,2023-05-09T17:00:00Z,Landskrona,Helsingborg,0:1,2:1,2,1,3,H,15,"15,53,67"
+sweden2,Superettan,Sweden,2023,2023-05-12,17:00,2023-05-12T17:00:00Z,Jonkoping,AFC Eskilstuna,0:0,2:3,2,3,5,A,49,"49,65,86,93,95"
+sweden2,Superettan,Sweden,2023,2023-05-13,13:00,2023-05-13T13:00:00Z,Vasteras SK,Landskrona,0:0,0:0,0,0,0,D,,
+sweden2,Superettan,Sweden,2023,2023-05-13,13:00,2023-05-13T13:00:00Z,Oster,GAIS,1:1,1:2,1,2,3,A,20,"20,29,96"
+sweden2,Superettan,Sweden,2023,2023-05-14,11:00,2023-05-14T11:00:00Z,Utsikten,Brage,2:1,4:1,4,1,5,H,5,"5,15,26,72,87"
+sweden2,Superettan,Sweden,2023,2023-05-14,13:00,2023-05-14T13:00:00Z,Gefle,Skovde AIK,2:1,4:1,4,1,5,H,13,"13,16,22,55,57"
+sweden2,Superettan,Sweden,2023,2023-05-15,17:00,2023-05-15T17:00:00Z,Trelleborg,Ostersund,0:0,1:0,1,0,1,H,47,47
+sweden2,Superettan,Sweden,2023,2023-05-15,17:00,2023-05-15T17:00:00Z,Sundsvall,Helsingborg,1:0,1:1,1,1,2,D,17,"17,83"
+sweden2,Superettan,Sweden,2023,2023-05-16,17:00,2023-05-16T17:00:00Z,Orebro,Orgryte,0:0,0:0,0,0,0,D,,
+sweden2,Superettan,Sweden,2023,2023-05-19,17:00,2023-05-19T17:00:00Z,Brage,Gefle,0:1,1:1,1,1,2,D,17,"17,51"
+sweden2,Superettan,Sweden,2023,2023-05-20,11:00,2023-05-20T11:00:00Z,Landskrona,Orebro,2:1,3:2,3,2,5,H,32,"32,35,45,54,74"
+sweden2,Superettan,Sweden,2023,2023-05-20,13:00,2023-05-20T13:00:00Z,GAIS,Jonkoping,0:0,0:1,0,1,1,A,89,89
+sweden2,Superettan,Sweden,2023,2023-05-20,13:00,2023-05-20T13:00:00Z,Skovde AIK,Trelleborg,0:2,2:3,2,3,5,A,16,"16,40,55,62,86"
+sweden2,Superettan,Sweden,2023,2023-05-21,13:00,2023-05-21T13:00:00Z,Helsingborg,Utsikten,0:0,0:1,0,1,1,A,82,82
+sweden2,Superettan,Sweden,2023,2023-05-21,11:00,2023-05-21T11:00:00Z,AFC Eskilstuna,Ostersund,1:1,1:1,1,1,2,D,21,"21,30"
+sweden2,Superettan,Sweden,2023,2023-05-22,17:00,2023-05-22T17:00:00Z,Vasteras SK,Oster,0:0,2:1,2,1,3,H,60,"60,63,88"
+sweden2,Superettan,Sweden,2023,2023-05-23,17:00,2023-05-23T17:00:00Z,Orgryte,Sundsvall,0:0,1:0,1,0,1,H,64,64
+sweden2,Superettan,Sweden,2023,2023-05-26,17:00,2023-05-26T17:00:00Z,AFC Eskilstuna,GAIS,0:0,0:0,0,0,0,D,,
+sweden2,Superettan,Sweden,2023,2023-05-26,17:00,2023-05-26T17:00:00Z,Oster,Landskrona,1:0,2:1,2,1,3,H,6,"6,69,73"
+sweden2,Superettan,Sweden,2023,2023-05-27,11:00,2023-05-27T11:00:00Z,Jonkoping,Brage,3:0,4:1,4,1,5,H,14,"14,21,34,49,73"
+sweden2,Superettan,Sweden,2023,2023-05-27,13:00,2023-05-27T13:00:00Z,Trelleborg,Vasteras SK,1:1,3:2,3,2,5,H,14,"14,46,49,54,89"
+sweden2,Superettan,Sweden,2023,2023-05-27,13:00,2023-05-27T13:00:00Z,Sundsvall,Skovde AIK,0:0,2:0,2,0,2,H,56,"56,63"
+sweden2,Superettan,Sweden,2023,2023-05-27,13:00,2023-05-27T13:00:00Z,Orgryte,Gefle,2:1,3:1,3,1,4,H,20,"20,35,38,81"
+sweden2,Superettan,Sweden,2023,2023-05-28,13:00,2023-05-28T13:00:00Z,Orebro,Helsingborg,1:0,1:1,1,1,2,D,8,"8,78"
+sweden2,Superettan,Sweden,2023,2023-05-28,11:00,2023-05-28T11:00:00Z,Ostersund,Utsikten,1:0,1:2,1,2,3,A,24,"24,51,78"
+sweden2,Superettan,Sweden,2023,2023-05-31,17:00,2023-05-31T17:00:00Z,Utsikten,Orebro,1:1,2:1,2,1,3,H,24,"24,31,74"
+sweden2,Superettan,Sweden,2023,2023-05-31,17:00,2023-05-31T17:00:00Z,Brage,Ostersund,0:1,2:1,2,1,3,H,26,"26,55,95"
+sweden2,Superettan,Sweden,2023,2023-05-31,17:00,2023-05-31T17:00:00Z,Landskrona,Trelleborg,0:1,1:1,1,1,2,D,39,"39,87"
+sweden2,Superettan,Sweden,2023,2023-05-31,17:00,2023-05-31T17:00:00Z,Gefle,Sundsvall,0:3,1:3,1,3,4,A,8,"8,13,40,65"
+sweden2,Superettan,Sweden,2023,2023-06-01,17:00,2023-06-01T17:00:00Z,GAIS,Orgryte,0:1,0:1,0,1,1,A,15,15
+sweden2,Superettan,Sweden,2023,2023-06-01,17:00,2023-06-01T17:00:00Z,Vasteras SK,AFC Eskilstuna,0:0,0:0,0,0,0,D,,
+sweden2,Superettan,Sweden,2023,2023-06-01,17:00,2023-06-01T17:00:00Z,Jonkoping,Oster,0:1,2:3,2,3,5,A,4,"4,51,54,66,73"
+sweden2,Superettan,Sweden,2023,2023-06-01,17:00,2023-06-01T17:00:00Z,Helsingborg,Skovde AIK,0:0,0:0,0,0,0,D,,
+sweden2,Superettan,Sweden,2023,2023-06-04,15:00,2023-06-04T15:00:00Z,Ostersund,Vasteras SK,0:0,1:2,1,2,3,A,49,"49,80,91"
+sweden2,Superettan,Sweden,2023,2023-06-04,13:00,2023-06-04T13:00:00Z,Oster,Utsikten,0:0,0:1,0,1,1,A,67,67
+sweden2,Superettan,Sweden,2023,2023-06-04,15:00,2023-06-04T15:00:00Z,Orebro,Gefle,0:0,2:0,2,0,2,H,47,"47,81"
+sweden2,Superettan,Sweden,2023,2023-06-05,17:00,2023-06-05T17:00:00Z,Skovde AIK,AFC Eskilstuna,0:0,1:0,1,0,1,H,49,49
+sweden2,Superettan,Sweden,2023,2023-06-05,17:00,2023-06-05T17:00:00Z,Trelleborg,Brage,1:0,1:0,1,0,1,H,47,47
+sweden2,Superettan,Sweden,2023,2023-06-06,13:00,2023-06-06T13:00:00Z,Helsingborg,Jonkoping,0:1,2:2,2,2,4,D,7,"7,73,80,92"
+sweden2,Superettan,Sweden,2023,2023-06-06,13:00,2023-06-06T13:00:00Z,Sundsvall,GAIS,0:1,0:3,0,3,3,A,9,"9,56,66"
+sweden2,Superettan,Sweden,2023,2023-06-06,13:00,2023-06-06T13:00:00Z,Orgryte,Landskrona,0:0,0:1,0,1,1,A,93,93
+sweden2,Superettan,Sweden,2023,2023-06-10,13:00,2023-06-10T13:00:00Z,Utsikten,Sundsvall,1:0,5:0,5,0,5,H,39,"39,48,56,73,89"
+sweden2,Superettan,Sweden,2023,2023-06-10,11:00,2023-06-10T11:00:00Z,Vasteras SK,Skovde AIK,0:0,4:0,4,0,4,H,58,"58,63,70,94"
+sweden2,Superettan,Sweden,2023,2023-06-10,11:00,2023-06-10T11:00:00Z,Gefle,Oster,1:0,3:2,3,2,5,H,48,"48,51,60,75,88"
+sweden2,Superettan,Sweden,2023,2023-06-10,13:00,2023-06-10T13:00:00Z,Jonkoping,Trelleborg,1:1,3:1,3,1,4,H,6,"6,19,53,59"
+sweden2,Superettan,Sweden,2023,2023-06-11,11:00,2023-06-11T11:00:00Z,Brage,Landskrona,2:0,2:1,2,1,3,H,20,"20,41,56"
+sweden2,Superettan,Sweden,2023,2023-06-11,11:00,2023-06-11T11:00:00Z,AFC Eskilstuna,Helsingborg,0:1,0:1,0,1,1,A,46,46
+sweden2,Superettan,Sweden,2023,2023-06-11,13:00,2023-06-11T13:00:00Z,Ostersund,Orgryte,1:0,2:1,2,1,3,H,3,"3,75,79"
+sweden2,Superettan,Sweden,2023,2023-06-11,13:00,2023-06-11T13:00:00Z,GAIS,Orebro,2:0,4:0,4,0,4,H,9,"9,30,78,83"
+sweden2,Superettan,Sweden,2023,2023-07-07,17:00,2023-07-07T17:00:00Z,Landskrona,Jonkoping,0:1,1:1,1,1,2,D,42,"42,66"
+sweden2,Superettan,Sweden,2023,2023-07-07,17:00,2023-07-07T17:00:00Z,Orebro,Oster,0:1,1:1,1,1,2,D,13,"13,61"
+sweden2,Superettan,Sweden,2023,2023-07-08,15:00,2023-07-08T15:00:00Z,Gefle,AFC Eskilstuna,1:0,2:0,2,0,2,H,42,"42,63"
+sweden2,Superettan,Sweden,2023,2023-07-08,13:00,2023-07-08T13:00:00Z,Sundsvall,Vasteras SK,1:2,1:3,1,3,4,A,17,"17,18,27,70"
+sweden2,Superettan,Sweden,2023,2023-07-09,15:00,2023-07-09T15:00:00Z,Skovde AIK,GAIS,0:0,0:0,0,0,0,D,,
+sweden2,Superettan,Sweden,2023,2023-07-09,13:00,2023-07-09T13:00:00Z,Brage,Orgryte,2:0,4:1,4,1,5,H,33,"33,49,61,83,85"
+sweden2,Superettan,Sweden,2023,2023-07-10,17:00,2023-07-10T17:00:00Z,Helsingborg,Ostersund,0:0,1:0,1,0,1,H,80,80
+sweden2,Superettan,Sweden,2023,2023-07-10,17:00,2023-07-10T17:00:00Z,Trelleborg,Utsikten,0:1,0:3,0,3,3,A,26,"26,57,60"
+sweden2,Superettan,Sweden,2023,2023-07-14,17:00,2023-07-14T17:00:00Z,Oster,Skovde AIK,1:1,2:1,2,1,3,H,2,"2,45,54"
+sweden2,Superettan,Sweden,2023,2023-07-15,13:00,2023-07-15T13:00:00Z,Orgryte,Helsingborg,1:0,1:2,1,2,3,A,18,"18,63,73"
+sweden2,Superettan,Sweden,2023,2023-07-15,15:00,2023-07-15T15:00:00Z,Ostersund,Landskrona,1:0,4:1,4,1,5,H,41,"41,50,55,66,75"
+sweden2,Superettan,Sweden,2023,2023-07-15,13:00,2023-07-15T13:00:00Z,Vasteras SK,Utsikten,0:0,1:0,1,0,1,H,57,57
+sweden2,Superettan,Sweden,2023,2023-07-15,11:00,2023-07-15T11:00:00Z,Jonkoping,Sundsvall,0:0,1:0,1,0,1,H,52,52
+sweden2,Superettan,Sweden,2023,2023-07-16,13:00,2023-07-16T13:00:00Z,GAIS,Gefle,0:0,1:1,1,1,2,D,49,"49,95"
+sweden2,Superettan,Sweden,2023,2023-07-16,13:00,2023-07-16T13:00:00Z,AFC Eskilstuna,Brage,2:1,2:1,2,1,3,H,29,"29,33,40"
+sweden2,Superettan,Sweden,2023,2023-07-17,17:00,2023-07-17T17:00:00Z,Orebro,Trelleborg,0:0,0:0,0,0,0,D,,
+sweden2,Superettan,Sweden,2023,2023-07-22,13:00,2023-07-22T13:00:00Z,Sundsvall,Orebro,0:1,2:2,2,2,4,D,32,"32,50,76,93"
+sweden2,Superettan,Sweden,2023,2023-07-22,13:00,2023-07-22T13:00:00Z,Gefle,Ostersund,0:1,2:2,2,2,4,D,24,"24,50,59,86"
+sweden2,Superettan,Sweden,2023,2023-07-22,11:00,2023-07-22T11:00:00Z,Landskrona,AFC Eskilstuna,1:0,1:2,1,2,3,A,9,"9,54,70"
+sweden2,Superettan,Sweden,2023,2023-07-22,13:00,2023-07-22T13:00:00Z,Skovde AIK,Orgryte,1:0,2:0,2,0,2,H,2,"2,50"
+sweden2,Superettan,Sweden,2023,2023-07-23,13:00,2023-07-23T13:00:00Z,Brage,Oster,1:1,1:2,1,2,3,A,32,"32,35,94"
+sweden2,Superettan,Sweden,2023,2023-07-23,11:00,2023-07-23T11:00:00Z,Utsikten,Jonkoping,0:0,2:1,2,1,3,H,74,"74,77,80"
+sweden2,Superettan,Sweden,2023,2023-07-24,17:00,2023-07-24T17:00:00Z,Helsingborg,Trelleborg,1:0,1:3,1,3,4,A,23,"23,56,65,77"
+sweden2,Superettan,Sweden,2023,2023-07-24,17:00,2023-07-24T17:00:00Z,GAIS,Vasteras SK,0:1,0:2,0,2,2,A,45,"45,49"
+sweden2,Superettan,Sweden,2023,2023-07-28,17:00,2023-07-28T17:00:00Z,AFC Eskilstuna,Skovde AIK,1:0,3:0,3,0,3,H,9,"9,52,94"
+sweden2,Superettan,Sweden,2023,2023-07-29,11:00,2023-07-29T11:00:00Z,Ostersund,Sundsvall,0:1,1:1,1,1,2,D,29,"29,50"
+sweden2,Superettan,Sweden,2023,2023-07-29,13:00,2023-07-29T13:00:00Z,Oster,Jonkoping,2:0,4:0,4,0,4,H,12,"12,43,55,71"
+sweden2,Superettan,Sweden,2023,2023-07-29,13:00,2023-07-29T13:00:00Z,Orgryte,Brage,1:1,1:1,1,1,2,D,9,"9,41"
+sweden2,Superettan,Sweden,2023,2023-07-30,11:00,2023-07-30T11:00:00Z,Trelleborg,Landskrona,0:3,0:3,0,3,3,A,6,"6,9,17"
+sweden2,Superettan,Sweden,2023,2023-07-30,13:00,2023-07-30T13:00:00Z,Vasteras SK,Gefle,1:0,1:0,1,0,1,H,25,25
+sweden2,Superettan,Sweden,2023,2023-07-31,17:00,2023-07-31T17:00:00Z,Orebro,GAIS,0:0,0:0,0,0,0,D,,
+sweden2,Superettan,Sweden,2023,2023-07-31,17:00,2023-07-31T17:00:00Z,Utsikten,Helsingborg,1:0,1:1,1,1,2,D,6,"6,88"
+sweden2,Superettan,Sweden,2023,2023-08-05,13:00,2023-08-05T13:00:00Z,Jonkoping,Utsikten,0:0,0:2,0,2,2,A,68,"68,78"
+sweden2,Superettan,Sweden,2023,2023-08-05,13:00,2023-08-05T13:00:00Z,Gefle,Brage,0:0,2:0,2,0,2,H,51,"51,77"
+sweden2,Superettan,Sweden,2023,2023-08-05,11:00,2023-08-05T11:00:00Z,AFC Eskilstuna,Oster,1:1,1:1,1,1,2,D,6,"6,43"
+sweden2,Superettan,Sweden,2023,2023-08-05,13:00,2023-08-05T13:00:00Z,Landskrona,Ostersund,0:0,0:1,0,1,1,A,64,64
+sweden2,Superettan,Sweden,2023,2023-08-06,15:00,2023-08-06T15:00:00Z,GAIS,Sundsvall,1:0,3:3,3,3,6,D,30,"30,54,64,74,77,92"
+sweden2,Superettan,Sweden,2023,2023-08-06,13:00,2023-08-06T13:00:00Z,Skovde AIK,Vasteras SK,0:1,0:2,0,2,2,A,17,"17,64"
+sweden2,Superettan,Sweden,2023,2023-08-07,17:00,2023-08-07T17:00:00Z,Trelleborg,Orebro,2:0,2:2,2,2,4,D,19,"19,43,59,96"
+sweden2,Superettan,Sweden,2023,2023-08-08,17:00,2023-08-08T17:00:00Z,Helsingborg,Orgryte,1:1,2:3,2,3,5,A,13,"13,42,59,85,93"
+sweden2,Superettan,Sweden,2023,2023-08-12,13:00,2023-08-12T13:00:00Z,Oster,Gefle,0:0,1:2,1,2,3,A,85,"85,93,95"
+sweden2,Superettan,Sweden,2023,2023-08-12,11:00,2023-08-12T11:00:00Z,Brage,GAIS,0:2,0:4,0,4,4,A,9,"9,45,64,86"
+sweden2,Superettan,Sweden,2023,2023-08-12,13:00,2023-08-12T13:00:00Z,Ostersund,AFC Eskilstuna,1:0,1:1,1,1,2,D,35,"35,67"
+sweden2,Superettan,Sweden,2023,2023-08-12,13:00,2023-08-12T13:00:00Z,Utsikten,Landskrona,3:1,5:1,5,1,6,H,6,"6,19,32,33,57,68"
+sweden2,Superettan,Sweden,2023,2023-08-13,13:00,2023-08-13T13:00:00Z,Vasteras SK,Helsingborg,0:2,3:2,3,2,5,H,40,"40,47,49,54,83"
+sweden2,Superettan,Sweden,2023,2023-08-13,13:00,2023-08-13T13:00:00Z,Sundsvall,Trelleborg,0:0,1:1,1,1,2,D,65,"65,70"
+sweden2,Superettan,Sweden,2023,2023-08-14,17:00,2023-08-14T17:00:00Z,Orebro,Jonkoping,2:0,3:0,3,0,3,H,4,"4,50,96"
+sweden2,Superettan,Sweden,2023,2023-08-14,17:00,2023-08-14T17:00:00Z,Orgryte,Skovde AIK,0:1,1:2,1,2,3,A,26,"26,55,92"
+sweden2,Superettan,Sweden,2023,2023-08-18,17:00,2023-08-18T17:00:00Z,Utsikten,Vasteras SK,3:0,4:0,4,0,4,H,28,"28,29,46,74"
+sweden2,Superettan,Sweden,2023,2023-08-18,17:00,2023-08-18T17:00:00Z,GAIS,AFC Eskilstuna,1:0,3:0,3,0,3,H,43,"43,55,76"
+sweden2,Superettan,Sweden,2023,2023-08-19,15:00,2023-08-19T15:00:00Z,Gefle,Orebro,0:1,2:1,2,1,3,H,5,"5,70,72"
+sweden2,Superettan,Sweden,2023,2023-08-19,11:00,2023-08-19T11:00:00Z,Landskrona,Brage,0:0,3:0,3,0,3,H,48,"48,71,76"
+sweden2,Superettan,Sweden,2023,2023-08-19,13:00,2023-08-19T13:00:00Z,Jonkoping,Helsingborg,0:0,2:2,2,2,4,D,66,"66,70,82,86"
+sweden2,Superettan,Sweden,2023,2023-08-19,11:00,2023-08-19T11:00:00Z,Skovde AIK,Sundsvall,1:0,2:0,2,0,2,H,1,"1,49"
+sweden2,Superettan,Sweden,2023,2023-08-20,13:00,2023-08-20T13:00:00Z,Orgryte,Ostersund,2:0,2:2,2,2,4,D,33,"33,41,80,90"
+sweden2,Superettan,Sweden,2023,2023-08-20,13:00,2023-08-20T13:00:00Z,Trelleborg,Oster,0:2,1:3,1,3,4,A,4,"4,11,91,96"
+sweden2,Superettan,Sweden,2023,2023-08-26,13:00,2023-08-26T13:00:00Z,Orebro,Vasteras SK,1:0,1:1,1,1,2,D,19,"19,72"
+sweden2,Superettan,Sweden,2023,2023-08-27,13:00,2023-08-27T13:00:00Z,Oster,Orgryte,1:0,2:0,2,0,2,H,15,"15,58"
+sweden2,Superettan,Sweden,2023,2023-08-27,13:00,2023-08-27T13:00:00Z,Ostersund,Trelleborg,0:0,2:2,2,2,4,D,55,"55,58,69,87"
+sweden2,Superettan,Sweden,2023,2023-08-27,11:00,2023-08-27T11:00:00Z,Brage,Utsikten,0:0,3:0,3,0,3,H,63,"63,73,89"
+sweden2,Superettan,Sweden,2023,2023-08-28,17:00,2023-08-28T17:00:00Z,Sundsvall,Jonkoping,1:2,3:2,3,2,5,H,18,"18,33,40,58,75"
+sweden2,Superettan,Sweden,2023,2023-08-28,17:00,2023-08-28T17:00:00Z,AFC Eskilstuna,Gefle,1:0,2:1,2,1,3,H,29,"29,52,68"
+sweden2,Superettan,Sweden,2023,2023-08-28,17:00,2023-08-28T17:00:00Z,GAIS,Skovde AIK,3:0,3:1,3,1,4,H,17,"17,36,44,83"
+sweden2,Superettan,Sweden,2023,2023-08-29,17:00,2023-08-29T17:00:00Z,Helsingborg,Landskrona,0:1,1:2,1,2,3,A,10,"10,85,96"
+sweden2,Superettan,Sweden,2023,2023-09-01,17:00,2023-09-01T17:00:00Z,Orgryte,Orebro,0:2,0:3,0,3,3,A,35,"35,44,53"
+sweden2,Superettan,Sweden,2023,2023-09-02,13:00,2023-09-02T13:00:00Z,Gefle,Jonkoping,1:0,1:0,1,0,1,H,15,15
+sweden2,Superettan,Sweden,2023,2023-09-02,11:00,2023-09-02T11:00:00Z,Utsikten,Ostersund,0:0,0:0,0,0,0,D,,
+sweden2,Superettan,Sweden,2023,2023-09-02,13:00,2023-09-02T13:00:00Z,Vasteras SK,Brage,0:0,0:0,0,0,0,D,,
+sweden2,Superettan,Sweden,2023,2023-09-02,11:00,2023-09-02T11:00:00Z,Landskrona,GAIS,2:1,2:1,2,1,3,H,4,"4,24,31"
+sweden2,Superettan,Sweden,2023,2023-09-02,13:00,2023-09-02T13:00:00Z,Skovde AIK,Oster,0:0,1:2,1,2,3,A,57,"57,73,78"
+sweden2,Superettan,Sweden,2023,2023-09-03,13:00,2023-09-03T13:00:00Z,Helsingborg,Sundsvall,1:1,3:2,3,2,5,H,28,"28,39,60,72,89"
+sweden2,Superettan,Sweden,2023,2023-09-03,13:00,2023-09-03T13:00:00Z,Trelleborg,AFC Eskilstuna,0:0,2:0,2,0,2,H,67,"67,88"
+sweden2,Superettan,Sweden,2023,2023-09-16,13:00,2023-09-16T13:00:00Z,Ostersund,Gefle,1:1,2:2,2,2,4,D,19,"19,29,56,96"
+sweden2,Superettan,Sweden,2023,2023-09-16,13:00,2023-09-16T13:00:00Z,Brage,Trelleborg,0:0,1:1,1,1,2,D,56,"56,66"
+sweden2,Superettan,Sweden,2023,2023-09-16,11:00,2023-09-16T11:00:00Z,AFC Eskilstuna,Orgryte,0:3,1:3,1,3,4,A,15,"15,24,36,59"
+sweden2,Superettan,Sweden,2023,2023-09-17,15:00,2023-09-17T15:00:00Z,Orebro,Skovde AIK,1:3,5:3,5,3,8,H,9,"9,15,25,27,47,52,71,94"
+sweden2,Superettan,Sweden,2023,2023-09-17,11:00,2023-09-17T11:00:00Z,GAIS,Helsingborg,2:0,4:1,4,1,5,H,12,"12,28,47,85,90"
+sweden2,Superettan,Sweden,2023,2023-09-17,13:00,2023-09-17T13:00:00Z,Sundsvall,Utsikten,0:0,1:0,1,0,1,H,58,58
+sweden2,Superettan,Sweden,2023,2023-09-18,17:00,2023-09-18T17:00:00Z,Oster,Vasteras SK,0:1,2:2,2,2,4,D,30,"30,49,51,96"
+sweden2,Superettan,Sweden,2023,2023-09-18,17:00,2023-09-18T17:00:00Z,Jonkoping,Landskrona,1:0,1:2,1,2,3,A,12,"12,50,59"
+sweden2,Superettan,Sweden,2023,2023-09-22,17:00,2023-09-22T17:00:00Z,Brage,Orebro,0:0,2:1,2,1,3,H,79,"79,84,95"
+sweden2,Superettan,Sweden,2023,2023-09-22,17:00,2023-09-22T17:00:00Z,Helsingborg,AFC Eskilstuna,0:0,1:0,1,0,1,H,95,95
+sweden2,Superettan,Sweden,2023,2023-09-23,13:00,2023-09-23T13:00:00Z,Jonkoping,Orgryte,1:0,2:1,2,1,3,H,23,"23,51,91"
+sweden2,Superettan,Sweden,2023,2023-09-23,11:00,2023-09-23T11:00:00Z,Landskrona,Oster,1:1,2:2,2,2,4,D,15,"15,32,58,88"
+sweden2,Superettan,Sweden,2023,2023-09-23,13:00,2023-09-23T13:00:00Z,Vasteras SK,Sundsvall,1:0,2:0,2,0,2,H,16,"16,48"
+sweden2,Superettan,Sweden,2023,2023-09-23,13:00,2023-09-23T13:00:00Z,Skovde AIK,Ostersund,2:0,5:1,5,1,6,H,4,"4,9,53,66,87,90"
+sweden2,Superettan,Sweden,2023,2023-09-23,13:00,2023-09-23T13:00:00Z,Gefle,GAIS,0:3,0:6,0,6,6,A,2,"2,37,43,51,74,90"
+sweden2,Superettan,Sweden,2023,2023-09-24,11:00,2023-09-24T11:00:00Z,Utsikten,Trelleborg,2:0,2:3,2,3,5,A,22,"22,23,51,71,86"
+sweden2,Superettan,Sweden,2023,2023-09-27,17:00,2023-09-27T17:00:00Z,AFC Eskilstuna,Vasteras SK,0:1,1:2,1,2,3,A,13,"13,55,92"
+sweden2,Superettan,Sweden,2023,2023-09-27,17:20,2023-09-27T17:20:00Z,Ostersund,Brage,1:0,2:0,2,0,2,H,31,"31,82"
+sweden2,Superettan,Sweden,2023,2023-09-27,17:00,2023-09-27T17:00:00Z,Oster,Helsingborg,0:0,1:1,1,1,2,D,52,"52,53"
+sweden2,Superettan,Sweden,2023,2023-09-27,17:00,2023-09-27T17:00:00Z,Skovde AIK,Landskrona,1:0,4:2,4,2,6,H,27,"27,46,51,61,72,84"
+sweden2,Superettan,Sweden,2023,2023-09-28,17:00,2023-09-28T17:00:00Z,Orgryte,GAIS,0:2,1:4,1,4,5,A,19,"19,36,52,65,93"
+sweden2,Superettan,Sweden,2023,2023-09-28,17:00,2023-09-28T17:00:00Z,Sundsvall,Gefle,0:0,2:2,2,2,4,D,51,"51,71,89,92"
+sweden2,Superettan,Sweden,2023,2023-09-28,17:00,2023-09-28T17:00:00Z,Trelleborg,Jonkoping,1:1,2:1,2,1,3,H,11,"11,24,90"
+sweden2,Superettan,Sweden,2023,2023-09-28,17:00,2023-09-28T17:00:00Z,Orebro,Utsikten,3:0,5:1,5,1,6,H,3,"3,12,21,50,66,79"
+sweden2,Superettan,Sweden,2023,2023-10-01,13:00,2023-10-01T13:00:00Z,Vasteras SK,Trelleborg,1:0,3:0,3,0,3,H,29,"29,52,55"
+sweden2,Superettan,Sweden,2023,2023-10-02,17:00,2023-10-02T17:00:00Z,Brage,Skovde AIK,2:1,3:2,3,2,5,H,26,"26,28,45,52,92"
+sweden2,Superettan,Sweden,2023,2023-10-02,17:00,2023-10-02T17:00:00Z,Jonkoping,Ostersund,0:1,1:1,1,1,2,D,4,"4,86"
+sweden2,Superettan,Sweden,2023,2023-10-02,17:00,2023-10-02T17:00:00Z,Utsikten,AFC Eskilstuna,0:1,1:1,1,1,2,D,10,"10,85"
+sweden2,Superettan,Sweden,2023,2023-10-03,17:00,2023-10-03T17:00:00Z,Gefle,Orgryte,0:0,0:1,0,1,1,A,55,55
+sweden2,Superettan,Sweden,2023,2023-10-03,17:00,2023-10-03T17:00:00Z,Helsingborg,Orebro,2:0,4:1,4,1,5,H,3,"3,45,49,50,62"
+sweden2,Superettan,Sweden,2023,2023-10-03,17:00,2023-10-03T17:00:00Z,GAIS,Oster,0:0,1:0,1,0,1,H,66,66
+sweden2,Superettan,Sweden,2023,2023-10-03,17:00,2023-10-03T17:00:00Z,Landskrona,Sundsvall,1:0,2:2,2,2,4,D,27,"27,52,65,81"
+sweden2,Superettan,Sweden,2023,2023-10-07,13:00,2023-10-07T13:00:00Z,Skovde AIK,Gefle,2:1,3:1,3,1,4,H,4,"4,15,19,63"
+sweden2,Superettan,Sweden,2023,2023-10-07,13:00,2023-10-07T13:00:00Z,Oster,Orebro,2:0,3:0,3,0,3,H,29,"29,37,53"
+sweden2,Superettan,Sweden,2023,2023-10-07,15:00,2023-10-07T15:00:00Z,Ostersund,Helsingborg,0:0,1:0,1,0,1,H,92,92
+sweden2,Superettan,Sweden,2023,2023-10-07,13:00,2023-10-07T13:00:00Z,Vasteras SK,Jonkoping,1:0,3:1,3,1,4,H,24,"24,61,66,74"
+sweden2,Superettan,Sweden,2023,2023-10-08,11:00,2023-10-08T11:00:00Z,Trelleborg,GAIS,0:3,0:6,0,6,6,A,25,"25,30,32,58,66,78"
+sweden2,Superettan,Sweden,2023,2023-10-08,11:00,2023-10-08T11:00:00Z,AFC Eskilstuna,Landskrona,0:0,0:1,0,1,1,A,92,92
+sweden2,Superettan,Sweden,2023,2023-10-08,13:00,2023-10-08T13:00:00Z,Orgryte,Utsikten,2:0,2:2,2,2,4,D,2,"2,27,66,68"
+sweden2,Superettan,Sweden,2023,2023-10-08,13:00,2023-10-08T13:00:00Z,Sundsvall,Brage,1:0,1:2,1,2,3,A,27,"27,52,62"
+sweden2,Superettan,Sweden,2023,2023-10-21,11:00,2023-10-21T11:00:00Z,GAIS,Ostersund,0:1,2:1,2,1,3,H,25,"25,71,84"
+sweden2,Superettan,Sweden,2023,2023-10-21,13:00,2023-10-21T13:00:00Z,Helsingborg,Gefle,0:0,0:0,0,0,0,D,,
+sweden2,Superettan,Sweden,2023,2023-10-22,13:00,2023-10-22T13:00:00Z,Brage,AFC Eskilstuna,2:0,4:0,4,0,4,H,14,"14,20,75,91"
+sweden2,Superettan,Sweden,2023,2023-10-22,13:00,2023-10-22T13:00:00Z,Orgryte,Trelleborg,0:2,0:2,0,2,2,A,9,"9,21"
+sweden2,Superettan,Sweden,2023,2023-10-22,11:00,2023-10-22T11:00:00Z,Landskrona,Vasteras SK,0:0,0:1,0,1,1,A,66,66
+sweden2,Superettan,Sweden,2023,2023-10-23,17:00,2023-10-23T17:00:00Z,Jonkoping,Skovde AIK,1:1,2:2,2,2,4,D,4,"4,32,58,80"
+sweden2,Superettan,Sweden,2023,2023-10-24,17:00,2023-10-24T17:00:00Z,Utsikten,Oster,2:0,2:1,2,1,3,H,21,"21,43,71"
+sweden2,Superettan,Sweden,2023,2023-10-24,17:00,2023-10-24T17:00:00Z,Orebro,Sundsvall,0:0,0:1,0,1,1,A,61,61
+sweden2,Superettan,Sweden,2023,2023-10-28,13:00,2023-10-28T13:00:00Z,Ostersund,Orebro,3:2,4:3,4,3,7,H,7,"7,23,34,42,44,80,88"
+sweden2,Superettan,Sweden,2023,2023-10-28,13:00,2023-10-28T13:00:00Z,AFC Eskilstuna,Jonkoping,0:1,2:2,2,2,4,D,25,"25,48,51,76"
+sweden2,Superettan,Sweden,2023,2023-10-28,11:00,2023-10-28T11:00:00Z,Gefle,Landskrona,1:1,3:3,3,3,6,D,18,"18,45,52,66,86,98"
+sweden2,Superettan,Sweden,2023,2023-10-28,13:00,2023-10-28T13:00:00Z,Trelleborg,Helsingborg,0:0,0:0,0,0,0,D,,
+sweden2,Superettan,Sweden,2023,2023-10-29,12:00,2023-10-29T12:00:00Z,Skovde AIK,Utsikten,0:0,2:0,2,0,2,H,62,"62,68"
+sweden2,Superettan,Sweden,2023,2023-10-29,12:00,2023-10-29T12:00:00Z,Oster,Brage,1:0,1:0,1,0,1,H,13,13
+sweden2,Superettan,Sweden,2023,2023-10-29,12:00,2023-10-29T12:00:00Z,Vasteras SK,GAIS,0:1,2:1,2,1,3,H,33,"33,49,57"
+sweden2,Superettan,Sweden,2023,2023-10-30,18:00,2023-10-30T18:00:00Z,Sundsvall,Orgryte,1:0,1:0,1,0,1,H,4,4
+sweden2,Superettan,Sweden,2023,2023-11-03,18:00,2023-11-03T18:00:00Z,Utsikten,Gefle,0:0,0:0,0,0,0,D,,
+sweden2,Superettan,Sweden,2023,2023-11-04,12:00,2023-11-04T12:00:00Z,Helsingborg,Brage,2:0,2:0,2,0,2,H,6,"6,29"
+sweden2,Superettan,Sweden,2023,2023-11-04,12:00,2023-11-04T12:00:00Z,Ostersund,Oster,0:2,1:2,1,2,3,A,19,"19,29,80"
+sweden2,Superettan,Sweden,2023,2023-11-04,12:00,2023-11-04T12:00:00Z,Orgryte,Vasteras SK,0:0,1:0,1,0,1,H,46,46
+sweden2,Superettan,Sweden,2023,2023-11-04,14:00,2023-11-04T14:00:00Z,Orebro,Landskrona,1:0,4:0,4,0,4,H,24,"24,60,70,86"
+sweden2,Superettan,Sweden,2023,2023-11-05,12:00,2023-11-05T12:00:00Z,Jonkoping,GAIS,0:1,0:2,0,2,2,A,5,"5,100"
+sweden2,Superettan,Sweden,2023,2023-11-05,14:00,2023-11-05T14:00:00Z,Sundsvall,AFC Eskilstuna,1:0,1:1,1,1,2,D,20,"20,48"
+sweden2,Superettan,Sweden,2023,2023-11-05,14:00,2023-11-05T14:00:00Z,Trelleborg,Skovde AIK,1:0,2:2,2,2,4,D,30,"30,89,91,94"
+sweden2,Superettan,Sweden,2023,2023-11-11,14:00,2023-11-11T14:00:00Z,AFC Eskilstuna,Orebro,0:0,3:0,3,0,3,H,60,"60,65,76"
+sweden2,Superettan,Sweden,2023,2023-11-11,14:00,2023-11-11T14:00:00Z,Landskrona,Orgryte,1:1,1:2,1,2,3,A,18,"18,29,71"
+sweden2,Superettan,Sweden,2023,2023-11-11,14:00,2023-11-11T14:00:00Z,GAIS,Utsikten,0:1,0:1,0,1,1,A,44,44
+sweden2,Superettan,Sweden,2023,2023-11-11,14:00,2023-11-11T14:00:00Z,Brage,Jonkoping,2:0,4:0,4,0,4,H,15,"15,40,56,68"
+sweden2,Superettan,Sweden,2023,2023-11-11,14:00,2023-11-11T14:00:00Z,Vasteras SK,Ostersund,0:2,0:2,0,2,2,A,14,"14,30"
+sweden2,Superettan,Sweden,2023,2023-11-11,14:00,2023-11-11T14:00:00Z,Skovde AIK,Helsingborg,0:0,1:0,1,0,1,H,83,83
+sweden2,Superettan,Sweden,2023,2023-11-11,14:00,2023-11-11T14:00:00Z,Oster,Sundsvall,1:0,4:0,4,0,4,H,13,"13,50,66,88"
+sweden2,Superettan,Sweden,2023,2023-11-11,14:00,2023-11-11T14:00:00Z,Gefle,Trelleborg,1:0,1:1,1,1,2,D,5,"5,84"
+sweden2,Superettan,Sweden,2024,2024-03-30,12:00,2024-03-30T12:00:00Z,Sundsvall,Ostersund,0:0,1:0,1,0,1,H,94,94
+sweden2,Superettan,Sweden,2024,2024-03-30,14:00,2024-03-30T14:00:00Z,Orgryte,Utsikten,0:1,1:2,1,2,3,A,23,"23,51,88"
+sweden2,Superettan,Sweden,2024,2024-03-31,13:00,2024-03-31T13:00:00Z,Trelleborg,Oddevold,1:0,1:2,1,2,3,A,32,"32,50,68"
+sweden2,Superettan,Sweden,2024,2024-03-31,13:00,2024-03-31T13:00:00Z,Landskrona,Sandviken,2:0,4:0,4,0,4,H,14,"14,31,57,62"
+sweden2,Superettan,Sweden,2024,2024-04-01,13:00,2024-04-01T13:00:00Z,Brage,Varberg,1:0,1:0,1,0,1,H,46,46
+sweden2,Superettan,Sweden,2024,2024-04-01,11:00,2024-04-01T11:00:00Z,Orebro,Skovde AIK,0:0,0:1,0,1,1,A,76,76
+sweden2,Superettan,Sweden,2024,2024-04-01,11:00,2024-04-01T11:00:00Z,Gefle,Helsingborg,0:2,2:3,2,3,5,A,23,"23,27,47,59,76"
+sweden2,Superettan,Sweden,2024,2024-04-02,17:00,2024-04-02T17:00:00Z,Oster,Degerfors,0:1,1:1,1,1,2,D,27,"27,93"
+sweden2,Superettan,Sweden,2024,2024-04-06,11:00,2024-04-06T11:00:00Z,Ostersund,Trelleborg,0:0,1:0,1,0,1,H,76,76
+sweden2,Superettan,Sweden,2024,2024-04-06,13:00,2024-04-06T13:00:00Z,Varberg,Oster,1:1,1:2,1,2,3,A,21,"21,36,48"
+sweden2,Superettan,Sweden,2024,2024-04-06,13:00,2024-04-06T13:00:00Z,Sandviken,Orebro,1:0,2:1,2,1,3,H,44,"44,65,76"
+sweden2,Superettan,Sweden,2024,2024-04-06,13:00,2024-04-06T13:00:00Z,Degerfors,Sundsvall,1:0,2:0,2,0,2,H,19,"19,53"
+sweden2,Superettan,Sweden,2024,2024-04-07,11:00,2024-04-07T11:00:00Z,Utsikten,Gefle,0:0,0:0,0,0,0,D,,
+sweden2,Superettan,Sweden,2024,2024-04-07,13:00,2024-04-07T13:00:00Z,Skovde AIK,Landskrona,0:0,0:0,0,0,0,D,,
+sweden2,Superettan,Sweden,2024,2024-04-08,17:00,2024-04-08T17:00:00Z,Oddevold,Orgryte,0:0,0:0,0,0,0,D,,
+sweden2,Superettan,Sweden,2024,2024-04-09,17:00,2024-04-09T17:00:00Z,Helsingborg,Brage,0:1,1:1,1,1,2,D,38,"38,73"
+sweden2,Superettan,Sweden,2024,2024-04-12,17:00,2024-04-12T17:00:00Z,Sundsvall,Skovde AIK,1:1,3:1,3,1,4,H,16,"16,19,57,89"
+sweden2,Superettan,Sweden,2024,2024-04-13,13:00,2024-04-13T13:00:00Z,Varberg,Ostersund,1:0,2:0,2,0,2,H,20,"20,93"
+sweden2,Superettan,Sweden,2024,2024-04-13,13:00,2024-04-13T13:00:00Z,Landskrona,Oddevold,1:0,2:1,2,1,3,H,27,"27,64,92"
+sweden2,Superettan,Sweden,2024,2024-04-14,11:00,2024-04-14T11:00:00Z,Trelleborg,Sandviken,0:0,1:0,1,0,1,H,59,59
+sweden2,Superettan,Sweden,2024,2024-04-14,13:00,2024-04-14T13:00:00Z,Helsingborg,Utsikten,1:1,1:1,1,1,2,D,36,"36,45"
+sweden2,Superettan,Sweden,2024,2024-04-15,17:00,2024-04-15T17:00:00Z,Gefle,Degerfors,1:2,2:2,2,2,4,D,3,"3,21,39,51"
+sweden2,Superettan,Sweden,2024,2024-04-15,17:00,2024-04-15T17:00:00Z,Orgryte,Brage,0:0,1:2,1,2,3,A,50,"50,61,73"
+sweden2,Superettan,Sweden,2024,2024-04-16,17:00,2024-04-16T17:00:00Z,Oster,Orebro,0:0,2:0,2,0,2,H,48,"48,88"
+sweden2,Superettan,Sweden,2024,2024-04-20,11:00,2024-04-20T11:00:00Z,Sandviken,Oster,0:0,1:0,1,0,1,H,78,78
+sweden2,Superettan,Sweden,2024,2024-04-20,13:00,2024-04-20T13:00:00Z,Ostersund,Orgryte,0:0,1:1,1,1,2,D,48,"48,86"
+sweden2,Superettan,Sweden,2024,2024-04-20,13:00,2024-04-20T13:00:00Z,Utsikten,Sundsvall,1:0,1:0,1,0,1,H,10,10
+sweden2,Superettan,Sweden,2024,2024-04-20,11:00,2024-04-20T11:00:00Z,Skovde AIK,Trelleborg,1:0,1:0,1,0,1,H,39,39
+sweden2,Superettan,Sweden,2024,2024-04-21,13:00,2024-04-21T13:00:00Z,Brage,Landskrona,0:1,1:1,1,1,2,D,7,"7,52"
+sweden2,Superettan,Sweden,2024,2024-04-21,11:00,2024-04-21T11:00:00Z,Oddevold,Gefle,1:0,2:1,2,1,3,H,41,"41,60,87"
+sweden2,Superettan,Sweden,2024,2024-04-22,17:00,2024-04-22T17:00:00Z,Orebro,Varberg,1:0,3:1,3,1,4,H,46,"46,56,75,82"
+sweden2,Superettan,Sweden,2024,2024-04-23,17:00,2024-04-23T17:00:00Z,Degerfors,Helsingborg,1:1,2:1,2,1,3,H,29,"29,41,60"
+sweden2,Superettan,Sweden,2024,2024-04-27,13:00,2024-04-27T13:00:00Z,Sundsvall,Varberg,0:0,1:1,1,1,2,D,50,"50,52"
+sweden2,Superettan,Sweden,2024,2024-04-27,15:00,2024-04-27T15:00:00Z,Orgryte,Oster,1:0,2:2,2,2,4,D,45,"45,52,64,94"
+sweden2,Superettan,Sweden,2024,2024-04-27,13:00,2024-04-27T13:00:00Z,Landskrona,Utsikten,1:0,1:0,1,0,1,H,19,19
+sweden2,Superettan,Sweden,2024,2024-04-27,13:00,2024-04-27T13:00:00Z,Gefle,Sandviken,0:2,2:2,2,2,4,D,13,"13,45,81,83"
+sweden2,Superettan,Sweden,2024,2024-04-28,11:00,2024-04-28T11:00:00Z,Helsingborg,Ostersund,0:0,0:0,0,0,0,D,,
+sweden2,Superettan,Sweden,2024,2024-04-28,13:00,2024-04-28T13:00:00Z,Orebro,Brage,1:0,2:1,2,1,3,H,30,"30,51,86"
+sweden2,Superettan,Sweden,2024,2024-04-29,17:00,2024-04-29T17:00:00Z,Trelleborg,Degerfors,1:1,1:1,1,1,2,D,11,"11,16"
+sweden2,Superettan,Sweden,2024,2024-04-30,17:00,2024-04-30T17:00:00Z,Skovde AIK,Oddevold,0:0,0:0,0,0,0,D,,
+sweden2,Superettan,Sweden,2024,2024-05-04,13:00,2024-05-04T13:00:00Z,Degerfors,Landskrona,0:1,1:3,1,3,4,A,4,"4,49,61,78"
+sweden2,Superettan,Sweden,2024,2024-05-04,11:00,2024-05-04T11:00:00Z,Oddevold,Sundsvall,1:0,1:0,1,0,1,H,1,1
+sweden2,Superettan,Sweden,2024,2024-05-04,11:00,2024-05-04T11:00:00Z,Sandviken,Brage,0:0,0:1,0,1,1,A,94,94
+sweden2,Superettan,Sweden,2024,2024-05-04,13:00,2024-05-04T13:00:00Z,Utsikten,Skovde AIK,1:0,4:1,4,1,5,H,18,"18,54,56,73,82"
+sweden2,Superettan,Sweden,2024,2024-05-04,13:00,2024-05-04T13:00:00Z,Oster,Gefle,0:0,0:0,0,0,0,D,,
+sweden2,Superettan,Sweden,2024,2024-05-05,13:00,2024-05-05T13:00:00Z,Ostersund,Orebro,1:0,1:1,1,1,2,D,3,"3,86"
+sweden2,Superettan,Sweden,2024,2024-05-06,17:00,2024-05-06T17:00:00Z,Varberg,Trelleborg,0:1,0:1,0,1,1,A,32,32
+sweden2,Superettan,Sweden,2024,2024-05-07,17:00,2024-05-07T17:00:00Z,Orgryte,Helsingborg,0:1,0:1,0,1,1,A,40,40
+sweden2,Superettan,Sweden,2024,2024-05-10,17:00,2024-05-10T17:00:00Z,Oster,Oddevold,3:0,3:0,3,0,3,H,5,"5,11,40"
+sweden2,Superettan,Sweden,2024,2024-05-11,13:00,2024-05-11T13:00:00Z,Varberg,Orgryte,1:2,1:3,1,3,4,A,20,"20,26,34,95"
+sweden2,Superettan,Sweden,2024,2024-05-11,13:00,2024-05-11T13:00:00Z,Sundsvall,Landskrona,1:2,1:3,1,3,4,A,3,"3,12,33,62"
+sweden2,Superettan,Sweden,2024,2024-05-11,11:00,2024-05-11T11:00:00Z,Trelleborg,Utsikten,1:2,2:2,2,2,4,D,21,"21,31,45,86"
+sweden2,Superettan,Sweden,2024,2024-05-12,11:00,2024-05-12T11:00:00Z,Gefle,Skovde AIK,0:0,2:0,2,0,2,H,58,"58,62"
+sweden2,Superettan,Sweden,2024,2024-05-12,13:00,2024-05-12T13:00:00Z,Brage,Ostersund,2:1,2:1,2,1,3,H,17,"17,34,37"
+sweden2,Superettan,Sweden,2024,2024-05-12,13:00,2024-05-12T13:00:00Z,Helsingborg,Sandviken,1:0,2:2,2,2,4,D,43,"43,46,55,74"
+sweden2,Superettan,Sweden,2024,2024-05-14,17:00,2024-05-14T17:00:00Z,Orebro,Degerfors,0:0,2:1,2,1,3,H,52,"52,56,90"
+sweden2,Superettan,Sweden,2024,2024-05-17,17:00,2024-05-17T17:00:00Z,Utsikten,Oster,0:0,1:1,1,1,2,D,57,"57,97"
+sweden2,Superettan,Sweden,2024,2024-05-17,17:00,2024-05-17T17:00:00Z,Trelleborg,Helsingborg,0:0,0:0,0,0,0,D,,
+sweden2,Superettan,Sweden,2024,2024-05-17,17:00,2024-05-17T17:00:00Z,Gefle,Sundsvall,1:0,1:0,1,0,1,H,14,14
+sweden2,Superettan,Sweden,2024,2024-05-18,13:00,2024-05-18T13:00:00Z,Degerfors,Orgryte,1:0,4:1,4,1,5,H,22,"22,48,52,80,94"
+sweden2,Superettan,Sweden,2024,2024-05-18,11:00,2024-05-18T11:00:00Z,Skovde AIK,Ostersund,0:0,1:0,1,0,1,H,63,63
+sweden2,Superettan,Sweden,2024,2024-05-18,13:00,2024-05-18T13:00:00Z,Oddevold,Brage,0:0,1:1,1,1,2,D,58,"58,81"
+sweden2,Superettan,Sweden,2024,2024-05-19,13:00,2024-05-19T13:00:00Z,Sandviken,Varberg,2:0,3:1,3,1,4,H,22,"22,30,46,68"
+sweden2,Superettan,Sweden,2024,2024-05-19,11:00,2024-05-19T11:00:00Z,Landskrona,Orebro,0:0,0:0,0,0,0,D,,
+sweden2,Superettan,Sweden,2024,2024-05-22,17:00,2024-05-22T17:00:00Z,Orgryte,Trelleborg,1:0,1:2,1,2,3,A,26,"26,64,79"
+sweden2,Superettan,Sweden,2024,2024-05-22,17:00,2024-05-22T17:00:00Z,Sundsvall,Sandviken,0:0,0:0,0,0,0,D,,
+sweden2,Superettan,Sweden,2024,2024-05-22,17:00,2024-05-22T17:00:00Z,Ostersund,Gefle,2:1,4:3,4,3,7,H,1,"1,32,38,51,74,79,85"
+sweden2,Superettan,Sweden,2024,2024-05-22,17:00,2024-05-22T17:00:00Z,Oster,Landskrona,1:1,2:1,2,1,3,H,15,"15,26,87"
+sweden2,Superettan,Sweden,2024,2024-05-22,17:00,2024-05-22T17:00:00Z,Helsingborg,Skovde AIK,0:0,0:1,0,1,1,A,49,49
+sweden2,Superettan,Sweden,2024,2024-05-23,17:00,2024-05-23T17:00:00Z,Brage,Degerfors,0:1,0:1,0,1,1,A,13,13
+sweden2,Superettan,Sweden,2024,2024-05-23,17:00,2024-05-23T17:00:00Z,Varberg,Oddevold,1:0,2:1,2,1,3,H,31,"31,55,94"
+sweden2,Superettan,Sweden,2024,2024-05-23,17:00,2024-05-23T17:00:00Z,Orebro,Utsikten,0:0,0:1,0,1,1,A,71,71
+sweden2,Superettan,Sweden,2024,2024-05-26,11:00,2024-05-26T11:00:00Z,Skovde AIK,Oster,1:0,1:2,1,2,3,A,29,"29,62,92"
+sweden2,Superettan,Sweden,2024,2024-05-26,13:00,2024-05-26T13:00:00Z,Gefle,Orebro,1:0,3:1,3,1,4,H,34,"34,52,60,86"
+sweden2,Superettan,Sweden,2024,2024-05-26,14:00,2024-05-26T14:00:00Z,Helsingborg,Landskrona,0:1,0:1,0,1,1,A,5,5
+sweden2,Superettan,Sweden,2024,2024-05-26,13:00,2024-05-26T13:00:00Z,Oddevold,Ostersund,1:2,1:2,1,2,3,A,25,"25,31,48"
+sweden2,Superettan,Sweden,2024,2024-05-26,13:00,2024-05-26T13:00:00Z,Sandviken,Orgryte,1:1,3:1,3,1,4,H,15,"15,28,79,92"
+sweden2,Superettan,Sweden,2024,2024-05-27,17:00,2024-05-27T17:00:00Z,Trelleborg,Sundsvall,1:0,3:2,3,2,5,H,30,"30,82,88,93,94"
+sweden2,Superettan,Sweden,2024,2024-05-27,17:00,2024-05-27T17:00:00Z,Utsikten,Brage,0:0,1:0,1,0,1,H,85,85
+sweden2,Superettan,Sweden,2024,2024-05-28,17:00,2024-05-28T17:00:00Z,Degerfors,Varberg,0:0,1:1,1,1,2,D,73,"73,96"
+sweden2,Superettan,Sweden,2024,2024-06-01,13:00,2024-06-01T13:00:00Z,Brage,Oster,0:0,1:0,1,0,1,H,67,67
+sweden2,Superettan,Sweden,2024,2024-06-01,17:00,2024-06-01T17:00:00Z,Landskrona,Trelleborg,1:0,2:0,2,0,2,H,35,"35,49"
+sweden2,Superettan,Sweden,2024,2024-06-01,13:00,2024-06-01T13:00:00Z,Ostersund,Sandviken,0:0,0:2,0,2,2,A,72,"72,77"
+sweden2,Superettan,Sweden,2024,2024-06-01,11:00,2024-06-01T11:00:00Z,Degerfors,Utsikten,2:1,3:1,3,1,4,H,13,"13,19,38,76"
+sweden2,Superettan,Sweden,2024,2024-06-02,13:00,2024-06-02T13:00:00Z,Orgryte,Gefle,2:0,3:0,3,0,3,H,21,"21,23,71"
+sweden2,Superettan,Sweden,2024,2024-06-02,15:00,2024-06-02T15:00:00Z,Varberg,Skovde AIK,0:2,2:2,2,2,4,D,4,"4,43,49,55"
+sweden2,Superettan,Sweden,2024,2024-06-02,13:00,2024-06-02T13:00:00Z,Sundsvall,Helsingborg,1:0,1:3,1,3,4,A,8,"8,53,86,97"
+sweden2,Superettan,Sweden,2024,2024-06-02,11:00,2024-06-02T11:00:00Z,Orebro,Oddevold,0:1,2:2,2,2,4,D,39,"39,57,80,90"
+sweden2,Superettan,Sweden,2024,2024-06-14,17:00,2024-06-14T17:00:00Z,Orgryte,Sundsvall,1:0,1:1,1,1,2,D,19,"19,63"
+sweden2,Superettan,Sweden,2024,2024-06-15,13:00,2024-06-15T13:00:00Z,Skovde AIK,Degerfors,0:0,0:2,0,2,2,A,64,"64,66"
+sweden2,Superettan,Sweden,2024,2024-06-15,13:00,2024-06-15T13:00:00Z,Utsikten,Varberg,0:0,0:1,0,1,1,A,70,70
+sweden2,Superettan,Sweden,2024,2024-06-15,13:00,2024-06-15T13:00:00Z,Gefle,Landskrona,1:1,1:2,1,2,3,A,12,"12,32,78"
+sweden2,Superettan,Sweden,2024,2024-06-16,13:00,2024-06-16T13:00:00Z,Helsingborg,Orebro,1:0,1:0,1,0,1,H,29,29
+sweden2,Superettan,Sweden,2024,2024-06-16,15:00,2024-06-16T15:00:00Z,Sandviken,Oddevold,1:0,2:0,2,0,2,H,12,"12,90"
+sweden2,Superettan,Sweden,2024,2024-06-16,13:00,2024-06-16T13:00:00Z,Oster,Ostersund,0:0,1:1,1,1,2,D,81,"81,90"
+sweden2,Superettan,Sweden,2024,2024-06-17,17:00,2024-06-17T17:00:00Z,Trelleborg,Brage,0:0,1:0,1,0,1,H,83,83
+sweden2,Superettan,Sweden,2024,2024-06-23,15:00,2024-06-23T15:00:00Z,Skovde AIK,Sandviken,0:0,0:2,0,2,2,A,53,"53,94"
+sweden2,Superettan,Sweden,2024,2024-06-23,13:00,2024-06-23T13:00:00Z,Brage,Sundsvall,3:0,5:0,5,0,5,H,20,"20,26,30,76,88"
+sweden2,Superettan,Sweden,2024,2024-06-23,13:00,2024-06-23T13:00:00Z,Oddevold,Degerfors,0:1,1:1,1,1,2,D,9,"9,85"
+sweden2,Superettan,Sweden,2024,2024-06-23,13:00,2024-06-23T13:00:00Z,Ostersund,Utsikten,0:0,1:0,1,0,1,H,82,82
+sweden2,Superettan,Sweden,2024,2024-06-23,15:00,2024-06-23T15:00:00Z,Varberg,Gefle,1:1,4:3,4,3,7,H,11,"11,23,64,67,75,76,85"
+sweden2,Superettan,Sweden,2024,2024-06-24,17:00,2024-06-24T17:00:00Z,Landskrona,Orgryte,2:2,4:3,4,3,7,H,6,"6,23,35,49,51,81,83"
+sweden2,Superettan,Sweden,2024,2024-06-24,17:00,2024-06-24T17:00:00Z,Oster,Helsingborg,1:0,4:0,4,0,4,H,20,"20,47,65,78"
+sweden2,Superettan,Sweden,2024,2024-06-24,17:00,2024-06-24T17:00:00Z,Orebro,Trelleborg,0:0,1:1,1,1,2,D,56,"56,63"
+sweden2,Superettan,Sweden,2024,2024-06-28,17:00,2024-06-28T17:00:00Z,Helsingborg,Varberg,0:0,1:0,1,0,1,H,85,85
+sweden2,Superettan,Sweden,2024,2024-06-28,17:00,2024-06-28T17:00:00Z,Brage,Gefle,1:1,2:2,2,2,4,D,6,"6,39,62,89"
+sweden2,Superettan,Sweden,2024,2024-06-29,13:00,2024-06-29T13:00:00Z,Utsikten,Oddevold,1:1,2:3,2,3,5,A,3,"3,30,51,76,86"
+sweden2,Superettan,Sweden,2024,2024-06-29,13:00,2024-06-29T13:00:00Z,Sundsvall,Orebro,0:1,1:3,1,3,4,A,37,"37,79,81,94"
+sweden2,Superettan,Sweden,2024,2024-06-29,13:00,2024-06-29T13:00:00Z,Degerfors,Sandviken,3:0,4:1,4,1,5,H,16,"16,27,47,52,57"
+sweden2,Superettan,Sweden,2024,2024-06-30,11:00,2024-06-30T11:00:00Z,Landskrona,Ostersund,2:0,4:3,4,3,7,H,17,"17,35,59,71,75,78,81"
+sweden2,Superettan,Sweden,2024,2024-06-30,13:00,2024-06-30T13:00:00Z,Orgryte,Skovde AIK,1:0,2:0,2,0,2,H,34,"34,47"
+sweden2,Superettan,Sweden,2024,2024-06-30,13:00,2024-06-30T13:00:00Z,Trelleborg,Oster,0:2,1:4,1,4,5,A,33,"33,42,68,72,80"
+sweden2,Superettan,Sweden,2024,2024-07-20,13:00,2024-07-20T13:00:00Z,Gefle,Trelleborg,2:2,2:2,2,2,4,D,16,"16,23,35,39"
+sweden2,Superettan,Sweden,2024,2024-07-20,13:00,2024-07-20T13:00:00Z,Oddevold,Helsingborg,0:0,0:3,0,3,3,A,51,"51,81,84"
+sweden2,Superettan,Sweden,2024,2024-07-20,15:00,2024-07-20T15:00:00Z,Orebro,Orgryte,0:0,0:0,0,0,0,D,,
+sweden2,Superettan,Sweden,2024,2024-07-20,13:00,2024-07-20T13:00:00Z,Oster,Sundsvall,1:0,2:0,2,0,2,H,33,"33,84"
+sweden2,Superettan,Sweden,2024,2024-07-21,11:00,2024-07-21T11:00:00Z,Ostersund,Degerfors,2:0,2:1,2,1,3,H,7,"7,11,87"
+sweden2,Superettan,Sweden,2024,2024-07-21,13:00,2024-07-21T13:00:00Z,Skovde AIK,Brage,1:0,1:0,1,0,1,H,7,7
+sweden2,Superettan,Sweden,2024,2024-07-21,11:00,2024-07-21T11:00:00Z,Sandviken,Utsikten,1:1,1:2,1,2,3,A,20,"20,25,54"
+sweden2,Superettan,Sweden,2024,2024-07-22,17:00,2024-07-22T17:00:00Z,Varberg,Landskrona,0:0,1:1,1,1,2,D,64,"64,66"
+sweden2,Superettan,Sweden,2024,2024-07-27,13:00,2024-07-27T13:00:00Z,Ostersund,Varberg,0:1,2:1,2,1,3,H,37,"37,56,87"
+sweden2,Superettan,Sweden,2024,2024-07-27,11:00,2024-07-27T11:00:00Z,Utsikten,Sandviken,0:0,2:1,2,1,3,H,68,"68,69,90"
+sweden2,Superettan,Sweden,2024,2024-07-27,13:00,2024-07-27T13:00:00Z,Degerfors,Skovde AIK,0:0,2:0,2,0,2,H,79,"79,85"
+sweden2,Superettan,Sweden,2024,2024-07-28,13:00,2024-07-28T13:00:00Z,Brage,Orebro,0:0,2:0,2,0,2,H,72,"72,85"
+sweden2,Superettan,Sweden,2024,2024-07-28,11:00,2024-07-28T11:00:00Z,Sundsvall,Trelleborg,1:1,2:1,2,1,3,H,9,"9,15,59"
+sweden2,Superettan,Sweden,2024,2024-07-28,13:00,2024-07-28T13:00:00Z,Landskrona,Gefle,0:1,0:2,0,2,2,A,39,"39,64"
+sweden2,Superettan,Sweden,2024,2024-07-29,17:00,2024-07-29T17:00:00Z,Orgryte,Oddevold,1:1,4:2,4,2,6,H,16,"16,41,54,61,62,86"
+sweden2,Superettan,Sweden,2024,2024-07-29,17:00,2024-07-29T17:00:00Z,Helsingborg,Oster,3:1,3:2,3,2,5,H,4,"4,7,18,22,79"
+sweden2,Superettan,Sweden,2024,2024-08-02,17:00,2024-08-02T17:00:00Z,Sundsvall,Utsikten,0:0,1:0,1,0,1,H,83,83
+sweden2,Superettan,Sweden,2024,2024-08-02,17:00,2024-08-02T17:00:00Z,Orebro,Ostersund,1:1,4:1,4,1,5,H,24,"24,33,50,59,71"
+sweden2,Superettan,Sweden,2024,2024-08-03,15:00,2024-08-03T15:00:00Z,Sandviken,Gefle,1:0,4:0,4,0,4,H,35,"35,82,93,97"
+sweden2,Superettan,Sweden,2024,2024-08-03,15:00,2024-08-03T15:00:00Z,Varberg,Helsingborg,0:2,0:3,0,3,3,A,8,"8,24,53"
+sweden2,Superettan,Sweden,2024,2024-08-03,13:00,2024-08-03T13:00:00Z,Degerfors,Oddevold,2:0,2:2,2,2,4,D,7,"7,42,87,99"
+sweden2,Superettan,Sweden,2024,2024-08-04,13:00,2024-08-04T13:00:00Z,Oster,Brage,0:1,0:2,0,2,2,A,40,"40,73"
+sweden2,Superettan,Sweden,2024,2024-08-04,11:00,2024-08-04T11:00:00Z,Skovde AIK,Orgryte,0:1,0:2,0,2,2,A,33,"33,90"
+sweden2,Superettan,Sweden,2024,2024-08-04,13:00,2024-08-04T13:00:00Z,Trelleborg,Landskrona,0:1,1:3,1,3,4,A,20,"20,61,79,94"
+sweden2,Superettan,Sweden,2024,2024-08-09,17:00,2024-08-09T17:00:00Z,Brage,Skovde AIK,1:0,2:0,2,0,2,H,24,"24,74"
+sweden2,Superettan,Sweden,2024,2024-08-10,11:00,2024-08-10T11:00:00Z,Gefle,Varberg,0:1,0:4,0,4,4,A,14,"14,54,58,93"
+sweden2,Superettan,Sweden,2024,2024-08-10,13:00,2024-08-10T13:00:00Z,Ostersund,Oster,0:0,0:0,0,0,0,D,,
+sweden2,Superettan,Sweden,2024,2024-08-10,13:00,2024-08-10T13:00:00Z,Utsikten,Trelleborg,0:1,0:2,0,2,2,A,47,"47,66"
+sweden2,Superettan,Sweden,2024,2024-08-11,11:00,2024-08-11T11:00:00Z,Oddevold,Sandviken,1:0,2:2,2,2,4,D,44,"44,51,61,92"
+sweden2,Superettan,Sweden,2024,2024-08-12,17:00,2024-08-12T17:00:00Z,Orgryte,Orebro,2:0,3:1,3,1,4,H,9,"9,19,53,85"
+sweden2,Superettan,Sweden,2024,2024-08-12,17:00,2024-08-12T17:00:00Z,Landskrona,Sundsvall,0:0,0:0,0,0,0,D,,
+sweden2,Superettan,Sweden,2024,2024-08-13,17:00,2024-08-13T17:00:00Z,Helsingborg,Degerfors,1:0,1:1,1,1,2,D,33,"33,51"
+sweden2,Superettan,Sweden,2024,2024-08-16,17:00,2024-08-16T17:00:00Z,Oddevold,Utsikten,2:1,2:1,2,1,3,H,8,"8,15,37"
+sweden2,Superettan,Sweden,2024,2024-08-16,17:00,2024-08-16T17:00:00Z,Varberg,Sundsvall,1:0,3:0,3,0,3,H,31,"31,65,76"
+sweden2,Superettan,Sweden,2024,2024-08-17,11:00,2024-08-17T11:00:00Z,Trelleborg,Ostersund,0:0,1:0,1,0,1,H,94,94
+sweden2,Superettan,Sweden,2024,2024-08-17,13:00,2024-08-17T13:00:00Z,Skovde AIK,Helsingborg,1:3,1:3,1,3,4,A,28,"28,37,41,43"
+sweden2,Superettan,Sweden,2024,2024-08-17,11:00,2024-08-17T11:00:00Z,Oster,Orgryte,1:0,1:0,1,0,1,H,45,45
+sweden2,Superettan,Sweden,2024,2024-08-17,13:00,2024-08-17T13:00:00Z,Orebro,Gefle,2:0,4:1,4,1,5,H,1,"1,27,58,81,95"
+sweden2,Superettan,Sweden,2024,2024-08-18,11:00,2024-08-18T11:00:00Z,Degerfors,Brage,1:1,1:1,1,1,2,D,18,"18,27"
+sweden2,Superettan,Sweden,2024,2024-08-18,13:00,2024-08-18T13:00:00Z,Sandviken,Landskrona,1:0,2:0,2,0,2,H,6,"6,93"
+sweden2,Superettan,Sweden,2024,2024-08-25,15:00,2024-08-25T15:00:00Z,Sandviken,Trelleborg,2:0,4:0,4,0,4,H,2,"2,39,93,97"
+sweden2,Superettan,Sweden,2024,2024-08-25,11:00,2024-08-25T11:00:00Z,Ostersund,Skovde AIK,2:1,2:2,2,2,4,D,4,"4,13,42,91"
+sweden2,Superettan,Sweden,2024,2024-08-25,13:00,2024-08-25T13:00:00Z,Gefle,Oster,1:1,2:1,2,1,3,H,11,"11,43,86"
+sweden2,Superettan,Sweden,2024,2024-08-26,17:00,2024-08-26T17:00:00Z,Landskrona,Varberg,1:2,1:4,1,4,5,A,5,"5,12,44,50,90"
+sweden2,Superettan,Sweden,2024,2024-08-26,17:00,2024-08-26T17:00:00Z,Sundsvall,Oddevold,1:0,3:0,3,0,3,H,9,"9,50,75"
+sweden2,Superettan,Sweden,2024,2024-08-26,17:00,2024-08-26T17:00:00Z,Orgryte,Degerfors,0:2,1:3,1,3,4,A,1,"1,45,56,74"
+sweden2,Superettan,Sweden,2024,2024-08-27,17:00,2024-08-27T17:00:00Z,Utsikten,Orebro,2:1,3:2,3,2,5,H,25,"25,33,40,59,69"
+sweden2,Superettan,Sweden,2024,2024-08-27,17:00,2024-08-27T17:00:00Z,Brage,Helsingborg,0:2,0:3,0,3,3,A,36,"36,45,77"
+sweden2,Superettan,Sweden,2024,2024-08-31,13:00,2024-08-31T13:00:00Z,Oster,Sandviken,2:1,2:2,2,2,4,D,25,"25,43,47,84"
+sweden2,Superettan,Sweden,2024,2024-08-31,13:00,2024-08-31T13:00:00Z,Varberg,Utsikten,0:1,1:1,1,1,2,D,32,"32,95"
+sweden2,Superettan,Sweden,2024,2024-08-31,11:00,2024-08-31T11:00:00Z,Degerfors,Ostersund,1:0,2:0,2,0,2,H,25,"25,71"
+sweden2,Superettan,Sweden,2024,2024-08-31,11:00,2024-08-31T11:00:00Z,Orebro,Sundsvall,0:0,0:0,0,0,0,D,,
+sweden2,Superettan,Sweden,2024,2024-09-01,13:00,2024-09-01T13:00:00Z,Skovde AIK,Gefle,0:0,0:1,0,1,1,A,68,68
+sweden2,Superettan,Sweden,2024,2024-09-01,15:00,2024-09-01T15:00:00Z,Brage,Orgryte,0:1,0:2,0,2,2,A,39,"39,94"
+sweden2,Superettan,Sweden,2024,2024-09-01,11:00,2024-09-01T11:00:00Z,Oddevold,Landskrona,0:2,0:3,0,3,3,A,15,"15,44,52"
+sweden2,Superettan,Sweden,2024,2024-09-01,13:00,2024-09-01T13:00:00Z,Helsingborg,Trelleborg,0:2,0:3,0,3,3,A,39,"39,45,94"
+sweden2,Superettan,Sweden,2024,2024-09-13,17:00,2024-09-13T17:00:00Z,Trelleborg,Orebro,0:1,2:1,2,1,3,H,10,"10,59,70"
+sweden2,Superettan,Sweden,2024,2024-09-13,17:00,2024-09-13T17:00:00Z,Landskrona,Oster,0:0,0:0,0,0,0,D,,
+sweden2,Superettan,Sweden,2024,2024-09-13,17:00,2024-09-13T17:00:00Z,Ostersund,Helsingborg,1:0,1:0,1,0,1,H,8,8
+sweden2,Superettan,Sweden,2024,2024-09-14,11:00,2024-09-14T11:00:00Z,Oddevold,Varberg,1:0,3:2,3,2,5,H,25,"25,48,50,69,89"
+sweden2,Superettan,Sweden,2024,2024-09-14,13:00,2024-09-14T13:00:00Z,Sundsvall,Brage,0:0,0:0,0,0,0,D,,
+sweden2,Superettan,Sweden,2024,2024-09-14,13:00,2024-09-14T13:00:00Z,Utsikten,Degerfors,0:1,0:3,0,3,3,A,46,"46,67,90"
+sweden2,Superettan,Sweden,2024,2024-09-14,13:00,2024-09-14T13:00:00Z,Sandviken,Skovde AIK,1:2,2:2,2,2,4,D,6,"6,8,33,92"
+sweden2,Superettan,Sweden,2024,2024-09-15,13:00,2024-09-15T13:00:00Z,Gefle,Orgryte,2:2,2:3,2,3,5,A,5,"5,14,24,46,82"
+sweden2,Superettan,Sweden,2024,2024-09-18,17:00,2024-09-18T17:00:00Z,Skovde AIK,Varberg,0:1,2:2,2,2,4,D,43,"43,68,83,89"
+sweden2,Superettan,Sweden,2024,2024-09-18,17:00,2024-09-18T17:00:00Z,Ostersund,Sundsvall,1:0,1:2,1,2,3,A,23,"23,48,88"
+sweden2,Superettan,Sweden,2024,2024-09-18,17:00,2024-09-18T17:00:00Z,Oster,Trelleborg,2:1,4:1,4,1,5,H,14,"14,22,29,54,80"
+sweden2,Superettan,Sweden,2024,2024-09-18,17:00,2024-09-18T17:00:00Z,Orebro,Sandviken,0:0,1:0,1,0,1,H,70,70
+sweden2,Superettan,Sweden,2024,2024-09-18,17:00,2024-09-18T17:00:00Z,Brage,Utsikten,0:0,0:0,0,0,0,D,,
+sweden2,Superettan,Sweden,2024,2024-09-19,17:00,2024-09-19T17:00:00Z,Helsingborg,Oddevold,0:0,0:0,0,0,0,D,,
+sweden2,Superettan,Sweden,2024,2024-09-19,17:00,2024-09-19T17:00:00Z,Degerfors,Gefle,0:0,1:0,1,0,1,H,94,94
+sweden2,Superettan,Sweden,2024,2024-09-19,17:00,2024-09-19T17:00:00Z,Orgryte,Landskrona,1:1,2:1,2,1,3,H,40,"40,46,60"
+sweden2,Superettan,Sweden,2024,2024-09-22,13:00,2024-09-22T13:00:00Z,Trelleborg,Skovde AIK,0:1,1:1,1,1,2,D,42,"42,67"
+sweden2,Superettan,Sweden,2024,2024-09-22,13:00,2024-09-22T13:00:00Z,Varberg,Brage,0:0,0:1,0,1,1,A,69,69
+sweden2,Superettan,Sweden,2024,2024-09-23,17:00,2024-09-23T17:00:00Z,Oddevold,Orebro,0:0,0:0,0,0,0,D,,
+sweden2,Superettan,Sweden,2024,2024-09-23,17:00,2024-09-23T17:00:00Z,Sundsvall,Oster,0:0,0:2,0,2,2,A,58,"58,90"
+sweden2,Superettan,Sweden,2024,2024-09-23,17:00,2024-09-23T17:00:00Z,Sandviken,Degerfors,0:1,0:1,0,1,1,A,5,5
+sweden2,Superettan,Sweden,2024,2024-09-24,17:00,2024-09-24T17:00:00Z,Utsikten,Orgryte,0:0,1:1,1,1,2,D,73,"73,84"
+sweden2,Superettan,Sweden,2024,2024-09-24,17:00,2024-09-24T17:00:00Z,Landskrona,Helsingborg,0:1,0:1,0,1,1,A,39,39
+sweden2,Superettan,Sweden,2024,2024-09-24,17:00,2024-09-24T17:00:00Z,Gefle,Ostersund,0:0,0:0,0,0,0,D,,
+sweden2,Superettan,Sweden,2024,2024-09-28,13:00,2024-09-28T13:00:00Z,Degerfors,Trelleborg,1:0,2:0,2,0,2,H,7,"7,56"
+sweden2,Superettan,Sweden,2024,2024-09-28,13:00,2024-09-28T13:00:00Z,Skovde AIK,Sundsvall,0:2,0:2,0,2,2,A,26,"26,37"
+sweden2,Superettan,Sweden,2024,2024-09-28,15:00,2024-09-28T15:00:00Z,Orgryte,Varberg,3:0,3:3,3,3,6,D,7,"7,24,43,49,51,94"
+sweden2,Superettan,Sweden,2024,2024-09-28,16:00,2024-09-28T16:00:00Z,Orebro,Landskrona,0:0,1:0,1,0,1,H,87,87
+sweden2,Superettan,Sweden,2024,2024-09-28,15:00,2024-09-28T15:00:00Z,Brage,Sandviken,1:1,1:2,1,2,3,A,4,"4,12,57"
+sweden2,Superettan,Sweden,2024,2024-09-29,13:00,2024-09-29T13:00:00Z,Helsingborg,Gefle,2:0,4:0,4,0,4,H,8,"8,29,50,51"
+sweden2,Superettan,Sweden,2024,2024-09-30,17:00,2024-09-30T17:00:00Z,Ostersund,Oddevold,0:1,0:2,0,2,2,A,6,"6,89"
+sweden2,Superettan,Sweden,2024,2024-09-30,17:00,2024-09-30T17:00:00Z,Oster,Utsikten,2:0,5:2,5,2,7,H,21,"21,24,72,74,78,79,88"
+sweden2,Superettan,Sweden,2024,2024-10-04,17:00,2024-10-04T17:00:00Z,Landskrona,Skovde AIK,3:0,4:1,4,1,5,H,19,"19,27,39,58,91"
+sweden2,Superettan,Sweden,2024,2024-10-05,13:00,2024-10-05T13:00:00Z,Gefle,Brage,2:1,2:1,2,1,3,H,8,"8,30,39"
+sweden2,Superettan,Sweden,2024,2024-10-05,11:00,2024-10-05T11:00:00Z,Sandviken,Ostersund,0:1,3:1,3,1,4,H,47,"47,48,60,67"
+sweden2,Superettan,Sweden,2024,2024-10-05,11:00,2024-10-05T11:00:00Z,Utsikten,Helsingborg,2:0,4:0,4,0,4,H,23,"23,37,67,99"
+sweden2,Superettan,Sweden,2024,2024-10-05,13:00,2024-10-05T13:00:00Z,Varberg,Orebro,0:1,1:1,1,1,2,D,42,"42,91"
+sweden2,Superettan,Sweden,2024,2024-10-06,13:00,2024-10-06T13:00:00Z,Oddevold,Oster,0:1,1:1,1,1,2,D,44,"44,50"
+sweden2,Superettan,Sweden,2024,2024-10-06,11:00,2024-10-06T11:00:00Z,Trelleborg,Orgryte,1:0,1:0,1,0,1,H,13,13
+sweden2,Superettan,Sweden,2024,2024-10-06,13:00,2024-10-06T13:00:00Z,Sundsvall,Degerfors,0:0,1:2,1,2,3,A,72,"72,78,88"
+sweden2,Superettan,Sweden,2024,2024-10-18,17:00,2024-10-18T17:00:00Z,Orgryte,Sandviken,2:0,4:2,4,2,6,H,13,"13,27,51,54,62,93"
+sweden2,Superettan,Sweden,2024,2024-10-19,11:00,2024-10-19T11:00:00Z,Skovde AIK,Utsikten,1:0,1:1,1,1,2,D,35,"35,74"
+sweden2,Superettan,Sweden,2024,2024-10-19,13:00,2024-10-19T13:00:00Z,Ostersund,Landskrona,0:0,2:1,2,1,3,H,52,"52,61,88"
+sweden2,Superettan,Sweden,2024,2024-10-19,11:00,2024-10-19T11:00:00Z,Gefle,Oddevold,0:0,1:1,1,1,2,D,80,"80,94"
+sweden2,Superettan,Sweden,2024,2024-10-19,13:00,2024-10-19T13:00:00Z,Brage,Trelleborg,1:0,1:0,1,0,1,H,23,23
+sweden2,Superettan,Sweden,2024,2024-10-20,13:00,2024-10-20T13:00:00Z,Oster,Varberg,2:0,3:4,3,4,7,A,1,"1,30,51,62,76,89,90"
+sweden2,Superettan,Sweden,2024,2024-10-21,17:00,2024-10-21T17:00:00Z,Helsingborg,Sundsvall,1:0,2:1,2,1,3,H,25,"25,48,81"
+sweden2,Superettan,Sweden,2024,2024-10-22,17:00,2024-10-22T17:00:00Z,Degerfors,Orebro,0:0,1:2,1,2,3,A,53,"53,83,90"
+sweden2,Superettan,Sweden,2024,2024-10-26,11:00,2024-10-26T11:00:00Z,Landskrona,Brage,2:0,3:0,3,0,3,H,9,"9,17,65"
+sweden2,Superettan,Sweden,2024,2024-10-26,11:00,2024-10-26T11:00:00Z,Utsikten,Ostersund,0:1,3:1,3,1,4,H,44,"44,60,78,84"
+sweden2,Superettan,Sweden,2024,2024-10-26,13:00,2024-10-26T13:00:00Z,Trelleborg,Gefle,0:0,1:0,1,0,1,H,83,83
+sweden2,Superettan,Sweden,2024,2024-10-26,13:00,2024-10-26T13:00:00Z,Sundsvall,Orgryte,0:0,1:1,1,1,2,D,61,"61,97"
+sweden2,Superettan,Sweden,2024,2024-10-26,11:00,2024-10-26T11:00:00Z,Sandviken,Helsingborg,0:1,2:2,2,2,4,D,27,"27,53,71,88"
+sweden2,Superettan,Sweden,2024,2024-10-27,12:00,2024-10-27T12:00:00Z,Varberg,Degerfors,0:0,0:0,0,0,0,D,,
+sweden2,Superettan,Sweden,2024,2024-10-27,14:00,2024-10-27T14:00:00Z,Orebro,Oster,0:1,0:1,0,1,1,A,28,28
+sweden2,Superettan,Sweden,2024,2024-10-28,18:00,2024-10-28T18:00:00Z,Oddevold,Skovde AIK,0:1,2:2,2,2,4,D,27,"27,50,72,94"
+sweden2,Superettan,Sweden,2024,2024-11-02,12:00,2024-11-02T12:00:00Z,Landskrona,Degerfors,0:0,1:1,1,1,2,D,48,"48,59"
+sweden2,Superettan,Sweden,2024,2024-11-02,14:00,2024-11-02T14:00:00Z,Sandviken,Sundsvall,0:0,1:2,1,2,3,A,54,"54,61,63"
+sweden2,Superettan,Sweden,2024,2024-11-02,14:00,2024-11-02T14:00:00Z,Trelleborg,Varberg,0:0,0:1,0,1,1,A,66,66
+sweden2,Superettan,Sweden,2024,2024-11-02,12:00,2024-11-02T12:00:00Z,Gefle,Utsikten,1:0,2:0,2,0,2,H,36,"36,68"
+sweden2,Superettan,Sweden,2024,2024-11-03,14:00,2024-11-03T14:00:00Z,Orebro,Helsingborg,1:1,2:1,2,1,3,H,20,"20,34,100"
+sweden2,Superettan,Sweden,2024,2024-11-03,14:00,2024-11-03T14:00:00Z,Brage,Oddevold,1:0,1:2,1,2,3,A,18,"18,82,93"
+sweden2,Superettan,Sweden,2024,2024-11-03,14:00,2024-11-03T14:00:00Z,Oster,Skovde AIK,5:0,5:2,5,2,7,H,4,"4,6,22,27,45,80,93"
+sweden2,Superettan,Sweden,2024,2024-11-04,18:00,2024-11-04T18:00:00Z,Orgryte,Ostersund,0:1,2:1,2,1,3,H,21,"21,47,92"
+sweden2,Superettan,Sweden,2024,2024-11-09,14:00,2024-11-09T14:00:00Z,Helsingborg,Orgryte,1:2,1:2,1,2,3,A,14,"14,30,48"
+sweden2,Superettan,Sweden,2024,2024-11-09,14:00,2024-11-09T14:00:00Z,Degerfors,Oster,1:1,1:2,1,2,3,A,5,"5,10,46"
+sweden2,Superettan,Sweden,2024,2024-11-09,14:00,2024-11-09T14:00:00Z,Varberg,Sandviken,1:1,2:1,2,1,3,H,6,"6,17,76"
+sweden2,Superettan,Sweden,2024,2024-11-09,14:00,2024-11-09T14:00:00Z,Sundsvall,Gefle,1:0,3:0,3,0,3,H,32,"32,86,94"
+sweden2,Superettan,Sweden,2024,2024-11-09,14:00,2024-11-09T14:00:00Z,Skovde AIK,Orebro,1:0,2:2,2,2,4,D,8,"8,69,72,75"
+sweden2,Superettan,Sweden,2024,2024-11-09,14:00,2024-11-09T14:00:00Z,Ostersund,Brage,0:0,1:1,1,1,2,D,85,"85,89"
+sweden2,Superettan,Sweden,2024,2024-11-09,14:00,2024-11-09T14:00:00Z,Oddevold,Trelleborg,0:1,0:3,0,3,3,A,26,"26,57,82"
+sweden2,Superettan,Sweden,2024,2024-11-09,14:00,2024-11-09T14:00:00Z,Utsikten,Landskrona,0:0,3:0,3,0,3,H,55,"55,61,92"
+sweden2,Superettan,Sweden,2025,2025-03-29,13:00,2025-03-29T13:00:00Z,Sundsvall,Helsingborg,0:0,2:0,2,0,2,H,53,"53,91"
+sweden2,Superettan,Sweden,2025,2025-03-29,13:00,2025-03-29T13:00:00Z,Orgryte,Utsikten,0:0,2:1,2,1,3,H,57,"57,72,92"
+sweden2,Superettan,Sweden,2025,2025-03-29,13:00,2025-03-29T13:00:00Z,Sandviken,Kalmar,0:0,0:0,0,0,0,D,,
+sweden2,Superettan,Sweden,2025,2025-03-29,15:00,2025-03-29T15:00:00Z,Falkenberg,Varberg,1:1,2:2,2,2,4,D,3,"3,26,58,85"
+sweden2,Superettan,Sweden,2025,2025-03-30,09:00,2025-03-30T09:00:00Z,Landskrona,Brage,1:0,2:2,2,2,4,D,35,"35,64,81,95"
+sweden2,Superettan,Sweden,2025,2025-03-30,11:00,2025-03-30T11:00:00Z,Trelleborg,Ostersund,0:0,0:1,0,1,1,A,95,95
+sweden2,Superettan,Sweden,2025,2025-03-31,15:00,2025-03-31T15:00:00Z,Oddevold,Umea FC,1:0,1:0,1,0,1,H,41,41
+sweden2,Superettan,Sweden,2025,2025-04-01,15:00,2025-04-01T15:00:00Z,Orebro,Vasteras SK,0:1,0:2,0,2,2,A,16,"16,48"
+sweden2,Superettan,Sweden,2025,2025-04-05,11:00,2025-04-05T11:00:00Z,Kalmar,Sundsvall,1:0,1:0,1,0,1,H,3,3
+sweden2,Superettan,Sweden,2025,2025-04-05,11:00,2025-04-05T11:00:00Z,Helsingborg,Sandviken,1:1,1:2,1,2,3,A,21,"21,22,91"
+sweden2,Superettan,Sweden,2025,2025-04-05,09:00,2025-04-05T09:00:00Z,Utsikten,Oddevold,0:0,0:2,0,2,2,A,55,"55,63"
+sweden2,Superettan,Sweden,2025,2025-04-05,11:00,2025-04-05T11:00:00Z,Ostersund,Landskrona,2:0,3:3,3,3,6,D,17,"17,24,69,81,84,98"
+sweden2,Superettan,Sweden,2025,2025-04-06,09:00,2025-04-06T09:00:00Z,Umea FC,Trelleborg,0:1,0:1,0,1,1,A,32,32
+sweden2,Superettan,Sweden,2025,2025-04-07,15:00,2025-04-07T15:00:00Z,Brage,Falkenberg,0:1,0:2,0,2,2,A,17,"17,82"
+sweden2,Superettan,Sweden,2025,2025-04-07,15:00,2025-04-07T15:00:00Z,Varberg,Orebro,1:1,2:1,2,1,3,H,15,"15,42,93"
+sweden2,Superettan,Sweden,2025,2025-04-08,15:00,2025-04-08T15:00:00Z,Vasteras SK,Orgryte,1:1,1:1,1,1,2,D,14,"14,29"
+sweden2,Superettan,Sweden,2025,2025-04-11,15:00,2025-04-11T15:00:00Z,Oddevold,Kalmar,0:1,1:3,1,3,4,A,10,"10,51,73,92"
+sweden2,Superettan,Sweden,2025,2025-04-12,13:00,2025-04-12T13:00:00Z,Umea FC,Ostersund,1:1,2:2,2,2,4,D,9,"9,41,78,94"
+sweden2,Superettan,Sweden,2025,2025-04-12,11:00,2025-04-12T11:00:00Z,Landskrona,Utsikten,0:1,2:1,2,1,3,H,23,"23,52,54"
+sweden2,Superettan,Sweden,2025,2025-04-12,11:00,2025-04-12T11:00:00Z,Orgryte,Sundsvall,0:0,0:0,0,0,0,D,,
+sweden2,Superettan,Sweden,2025,2025-04-12,09:00,2025-04-12T09:00:00Z,Sandviken,Trelleborg,1:0,2:0,2,0,2,H,34,"34,57"
+sweden2,Superettan,Sweden,2025,2025-04-13,11:00,2025-04-13T11:00:00Z,Brage,Varberg,0:1,1:1,1,1,2,D,30,"30,54"
+sweden2,Superettan,Sweden,2025,2025-04-14,15:00,2025-04-14T15:00:00Z,Vasteras SK,Falkenberg,1:0,1:0,1,0,1,H,29,29
+sweden2,Superettan,Sweden,2025,2025-04-15,15:00,2025-04-15T15:00:00Z,Orebro,Helsingborg,0:0,0:2,0,2,2,A,84,"84,92"
+sweden2,Superettan,Sweden,2025,2025-04-19,11:00,2025-04-19T11:00:00Z,Orgryte,Orebro,2:0,3:0,3,0,3,H,7,"7,42,47"
+sweden2,Superettan,Sweden,2025,2025-04-19,11:00,2025-04-19T11:00:00Z,Falkenberg,Oddevold,1:1,2:2,2,2,4,D,2,"2,35,75,80"
+sweden2,Superettan,Sweden,2025,2025-04-20,09:00,2025-04-20T09:00:00Z,Utsikten,Sandviken,1:1,4:1,4,1,5,H,19,"19,26,59,61,96"
+sweden2,Superettan,Sweden,2025,2025-04-20,11:00,2025-04-20T11:00:00Z,Sundsvall,Landskrona,0:0,1:2,1,2,3,A,47,"47,54,76"
+sweden2,Superettan,Sweden,2025,2025-04-20,13:00,2025-04-20T13:00:00Z,Kalmar,Ostersund,0:0,2:0,2,0,2,H,50,"50,59"
+sweden2,Superettan,Sweden,2025,2025-04-20,11:00,2025-04-20T11:00:00Z,Trelleborg,Brage,0:0,0:1,0,1,1,A,93,93
+sweden2,Superettan,Sweden,2025,2025-04-21,09:00,2025-04-21T09:00:00Z,Varberg,Umea FC,2:0,4:0,4,0,4,H,19,"19,22,58,86"
+sweden2,Superettan,Sweden,2025,2025-04-22,15:00,2025-04-22T15:00:00Z,Helsingborg,Vasteras SK,1:0,2:0,2,0,2,H,7,"7,53"
+sweden2,Superettan,Sweden,2025,2025-04-26,11:00,2025-04-26T11:00:00Z,Landskrona,Sandviken,0:0,1:0,1,0,1,H,53,53
+sweden2,Superettan,Sweden,2025,2025-04-26,11:00,2025-04-26T11:00:00Z,Oddevold,Sundsvall,0:2,1:2,1,2,3,A,34,"34,42,63"
+sweden2,Superettan,Sweden,2025,2025-04-26,11:00,2025-04-26T11:00:00Z,Ostersund,Orgryte,1:1,2:1,2,1,3,H,10,"10,14,57"
+sweden2,Superettan,Sweden,2025,2025-04-27,09:00,2025-04-27T09:00:00Z,Trelleborg,Varberg,0:3,0:4,0,4,4,A,9,"9,24,46,75"
+sweden2,Superettan,Sweden,2025,2025-04-27,09:00,2025-04-27T09:00:00Z,Umea FC,Brage,0:0,0:1,0,1,1,A,71,71
+sweden2,Superettan,Sweden,2025,2025-04-27,09:00,2025-04-27T09:00:00Z,Helsingborg,Kalmar,1:5,1:5,1,5,6,A,7,"7,10,21,26,38,41"
+sweden2,Superettan,Sweden,2025,2025-04-28,15:00,2025-04-28T15:00:00Z,Utsikten,Vasteras SK,1:1,2:2,2,2,4,D,20,"20,29,71,84"
+sweden2,Superettan,Sweden,2025,2025-04-29,15:00,2025-04-29T15:00:00Z,Falkenberg,Orebro,1:1,2:1,2,1,3,H,2,"2,5,54"
+sweden2,Superettan,Sweden,2025,2025-05-03,11:00,2025-05-03T11:00:00Z,Varberg,Helsingborg,0:0,1:0,1,0,1,H,69,69
+sweden2,Superettan,Sweden,2025,2025-05-03,11:00,2025-05-03T11:00:00Z,Umea FC,Landskrona,0:1,0:2,0,2,2,A,11,"11,54"
+sweden2,Superettan,Sweden,2025,2025-05-03,09:00,2025-05-03T09:00:00Z,Sundsvall,Utsikten,0:0,2:2,2,2,4,D,60,"60,61,74,90"
+sweden2,Superettan,Sweden,2025,2025-05-03,09:00,2025-05-03T09:00:00Z,Sandviken,Oddevold,0:2,0:2,0,2,2,A,23,"23,36"
+sweden2,Superettan,Sweden,2025,2025-05-04,11:00,2025-05-04T11:00:00Z,Orgryte,Falkenberg,0:2,4:2,4,2,6,H,22,"22,41,62,65,85,88"
+sweden2,Superettan,Sweden,2025,2025-05-05,15:00,2025-05-05T15:00:00Z,Orebro,Trelleborg,0:0,0:0,0,0,0,D,,
+sweden2,Superettan,Sweden,2025,2025-05-05,15:00,2025-05-05T15:00:00Z,Brage,Ostersund,0:1,0:2,0,2,2,A,37,"37,67"
+sweden2,Superettan,Sweden,2025,2025-05-06,15:00,2025-05-06T15:00:00Z,Vasteras SK,Kalmar,1:2,2:2,2,2,4,D,31,"31,36,47,61"
+sweden2,Superettan,Sweden,2025,2025-05-10,09:00,2025-05-10T09:00:00Z,Sandviken,Umea FC,1:0,2:1,2,1,3,H,40,"40,66,86"
+sweden2,Superettan,Sweden,2025,2025-05-10,11:00,2025-05-10T11:00:00Z,Sundsvall,Vasteras SK,1:0,1:2,1,2,3,A,45,"45,55,83"
+sweden2,Superettan,Sweden,2025,2025-05-10,11:00,2025-05-10T11:00:00Z,Utsikten,Falkenberg,0:1,2:2,2,2,4,D,20,"20,73,80,81"
+sweden2,Superettan,Sweden,2025,2025-05-10,11:00,2025-05-10T11:00:00Z,Oddevold,Orebro,1:1,2:1,2,1,3,H,17,"17,24,97"
+sweden2,Superettan,Sweden,2025,2025-05-11,09:00,2025-05-11T09:00:00Z,Ostersund,Varberg,0:1,0:1,0,1,1,A,1,1
+sweden2,Superettan,Sweden,2025,2025-05-11,11:00,2025-05-11T11:00:00Z,Kalmar,Trelleborg,1:0,2:0,2,0,2,H,38,"38,48"
+sweden2,Superettan,Sweden,2025,2025-05-12,15:00,2025-05-12T15:00:00Z,Landskrona,Orgryte,0:1,1:1,1,1,2,D,35,"35,63"
+sweden2,Superettan,Sweden,2025,2025-05-13,15:00,2025-05-13T15:00:00Z,Helsingborg,Brage,1:0,1:0,1,0,1,H,14,14
+sweden2,Superettan,Sweden,2025,2025-05-16,15:00,2025-05-16T15:00:00Z,Falkenberg,Kalmar,0:0,0:0,0,0,0,D,,
+sweden2,Superettan,Sweden,2025,2025-05-16,15:00,2025-05-16T15:00:00Z,Orgryte,Varberg,2:0,5:1,5,1,6,H,15,"15,38,51,62,65,91"
+sweden2,Superettan,Sweden,2025,2025-05-17,11:00,2025-05-17T11:00:00Z,Orebro,Sundsvall,1:0,1:2,1,2,3,A,30,"30,61,95"
+sweden2,Superettan,Sweden,2025,2025-05-17,11:00,2025-05-17T11:00:00Z,Umea FC,Utsikten,0:1,1:3,1,3,4,A,45,"45,88,92,95"
+sweden2,Superettan,Sweden,2025,2025-05-17,09:00,2025-05-17T09:00:00Z,Trelleborg,Vasteras SK,2:0,5:0,5,0,5,H,12,"12,43,53,69,75"
+sweden2,Superettan,Sweden,2025,2025-05-17,11:00,2025-05-17T11:00:00Z,Ostersund,Sandviken,1:1,2:2,2,2,4,D,16,"16,31,55,90"
+sweden2,Superettan,Sweden,2025,2025-05-18,11:00,2025-05-18T11:00:00Z,Brage,Oddevold,1:1,1:2,1,2,3,A,32,"32,36,47"
+sweden2,Superettan,Sweden,2025,2025-05-19,15:00,2025-05-19T15:00:00Z,Landskrona,Helsingborg,1:2,3:3,3,3,6,D,12,"12,36,44,48,95,98"
+sweden2,Superettan,Sweden,2025,2025-05-21,15:00,2025-05-21T15:00:00Z,Vasteras SK,Ostersund,0:0,1:0,1,0,1,H,69,69
+sweden2,Superettan,Sweden,2025,2025-05-21,15:00,2025-05-21T15:00:00Z,Orgryte,Sandviken,2:0,4:0,4,0,4,H,6,"6,46,46,92"
+sweden2,Superettan,Sweden,2025,2025-05-21,15:00,2025-05-21T15:00:00Z,Utsikten,Orebro,3:2,4:4,4,4,8,D,5,"5,7,20,23,38,53,58,66"
+sweden2,Superettan,Sweden,2025,2025-05-21,15:00,2025-05-21T15:00:00Z,Falkenberg,Trelleborg,2:0,4:0,4,0,4,H,4,"4,30,67,86"
+sweden2,Superettan,Sweden,2025,2025-05-22,15:00,2025-05-22T15:00:00Z,Helsingborg,Oddevold,0:0,0:2,0,2,2,A,57,"57,68"
+sweden2,Superettan,Sweden,2025,2025-05-22,15:00,2025-05-22T15:00:00Z,Kalmar,Umea FC,1:0,2:0,2,0,2,H,11,"11,63"
+sweden2,Superettan,Sweden,2025,2025-05-22,15:00,2025-05-22T15:00:00Z,Sundsvall,Brage,0:1,0:2,0,2,2,A,30,"30,89"
+sweden2,Superettan,Sweden,2025,2025-05-22,15:00,2025-05-22T15:00:00Z,Varberg,Landskrona,4:0,4:2,4,2,6,H,5,"5,11,17,19,82,91"
+sweden2,Superettan,Sweden,2025,2025-05-24,11:00,2025-05-24T11:00:00Z,Ostersund,Orebro,1:0,3:1,3,1,4,H,27,"27,51,58,75"
+sweden2,Superettan,Sweden,2025,2025-05-25,11:00,2025-05-25T11:00:00Z,Varberg,Kalmar,0:0,0:0,0,0,0,D,,
+sweden2,Superettan,Sweden,2025,2025-05-26,15:00,2025-05-26T15:00:00Z,Oddevold,Vasteras SK,1:3,1:5,1,5,6,A,11,"11,28,43,46,57,62"
+sweden2,Superettan,Sweden,2025,2025-05-26,15:00,2025-05-26T15:00:00Z,Umea FC,Orgryte,2:1,3:3,3,3,6,D,10,"10,38,43,66,72,83"
+sweden2,Superettan,Sweden,2025,2025-05-26,15:00,2025-05-26T15:00:00Z,Landskrona,Falkenberg,0:2,0:3,0,3,3,A,19,"19,42,55"
+sweden2,Superettan,Sweden,2025,2025-05-26,15:00,2025-05-26T15:00:00Z,Brage,Utsikten,0:1,2:2,2,2,4,D,38,"38,47,63,66"
+sweden2,Superettan,Sweden,2025,2025-05-27,15:00,2025-05-27T15:00:00Z,Sandviken,Sundsvall,0:1,0:1,0,1,1,A,5,5
+sweden2,Superettan,Sweden,2025,2025-05-27,15:00,2025-05-27T15:00:00Z,Trelleborg,Helsingborg,0:0,0:0,0,0,0,D,,
+sweden2,Superettan,Sweden,2025,2025-05-30,15:00,2025-05-30T15:00:00Z,Orebro,Brage,2:0,3:3,3,3,6,D,6,"6,27,69,75,85,93"
+sweden2,Superettan,Sweden,2025,2025-05-31,09:00,2025-05-31T09:00:00Z,Vasteras SK,Umea FC,1:2,2:2,2,2,4,D,1,"1,33,49,53"
+sweden2,Superettan,Sweden,2025,2025-05-31,11:00,2025-05-31T11:00:00Z,Orgryte,Trelleborg,0:0,2:0,2,0,2,H,49,"49,92"
+sweden2,Superettan,Sweden,2025,2025-05-31,09:00,2025-05-31T09:00:00Z,Utsikten,Kalmar,1:1,1:1,1,1,2,D,3,"3,47"
+sweden2,Superettan,Sweden,2025,2025-05-31,11:00,2025-05-31T11:00:00Z,Sandviken,Varberg,1:0,2:1,2,1,3,H,46,"46,50,72"
+sweden2,Superettan,Sweden,2025,2025-06-01,11:00,2025-06-01T11:00:00Z,Helsingborg,Ostersund,0:0,0:0,0,0,0,D,,
+sweden2,Superettan,Sweden,2025,2025-06-01,13:00,2025-06-01T13:00:00Z,Oddevold,Landskrona,0:0,1:2,1,2,3,A,61,"61,69,82"
+sweden2,Superettan,Sweden,2025,2025-06-01,11:00,2025-06-01T11:00:00Z,Sundsvall,Falkenberg,0:0,0:0,0,0,0,D,,
+sweden2,Superettan,Sweden,2025,2025-06-13,15:00,2025-06-13T15:00:00Z,Orebro,Sandviken,0:0,0:1,0,1,1,A,63,63
+sweden2,Superettan,Sweden,2025,2025-06-14,11:00,2025-06-14T11:00:00Z,Kalmar,Landskrona,1:2,3:2,3,2,5,H,2,"2,8,22,84,94"
+sweden2,Superettan,Sweden,2025,2025-06-14,13:00,2025-06-14T13:00:00Z,Umea FC,Sundsvall,0:0,0:1,0,1,1,A,86,86
+sweden2,Superettan,Sweden,2025,2025-06-14,11:00,2025-06-14T11:00:00Z,Ostersund,Oddevold,0:1,1:3,1,3,4,A,6,"6,48,54,93"
+sweden2,Superettan,Sweden,2025,2025-06-14,11:00,2025-06-14T11:00:00Z,Falkenberg,Helsingborg,0:1,2:2,2,2,4,D,38,"38,48,77,83"
+sweden2,Superettan,Sweden,2025,2025-06-15,13:00,2025-06-15T13:00:00Z,Varberg,Vasteras SK,0:0,1:0,1,0,1,H,51,51
+sweden2,Superettan,Sweden,2025,2025-06-15,11:00,2025-06-15T11:00:00Z,Brage,Orgryte,2:2,3:2,3,2,5,H,5,"5,34,38,40,62"
+sweden2,Superettan,Sweden,2025,2025-06-15,11:00,2025-06-15T11:00:00Z,Trelleborg,Utsikten,1:1,1:1,1,1,2,D,14,"14,19"
+sweden2,Superettan,Sweden,2025,2025-06-22,13:00,2025-06-22T13:00:00Z,Kalmar,Orgryte,0:1,2:3,2,3,5,A,33,"33,77,79,81,85"
+sweden2,Superettan,Sweden,2025,2025-06-22,13:00,2025-06-22T13:00:00Z,Oddevold,Varberg,0:0,2:1,2,1,3,H,81,"81,86,93"
+sweden2,Superettan,Sweden,2025,2025-06-22,11:00,2025-06-22T11:00:00Z,Sandviken,Falkenberg,1:0,4:1,4,1,5,H,12,"12,53,75,81,94"
+sweden2,Superettan,Sweden,2025,2025-06-22,11:00,2025-06-22T11:00:00Z,Utsikten,Ostersund,1:0,1:0,1,0,1,H,18,18
+sweden2,Superettan,Sweden,2025,2025-06-22,11:00,2025-06-22T11:00:00Z,Vasteras SK,Brage,2:1,2:2,2,2,4,D,5,"5,43,47,100"
+sweden2,Superettan,Sweden,2025,2025-06-22,13:00,2025-06-22T13:00:00Z,Landskrona,Orebro,0:0,1:0,1,0,1,H,78,78
+sweden2,Superettan,Sweden,2025,2025-06-23,15:00,2025-06-23T15:00:00Z,Sundsvall,Trelleborg,1:0,4:2,4,2,6,H,37,"37,57,62,75,79,87"
+sweden2,Superettan,Sweden,2025,2025-06-23,15:00,2025-06-23T15:00:00Z,Helsingborg,Umea FC,1:0,5:1,5,1,6,H,38,"38,46,61,64,86,88"
+sweden2,Superettan,Sweden,2025,2025-06-27,15:00,2025-06-27T15:00:00Z,Varberg,Utsikten,0:0,1:1,1,1,2,D,71,"71,81"
+sweden2,Superettan,Sweden,2025,2025-06-27,15:00,2025-06-27T15:00:00Z,Brage,Sandviken,1:1,1:2,1,2,3,A,31,"31,46,81"
+sweden2,Superettan,Sweden,2025,2025-06-28,11:00,2025-06-28T11:00:00Z,Sundsvall,Ostersund,1:1,1:1,1,1,2,D,16,"16,20"
+sweden2,Superettan,Sweden,2025,2025-06-28,09:00,2025-06-28T09:00:00Z,Vasteras SK,Landskrona,0:0,1:0,1,0,1,H,47,47
+sweden2,Superettan,Sweden,2025,2025-06-28,11:00,2025-06-28T11:00:00Z,Trelleborg,Oddevold,0:0,0:0,0,0,0,D,,
+sweden2,Superettan,Sweden,2025,2025-06-28,09:00,2025-06-28T09:00:00Z,Orgryte,Helsingborg,0:1,0:2,0,2,2,A,20,"20,86"
+sweden2,Superettan,Sweden,2025,2025-06-29,09:00,2025-06-29T09:00:00Z,Orebro,Kalmar,1:1,2:2,2,2,4,D,2,"2,43,65,94"
+sweden2,Superettan,Sweden,2025,2025-06-29,11:00,2025-06-29T11:00:00Z,Falkenberg,Umea FC,1:0,2:0,2,0,2,H,15,"15,66"
+sweden2,Superettan,Sweden,2025,2025-07-19,11:00,2025-07-19T11:00:00Z,Oddevold,Orgryte,0:0,0:1,0,1,1,A,63,63
+sweden2,Superettan,Sweden,2025,2025-07-19,11:00,2025-07-19T11:00:00Z,Umea FC,Orebro,1:0,1:1,1,1,2,D,11,"11,64"
+sweden2,Superettan,Sweden,2025,2025-07-19,13:00,2025-07-19T13:00:00Z,Sandviken,Vasteras SK,0:2,0:3,0,3,3,A,13,"13,38,79"
+sweden2,Superettan,Sweden,2025,2025-07-19,11:00,2025-07-19T11:00:00Z,Ostersund,Falkenberg,1:0,3:1,3,1,4,H,31,"31,54,64,79"
+sweden2,Superettan,Sweden,2025,2025-07-20,09:00,2025-07-20T09:00:00Z,Varberg,Sundsvall,0:0,0:2,0,2,2,A,50,"50,99"
+sweden2,Superettan,Sweden,2025,2025-07-20,11:00,2025-07-20T11:00:00Z,Kalmar,Brage,1:0,2:2,2,2,4,D,6,"6,53,55,94"
+sweden2,Superettan,Sweden,2025,2025-07-21,15:00,2025-07-21T15:00:00Z,Utsikten,Helsingborg,0:0,1:2,1,2,3,A,72,"72,90,94"
+sweden2,Superettan,Sweden,2025,2025-07-21,15:00,2025-07-21T15:00:00Z,Landskrona,Trelleborg,1:1,1:2,1,2,3,A,11,"11,21,87"
+sweden2,Superettan,Sweden,2025,2025-07-26,11:00,2025-07-26T11:00:00Z,Sundsvall,Orebro,0:1,1:1,1,1,2,D,8,"8,60"
+sweden2,Superettan,Sweden,2025,2025-07-26,11:00,2025-07-26T11:00:00Z,Oddevold,Sandviken,0:0,1:1,1,1,2,D,56,"56,73"
+sweden2,Superettan,Sweden,2025,2025-07-26,13:00,2025-07-26T13:00:00Z,Brage,Umea FC,1:0,2:2,2,2,4,D,16,"16,48,58,94"
+sweden2,Superettan,Sweden,2025,2025-07-27,11:00,2025-07-27T11:00:00Z,Orgryte,Ostersund,3:0,6:0,6,0,6,H,18,"18,31,38,66,86,91"
+sweden2,Superettan,Sweden,2025,2025-07-27,09:00,2025-07-27T09:00:00Z,Kalmar,Utsikten,0:0,1:0,1,0,1,H,82,82
+sweden2,Superettan,Sweden,2025,2025-07-27,11:00,2025-07-27T11:00:00Z,Falkenberg,Landskrona,0:0,1:1,1,1,2,D,69,"69,71"
+sweden2,Superettan,Sweden,2025,2025-07-28,15:00,2025-07-28T15:00:00Z,Vasteras SK,Trelleborg,1:0,3:0,3,0,3,H,17,"17,49,93"
+sweden2,Superettan,Sweden,2025,2025-07-28,15:00,2025-07-28T15:00:00Z,Helsingborg,Varberg,0:0,1:2,1,2,3,A,48,"48,54,78"
+sweden2,Superettan,Sweden,2025,2025-08-01,15:00,2025-08-01T15:00:00Z,Orebro,Oddevold,0:0,0:0,0,0,0,D,,
+sweden2,Superettan,Sweden,2025,2025-08-02,11:00,2025-08-02T11:00:00Z,Utsikten,Sundsvall,2:0,4:1,4,1,5,H,24,"24,45,75,80,95"
+sweden2,Superettan,Sweden,2025,2025-08-02,11:00,2025-08-02T11:00:00Z,Varberg,Orgryte,1:0,1:2,1,2,3,A,27,"27,53,57"
+sweden2,Superettan,Sweden,2025,2025-08-02,09:00,2025-08-02T09:00:00Z,Ostersund,Helsingborg,2:2,2:2,2,2,4,D,8,"8,15,18,46"
+sweden2,Superettan,Sweden,2025,2025-08-02,11:00,2025-08-02T11:00:00Z,Trelleborg,Kalmar,0:0,0:0,0,0,0,D,,
+sweden2,Superettan,Sweden,2025,2025-08-02,13:00,2025-08-02T13:00:00Z,Sandviken,Brage,1:4,2:5,2,5,7,A,5,"5,10,15,32,45,74,85"
+sweden2,Superettan,Sweden,2025,2025-08-03,11:00,2025-08-03T11:00:00Z,Landskrona,Vasteras SK,0:2,1:2,1,2,3,A,44,"44,52,75"
+sweden2,Superettan,Sweden,2025,2025-08-04,15:00,2025-08-04T15:00:00Z,Umea FC,Falkenberg,0:2,0:2,0,2,2,A,9,"9,34"
+sweden2,Superettan,Sweden,2025,2025-08-09,09:00,2025-08-09T09:00:00Z,Sundsvall,Sandviken,1:0,1:0,1,0,1,H,42,42
+sweden2,Superettan,Sweden,2025,2025-08-09,11:00,2025-08-09T11:00:00Z,Falkenberg,Brage,0:0,0:1,0,1,1,A,90,90
+sweden2,Superettan,Sweden,2025,2025-08-09,11:00,2025-08-09T11:00:00Z,Landskrona,Ostersund,1:0,2:0,2,0,2,H,4,"4,93"
+sweden2,Superettan,Sweden,2025,2025-08-09,11:00,2025-08-09T11:00:00Z,Orgryte,Oddevold,0:0,0:0,0,0,0,D,,
+sweden2,Superettan,Sweden,2025,2025-08-10,11:00,2025-08-10T11:00:00Z,Trelleborg,Umea FC,0:0,0:2,0,2,2,A,64,"64,93"
+sweden2,Superettan,Sweden,2025,2025-08-10,11:00,2025-08-10T11:00:00Z,Helsingborg,Utsikten,1:0,3:0,3,0,3,H,11,"11,71,86"
+sweden2,Superettan,Sweden,2025,2025-08-10,09:00,2025-08-10T09:00:00Z,Kalmar,Varberg,1:0,2:0,2,0,2,H,43,"43,50"
+sweden2,Superettan,Sweden,2025,2025-08-12,15:00,2025-08-12T15:00:00Z,Vasteras SK,Orebro,0:1,2:1,2,1,3,H,43,"43,49,63"
+sweden2,Superettan,Sweden,2025,2025-08-15,15:00,2025-08-15T15:00:00Z,Utsikten,Varberg,0:1,1:1,1,1,2,D,31,"31,49"
+sweden2,Superettan,Sweden,2025,2025-08-15,15:00,2025-08-15T15:00:00Z,Oddevold,Trelleborg,0:1,3:2,3,2,5,H,33,"33,61,73,87,89"
+sweden2,Superettan,Sweden,2025,2025-08-16,09:00,2025-08-16T09:00:00Z,Ostersund,Sundsvall,0:1,1:3,1,3,4,A,17,"17,66,74,91"
+sweden2,Superettan,Sweden,2025,2025-08-16,11:00,2025-08-16T11:00:00Z,Umea FC,Kalmar,0:1,0:1,0,1,1,A,39,39
+sweden2,Superettan,Sweden,2025,2025-08-16,11:00,2025-08-16T11:00:00Z,Brage,Vasteras SK,1:1,3:1,3,1,4,H,7,"7,41,47,60"
+sweden2,Superettan,Sweden,2025,2025-08-16,11:00,2025-08-16T11:00:00Z,Helsingborg,Falkenberg,0:0,0:0,0,0,0,D,,
+sweden2,Superettan,Sweden,2025,2025-08-17,13:00,2025-08-17T13:00:00Z,Sandviken,Landskrona,0:1,0:1,0,1,1,A,17,17
+sweden2,Superettan,Sweden,2025,2025-08-17,11:00,2025-08-17T11:00:00Z,Orebro,Orgryte,1:0,1:3,1,3,4,A,15,"15,72,81,92"
+sweden2,Superettan,Sweden,2025,2025-08-23,11:00,2025-08-23T11:00:00Z,Orgryte,Brage,1:1,2:2,2,2,4,D,7,"7,43,58,71"
+sweden2,Superettan,Sweden,2025,2025-08-24,11:00,2025-08-24T11:00:00Z,Vasteras SK,Utsikten,1:0,3:0,3,0,3,H,50,"50,76,89"
+sweden2,Superettan,Sweden,2025,2025-08-24,09:00,2025-08-24T09:00:00Z,Varberg,Ostersund,0:0,1:1,1,1,2,D,63,"63,96"
+sweden2,Superettan,Sweden,2025,2025-08-25,15:00,2025-08-25T15:00:00Z,Falkenberg,Sandviken,2:0,4:0,4,0,4,H,4,"4,11,81,90"
+sweden2,Superettan,Sweden,2025,2025-08-25,15:00,2025-08-25T15:00:00Z,Trelleborg,Landskrona,1:0,1:0,1,0,1,H,7,7
+sweden2,Superettan,Sweden,2025,2025-08-25,15:00,2025-08-25T15:00:00Z,Sundsvall,Oddevold,0:1,0:1,0,1,1,A,33,33
+sweden2,Superettan,Sweden,2025,2025-08-25,15:00,2025-08-25T15:00:00Z,Orebro,Umea FC,0:1,1:1,1,1,2,D,29,"29,54"
+sweden2,Superettan,Sweden,2025,2025-08-26,15:00,2025-08-26T15:00:00Z,Kalmar,Helsingborg,1:0,2:0,2,0,2,H,1,"1,71"
+sweden2,Superettan,Sweden,2025,2025-08-30,11:00,2025-08-30T11:00:00Z,Sandviken,Orebro,1:0,2:1,2,1,3,H,30,"30,83,87"
+sweden2,Superettan,Sweden,2025,2025-08-30,09:00,2025-08-30T09:00:00Z,Vasteras SK,Helsingborg,2:0,4:0,4,0,4,H,9,"9,35,87,91"
+sweden2,Superettan,Sweden,2025,2025-08-30,09:00,2025-08-30T09:00:00Z,Varberg,Falkenberg,1:1,3:2,3,2,5,H,29,"29,44,53,73,91"
+sweden2,Superettan,Sweden,2025,2025-08-30,11:00,2025-08-30T11:00:00Z,Landskrona,Sundsvall,2:1,2:1,2,1,3,H,5,"5,16,22"
+sweden2,Superettan,Sweden,2025,2025-08-30,11:00,2025-08-30T11:00:00Z,Ostersund,Kalmar,0:0,0:0,0,0,0,D,,
+sweden2,Superettan,Sweden,2025,2025-08-31,11:00,2025-08-31T11:00:00Z,Brage,Trelleborg,0:1,2:1,2,1,3,H,26,"26,79,88"
+sweden2,Superettan,Sweden,2025,2025-08-31,09:00,2025-08-31T09:00:00Z,Umea FC,Oddevold,0:1,0:2,0,2,2,A,46,"46,61"
+sweden2,Superettan,Sweden,2025,2025-08-31,13:00,2025-08-31T13:00:00Z,Utsikten,Orgryte,1:1,1:2,1,2,3,A,36,"36,38,78"
+sweden2,Superettan,Sweden,2025,2025-09-13,11:00,2025-09-13T11:00:00Z,Oddevold,Brage,1:0,4:0,4,0,4,H,9,"9,57,68,90"
+sweden2,Superettan,Sweden,2025,2025-09-13,11:00,2025-09-13T11:00:00Z,Orebro,Ostersund,1:0,2:0,2,0,2,H,42,"42,60"
+sweden2,Superettan,Sweden,2025,2025-09-13,09:00,2025-09-13T09:00:00Z,Falkenberg,Utsikten,3:0,3:1,3,1,4,H,5,"5,20,32,95"
+sweden2,Superettan,Sweden,2025,2025-09-13,11:00,2025-09-13T11:00:00Z,Sundsvall,Varberg,1:0,2:3,2,3,5,A,36,"36,48,58,70,93"
+sweden2,Superettan,Sweden,2025,2025-09-14,09:00,2025-09-14T09:00:00Z,Kalmar,Vasteras SK,0:1,2:1,2,1,3,H,19,"19,60,79"
+sweden2,Superettan,Sweden,2025,2025-09-14,11:00,2025-09-14T11:00:00Z,Trelleborg,Sandviken,0:1,1:2,1,2,3,A,12,"12,56,80"
+sweden2,Superettan,Sweden,2025,2025-09-15,15:00,2025-09-15T15:00:00Z,Orgryte,Umea FC,1:0,3:1,3,1,4,H,29,"29,73,79,82"
+sweden2,Superettan,Sweden,2025,2025-09-16,15:00,2025-09-16T15:00:00Z,Helsingborg,Landskrona,0:0,0:0,0,0,0,D,,
+sweden2,Superettan,Sweden,2025,2025-09-19,15:00,2025-09-19T15:00:00Z,Falkenberg,Sundsvall,2:0,3:0,3,0,3,H,3,"3,25,56"
+sweden2,Superettan,Sweden,2025,2025-09-19,15:00,2025-09-19T15:00:00Z,Ostersund,Umea FC,1:0,3:0,3,0,3,H,12,"12,50,52"
+sweden2,Superettan,Sweden,2025,2025-09-19,15:00,2025-09-19T15:00:00Z,Vasteras SK,Oddevold,0:0,2:0,2,0,2,H,65,"65,87"
+sweden2,Superettan,Sweden,2025,2025-09-20,11:00,2025-09-20T11:00:00Z,Utsikten,Landskrona,0:0,4:0,4,0,4,H,46,"46,52,68,84"
+sweden2,Superettan,Sweden,2025,2025-09-20,09:00,2025-09-20T09:00:00Z,Helsingborg,Orgryte,0:1,0:1,0,1,1,A,37,37
+sweden2,Superettan,Sweden,2025,2025-09-20,11:00,2025-09-20T11:00:00Z,Brage,Orebro,0:3,4:5,4,5,9,A,25,"25,29,31,54,60,70,88,90,95"
+sweden2,Superettan,Sweden,2025,2025-09-20,11:00,2025-09-20T11:00:00Z,Kalmar,Sandviken,2:0,4:0,4,0,4,H,36,"36,39,69,71"
+sweden2,Superettan,Sweden,2025,2025-09-20,09:00,2025-09-20T09:00:00Z,Varberg,Trelleborg,2:0,3:1,3,1,4,H,4,"4,22,58,95"
+sweden2,Superettan,Sweden,2025,2025-09-24,15:00,2025-09-24T15:00:00Z,Brage,Sundsvall,0:0,0:1,0,1,1,A,84,84
+sweden2,Superettan,Sweden,2025,2025-09-24,15:00,2025-09-24T15:00:00Z,Orebro,Varberg,1:0,1:1,1,1,2,D,12,"12,58"
+sweden2,Superettan,Sweden,2025,2025-09-24,15:00,2025-09-24T15:00:00Z,Oddevold,Falkenberg,1:1,2:2,2,2,4,D,6,"6,26,53,57"
+sweden2,Superettan,Sweden,2025,2025-09-24,15:00,2025-09-24T15:00:00Z,Landskrona,Kalmar,0:0,0:0,0,0,0,D,,
+sweden2,Superettan,Sweden,2025,2025-09-25,15:00,2025-09-25T15:00:00Z,Umea FC,Vasteras SK,0:1,1:2,1,2,3,A,7,"7,62,67"
+sweden2,Superettan,Sweden,2025,2025-09-25,15:00,2025-09-25T15:00:00Z,Trelleborg,Orgryte,0:0,0:2,0,2,2,A,83,"83,88"
+sweden2,Superettan,Sweden,2025,2025-09-25,15:00,2025-09-25T15:00:00Z,Sandviken,Helsingborg,0:1,0:1,0,1,1,A,22,22
+sweden2,Superettan,Sweden,2025,2025-09-25,15:00,2025-09-25T15:00:00Z,Ostersund,Utsikten,1:1,2:1,2,1,3,H,17,"17,46,48"
+sweden2,Superettan,Sweden,2025,2025-09-28,09:00,2025-09-28T09:00:00Z,Varberg,Oddevold,1:0,1:1,1,1,2,D,20,"20,50"
+sweden2,Superettan,Sweden,2025,2025-09-28,11:00,2025-09-28T11:00:00Z,Vasteras SK,Sandviken,2:0,3:0,3,0,3,H,16,"16,42,72"
+sweden2,Superettan,Sweden,2025,2025-09-28,11:00,2025-09-28T11:00:00Z,Falkenberg,Ostersund,2:0,4:0,4,0,4,H,8,"8,21,55,75"
+sweden2,Superettan,Sweden,2025,2025-09-29,15:00,2025-09-29T15:00:00Z,Utsikten,Brage,1:0,2:1,2,1,3,H,15,"15,56,88"
+sweden2,Superettan,Sweden,2025,2025-09-29,15:00,2025-09-29T15:00:00Z,Sundsvall,Umea FC,1:0,3:1,3,1,4,H,45,"45,83,87,91"
+sweden2,Superettan,Sweden,2025,2025-09-29,15:00,2025-09-29T15:00:00Z,Helsingborg,Trelleborg,1:1,4:1,4,1,5,H,21,"21,37,67,69,94"
+sweden2,Superettan,Sweden,2025,2025-09-30,15:00,2025-09-30T15:00:00Z,Kalmar,Orebro,1:0,2:1,2,1,3,H,22,"22,49,80"
+sweden2,Superettan,Sweden,2025,2025-09-30,15:00,2025-09-30T15:00:00Z,Orgryte,Landskrona,2:0,2:0,2,0,2,H,5,"5,39"
+sweden2,Superettan,Sweden,2025,2025-10-04,11:00,2025-10-04T11:00:00Z,Brage,Kalmar,1:1,1:3,1,3,4,A,3,"3,30,47,49"
+sweden2,Superettan,Sweden,2025,2025-10-04,11:00,2025-10-04T11:00:00Z,Umea FC,Helsingborg,1:0,1:0,1,0,1,H,15,15
+sweden2,Superettan,Sweden,2025,2025-10-04,09:00,2025-10-04T09:00:00Z,Ostersund,Vasteras SK,0:2,1:6,1,6,7,A,39,"39,46,55,58,61,69,89"
+sweden2,Superettan,Sweden,2025,2025-10-05,09:00,2025-10-05T09:00:00Z,Oddevold,Utsikten,1:0,1:0,1,0,1,H,26,26
+sweden2,Superettan,Sweden,2025,2025-10-05,11:00,2025-10-05T11:00:00Z,Orebro,Falkenberg,3:1,4:1,4,1,5,H,9,"9,12,16,41,92"
+sweden2,Superettan,Sweden,2025,2025-10-05,11:00,2025-10-05T11:00:00Z,Trelleborg,Sundsvall,1:0,2:1,2,1,3,H,7,"7,59,60"
+sweden2,Superettan,Sweden,2025,2025-10-06,15:00,2025-10-06T15:00:00Z,Landskrona,Varberg,1:1,2:1,2,1,3,H,27,"27,31,78"
+sweden2,Superettan,Sweden,2025,2025-10-06,15:00,2025-10-06T15:00:00Z,Sandviken,Orgryte,0:0,1:1,1,1,2,D,62,"62,81"
+sweden2,Superettan,Sweden,2025,2025-10-18,11:00,2025-10-18T11:00:00Z,Varberg,Sandviken,0:0,0:0,0,0,0,D,,
+sweden2,Superettan,Sweden,2025,2025-10-18,13:00,2025-10-18T13:00:00Z,Falkenberg,Orgryte,0:0,3:0,3,0,3,H,49,"49,81,90"
+sweden2,Superettan,Sweden,2025,2025-10-18,11:00,2025-10-18T11:00:00Z,Kalmar,Oddevold,0:1,3:2,3,2,5,H,43,"43,58,61,79,81"
+sweden2,Superettan,Sweden,2025,2025-10-18,11:00,2025-10-18T11:00:00Z,Ostersund,Brage,0:0,1:0,1,0,1,H,69,69
+sweden2,Superettan,Sweden,2025,2025-10-18,09:00,2025-10-18T09:00:00Z,Vasteras SK,Sundsvall,0:1,2:1,2,1,3,H,38,"38,56,70"
+sweden2,Superettan,Sweden,2025,2025-10-19,11:00,2025-10-19T11:00:00Z,Helsingborg,Orebro,0:1,3:2,3,2,5,H,13,"13,52,66,72,92"
+sweden2,Superettan,Sweden,2025,2025-10-19,09:00,2025-10-19T09:00:00Z,Utsikten,Trelleborg,1:0,3:1,3,1,4,H,5,"5,55,75,86"
+sweden2,Superettan,Sweden,2025,2025-10-19,11:00,2025-10-19T11:00:00Z,Landskrona,Umea FC,1:1,1:3,1,3,4,A,18,"18,45,67,95"
+sweden2,Superettan,Sweden,2025,2025-10-24,15:00,2025-10-24T15:00:00Z,Orgryte,Vasteras SK,0:1,0:2,0,2,2,A,15,"15,69"
+sweden2,Superettan,Sweden,2025,2025-10-25,11:00,2025-10-25T11:00:00Z,Sundsvall,Kalmar,0:0,0:2,0,2,2,A,53,"53,94"
+sweden2,Superettan,Sweden,2025,2025-10-25,11:00,2025-10-25T11:00:00Z,Oddevold,Ostersund,0:0,0:0,0,0,0,D,,
+sweden2,Superettan,Sweden,2025,2025-10-25,11:00,2025-10-25T11:00:00Z,Brage,Helsingborg,2:2,3:2,3,2,5,H,11,"11,17,32,35,71"
+sweden2,Superettan,Sweden,2025,2025-10-25,09:00,2025-10-25T09:00:00Z,Umea FC,Varberg,1:1,2:2,2,2,4,D,11,"11,39,55,75"
+sweden2,Superettan,Sweden,2025,2025-10-25,11:00,2025-10-25T11:00:00Z,Sandviken,Utsikten,1:1,3:1,3,1,4,H,12,"12,40,60,72"
+sweden2,Superettan,Sweden,2025,2025-10-26,13:00,2025-10-26T13:00:00Z,Orebro,Landskrona,1:1,1:2,1,2,3,A,3,"3,37,56"
+sweden2,Superettan,Sweden,2025,2025-10-26,11:00,2025-10-26T11:00:00Z,Trelleborg,Falkenberg,0:1,1:1,1,1,2,D,19,"19,78"
+sweden2,Superettan,Sweden,2025,2025-11-01,11:00,2025-11-01T11:00:00Z,Falkenberg,Vasteras SK,0:0,0:1,0,1,1,A,91,91
+sweden2,Superettan,Sweden,2025,2025-11-01,11:00,2025-11-01T11:00:00Z,Orgryte,Kalmar,0:1,0:2,0,2,2,A,11,"11,80"
+sweden2,Superettan,Sweden,2025,2025-11-01,13:00,2025-11-01T13:00:00Z,Helsingborg,Sundsvall,1:0,1:1,1,1,2,D,3,"3,91"
+sweden2,Superettan,Sweden,2025,2025-11-01,13:00,2025-11-01T13:00:00Z,Ostersund,Trelleborg,2:0,2:0,2,0,2,H,34,"34,47"
+sweden2,Superettan,Sweden,2025,2025-11-01,13:00,2025-11-01T13:00:00Z,Varberg,Brage,0:1,1:2,1,2,3,A,47,"47,47,93"
+sweden2,Superettan,Sweden,2025,2025-11-01,13:00,2025-11-01T13:00:00Z,Umea FC,Sandviken,1:0,1:2,1,2,3,A,1,"1,55,56"
+sweden2,Superettan,Sweden,2025,2025-11-02,13:00,2025-11-02T13:00:00Z,Orebro,Utsikten,0:0,2:1,2,1,3,H,59,"59,67,83"
+sweden2,Superettan,Sweden,2025,2025-11-03,17:00,2025-11-03T17:00:00Z,Landskrona,Oddevold,2:1,2:2,2,2,4,D,2,"2,37,38,76"
+sweden2,Superettan,Sweden,2025,2025-11-08,13:00,2025-11-08T13:00:00Z,Trelleborg,Orebro,0:0,1:1,1,1,2,D,62,"62,94"
+sweden2,Superettan,Sweden,2025,2025-11-08,13:00,2025-11-08T13:00:00Z,Oddevold,Helsingborg,1:1,1:4,1,4,5,A,7,"7,19,61,75,77"
+sweden2,Superettan,Sweden,2025,2025-11-08,13:00,2025-11-08T13:00:00Z,Sandviken,Ostersund,2:0,5:0,5,0,5,H,23,"23,39,52,61,89"
+sweden2,Superettan,Sweden,2025,2025-11-08,13:00,2025-11-08T13:00:00Z,Utsikten,Umea FC,1:2,1:4,1,4,5,A,16,"16,37,51,57,94"
+sweden2,Superettan,Sweden,2025,2025-11-08,13:00,2025-11-08T13:00:00Z,Sundsvall,Orgryte,0:0,1:1,1,1,2,D,51,"51,70"
+sweden2,Superettan,Sweden,2025,2025-11-08,13:00,2025-11-08T13:00:00Z,Brage,Landskrona,0:1,4:1,4,1,5,H,44,"44,66,70,79,91"
+sweden2,Superettan,Sweden,2025,2025-11-08,13:00,2025-11-08T13:00:00Z,Kalmar,Falkenberg,1:2,1:2,1,2,3,A,6,"6,31,35"
+sweden2,Superettan,Sweden,2025,2025-11-08,13:00,2025-11-08T13:00:00Z,Vasteras SK,Varberg,0:1,4:1,4,1,5,H,44,"44,47,52,79,93"

@@ -1,0 +1,923 @@
+league,league_name,country,season,match_date,time,kickoff_utc,home_team,away_team,ht_result,ft_result,home_goals,away_goals,total_goals,result,first_goal_time,all_goal_times
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-08-12,13:00,2023-08-12T13:00:00Z,Nacional,Maritimo,1:1,1:2,1,2,3,A,3,"3,26,47"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-08-12,10:00,2023-08-12T10:00:00Z,Pacos Ferreira,Leiria,0:0,0:0,0,0,0,D,,
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-08-12,17:00,2023-08-12T17:00:00Z,AFS,Os Belenenses,1:0,1:0,1,0,1,H,39,39
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-08-13,13:00,2023-08-13T13:00:00Z,Penafiel,Leixoes,1:0,3:0,3,0,3,H,29,"29,60,96"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-08-13,10:00,2023-08-13T10:00:00Z,FC Porto B,Tondela,1:0,1:1,1,1,2,D,34,"34,57"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-08-13,17:00,2023-08-13T17:00:00Z,Benfica B,Mafra,2:1,3:2,3,2,5,H,27,"27,29,45,52,81"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-08-13,10:00,2023-08-13T10:00:00Z,Academico Viseu,Vilaverdense,0:0,1:1,1,1,2,D,95,"95,97"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-08-15,10:00,2023-08-15T10:00:00Z,Oliveirense,Feirense,1:0,3:1,3,1,4,H,14,"14,65,93,95"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-08-16,17:00,2023-08-16T17:00:00Z,Santa Clara,Torreense,1:0,2:0,2,0,2,H,17,"17,70"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-08-18,17:00,2023-08-18T17:00:00Z,Maritimo,AFS,0:0,0:1,0,1,1,A,63,63
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-08-19,13:00,2023-08-19T13:00:00Z,Leiria,Benfica B,2:1,3:1,3,1,4,H,12,"12,28,36,71"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-08-19,14:30,2023-08-19T14:30:00Z,Tondela,Academico Viseu,2:1,2:2,2,2,4,D,23,"23,41,49,78"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-08-19,10:00,2023-08-19T10:00:00Z,Mafra,Pacos Ferreira,2:1,2:1,2,1,3,H,39,"39,42,43"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-08-20,19:30,2023-08-20T19:30:00Z,Feirense,Penafiel,0:0,2:0,2,0,2,H,82,"82,91"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-08-20,10:00,2023-08-20T10:00:00Z,Vilaverdense,Oliveirense,0:1,1:2,1,2,3,A,45,"45,60,92"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-08-20,13:00,2023-08-20T13:00:00Z,Os Belenenses,FC Porto B,0:0,1:1,1,1,2,D,67,"67,74"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-08-21,17:45,2023-08-21T17:45:00Z,Torreense,Nacional,2:0,3:0,3,0,3,H,24,"24,46,62"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-08-21,19:45,2023-08-21T19:45:00Z,Leixoes,Santa Clara,0:0,0:0,0,0,0,D,,
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-08-26,14:30,2023-08-26T14:30:00Z,Os Belenenses,Mafra,1:0,1:1,1,1,2,D,40,"40,58"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-08-26,13:00,2023-08-26T13:00:00Z,Pacos Ferreira,Tondela,4:0,5:1,5,1,6,H,11,"11,18,30,35,70,74"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-08-26,10:00,2023-08-26T10:00:00Z,Academico Viseu,Feirense,1:0,2:0,2,0,2,H,37,"37,61"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-08-27,14:30,2023-08-27T14:30:00Z,Benfica B,Maritimo,0:1,0:1,0,1,1,A,11,11
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-08-27,13:00,2023-08-27T13:00:00Z,Santa Clara,Vilaverdense,1:0,2:0,2,0,2,H,6,"6,83"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-08-27,10:00,2023-08-27T10:00:00Z,FC Porto B,Leiria,0:0,2:1,2,1,3,H,69,"69,88,93"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-08-27,10:00,2023-08-27T10:00:00Z,Oliveirense,Penafiel,2:1,3:1,3,1,4,H,24,"24,31,48,69"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-08-27,17:00,2023-08-27T17:00:00Z,AFS,Torreense,0:0,0:0,0,0,0,D,,
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-08-28,17:00,2023-08-28T17:00:00Z,Nacional,Leixoes,2:0,3:1,3,1,4,H,8,"8,13,70,77"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-09-01,17:00,2023-09-01T17:00:00Z,Tondela,Os Belenenses,0:0,0:1,0,1,1,A,54,54
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-09-02,14:30,2023-09-02T14:30:00Z,Penafiel,Academico Viseu,0:0,0:0,0,0,0,D,,
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-09-02,13:00,2023-09-02T13:00:00Z,Feirense,Santa Clara,0:1,0:2,0,2,2,A,41,"41,50"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-09-02,14:30,2023-09-02T14:30:00Z,Leiria,AFS,0:1,1:2,1,2,3,A,21,"21,50,67"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-09-02,10:00,2023-09-02T10:00:00Z,Mafra,FC Porto B,2:1,2:1,2,1,3,H,16,"16,24,44"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-09-02,17:00,2023-09-02T17:00:00Z,Maritimo,Pacos Ferreira,1:0,2:0,2,0,2,H,13,"13,69"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-09-03,13:00,2023-09-03T13:00:00Z,Leixoes,Benfica B,0:1,1:1,1,1,2,D,27,"27,94"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-09-03,10:00,2023-09-03T10:00:00Z,Torreense,Oliveirense,2:0,3:1,3,1,4,H,5,"5,8,61,95"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-09-03,14:30,2023-09-03T14:30:00Z,Vilaverdense,Nacional,0:1,1:2,1,2,3,A,46,"46,47,63"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-09-15,19:15,2023-09-15T19:15:00Z,Pacos Ferreira,Leixoes,0:2,1:2,1,2,3,A,25,"25,40,85"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-09-16,10:00,2023-09-16T10:00:00Z,FC Porto B,Maritimo,0:0,0:2,0,2,2,A,55,"55,95"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-09-16,17:00,2023-09-16T17:00:00Z,Tondela,Mafra,0:0,2:1,2,1,3,H,55,"55,79,94"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-09-16,14:30,2023-09-16T14:30:00Z,Santa Clara,Penafiel,0:0,0:0,0,0,0,D,,
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-09-16,13:00,2023-09-16T13:00:00Z,Nacional,Feirense,0:0,1:0,1,0,1,H,74,74
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-09-16,10:00,2023-09-16T10:00:00Z,AFS,Vilaverdense,1:0,2:0,2,0,2,H,27,"27,63"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-09-17,10:00,2023-09-17T10:00:00Z,Oliveirense,Academico Viseu,0:1,2:2,2,2,4,D,18,"18,47,62,72"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-09-17,17:00,2023-09-17T17:00:00Z,Benfica B,Torreense,0:0,0:2,0,2,2,A,66,"66,73"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-09-17,13:00,2023-09-17T13:00:00Z,Os Belenenses,Leiria,0:3,0:5,0,5,5,A,8,"8,31,52,55,90"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-09-29,17:00,2023-09-29T17:00:00Z,Vilaverdense,Benfica B,0:3,1:4,1,4,5,A,5,"5,7,41,70,92"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-09-30,13:00,2023-09-30T13:00:00Z,Maritimo,Mafra,1:1,1:2,1,2,3,A,21,"21,27,101"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-09-30,10:00,2023-09-30T10:00:00Z,Oliveirense,Santa Clara,1:0,1:1,1,1,2,D,38,"38,91"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-10-01,19:30,2023-10-01T19:30:00Z,Leiria,Tondela,1:0,2:2,2,2,4,D,42,"42,57,69,101"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-10-01,17:00,2023-10-01T17:00:00Z,Feirense,Pacos Ferreira,0:0,1:0,1,0,1,H,81,81
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-10-01,10:00,2023-10-01T10:00:00Z,Academico Viseu,AFS,0:0,1:2,1,2,3,A,47,"47,59,71"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-10-01,13:00,2023-10-01T13:00:00Z,Leixoes,FC Porto B,1:0,1:3,1,3,4,A,44,"44,55,93,101"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-10-02,19:15,2023-10-02T19:15:00Z,Torreense,Os Belenenses,1:0,2:2,2,2,4,D,22,"22,54,87,91"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-10-02,17:00,2023-10-02T17:00:00Z,Penafiel,Nacional,1:3,1:4,1,4,5,A,2,"2,16,18,20,62"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-10-06,17:00,2023-10-06T17:00:00Z,Santa Clara,Academico Viseu,1:0,2:0,2,0,2,H,11,"11,52"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-10-07,10:00,2023-10-07T10:00:00Z,Nacional,Oliveirense,4:0,5:0,5,0,5,H,3,"3,10,21,48,52"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-10-07,13:00,2023-10-07T13:00:00Z,Tondela,Leixoes,2:1,4:2,4,2,6,H,26,"26,33,45,50,60,78"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-10-07,17:00,2023-10-07T17:00:00Z,Pacos Ferreira,Vilaverdense,0:0,2:0,2,0,2,H,69,"69,82"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-10-08,17:00,2023-10-08T17:00:00Z,Benfica B,Feirense,1:3,2:3,2,3,5,A,40,"40,41,42,50,56"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-10-08,10:00,2023-10-08T10:00:00Z,Mafra,Leiria,2:0,3:0,3,0,3,H,20,"20,40,52"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-10-08,10:00,2023-10-08T10:00:00Z,FC Porto B,Torreense,1:0,2:2,2,2,4,D,24,"24,49,64,83"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-10-08,13:00,2023-10-08T13:00:00Z,Os Belenenses,Maritimo,0:1,1:2,1,2,3,A,39,"39,54,101"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-10-09,19:15,2023-10-09T19:15:00Z,AFS,Penafiel,1:0,1:0,1,0,1,H,10,10
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-10-27,17:00,2023-10-27T17:00:00Z,Penafiel,Mafra,1:0,1:0,1,0,1,H,49,49
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-10-28,10:00,2023-10-28T10:00:00Z,Torreense,Pacos Ferreira,1:1,1:2,1,2,3,A,19,"19,30,72"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-10-28,14:30,2023-10-28T14:30:00Z,Maritimo,Tondela,0:0,2:2,2,2,4,D,55,"55,63,72,74"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-10-28,13:00,2023-10-28T13:00:00Z,Leixoes,Os Belenenses,0:0,1:0,1,0,1,H,82,82
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-10-29,18:00,2023-10-29T18:00:00Z,Oliveirense,Leiria,0:2,1:4,1,4,5,A,6,"6,30,56,61,83"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-10-29,15:30,2023-10-29T15:30:00Z,Santa Clara,Benfica B,1:1,1:1,1,1,2,D,6,"6,25"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-10-29,11:00,2023-10-29T11:00:00Z,Academico Viseu,Nacional,1:1,1:1,1,1,2,D,13,"13,38"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-10-29,14:00,2023-10-29T14:00:00Z,Feirense,AFS,1:1,1:2,1,2,3,A,21,"21,24,82"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-10-30,18:00,2023-10-30T18:00:00Z,Vilaverdense,FC Porto B,0:1,0:5,0,5,5,A,8,"8,58,65,68,72"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-11-04,15:30,2023-11-04T15:30:00Z,Os Belenenses,Vilaverdense,0:1,0:2,0,2,2,A,41,"41,89"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-11-04,18:00,2023-11-04T18:00:00Z,Nacional,Santa Clara,1:1,1:1,1,1,2,D,16,"16,21"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-11-04,11:00,2023-11-04T11:00:00Z,Mafra,Leixoes,0:0,0:1,0,1,1,A,63,63
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-11-04,11:00,2023-11-04T11:00:00Z,FC Porto B,Feirense,0:0,2:0,2,0,2,H,51,"51,57"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-11-04,18:00,2023-11-04T18:00:00Z,Benfica B,Penafiel,0:0,1:0,1,0,1,H,65,65
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-11-05,18:00,2023-11-05T18:00:00Z,Tondela,Torreense,1:1,1:2,1,2,3,A,11,"11,32,73"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-11-05,14:00,2023-11-05T14:00:00Z,Leiria,Maritimo,3:2,4:3,4,3,7,H,6,"6,8,32,37,39,63,75"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-11-05,11:00,2023-11-05T11:00:00Z,AFS,Oliveirense,0:0,0:1,0,1,1,A,67,67
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-11-06,18:00,2023-11-06T18:00:00Z,Pacos Ferreira,Academico Viseu,1:0,1:0,1,0,1,H,18,18
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-11-10,18:00,2023-11-10T18:00:00Z,Feirense,Os Belenenses,1:0,1:0,1,0,1,H,8,8
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-11-11,15:30,2023-11-11T15:30:00Z,Santa Clara,AFS,0:1,2:1,2,1,3,H,18,"18,83,95"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-11-11,14:00,2023-11-11T14:00:00Z,Penafiel,FC Porto B,1:0,3:2,3,2,5,H,11,"11,64,70,89,94"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-11-11,18:00,2023-11-11T18:00:00Z,Oliveirense,Pacos Ferreira,0:0,0:0,0,0,0,D,,
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-11-11,11:00,2023-11-11T11:00:00Z,Nacional,Leiria,1:0,2:0,2,0,2,H,19,"19,81"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-11-12,15:30,2023-11-12T15:30:00Z,Leixoes,Maritimo,0:1,0:1,0,1,1,A,20,20
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-11-12,11:00,2023-11-12T11:00:00Z,Vilaverdense,Tondela,1:1,1:2,1,2,3,A,33,"33,49,80"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-11-12,11:00,2023-11-12T11:00:00Z,Torreense,Mafra,0:0,0:0,0,0,0,D,,
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-11-12,18:00,2023-11-12T18:00:00Z,Academico Viseu,Benfica B,1:0,1:0,1,0,1,H,6,6
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-11-18,15:30,2023-11-18T15:30:00Z,Tondela,Feirense,1:0,2:0,2,0,2,H,35,"35,74"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-11-18,18:00,2023-11-18T18:00:00Z,Leiria,Leixoes,0:0,0:0,0,0,0,D,,
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-11-18,11:00,2023-11-18T11:00:00Z,Mafra,Vilaverdense,1:0,1:0,1,0,1,H,11,11
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-11-18,14:00,2023-11-18T14:00:00Z,Pacos Ferreira,Santa Clara,0:2,0:2,0,2,2,A,26,"26,47"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-11-19,15:30,2023-11-19T15:30:00Z,Maritimo,Torreense,1:2,1:2,1,2,3,A,8,"8,18,21"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-11-19,14:00,2023-11-19T14:00:00Z,Os Belenenses,Penafiel,1:0,2:0,2,0,2,H,7,"7,95"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-11-19,11:00,2023-11-19T11:00:00Z,AFS,Nacional,0:1,0:1,0,1,1,A,15,15
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-11-25,18:00,2023-11-25T18:00:00Z,Benfica B,Oliveirense,0:1,1:1,1,1,2,D,10,"10,69"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-11-25,11:00,2023-11-25T11:00:00Z,FC Porto B,Academico Viseu,1:0,3:0,3,0,3,H,20,"20,63,71"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-12-01,18:00,2023-12-01T18:00:00Z,Academico Viseu,Os Belenenses,2:0,3:1,3,1,4,H,5,"5,14,69,89"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-12-01,15:30,2023-12-01T15:30:00Z,Vilaverdense,Leiria,1:0,1:0,1,0,1,H,19,19
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-12-02,14:00,2023-12-02T14:00:00Z,Nacional,Pacos Ferreira,1:0,2:1,2,1,3,H,23,"23,78,87"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-12-02,20:30,2023-12-02T20:30:00Z,AFS,Benfica B,1:0,1:0,1,0,1,H,25,25
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-12-02,11:00,2023-12-02T11:00:00Z,Oliveirense,FC Porto B,0:0,1:3,1,3,4,A,56,"56,60,68,85"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-12-03,11:00,2023-12-03T11:00:00Z,Torreense,Leixoes,0:0,0:0,0,0,0,D,,
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-12-03,15:30,2023-12-03T15:30:00Z,Santa Clara,Maritimo,1:1,2:1,2,1,3,H,4,"4,35,73"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-12-03,14:00,2023-12-03T14:00:00Z,Penafiel,Tondela,0:1,0:2,0,2,2,A,25,"25,65"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-12-04,18:00,2023-12-04T18:00:00Z,Feirense,Mafra,3:0,3:2,3,2,5,H,16,"16,27,39,58,73"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-12-08,20:30,2023-12-08T20:30:00Z,Leiria,Torreense,1:0,1:0,1,0,1,H,28,28
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-12-09,11:00,2023-12-09T11:00:00Z,Pacos Ferreira,Penafiel,1:1,2:1,2,1,3,H,33,"33,45,49"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-12-09,15:30,2023-12-09T15:30:00Z,Leixoes,Feirense,0:0,0:0,0,0,0,D,,
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-12-09,11:00,2023-12-09T11:00:00Z,FC Porto B,AFS,0:1,2:3,2,3,5,A,14,"14,61,64,87,92"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-12-09,18:00,2023-12-09T18:00:00Z,Benfica B,Nacional,0:1,2:1,2,1,3,H,22,"22,78,84"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-12-09,14:00,2023-12-09T14:00:00Z,Tondela,Santa Clara,1:1,2:3,2,3,5,A,45,"45,52,54,80,91"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-12-10,15:30,2023-12-10T15:30:00Z,Maritimo,Vilaverdense,1:0,4:0,4,0,4,H,14,"14,48,58,66"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-12-10,11:00,2023-12-10T11:00:00Z,Mafra,Academico Viseu,1:1,1:1,1,1,2,D,27,"27,46"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-12-10,14:00,2023-12-10T14:00:00Z,Os Belenenses,Oliveirense,1:0,1:0,1,0,1,H,21,21
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-12-16,11:00,2023-12-16T11:00:00Z,Academico Viseu,Torreense,0:0,0:0,0,0,0,D,,
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-12-16,18:00,2023-12-16T18:00:00Z,AFS,Pacos Ferreira,1:0,2:0,2,0,2,H,17,"17,79"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-12-16,15:30,2023-12-16T15:30:00Z,Nacional,Os Belenenses,2:0,5:0,5,0,5,H,2,"2,34,64,88,90"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-12-16,14:00,2023-12-16T14:00:00Z,Penafiel,Leiria,0:0,1:0,1,0,1,H,59,59
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-12-17,12:00,2023-12-17T12:00:00Z,Santa Clara,FC Porto B,2:1,2:1,2,1,3,H,4,"4,27,34"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-12-17,18:00,2023-12-17T18:00:00Z,Oliveirense,Mafra,0:2,1:3,1,3,4,A,11,"11,21,70,91"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-12-17,15:30,2023-12-17T15:30:00Z,Benfica B,Tondela,0:0,1:1,1,1,2,D,49,"49,90"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-12-17,11:00,2023-12-17T11:00:00Z,Vilaverdense,Leixoes,1:0,1:0,1,0,1,H,42,42
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-12-17,14:00,2023-12-17T14:00:00Z,Feirense,Maritimo,0:0,0:1,0,1,1,A,68,68
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-12-21,18:00,2023-12-21T18:00:00Z,Torreense,Vilaverdense,1:1,3:1,3,1,4,H,5,"5,39,65,79"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-12-22,18:45,2023-12-22T18:45:00Z,Leiria,Pacos Ferreira,1:1,1:1,1,1,2,D,10,"10,22"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-12-22,20:45,2023-12-22T20:45:00Z,Os Belenenses,Santa Clara,0:0,0:0,0,0,0,D,,
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-12-23,12:45,2023-12-23T12:45:00Z,Maritimo,Penafiel,0:0,0:0,0,0,0,D,,
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-12-30,14:00,2023-12-30T14:00:00Z,Tondela,Oliveirense,1:0,1:0,1,0,1,H,34,34
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-12-30,14:00,2023-12-30T14:00:00Z,Pacos Ferreira,Benfica B,2:2,2:2,2,2,4,D,4,"4,14,24,30"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-12-30,11:00,2023-12-30T11:00:00Z,Leixoes,Academico Viseu,0:1,1:2,1,2,3,A,22,"22,58,73"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-12-30,18:00,2023-12-30T18:00:00Z,Leiria,Feirense,1:1,1:1,1,1,2,D,9,"9,21"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-12-30,11:00,2023-12-30T11:00:00Z,FC Porto B,Nacional,1:1,2:3,2,3,5,A,8,"8,49,60,63,68"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2023-12-31,11:00,2023-12-31T11:00:00Z,Mafra,AFS,0:2,0:2,0,2,2,A,7,"7,46"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-01-06,18:00,2024-01-06T18:00:00Z,Academico Viseu,Leiria,0:0,1:0,1,0,1,H,80,80
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-01-06,15:30,2024-01-06T15:30:00Z,Benfica B,Os Belenenses,1:0,2:1,2,1,3,H,30,"30,57,91"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-01-06,15:30,2024-01-06T15:30:00Z,Santa Clara,Mafra,0:0,0:1,0,1,1,A,93,93
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-01-06,14:00,2024-01-06T14:00:00Z,Penafiel,Vilaverdense,2:0,2:1,2,1,3,H,31,"31,42,61"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-01-06,11:00,2024-01-06T11:00:00Z,Oliveirense,Maritimo,0:0,1:1,1,1,2,D,74,"74,92"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-01-06,18:00,2024-01-06T18:00:00Z,Nacional,Tondela,1:0,1:1,1,1,2,D,26,"26,75"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-01-07,15:30,2024-01-07T15:30:00Z,Feirense,Torreense,1:0,3:1,3,1,4,H,41,"41,56,70,89"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-01-07,11:00,2024-01-07T11:00:00Z,AFS,Leixoes,0:2,1:3,1,3,4,A,9,"9,30,55,60"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-01-07,14:00,2024-01-07T14:00:00Z,Pacos Ferreira,FC Porto B,2:0,3:0,3,0,3,H,14,"14,31,87"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-01-12,18:00,2024-01-12T18:00:00Z,Leixoes,Oliveirense,0:0,0:2,0,2,2,A,53,"53,99"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-01-13,14:00,2024-01-13T14:00:00Z,Os Belenenses,Pacos Ferreira,0:0,0:1,0,1,1,A,91,91
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-01-14,11:00,2024-01-14T11:00:00Z,Vilaverdense,Feirense,0:1,2:1,2,1,3,H,40,"40,49,95"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-01-14,18:00,2024-01-14T18:00:00Z,Leiria,Santa Clara,0:0,0:1,0,1,1,A,85,85
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-01-14,15:30,2024-01-14T15:30:00Z,FC Porto B,Benfica B,0:1,0:3,0,3,3,A,39,"39,59,84"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-01-14,15:30,2024-01-14T15:30:00Z,Maritimo,Academico Viseu,0:1,1:1,1,1,2,D,39,"39,78"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-01-14,14:00,2024-01-14T14:00:00Z,Tondela,AFS,1:1,3:2,3,2,5,H,31,"31,38,60,72,95"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-01-15,20:45,2024-01-15T20:45:00Z,Torreense,Penafiel,1:0,1:0,1,0,1,H,49,49
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-01-15,18:45,2024-01-15T18:45:00Z,Mafra,Nacional,0:0,0:0,0,0,0,D,,
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-01-19,18:00,2024-01-19T18:00:00Z,Vilaverdense,Academico Viseu,0:1,0:2,0,2,2,A,41,"41,55"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-01-20,11:00,2024-01-20T11:00:00Z,Mafra,Benfica B,1:1,1:2,1,2,3,A,18,"18,33,61"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-01-20,14:00,2024-01-20T14:00:00Z,Os Belenenses,AFS,1:1,1:3,1,3,4,A,7,"7,28,47,63"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-01-20,15:30,2024-01-20T15:30:00Z,Feirense,Oliveirense,0:0,0:0,0,0,0,D,,
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-01-21,18:00,2024-01-21T18:00:00Z,Maritimo,Nacional,2:0,3:1,3,1,4,H,34,"34,45,58,95"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-01-21,15:30,2024-01-21T15:30:00Z,Torreense,Santa Clara,0:0,1:2,1,2,3,A,48,"48,68,87"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-01-21,11:00,2024-01-21T11:00:00Z,Tondela,FC Porto B,0:0,0:0,0,0,0,D,,
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-01-21,14:00,2024-01-21T14:00:00Z,Leixoes,Penafiel,0:0,0:1,0,1,1,A,94,94
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-01-28,15:30,2024-01-28T15:30:00Z,Nacional,Torreense,1:1,2:1,2,1,3,H,23,"23,41,92"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-01-28,11:00,2024-01-28T11:00:00Z,AFS,Maritimo,2:2,3:2,3,2,5,H,16,"16,27,39,47,48"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-01-28,15:30,2024-01-28T15:30:00Z,FC Porto B,Os Belenenses,2:0,3:0,3,0,3,H,20,"20,24,79"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-01-28,18:00,2024-01-28T18:00:00Z,Oliveirense,Vilaverdense,0:0,0:1,0,1,1,A,67,67
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-01-28,12:45,2024-01-28T12:45:00Z,Pacos Ferreira,Mafra,0:1,0:1,0,1,1,A,36,36
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-01-28,14:00,2024-01-28T14:00:00Z,Santa Clara,Leixoes,1:0,2:0,2,0,2,H,26,"26,69"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-01-29,18:00,2024-01-29T18:00:00Z,Penafiel,Feirense,2:0,2:1,2,1,3,H,21,"21,27,70"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-01-29,16:00,2024-01-29T16:00:00Z,Benfica B,Leiria,0:0,0:1,0,1,1,A,76,76
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-01-30,20:15,2024-01-30T20:15:00Z,Academico Viseu,Tondela,0:0,1:1,1,1,2,D,64,"64,67"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-02-02,20:45,2024-02-02T20:45:00Z,Mafra,Os Belenenses,1:0,1:1,1,1,2,D,12,"12,53"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-02-02,18:45,2024-02-02T18:45:00Z,Vilaverdense,Santa Clara,0:1,1:1,1,1,2,D,14,"14,60"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-02-03,14:00,2024-02-03T14:00:00Z,Torreense,AFS,0:1,2:1,2,1,3,H,41,"41,75,82"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-02-03,11:00,2024-02-03T11:00:00Z,Leiria,FC Porto B,1:1,1:1,1,1,2,D,19,"19,47"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-02-03,15:30,2024-02-03T15:30:00Z,Penafiel,Oliveirense,0:0,1:1,1,1,2,D,75,"75,89"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-02-04,14:00,2024-02-04T14:00:00Z,Maritimo,Benfica B,1:1,3:1,3,1,4,H,36,"36,43,49,77"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-02-05,18:00,2024-02-05T18:00:00Z,Tondela,Pacos Ferreira,1:1,1:1,1,1,2,D,12,"12,42"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-02-09,18:00,2024-02-09T18:00:00Z,Oliveirense,Torreense,1:1,1:2,1,2,3,A,16,"16,45,66"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-02-10,15:30,2024-02-10T15:30:00Z,Benfica B,Leixoes,1:0,1:1,1,1,2,D,40,"40,83"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-02-10,11:00,2024-02-10T11:00:00Z,Academico Viseu,Penafiel,0:0,1:0,1,0,1,H,47,47
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-02-10,14:00,2024-02-10T14:00:00Z,Nacional,Vilaverdense,2:1,3:2,3,2,5,H,5,"5,26,41,69,93"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-02-11,15:30,2024-02-11T15:30:00Z,Os Belenenses,Tondela,0:0,0:0,0,0,0,D,,
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-02-11,15:30,2024-02-11T15:30:00Z,FC Porto B,Mafra,1:0,1:1,1,1,2,D,33,"33,77"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-02-11,14:00,2024-02-11T14:00:00Z,Pacos Ferreira,Maritimo,0:1,1:2,1,2,3,A,6,"6,55,66"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-02-11,11:00,2024-02-11T11:00:00Z,AFS,Leiria,1:0,2:1,2,1,3,H,40,"40,59,87"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-02-12,18:00,2024-02-12T18:00:00Z,Santa Clara,Feirense,2:1,2:1,2,1,3,H,21,"21,35,44"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-02-16,18:00,2024-02-16T18:00:00Z,Leixoes,Pacos Ferreira,0:1,1:1,1,1,2,D,4,"4,55"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-02-17,15:30,2024-02-17T15:30:00Z,Maritimo,FC Porto B,1:0,1:0,1,0,1,H,8,8
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-02-17,11:00,2024-02-17T11:00:00Z,Mafra,Tondela,0:1,1:3,1,3,4,A,20,"20,60,73,75"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-02-17,18:00,2024-02-17T18:00:00Z,Leiria,Os Belenenses,0:1,4:2,4,2,6,H,7,"7,47,56,81,89,93"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-02-17,14:00,2024-02-17T14:00:00Z,Torreense,Benfica B,1:1,3:1,3,1,4,H,44,"44,47,53,60"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-02-18,14:00,2024-02-18T14:00:00Z,Penafiel,Santa Clara,1:1,1:2,1,2,3,A,27,"27,47,86"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-02-18,15:30,2024-02-18T15:30:00Z,Feirense,Nacional,1:1,2:1,2,1,3,H,10,"10,26,48"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-02-18,11:00,2024-02-18T11:00:00Z,Academico Viseu,Oliveirense,0:0,2:2,2,2,4,D,50,"50,51,65,90"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-02-19,18:00,2024-02-19T18:00:00Z,Vilaverdense,AFS,0:2,2:3,2,3,5,A,11,"11,25,53,89,92"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-02-21,18:00,2024-02-21T18:00:00Z,Feirense,Academico Viseu,0:0,0:3,0,3,3,A,61,"61,69,88"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-02-24,14:00,2024-02-24T14:00:00Z,Santa Clara,Oliveirense,3:0,3:0,3,0,3,H,8,"8,39,47"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-02-24,11:00,2024-02-24T11:00:00Z,Tondela,Leiria,0:0,1:1,1,1,2,D,66,"66,94"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-02-24,18:00,2024-02-24T18:00:00Z,Benfica B,Vilaverdense,1:0,2:0,2,0,2,H,24,"24,50"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-02-24,15:30,2024-02-24T15:30:00Z,Nacional,Penafiel,1:1,3:2,3,2,5,H,13,"13,34,54,60,67"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-02-24,15:30,2024-02-24T15:30:00Z,FC Porto B,Leixoes,0:1,0:2,0,2,2,A,25,"25,95"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-02-25,11:00,2024-02-25T11:00:00Z,Mafra,Maritimo,0:0,0:0,0,0,0,D,,
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-02-25,14:00,2024-02-25T14:00:00Z,Os Belenenses,Torreense,0:1,0:2,0,2,2,A,40,"40,85"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-02-26,18:00,2024-02-26T18:00:00Z,Pacos Ferreira,Feirense,1:0,1:0,1,0,1,H,25,25
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-02-27,20:15,2024-02-27T20:15:00Z,AFS,Academico Viseu,0:0,2:0,2,0,2,H,63,"63,66"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-02-28,20:15,2024-02-28T20:15:00Z,Leixoes,Nacional,0:0,1:1,1,1,2,D,65,"65,92"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-03-02,11:00,2024-03-02T11:00:00Z,Leiria,Mafra,2:0,2:3,2,3,5,A,7,"7,45,52,60,79"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-03-02,14:00,2024-03-02T14:00:00Z,Feirense,Benfica B,1:0,1:2,1,2,3,A,17,"17,47,53"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-03-03,15:30,2024-03-03T15:30:00Z,Leixoes,Tondela,1:0,1:1,1,1,2,D,23,"23,80"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-03-03,14:00,2024-03-03T14:00:00Z,Penafiel,AFS,0:0,0:1,0,1,1,A,78,78
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-03-03,12:45,2024-03-03T12:45:00Z,Torreense,FC Porto B,0:1,0:1,0,1,1,A,13,13
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-03-03,11:00,2024-03-03T11:00:00Z,Oliveirense,Nacional,0:0,0:1,0,1,1,A,80,80
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-03-04,18:00,2024-03-04T18:00:00Z,Academico Viseu,Santa Clara,1:0,1:1,1,1,2,D,28,"28,82"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-03-04,20:15,2024-03-04T20:15:00Z,Vilaverdense,Pacos Ferreira,0:0,0:1,0,1,1,A,64,64
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-03-05,18:00,2024-03-05T18:00:00Z,Maritimo,Os Belenenses,1:0,1:1,1,1,2,D,16,"16,71"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-03-08,20:45,2024-03-08T20:45:00Z,Leiria,Oliveirense,1:0,1:0,1,0,1,H,5,5
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-03-09,15:30,2024-03-09T15:30:00Z,FC Porto B,Vilaverdense,1:0,2:1,2,1,3,H,25,"25,65,79"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-03-09,15:30,2024-03-09T15:30:00Z,Benfica B,Santa Clara,0:1,0:1,0,1,1,A,38,38
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-03-09,14:00,2024-03-09T14:00:00Z,Nacional,Academico Viseu,1:1,1:1,1,1,2,D,21,"21,45"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-03-09,15:30,2024-03-09T15:30:00Z,Pacos Ferreira,Torreense,1:0,2:0,2,0,2,H,15,"15,90"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-03-09,11:00,2024-03-09T11:00:00Z,Mafra,Penafiel,0:0,0:1,0,1,1,A,70,70
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-03-10,11:00,2024-03-10T11:00:00Z,Tondela,Maritimo,0:1,0:3,0,3,3,A,28,"28,69,84"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-03-11,20:15,2024-03-11T20:15:00Z,AFS,Feirense,1:0,1:0,1,0,1,H,35,35
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-03-11,18:00,2024-03-11T18:00:00Z,Os Belenenses,Leixoes,0:1,1:2,1,2,3,A,18,"18,65,94"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-03-15,18:00,2024-03-15T18:00:00Z,Torreense,Tondela,0:0,0:1,0,1,1,A,58,58
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-03-16,15:30,2024-03-16T15:30:00Z,Academico Viseu,Pacos Ferreira,0:0,1:1,1,1,2,D,48,"48,87"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-03-16,11:00,2024-03-16T11:00:00Z,Oliveirense,AFS,1:0,1:1,1,1,2,D,44,"44,86"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-03-16,14:00,2024-03-16T14:00:00Z,Penafiel,Benfica B,0:0,0:1,0,1,1,A,57,57
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-03-16,15:30,2024-03-16T15:30:00Z,Maritimo,Leiria,1:0,2:0,2,0,2,H,29,"29,69"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-03-17,14:00,2024-03-17T14:00:00Z,Santa Clara,Nacional,0:1,0:1,0,1,1,A,13,13
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-03-17,15:30,2024-03-17T15:30:00Z,Leixoes,Mafra,0:1,1:1,1,1,2,D,14,"14,96"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-03-17,11:00,2024-03-17T11:00:00Z,Feirense,FC Porto B,1:1,1:1,1,1,2,D,29,"29,33"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-03-18,20:15,2024-03-18T20:15:00Z,Vilaverdense,Os Belenenses,0:0,1:1,1,1,2,D,68,"68,92"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-03-29,15:30,2024-03-29T15:30:00Z,Tondela,Vilaverdense,0:0,1:0,1,0,1,H,74,74
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-03-29,14:00,2024-03-29T14:00:00Z,Pacos Ferreira,Oliveirense,2:0,2:0,2,0,2,H,22,"22,39"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-03-29,11:00,2024-03-29T11:00:00Z,Os Belenenses,Feirense,0:1,3:1,3,1,4,H,34,"34,50,72,82"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-03-30,14:00,2024-03-30T14:00:00Z,Maritimo,Leixoes,0:0,0:0,0,0,0,D,,
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-03-30,11:00,2024-03-30T11:00:00Z,Leiria,Nacional,1:0,1:1,1,1,2,D,49,"49,83"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-03-30,15:30,2024-03-30T15:30:00Z,FC Porto B,Penafiel,1:0,3:1,3,1,4,H,36,"36,56,65,76"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-03-30,15:30,2024-03-30T15:30:00Z,AFS,Santa Clara,0:1,1:2,1,2,3,A,33,"33,51,60"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-04-01,17:00,2024-04-01T17:00:00Z,Mafra,Torreense,0:0,2:1,2,1,3,H,52,"52,84,87"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-04-01,17:00,2024-04-01T17:00:00Z,Benfica B,Academico Viseu,0:0,1:1,1,1,2,D,49,"49,57"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-04-06,14:30,2024-04-06T14:30:00Z,Nacional,AFS,2:1,2:1,2,1,3,H,16,"16,19,31"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-04-06,10:00,2024-04-06T10:00:00Z,Penafiel,Os Belenenses,0:0,3:0,3,0,3,H,49,"49,55,81"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-04-06,13:00,2024-04-06T13:00:00Z,Leixoes,Leiria,0:0,0:0,0,0,0,D,,
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-04-06,14:30,2024-04-06T14:30:00Z,Feirense,Tondela,1:0,1:3,1,3,4,A,39,"39,63,83,90"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-04-07,13:00,2024-04-07T13:00:00Z,Santa Clara,Pacos Ferreira,0:0,0:1,0,1,1,A,87,87
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-04-07,14:30,2024-04-07T14:30:00Z,Torreense,Maritimo,0:0,0:0,0,0,0,D,,
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-04-07,10:00,2024-04-07T10:00:00Z,Vilaverdense,Mafra,0:0,2:1,2,1,3,H,66,"66,82,96"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-04-07,17:00,2024-04-07T17:00:00Z,Oliveirense,Benfica B,2:1,3:1,3,1,4,H,12,"12,19,31,86"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-04-08,17:00,2024-04-08T17:00:00Z,Academico Viseu,FC Porto B,0:0,0:2,0,2,2,A,60,"60,76"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-04-13,14:30,2024-04-13T14:30:00Z,Benfica B,AFS,0:0,0:1,0,1,1,A,98,98
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-04-13,13:00,2024-04-13T13:00:00Z,Leiria,Vilaverdense,1:0,3:1,3,1,4,H,24,"24,69,92,93"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-04-13,14:30,2024-04-13T14:30:00Z,Tondela,Penafiel,0:1,0:1,0,1,1,A,29,29
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-04-13,10:00,2024-04-13T10:00:00Z,Os Belenenses,Academico Viseu,0:0,1:0,1,0,1,H,66,66
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-04-14,14:30,2024-04-14T14:30:00Z,FC Porto B,Oliveirense,0:0,0:1,0,1,1,A,60,60
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-04-14,10:00,2024-04-14T10:00:00Z,Pacos Ferreira,Nacional,0:1,1:1,1,1,2,D,15,"15,52"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-04-14,19:30,2024-04-14T19:30:00Z,Maritimo,Santa Clara,0:0,0:0,0,0,0,D,,
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-04-14,13:00,2024-04-14T13:00:00Z,Mafra,Feirense,0:0,0:0,0,0,0,D,,
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-04-14,14:30,2024-04-14T14:30:00Z,Leixoes,Torreense,0:1,1:1,1,1,2,D,21,"21,61"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-04-19,17:00,2024-04-19T17:00:00Z,Feirense,Leixoes,0:1,1:1,1,1,2,D,15,"15,62"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-04-20,13:00,2024-04-20T13:00:00Z,Torreense,Leiria,0:2,0:3,0,3,3,A,24,"24,30,85"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-04-20,14:30,2024-04-20T14:30:00Z,Santa Clara,Tondela,0:0,1:0,1,0,1,H,62,62
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-04-20,10:00,2024-04-20T10:00:00Z,Penafiel,Pacos Ferreira,0:0,1:1,1,1,2,D,89,"89,95"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-04-21,10:00,2024-04-21T10:00:00Z,Oliveirense,Os Belenenses,0:1,1:2,1,2,3,A,12,"12,59,74"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-04-21,14:30,2024-04-21T14:30:00Z,Vilaverdense,Maritimo,0:1,0:2,0,2,2,A,39,"39,63"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-04-21,13:00,2024-04-21T13:00:00Z,Academico Viseu,Mafra,0:1,0:1,0,1,1,A,15,15
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-04-22,17:00,2024-04-22T17:00:00Z,Nacional,Benfica B,2:0,3:1,3,1,4,H,25,"25,45,49,91"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-04-24,19:15,2024-04-24T19:15:00Z,AFS,FC Porto B,0:1,0:2,0,2,2,A,36,"36,50"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-04-25,17:00,2024-04-25T17:00:00Z,Leiria,Penafiel,0:1,0:2,0,2,2,A,24,"24,61"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-04-27,10:00,2024-04-27T10:00:00Z,Mafra,Oliveirense,2:1,3:3,3,3,6,D,12,"12,21,30,56,59,66"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-04-27,14:30,2024-04-27T14:30:00Z,Leixoes,Vilaverdense,1:1,1:3,1,3,4,A,14,"14,36,71,85"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-04-27,13:00,2024-04-27T13:00:00Z,Maritimo,Feirense,0:1,3:2,3,2,5,H,37,"37,57,68,72,93"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-04-28,14:30,2024-04-28T14:30:00Z,Os Belenenses,Nacional,0:3,1:3,1,3,4,A,10,"10,20,37,96"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-04-28,10:00,2024-04-28T10:00:00Z,Torreense,Academico Viseu,1:1,1:2,1,2,3,A,10,"10,40,82"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-04-28,13:00,2024-04-28T13:00:00Z,Tondela,Benfica B,1:0,1:1,1,1,2,D,2,"2,46"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-04-28,14:30,2024-04-28T14:30:00Z,FC Porto B,Santa Clara,1:1,2:2,2,2,4,D,16,"16,47,68,71"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-04-30,18:45,2024-04-30T18:45:00Z,Pacos Ferreira,AFS,0:1,0:4,0,4,4,A,28,"28,53,65,81"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-05-03,17:00,2024-05-03T17:00:00Z,Santa Clara,Os Belenenses,0:0,2:0,2,0,2,H,54,"54,63"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-05-04,13:00,2024-05-04T13:00:00Z,Academico Viseu,Leixoes,0:1,1:1,1,1,2,D,7,"7,60"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-05-04,10:00,2024-05-04T10:00:00Z,Feirense,Leiria,1:0,1:0,1,0,1,H,38,38
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-05-04,14:30,2024-05-04T14:30:00Z,Oliveirense,Tondela,2:1,2:1,2,1,3,H,6,"6,24,42"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-05-05,14:30,2024-05-05T14:30:00Z,Vilaverdense,Torreense,0:1,0:1,0,1,1,A,40,40
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-05-05,10:00,2024-05-05T10:00:00Z,Penafiel,Maritimo,0:1,0:1,0,1,1,A,36,36
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-05-05,13:00,2024-05-05T13:00:00Z,Nacional,FC Porto B,2:0,4:0,4,0,4,H,17,"17,21,86,92"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-05-05,17:00,2024-05-05T17:00:00Z,Benfica B,Pacos Ferreira,2:0,2:2,2,2,4,D,35,"35,45,65,91"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-05-06,19:15,2024-05-06T19:15:00Z,AFS,Mafra,1:2,3:3,3,3,6,D,18,"18,32,43,62,68,77"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-05-10,17:00,2024-05-10T17:00:00Z,Os Belenenses,Benfica B,2:1,2:3,2,3,5,A,35,"35,42,44,63,73"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-05-11,14:30,2024-05-11T14:30:00Z,Vilaverdense,Penafiel,0:1,2:1,2,1,3,H,5,"5,65,89"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-05-11,13:00,2024-05-11T13:00:00Z,Torreense,Feirense,2:0,2:1,2,1,3,H,17,"17,44,83"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-05-12,10:00,2024-05-12T10:00:00Z,Tondela,Nacional,1:0,2:3,2,3,5,A,34,"34,46,53,58,95"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-05-12,14:30,2024-05-12T14:30:00Z,Maritimo,Oliveirense,1:1,2:1,2,1,3,H,7,"7,22,82"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-05-12,13:00,2024-05-12T13:00:00Z,Mafra,Santa Clara,0:2,0:2,0,2,2,A,7,"7,13"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-05-12,10:00,2024-05-12T10:00:00Z,Leixoes,AFS,0:0,0:0,0,0,0,D,,
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-05-12,14:30,2024-05-12T14:30:00Z,FC Porto B,Pacos Ferreira,0:1,1:3,1,3,4,A,14,"14,46,77,94"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-05-13,19:15,2024-05-13T19:15:00Z,Leiria,Academico Viseu,2:0,3:0,3,0,3,H,8,"8,19,55"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-05-16,19:15,2024-05-16T19:15:00Z,Penafiel,Torreense,0:1,1:1,1,1,2,D,20,"20,53"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-05-17,17:00,2024-05-17T17:00:00Z,Pacos Ferreira,Os Belenenses,0:0,2:1,2,1,3,H,71,"71,84,93"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-05-17,17:00,2024-05-17T17:00:00Z,Benfica B,FC Porto B,3:0,5:2,5,2,7,H,20,"20,25,28,58,65,68,84"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-05-18,10:00,2024-05-18T10:00:00Z,Feirense,Vilaverdense,0:0,1:1,1,1,2,D,54,"54,72"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-05-19,15:30,2024-05-19T15:30:00Z,Santa Clara,Leiria,0:0,2:0,2,0,2,H,63,"63,80"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-05-19,13:00,2024-05-19T13:00:00Z,Oliveirense,Leixoes,0:1,1:3,1,3,4,A,32,"32,49,66,83"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-05-19,10:00,2024-05-19T10:00:00Z,AFS,Tondela,0:1,0:1,0,1,1,A,28,28
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-05-19,15:30,2024-05-19T15:30:00Z,Nacional,Mafra,2:0,2:0,2,0,2,H,6,"6,46"
+portugal2,Liga Portugal 2,Portugal,2023-2024,2024-05-19,10:00,2024-05-19T10:00:00Z,Academico Viseu,Maritimo,1:1,2:2,2,2,4,D,4,"4,24,65,83"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-08-10,10:00,2024-08-10T10:00:00Z,Maritimo,Tondela,1:2,2:2,2,2,4,D,19,"19,24,27,91"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-08-10,17:00,2024-08-10T17:00:00Z,Academico Viseu,Chaves,2:0,2:1,2,1,3,H,20,"20,25,89"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-08-10,14:30,2024-08-10T14:30:00Z,Leixoes,Benfica B,1:1,2:1,2,1,3,H,42,"42,47,78"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-08-10,13:00,2024-08-10T13:00:00Z,Mafra,Pacos Ferreira,0:1,0:1,0,1,1,A,36,36
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-08-11,10:00,2024-08-11T10:00:00Z,Penafiel,Oliveirense,2:3,4:3,4,3,7,H,3,"3,6,9,12,18,55,71"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-08-11,13:00,2024-08-11T13:00:00Z,Torreense,Feirense,0:0,0:1,0,1,1,A,77,77
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-08-11,17:00,2024-08-11T17:00:00Z,FC Porto B,Alverca,0:1,1:1,1,1,2,D,20,"20,54"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-08-11,19:30,2024-08-11T19:30:00Z,Leiria,Vizela,0:1,0:2,0,2,2,A,32,"32,96"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-08-12,17:00,2024-08-12T17:00:00Z,Felgueiras,Portimonense,0:0,0:0,0,0,0,D,,
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-08-17,13:00,2024-08-17T13:00:00Z,Oliveirense,Mafra,0:0,0:0,0,0,0,D,,
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-08-17,19:30,2024-08-17T19:30:00Z,Portimonense,Leiria,0:1,0:3,0,3,3,A,16,"16,94,96"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-08-17,10:00,2024-08-17T10:00:00Z,Alverca,Felgueiras,0:0,1:1,1,1,2,D,60,"60,69"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-08-18,14:30,2024-08-18T14:30:00Z,Vizela,Penafiel,0:1,1:2,1,2,3,A,27,"27,61,74"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-08-18,17:00,2024-08-18T17:00:00Z,Chaves,Leixoes,0:0,0:0,0,0,0,D,,
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-08-18,17:00,2024-08-18T17:00:00Z,Benfica B,Torreense,1:0,2:0,2,0,2,H,24,"24,77"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-08-18,13:00,2024-08-18T13:00:00Z,Feirense,Academico Viseu,2:1,2:2,2,2,4,D,4,"4,18,38,74"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-08-18,10:00,2024-08-18T10:00:00Z,Pacos Ferreira,Maritimo,1:1,1:2,1,2,3,A,7,"7,25,86"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-08-19,17:00,2024-08-19T17:00:00Z,Tondela,FC Porto B,1:0,2:2,2,2,4,D,15,"15,54,69,82"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-08-23,17:00,2024-08-23T17:00:00Z,Leiria,Alverca,0:0,1:1,1,1,2,D,50,"50,75"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-08-24,13:00,2024-08-24T13:00:00Z,Torreense,Oliveirense,1:0,3:0,3,0,3,H,45,"45,48,95"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-08-24,14:30,2024-08-24T14:30:00Z,Leixoes,Pacos Ferreira,2:2,3:3,3,3,6,D,11,"11,15,26,39,65,74"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-08-24,10:00,2024-08-24T10:00:00Z,Felgueiras,Feirense,0:0,0:0,0,0,0,D,,
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-08-25,13:00,2024-08-25T13:00:00Z,Penafiel,Tondela,2:2,2:2,2,2,4,D,1,"1,7,16,29"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-08-25,10:00,2024-08-25T10:00:00Z,Academico Viseu,FC Porto B,2:0,2:0,2,0,2,H,23,"23,46"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-08-25,17:00,2024-08-25T17:00:00Z,Benfica B,Vizela,0:0,1:0,1,0,1,H,56,56
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-08-25,17:00,2024-08-25T17:00:00Z,Mafra,Portimonense,0:0,2:2,2,2,4,D,47,"47,50,61,89"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-08-25,14:30,2024-08-25T14:30:00Z,Maritimo,Chaves,0:0,1:1,1,1,2,D,57,"57,94"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-08-30,17:00,2024-08-30T17:00:00Z,Alverca,Academico Viseu,0:3,0:4,0,4,4,A,10,"10,14,35,50"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-08-31,10:00,2024-08-31T10:00:00Z,Oliveirense,Leixoes,0:1,0:1,0,1,1,A,27,27
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-08-31,13:00,2024-08-31T13:00:00Z,Tondela,Felgueiras,0:0,1:1,1,1,2,D,54,"54,64"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-08-31,14:30,2024-08-31T14:30:00Z,Vizela,Torreense,0:1,1:2,1,2,3,A,48,"48,61,94"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-09-01,14:30,2024-09-01T14:30:00Z,Pacos Ferreira,Penafiel,1:1,1:3,1,3,4,A,20,"20,26,48,71"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-09-01,17:00,2024-09-01T17:00:00Z,FC Porto B,Leiria,1:1,1:1,1,1,2,D,16,"16,40"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-09-01,17:00,2024-09-01T17:00:00Z,Chaves,Mafra,0:1,0:3,0,3,3,A,14,"14,61,74"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-09-01,10:00,2024-09-01T10:00:00Z,Portimonense,Maritimo,3:0,5:1,5,1,6,H,14,"14,43,46,53,53,79"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-09-01,13:00,2024-09-01T13:00:00Z,Feirense,Benfica B,1:2,2:3,2,3,5,A,7,"7,32,45,46,93"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-09-13,17:00,2024-09-13T17:00:00Z,Torreense,Portimonense,1:0,3:2,3,2,5,H,22,"22,51,68,82,104"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-09-14,10:00,2024-09-14T10:00:00Z,Felgueiras,Chaves,1:1,1:2,1,2,3,A,6,"6,11,66"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-09-14,13:00,2024-09-14T13:00:00Z,Academico Viseu,Leiria,0:0,0:1,0,1,1,A,56,56
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-09-15,14:30,2024-09-15T14:30:00Z,Benfica B,Oliveirense,2:1,2:2,2,2,4,D,6,"6,9,38,49"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-09-15,10:00,2024-09-15T10:00:00Z,Maritimo,Alverca,0:2,1:2,1,2,3,A,2,"2,18,97"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-09-15,11:45,2024-09-15T11:45:00Z,Penafiel,FC Porto B,0:1,1:1,1,1,2,D,6,"6,86"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-09-15,10:00,2024-09-15T10:00:00Z,Mafra,Tondela,0:1,0:4,0,4,4,A,30,"30,66,81,94"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-09-15,14:30,2024-09-15T14:30:00Z,Leixoes,Vizela,0:0,0:1,0,1,1,A,69,69
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-09-16,17:00,2024-09-16T17:00:00Z,Feirense,Pacos Ferreira,2:0,2:0,2,0,2,H,16,"16,40"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-09-28,10:00,2024-09-28T10:00:00Z,Chaves,Torreense,0:1,2:1,2,1,3,H,22,"22,82,83"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-09-28,19:30,2024-09-28T19:30:00Z,Tondela,Academico Viseu,3:1,4:1,4,1,5,H,16,"16,18,28,38,83"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-09-28,17:00,2024-09-28T17:00:00Z,Portimonense,Penafiel,0:1,0:2,0,2,2,A,1,"1,65"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-09-28,13:00,2024-09-28T13:00:00Z,Pacos Ferreira,Benfica B,0:1,0:3,0,3,3,A,32,"32,79,95"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-09-29,13:00,2024-09-29T13:00:00Z,Alverca,Leixoes,1:0,1:1,1,1,2,D,18,"18,54"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-09-29,10:00,2024-09-29T10:00:00Z,Oliveirense,Feirense,0:0,1:0,1,0,1,H,57,57
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-09-29,14:30,2024-09-29T14:30:00Z,Leiria,Maritimo,0:1,1:1,1,1,2,D,22,"22,58"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-09-29,10:00,2024-09-29T10:00:00Z,FC Porto B,Felgueiras,0:0,0:2,0,2,2,A,66,"66,84"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-09-30,17:00,2024-09-30T17:00:00Z,Vizela,Mafra,1:0,3:0,3,0,3,H,23,"23,56,68"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-10-04,17:00,2024-10-04T17:00:00Z,Torreense,Tondela,0:1,0:2,0,2,2,A,10,"10,78"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-10-05,13:00,2024-10-05T13:00:00Z,Maritimo,FC Porto B,1:0,1:0,1,0,1,H,24,24
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-10-05,17:00,2024-10-05T17:00:00Z,Leixoes,Portimonense,3:0,3:0,3,0,3,H,9,"9,33,37"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-10-05,10:00,2024-10-05T10:00:00Z,Felgueiras,Academico Viseu,0:1,1:1,1,1,2,D,3,"3,61"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-10-05,14:30,2024-10-05T14:30:00Z,Oliveirense,Pacos Ferreira,0:2,0:2,0,2,2,A,11,"11,15"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-10-06,13:00,2024-10-06T13:00:00Z,Penafiel,Leiria,1:0,1:0,1,0,1,H,15,15
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-10-06,14:30,2024-10-06T14:30:00Z,Mafra,Alverca,0:0,1:1,1,1,2,D,61,"61,84"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-10-06,10:00,2024-10-06T10:00:00Z,Feirense,Vizela,0:0,0:0,0,0,0,D,,
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-10-06,14:30,2024-10-06T14:30:00Z,Benfica B,Chaves,0:0,1:0,1,0,1,H,85,85
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-10-11,17:00,2024-10-11T17:00:00Z,Leiria,Felgueiras,1:2,1:3,1,3,4,A,9,"9,27,39,83"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-10-12,13:00,2024-10-12T13:00:00Z,Alverca,Penafiel,1:1,2:2,2,2,4,D,23,"23,30,62,103"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-10-12,10:00,2024-10-12T10:00:00Z,Tondela,Leixoes,0:1,2:1,2,1,3,H,27,"27,97,104"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-10-13,14:30,2024-10-13T14:30:00Z,Academico Viseu,Maritimo,0:0,0:2,0,2,2,A,51,"51,78"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-10-13,17:00,2024-10-13T17:00:00Z,Pacos Ferreira,Torreense,0:0,1:0,1,0,1,H,88,88
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-10-13,19:30,2024-10-13T19:30:00Z,Chaves,Feirense,0:0,0:0,0,0,0,D,,
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-10-23,14:30,2024-10-23T14:30:00Z,FC Porto B,Mafra,0:1,2:1,2,1,3,H,25,"25,81,91"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-10-25,17:00,2024-10-25T17:00:00Z,Pacos Ferreira,Vizela,0:1,1:1,1,1,2,D,20,"20,79"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-10-26,14:30,2024-10-26T14:30:00Z,Feirense,Portimonense,0:1,1:1,1,1,2,D,41,"41,73"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-10-26,10:00,2024-10-26T10:00:00Z,Penafiel,Academico Viseu,0:0,0:2,0,2,2,A,76,"76,88"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-10-26,13:00,2024-10-26T13:00:00Z,Oliveirense,Chaves,0:1,0:3,0,3,3,A,23,"23,49,80"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-10-26,17:00,2024-10-26T17:00:00Z,Benfica B,Tondela,1:0,1:3,1,3,4,A,32,"32,56,60,95"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-10-27,15:30,2024-10-27T15:30:00Z,Leixoes,FC Porto B,2:0,3:0,3,0,3,H,37,"37,48,87"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-10-27,11:00,2024-10-27T11:00:00Z,Torreense,Alverca,1:0,1:0,1,0,1,H,24,24
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-10-27,14:00,2024-10-27T14:00:00Z,Felgueiras,Maritimo,1:2,1:3,1,3,4,A,9,"9,11,47,76"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-10-28,18:00,2024-10-28T18:00:00Z,Mafra,Leiria,1:0,2:1,2,1,3,H,34,"34,47,52"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-11-01,18:00,2024-11-01T18:00:00Z,Alverca,Feirense,0:0,1:0,1,0,1,H,56,56
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-11-02,14:00,2024-11-02T14:00:00Z,Maritimo,Penafiel,1:1,1:2,1,2,3,A,1,"1,31,61"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-11-02,11:00,2024-11-02T11:00:00Z,Portimonense,Vizela,1:1,1:1,1,1,2,D,5,"5,47"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-11-02,15:30,2024-11-02T15:30:00Z,Chaves,Pacos Ferreira,1:1,2:1,2,1,3,H,16,"16,44,92"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-11-03,14:00,2024-11-03T14:00:00Z,Felgueiras,Mafra,0:0,1:1,1,1,2,D,66,"66,89"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-11-03,15:30,2024-11-03T15:30:00Z,Leiria,Leixoes,1:0,1:0,1,0,1,H,13,13
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-11-03,15:30,2024-11-03T15:30:00Z,FC Porto B,Torreense,1:1,1:1,1,1,2,D,15,"15,34"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-11-03,11:00,2024-11-03T11:00:00Z,Academico Viseu,Benfica B,1:0,1:1,1,1,2,D,20,"20,47"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-11-04,18:00,2024-11-04T18:00:00Z,Tondela,Oliveirense,2:0,2:0,2,0,2,H,6,"6,14"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-11-08,18:00,2024-11-08T18:00:00Z,Vizela,Chaves,0:0,0:1,0,1,1,A,48,48
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-11-09,11:00,2024-11-09T11:00:00Z,Penafiel,Felgueiras,0:1,2:1,2,1,3,H,41,"41,57,97"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-11-09,15:30,2024-11-09T15:30:00Z,Mafra,Academico Viseu,0:1,0:2,0,2,2,A,55,"55,83"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-11-09,14:00,2024-11-09T14:00:00Z,Oliveirense,Portimonense,0:1,0:2,0,2,2,A,25,"25,68"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-11-09,18:00,2024-11-09T18:00:00Z,Feirense,Tondela,0:1,1:1,1,1,2,D,22,"22,64"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-11-10,11:00,2024-11-10T11:00:00Z,Pacos Ferreira,FC Porto B,1:0,2:2,2,2,4,D,28,"28,60,82,95"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-11-10,15:30,2024-11-10T15:30:00Z,Benfica B,Alverca,1:1,2:1,2,1,3,H,10,"10,21,85"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-11-10,14:00,2024-11-10T14:00:00Z,Leixoes,Maritimo,1:0,2:1,2,1,3,H,27,"27,84,97"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-11-10,15:30,2024-11-10T15:30:00Z,Torreense,Leiria,1:1,2:1,2,1,3,H,37,"37,45,98"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-11-23,11:00,2024-11-23T11:00:00Z,Portimonense,Benfica B,0:1,0:2,0,2,2,A,29,"29,86"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-11-23,15:30,2024-11-23T15:30:00Z,Feirense,Maritimo,0:0,1:0,1,0,1,H,57,57
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-11-24,11:00,2024-11-24T11:00:00Z,Vizela,Oliveirense,0:0,0:0,0,0,0,D,,
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-11-29,18:00,2024-11-29T18:00:00Z,Academico Viseu,Leixoes,1:0,2:0,2,0,2,H,21,"21,85"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-11-30,14:00,2024-11-30T14:00:00Z,Leiria,Feirense,0:0,1:0,1,0,1,H,94,94
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-11-30,18:00,2024-11-30T18:00:00Z,Alverca,Vizela,4:1,4:2,4,2,6,H,3,"3,11,23,25,40,84"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-11-30,11:00,2024-11-30T11:00:00Z,Felgueiras,Torreense,1:1,1:2,1,2,3,A,40,"40,41,49"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-11-30,15:30,2024-11-30T15:30:00Z,Portimonense,Chaves,1:1,1:2,1,2,3,A,11,"11,24,86"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-12-01,11:00,2024-12-01T11:00:00Z,Penafiel,Mafra,1:1,1:1,1,1,2,D,12,"12,21"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-12-01,14:00,2024-12-01T14:00:00Z,Tondela,Pacos Ferreira,1:1,2:1,2,1,3,H,2,"2,11,80"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-12-01,15:30,2024-12-01T15:30:00Z,Maritimo,Benfica B,0:1,1:1,1,1,2,D,19,"19,86"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-12-01,15:30,2024-12-01T15:30:00Z,FC Porto B,Oliveirense,1:0,2:1,2,1,3,H,36,"36,65,93"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-12-07,15:30,2024-12-07T15:30:00Z,Leixoes,Felgueiras,0:1,2:2,2,2,4,D,10,"10,51,57,70"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-12-07,14:00,2024-12-07T14:00:00Z,Torreense,Academico Viseu,1:0,1:0,1,0,1,H,23,23
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-12-07,11:00,2024-12-07T11:00:00Z,Feirense,Penafiel,1:0,3:0,3,0,3,H,40,"40,49,79"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-12-07,14:00,2024-12-07T14:00:00Z,Benfica B,Leiria,0:3,0:5,0,5,5,A,2,"2,18,22,73,89"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-12-08,18:00,2024-12-08T18:00:00Z,Chaves,FC Porto B,2:0,2:1,2,1,3,H,5,"5,39,78"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-12-08,20:30,2024-12-08T20:30:00Z,Vizela,Tondela,0:0,1:1,1,1,2,D,57,"57,79"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-12-08,11:00,2024-12-08T11:00:00Z,Pacos Ferreira,Portimonense,0:0,0:1,0,1,1,A,94,94
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-12-08,14:00,2024-12-08T14:00:00Z,Oliveirense,Alverca,1:3,1:4,1,4,5,A,4,"4,15,46,53,73"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-12-08,15:30,2024-12-08T15:30:00Z,Mafra,Maritimo,1:1,2:3,2,3,5,A,1,"1,41,67,72,91"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-12-14,14:00,2024-12-14T14:00:00Z,Penafiel,Leixoes,2:0,3:1,3,1,4,H,13,"13,34,71,96"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-12-14,12:45,2024-12-14T12:45:00Z,Alverca,Chaves,1:1,3:1,3,1,4,H,8,"8,26,47,70"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-12-14,11:00,2024-12-14T11:00:00Z,Leiria,Pacos Ferreira,0:1,0:1,0,1,1,A,9,9
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-12-14,15:30,2024-12-14T15:30:00Z,Mafra,Benfica B,2:0,2:0,2,0,2,H,10,"10,12"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-12-15,14:00,2024-12-15T14:00:00Z,Tondela,Portimonense,2:0,2:0,2,0,2,H,22,"22,32"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-12-15,11:00,2024-12-15T11:00:00Z,Felgueiras,Vizela,0:1,2:1,2,1,3,H,2,"2,68,89"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-12-15,15:30,2024-12-15T15:30:00Z,Maritimo,Torreense,0:0,0:3,0,3,3,A,49,"49,68,96"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-12-15,15:30,2024-12-15T15:30:00Z,FC Porto B,Feirense,0:0,0:0,0,0,0,D,,
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-12-16,18:00,2024-12-16T18:00:00Z,Academico Viseu,Oliveirense,1:0,2:1,2,1,3,H,27,"27,85,89"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-12-20,18:00,2024-12-20T18:00:00Z,Leixoes,Mafra,0:1,2:1,2,1,3,H,16,"16,65,95"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-12-21,14:00,2024-12-21T14:00:00Z,Portimonense,Academico Viseu,0:1,1:1,1,1,2,D,13,"13,68"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-12-21,15:30,2024-12-21T15:30:00Z,Chaves,Tondela,1:1,2:2,2,2,4,D,34,"34,43,47,65"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-12-21,11:00,2024-12-21T11:00:00Z,Vizela,FC Porto B,1:0,2:1,2,1,3,H,4,"4,63,86"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-12-22,11:00,2024-12-22T11:00:00Z,Pacos Ferreira,Alverca,1:2,1:3,1,3,4,A,30,"30,34,54,88"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-12-22,18:00,2024-12-22T18:00:00Z,Benfica B,Felgueiras,1:0,2:0,2,0,2,H,2,"2,90"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-12-22,15:30,2024-12-22T15:30:00Z,Torreense,Penafiel,0:0,0:1,0,1,1,A,81,81
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-12-22,14:00,2024-12-22T14:00:00Z,Oliveirense,Leiria,0:1,1:2,1,2,3,A,22,"22,69,73"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-12-29,14:00,2024-12-29T14:00:00Z,Mafra,Feirense,0:0,0:0,0,0,0,D,,
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-12-29,11:00,2024-12-29T11:00:00Z,Penafiel,Benfica B,1:1,1:1,1,1,2,D,45,"45,55"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2024-12-29,15:30,2024-12-29T15:30:00Z,Maritimo,Oliveirense,0:1,1:2,1,2,3,A,28,"28,57,67"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-01-04,14:00,2025-01-04T14:00:00Z,Chaves,Penafiel,0:1,0:1,0,1,1,A,30,30
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-01-04,11:00,2025-01-04T11:00:00Z,Portimonense,Alverca,0:0,1:0,1,0,1,H,46,46
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-01-04,18:00,2025-01-04T18:00:00Z,Tondela,Leiria,0:2,1:4,1,4,5,A,19,"19,32,61,84,95"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-01-04,15:30,2025-01-04T15:30:00Z,Feirense,Leixoes,0:0,1:0,1,0,1,H,47,47
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-01-05,11:00,2025-01-05T11:00:00Z,Oliveirense,Felgueiras,0:2,0:3,0,3,3,A,1,"1,24,75"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-01-05,14:00,2025-01-05T14:00:00Z,Torreense,Mafra,0:0,1:0,1,0,1,H,95,95
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-01-05,15:30,2025-01-05T15:30:00Z,Vizela,Maritimo,1:2,3:2,3,2,5,H,4,"4,40,44,56,72"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-01-05,18:00,2025-01-05T18:00:00Z,Pacos Ferreira,Academico Viseu,2:2,4:3,4,3,7,H,20,"20,29,31,40,55,77,91"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-01-06,18:00,2025-01-06T18:00:00Z,Benfica B,FC Porto B,2:0,2:1,2,1,3,H,19,"19,29,53"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-01-12,12:45,2025-01-12T12:45:00Z,FC Porto B,Portimonense,1:1,1:2,1,2,3,A,8,"8,12,68"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-01-12,11:00,2025-01-12T11:00:00Z,Academico Viseu,Vizela,0:0,0:0,0,0,0,D,,
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-01-12,20:30,2025-01-12T20:30:00Z,Alverca,Tondela,0:1,1:1,1,1,2,D,4,"4,97"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-01-12,11:00,2025-01-12T11:00:00Z,Felgueiras,Pacos Ferreira,1:0,1:0,1,0,1,H,19,19
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-01-12,18:00,2025-01-12T18:00:00Z,Leiria,Chaves,1:0,1:1,1,1,2,D,4,"4,51"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-01-12,18:00,2025-01-12T18:00:00Z,Leixoes,Torreense,0:0,1:1,1,1,2,D,49,"49,55"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-01-17,18:00,2025-01-17T18:00:00Z,Benfica B,Leixoes,2:0,4:0,4,0,4,H,10,"10,35,76,81"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-01-17,20:15,2025-01-17T20:15:00Z,Chaves,Academico Viseu,1:0,3:0,3,0,3,H,2,"2,53,81"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-01-18,15:30,2025-01-18T15:30:00Z,Feirense,Torreense,1:1,1:1,1,1,2,D,6,"6,43"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-01-18,11:00,2025-01-18T11:00:00Z,Alverca,FC Porto B,0:0,2:0,2,0,2,H,70,"70,96"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-01-18,14:00,2025-01-18T14:00:00Z,Portimonense,Felgueiras,1:1,3:2,3,2,5,H,20,"20,26,66,68,78"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-01-19,15:30,2025-01-19T15:30:00Z,Tondela,Maritimo,0:0,0:0,0,0,0,D,,
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-01-19,14:00,2025-01-19T14:00:00Z,Pacos Ferreira,Mafra,1:0,2:1,2,1,3,H,45,"45,83,90"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-01-19,11:00,2025-01-19T11:00:00Z,Vizela,Leiria,0:0,1:0,1,0,1,H,58,58
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-01-20,18:00,2025-01-20T18:00:00Z,Oliveirense,Penafiel,1:0,2:2,2,2,4,D,13,"13,51,64,84"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-01-24,18:00,2025-01-24T18:00:00Z,Academico Viseu,Feirense,1:1,2:1,2,1,3,H,16,"16,44,78"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-01-25,15:30,2025-01-25T15:30:00Z,Maritimo,Pacos Ferreira,2:1,2:2,2,2,4,D,6,"6,23,38,54"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-01-25,11:00,2025-01-25T11:00:00Z,Felgueiras,Alverca,0:1,0:1,0,1,1,A,49,49
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-01-25,14:00,2025-01-25T14:00:00Z,Leixoes,Chaves,0:0,0:0,0,0,0,D,,
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-01-26,15:30,2025-01-26T15:30:00Z,FC Porto B,Tondela,1:2,2:2,2,2,4,D,22,"22,25,36,57"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-01-26,15:30,2025-01-26T15:30:00Z,Leiria,Portimonense,0:0,1:0,1,0,1,H,56,56
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-01-26,14:00,2025-01-26T14:00:00Z,Mafra,Oliveirense,0:0,0:0,0,0,0,D,,
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-01-26,11:00,2025-01-26T11:00:00Z,Penafiel,Vizela,1:0,1:1,1,1,2,D,7,"7,73"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-01-27,18:00,2025-01-27T18:00:00Z,Torreense,Benfica B,1:0,1:1,1,1,2,D,28,"28,80"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-01-31,18:00,2025-01-31T18:00:00Z,Pacos Ferreira,Leixoes,0:0,0:0,0,0,0,D,,
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-02-01,15:30,2025-02-01T15:30:00Z,Vizela,Benfica B,0:0,1:0,1,0,1,H,48,48
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-02-01,14:00,2025-02-01T14:00:00Z,Tondela,Penafiel,0:0,2:0,2,0,2,H,63,"63,75"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-02-01,15:30,2025-02-01T15:30:00Z,FC Porto B,Academico Viseu,2:1,3:2,3,2,5,H,1,"1,11,39,76,84"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-02-01,11:00,2025-02-01T11:00:00Z,Feirense,Felgueiras,2:1,3:2,3,2,5,H,2,"2,7,49,51,64"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-02-01,18:00,2025-02-01T18:00:00Z,Portimonense,Mafra,1:0,2:0,2,0,2,H,37,"37,70"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-02-02,14:00,2025-02-02T14:00:00Z,Chaves,Maritimo,0:0,1:1,1,1,2,D,46,"46,86"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-02-02,11:00,2025-02-02T11:00:00Z,Oliveirense,Torreense,0:0,0:0,0,0,0,D,,
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-02-02,15:30,2025-02-02T15:30:00Z,Alverca,Leiria,1:0,2:1,2,1,3,H,26,"26,83,89"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-02-07,18:00,2025-02-07T18:00:00Z,Benfica B,Feirense,0:0,0:1,0,1,1,A,62,62
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-02-08,14:00,2025-02-08T14:00:00Z,Felgueiras,Tondela,0:0,1:0,1,0,1,H,60,60
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-02-08,11:00,2025-02-08T11:00:00Z,Leixoes,Oliveirense,0:2,1:2,1,2,3,A,9,"9,46,52"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-02-08,15:30,2025-02-08T15:30:00Z,Maritimo,Portimonense,1:0,2:0,2,0,2,H,11,"11,67"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-02-08,18:00,2025-02-08T18:00:00Z,Penafiel,Pacos Ferreira,1:2,1:2,1,2,3,A,1,"1,3,31"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-02-09,14:00,2025-02-09T14:00:00Z,Academico Viseu,Alverca,2:1,2:2,2,2,4,D,10,"10,19,26,67"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-02-09,11:00,2025-02-09T11:00:00Z,Mafra,Chaves,0:0,0:0,0,0,0,D,,
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-02-09,15:30,2025-02-09T15:30:00Z,Leiria,FC Porto B,0:0,0:0,0,0,0,D,,
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-02-10,18:00,2025-02-10T18:00:00Z,Torreense,Vizela,0:0,2:4,2,4,6,A,54,"54,59,63,78,81,92"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-02-15,15:30,2025-02-15T15:30:00Z,Tondela,Mafra,0:0,1:0,1,0,1,H,58,58
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-02-15,14:00,2025-02-15T14:00:00Z,Pacos Ferreira,Feirense,0:2,1:2,1,2,3,A,19,"19,41,58"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-02-15,11:00,2025-02-15T11:00:00Z,Chaves,Felgueiras,0:0,2:0,2,0,2,H,77,"77,78"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-02-16,14:00,2025-02-16T14:00:00Z,Portimonense,Torreense,0:0,1:2,1,2,3,A,81,"81,93,99"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-02-16,17:00,2025-02-16T17:00:00Z,Alverca,Maritimo,3:0,5:0,5,0,5,H,5,"5,19,33,52,60"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-02-16,15:30,2025-02-16T15:30:00Z,FC Porto B,Penafiel,0:0,3:2,3,2,5,H,46,"46,52,54,65,96"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-02-16,11:00,2025-02-16T11:00:00Z,Vizela,Leixoes,0:0,0:0,0,0,0,D,,
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-02-16,11:00,2025-02-16T11:00:00Z,Oliveirense,Benfica B,2:2,3:2,3,2,5,H,28,"28,36,38,39,58"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-02-17,18:00,2025-02-17T18:00:00Z,Leiria,Academico Viseu,0:1,1:1,1,1,2,D,34,"34,80"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-02-21,18:00,2025-02-21T18:00:00Z,Penafiel,Portimonense,3:0,3:0,3,0,3,H,5,"5,26,49"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-02-22,11:00,2025-02-22T11:00:00Z,Felgueiras,FC Porto B,1:0,1:0,1,0,1,H,8,8
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-02-22,14:00,2025-02-22T14:00:00Z,Benfica B,Pacos Ferreira,0:0,0:0,0,0,0,D,,
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-02-22,18:00,2025-02-22T18:00:00Z,Feirense,Oliveirense,1:0,3:1,3,1,4,H,41,"41,52,68,90"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-02-22,15:30,2025-02-22T15:30:00Z,Maritimo,Leiria,0:0,1:2,1,2,3,A,46,"46,67,86"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-02-22,14:00,2025-02-22T14:00:00Z,Mafra,Vizela,0:3,1:4,1,4,5,A,4,"4,12,46,58,89"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-02-23,14:00,2025-02-23T14:00:00Z,Leixoes,Alverca,1:0,1:1,1,1,2,D,12,"12,51"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-02-23,15:30,2025-02-23T15:30:00Z,Academico Viseu,Tondela,1:0,1:1,1,1,2,D,8,"8,63"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-02-23,11:00,2025-02-23T11:00:00Z,Torreense,Chaves,0:2,1:2,1,2,3,A,18,"18,37,82"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-02-28,20:15,2025-02-28T20:15:00Z,Chaves,Benfica B,1:0,1:2,1,2,3,A,9,"9,50,74"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-03-01,11:00,2025-03-01T11:00:00Z,Academico Viseu,Felgueiras,0:0,0:0,0,0,0,D,,
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-03-01,15:30,2025-03-01T15:30:00Z,Tondela,Torreense,1:0,2:2,2,2,4,D,24,"24,49,50,90"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-03-01,14:00,2025-03-01T14:00:00Z,Alverca,Mafra,1:0,2:0,2,0,2,H,20,"20,96"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-03-02,14:00,2025-03-02T14:00:00Z,Leiria,Penafiel,1:0,1:0,1,0,1,H,39,39
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-03-02,18:00,2025-03-02T18:00:00Z,Vizela,Feirense,3:0,5:0,5,0,5,H,12,"12,22,40,56,65"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-03-02,14:00,2025-03-02T14:00:00Z,FC Porto B,Maritimo,0:0,0:1,0,1,1,A,86,86
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-03-02,11:00,2025-03-02T11:00:00Z,Portimonense,Leixoes,0:1,2:1,2,1,3,H,29,"29,87,93"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-03-03,18:00,2025-03-03T18:00:00Z,Pacos Ferreira,Oliveirense,0:0,0:1,0,1,1,A,75,75
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-03-07,18:00,2025-03-07T18:00:00Z,Feirense,Chaves,0:1,0:1,0,1,1,A,35,35
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-03-08,15:30,2025-03-08T15:30:00Z,Torreense,Pacos Ferreira,2:0,3:0,3,0,3,H,9,"9,37,83"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-03-08,11:00,2025-03-08T11:00:00Z,Penafiel,Alverca,2:2,3:2,3,2,5,H,3,"3,12,42,47,79"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-03-08,14:00,2025-03-08T14:00:00Z,Felgueiras,Leiria,0:1,2:2,2,2,4,D,31,"31,58,74,85"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-03-09,18:00,2025-03-09T18:00:00Z,Benfica B,Portimonense,0:0,0:0,0,0,0,D,,
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-03-09,11:00,2025-03-09T11:00:00Z,Mafra,FC Porto B,0:0,0:0,0,0,0,D,,
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-03-09,14:00,2025-03-09T14:00:00Z,Maritimo,Academico Viseu,0:0,1:1,1,1,2,D,47,"47,75"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-03-09,15:30,2025-03-09T15:30:00Z,Oliveirense,Vizela,0:0,0:1,0,1,1,A,62,62
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-03-10,18:00,2025-03-10T18:00:00Z,Leixoes,Tondela,0:1,0:1,0,1,1,A,6,6
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-03-14,20:45,2025-03-14T20:45:00Z,Alverca,Torreense,2:1,2:2,2,2,4,D,14,"14,26,34,62"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-03-14,18:45,2025-03-14T18:45:00Z,Portimonense,Feirense,1:1,1:2,1,2,3,A,12,"12,28,48"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-03-15,11:00,2025-03-15T11:00:00Z,Academico Viseu,Penafiel,1:0,1:0,1,0,1,H,7,7
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-03-15,15:30,2025-03-15T15:30:00Z,Chaves,Oliveirense,1:0,4:0,4,0,4,H,11,"11,49,56,92"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-03-15,14:00,2025-03-15T14:00:00Z,Maritimo,Felgueiras,0:0,0:0,0,0,0,D,,
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-03-16,14:00,2025-03-16T14:00:00Z,Leiria,Mafra,1:1,3:1,3,1,4,H,6,"6,17,79,91"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-03-16,20:30,2025-03-16T20:30:00Z,Vizela,Pacos Ferreira,1:0,2:1,2,1,3,H,45,"45,47,56"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-03-16,15:30,2025-03-16T15:30:00Z,FC Porto B,Leixoes,0:1,0:1,0,1,1,A,17,17
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-03-16,11:00,2025-03-16T11:00:00Z,Tondela,Benfica B,1:0,2:1,2,1,3,H,21,"21,78,88"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-03-29,14:00,2025-03-29T14:00:00Z,Penafiel,Maritimo,0:1,0:1,0,1,1,A,28,28
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-03-29,15:30,2025-03-29T15:30:00Z,Vizela,Portimonense,1:1,3:2,3,2,5,H,6,"6,17,55,76,96"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-03-29,11:00,2025-03-29T11:00:00Z,Oliveirense,Tondela,0:1,1:3,1,3,4,A,21,"21,84,89,97"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-03-30,17:00,2025-03-30T17:00:00Z,Feirense,Alverca,0:0,0:1,0,1,1,A,49,49
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-03-30,10:00,2025-03-30T10:00:00Z,Leixoes,Leiria,0:0,0:1,0,1,1,A,90,90
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-03-30,13:00,2025-03-30T13:00:00Z,Pacos Ferreira,Chaves,0:0,2:0,2,0,2,H,52,"52,96"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-03-30,11:45,2025-03-30T11:45:00Z,Torreense,FC Porto B,2:3,2:4,2,4,6,A,3,"3,21,28,33,37,46"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-03-31,19:15,2025-03-31T19:15:00Z,Mafra,Felgueiras,0:0,1:0,1,0,1,H,64,64
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-03-31,17:00,2025-03-31T17:00:00Z,Benfica B,Academico Viseu,0:0,1:0,1,0,1,H,78,78
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-04-05,14:30,2025-04-05T14:30:00Z,Maritimo,Leixoes,0:1,1:1,1,1,2,D,12,"12,55"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-04-05,10:00,2025-04-05T10:00:00Z,Tondela,Feirense,0:1,2:1,2,1,3,H,6,"6,84,100"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-04-05,13:00,2025-04-05T13:00:00Z,Felgueiras,Penafiel,0:0,1:0,1,0,1,H,95,95
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-04-05,17:00,2025-04-05T17:00:00Z,Chaves,Vizela,0:2,1:2,1,2,3,A,15,"15,31,61"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-04-06,13:00,2025-04-06T13:00:00Z,Academico Viseu,Mafra,1:1,3:1,3,1,4,H,30,"30,40,57,67"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-04-06,10:00,2025-04-06T10:00:00Z,FC Porto B,Pacos Ferreira,0:0,1:0,1,0,1,H,73,73
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-04-06,14:30,2025-04-06T14:30:00Z,Portimonense,Oliveirense,1:0,2:3,2,3,5,A,15,"15,48,55,66,87"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-04-06,10:00,2025-04-06T10:00:00Z,Leiria,Torreense,1:1,1:3,1,3,4,A,12,"12,28,67,81"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-04-06,17:00,2025-04-06T17:00:00Z,Alverca,Benfica B,0:0,0:0,0,0,0,D,,
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-04-11,17:00,2025-04-11T17:00:00Z,Feirense,Leiria,0:1,2:1,2,1,3,H,28,"28,82,102"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-04-12,10:00,2025-04-12T10:00:00Z,Leixoes,Academico Viseu,0:1,1:1,1,1,2,D,16,"16,59"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-04-12,10:00,2025-04-12T10:00:00Z,Pacos Ferreira,Tondela,0:0,0:1,0,1,1,A,73,73
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-04-12,13:00,2025-04-12T13:00:00Z,Chaves,Portimonense,0:0,2:0,2,0,2,H,50,"50,91"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-04-13,10:00,2025-04-13T10:00:00Z,Torreense,Felgueiras,0:0,1:1,1,1,2,D,69,"69,94"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-04-13,13:00,2025-04-13T13:00:00Z,Benfica B,Maritimo,1:0,1:2,1,2,3,A,24,"24,55,88"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-04-13,14:30,2025-04-13T14:30:00Z,Oliveirense,FC Porto B,0:1,1:1,1,1,2,D,6,"6,73"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-04-13,13:00,2025-04-13T13:00:00Z,Vizela,Alverca,1:0,1:1,1,1,2,D,11,"11,60"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-04-14,19:15,2025-04-14T19:15:00Z,Mafra,Penafiel,2:2,4:2,4,2,6,H,8,"8,25,43,46,61,68"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-04-18,13:00,2025-04-18T13:00:00Z,Portimonense,Pacos Ferreira,2:0,2:0,2,0,2,H,29,"29,43"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-04-18,10:00,2025-04-18T10:00:00Z,Felgueiras,Leixoes,2:0,4:0,4,0,4,H,38,"38,40,64,77"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-04-18,10:00,2025-04-18T10:00:00Z,Leiria,Benfica B,0:0,1:3,1,3,4,A,55,"55,56,64,88"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-04-19,14:30,2025-04-19T14:30:00Z,FC Porto B,Chaves,0:0,1:2,1,2,3,A,51,"51,78,84"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-04-19,13:00,2025-04-19T13:00:00Z,Academico Viseu,Torreense,1:0,1:2,1,2,3,A,24,"24,77,93"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-04-19,10:00,2025-04-19T10:00:00Z,Penafiel,Feirense,1:2,1:2,1,2,3,A,25,"25,44,53"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-04-20,19:30,2025-04-20T19:30:00Z,Tondela,Vizela,0:1,0:1,0,1,1,A,30,30
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-04-20,14:30,2025-04-20T14:30:00Z,Maritimo,Mafra,0:0,2:0,2,0,2,H,66,"66,94"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-04-20,10:00,2025-04-20T10:00:00Z,Alverca,Oliveirense,1:0,4:0,4,0,4,H,4,"4,64,77,84"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-04-25,17:00,2025-04-25T17:00:00Z,Pacos Ferreira,Leiria,1:1,2:3,2,3,5,A,25,"25,40,54,77,83"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-04-25,14:30,2025-04-25T14:30:00Z,Oliveirense,Academico Viseu,1:0,2:0,2,0,2,H,36,"36,72"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-04-26,10:00,2025-04-26T10:00:00Z,Torreense,Maritimo,2:1,2:2,2,2,4,D,1,"1,7,10,74"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-04-26,13:00,2025-04-26T13:00:00Z,Vizela,Felgueiras,0:1,1:1,1,1,2,D,26,"26,49"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-04-27,13:00,2025-04-27T13:00:00Z,Portimonense,Tondela,0:1,2:2,2,2,4,D,23,"23,46,71,96"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-04-27,10:00,2025-04-27T10:00:00Z,Feirense,FC Porto B,0:0,0:1,0,1,1,A,75,75
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-04-27,14:30,2025-04-27T14:30:00Z,Leixoes,Penafiel,0:1,3:1,3,1,4,H,47,"47,49,56,86"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-04-29,19:00,2025-04-29T19:00:00Z,Chaves,Alverca,0:1,0:2,0,2,2,A,31,"31,52"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-04-30,17:00,2025-04-30T17:00:00Z,Benfica B,Mafra,2:0,5:0,5,0,5,H,4,"4,17,62,66,85"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-05-02,17:00,2025-05-02T17:00:00Z,Leiria,Oliveirense,2:0,5:0,5,0,5,H,21,"21,24,83,87,90"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-05-03,14:30,2025-05-03T14:30:00Z,FC Porto B,Vizela,0:0,0:1,0,1,1,A,52,52
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-05-03,10:00,2025-05-03T10:00:00Z,Academico Viseu,Portimonense,1:1,2:1,2,1,3,H,13,"13,19,59"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-05-04,13:00,2025-05-04T13:00:00Z,Mafra,Leixoes,1:2,1:2,1,2,3,A,5,"5,7,45"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-05-04,10:00,2025-05-04T10:00:00Z,Alverca,Pacos Ferreira,1:0,1:0,1,0,1,H,9,9
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-05-04,14:30,2025-05-04T14:30:00Z,Maritimo,Feirense,0:0,1:1,1,1,2,D,54,"54,66"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-05-04,17:00,2025-05-04T17:00:00Z,Tondela,Chaves,1:0,2:1,2,1,3,H,9,"9,50,91"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-05-04,10:00,2025-05-04T10:00:00Z,Felgueiras,Benfica B,1:1,3:3,3,3,6,D,18,"18,38,50,79,91,95"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-05-05,17:00,2025-05-05T17:00:00Z,Penafiel,Torreense,0:1,0:1,0,1,1,A,36,36
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-05-09,19:15,2025-05-09T19:15:00Z,Feirense,Mafra,0:0,2:1,2,1,3,H,63,"63,66,68"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-05-10,13:00,2025-05-10T13:00:00Z,Oliveirense,Maritimo,1:0,1:1,1,1,2,D,34,"34,51"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-05-10,10:00,2025-05-10T10:00:00Z,Pacos Ferreira,Felgueiras,1:0,1:2,1,2,3,A,32,"32,71,75"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-05-10,17:00,2025-05-10T17:00:00Z,Chaves,Leiria,0:1,0:2,0,2,2,A,11,"11,74"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-05-11,13:00,2025-05-11T13:00:00Z,Vizela,Academico Viseu,1:0,1:1,1,1,2,D,45,"45,90"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-05-11,10:00,2025-05-11T10:00:00Z,Torreense,Leixoes,1:2,3:2,3,2,5,H,12,"12,18,32,51,61"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-05-11,17:00,2025-05-11T17:00:00Z,Portimonense,FC Porto B,0:2,0:3,0,3,3,A,15,"15,27,69"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-05-11,17:00,2025-05-11T17:00:00Z,Benfica B,Penafiel,0:0,1:1,1,1,2,D,51,"51,55"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-05-11,13:00,2025-05-11T13:00:00Z,Tondela,Alverca,1:2,1:2,1,2,3,A,2,"2,10,23"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-05-14,19:15,2025-05-14T19:15:00Z,Leixoes,Feirense,1:0,2:0,2,0,2,H,9,"9,47"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-05-15,17:45,2025-05-15T17:45:00Z,Penafiel,Chaves,0:0,0:0,0,0,0,D,,
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-05-15,19:45,2025-05-15T19:45:00Z,Mafra,Torreense,1:0,2:0,2,0,2,H,48,"48,86"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-05-16,19:30,2025-05-16T19:30:00Z,Maritimo,Vizela,1:1,1:2,1,2,3,A,12,"12,46,71"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-05-16,19:30,2025-05-16T19:30:00Z,Leiria,Tondela,0:0,0:2,0,2,2,A,83,"83,94"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-05-16,19:30,2025-05-16T19:30:00Z,Alverca,Portimonense,1:0,2:1,2,1,3,H,15,"15,63,82"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-05-17,10:00,2025-05-17T10:00:00Z,FC Porto B,Benfica B,0:1,1:4,1,4,5,A,8,"8,48,67,84,93"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-05-17,13:00,2025-05-17T13:00:00Z,Felgueiras,Oliveirense,0:1,2:1,2,1,3,H,37,"37,65,79"
+portugal2,Liga Portugal 2,Portugal,2024-2025,2025-05-17,13:00,2025-05-17T13:00:00Z,Academico Viseu,Pacos Ferreira,0:1,0:1,0,1,1,A,25,25
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-08-09,10:00,2025-08-09T10:00:00Z,Pacos Ferreira,Vizela,1:0,1:2,1,2,3,A,25,"25,55,59"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-08-09,17:00,2025-08-09T17:00:00Z,Portimonense,Penafiel,1:1,2:1,2,1,3,H,9,"9,33,62"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-08-09,13:00,2025-08-09T13:00:00Z,Torreense,Sporting CP B,0:0,0:1,0,1,1,A,89,89
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-08-10,14:30,2025-08-10T14:30:00Z,Leixoes,Felgueiras,2:0,3:0,3,0,3,H,29,"29,44,88"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-08-10,10:00,2025-08-10T10:00:00Z,Chaves,Benfica B,1:1,1:1,1,1,2,D,7,"7,20"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-08-10,17:00,2025-08-10T17:00:00Z,FC Porto B,Feirense,0:0,0:0,0,0,0,D,,
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-08-10,13:00,2025-08-10T13:00:00Z,Maritimo,Lusitania FC,0:0,0:1,0,1,1,A,97,97
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-08-10,17:00,2025-08-10T17:00:00Z,Leiria,Academico Viseu,1:1,3:2,3,2,5,H,35,"35,42,51,81,88"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-08-11,17:00,2025-08-11T17:00:00Z,Oliveirense,SC Farense,1:0,1:1,1,1,2,D,19,"19,90"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-08-15,17:00,2025-08-15T17:00:00Z,Feirense,Portimonense,1:1,4:1,4,1,5,H,12,"12,43,86,96,97"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-08-16,10:00,2025-08-16T10:00:00Z,Felgueiras,Maritimo,0:0,0:1,0,1,1,A,92,92
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-08-16,13:00,2025-08-16T13:00:00Z,Vizela,FC Porto B,2:0,4:0,4,0,4,H,27,"27,44,58,87"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-08-16,14:30,2025-08-16T14:30:00Z,Lusitania FC,Chaves,0:2,2:2,2,2,4,D,23,"23,49,63,74"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-08-16,14:30,2025-08-16T14:30:00Z,Academico Viseu,Pacos Ferreira,0:0,0:0,0,0,0,D,,
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-08-17,17:00,2025-08-17T17:00:00Z,Benfica B,Leixoes,0:1,1:1,1,1,2,D,24,"24,69"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-08-17,10:00,2025-08-17T10:00:00Z,Sporting CP B,Leiria,1:0,1:0,1,0,1,H,49,49
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-08-17,10:00,2025-08-17T10:00:00Z,SC Farense,Torreense,0:1,0:3,0,3,3,A,5,"5,51,78"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-08-17,13:00,2025-08-17T13:00:00Z,Penafiel,Oliveirense,0:0,0:0,0,0,0,D,,
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-08-22,19:15,2025-08-22T19:15:00Z,Chaves,Felgueiras,1:0,1:1,1,1,2,D,14,"14,48"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-08-23,13:00,2025-08-23T13:00:00Z,Pacos Ferreira,Leiria,0:0,0:0,0,0,0,D,,
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-08-23,14:30,2025-08-23T14:30:00Z,Torreense,Academico Viseu,0:1,2:1,2,1,3,H,2,"2,65,78"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-08-23,10:00,2025-08-23T10:00:00Z,Portimonense,Vizela,1:0,1:1,1,1,2,D,2,"2,67"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-08-24,13:00,2025-08-24T13:00:00Z,Leixoes,Penafiel,2:0,3:2,3,2,5,H,21,"21,27,75,85,87"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-08-24,10:00,2025-08-24T10:00:00Z,FC Porto B,SC Farense,0:2,0:2,0,2,2,A,6,"6,17"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-08-24,14:30,2025-08-24T14:30:00Z,Maritimo,Feirense,1:0,1:0,1,0,1,H,11,11
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-08-24,10:00,2025-08-24T10:00:00Z,Oliveirense,Sporting CP B,1:0,1:0,1,0,1,H,47,47
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-08-25,17:00,2025-08-25T17:00:00Z,Lusitania FC,Benfica B,1:1,1:1,1,1,2,D,6,"6,47"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-08-29,17:00,2025-08-29T17:00:00Z,Leiria,Torreense,1:0,1:0,1,0,1,H,9,9
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-08-30,13:00,2025-08-30T13:00:00Z,Felgueiras,Lusitania FC,2:0,3:1,3,1,4,H,20,"20,22,57,84"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-08-30,10:00,2025-08-30T10:00:00Z,Penafiel,Chaves,0:1,0:2,0,2,2,A,6,"6,52"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-08-30,14:30,2025-08-30T14:30:00Z,Feirense,Leixoes,0:0,2:0,2,0,2,H,46,"46,66"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-08-30,17:00,2025-08-30T17:00:00Z,Benfica B,Portimonense,0:1,1:2,1,2,3,A,4,"4,70,72"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-08-31,10:00,2025-08-31T10:00:00Z,SC Farense,Maritimo,0:1,0:2,0,2,2,A,7,"7,64"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-08-31,10:00,2025-08-31T10:00:00Z,Sporting CP B,Pacos Ferreira,1:0,3:0,3,0,3,H,45,"45,55,74"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-08-31,13:00,2025-08-31T13:00:00Z,Academico Viseu,FC Porto B,1:0,2:0,2,0,2,H,44,"44,87"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-08-31,14:30,2025-08-31T14:30:00Z,Vizela,Oliveirense,1:0,1:0,1,0,1,H,27,27
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-09-13,14:30,2025-09-13T14:30:00Z,Leixoes,SC Farense,0:0,0:2,0,2,2,A,72,"72,92"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-09-13,13:00,2025-09-13T13:00:00Z,Lusitania FC,Penafiel,0:0,0:0,0,0,0,D,,
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-09-13,10:00,2025-09-13T10:00:00Z,Felgueiras,Benfica B,1:1,2:1,2,1,3,H,34,"34,44,80"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-09-14,17:00,2025-09-14T17:00:00Z,Chaves,Feirense,0:1,1:1,1,1,2,D,36,"36,75"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-09-14,14:30,2025-09-14T14:30:00Z,FC Porto B,Leiria,1:1,1:2,1,2,3,A,12,"12,26,96"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-09-14,13:00,2025-09-14T13:00:00Z,Maritimo,Vizela,0:1,1:1,1,1,2,D,39,"39,76"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-09-14,10:00,2025-09-14T10:00:00Z,Portimonense,Sporting CP B,1:0,1:2,1,2,3,A,16,"16,80,88"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-09-14,14:30,2025-09-14T14:30:00Z,Torreense,Pacos Ferreira,0:0,0:0,0,0,0,D,,
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-09-15,19:15,2025-09-15T19:15:00Z,Oliveirense,Academico Viseu,1:0,2:2,2,2,4,D,46,"46,47,69,79"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-09-26,17:00,2025-09-26T17:00:00Z,Vizela,Leixoes,0:0,2:0,2,0,2,H,71,"71,90"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-09-27,13:00,2025-09-27T13:00:00Z,Academico Viseu,Portimonense,1:2,2:3,2,3,5,A,7,"7,18,29,68,91"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-09-27,10:00,2025-09-27T10:00:00Z,Benfica B,Torreense,0:1,3:3,3,3,6,D,47,"47,58,60,76,89,92"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-09-27,10:00,2025-09-27T10:00:00Z,Penafiel,Felgueiras,0:0,2:0,2,0,2,H,66,"66,90"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-09-27,10:00,2025-09-27T10:00:00Z,Sporting CP B,Maritimo,0:0,0:1,0,1,1,A,86,86
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-09-28,10:00,2025-09-28T10:00:00Z,Feirense,Lusitania FC,0:1,1:2,1,2,3,A,42,"42,62,84"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-09-28,13:00,2025-09-28T13:00:00Z,SC Farense,Chaves,0:0,0:2,0,2,2,A,61,"61,74"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-09-29,17:00,2025-09-29T17:00:00Z,Pacos Ferreira,FC Porto B,2:1,2:2,2,2,4,D,14,"14,38,47,54"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-10-03,17:00,2025-10-03T17:00:00Z,Maritimo,Academico Viseu,0:0,2:2,2,2,4,D,56,"56,59,63,97"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-10-04,13:00,2025-10-04T13:00:00Z,Chaves,Vizela,0:0,1:0,1,0,1,H,65,65
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-10-04,14:30,2025-10-04T14:30:00Z,Portimonense,Leiria,1:0,1:1,1,1,2,D,14,"14,85"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-10-04,10:00,2025-10-04T10:00:00Z,Lusitania FC,SC Farense,1:2,1:2,1,2,3,A,7,"7,14,37"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-10-05,10:00,2025-10-05T10:00:00Z,Oliveirense,Pacos Ferreira,1:0,2:2,2,2,4,D,3,"3,67,82,92"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-10-05,17:00,2025-10-05T17:00:00Z,Benfica B,Penafiel,0:0,0:2,0,2,2,A,69,"69,73"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-10-05,10:00,2025-10-05T10:00:00Z,FC Porto B,Torreense,2:0,2:3,2,3,5,A,12,"12,50,63,70,73"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-10-05,14:30,2025-10-05T14:30:00Z,Leixoes,Sporting CP B,0:2,0:4,0,4,4,A,20,"20,24,48,57"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-10-05,13:00,2025-10-05T13:00:00Z,Felgueiras,Feirense,1:0,2:0,2,0,2,H,35,"35,99"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-10-11,14:30,2025-10-11T14:30:00Z,Leiria,Oliveirense,0:0,0:0,0,0,0,D,,
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-10-19,10:00,2025-10-19T10:00:00Z,FC Porto B,Maritimo,1:0,1:0,1,0,1,H,14,14
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-10-19,14:30,2025-10-19T14:30:00Z,Penafiel,Feirense,1:2,1:2,1,2,3,A,8,"8,18,41"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-10-24,19:45,2025-10-24T19:45:00Z,Vizela,Felgueiras,0:0,2:2,2,2,4,D,52,"52,77,85,89"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-10-24,17:45,2025-10-24T17:45:00Z,Torreense,Oliveirense,0:1,3:2,3,2,5,H,17,"17,53,81,91,95"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-10-25,10:00,2025-10-25T10:00:00Z,Sporting CP B,Lusitania FC,2:0,4:0,4,0,4,H,41,"41,54,54,66"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-10-25,13:00,2025-10-25T13:00:00Z,Pacos Ferreira,Portimonense,1:0,4:1,4,1,5,H,19,"19,68,81,88,96"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-10-25,10:00,2025-10-25T10:00:00Z,Leiria,Leixoes,0:1,1:3,1,3,4,A,20,"20,60,63,71"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-10-25,14:30,2025-10-25T14:30:00Z,Feirense,Benfica B,0:0,0:2,0,2,2,A,67,"67,83"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-10-25,14:30,2025-10-25T14:30:00Z,Academico Viseu,Chaves,0:0,1:0,1,0,1,H,92,92
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-10-26,11:00,2025-10-26T11:00:00Z,SC Farense,Penafiel,0:0,0:0,0,0,0,D,,
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-10-29,17:15,2025-10-29T17:15:00Z,Lusitania FC,Vizela,0:1,1:1,1,1,2,D,35,"35,55"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-10-29,19:15,2025-10-29T19:15:00Z,Oliveirense,FC Porto B,1:0,1:0,1,0,1,H,44,44
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-10-30,20:15,2025-10-30T20:15:00Z,Maritimo,Leiria,1:0,1:3,1,3,4,A,11,"11,72,76,88"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-10-30,18:00,2025-10-30T18:00:00Z,Portimonense,Torreense,0:0,0:1,0,1,1,A,73,73
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-10-30,20:15,2025-10-30T20:15:00Z,Leixoes,Academico Viseu,0:2,1:5,1,5,6,A,7,"7,25,50,66,73,93"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-10-30,18:00,2025-10-30T18:00:00Z,Benfica B,Pacos Ferreira,2:0,2:1,2,1,3,H,27,"27,48,57"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-11-01,11:00,2025-11-01T11:00:00Z,Sporting CP B,Feirense,2:1,3:2,3,2,5,H,14,"14,37,47,49,77"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-11-02,15:30,2025-11-02T15:30:00Z,SC Farense,Benfica B,0:3,4:3,4,3,7,H,25,"25,29,33,63,73,78,88"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-11-02,11:00,2025-11-02T11:00:00Z,Vizela,Penafiel,0:0,1:3,1,3,4,A,51,"51,64,81,91"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-11-03,20:00,2025-11-03T20:00:00Z,Leiria,Chaves,0:1,2:1,2,1,3,H,29,"29,53,89"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-11-03,18:00,2025-11-03T18:00:00Z,Oliveirense,Maritimo,0:1,0:2,0,2,2,A,18,"18,70"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-11-03,18:00,2025-11-03T18:00:00Z,Pacos Ferreira,Leixoes,1:0,3:1,3,1,4,H,44,"44,56,64,97"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-11-04,18:00,2025-11-04T18:00:00Z,Academico Viseu,Lusitania FC,1:2,3:2,3,2,5,H,13,"13,19,30,62,85"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-11-04,16:00,2025-11-04T16:00:00Z,Torreense,Felgueiras,1:0,2:0,2,0,2,H,31,"31,89"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-11-07,18:00,2025-11-07T18:00:00Z,Feirense,SC Farense,0:0,0:0,0,0,0,D,,
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-11-08,11:00,2025-11-08T11:00:00Z,Penafiel,Sporting CP B,1:0,1:1,1,1,2,D,34,"34,52"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-11-08,14:00,2025-11-08T14:00:00Z,Portimonense,Oliveirense,0:0,1:1,1,1,2,D,61,"61,98"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-11-08,18:00,2025-11-08T18:00:00Z,Chaves,FC Porto B,0:1,0:1,0,1,1,A,41,41
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-11-08,18:00,2025-11-08T18:00:00Z,Benfica B,Vizela,1:1,1:2,1,2,3,A,21,"21,30,72"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-11-09,11:00,2025-11-09T11:00:00Z,Leixoes,Torreense,0:0,1:0,1,0,1,H,69,69
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-11-09,14:00,2025-11-09T14:00:00Z,Felgueiras,Academico Viseu,0:2,1:3,1,3,4,A,12,"12,46,57,95"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-11-09,20:30,2025-11-09T20:30:00Z,Lusitania FC,Leiria,1:1,1:1,1,1,2,D,2,"2,11"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-11-09,15:30,2025-11-09T15:30:00Z,Maritimo,Pacos Ferreira,2:0,2:0,2,0,2,H,27,"27,44"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-11-16,18:00,2025-11-16T18:00:00Z,Leixoes,Chaves,0:1,0:1,0,1,1,A,4,4
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-11-16,11:00,2025-11-16T11:00:00Z,Felgueiras,SC Farense,0:0,1:1,1,1,2,D,55,"55,85"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-11-23,11:00,2025-11-23T11:00:00Z,Chaves,Sporting CP B,0:0,0:0,0,0,0,D,,
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-11-23,14:00,2025-11-23T14:00:00Z,Maritimo,Penafiel,1:1,2:1,2,1,3,H,5,"5,44,52"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-11-23,11:00,2025-11-23T11:00:00Z,FC Porto B,Portimonense,0:0,1:0,1,0,1,H,47,47
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-11-29,11:00,2025-11-29T11:00:00Z,Academico Viseu,Penafiel,0:0,2:0,2,0,2,H,63,"63,82"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-11-29,14:00,2025-11-29T14:00:00Z,Oliveirense,Leixoes,0:0,2:0,2,0,2,H,50,"50,70"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-11-30,15:30,2025-11-30T15:30:00Z,Leiria,Benfica B,1:1,2:2,2,2,4,D,36,"36,52,55,58"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-11-30,11:00,2025-11-30T11:00:00Z,FC Porto B,Lusitania FC,0:0,1:2,1,2,3,A,54,"54,60,85"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-11-30,15:30,2025-11-30T15:30:00Z,Sporting CP B,SC Farense,2:0,3:1,3,1,4,H,18,"18,48,76,94"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-11-30,11:00,2025-11-30T11:00:00Z,Torreense,Chaves,0:1,0:2,0,2,2,A,47,"47,88"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-11-30,14:00,2025-11-30T14:00:00Z,Portimonense,Maritimo,0:1,0:2,0,2,2,A,28,"28,64"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-12-01,18:00,2025-12-01T18:00:00Z,Vizela,Feirense,0:1,1:1,1,1,2,D,4,"4,54"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-12-01,14:00,2025-12-01T14:00:00Z,Pacos Ferreira,Felgueiras,0:1,1:1,1,1,2,D,30,"30,63"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-12-05,18:00,2025-12-05T18:00:00Z,Penafiel,Leiria,0:0,1:0,1,0,1,H,93,93
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-12-06,18:00,2025-12-06T18:00:00Z,Leixoes,FC Porto B,1:2,2:4,2,4,6,A,26,"26,30,53,54,62,68"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-12-06,11:00,2025-12-06T11:00:00Z,Felgueiras,Sporting CP B,0:0,0:2,0,2,2,A,46,"46,96"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-12-06,14:00,2025-12-06T14:00:00Z,Maritimo,Torreense,1:0,2:0,2,0,2,H,27,"27,84"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-12-06,18:00,2025-12-06T18:00:00Z,Benfica B,Oliveirense,1:0,2:0,2,0,2,H,41,"41,55"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-12-07,15:30,2025-12-07T15:30:00Z,Chaves,Pacos Ferreira,1:0,2:0,2,0,2,H,29,"29,90"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-12-07,14:00,2025-12-07T14:00:00Z,Feirense,Academico Viseu,0:0,0:0,0,0,0,D,,
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-12-07,11:00,2025-12-07T11:00:00Z,Lusitania FC,Portimonense,1:0,3:2,3,2,5,H,39,"39,48,66,98,103"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-12-08,15:30,2025-12-08T15:30:00Z,SC Farense,Vizela,1:0,2:0,2,0,2,H,11,"11,73"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-12-12,20:15,2025-12-12T20:15:00Z,Torreense,Feirense,1:1,2:3,2,3,5,A,22,"22,41,52,70,96"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-12-12,18:00,2025-12-12T18:00:00Z,FC Porto B,Penafiel,1:0,1:0,1,0,1,H,40,40
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-12-12,18:00,2025-12-12T18:00:00Z,Oliveirense,Chaves,1:1,2:3,2,3,5,A,9,"9,47,49,54,73"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-12-13,14:00,2025-12-13T14:00:00Z,Academico Viseu,SC Farense,1:0,3:0,3,0,3,H,40,"40,73,80"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-12-13,11:00,2025-12-13T11:00:00Z,Leiria,Felgueiras,2:1,2:3,2,3,5,A,32,"32,41,48,72,98"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-12-14,11:00,2025-12-14T11:00:00Z,Portimonense,Leixoes,1:0,1:2,1,2,3,A,44,"44,64,92"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-12-14,11:00,2025-12-14T11:00:00Z,Sporting CP B,Vizela,0:1,0:1,0,1,1,A,12,12
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-12-14,18:00,2025-12-14T18:00:00Z,Pacos Ferreira,Lusitania FC,1:3,1:5,1,5,6,A,18,"18,27,32,44,47,86"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-12-16,17:00,2025-12-16T17:00:00Z,Maritimo,Benfica B,1:1,1:1,1,1,2,D,37,"37,41"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-12-20,14:00,2025-12-20T14:00:00Z,Chaves,Portimonense,0:0,0:1,0,1,1,A,48,48
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-12-20,15:30,2025-12-20T15:30:00Z,Vizela,Academico Viseu,0:0,0:0,0,0,0,D,,
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-12-20,15:30,2025-12-20T15:30:00Z,Feirense,Pacos Ferreira,0:0,0:1,0,1,1,A,90,90
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-12-21,15:30,2025-12-21T15:30:00Z,SC Farense,Leiria,0:0,0:1,0,1,1,A,70,70
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-12-21,18:00,2025-12-21T18:00:00Z,Penafiel,Torreense,0:0,1:0,1,0,1,H,96,96
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-12-21,11:00,2025-12-21T11:00:00Z,Felgueiras,FC Porto B,1:0,2:0,2,0,2,H,44,"44,90"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-12-21,14:00,2025-12-21T14:00:00Z,Leixoes,Maritimo,1:3,1:4,1,4,5,A,4,"4,10,11,31,73"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-12-22,20:45,2025-12-22T20:45:00Z,Lusitania FC,Oliveirense,0:0,0:1,0,1,1,A,75,75
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-12-22,18:00,2025-12-22T18:00:00Z,Benfica B,Sporting CP B,1:0,1:0,1,0,1,H,34,34
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-12-28,11:00,2025-12-28T11:00:00Z,Academico Viseu,Benfica B,0:1,1:2,1,2,3,A,36,"36,57,85"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-12-28,14:00,2025-12-28T14:00:00Z,Pacos Ferreira,SC Farense,0:0,0:0,0,0,0,D,,
+portugal2,Liga Portugal 2,Portugal,2025-2026,2025-12-30,20:15,2025-12-30T20:15:00Z,Torreense,Lusitania FC,0:1,0:1,0,1,1,A,39,39
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-01-03,14:00,2026-01-03T14:00:00Z,Felgueiras,Oliveirense,0:0,1:0,1,0,1,H,57,57
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-01-03,11:00,2026-01-03T11:00:00Z,Feirense,Leiria,1:1,2:2,2,2,4,D,5,"5,46,60,69"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-01-03,20:30,2026-01-03T20:30:00Z,SC Farense,Portimonense,0:0,0:1,0,1,1,A,59,59
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-01-04,11:00,2026-01-04T11:00:00Z,Penafiel,Pacos Ferreira,1:1,1:2,1,2,3,A,13,"13,26,54"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-01-04,11:00,2026-01-04T11:00:00Z,Sporting CP B,Academico Viseu,1:1,1:2,1,2,3,A,8,"8,14,70"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-01-05,20:15,2026-01-05T20:15:00Z,Vizela,Torreense,0:0,0:1,0,1,1,A,88,88
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-01-05,18:00,2026-01-05T18:00:00Z,Benfica B,FC Porto B,0:0,1:1,1,1,2,D,58,"58,74"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-01-08,20:15,2026-01-08T20:15:00Z,Lusitania FC,Leixoes,0:1,2:2,2,2,4,D,39,"39,54,81,99"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-01-11,18:00,2026-01-11T18:00:00Z,Oliveirense,Feirense,2:1,3:4,3,4,7,A,1,"1,40,50,57,82,93,100"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-01-11,15:30,2026-01-11T15:30:00Z,FC Porto B,Sporting CP B,0:1,2:1,2,1,3,H,27,"27,51,55"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-01-11,11:00,2026-01-11T11:00:00Z,Portimonense,Felgueiras,0:0,0:0,0,0,0,D,,
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-01-11,14:00,2026-01-11T14:00:00Z,Chaves,Maritimo,2:1,2:3,2,3,5,A,1,"1,16,27,75,95"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-01-15,20:15,2026-01-15T20:15:00Z,Vizela,Pacos Ferreira,0:0,3:0,3,0,3,H,51,"51,67,79"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-01-16,18:00,2026-01-16T18:00:00Z,Academico Viseu,Leiria,0:0,2:0,2,0,2,H,46,"46,92"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-01-17,11:00,2026-01-17T11:00:00Z,Felgueiras,Leixoes,0:1,0:1,0,1,1,A,21,21
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-01-17,14:00,2026-01-17T14:00:00Z,Penafiel,Portimonense,0:1,0:2,0,2,2,A,54,"54,85"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-01-17,18:00,2026-01-17T18:00:00Z,Benfica B,Chaves,0:0,1:0,1,0,1,H,94,94
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-01-17,11:00,2026-01-17T11:00:00Z,SC Farense,Oliveirense,0:0,0:0,0,0,0,D,,
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-01-18,14:00,2026-01-18T14:00:00Z,Lusitania FC,Maritimo,0:2,0:4,0,4,4,A,3,"3,11,48,59"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-01-19,18:00,2026-01-19T18:00:00Z,Sporting CP B,Torreense,0:1,1:2,1,2,3,A,43,"43,56,90"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-01-19,18:00,2026-01-19T18:00:00Z,Feirense,FC Porto B,1:0,2:1,2,1,3,H,32,"32,75,84"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-01-21,18:00,2026-01-21T18:00:00Z,Leiria,Vizela,1:0,2:2,2,2,4,D,17,"17,60,73,77"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-01-23,18:00,2026-01-23T18:00:00Z,Pacos Ferreira,Academico Viseu,0:0,2:1,2,1,3,H,50,"50,101,103"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-01-24,14:00,2026-01-24T14:00:00Z,Maritimo,Felgueiras,1:0,1:1,1,1,2,D,10,"10,62"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-01-24,11:00,2026-01-24T11:00:00Z,Chaves,Lusitania FC,1:1,2:2,2,2,4,D,17,"17,44,70,81"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-01-24,15:30,2026-01-24T15:30:00Z,Leixoes,Benfica B,0:0,0:0,0,0,0,D,,
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-01-25,14:00,2026-01-25T14:00:00Z,Torreense,SC Farense,1:0,2:1,2,1,3,H,29,"29,54,70"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-01-25,11:00,2026-01-25T11:00:00Z,FC Porto B,Vizela,0:0,1:0,1,0,1,H,75,75
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-01-25,11:00,2026-01-25T11:00:00Z,Portimonense,Feirense,0:0,0:1,0,1,1,A,78,78
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-01-25,15:30,2026-01-25T15:30:00Z,Oliveirense,Penafiel,1:0,2:1,2,1,3,H,9,"9,65,80"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-01-26,18:00,2026-01-26T18:00:00Z,Leiria,Sporting CP B,2:1,3:1,3,1,4,H,8,"8,11,18,71"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-01-29,18:00,2026-01-29T18:00:00Z,Benfica B,Lusitania FC,0:0,1:2,1,2,3,A,79,"79,86,98"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-01-30,18:45,2026-01-30T18:45:00Z,Penafiel,Leixoes,0:0,0:0,0,0,0,D,,
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-01-31,14:00,2026-01-31T14:00:00Z,Academico Viseu,Torreense,1:0,1:0,1,0,1,H,32,32
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-01-31,11:00,2026-01-31T11:00:00Z,Felgueiras,Chaves,1:0,1:0,1,0,1,H,40,40
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-01-31,18:00,2026-01-31T18:00:00Z,SC Farense,FC Porto B,1:2,2:3,2,3,5,A,21,"21,36,38,67,81"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-01-31,20:30,2026-01-31T20:30:00Z,Vizela,Portimonense,1:0,1:1,1,1,2,D,41,"41,52"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-02-01,11:00,2026-02-01T11:00:00Z,Sporting CP B,Oliveirense,1:0,2:0,2,0,2,H,34,"34,88"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-02-01,14:00,2026-02-01T14:00:00Z,Feirense,Maritimo,0:0,1:1,1,1,2,D,73,"73,90"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-02-06,20:15,2026-02-06T20:15:00Z,Chaves,Penafiel,0:0,0:1,0,1,1,A,54,54
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-02-06,18:00,2026-02-06T18:00:00Z,FC Porto B,Academico Viseu,1:1,3:1,3,1,4,H,28,"28,44,51,56"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-02-07,18:00,2026-02-07T18:00:00Z,Leixoes,Feirense,1:0,2:1,2,1,3,H,25,"25,57,75"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-02-07,11:00,2026-02-07T11:00:00Z,Lusitania FC,Felgueiras,0:1,2:1,2,1,3,H,10,"10,73,94"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-02-07,14:00,2026-02-07T14:00:00Z,Maritimo,SC Farense,0:0,0:1,0,1,1,A,92,92
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-02-07,15:30,2026-02-07T15:30:00Z,Oliveirense,Vizela,2:0,3:0,3,0,3,H,11,"11,37,72"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-02-08,15:30,2026-02-08T15:30:00Z,Torreense,Leiria,1:1,3:1,3,1,4,H,10,"10,39,64,96"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-02-09,18:00,2026-02-09T18:00:00Z,Portimonense,Benfica B,0:0,1:1,1,1,2,D,64,"64,77"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-02-10,20:15,2026-02-10T20:15:00Z,Pacos Ferreira,Sporting CP B,0:3,0:3,0,3,3,A,15,"15,24,48"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-02-14,11:00,2026-02-14T11:00:00Z,Feirense,Chaves,0:0,1:0,1,0,1,H,53,53
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-02-14,14:00,2026-02-14T14:00:00Z,Academico Viseu,Oliveirense,1:1,4:1,4,1,5,H,31,"31,50,66,87,93"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-02-14,18:00,2026-02-14T18:00:00Z,Benfica B,Felgueiras,2:0,4:2,4,2,6,H,5,"5,42,46,54,67,84"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-02-14,15:30,2026-02-14T15:30:00Z,SC Farense,Leixoes,1:1,1:2,1,2,3,A,1,"1,20,49"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-02-15,18:00,2026-02-15T18:00:00Z,Leiria,FC Porto B,1:0,2:2,2,2,4,D,45,"45,48,65,96"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-02-15,11:00,2026-02-15T11:00:00Z,Vizela,Maritimo,0:0,0:3,0,3,3,A,49,"49,79,81"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-02-15,11:00,2026-02-15T11:00:00Z,Pacos Ferreira,Torreense,0:0,0:0,0,0,0,D,,
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-02-15,11:00,2026-02-15T11:00:00Z,Sporting CP B,Portimonense,1:2,4:3,4,3,7,H,9,"9,35,40,49,71,81,94"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-02-16,18:00,2026-02-16T18:00:00Z,Penafiel,Lusitania FC,1:0,2:0,2,0,2,H,31,"31,50"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-02-20,18:45,2026-02-20T18:45:00Z,Leixoes,Vizela,0:0,1:2,1,2,3,A,59,"59,63,86"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-02-21,11:00,2026-02-21T11:00:00Z,Torreense,Benfica B,1:0,1:0,1,0,1,H,3,3
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-02-21,14:00,2026-02-21T14:00:00Z,Maritimo,Sporting CP B,0:0,1:0,1,0,1,H,77,77
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-02-21,18:00,2026-02-21T18:00:00Z,Oliveirense,Leiria,0:1,2:4,2,4,6,A,25,"25,58,60,78,87,92"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-02-22,15:30,2026-02-22T15:30:00Z,Portimonense,Academico Viseu,0:0,0:1,0,1,1,A,85,85
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-02-22,11:00,2026-02-22T11:00:00Z,Felgueiras,Penafiel,0:0,0:0,0,0,0,D,,
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-02-22,18:00,2026-02-22T18:00:00Z,Lusitania FC,Feirense,0:0,1:0,1,0,1,H,77,77
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-02-22,14:00,2026-02-22T14:00:00Z,Chaves,SC Farense,1:0,2:0,2,0,2,H,16,"16,49"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-02-23,20:15,2026-02-23T20:15:00Z,FC Porto B,Pacos Ferreira,1:0,1:0,1,0,1,H,1,1
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-02-28,11:00,2026-02-28T11:00:00Z,Sporting CP B,Leixoes,0:1,0:1,0,1,1,A,18,18
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-02-28,15:30,2026-02-28T15:30:00Z,Vizela,Chaves,1:0,3:2,3,2,5,H,41,"41,52,69,76,86"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-02-28,18:00,2026-02-28T18:00:00Z,Leiria,Portimonense,0:0,1:0,1,0,1,H,49,49
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-02-28,14:00,2026-02-28T14:00:00Z,Torreense,FC Porto B,0:1,0:3,0,3,3,A,14,"14,65,92"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-03-01,18:00,2026-03-01T18:00:00Z,Penafiel,Benfica B,0:1,1:1,1,1,2,D,37,"37,66"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-03-01,15:30,2026-03-01T15:30:00Z,Pacos Ferreira,Oliveirense,0:0,0:0,0,0,0,D,,
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-03-01,11:00,2026-03-01T11:00:00Z,SC Farense,Lusitania FC,1:0,2:1,2,1,3,H,13,"13,80,88"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-03-01,14:00,2026-03-01T14:00:00Z,Academico Viseu,Maritimo,1:0,3:1,3,1,4,H,40,"40,71,95,99"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-03-02,18:00,2026-03-02T18:00:00Z,Feirense,Felgueiras,0:0,0:0,0,0,0,D,,
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-03-06,18:00,2026-03-06T18:00:00Z,Chaves,Academico Viseu,0:0,1:0,1,0,1,H,78,78
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-03-07,15:30,2026-03-07T15:30:00Z,Penafiel,SC Farense,0:0,1:1,1,1,2,D,72,"72,96"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-03-07,14:00,2026-03-07T14:00:00Z,Portimonense,Pacos Ferreira,2:0,2:3,2,3,5,A,19,"19,43,46,53,70"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-03-07,11:00,2026-03-07T11:00:00Z,Oliveirense,Torreense,0:2,0:3,0,3,3,A,19,"19,27,83"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-03-08,14:00,2026-03-08T14:00:00Z,Leixoes,Leiria,0:3,1:4,1,4,5,A,11,"11,17,20,57,69"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-03-08,11:00,2026-03-08T11:00:00Z,Felgueiras,Vizela,0:0,0:1,0,1,1,A,64,64
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-03-08,18:00,2026-03-08T18:00:00Z,Lusitania FC,Sporting CP B,1:0,1:0,1,0,1,H,7,7
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-03-08,15:30,2026-03-08T15:30:00Z,Maritimo,FC Porto B,1:0,2:1,2,1,3,H,36,"36,59,95"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-03-09,18:00,2026-03-09T18:00:00Z,Benfica B,Feirense,1:0,3:0,3,0,3,H,47,"47,72,95"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-03-13,18:00,2026-03-13T18:00:00Z,SC Farense,Felgueiras,0:0,0:0,0,0,0,D,,
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-03-13,18:00,2026-03-13T18:00:00Z,Sporting CP B,Chaves,0:0,0:1,0,1,1,A,76,76
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-03-14,11:00,2026-03-14T11:00:00Z,Academico Viseu,Leixoes,1:1,3:1,3,1,4,H,19,"19,44,48,75"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-03-14,14:00,2026-03-14T14:00:00Z,Pacos Ferreira,Benfica B,0:0,1:0,1,0,1,H,71,71
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-03-15,14:00,2026-03-15T14:00:00Z,Leiria,Maritimo,1:2,1:2,1,2,3,A,24,"24,31,41"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-03-15,18:00,2026-03-15T18:00:00Z,Feirense,Penafiel,1:0,1:0,1,0,1,H,2,2
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-03-15,11:00,2026-03-15T11:00:00Z,Vizela,Lusitania FC,2:1,4:3,4,3,7,H,7,"7,11,28,54,56,66,81"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-03-16,20:15,2026-03-16T20:15:00Z,Torreense,Portimonense,1:0,1:0,1,0,1,H,42,42
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-03-16,18:45,2026-03-16T18:45:00Z,FC Porto B,Oliveirense,0:0,0:0,0,0,0,D,,
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-03-20,18:00,2026-03-20T18:00:00Z,Chaves,Leiria,0:0,0:2,0,2,2,A,56,"56,80"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-03-21,15:30,2026-03-21T15:30:00Z,Maritimo,Oliveirense,0:0,1:0,1,0,1,H,65,65
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-03-21,18:00,2026-03-21T18:00:00Z,Portimonense,FC Porto B,1:1,2:1,2,1,3,H,12,"12,16,92"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-03-21,11:00,2026-03-21T11:00:00Z,Lusitania FC,Academico Viseu,0:1,0:3,0,3,3,A,33,"33,60,71"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-03-21,14:00,2026-03-21T14:00:00Z,Penafiel,Vizela,0:0,0:1,0,1,1,A,57,57
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-03-22,11:00,2026-03-22T11:00:00Z,Felgueiras,Torreense,0:1,0:3,0,3,3,A,30,"30,64,81"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-03-22,15:30,2026-03-22T15:30:00Z,Leixoes,Pacos Ferreira,1:2,3:2,3,2,5,H,27,"27,34,45,51,86"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-03-22,18:00,2026-03-22T18:00:00Z,Benfica B,SC Farense,0:0,1:0,1,0,1,H,65,65
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-03-22,14:00,2026-03-22T14:00:00Z,Feirense,Sporting CP B,1:1,1:2,1,2,3,A,5,"5,33,86"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-03-29,14:30,2026-03-29T14:30:00Z,Leiria,Pacos Ferreira,1:0,2:0,2,0,2,H,22,"22,50"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-04-03,14:30,2026-04-03T14:30:00Z,Oliveirense,Portimonense,0:0,1:2,1,2,3,A,58,"58,76,93"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-04-04,13:00,2026-04-04T13:00:00Z,Pacos Ferreira,Maritimo,0:0,0:0,0,0,0,D,,
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-04-04,17:00,2026-04-04T17:00:00Z,Academico Viseu,Felgueiras,0:1,0:1,0,1,1,A,20,20
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-04-04,10:00,2026-04-04T10:00:00Z,Sporting CP B,Penafiel,1:0,1:2,1,2,3,A,21,"21,77,97"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-04-04,10:00,2026-04-04T10:00:00Z,SC Farense,Feirense,0:0,0:1,0,1,1,A,72,72
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-04-05,17:00,2026-04-05T17:00:00Z,Leiria,Lusitania FC,0:0,0:0,0,0,0,D,,
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-04-06,17:00,2026-04-06T17:00:00Z,Torreense,Leixoes,0:0,1:1,1,1,2,D,55,"55,63"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-04-06,17:00,2026-04-06T17:00:00Z,FC Porto B,Chaves,2:0,3:0,3,0,3,H,16,"16,37,87"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-04-07,17:00,2026-04-07T17:00:00Z,Vizela,Benfica B,0:2,1:2,1,2,3,A,3,"3,27,53"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-04-10,17:45,2026-04-10T17:45:00Z,Felgueiras,Pacos Ferreira,0:0,0:0,0,0,0,D,,
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-04-11,17:00,2026-04-11T17:00:00Z,Benfica B,Leiria,0:1,2:2,2,2,4,D,46,"46,55,71,84"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-04-11,10:00,2026-04-11T10:00:00Z,Penafiel,Academico Viseu,3:1,4:3,4,3,7,H,10,"10,16,22,32,60,64,85"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-04-11,13:00,2026-04-11T13:00:00Z,SC Farense,Sporting CP B,2:0,2:1,2,1,3,H,6,"6,46,72"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-04-11,17:00,2026-04-11T17:00:00Z,Chaves,Torreense,0:0,2:0,2,0,2,H,50,"50,68"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-04-12,14:30,2026-04-12T14:30:00Z,Leixoes,Oliveirense,1:0,2:0,2,0,2,H,13,"13,55"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-04-12,13:00,2026-04-12T13:00:00Z,Maritimo,Portimonense,0:0,1:0,1,0,1,H,101,101
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-04-12,10:00,2026-04-12T10:00:00Z,Feirense,Vizela,1:0,1:0,1,0,1,H,33,33
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-04-13,17:00,2026-04-13T17:00:00Z,Lusitania FC,FC Porto B,0:0,1:1,1,1,2,D,62,"62,90"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-04-17,17:45,2026-04-17T17:45:00Z,Academico Viseu,Feirense,1:0,3:0,3,0,3,H,20,"20,49,73"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-04-18,10:00,2026-04-18T10:00:00Z,Pacos Ferreira,Chaves,3:3,4:3,4,3,7,H,10,"10,21,24,28,30,39,61"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-04-18,17:00,2026-04-18T17:00:00Z,Torreense,Maritimo,0:0,1:0,1,0,1,H,91,91
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-04-18,13:00,2026-04-18T13:00:00Z,Leiria,Penafiel,2:1,4:2,4,2,6,H,28,"28,41,47,53,64,93"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-04-19,13:00,2026-04-19T13:00:00Z,Vizela,SC Farense,0:1,0:2,0,2,2,A,31,"31,92"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-04-19,10:00,2026-04-19T10:00:00Z,Portimonense,Lusitania FC,0:0,3:2,3,2,5,H,58,"58,61,67,93,102"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-04-20,17:45,2026-04-20T17:45:00Z,Sporting CP B,Felgueiras,0:0,0:1,0,1,1,A,62,62
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-04-20,17:45,2026-04-20T17:45:00Z,FC Porto B,Leixoes,0:3,0:3,0,3,3,A,18,"18,27,34"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-04-22,17:00,2026-04-22T17:00:00Z,Oliveirense,Benfica B,1:0,3:0,3,0,3,H,44,"44,60,77"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-04-25,10:00,2026-04-25T10:00:00Z,Leixoes,Portimonense,0:0,2:0,2,0,2,H,80,"80,96"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-04-25,17:00,2026-04-25T17:00:00Z,Felgueiras,Leiria,1:1,2:1,2,1,3,H,13,"13,40,75"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-04-25,13:00,2026-04-25T13:00:00Z,SC Farense,Academico Viseu,0:0,0:0,0,0,0,D,,
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-04-26,10:00,2026-04-26T10:00:00Z,Lusitania FC,Pacos Ferreira,1:0,2:0,2,0,2,H,17,"17,86"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-04-26,13:00,2026-04-26T13:00:00Z,Vizela,Sporting CP B,1:0,1:0,1,0,1,H,10,10
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-04-26,17:00,2026-04-26T17:00:00Z,Benfica B,Maritimo,0:2,1:2,1,2,3,A,16,"16,47,48"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-04-26,14:30,2026-04-26T14:30:00Z,Penafiel,FC Porto B,1:0,3:0,3,0,3,H,49,"49,77,79"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-04-27,17:00,2026-04-27T17:00:00Z,Chaves,Oliveirense,0:0,2:1,2,1,3,H,47,"47,63,88"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-04-28,17:00,2026-04-28T17:00:00Z,Feirense,Torreense,0:0,0:0,0,0,0,D,,
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-05-01,19:30,2026-05-01T19:30:00Z,Sporting CP B,Benfica B,0:0,0:1,0,1,1,A,62,62
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-05-01,14:30,2026-05-01T14:30:00Z,Maritimo,Leixoes,2:1,3:2,3,2,5,H,10,"10,18,22,51,82"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-05-02,13:00,2026-05-02T13:00:00Z,Academico Viseu,Vizela,0:0,0:0,0,0,0,D,,
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-05-02,10:00,2026-05-02T10:00:00Z,Oliveirense,Lusitania FC,0:0,0:0,0,0,0,D,,
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-05-03,13:00,2026-05-03T13:00:00Z,Pacos Ferreira,Feirense,1:2,1:2,1,2,3,A,6,"6,10,26"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-05-03,14:30,2026-05-03T14:30:00Z,Leiria,SC Farense,0:1,0:3,0,3,3,A,40,"40,60,100"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-05-03,10:00,2026-05-03T10:00:00Z,Portimonense,Chaves,2:2,3:2,3,2,5,H,7,"7,11,21,25,95"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-05-04,17:00,2026-05-04T17:00:00Z,Torreense,Penafiel,3:2,3:2,3,2,5,H,14,"14,21,34,37,45"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-05-04,17:00,2026-05-04T17:00:00Z,FC Porto B,Felgueiras,1:0,1:0,1,0,1,H,43,43
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-05-09,14:30,2026-05-09T14:30:00Z,SC Farense,Pacos Ferreira,0:0,1:1,1,1,2,D,68,"68,84"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-05-09,14:30,2026-05-09T14:30:00Z,Chaves,Leixoes,1:1,1:2,1,2,3,A,21,"21,32,69"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-05-09,14:30,2026-05-09T14:30:00Z,Felgueiras,Portimonense,1:1,1:1,1,1,2,D,11,"11,41"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-05-09,14:30,2026-05-09T14:30:00Z,Feirense,Oliveirense,1:0,1:2,1,2,3,A,25,"25,75,84"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-05-09,19:30,2026-05-09T19:30:00Z,Lusitania FC,Torreense,1:0,1:2,1,2,3,A,37,"37,76,86"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-05-09,19:30,2026-05-09T19:30:00Z,Benfica B,Academico Viseu,0:2,0:2,0,2,2,A,19,"19,44"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-05-09,14:30,2026-05-09T14:30:00Z,Sporting CP B,FC Porto B,0:1,0:1,0,1,1,A,36,36
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-05-09,19:30,2026-05-09T19:30:00Z,Vizela,Leiria,1:0,1:0,1,0,1,H,12,12
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-05-09,14:30,2026-05-09T14:30:00Z,Penafiel,Maritimo,0:0,1:0,1,0,1,H,95,95
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-05-15,17:00,2026-05-15T17:00:00Z,FC Porto B,Benfica B,0:0,2:0,2,0,2,H,50,"50,79"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-05-15,18:00,2026-05-15T18:00:00Z,Maritimo,Chaves,0:2,1:3,1,3,4,A,4,"4,15,47,55"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-05-16,10:00,2026-05-16T10:00:00Z,Torreense,Vizela,1:0,4:0,4,0,4,H,40,"40,63,73,93"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-05-16,10:00,2026-05-16T10:00:00Z,Academico Viseu,Sporting CP B,0:0,0:0,0,0,0,D,,
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-05-17,19:30,2026-05-17T19:30:00Z,Pacos Ferreira,Penafiel,0:0,2:1,2,1,3,H,58,"58,82,94"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-05-17,19:30,2026-05-17T19:30:00Z,Portimonense,SC Farense,1:0,1:0,1,0,1,H,26,26
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-05-17,14:30,2026-05-17T14:30:00Z,Leiria,Feirense,1:0,2:2,2,2,4,D,1,"1,51,73,94"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-05-17,10:00,2026-05-17T10:00:00Z,Oliveirense,Felgueiras,1:2,1:5,1,5,6,A,14,"14,23,35,46,82,92"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-05-17,17:00,2026-05-17T17:00:00Z,Leixoes,Lusitania FC,1:0,2:1,2,1,3,H,38,"38,74,81"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-05-20,17:00,2026-05-20T17:00:00Z,Torreense,Casa Pia,0:0,0:0,0,0,0,D,,
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-05-23,19:30,2026-05-23T19:30:00Z,SC Farense,Os Belenenses,1:0,1:0,1,0,1,H,30,30
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-05-28,19:00,2026-05-28T19:00:00Z,Casa Pia,Torreense,1:0,2:0,2,0,2,H,38,"38,77"
+portugal2,Liga Portugal 2,Portugal,2025-2026,2026-05-30,19:30,2026-05-30T19:30:00Z,Os Belenenses,SC Farense,0:0,0:0,0,0,0,D,,

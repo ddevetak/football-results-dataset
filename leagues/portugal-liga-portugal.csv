@@ -1,0 +1,309 @@
+league,league_name,country,season,match_date,time,kickoff_utc,home_team,away_team,ht_result,ft_result,home_goals,away_goals,total_goals,result,first_goal_time,all_goal_times
+portugal1,Liga Portugal,Portugal,2025-2026,2025-08-08,19:15,2025-08-08T19:15:00Z,Casa Pia,Sporting CP,0:1,0:2,0,2,2,A,42,"42,62"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-08-09,19:30,2025-08-09T19:30:00Z,Arouca,AFS,1:0,3:1,3,1,4,H,8,"8,54,62,90"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-08-09,14:30,2025-08-09T14:30:00Z,Nacional,Gil Vicente,0:2,0:2,0,2,2,A,35,"35,47"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-08-10,16:00,2025-08-10T16:00:00Z,Famalicao,Santa Clara,2:0,3:0,3,0,3,H,5,"5,19,54"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-08-10,19:30,2025-08-10T19:30:00Z,Moreirense,Alverca,1:1,2:1,2,1,3,H,27,"27,44,95"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-08-10,19:30,2025-08-10T19:30:00Z,Braga,Tondela,2:0,3:0,3,0,3,H,24,"24,37,83"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-08-11,19:45,2025-08-11T19:45:00Z,FC Porto,Vitoria Guimaraes,2:0,3:0,3,0,3,H,12,"12,32,79"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-08-11,17:45,2025-08-11T17:45:00Z,Estoril,Estrela,1:0,1:1,1,1,2,D,36,"36,75"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-08-15,14:30,2025-08-15T14:30:00Z,AFS,Casa Pia,0:1,0:2,0,2,2,A,31,"31,57"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-08-16,19:30,2025-08-16T19:30:00Z,Estrela,Benfica,0:0,0:1,0,1,1,A,60,60
+portugal1,Liga Portugal,Portugal,2025-2026,2025-08-16,17:00,2025-08-16T17:00:00Z,Vitoria Guimaraes,Estoril,1:1,3:2,3,2,5,H,19,"19,42,52,61,69"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-08-16,14:30,2025-08-16T14:30:00Z,Tondela,Famalicao,0:0,0:1,0,1,1,A,69,69
+portugal1,Liga Portugal,Portugal,2025-2026,2025-08-17,17:00,2025-08-17T17:00:00Z,Alverca,Braga,0:3,0:3,0,3,3,A,12,"12,14,36"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-08-17,17:00,2025-08-17T17:00:00Z,Santa Clara,Moreirense,0:1,0:1,0,1,1,A,8,8
+portugal1,Liga Portugal,Portugal,2025-2026,2025-08-17,14:30,2025-08-17T14:30:00Z,Rio Ave,Nacional,1:0,1:1,1,1,2,D,13,"13,83"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-08-17,19:30,2025-08-17T19:30:00Z,Sporting CP,Arouca,3:0,6:0,6,0,6,H,20,"20,31,45,50,62,76"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-08-18,19:15,2025-08-18T19:15:00Z,Gil Vicente,FC Porto,0:1,0:2,0,2,2,A,20,"20,47"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-08-23,19:30,2025-08-23T19:30:00Z,Benfica,Tondela,2:0,3:0,3,0,3,H,31,"31,42,96"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-08-23,15:00,2025-08-23T15:00:00Z,Moreirense,Vitoria Guimaraes,0:0,2:0,2,0,2,H,47,"47,49"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-08-23,17:00,2025-08-23T17:00:00Z,Nacional,Sporting CP,1:0,1:4,1,4,5,A,3,"3,52,76,83,93"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-08-23,19:30,2025-08-23T19:30:00Z,Arouca,Rio Ave,1:0,3:3,3,3,6,D,24,"24,48,64,75,76,93"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-08-24,19:30,2025-08-24T19:30:00Z,Braga,AFS,1:2,2:2,2,2,4,D,23,"23,28,34,87"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-08-24,14:30,2025-08-24T14:30:00Z,Famalicao,Gil Vicente,0:0,0:0,0,0,0,D,,
+portugal1,Liga Portugal,Portugal,2025-2026,2025-08-24,17:00,2025-08-24T17:00:00Z,FC Porto,Casa Pia,3:0,4:0,4,0,4,H,20,"20,25,40,67"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-08-25,19:15,2025-08-25T19:15:00Z,Estrela,Alverca,1:2,2:2,2,2,4,D,37,"37,48,52,63"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-08-29,19:15,2025-08-29T19:15:00Z,Gil Vicente,Moreirense,0:0,2:0,2,0,2,H,49,"49,92"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-08-30,14:30,2025-08-30T14:30:00Z,Casa Pia,Nacional,0:2,0:2,0,2,2,A,33,"33,42"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-08-30,17:00,2025-08-30T17:00:00Z,AFS,Famalicao,0:0,0:1,0,1,1,A,70,70
+portugal1,Liga Portugal,Portugal,2025-2026,2025-08-30,19:30,2025-08-30T19:30:00Z,Sporting CP,FC Porto,0:0,1:2,1,2,3,A,61,"61,64,74"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-08-30,17:00,2025-08-30T17:00:00Z,Vitoria Guimaraes,Arouca,1:1,1:1,1,1,2,D,31,"31,34"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-08-31,19:30,2025-08-31T19:30:00Z,Rio Ave,Braga,2:1,2:2,2,2,4,D,14,"14,22,24,88"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-08-31,17:00,2025-08-31T17:00:00Z,Alverca,Benfica,0:2,1:2,1,2,3,A,5,"5,44,85"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-08-31,14:30,2025-08-31T14:30:00Z,Tondela,Estoril,0:1,2:2,2,2,4,D,43,"43,73,91,93"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-08-31,19:30,2025-08-31T19:30:00Z,Santa Clara,Estrela,0:0,0:0,0,0,0,D,,
+portugal1,Liga Portugal,Portugal,2025-2026,2025-09-06,19:30,2025-09-06T19:30:00Z,Estoril,Santa Clara,0:0,0:1,0,1,1,A,53,53
+portugal1,Liga Portugal,Portugal,2025-2026,2025-09-12,19:15,2025-09-12T19:15:00Z,Alverca,Tondela,1:0,1:0,1,0,1,H,44,44
+portugal1,Liga Portugal,Portugal,2025-2026,2025-09-12,19:15,2025-09-12T19:15:00Z,Benfica,Santa Clara,0:0,1:1,1,1,2,D,59,"59,92"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-09-14,15:00,2025-09-14T15:00:00Z,Famalicao,Sporting CP,1:1,1:2,1,2,3,A,17,"17,22,65"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-09-13,17:00,2025-09-13T17:00:00Z,FC Porto,Nacional,1:0,1:0,1,0,1,H,31,31
+portugal1,Liga Portugal,Portugal,2025-2026,2025-09-13,14:30,2025-09-13T14:30:00Z,Moreirense,Rio Ave,0:0,3:1,3,1,4,H,46,"46,61,69,84"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-09-14,15:00,2025-09-14T15:00:00Z,Estoril,AFS,2:0,3:1,3,1,4,H,12,"12,28,52,78"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-09-14,17:00,2025-09-14T17:00:00Z,Arouca,Casa Pia,0:1,0:2,0,2,2,A,14,"14,67"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-09-14,19:30,2025-09-14T19:30:00Z,Braga,Gil Vicente,0:1,0:1,0,1,1,A,47,47
+portugal1,Liga Portugal,Portugal,2025-2026,2025-09-14,14:30,2025-09-14T14:30:00Z,Estrela,Vitoria Guimaraes,0:1,0:2,0,2,2,A,33,"33,90"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-09-19,19:15,2025-09-19T19:15:00Z,Rio Ave,FC Porto,0:2,0:3,0,3,3,A,4,"4,14,52"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-09-20,14:30,2025-09-20T14:30:00Z,Nacional,Arouca,0:0,1:2,1,2,3,A,66,"66,74,89"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-09-20,14:30,2025-09-20T14:30:00Z,Santa Clara,Alverca,1:1,2:1,2,1,3,H,9,"9,19,97"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-09-20,19:30,2025-09-20T19:30:00Z,Vitoria Guimaraes,Braga,1:1,1:1,1,1,2,D,27,"27,32"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-09-20,17:00,2025-09-20T17:00:00Z,AFS,Benfica,0:1,0:3,0,3,3,A,48,"48,59,64"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-09-21,14:30,2025-09-21T14:30:00Z,Tondela,Estrela,0:0,0:0,0,0,0,D,,
+portugal1,Liga Portugal,Portugal,2025-2026,2025-09-21,17:00,2025-09-21T17:00:00Z,Gil Vicente,Estoril,1:0,2:0,2,0,2,H,15,"15,85"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-09-21,19:30,2025-09-21T19:30:00Z,Casa Pia,Famalicao,0:0,1:1,1,1,2,D,47,"47,88"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-09-22,19:15,2025-09-22T19:15:00Z,Sporting CP,Moreirense,0:0,3:0,3,0,3,H,76,"76,90,94"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-09-23,19:15,2025-09-23T19:15:00Z,Benfica,Rio Ave,0:0,1:1,1,1,2,D,86,"86,91"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-09-26,19:15,2025-09-26T19:15:00Z,Benfica,Gil Vicente,2:1,2:1,2,1,3,H,11,"11,18,26"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-09-27,19:30,2025-09-27T19:30:00Z,Estoril,Sporting CP,0:1,0:1,0,1,1,A,12,12
+portugal1,Liga Portugal,Portugal,2025-2026,2025-09-27,17:00,2025-09-27T17:00:00Z,Estrela,AFS,3:0,3:0,3,0,3,H,21,"21,24,47"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-09-27,14:30,2025-09-27T14:30:00Z,Moreirense,Casa Pia,1:1,2:1,2,1,3,H,7,"7,14,70"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-09-27,15:30,2025-09-27T15:30:00Z,Santa Clara,Tondela,0:0,1:2,1,2,3,A,60,"60,63,76"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-09-28,17:00,2025-09-28T17:00:00Z,Braga,Nacional,0:1,0:1,0,1,1,A,6,6
+portugal1,Liga Portugal,Portugal,2025-2026,2025-09-28,19:30,2025-09-28T19:30:00Z,Famalicao,Rio Ave,0:0,0:0,0,0,0,D,,
+portugal1,Liga Portugal,Portugal,2025-2026,2025-09-28,14:30,2025-09-28T14:30:00Z,Alverca,Vitoria Guimaraes,1:0,2:0,2,0,2,H,41,"41,97"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-09-29,19:00,2025-09-29T19:00:00Z,Arouca,FC Porto,0:1,0:4,0,4,4,A,12,"12,51,60,85"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-10-03,19:15,2025-10-03T19:15:00Z,Casa Pia,Estoril,2:1,2:2,2,2,4,D,14,"14,28,45,84"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-10-04,14:30,2025-10-04T14:30:00Z,Gil Vicente,Estrela,2:0,2:0,2,0,2,H,32,"32,41"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-10-04,17:00,2025-10-04T17:00:00Z,AFS,Alverca,1:1,1:3,1,3,4,A,9,"9,49,51,95"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-10-04,19:30,2025-10-04T19:30:00Z,Vitoria Guimaraes,Santa Clara,0:1,2:1,2,1,3,H,6,"6,73,78"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-10-04,14:30,2025-10-04T14:30:00Z,Nacional,Moreirense,1:1,3:2,3,2,5,H,4,"4,21,56,59,84"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-10-05,14:30,2025-10-05T14:30:00Z,Arouca,Famalicao,0:0,1:1,1,1,2,D,58,"58,86"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-10-05,18:15,2025-10-05T18:15:00Z,Sporting CP,Braga,1:0,1:1,1,1,2,D,19,"19,97"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-10-05,20:15,2025-10-05T20:15:00Z,FC Porto,Benfica,0:0,0:0,0,0,0,D,,
+portugal1,Liga Portugal,Portugal,2025-2026,2025-10-05,16:30,2025-10-05T16:30:00Z,Rio Ave,Tondela,2:0,3:0,3,0,3,H,25,"25,42,73"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-10-24,19:15,2025-10-24T19:15:00Z,Alverca,Gil Vicente,0:2,0:4,0,4,4,A,1,"1,45,51,70"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-10-25,19:30,2025-10-25T19:30:00Z,Estrela,Rio Ave,1:0,1:2,1,2,3,A,28,"28,50,71"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-10-25,17:00,2025-10-25T17:00:00Z,Santa Clara,AFS,0:0,2:0,2,0,2,H,72,"72,78"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-10-25,19:30,2025-10-25T19:30:00Z,Benfica,Arouca,3:0,5:0,5,0,5,H,9,"9,22,50,51,93"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-10-26,18:00,2025-10-26T18:00:00Z,Tondela,Sporting CP,0:1,0:3,0,3,3,A,18,"18,59,92"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-10-26,15:30,2025-10-26T15:30:00Z,Famalicao,Vitoria Guimaraes,1:0,2:0,2,0,2,H,41,"41,98"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-10-26,20:30,2025-10-26T20:30:00Z,Braga,Casa Pia,2:0,4:0,4,0,4,H,5,"5,8,48,57"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-10-26,15:30,2025-10-26T15:30:00Z,Estoril,Nacional,0:1,1:1,1,1,2,D,37,"37,60"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-10-27,20:15,2025-10-27T20:15:00Z,Moreirense,FC Porto,1:1,1:2,1,2,3,A,18,"18,49,88"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-10-31,20:15,2025-10-31T20:15:00Z,Sporting CP,Alverca,0:0,2:0,2,0,2,H,68,"68,74"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-11-01,18:00,2025-11-01T18:00:00Z,Rio Ave,Estoril,0:2,0:4,0,4,4,A,40,"40,48,63,70"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-11-01,20:30,2025-11-01T20:30:00Z,Vitoria Guimaraes,Benfica,0:0,0:3,0,3,3,A,53,"53,62,87"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-11-01,15:30,2025-11-01T15:30:00Z,Nacional,Famalicao,0:1,0:1,0,1,1,A,47,47
+portugal1,Liga Portugal,Portugal,2025-2026,2025-11-01,18:00,2025-11-01T18:00:00Z,Casa Pia,Estrela,1:2,3:5,3,5,8,A,34,"34,36,46,48,65,67,82,85"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-11-02,15:30,2025-11-02T15:30:00Z,AFS,Tondela,1:1,2:2,2,2,4,D,14,"14,44,62,71"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-11-02,20:30,2025-11-02T20:30:00Z,FC Porto,Braga,1:0,2:1,2,1,3,H,45,"45,51,79"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-11-02,18:00,2025-11-02T18:00:00Z,Arouca,Moreirense,0:2,0:2,0,2,2,A,12,"12,36"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-11-03,20:45,2025-11-03T20:45:00Z,Gil Vicente,Santa Clara,1:0,1:0,1,0,1,H,9,9
+portugal1,Liga Portugal,Portugal,2025-2026,2025-11-07,20:15,2025-11-07T20:15:00Z,Estoril,Arouca,2:2,4:3,4,3,7,H,5,"5,10,31,43,51,74,86"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-11-08,20:30,2025-11-08T20:30:00Z,Santa Clara,Sporting CP,1:1,1:2,1,2,3,A,5,"5,32,94"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-11-08,18:00,2025-11-08T18:00:00Z,Tondela,Vitoria Guimaraes,0:0,0:1,0,1,1,A,92,92
+portugal1,Liga Portugal,Portugal,2025-2026,2025-11-08,15:30,2025-11-08T15:30:00Z,Alverca,Rio Ave,0:1,1:1,1,1,2,D,35,"35,77"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-11-09,15:30,2025-11-09T15:30:00Z,Estrela,Nacional,0:1,1:1,1,1,2,D,40,"40,62"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-11-09,20:30,2025-11-09T20:30:00Z,Benfica,Casa Pia,1:0,2:2,2,2,4,D,17,"17,60,65,91"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-11-09,18:00,2025-11-09T18:00:00Z,Famalicao,FC Porto,0:1,0:1,0,1,1,A,36,36
+portugal1,Liga Portugal,Portugal,2025-2026,2025-11-09,20:30,2025-11-09T20:30:00Z,Braga,Moreirense,1:0,2:1,2,1,3,H,13,"13,71,82"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-11-09,15:30,2025-11-09T15:30:00Z,AFS,Gil Vicente,0:1,1:1,1,1,2,D,5,"5,87"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-11-28,20:15,2025-11-28T20:15:00Z,Vitoria Guimaraes,AFS,3:0,4:0,4,0,4,H,14,"14,27,32,75"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-11-29,18:00,2025-11-29T18:00:00Z,Nacional,Benfica,0:0,1:2,1,2,3,A,60,"60,89,95"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-11-29,15:30,2025-11-29T15:30:00Z,Casa Pia,Alverca,0:0,0:2,0,2,2,A,76,"76,99"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-11-29,20:30,2025-11-29T20:30:00Z,Gil Vicente,Tondela,0:1,0:1,0,1,1,A,35,35
+portugal1,Liga Portugal,Portugal,2025-2026,2025-11-29,15:30,2025-11-29T15:30:00Z,Moreirense,Famalicao,0:1,2:2,2,2,4,D,21,"21,47,57,80"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-11-30,20:30,2025-11-30T20:30:00Z,FC Porto,Estoril,1:0,1:0,1,0,1,H,8,8
+portugal1,Liga Portugal,Portugal,2025-2026,2025-11-30,18:00,2025-11-30T18:00:00Z,Sporting CP,Estrela,3:0,4:0,4,0,4,H,7,"7,11,25,54"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-11-30,15:30,2025-11-30T15:30:00Z,Rio Ave,Santa Clara,1:1,1:1,1,1,2,D,24,"24,38"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-12-01,20:15,2025-12-01T20:15:00Z,Arouca,Braga,0:3,0:4,0,4,4,A,26,"26,31,47,71"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-12-05,20:15,2025-12-05T20:15:00Z,Benfica,Sporting CP,1:1,1:1,1,1,2,D,12,"12,27"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-12-06,15:30,2025-12-06T15:30:00Z,Santa Clara,Casa Pia,1:0,1:0,1,0,1,H,11,11
+portugal1,Liga Portugal,Portugal,2025-2026,2025-12-06,18:00,2025-12-06T18:00:00Z,AFS,Rio Ave,0:1,1:2,1,2,3,A,30,"30,50,93"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-12-06,20:30,2025-12-06T20:30:00Z,Famalicao,Braga,1:1,1:2,1,2,3,A,24,"24,41,72"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-12-07,18:00,2025-12-07T18:00:00Z,Estrela,Arouca,2:0,3:1,3,1,4,H,29,"29,34,59,89"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-12-07,18:00,2025-12-07T18:00:00Z,Alverca,Nacional,0:0,1:0,1,0,1,H,88,88
+portugal1,Liga Portugal,Portugal,2025-2026,2025-12-07,15:30,2025-12-07T15:30:00Z,Estoril,Moreirense,1:1,3:3,3,3,6,D,2,"2,19,54,58,62,93"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-12-07,20:30,2025-12-07T20:30:00Z,Tondela,FC Porto,0:0,0:2,0,2,2,A,48,"48,49"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-12-08,20:30,2025-12-08T20:30:00Z,Vitoria Guimaraes,Gil Vicente,0:0,0:0,0,0,0,D,,
+portugal1,Liga Portugal,Portugal,2025-2026,2025-12-13,20:30,2025-12-13T20:30:00Z,Sporting CP,AFS,3:0,6:0,6,0,6,H,32,"32,35,37,47,53,93"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-12-13,15:30,2025-12-13T15:30:00Z,Casa Pia,Gil Vicente,0:1,1:1,1,1,2,D,38,"38,53"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-12-13,18:00,2025-12-13T18:00:00Z,Rio Ave,Vitoria Guimaraes,0:1,0:1,0,1,1,A,35,35
+portugal1,Liga Portugal,Portugal,2025-2026,2025-12-14,18:00,2025-12-14T18:00:00Z,Moreirense,Benfica,0:1,0:4,0,4,4,A,36,"36,57,70,76"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-12-14,20:30,2025-12-14T20:30:00Z,Arouca,Alverca,0:0,1:0,1,0,1,H,59,59
+portugal1,Liga Portugal,Portugal,2025-2026,2025-12-14,15:30,2025-12-14T15:30:00Z,Famalicao,Estoril,2:0,4:0,4,0,4,H,2,"2,24,50,78"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-12-15,20:45,2025-12-15T20:45:00Z,FC Porto,Estrela,1:0,3:1,3,1,4,H,17,"17,60,63,73"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-12-15,18:45,2025-12-15T18:45:00Z,Braga,Santa Clara,1:0,1:0,1,0,1,H,42,42
+portugal1,Liga Portugal,Portugal,2025-2026,2025-12-15,17:30,2025-12-15T17:30:00Z,Nacional,Tondela,0:0,3:1,3,1,4,H,49,"49,68,99,105"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-12-19,20:15,2025-12-19T20:15:00Z,Estoril,Braga,1:0,1:0,1,0,1,H,43,43
+portugal1,Liga Portugal,Portugal,2025-2026,2025-12-20,18:00,2025-12-20T18:00:00Z,Gil Vicente,Rio Ave,1:1,2:2,2,2,4,D,39,"39,41,66,100"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-12-20,20:30,2025-12-20T20:30:00Z,Estrela,Moreirense,0:0,0:0,0,0,0,D,,
+portugal1,Liga Portugal,Portugal,2025-2026,2025-12-21,18:00,2025-12-21T18:00:00Z,Tondela,Casa Pia,0:0,1:2,1,2,3,A,58,"58,61,70"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-12-21,20:30,2025-12-21T20:30:00Z,Santa Clara,Arouca,0:0,0:0,0,0,0,D,,
+portugal1,Liga Portugal,Portugal,2025-2026,2025-12-21,15:30,2025-12-21T15:30:00Z,AFS,Nacional,2:0,2:2,2,2,4,D,35,"35,43,50,61"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-12-22,20:45,2025-12-22T20:45:00Z,Benfica,Famalicao,1:0,1:0,1,0,1,H,34,34
+portugal1,Liga Portugal,Portugal,2025-2026,2025-12-22,18:45,2025-12-22T18:45:00Z,Alverca,FC Porto,0:1,0:3,0,3,3,A,29,"29,57,69"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-12-23,20:45,2025-12-23T20:45:00Z,Vitoria Guimaraes,Sporting CP,0:2,1:4,1,4,5,A,32,"32,42,50,63,79"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-12-27,18:00,2025-12-27T18:00:00Z,Famalicao,Estrela,2:2,2:3,2,3,5,A,8,"8,10,24,27,51"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-12-27,20:30,2025-12-27T20:30:00Z,Estoril,Alverca,2:0,4:1,4,1,5,H,36,"36,43,47,60,67"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-12-28,20:30,2025-12-28T20:30:00Z,Sporting CP,Rio Ave,1:0,4:0,4,0,4,H,34,"34,53,60,61"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-12-28,18:00,2025-12-28T18:00:00Z,Braga,Benfica,2:1,2:2,2,2,4,D,29,"29,38,46,53"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-12-28,15:30,2025-12-28T15:30:00Z,Arouca,Gil Vicente,2:1,2:2,2,2,4,D,8,"8,12,41,48"
+portugal1,Liga Portugal,Portugal,2025-2026,2025-12-28,15:30,2025-12-28T15:30:00Z,Casa Pia,Vitoria Guimaraes,0:0,0:0,0,0,0,D,,
+portugal1,Liga Portugal,Portugal,2025-2026,2025-12-29,20:15,2025-12-29T20:15:00Z,FC Porto,AFS,0:0,2:0,2,0,2,H,47,"47,64"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-01-02,18:45,2026-01-02T18:45:00Z,Gil Vicente,Sporting CP,0:1,1:1,1,1,2,D,45,"45,87"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-01-02,20:45,2026-01-02T20:45:00Z,Vitoria Guimaraes,Nacional,0:0,2:1,2,1,3,H,70,"70,87,92"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-01-03,18:00,2026-01-03T18:00:00Z,Benfica,Estoril,2:1,3:1,3,1,4,H,34,"34,46,48,80"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-01-03,20:30,2026-01-03T20:30:00Z,AFS,Moreirense,0:1,0:2,0,2,2,A,12,"12,50"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-01-03,18:00,2026-01-03T18:00:00Z,Estrela,Braga,1:1,3:3,3,3,6,D,12,"12,16,51,64,69,73"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-01-03,15:30,2026-01-03T15:30:00Z,Tondela,Arouca,2:1,3:1,3,1,4,H,8,"8,12,34,60"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-01-04,18:00,2026-01-04T18:00:00Z,Santa Clara,FC Porto,0:0,0:1,0,1,1,A,50,50
+portugal1,Liga Portugal,Portugal,2025-2026,2026-01-04,20:30,2026-01-04T20:30:00Z,Alverca,Famalicao,0:0,1:0,1,0,1,H,95,95
+portugal1,Liga Portugal,Portugal,2025-2026,2026-01-04,15:30,2026-01-04T15:30:00Z,Rio Ave,Casa Pia,0:0,3:1,3,1,4,H,54,"54,62,83,86"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-01-11,18:00,2026-01-11T18:00:00Z,Moreirense,Tondela,0:0,1:0,1,0,1,H,62,62
+portugal1,Liga Portugal,Portugal,2025-2026,2026-01-11,15:30,2026-01-11T15:30:00Z,Nacional,Santa Clara,2:2,3:3,3,3,6,D,4,"4,15,21,38,50,95"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-01-16,20:15,2026-01-16T20:15:00Z,Sporting CP,Casa Pia,2:0,3:0,3,0,3,H,38,"38,43,78"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-01-17,18:00,2026-01-17T18:00:00Z,AFS,Arouca,0:1,0:1,0,1,1,A,42,42
+portugal1,Liga Portugal,Portugal,2025-2026,2026-01-17,15:30,2026-01-17T15:30:00Z,Gil Vicente,Nacional,1:1,2:1,2,1,3,H,19,"19,22,57"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-01-17,20:30,2026-01-17T20:30:00Z,Rio Ave,Benfica,0:2,0:2,0,2,2,A,16,"16,25"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-01-17,18:00,2026-01-17T18:00:00Z,Alverca,Moreirense,0:0,2:1,2,1,3,H,60,"60,62,69"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-01-18,20:30,2026-01-18T20:30:00Z,Vitoria Guimaraes,FC Porto,0:0,0:1,0,1,1,A,85,85
+portugal1,Liga Portugal,Portugal,2025-2026,2026-01-18,18:00,2026-01-18T18:00:00Z,Tondela,Braga,0:0,0:1,0,1,1,A,92,92
+portugal1,Liga Portugal,Portugal,2025-2026,2026-01-18,15:30,2026-01-18T15:30:00Z,Santa Clara,Famalicao,0:0,0:1,0,1,1,A,75,75
+portugal1,Liga Portugal,Portugal,2025-2026,2026-01-19,20:15,2026-01-19T20:15:00Z,Estrela,Estoril,0:1,0:5,0,5,5,A,3,"3,51,54,64,70"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-01-23,20:15,2026-01-23T20:15:00Z,Casa Pia,AFS,1:0,3:3,3,3,6,D,5,"5,50,65,75,90,99"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-01-24,15:30,2026-01-24T15:30:00Z,Moreirense,Santa Clara,0:0,1:0,1,0,1,H,87,87
+portugal1,Liga Portugal,Portugal,2025-2026,2026-01-24,20:30,2026-01-24T20:30:00Z,Estoril,Vitoria Guimaraes,1:2,4:2,4,2,6,H,27,"27,29,34,56,65,78"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-01-24,18:00,2026-01-24T18:00:00Z,Arouca,Sporting CP,0:1,1:2,1,2,3,A,35,"35,48,96"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-01-25,20:30,2026-01-25T20:30:00Z,Braga,Alverca,4:0,5:0,5,0,5,H,17,"17,23,30,45,79"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-01-25,18:00,2026-01-25T18:00:00Z,Benfica,Estrela,1:0,4:0,4,0,4,H,42,"42,55,58,84"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-01-25,18:00,2026-01-25T18:00:00Z,Famalicao,Tondela,1:0,3:0,3,0,3,H,31,"31,69,81"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-01-25,15:30,2026-01-25T15:30:00Z,Nacional,Rio Ave,1:0,4:0,4,0,4,H,34,"34,46,72,90"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-01-26,20:15,2026-01-26T20:15:00Z,FC Porto,Gil Vicente,1:0,3:0,3,0,3,H,37,"37,75,86"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-01-30,20:45,2026-01-30T20:45:00Z,Vitoria Guimaraes,Moreirense,0:0,1:0,1,0,1,H,66,66
+portugal1,Liga Portugal,Portugal,2025-2026,2026-01-31,15:30,2026-01-31T15:30:00Z,Santa Clara,Estoril,0:2,2:4,2,4,6,A,33,"33,40,52,65,74,88"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-01-31,18:00,2026-01-31T18:00:00Z,Rio Ave,Arouca,0:1,0:3,0,3,3,A,44,"44,54,66"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-01-31,20:30,2026-01-31T20:30:00Z,Alverca,Estrela,0:0,1:1,1,1,2,D,81,"81,87"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-02-01,20:30,2026-02-01T20:30:00Z,Tondela,Benfica,0:0,0:0,0,0,0,D,,
+portugal1,Liga Portugal,Portugal,2025-2026,2026-02-01,18:00,2026-02-01T18:00:00Z,Sporting CP,Nacional,0:0,2:1,2,1,3,H,72,"72,76,96"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-02-01,15:30,2026-02-01T15:30:00Z,Gil Vicente,Famalicao,1:0,5:0,5,0,5,H,44,"44,53,80,84,90"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-02-02,20:45,2026-02-02T20:45:00Z,Casa Pia,FC Porto,2:0,2:1,2,1,3,H,12,"12,45,46"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-02-02,18:45,2026-02-02T18:45:00Z,AFS,Braga,0:2,0:4,0,4,4,A,7,"7,30,80,83"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-02-07,15:30,2026-02-07T15:30:00Z,Moreirense,Gil Vicente,0:1,1:2,1,2,3,A,43,"43,67,88"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-02-07,20:30,2026-02-07T20:30:00Z,Arouca,Vitoria Guimaraes,1:2,3:2,3,2,5,H,26,"26,30,46,56,74"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-02-07,18:00,2026-02-07T18:00:00Z,Estoril,Tondela,2:2,2:2,2,2,4,D,12,"12,16,26,29"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-02-07,15:30,2026-02-07T15:30:00Z,Estrela,Santa Clara,0:0,1:0,1,0,1,H,59,59
+portugal1,Liga Portugal,Portugal,2025-2026,2026-02-08,18:00,2026-02-08T18:00:00Z,Braga,Rio Ave,1:0,3:0,3,0,3,H,4,"4,73,93"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-02-08,20:30,2026-02-08T20:30:00Z,Benfica,Alverca,1:1,2:1,2,1,3,H,16,"16,30,86"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-02-08,15:30,2026-02-08T15:30:00Z,Nacional,Casa Pia,0:0,0:0,0,0,0,D,,
+portugal1,Liga Portugal,Portugal,2025-2026,2026-02-09,20:45,2026-02-09T20:45:00Z,FC Porto,Sporting CP,0:0,1:1,1,1,2,D,76,"76,100"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-02-09,18:45,2026-02-09T18:45:00Z,Famalicao,AFS,0:0,3:1,3,1,4,H,50,"50,54,63,67"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-02-13,18:30,2026-02-13T18:30:00Z,Santa Clara,Benfica,0:2,1:2,1,2,3,A,16,"16,38,47"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-02-13,20:45,2026-02-13T20:45:00Z,Tondela,Alverca,0:1,1:1,1,1,2,D,4,"4,80"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-02-14,15:30,2026-02-14T15:30:00Z,Casa Pia,Arouca,3:2,3:2,3,2,5,H,11,"11,21,25,37,45"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-02-14,18:00,2026-02-14T18:00:00Z,Vitoria Guimaraes,Estrela,0:1,2:1,2,1,3,H,10,"10,64,68"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-02-14,20:30,2026-02-14T20:30:00Z,Gil Vicente,Braga,0:1,2:1,2,1,3,H,21,"21,65,76"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-02-15,18:00,2026-02-15T18:00:00Z,AFS,Estoril,0:0,3:0,3,0,3,H,54,"54,75,96"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-02-15,20:30,2026-02-15T20:30:00Z,Sporting CP,Famalicao,0:0,1:0,1,0,1,H,82,82
+portugal1,Liga Portugal,Portugal,2025-2026,2026-02-15,15:30,2026-02-15T15:30:00Z,Nacional,FC Porto,0:0,0:1,0,1,1,A,60,60
+portugal1,Liga Portugal,Portugal,2025-2026,2026-02-16,20:15,2026-02-16T20:15:00Z,Rio Ave,Moreirense,1:1,1:2,1,2,3,A,17,"17,42,57"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-02-20,20:45,2026-02-20T20:45:00Z,Estrela,Tondela,0:1,0:2,0,2,2,A,4,"4,75"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-02-21,20:30,2026-02-21T20:30:00Z,Braga,Vitoria Guimaraes,2:1,3:2,3,2,5,H,17,"17,19,32,54,57"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-02-21,18:00,2026-02-21T18:00:00Z,Moreirense,Sporting CP,0:0,0:3,0,3,3,A,52,"52,56,75"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-02-21,15:30,2026-02-21T15:30:00Z,Arouca,Nacional,0:0,3:0,3,0,3,H,47,"47,67,72"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-02-21,15:30,2026-02-21T15:30:00Z,Alverca,Santa Clara,1:0,1:1,1,1,2,D,6,"6,76"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-02-21,18:00,2026-02-21T18:00:00Z,Benfica,AFS,3:0,3:0,3,0,3,H,11,"11,30,43"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-02-22,20:30,2026-02-22T20:30:00Z,FC Porto,Rio Ave,1:0,1:0,1,0,1,H,22,22
+portugal1,Liga Portugal,Portugal,2025-2026,2026-02-22,18:00,2026-02-22T18:00:00Z,Estoril,Gil Vicente,1:1,3:1,3,1,4,H,15,"15,22,74,80"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-02-23,20:15,2026-02-23T20:15:00Z,Famalicao,Casa Pia,1:0,2:0,2,0,2,H,31,"31,81"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-02-27,20:45,2026-02-27T20:45:00Z,Sporting CP,Estoril,2:0,3:0,3,0,3,H,6,"6,16,94"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-02-27,18:45,2026-02-27T18:45:00Z,FC Porto,Arouca,1:0,3:1,3,1,4,H,1,"1,70,91,98"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-02-28,18:00,2026-02-28T18:00:00Z,Nacional,Braga,0:1,1:2,1,2,3,A,11,"11,59,96"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-02-28,15:30,2026-02-28T15:30:00Z,AFS,Estrela,0:0,0:0,0,0,0,D,,
+portugal1,Liga Portugal,Portugal,2025-2026,2026-02-28,20:30,2026-02-28T20:30:00Z,Vitoria Guimaraes,Alverca,0:0,1:1,1,1,2,D,46,"46,65"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-03-01,20:30,2026-03-01T20:30:00Z,Rio Ave,Famalicao,0:0,0:0,0,0,0,D,,
+portugal1,Liga Portugal,Portugal,2025-2026,2026-03-01,15:30,2026-03-01T15:30:00Z,Tondela,Santa Clara,1:1,2:2,2,2,4,D,10,"10,15,60,88"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-03-01,18:00,2026-03-01T18:00:00Z,Casa Pia,Moreirense,1:0,1:1,1,1,2,D,40,"40,62"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-03-02,20:15,2026-03-02T20:15:00Z,Gil Vicente,Benfica,0:1,1:2,1,2,3,A,35,"35,51,73"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-03-06,20:15,2026-03-06T20:15:00Z,Famalicao,Arouca,0:0,1:0,1,0,1,H,82,82
+portugal1,Liga Portugal,Portugal,2025-2026,2026-03-07,20:30,2026-03-07T20:30:00Z,Estoril,Casa Pia,0:0,0:0,0,0,0,D,,
+portugal1,Liga Portugal,Portugal,2025-2026,2026-03-07,18:00,2026-03-07T18:00:00Z,Braga,Sporting CP,1:2,2:2,2,2,4,D,22,"22,34,47,96"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-03-07,15:30,2026-03-07T15:30:00Z,Alverca,AFS,0:0,0:0,0,0,0,D,,
+portugal1,Liga Portugal,Portugal,2025-2026,2026-03-07,15:30,2026-03-07T15:30:00Z,Moreirense,Nacional,1:0,1:1,1,1,2,D,52,"52,67"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-03-08,15:30,2026-03-08T15:30:00Z,Estrela,Gil Vicente,0:1,2:2,2,2,4,D,14,"14,54,67,69"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-03-08,20:30,2026-03-08T20:30:00Z,Santa Clara,Vitoria Guimaraes,2:0,2:0,2,0,2,H,6,"6,14"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-03-08,18:00,2026-03-08T18:00:00Z,Benfica,FC Porto,0:2,2:2,2,2,4,D,10,"10,40,69,88"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-03-09,20:15,2026-03-09T20:15:00Z,Tondela,Rio Ave,0:0,0:1,0,1,1,A,70,70
+portugal1,Liga Portugal,Portugal,2025-2026,2026-03-14,15:30,2026-03-14T15:30:00Z,Vitoria Guimaraes,Famalicao,1:1,1:2,1,2,3,A,17,"17,23,47"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-03-14,18:00,2026-03-14T18:00:00Z,Gil Vicente,Alverca,1:0,2:2,2,2,4,D,32,"32,52,71,94"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-03-14,20:30,2026-03-14T20:30:00Z,Arouca,Benfica,1:0,1:2,1,2,3,A,7,"7,50,96"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-03-15,15:30,2026-03-15T15:30:00Z,AFS,Santa Clara,0:0,0:1,0,1,1,A,68,68
+portugal1,Liga Portugal,Portugal,2025-2026,2026-03-15,20:30,2026-03-15T20:30:00Z,FC Porto,Moreirense,2:0,3:0,3,0,3,H,14,"14,25,81"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-03-15,15:30,2026-03-15T15:30:00Z,Nacional,Estoril,0:1,0:1,0,1,1,A,8,8
+portugal1,Liga Portugal,Portugal,2025-2026,2026-03-15,18:00,2026-03-15T18:00:00Z,Rio Ave,Estrela,1:0,2:1,2,1,3,H,27,"27,48,65"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-03-20,20:15,2026-03-20T20:15:00Z,Estrela,Casa Pia,3:0,4:0,4,0,4,H,12,"12,37,48,76"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-03-21,18:00,2026-03-21T18:00:00Z,Benfica,Vitoria Guimaraes,1:0,3:0,3,0,3,H,14,"14,55,74"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-03-21,15:30,2026-03-21T15:30:00Z,Moreirense,Arouca,0:0,0:1,0,1,1,A,67,67
+portugal1,Liga Portugal,Portugal,2025-2026,2026-03-21,18:00,2026-03-21T18:00:00Z,Santa Clara,Gil Vicente,0:0,1:0,1,0,1,H,95,95
+portugal1,Liga Portugal,Portugal,2025-2026,2026-03-21,20:30,2026-03-21T20:30:00Z,Tondela,AFS,0:0,0:0,0,0,0,D,,
+portugal1,Liga Portugal,Portugal,2025-2026,2026-03-21,15:30,2026-03-21T15:30:00Z,Famalicao,Nacional,0:0,1:0,1,0,1,H,63,63
+portugal1,Liga Portugal,Portugal,2025-2026,2026-03-22,15:30,2026-03-22T15:30:00Z,Estoril,Rio Ave,1:0,1:2,1,2,3,A,16,"16,54,74"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-03-22,18:00,2026-03-22T18:00:00Z,Alverca,Sporting CP,0:1,1:4,1,4,5,A,22,"22,50,68,83,86"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-03-22,20:30,2026-03-22T20:30:00Z,Braga,FC Porto,0:0,1:2,1,2,3,A,54,"54,69,80"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-04-03,17:00,2026-04-03T17:00:00Z,Vitoria Guimaraes,Tondela,2:0,5:0,5,0,5,H,5,"5,18,51,55,65"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-04-03,14:30,2026-04-03T14:30:00Z,Gil Vicente,AFS,2:0,3:0,3,0,3,H,11,"11,34,80"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-04-03,19:30,2026-04-03T19:30:00Z,Sporting CP,Santa Clara,3:1,4:2,4,2,6,H,3,"3,22,39,42,89,95"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-04-04,17:00,2026-04-04T17:00:00Z,Moreirense,Braga,0:1,0:1,0,1,1,A,24,24
+portugal1,Liga Portugal,Portugal,2025-2026,2026-04-04,17:00,2026-04-04T17:00:00Z,Rio Ave,Alverca,0:2,1:2,1,2,3,A,5,"5,21,59"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-04-04,14:30,2026-04-04T14:30:00Z,Nacional,Estrela,1:0,2:0,2,0,2,H,2,"2,71"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-04-04,19:30,2026-04-04T19:30:00Z,FC Porto,Famalicao,1:0,2:2,2,2,4,D,35,"35,54,91,99"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-04-06,17:45,2026-04-06T17:45:00Z,Arouca,Estoril,2:2,3:2,3,2,5,H,3,"3,13,32,47,55"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-04-06,19:45,2026-04-06T19:45:00Z,Casa Pia,Benfica,0:0,1:1,1,1,2,D,68,"68,78"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-04-10,19:45,2026-04-10T19:45:00Z,Famalicao,Moreirense,0:1,1:1,1,1,2,D,4,"4,71"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-04-11,19:30,2026-04-11T19:30:00Z,Estrela,Sporting CP,0:0,0:1,0,1,1,A,59,59
+portugal1,Liga Portugal,Portugal,2025-2026,2026-04-11,17:00,2026-04-11T17:00:00Z,Santa Clara,Rio Ave,0:0,0:2,0,2,2,A,50,"50,61"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-04-11,14:30,2026-04-11T14:30:00Z,AFS,Vitoria Guimaraes,1:1,1:1,1,1,2,D,24,"24,27"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-04-12,17:00,2026-04-12T17:00:00Z,Braga,Arouca,0:0,1:0,1,0,1,H,66,66
+portugal1,Liga Portugal,Portugal,2025-2026,2026-04-12,19:30,2026-04-12T19:30:00Z,Estoril,FC Porto,0:2,1:3,1,3,4,A,14,"14,32,72,78"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-04-12,14:30,2026-04-12T14:30:00Z,Alverca,Casa Pia,0:1,3:1,3,1,4,H,1,"1,49,63,83"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-04-12,17:00,2026-04-12T17:00:00Z,Benfica,Nacional,2:0,2:0,2,0,2,H,3,"3,14"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-04-13,19:15,2026-04-13T19:15:00Z,Tondela,Gil Vicente,1:1,2:2,2,2,4,D,16,"16,29,90,98"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-04-17,19:45,2026-04-17T19:45:00Z,Rio Ave,AFS,1:1,2:2,2,2,4,D,18,"18,32,68,79"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-04-18,17:00,2026-04-18T17:00:00Z,Casa Pia,Santa Clara,0:0,0:0,0,0,0,D,,
+portugal1,Liga Portugal,Portugal,2025-2026,2026-04-18,14:30,2026-04-18T14:30:00Z,Nacional,Alverca,0:0,1:0,1,0,1,H,67,67
+portugal1,Liga Portugal,Portugal,2025-2026,2026-04-18,19:30,2026-04-18T19:30:00Z,Gil Vicente,Vitoria Guimaraes,0:0,0:1,0,1,1,A,66,66
+portugal1,Liga Portugal,Portugal,2025-2026,2026-04-19,19:30,2026-04-19T19:30:00Z,Braga,Famalicao,1:1,2:2,2,2,4,D,2,"2,40,65,99"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-04-19,14:30,2026-04-19T14:30:00Z,Arouca,Estrela,0:0,1:0,1,0,1,H,46,46
+portugal1,Liga Portugal,Portugal,2025-2026,2026-04-19,19:30,2026-04-19T19:30:00Z,FC Porto,Tondela,0:0,2:0,2,0,2,H,48,"48,65"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-04-19,17:15,2026-04-19T17:15:00Z,Sporting CP,Benfica,0:1,1:2,1,2,3,A,27,"27,72,93"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-04-20,19:15,2026-04-20T19:15:00Z,Moreirense,Estoril,1:0,1:0,1,0,1,H,12,12
+portugal1,Liga Portugal,Portugal,2025-2026,2026-04-23,18:00,2026-04-23T18:00:00Z,Casa Pia,Braga,0:1,0:1,0,1,1,A,37,37
+portugal1,Liga Portugal,Portugal,2025-2026,2026-04-24,19:15,2026-04-24T19:15:00Z,Alverca,Arouca,1:0,2:1,2,1,3,H,9,"9,49,71"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-04-25,17:00,2026-04-25T17:00:00Z,Benfica,Moreirense,2:1,4:1,4,1,5,H,2,"2,26,29,89,92"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-04-25,14:30,2026-04-25T14:30:00Z,Tondela,Nacional,0:2,0:2,0,2,2,A,22,"22,31"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-04-25,19:30,2026-04-25T19:30:00Z,Vitoria Guimaraes,Rio Ave,0:0,2:0,2,0,2,H,72,"72,95"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-04-26,19:30,2026-04-26T19:30:00Z,AFS,Sporting CP,0:0,1:1,1,1,2,D,47,"47,66"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-04-26,17:00,2026-04-26T17:00:00Z,Santa Clara,Braga,0:1,2:1,2,1,3,H,30,"30,71,83"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-04-26,14:30,2026-04-26T14:30:00Z,Estoril,Famalicao,0:0,0:1,0,1,1,A,51,51
+portugal1,Liga Portugal,Portugal,2025-2026,2026-04-26,17:00,2026-04-26T17:00:00Z,Estrela,FC Porto,0:2,1:2,1,2,3,A,17,"17,37,79"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-04-27,19:15,2026-04-27T19:15:00Z,Gil Vicente,Casa Pia,1:1,2:1,2,1,3,H,31,"31,52,73"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-04-29,19:15,2026-04-29T19:15:00Z,Sporting CP,Tondela,0:0,2:2,2,2,4,D,62,"62,78,92,94"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-05-02,14:30,2026-05-02T14:30:00Z,Arouca,Santa Clara,1:1,2:2,2,2,4,D,8,"8,10,84,95"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-05-02,14:30,2026-05-02T14:30:00Z,Nacional,AFS,1:1,1:2,1,2,3,A,4,"4,22,63"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-05-02,14:30,2026-05-02T14:30:00Z,Moreirense,Estrela,1:2,3:2,3,2,5,H,13,"13,36,46,73,94"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-05-02,19:30,2026-05-02T19:30:00Z,FC Porto,Alverca,1:0,1:0,1,0,1,H,40,40
+portugal1,Liga Portugal,Portugal,2025-2026,2026-05-02,17:00,2026-05-02T17:00:00Z,Famalicao,Benfica,0:2,2:2,2,2,4,D,12,"12,19,67,78"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-05-03,17:00,2026-05-03T17:00:00Z,Braga,Estoril,1:0,1:1,1,1,2,D,23,"23,79"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-05-03,14:30,2026-05-03T14:30:00Z,Casa Pia,Tondela,0:0,0:1,0,1,1,A,68,68
+portugal1,Liga Portugal,Portugal,2025-2026,2026-05-03,19:30,2026-05-03T19:30:00Z,Rio Ave,Gil Vicente,0:0,0:0,0,0,0,D,,
+portugal1,Liga Portugal,Portugal,2025-2026,2026-05-04,19:15,2026-05-04T19:15:00Z,Sporting CP,Vitoria Guimaraes,3:0,5:1,5,1,6,H,9,"9,23,46,61,74,85"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-05-10,17:00,2026-05-10T17:00:00Z,AFS,FC Porto,1:0,3:1,3,1,4,H,23,"23,53,58,80"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-05-10,19:30,2026-05-10T19:30:00Z,Alverca,Estoril,1:0,1:1,1,1,2,D,12,"12,47"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-05-11,19:15,2026-05-11T19:15:00Z,Tondela,Moreirense,1:0,2:0,2,0,2,H,18,"18,60"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-05-11,19:15,2026-05-11T19:15:00Z,Estrela,Famalicao,0:0,0:0,0,0,0,D,,
+portugal1,Liga Portugal,Portugal,2025-2026,2026-05-11,19:15,2026-05-11T19:15:00Z,Benfica,Braga,0:0,2:2,2,2,4,D,46,"46,48,88,95"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-05-11,19:15,2026-05-11T19:15:00Z,Gil Vicente,Arouca,0:0,1:3,1,3,4,A,61,"61,63,67,82"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-05-11,19:15,2026-05-11T19:15:00Z,Rio Ave,Sporting CP,1:2,1:4,1,4,5,A,12,"12,35,42,66,90"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-05-11,19:15,2026-05-11T19:15:00Z,Santa Clara,Nacional,1:0,2:0,2,0,2,H,27,"27,92"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-05-11,19:15,2026-05-11T19:15:00Z,Vitoria Guimaraes,Casa Pia,0:0,0:1,0,1,1,A,86,86
+portugal1,Liga Portugal,Portugal,2025-2026,2026-05-16,19:30,2026-05-16T19:30:00Z,Famalicao,Alverca,0:0,1:0,1,0,1,H,83,83
+portugal1,Liga Portugal,Portugal,2025-2026,2026-05-16,17:00,2026-05-16T17:00:00Z,Arouca,Tondela,1:0,3:1,3,1,4,H,20,"20,65,77,85"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-05-16,19:30,2026-05-16T19:30:00Z,Estoril,Benfica,0:3,1:3,1,3,4,A,7,"7,15,16,91"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-05-16,17:00,2026-05-16T17:00:00Z,Casa Pia,Rio Ave,1:0,1:1,1,1,2,D,35,"35,52"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-05-16,17:00,2026-05-16T17:00:00Z,Braga,Estrela,1:1,2:2,2,2,4,D,5,"5,15,90,96"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-05-16,19:30,2026-05-16T19:30:00Z,Sporting CP,Gil Vicente,2:0,3:0,3,0,3,H,15,"15,34,93"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-05-16,14:30,2026-05-16T14:30:00Z,FC Porto,Santa Clara,0:0,1:0,1,0,1,H,69,69
+portugal1,Liga Portugal,Portugal,2025-2026,2026-05-16,14:30,2026-05-16T14:30:00Z,Moreirense,AFS,0:0,0:0,0,0,0,D,,
+portugal1,Liga Portugal,Portugal,2025-2026,2026-05-16,17:00,2026-05-16T17:00:00Z,Nacional,Vitoria Guimaraes,0:0,2:0,2,0,2,H,69,"69,86"
+portugal1,Liga Portugal,Portugal,2025-2026,2026-05-20,17:00,2026-05-20T17:00:00Z,Torreense,Casa Pia,0:0,0:0,0,0,0,D,,
+portugal1,Liga Portugal,Portugal,2025-2026,2026-05-28,19:00,2026-05-28T19:00:00Z,Casa Pia,Torreense,1:0,2:0,2,0,2,H,38,"38,77"

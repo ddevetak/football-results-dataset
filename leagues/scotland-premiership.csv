@@ -1,0 +1,631 @@
+league,league_name,country,season,match_date,time,kickoff_utc,home_team,away_team,ht_result,ft_result,home_goals,away_goals,total_goals,result,first_goal_time,all_goal_times
+scot-premier,Premiership,Scotland,2023-2024,2023-08-05,14:00,2023-08-05T14:00:00Z,Livingston,Aberdeen,0:0,0:0,0,0,0,D,,
+scot-premier,Premiership,Scotland,2023-2024,2023-08-05,14:00,2023-08-05T14:00:00Z,St Johnstone,Hearts,0:0,0:2,0,2,2,A,75,"75,96"
+scot-premier,Premiership,Scotland,2023-2024,2023-08-05,11:30,2023-08-05T11:30:00Z,Celtic,Ross County,3:0,4:2,4,2,6,H,17,"17,26,42,60,73,95"
+scot-premier,Premiership,Scotland,2023-2024,2023-08-05,14:00,2023-08-05T14:00:00Z,Dundee FC,Motherwell,0:1,1:1,1,1,2,D,45,"45,68"
+scot-premier,Premiership,Scotland,2023-2024,2023-08-05,16:15,2023-08-05T16:15:00Z,Kilmarnock,Rangers,0:0,1:0,1,0,1,H,65,65
+scot-premier,Premiership,Scotland,2023-2024,2023-08-06,14:00,2023-08-06T14:00:00Z,Hibernian,St. Mirren,0:2,2:3,2,3,5,A,15,"15,17,72,82,89"
+scot-premier,Premiership,Scotland,2023-2024,2023-08-12,14:00,2023-08-12T14:00:00Z,Ross County,St Johnstone,1:0,2:0,2,0,2,H,40,"40,51"
+scot-premier,Premiership,Scotland,2023-2024,2023-08-12,14:00,2023-08-12T14:00:00Z,St. Mirren,Dundee FC,2:0,2:1,2,1,3,H,7,"7,49,63"
+scot-premier,Premiership,Scotland,2023-2024,2023-08-12,14:00,2023-08-12T14:00:00Z,Rangers,Livingston,1:0,4:0,4,0,4,H,10,"10,78,84,90"
+scot-premier,Premiership,Scotland,2023-2024,2023-08-13,14:00,2023-08-13T14:00:00Z,Motherwell,Hibernian,0:0,2:1,2,1,3,H,66,"66,85,94"
+scot-premier,Premiership,Scotland,2023-2024,2023-08-13,14:00,2023-08-13T14:00:00Z,Hearts,Kilmarnock,0:0,0:0,0,0,0,D,,
+scot-premier,Premiership,Scotland,2023-2024,2023-08-13,11:00,2023-08-13T11:00:00Z,Aberdeen,Celtic,1:2,1:3,1,3,4,A,11,"11,25,29,84"
+scot-premier,Premiership,Scotland,2023-2024,2023-08-26,11:30,2023-08-26T11:30:00Z,Ross County,Rangers,0:2,0:2,0,2,2,A,22,"22,26"
+scot-premier,Premiership,Scotland,2023-2024,2023-08-26,14:00,2023-08-26T14:00:00Z,Celtic,St Johnstone,0:0,0:0,0,0,0,D,,
+scot-premier,Premiership,Scotland,2023-2024,2023-08-26,14:00,2023-08-26T14:00:00Z,Motherwell,Kilmarnock,0:1,2:1,2,1,3,H,12,"12,59,98"
+scot-premier,Premiership,Scotland,2023-2024,2023-08-26,14:00,2023-08-26T14:00:00Z,Hibernian,Livingston,0:1,2:3,2,3,5,A,8,"8,61,63,75,86"
+scot-premier,Premiership,Scotland,2023-2024,2023-08-27,14:00,2023-08-27T14:00:00Z,St. Mirren,Aberdeen,0:1,2:2,2,2,4,D,42,"42,59,76,100"
+scot-premier,Premiership,Scotland,2023-2024,2023-08-27,14:00,2023-08-27T14:00:00Z,Dundee FC,Hearts,0:0,1:0,1,0,1,H,63,63
+scot-premier,Premiership,Scotland,2023-2024,2023-09-02,14:00,2023-09-02T14:00:00Z,St Johnstone,Dundee FC,0:1,2:2,2,2,4,D,35,"35,58,82,96"
+scot-premier,Premiership,Scotland,2023-2024,2023-09-02,14:00,2023-09-02T14:00:00Z,Livingston,St. Mirren,0:0,1:1,1,1,2,D,89,"89,96"
+scot-premier,Premiership,Scotland,2023-2024,2023-09-02,14:00,2023-09-02T14:00:00Z,Kilmarnock,Ross County,0:0,0:1,0,1,1,A,53,53
+scot-premier,Premiership,Scotland,2023-2024,2023-09-03,11:00,2023-09-03T11:00:00Z,Rangers,Celtic,0:1,0:1,0,1,1,A,47,47
+scot-premier,Premiership,Scotland,2023-2024,2023-09-03,14:00,2023-09-03T14:00:00Z,Hearts,Motherwell,0:1,0:1,0,1,1,A,29,29
+scot-premier,Premiership,Scotland,2023-2024,2023-09-03,14:00,2023-09-03T14:00:00Z,Aberdeen,Hibernian,0:0,0:2,0,2,2,A,75,"75,80"
+scot-premier,Premiership,Scotland,2023-2024,2023-09-16,14:00,2023-09-16T14:00:00Z,Kilmarnock,Hibernian,0:1,2:2,2,2,4,D,8,"8,59,61,79"
+scot-premier,Premiership,Scotland,2023-2024,2023-09-16,14:00,2023-09-16T14:00:00Z,Ross County,Livingston,0:0,1:1,1,1,2,D,59,"59,72"
+scot-premier,Premiership,Scotland,2023-2024,2023-09-16,14:00,2023-09-16T14:00:00Z,Motherwell,St. Mirren,0:0,0:1,0,1,1,A,55,55
+scot-premier,Premiership,Scotland,2023-2024,2023-09-16,14:00,2023-09-16T14:00:00Z,Celtic,Dundee FC,0:0,3:0,3,0,3,H,51,"51,63,67"
+scot-premier,Premiership,Scotland,2023-2024,2023-09-16,14:00,2023-09-16T14:00:00Z,Hearts,Aberdeen,1:0,2:0,2,0,2,H,14,"14,64"
+scot-premier,Premiership,Scotland,2023-2024,2023-09-16,11:30,2023-09-16T11:30:00Z,St Johnstone,Rangers,0:1,0:2,0,2,2,A,16,"16,79"
+scot-premier,Premiership,Scotland,2023-2024,2023-09-23,14:00,2023-09-23T14:00:00Z,St. Mirren,Hearts,1:0,1:0,1,0,1,H,7,7
+scot-premier,Premiership,Scotland,2023-2024,2023-09-23,14:00,2023-09-23T14:00:00Z,Hibernian,St Johnstone,1:0,2:0,2,0,2,H,35,"35,69"
+scot-premier,Premiership,Scotland,2023-2024,2023-09-23,14:00,2023-09-23T14:00:00Z,Dundee FC,Kilmarnock,1:1,2:2,2,2,4,D,16,"16,30,81,93"
+scot-premier,Premiership,Scotland,2023-2024,2023-09-23,11:30,2023-09-23T11:30:00Z,Livingston,Celtic,0:1,0:3,0,3,3,A,14,"14,48,95"
+scot-premier,Premiership,Scotland,2023-2024,2023-09-24,14:00,2023-09-24T14:00:00Z,Rangers,Motherwell,1:0,1:0,1,0,1,H,24,24
+scot-premier,Premiership,Scotland,2023-2024,2023-09-24,14:00,2023-09-24T14:00:00Z,Aberdeen,Ross County,2:0,4:0,4,0,4,H,21,"21,42,47,52"
+scot-premier,Premiership,Scotland,2023-2024,2023-09-30,14:00,2023-09-30T14:00:00Z,Ross County,Hearts,0:0,0:1,0,1,1,A,69,69
+scot-premier,Premiership,Scotland,2023-2024,2023-09-30,11:30,2023-09-30T11:30:00Z,Motherwell,Celtic,0:0,1:2,1,2,3,A,87,"87,95,97"
+scot-premier,Premiership,Scotland,2023-2024,2023-09-30,14:00,2023-09-30T14:00:00Z,Hibernian,Dundee FC,0:0,0:0,0,0,0,D,,
+scot-premier,Premiership,Scotland,2023-2024,2023-09-30,14:00,2023-09-30T14:00:00Z,Kilmarnock,St. Mirren,1:1,1:1,1,1,2,D,19,"19,31"
+scot-premier,Premiership,Scotland,2023-2024,2023-09-30,14:00,2023-09-30T14:00:00Z,St Johnstone,Livingston,1:0,1:1,1,1,2,D,36,"36,57"
+scot-premier,Premiership,Scotland,2023-2024,2023-09-30,14:00,2023-09-30T14:00:00Z,Rangers,Aberdeen,0:1,1:3,1,3,4,A,38,"38,68,75,85"
+scot-premier,Premiership,Scotland,2023-2024,2023-10-07,14:00,2023-10-07T14:00:00Z,Livingston,Motherwell,0:0,2:0,2,0,2,H,53,"53,62"
+scot-premier,Premiership,Scotland,2023-2024,2023-10-07,14:00,2023-10-07T14:00:00Z,Hearts,Hibernian,1:0,2:2,2,2,4,D,28,"28,58,66,68"
+scot-premier,Premiership,Scotland,2023-2024,2023-10-07,14:00,2023-10-07T14:00:00Z,Celtic,Kilmarnock,2:0,3:1,3,1,4,H,22,"22,33,72,82"
+scot-premier,Premiership,Scotland,2023-2024,2023-10-08,14:00,2023-10-08T14:00:00Z,Aberdeen,St Johnstone,0:0,0:0,0,0,0,D,,
+scot-premier,Premiership,Scotland,2023-2024,2023-10-08,11:00,2023-10-08T11:00:00Z,St. Mirren,Rangers,0:1,0:3,0,3,3,A,30,"30,71,90"
+scot-premier,Premiership,Scotland,2023-2024,2023-10-21,14:00,2023-10-21T14:00:00Z,Rangers,Hibernian,2:0,4:0,4,0,4,H,17,"17,45,65,79"
+scot-premier,Premiership,Scotland,2023-2024,2023-10-21,14:00,2023-10-21T14:00:00Z,Kilmarnock,Livingston,2:1,3:1,3,1,4,H,16,"16,35,42,60"
+scot-premier,Premiership,Scotland,2023-2024,2023-10-22,13:15,2023-10-22T13:15:00Z,Hearts,Celtic,0:2,1:4,1,4,5,A,4,"4,23,51,64,81"
+scot-premier,Premiership,Scotland,2023-2024,2023-10-24,18:45,2023-10-24T18:45:00Z,Dundee FC,Ross County,0:0,0:0,0,0,0,D,,
+scot-premier,Premiership,Scotland,2023-2024,2023-10-28,14:00,2023-10-28T14:00:00Z,Livingston,Dundee FC,0:0,0:2,0,2,2,A,82,"82,85"
+scot-premier,Premiership,Scotland,2023-2024,2023-10-28,14:00,2023-10-28T14:00:00Z,St. Mirren,St Johnstone,1:0,4:0,4,0,4,H,36,"36,48,70,90"
+scot-premier,Premiership,Scotland,2023-2024,2023-10-28,14:00,2023-10-28T14:00:00Z,Motherwell,Ross County,0:0,3:3,3,3,6,D,65,"65,73,79,83,88,94"
+scot-premier,Premiership,Scotland,2023-2024,2023-10-28,14:00,2023-10-28T14:00:00Z,Hibernian,Celtic,0:0,0:0,0,0,0,D,,
+scot-premier,Premiership,Scotland,2023-2024,2023-10-29,15:00,2023-10-29T15:00:00Z,Rangers,Hearts,0:1,2:1,2,1,3,H,5,"5,90,93"
+scot-premier,Premiership,Scotland,2023-2024,2023-10-29,12:00,2023-10-29T12:00:00Z,Kilmarnock,Aberdeen,1:0,2:0,2,0,2,H,50,"50,64"
+scot-premier,Premiership,Scotland,2023-2024,2023-10-31,19:45,2023-10-31T19:45:00Z,Hibernian,Ross County,1:0,2:2,2,2,4,D,42,"42,54,74,82"
+scot-premier,Premiership,Scotland,2023-2024,2023-11-01,19:45,2023-11-01T19:45:00Z,Hearts,Livingston,0:0,1:0,1,0,1,H,79,79
+scot-premier,Premiership,Scotland,2023-2024,2023-11-01,20:30,2023-11-01T20:30:00Z,Dundee FC,Rangers,0:1,0:5,0,5,5,A,5,"5,51,74,83,91"
+scot-premier,Premiership,Scotland,2023-2024,2023-11-01,19:45,2023-11-01T19:45:00Z,Celtic,St. Mirren,1:1,2:1,2,1,3,H,7,"7,18,83"
+scot-premier,Premiership,Scotland,2023-2024,2023-11-01,19:45,2023-11-01T19:45:00Z,Motherwell,Aberdeen,0:2,2:4,2,4,6,A,26,"26,44,68,74,78,93"
+scot-premier,Premiership,Scotland,2023-2024,2023-11-01,19:45,2023-11-01T19:45:00Z,St Johnstone,Kilmarnock,2:0,2:1,2,1,3,H,1,"1,7,47"
+scot-premier,Premiership,Scotland,2023-2024,2023-11-04,15:00,2023-11-04T15:00:00Z,Kilmarnock,Motherwell,0:0,1:0,1,0,1,H,49,49
+scot-premier,Premiership,Scotland,2023-2024,2023-11-04,12:30,2023-11-04T12:30:00Z,Ross County,Celtic,0:1,0:3,0,3,3,A,52,"52,78,83"
+scot-premier,Premiership,Scotland,2023-2024,2023-11-05,14:00,2023-11-05T14:00:00Z,Dundee FC,Livingston,0:0,1:0,1,0,1,H,57,57
+scot-premier,Premiership,Scotland,2023-2024,2023-11-07,19:45,2023-11-07T19:45:00Z,St Johnstone,Motherwell,2:0,2:2,2,2,4,D,17,"17,27,68,74"
+scot-premier,Premiership,Scotland,2023-2024,2023-11-08,19:45,2023-11-08T19:45:00Z,St. Mirren,Hibernian,0:1,2:2,2,2,4,D,12,"12,53,69,92"
+scot-premier,Premiership,Scotland,2023-2024,2023-11-11,15:00,2023-11-11T15:00:00Z,St Johnstone,Ross County,0:0,1:0,1,0,1,H,71,71
+scot-premier,Premiership,Scotland,2023-2024,2023-11-11,15:00,2023-11-11T15:00:00Z,Dundee FC,St. Mirren,2:0,4:0,4,0,4,H,16,"16,47,57,85"
+scot-premier,Premiership,Scotland,2023-2024,2023-11-11,15:00,2023-11-11T15:00:00Z,Hibernian,Kilmarnock,1:0,1:0,1,0,1,H,36,36
+scot-premier,Premiership,Scotland,2023-2024,2023-11-11,15:00,2023-11-11T15:00:00Z,Motherwell,Hearts,0:1,1:2,1,2,3,A,27,"27,71,78"
+scot-premier,Premiership,Scotland,2023-2024,2023-11-12,14:30,2023-11-12T14:30:00Z,Celtic,Aberdeen,2:0,6:0,6,0,6,H,9,"9,16,77,92,96,99"
+scot-premier,Premiership,Scotland,2023-2024,2023-11-12,12:00,2023-11-12T12:00:00Z,Livingston,Rangers,0:1,0:2,0,2,2,A,26,"26,75"
+scot-premier,Premiership,Scotland,2023-2024,2023-11-25,15:00,2023-11-25T15:00:00Z,Hearts,St Johnstone,0:0,1:0,1,0,1,H,61,61
+scot-premier,Premiership,Scotland,2023-2024,2023-11-25,15:00,2023-11-25T15:00:00Z,Celtic,Motherwell,0:0,1:1,1,1,2,D,86,"86,90"
+scot-premier,Premiership,Scotland,2023-2024,2023-11-25,15:00,2023-11-25T15:00:00Z,Dundee FC,Hibernian,0:1,1:2,1,2,3,A,16,"16,58,85"
+scot-premier,Premiership,Scotland,2023-2024,2023-11-25,15:00,2023-11-25T15:00:00Z,St. Mirren,Livingston,1:0,1:0,1,0,1,H,37,37
+scot-premier,Premiership,Scotland,2023-2024,2023-11-25,15:00,2023-11-25T15:00:00Z,Ross County,Kilmarnock,0:0,0:0,0,0,0,D,,
+scot-premier,Premiership,Scotland,2023-2024,2023-11-26,12:00,2023-11-26T12:00:00Z,Aberdeen,Rangers,1:0,1:1,1,1,2,D,11,"11,94"
+scot-premier,Premiership,Scotland,2023-2024,2023-11-28,19:45,2023-11-28T19:45:00Z,Ross County,St. Mirren,0:0,1:0,1,0,1,H,84,84
+scot-premier,Premiership,Scotland,2023-2024,2023-12-02,15:00,2023-12-02T15:00:00Z,Kilmarnock,Hearts,0:1,0:1,0,1,1,A,18,18
+scot-premier,Premiership,Scotland,2023-2024,2023-12-02,15:00,2023-12-02T15:00:00Z,Motherwell,Dundee FC,1:2,3:3,3,3,6,D,6,"6,30,34,68,88,97"
+scot-premier,Premiership,Scotland,2023-2024,2023-12-03,15:00,2023-12-03T15:00:00Z,Rangers,St. Mirren,1:0,2:0,2,0,2,H,45,"45,70"
+scot-premier,Premiership,Scotland,2023-2024,2023-12-03,12:00,2023-12-03T12:00:00Z,St Johnstone,Celtic,1:0,1:3,1,3,4,A,40,"40,67,79,93"
+scot-premier,Premiership,Scotland,2023-2024,2023-12-03,15:00,2023-12-03T15:00:00Z,Hibernian,Aberdeen,1:0,2:0,2,0,2,H,18,"18,70"
+scot-premier,Premiership,Scotland,2023-2024,2023-12-05,19:45,2023-12-05T19:45:00Z,Ross County,Motherwell,2:0,3:0,3,0,3,H,2,"2,18,56"
+scot-premier,Premiership,Scotland,2023-2024,2023-12-06,19:45,2023-12-06T19:45:00Z,Aberdeen,Kilmarnock,0:0,0:1,0,1,1,A,92,92
+scot-premier,Premiership,Scotland,2023-2024,2023-12-06,19:45,2023-12-06T19:45:00Z,St Johnstone,St. Mirren,0:0,1:0,1,0,1,H,96,96
+scot-premier,Premiership,Scotland,2023-2024,2023-12-06,20:00,2023-12-06T20:00:00Z,Hearts,Rangers,0:1,0:1,0,1,1,A,34,34
+scot-premier,Premiership,Scotland,2023-2024,2023-12-06,19:45,2023-12-06T19:45:00Z,Celtic,Hibernian,2:0,4:1,4,1,5,H,5,"5,36,51,55,72"
+scot-premier,Premiership,Scotland,2023-2024,2023-12-09,15:00,2023-12-09T15:00:00Z,St. Mirren,Ross County,0:0,2:0,2,0,2,H,51,"51,56"
+scot-premier,Premiership,Scotland,2023-2024,2023-12-09,15:00,2023-12-09T15:00:00Z,Aberdeen,Hearts,0:1,2:1,2,1,3,H,20,"20,53,92"
+scot-premier,Premiership,Scotland,2023-2024,2023-12-09,15:00,2023-12-09T15:00:00Z,Livingston,Hibernian,0:1,0:1,0,1,1,A,28,28
+scot-premier,Premiership,Scotland,2023-2024,2023-12-09,15:00,2023-12-09T15:00:00Z,Motherwell,St Johnstone,0:0,1:1,1,1,2,D,53,"53,92"
+scot-premier,Premiership,Scotland,2023-2024,2023-12-09,15:00,2023-12-09T15:00:00Z,Rangers,Dundee FC,3:1,3:1,3,1,4,H,5,"5,20,26,34"
+scot-premier,Premiership,Scotland,2023-2024,2023-12-10,12:00,2023-12-10T12:00:00Z,Kilmarnock,Celtic,0:1,2:1,2,1,3,H,33,"33,75,87"
+scot-premier,Premiership,Scotland,2023-2024,2023-12-16,15:00,2023-12-16T15:00:00Z,St. Mirren,Motherwell,0:0,0:0,0,0,0,D,,
+scot-premier,Premiership,Scotland,2023-2024,2023-12-16,15:00,2023-12-16T15:00:00Z,Ross County,Dundee FC,0:0,0:1,0,1,1,A,97,97
+scot-premier,Premiership,Scotland,2023-2024,2023-12-16,15:00,2023-12-16T15:00:00Z,Livingston,Kilmarnock,0:0,0:0,0,0,0,D,,
+scot-premier,Premiership,Scotland,2023-2024,2023-12-16,15:00,2023-12-16T15:00:00Z,Celtic,Hearts,0:2,0:2,0,2,2,A,15,"15,30"
+scot-premier,Premiership,Scotland,2023-2024,2023-12-16,15:00,2023-12-16T15:00:00Z,St Johnstone,Hibernian,0:0,1:0,1,0,1,H,57,57
+scot-premier,Premiership,Scotland,2023-2024,2023-12-20,19:45,2023-12-20T19:45:00Z,Aberdeen,Livingston,1:1,2:1,2,1,3,H,28,"28,42,65"
+scot-premier,Premiership,Scotland,2023-2024,2023-12-20,19:45,2023-12-20T19:45:00Z,Rangers,St Johnstone,1:0,2:0,2,0,2,H,28,"28,84"
+scot-premier,Premiership,Scotland,2023-2024,2023-12-23,15:00,2023-12-23T15:00:00Z,Hearts,St. Mirren,1:0,2:0,2,0,2,H,33,"33,49"
+scot-premier,Premiership,Scotland,2023-2024,2023-12-23,15:00,2023-12-23T15:00:00Z,Celtic,Livingston,0:0,2:0,2,0,2,H,46,"46,51"
+scot-premier,Premiership,Scotland,2023-2024,2023-12-23,15:00,2023-12-23T15:00:00Z,Kilmarnock,St Johnstone,2:0,2:1,2,1,3,H,6,"6,17,61"
+scot-premier,Premiership,Scotland,2023-2024,2023-12-24,12:00,2023-12-24T12:00:00Z,Motherwell,Rangers,0:2,0:2,0,2,2,A,3,"3,16"
+scot-premier,Premiership,Scotland,2023-2024,2023-12-26,15:00,2023-12-26T15:00:00Z,Dundee FC,Celtic,0:0,0:3,0,3,3,A,52,"52,83,91"
+scot-premier,Premiership,Scotland,2023-2024,2023-12-27,19:45,2023-12-27T19:45:00Z,Livingston,St Johnstone,0:0,0:0,0,0,0,D,,
+scot-premier,Premiership,Scotland,2023-2024,2023-12-27,20:00,2023-12-27T20:00:00Z,Hibernian,Hearts,0:0,0:1,0,1,1,A,93,93
+scot-premier,Premiership,Scotland,2023-2024,2023-12-27,19:45,2023-12-27T19:45:00Z,St. Mirren,Kilmarnock,0:1,0:1,0,1,1,A,25,25
+scot-premier,Premiership,Scotland,2023-2024,2023-12-30,15:00,2023-12-30T15:00:00Z,Kilmarnock,Dundee FC,0:1,2:2,2,2,4,D,35,"35,85,93,95"
+scot-premier,Premiership,Scotland,2023-2024,2023-12-30,15:00,2023-12-30T15:00:00Z,Hearts,Ross County,0:0,2:2,2,2,4,D,55,"55,61,71,79"
+scot-premier,Premiership,Scotland,2023-2024,2023-12-30,15:00,2023-12-30T15:00:00Z,Aberdeen,St. Mirren,0:1,0:3,0,3,3,A,12,"12,78,93"
+scot-premier,Premiership,Scotland,2023-2024,2023-12-30,12:30,2023-12-30T12:30:00Z,Celtic,Rangers,1:0,2:1,2,1,3,H,25,"25,47,88"
+scot-premier,Premiership,Scotland,2023-2024,2023-12-30,15:00,2023-12-30T15:00:00Z,Motherwell,Livingston,3:1,3:1,3,1,4,H,14,"14,19,23,35"
+scot-premier,Premiership,Scotland,2023-2024,2024-01-02,15:00,2024-01-02T15:00:00Z,Livingston,Hearts,0:0,1:2,1,2,3,A,53,"53,64,79"
+scot-premier,Premiership,Scotland,2023-2024,2024-01-02,15:00,2024-01-02T15:00:00Z,Hibernian,Motherwell,1:1,2:2,2,2,4,D,28,"28,35,64,91"
+scot-premier,Premiership,Scotland,2023-2024,2024-01-02,15:00,2024-01-02T15:00:00Z,Rangers,Kilmarnock,2:0,3:1,3,1,4,H,41,"41,45,58,61"
+scot-premier,Premiership,Scotland,2023-2024,2024-01-02,15:00,2024-01-02T15:00:00Z,Ross County,Aberdeen,0:2,0:3,0,3,3,A,24,"24,30,80"
+scot-premier,Premiership,Scotland,2023-2024,2024-01-02,17:00,2024-01-02T17:00:00Z,St. Mirren,Celtic,0:2,0:3,0,3,3,A,1,"1,6,60"
+scot-premier,Premiership,Scotland,2023-2024,2024-01-23,19:45,2024-01-23T19:45:00Z,Hearts,Dundee FC,0:2,3:2,3,2,5,H,19,"19,38,57,74,86"
+scot-premier,Premiership,Scotland,2023-2024,2024-01-24,19:45,2024-01-24T19:45:00Z,St Johnstone,Aberdeen,0:0,1:1,1,1,2,D,62,"62,78"
+scot-premier,Premiership,Scotland,2023-2024,2024-01-24,19:45,2024-01-24T19:45:00Z,Hibernian,Rangers,0:2,0:3,0,3,3,A,30,"30,47,74"
+scot-premier,Premiership,Scotland,2023-2024,2024-01-27,15:00,2024-01-27T15:00:00Z,St Johnstone,Motherwell,1:1,1:1,1,1,2,D,3,"3,29"
+scot-premier,Premiership,Scotland,2023-2024,2024-01-27,12:30,2024-01-27T12:30:00Z,St. Mirren,Rangers,0:1,0:1,0,1,1,A,14,14
+scot-premier,Premiership,Scotland,2023-2024,2024-01-27,15:00,2024-01-27T15:00:00Z,Livingston,Dundee FC,0:1,1:4,1,4,5,A,19,"19,62,78,79,87"
+scot-premier,Premiership,Scotland,2023-2024,2024-01-27,15:00,2024-01-27T15:00:00Z,Kilmarnock,Hibernian,1:0,2:2,2,2,4,D,25,"25,54,66,81"
+scot-premier,Premiership,Scotland,2023-2024,2024-01-27,15:00,2024-01-27T15:00:00Z,Hearts,Aberdeen,0:0,2:0,2,0,2,H,57,"57,77"
+scot-premier,Premiership,Scotland,2023-2024,2024-01-27,15:00,2024-01-27T15:00:00Z,Celtic,Ross County,1:0,1:0,1,0,1,H,1,1
+scot-premier,Premiership,Scotland,2023-2024,2024-01-30,19:45,2024-01-30T19:45:00Z,Livingston,Ross County,1:1,2:2,2,2,4,D,28,"28,45,85,88"
+scot-premier,Premiership,Scotland,2023-2024,2024-01-30,19:45,2024-01-30T19:45:00Z,Aberdeen,Dundee FC,1:0,1:1,1,1,2,D,31,"31,55"
+scot-premier,Premiership,Scotland,2023-2024,2024-02-03,15:00,2024-02-03T15:00:00Z,Hibernian,St. Mirren,0:3,0:3,0,3,3,A,8,"8,34,44"
+scot-premier,Premiership,Scotland,2023-2024,2024-02-03,15:00,2024-02-03T15:00:00Z,Dundee FC,Hearts,1:0,2:3,2,3,5,A,26,"26,55,59,79,87"
+scot-premier,Premiership,Scotland,2023-2024,2024-02-03,12:30,2024-02-03T12:30:00Z,Aberdeen,Celtic,0:0,1:1,1,1,2,D,50,"50,63"
+scot-premier,Premiership,Scotland,2023-2024,2024-02-03,15:00,2024-02-03T15:00:00Z,Rangers,Livingston,2:0,3:0,3,0,3,H,40,"40,47,56"
+scot-premier,Premiership,Scotland,2023-2024,2024-02-03,15:00,2024-02-03T15:00:00Z,Motherwell,Kilmarnock,1:1,1:1,1,1,2,D,13,"13,38"
+scot-premier,Premiership,Scotland,2023-2024,2024-02-03,15:00,2024-02-03T15:00:00Z,Ross County,St Johnstone,0:1,0:1,0,1,1,A,34,34
+scot-premier,Premiership,Scotland,2023-2024,2024-02-06,19:45,2024-02-06T19:45:00Z,Motherwell,Ross County,3:0,5:0,5,0,5,H,8,"8,21,38,87,91"
+scot-premier,Premiership,Scotland,2023-2024,2024-02-06,20:00,2024-02-06T20:00:00Z,Rangers,Aberdeen,1:1,2:1,2,1,3,H,7,"7,45,72"
+scot-premier,Premiership,Scotland,2023-2024,2024-02-07,19:45,2024-02-07T19:45:00Z,St Johnstone,Hearts,0:0,0:1,0,1,1,A,55,55
+scot-premier,Premiership,Scotland,2023-2024,2024-02-07,19:45,2024-02-07T19:45:00Z,Kilmarnock,Livingston,0:0,1:0,1,0,1,H,88,88
+scot-premier,Premiership,Scotland,2023-2024,2024-02-07,20:00,2024-02-07T20:00:00Z,Hibernian,Celtic,0:1,1:2,1,2,3,A,10,"10,60,92"
+scot-premier,Premiership,Scotland,2023-2024,2024-02-07,19:45,2024-02-07T19:45:00Z,St. Mirren,Dundee FC,0:0,2:0,2,0,2,H,73,"73,91"
+scot-premier,Premiership,Scotland,2023-2024,2024-02-11,14:00,2024-02-11T14:00:00Z,Dundee FC,St Johnstone,0:1,2:1,2,1,3,H,9,"9,75,89"
+scot-premier,Premiership,Scotland,2023-2024,2024-02-14,19:45,2024-02-14T19:45:00Z,Aberdeen,Motherwell,2:3,3:3,3,3,6,D,5,"5,22,26,31,37,50"
+scot-premier,Premiership,Scotland,2023-2024,2024-02-14,19:45,2024-02-14T19:45:00Z,Rangers,Ross County,2:1,3:1,3,1,4,H,5,"5,29,50,92"
+scot-premier,Premiership,Scotland,2023-2024,2024-02-17,15:00,2024-02-17T15:00:00Z,Aberdeen,Hibernian,1:1,2:2,2,2,4,D,12,"12,15,51,67"
+scot-premier,Premiership,Scotland,2023-2024,2024-02-17,15:00,2024-02-17T15:00:00Z,Dundee FC,Ross County,1:0,2:0,2,0,2,H,45,"45,65"
+scot-premier,Premiership,Scotland,2023-2024,2024-02-17,15:00,2024-02-17T15:00:00Z,Celtic,Kilmarnock,1:0,1:1,1,1,2,D,32,"32,92"
+scot-premier,Premiership,Scotland,2023-2024,2024-02-17,15:00,2024-02-17T15:00:00Z,Hearts,Motherwell,0:0,2:0,2,0,2,H,67,"67,92"
+scot-premier,Premiership,Scotland,2023-2024,2024-02-17,15:00,2024-02-17T15:00:00Z,Livingston,St. Mirren,1:0,1:0,1,0,1,H,48,48
+scot-premier,Premiership,Scotland,2023-2024,2024-02-18,12:00,2024-02-18T12:00:00Z,St Johnstone,Rangers,0:1,0:3,0,3,3,A,37,"37,79,87"
+scot-premier,Premiership,Scotland,2023-2024,2024-02-24,15:00,2024-02-24T15:00:00Z,Ross County,Livingston,2:0,3:2,3,2,5,H,21,"21,27,47,86,92"
+scot-premier,Premiership,Scotland,2023-2024,2024-02-24,15:00,2024-02-24T15:00:00Z,St. Mirren,St Johnstone,1:0,2:0,2,0,2,H,36,"36,64"
+scot-premier,Premiership,Scotland,2023-2024,2024-02-24,15:00,2024-02-24T15:00:00Z,Rangers,Hearts,3:0,5:0,5,0,5,H,2,"2,37,44,48,65"
+scot-premier,Premiership,Scotland,2023-2024,2024-02-24,15:00,2024-02-24T15:00:00Z,Kilmarnock,Aberdeen,1:0,2:0,2,0,2,H,50,"50,58"
+scot-premier,Premiership,Scotland,2023-2024,2024-02-24,15:00,2024-02-24T15:00:00Z,Hibernian,Dundee FC,1:0,2:1,2,1,3,H,35,"35,78,81"
+scot-premier,Premiership,Scotland,2023-2024,2024-02-25,12:00,2024-02-25T12:00:00Z,Motherwell,Celtic,1:0,1:3,1,3,4,A,43,"43,51,94,96"
+scot-premier,Premiership,Scotland,2023-2024,2024-02-27,20:00,2024-02-27T20:00:00Z,Ross County,St. Mirren,1:0,1:1,1,1,2,D,11,"11,86"
+scot-premier,Premiership,Scotland,2023-2024,2024-02-28,19:45,2024-02-28T19:45:00Z,Hearts,Hibernian,1:1,1:1,1,1,2,D,28,"28,47"
+scot-premier,Premiership,Scotland,2023-2024,2024-02-28,19:45,2024-02-28T19:45:00Z,Aberdeen,St Johnstone,0:1,0:2,0,2,2,A,44,"44,77"
+scot-premier,Premiership,Scotland,2023-2024,2024-02-28,19:45,2024-02-28T19:45:00Z,Celtic,Dundee FC,6:0,7:1,7,1,8,H,7,"7,18,22,30,36,52,63,84"
+scot-premier,Premiership,Scotland,2023-2024,2024-02-28,19:45,2024-02-28T19:45:00Z,Kilmarnock,Rangers,1:0,1:2,1,2,3,A,11,"11,55,59"
+scot-premier,Premiership,Scotland,2023-2024,2024-02-28,20:00,2024-02-28T20:00:00Z,Livingston,Motherwell,1:0,1:3,1,3,4,A,3,"3,49,71,87"
+scot-premier,Premiership,Scotland,2023-2024,2024-03-02,15:00,2024-03-02T15:00:00Z,St. Mirren,Aberdeen,0:1,2:1,2,1,3,H,1,"1,96,97"
+scot-premier,Premiership,Scotland,2023-2024,2024-03-02,15:00,2024-03-02T15:00:00Z,St Johnstone,Livingston,0:1,1:1,1,1,2,D,37,"37,87"
+scot-premier,Premiership,Scotland,2023-2024,2024-03-02,15:00,2024-03-02T15:00:00Z,Rangers,Motherwell,0:1,1:2,1,2,3,A,9,"9,60,75"
+scot-premier,Premiership,Scotland,2023-2024,2024-03-02,15:00,2024-03-02T15:00:00Z,Hibernian,Ross County,0:0,2:0,2,0,2,H,59,"59,86"
+scot-premier,Premiership,Scotland,2023-2024,2024-03-02,15:00,2024-03-02T15:00:00Z,Dundee FC,Kilmarnock,1:1,2:2,2,2,4,D,11,"11,35,63,91"
+scot-premier,Premiership,Scotland,2023-2024,2024-03-03,12:00,2024-03-03T12:00:00Z,Hearts,Celtic,1:0,2:0,2,0,2,H,43,"43,56"
+scot-premier,Premiership,Scotland,2023-2024,2024-03-13,19:45,2024-03-13T19:45:00Z,Dundee FC,Aberdeen,0:0,1:0,1,0,1,H,66,66
+scot-premier,Premiership,Scotland,2023-2024,2024-03-13,19:45,2024-03-13T19:45:00Z,Ross County,Hibernian,1:0,2:2,2,2,4,D,42,"42,53,77,98"
+scot-premier,Premiership,Scotland,2023-2024,2024-03-16,15:00,2024-03-16T15:00:00Z,Hibernian,Livingston,3:0,3:0,3,0,3,H,5,"5,7,22"
+scot-premier,Premiership,Scotland,2023-2024,2024-03-16,15:00,2024-03-16T15:00:00Z,Celtic,St Johnstone,1:0,3:1,3,1,4,H,40,"40,46,68,81"
+scot-premier,Premiership,Scotland,2023-2024,2024-03-16,15:00,2024-03-16T15:00:00Z,Kilmarnock,St. Mirren,0:2,5:2,5,2,7,H,20,"20,39,61,65,68,73,79"
+scot-premier,Premiership,Scotland,2023-2024,2024-03-16,15:00,2024-03-16T15:00:00Z,Motherwell,Aberdeen,0:1,0:1,0,1,1,A,25,25
+scot-premier,Premiership,Scotland,2023-2024,2024-03-16,15:00,2024-03-16T15:00:00Z,Ross County,Hearts,1:0,2:1,2,1,3,H,42,"42,49,91"
+scot-premier,Premiership,Scotland,2023-2024,2024-03-30,15:00,2024-03-30T15:00:00Z,St Johnstone,Dundee FC,0:1,1:2,1,2,3,A,6,"6,60,80"
+scot-premier,Premiership,Scotland,2023-2024,2024-03-30,15:00,2024-03-30T15:00:00Z,Motherwell,St. Mirren,0:1,1:1,1,1,2,D,18,"18,74"
+scot-premier,Premiership,Scotland,2023-2024,2024-03-30,15:00,2024-03-30T15:00:00Z,Aberdeen,Ross County,1:1,2:1,2,1,3,H,5,"5,26,78"
+scot-premier,Premiership,Scotland,2023-2024,2024-03-30,15:00,2024-03-30T15:00:00Z,Hearts,Kilmarnock,1:0,1:1,1,1,2,D,10,"10,67"
+scot-premier,Premiership,Scotland,2023-2024,2024-03-30,15:00,2024-03-30T15:00:00Z,Rangers,Hibernian,2:1,3:1,3,1,4,H,26,"26,47,52,85"
+scot-premier,Premiership,Scotland,2023-2024,2024-03-31,11:00,2024-03-31T11:00:00Z,Livingston,Celtic,0:0,0:3,0,3,3,A,49,"49,72,82"
+scot-premier,Premiership,Scotland,2023-2024,2024-04-06,14:00,2024-04-06T14:00:00Z,Dundee FC,Motherwell,1:0,2:3,2,3,5,A,36,"36,70,79,81,93"
+scot-premier,Premiership,Scotland,2023-2024,2024-04-06,14:00,2024-04-06T14:00:00Z,Kilmarnock,Ross County,0:0,1:0,1,0,1,H,64,64
+scot-premier,Premiership,Scotland,2023-2024,2024-04-06,14:00,2024-04-06T14:00:00Z,Hibernian,St Johnstone,0:0,1:2,1,2,3,A,49,"49,56,81"
+scot-premier,Premiership,Scotland,2023-2024,2024-04-06,14:00,2024-04-06T14:00:00Z,Livingston,Aberdeen,0:0,0:0,0,0,0,D,,
+scot-premier,Premiership,Scotland,2023-2024,2024-04-06,14:00,2024-04-06T14:00:00Z,St. Mirren,Hearts,0:1,1:2,1,2,3,A,33,"33,62,68"
+scot-premier,Premiership,Scotland,2023-2024,2024-04-07,11:00,2024-04-07T11:00:00Z,Rangers,Celtic,0:2,3:3,3,3,6,D,1,"1,34,55,86,87,93"
+scot-premier,Premiership,Scotland,2023-2024,2024-04-13,14:00,2024-04-13T14:00:00Z,Aberdeen,Dundee FC,0:0,0:0,0,0,0,D,,
+scot-premier,Premiership,Scotland,2023-2024,2024-04-13,14:00,2024-04-13T14:00:00Z,St Johnstone,Kilmarnock,0:1,0:2,0,2,2,A,23,"23,81"
+scot-premier,Premiership,Scotland,2023-2024,2024-04-13,14:00,2024-04-13T14:00:00Z,Motherwell,Hibernian,0:0,1:1,1,1,2,D,65,"65,94"
+scot-premier,Premiership,Scotland,2023-2024,2024-04-13,14:00,2024-04-13T14:00:00Z,Hearts,Livingston,4:2,4:2,4,2,6,H,10,"10,22,29,32,40,51"
+scot-premier,Premiership,Scotland,2023-2024,2024-04-13,14:00,2024-04-13T14:00:00Z,Celtic,St. Mirren,0:0,3:0,3,0,3,H,52,"52,60,86"
+scot-premier,Premiership,Scotland,2023-2024,2024-04-14,11:00,2024-04-14T11:00:00Z,Ross County,Rangers,0:1,3:2,3,2,5,H,15,"15,47,50,69,89"
+scot-premier,Premiership,Scotland,2023-2024,2024-04-17,19:00,2024-04-17T19:00:00Z,Dundee FC,Rangers,0:0,0:0,0,0,0,D,,
+scot-premier,Premiership,Scotland,2024-2025,2024-08-03,11:30,2024-08-03T11:30:00Z,Hearts,Rangers,0:0,0:0,0,0,0,D,,
+scot-premier,Premiership,Scotland,2024-2025,2024-08-03,14:00,2024-08-03T14:00:00Z,Motherwell,Ross County,0:0,0:0,0,0,0,D,,
+scot-premier,Premiership,Scotland,2024-2025,2024-08-04,15:30,2024-08-04T15:30:00Z,Celtic,Kilmarnock,2:0,4:0,4,0,4,H,17,"17,40,59,94"
+scot-premier,Premiership,Scotland,2024-2025,2024-08-04,12:30,2024-08-04T12:30:00Z,Dundee Utd,Dundee FC,2:1,2:2,2,2,4,D,13,"13,18,23,79"
+scot-premier,Premiership,Scotland,2024-2025,2024-08-04,14:00,2024-08-04T14:00:00Z,St. Mirren,Hibernian,0:0,3:0,3,0,3,H,48,"48,78,80"
+scot-premier,Premiership,Scotland,2024-2025,2024-08-05,19:00,2024-08-05T19:00:00Z,St Johnstone,Aberdeen,0:1,1:2,1,2,3,A,22,"22,62,88"
+scot-premier,Premiership,Scotland,2024-2025,2024-08-10,14:00,2024-08-10T14:00:00Z,Ross County,Dundee Utd,0:0,1:1,1,1,2,D,48,"48,95"
+scot-premier,Premiership,Scotland,2024-2025,2024-08-10,14:00,2024-08-10T14:00:00Z,Rangers,Motherwell,2:1,2:1,2,1,3,H,13,"13,17,24"
+scot-premier,Premiership,Scotland,2024-2025,2024-08-10,16:30,2024-08-10T16:30:00Z,Dundee FC,Hearts,3:0,3:1,3,1,4,H,23,"23,47,50,61"
+scot-premier,Premiership,Scotland,2024-2025,2024-08-11,11:30,2024-08-11T11:30:00Z,Hibernian,Celtic,0:2,0:2,0,2,2,A,3,"3,19"
+scot-premier,Premiership,Scotland,2024-2025,2024-08-11,14:00,2024-08-11T14:00:00Z,Kilmarnock,St Johnstone,0:2,0:3,0,3,3,A,3,"3,33,81"
+scot-premier,Premiership,Scotland,2024-2025,2024-08-11,14:00,2024-08-11T14:00:00Z,Aberdeen,St. Mirren,1:1,3:1,3,1,4,H,39,"39,48,54,81"
+scot-premier,Premiership,Scotland,2024-2025,2024-08-24,14:00,2024-08-24T14:00:00Z,Dundee Utd,St Johnstone,0:0,2:0,2,0,2,H,54,"54,88"
+scot-premier,Premiership,Scotland,2024-2025,2024-08-24,14:00,2024-08-24T14:00:00Z,Hibernian,Dundee FC,1:1,2:2,2,2,4,D,9,"9,45,72,88"
+scot-premier,Premiership,Scotland,2024-2025,2024-08-24,14:00,2024-08-24T14:00:00Z,Rangers,Ross County,2:0,6:0,6,0,6,H,18,"18,45,58,65,69,90"
+scot-premier,Premiership,Scotland,2024-2025,2024-08-25,14:00,2024-08-25T14:00:00Z,Motherwell,Hearts,1:0,3:1,3,1,4,H,24,"24,59,65,81"
+scot-premier,Premiership,Scotland,2024-2025,2024-08-25,11:00,2024-08-25T11:00:00Z,St. Mirren,Celtic,0:2,0:3,0,3,3,A,3,"3,33,71"
+scot-premier,Premiership,Scotland,2024-2025,2024-08-25,14:00,2024-08-25T14:00:00Z,Aberdeen,Kilmarnock,1:0,2:0,2,0,2,H,23,"23,65"
+scot-premier,Premiership,Scotland,2024-2025,2024-08-31,16:45,2024-08-31T16:45:00Z,Ross County,Aberdeen,0:0,0:1,0,1,1,A,98,98
+scot-premier,Premiership,Scotland,2024-2025,2024-08-31,14:00,2024-08-31T14:00:00Z,St Johnstone,Motherwell,0:1,1:2,1,2,3,A,11,"11,64,94"
+scot-premier,Premiership,Scotland,2024-2025,2024-08-31,14:00,2024-08-31T14:00:00Z,Dundee FC,St. Mirren,1:2,2:2,2,2,4,D,26,"26,30,36,54"
+scot-premier,Premiership,Scotland,2024-2025,2024-09-01,11:30,2024-09-01T11:30:00Z,Celtic,Rangers,2:0,3:0,3,0,3,H,17,"17,40,75"
+scot-premier,Premiership,Scotland,2024-2025,2024-09-01,14:00,2024-09-01T14:00:00Z,Kilmarnock,Hibernian,0:0,1:1,1,1,2,D,50,"50,92"
+scot-premier,Premiership,Scotland,2024-2025,2024-09-01,14:00,2024-09-01T14:00:00Z,Hearts,Dundee Utd,0:0,0:1,0,1,1,A,76,76
+scot-premier,Premiership,Scotland,2024-2025,2024-09-14,14:00,2024-09-14T14:00:00Z,St. Mirren,Kilmarnock,2:1,2:2,2,2,4,D,7,"7,11,41,71"
+scot-premier,Premiership,Scotland,2024-2025,2024-09-14,14:00,2024-09-14T14:00:00Z,Celtic,Hearts,0:0,2:0,2,0,2,H,52,"52,89"
+scot-premier,Premiership,Scotland,2024-2025,2024-09-14,14:00,2024-09-14T14:00:00Z,Hibernian,St Johnstone,1:0,2:0,2,0,2,H,46,"46,72"
+scot-premier,Premiership,Scotland,2024-2025,2024-09-14,14:00,2024-09-14T14:00:00Z,Ross County,Dundee FC,2:0,2:0,2,0,2,H,6,"6,49"
+scot-premier,Premiership,Scotland,2024-2025,2024-09-14,14:00,2024-09-14T14:00:00Z,Aberdeen,Motherwell,1:0,2:1,2,1,3,H,27,"27,80,88"
+scot-premier,Premiership,Scotland,2024-2025,2024-09-15,11:00,2024-09-15T11:00:00Z,Dundee Utd,Rangers,0:1,0:1,0,1,1,A,7,7
+scot-premier,Premiership,Scotland,2024-2025,2024-09-21,14:00,2024-09-21T14:00:00Z,St. Mirren,Hearts,2:1,2:1,2,1,3,H,8,"8,18,34"
+scot-premier,Premiership,Scotland,2024-2025,2024-09-21,14:00,2024-09-21T14:00:00Z,Ross County,St Johnstone,1:1,3:3,3,3,6,D,19,"19,44,60,84,87,97"
+scot-premier,Premiership,Scotland,2024-2025,2024-09-28,14:00,2024-09-28T14:00:00Z,Hearts,Ross County,0:1,1:1,1,1,2,D,35,"35,96"
+scot-premier,Premiership,Scotland,2024-2025,2024-09-28,14:00,2024-09-28T14:00:00Z,Kilmarnock,Dundee Utd,0:1,3:3,3,3,6,D,21,"21,47,58,64,79,99"
+scot-premier,Premiership,Scotland,2024-2025,2024-09-28,16:45,2024-09-28T16:45:00Z,St Johnstone,Celtic,0:3,0:6,0,6,6,A,35,"35,43,45,54,72,83"
+scot-premier,Premiership,Scotland,2024-2025,2024-09-28,14:00,2024-09-28T14:00:00Z,Motherwell,St. Mirren,2:1,2:1,2,1,3,H,9,"9,19,44"
+scot-premier,Premiership,Scotland,2024-2025,2024-09-28,14:00,2024-09-28T14:00:00Z,Dundee FC,Aberdeen,1:2,1:2,1,2,3,A,15,"15,32,45"
+scot-premier,Premiership,Scotland,2024-2025,2024-09-29,11:00,2024-09-29T11:00:00Z,Rangers,Hibernian,1:0,1:0,1,0,1,H,34,34
+scot-premier,Premiership,Scotland,2024-2025,2024-10-05,14:00,2024-10-05T14:00:00Z,St. Mirren,Dundee Utd,0:0,0:1,0,1,1,A,75,75
+scot-premier,Premiership,Scotland,2024-2025,2024-10-05,14:00,2024-10-05T14:00:00Z,Hibernian,Motherwell,0:0,1:2,1,2,3,A,56,"56,59,80"
+scot-premier,Premiership,Scotland,2024-2025,2024-10-05,14:00,2024-10-05T14:00:00Z,Dundee FC,Kilmarnock,1:0,2:3,2,3,5,A,24,"24,81,86,88,94"
+scot-premier,Premiership,Scotland,2024-2025,2024-10-06,19:00,2024-10-06T19:00:00Z,Rangers,St Johnstone,1:0,2:0,2,0,2,H,34,"34,58"
+scot-premier,Premiership,Scotland,2024-2025,2024-10-06,11:00,2024-10-06T11:00:00Z,Ross County,Celtic,1:0,1:2,1,2,3,A,43,"43,76,88"
+scot-premier,Premiership,Scotland,2024-2025,2024-10-06,14:00,2024-10-06T14:00:00Z,Aberdeen,Hearts,1:1,3:2,3,2,5,H,2,"2,36,63,65,88"
+scot-premier,Premiership,Scotland,2024-2025,2024-10-19,14:00,2024-10-19T14:00:00Z,Dundee Utd,Hibernian,1:1,3:2,3,2,5,H,20,"20,43,72,93,99"
+scot-premier,Premiership,Scotland,2024-2025,2024-10-19,14:00,2024-10-19T14:00:00Z,Motherwell,Dundee FC,0:1,0:1,0,1,1,A,38,38
+scot-premier,Premiership,Scotland,2024-2025,2024-10-19,14:00,2024-10-19T14:00:00Z,St Johnstone,Ross County,2:0,3:0,3,0,3,H,16,"16,45,94"
+scot-premier,Premiership,Scotland,2024-2025,2024-10-19,14:00,2024-10-19T14:00:00Z,Hearts,St. Mirren,1:0,4:0,4,0,4,H,15,"15,47,86,93"
+scot-premier,Premiership,Scotland,2024-2025,2024-10-19,14:00,2024-10-19T14:00:00Z,Celtic,Aberdeen,2:0,2:2,2,2,4,D,24,"24,27,50,60"
+scot-premier,Premiership,Scotland,2024-2025,2024-10-20,11:00,2024-10-20T11:00:00Z,Kilmarnock,Rangers,0:0,1:0,1,0,1,H,87,87
+scot-premier,Premiership,Scotland,2024-2025,2024-10-26,16:30,2024-10-26T16:30:00Z,Aberdeen,Dundee Utd,0:0,1:0,1,0,1,H,84,84
+scot-premier,Premiership,Scotland,2024-2025,2024-10-26,14:00,2024-10-26T14:00:00Z,Dundee FC,St Johnstone,1:0,1:2,1,2,3,A,12,"12,64,90"
+scot-premier,Premiership,Scotland,2024-2025,2024-10-26,14:00,2024-10-26T14:00:00Z,Ross County,Kilmarnock,0:1,2:1,2,1,3,H,39,"39,61,82"
+scot-premier,Premiership,Scotland,2024-2025,2024-10-27,15:00,2024-10-27T15:00:00Z,Motherwell,Celtic,0:1,0:3,0,3,3,A,27,"27,56,88"
+scot-premier,Premiership,Scotland,2024-2025,2024-10-27,15:00,2024-10-27T15:00:00Z,Rangers,St. Mirren,1:1,2:1,2,1,3,H,13,"13,26,69"
+scot-premier,Premiership,Scotland,2024-2025,2024-10-27,12:00,2024-10-27T12:00:00Z,Hibernian,Hearts,0:0,1:1,1,1,2,D,65,"65,87"
+scot-premier,Premiership,Scotland,2024-2025,2024-10-30,19:45,2024-10-30T19:45:00Z,Hearts,Kilmarnock,1:0,1:2,1,2,3,A,44,"44,58,63"
+scot-premier,Premiership,Scotland,2024-2025,2024-10-30,19:45,2024-10-30T19:45:00Z,Dundee Utd,Motherwell,1:1,1:2,1,2,3,A,23,"23,36,74"
+scot-premier,Premiership,Scotland,2024-2025,2024-10-30,20:00,2024-10-30T20:00:00Z,Aberdeen,Rangers,1:0,2:1,2,1,3,H,31,"31,63,74"
+scot-premier,Premiership,Scotland,2024-2025,2024-10-30,19:45,2024-10-30T19:45:00Z,St. Mirren,St Johnstone,1:1,3:1,3,1,4,H,8,"8,30,57,93"
+scot-premier,Premiership,Scotland,2024-2025,2024-10-30,19:45,2024-10-30T19:45:00Z,Celtic,Dundee FC,0:0,2:0,2,0,2,H,60,"60,67"
+scot-premier,Premiership,Scotland,2024-2025,2024-10-30,19:45,2024-10-30T19:45:00Z,Ross County,Hibernian,0:0,0:0,0,0,0,D,,
+scot-premier,Premiership,Scotland,2024-2025,2024-11-02,15:00,2024-11-02T15:00:00Z,St. Mirren,Ross County,0:0,0:0,0,0,0,D,,
+scot-premier,Premiership,Scotland,2024-2025,2024-11-02,15:00,2024-11-02T15:00:00Z,St Johnstone,Hearts,0:1,1:2,1,2,3,A,23,"23,68,76"
+scot-premier,Premiership,Scotland,2024-2025,2024-11-03,15:00,2024-11-03T15:00:00Z,Hibernian,Dundee Utd,1:0,1:1,1,1,2,D,28,"28,90"
+scot-premier,Premiership,Scotland,2024-2025,2024-11-03,15:00,2024-11-03T15:00:00Z,Dundee FC,Kilmarnock,1:2,3:2,3,2,5,H,24,"24,40,41,56,94"
+scot-premier,Premiership,Scotland,2024-2025,2024-11-09,17:30,2024-11-09T17:30:00Z,Aberdeen,Dundee FC,0:0,4:1,4,1,5,H,53,"53,57,70,72,97"
+scot-premier,Premiership,Scotland,2024-2025,2024-11-09,15:00,2024-11-09T15:00:00Z,Dundee Utd,Ross County,0:0,3:0,3,0,3,H,57,"57,68,92"
+scot-premier,Premiership,Scotland,2024-2025,2024-11-09,15:00,2024-11-09T15:00:00Z,Motherwell,St Johnstone,2:0,2:1,2,1,3,H,20,"20,34,58"
+scot-premier,Premiership,Scotland,2024-2025,2024-11-09,15:00,2024-11-09T15:00:00Z,Hibernian,St. Mirren,0:2,1:2,1,2,3,A,16,"16,31,94"
+scot-premier,Premiership,Scotland,2024-2025,2024-11-10,15:00,2024-11-10T15:00:00Z,Kilmarnock,Celtic,0:1,0:2,0,2,2,A,49,"49,71"
+scot-premier,Premiership,Scotland,2024-2025,2024-11-10,17:00,2024-11-10T17:00:00Z,Rangers,Hearts,1:0,1:0,1,0,1,H,6,6
+scot-premier,Premiership,Scotland,2024-2025,2024-11-23,17:45,2024-11-23T17:45:00Z,Dundee FC,Hibernian,3:1,4:1,4,1,5,H,2,"2,26,31,47,92"
+scot-premier,Premiership,Scotland,2024-2025,2024-11-23,16:00,2024-11-23T16:00:00Z,St. Mirren,Aberdeen,1:0,2:1,2,1,3,H,19,"19,50,83"
+scot-premier,Premiership,Scotland,2024-2025,2024-11-23,15:00,2024-11-23T15:00:00Z,St Johnstone,Kilmarnock,0:0,1:0,1,0,1,H,53,53
+scot-premier,Premiership,Scotland,2024-2025,2024-11-23,15:15,2024-11-23T15:15:00Z,Ross County,Motherwell,0:0,2:1,2,1,3,H,47,"47,54,83"
+scot-premier,Premiership,Scotland,2024-2025,2024-11-23,15:45,2024-11-23T15:45:00Z,Rangers,Dundee Utd,0:1,1:1,1,1,2,D,36,"36,66"
+scot-premier,Premiership,Scotland,2024-2025,2024-11-23,19:45,2024-11-23T19:45:00Z,Hearts,Celtic,0:0,1:4,1,4,5,A,55,"55,60,78,82,94"
+scot-premier,Premiership,Scotland,2024-2025,2024-11-26,19:45,2024-11-26T19:45:00Z,Hibernian,Aberdeen,1:0,3:3,3,3,6,D,40,"40,55,76,92,95,96"
+scot-premier,Premiership,Scotland,2024-2025,2024-11-30,15:00,2024-11-30T15:00:00Z,Celtic,Ross County,5:0,5:0,5,0,5,H,10,"10,27,35,36,40"
+scot-premier,Premiership,Scotland,2024-2025,2024-11-30,15:00,2024-11-30T15:00:00Z,Dundee Utd,St. Mirren,0:0,2:0,2,0,2,H,79,"79,93"
+scot-premier,Premiership,Scotland,2024-2025,2024-11-30,15:00,2024-11-30T15:00:00Z,Kilmarnock,Dundee FC,0:0,1:1,1,1,2,D,71,"71,80"
+scot-premier,Premiership,Scotland,2024-2025,2024-11-30,15:00,2024-11-30T15:00:00Z,Motherwell,Hibernian,0:2,0:3,0,3,3,A,26,"26,38,81"
+scot-premier,Premiership,Scotland,2024-2025,2024-12-01,12:00,2024-12-01T12:00:00Z,St Johnstone,Rangers,0:0,0:1,0,1,1,A,63,63
+scot-premier,Premiership,Scotland,2024-2025,2024-12-01,15:00,2024-12-01T15:00:00Z,Hearts,Aberdeen,0:1,1:1,1,1,2,D,37,"37,62"
+scot-premier,Premiership,Scotland,2024-2025,2024-12-04,20:00,2024-12-04T20:00:00Z,Aberdeen,Celtic,0:0,0:1,0,1,1,A,78,78
+scot-premier,Premiership,Scotland,2024-2025,2024-12-04,19:45,2024-12-04T19:45:00Z,Rangers,Kilmarnock,1:0,6:0,6,0,6,H,37,"37,53,55,61,69,77"
+scot-premier,Premiership,Scotland,2024-2025,2024-12-04,19:45,2024-12-04T19:45:00Z,Dundee FC,Motherwell,1:1,4:1,4,1,5,H,14,"14,19,60,63,67"
+scot-premier,Premiership,Scotland,2024-2025,2024-12-07,15:00,2024-12-07T15:00:00Z,Dundee Utd,Kilmarnock,0:0,1:1,1,1,2,D,79,"79,95"
+scot-premier,Premiership,Scotland,2024-2025,2024-12-07,15:00,2024-12-07T15:00:00Z,Aberdeen,St Johnstone,0:1,1:1,1,1,2,D,25,"25,56"
+scot-premier,Premiership,Scotland,2024-2025,2024-12-07,15:00,2024-12-07T15:00:00Z,Celtic,Hibernian,1:0,3:0,3,0,3,H,6,"6,54,84"
+scot-premier,Premiership,Scotland,2024-2025,2024-12-07,15:00,2024-12-07T15:00:00Z,Hearts,Dundee FC,2:0,2:0,2,0,2,H,21,"21,31"
+scot-premier,Premiership,Scotland,2024-2025,2024-12-07,15:00,2024-12-07T15:00:00Z,St. Mirren,Motherwell,0:0,0:1,0,1,1,A,94,94
+scot-premier,Premiership,Scotland,2024-2025,2024-12-08,12:00,2024-12-08T12:00:00Z,Ross County,Rangers,0:2,0:3,0,3,3,A,6,"6,37,86"
+scot-premier,Premiership,Scotland,2024-2025,2024-12-14,15:00,2024-12-14T15:00:00Z,St Johnstone,St. Mirren,0:1,2:3,2,3,5,A,10,"10,52,81,88,99"
+scot-premier,Premiership,Scotland,2024-2025,2024-12-14,15:00,2024-12-14T15:00:00Z,Motherwell,Dundee Utd,3:1,4:3,4,3,7,H,1,"1,7,33,40,54,67,87"
+scot-premier,Premiership,Scotland,2024-2025,2024-12-14,15:00,2024-12-14T15:00:00Z,Hibernian,Ross County,1:1,3:1,3,1,4,H,3,"3,51,73,94"
+scot-premier,Premiership,Scotland,2024-2025,2024-12-15,15:00,2024-12-15T15:00:00Z,Kilmarnock,Hearts,1:0,1:0,1,0,1,H,18,18
+scot-premier,Premiership,Scotland,2024-2025,2024-12-20,19:45,2024-12-20T19:45:00Z,Motherwell,Kilmarnock,1:0,1:1,1,1,2,D,17,"17,74"
+scot-premier,Premiership,Scotland,2024-2025,2024-12-21,15:00,2024-12-21T15:00:00Z,Rangers,Dundee FC,0:0,1:0,1,0,1,H,46,46
+scot-premier,Premiership,Scotland,2024-2025,2024-12-21,15:00,2024-12-21T15:00:00Z,Ross County,St. Mirren,0:1,1:2,1,2,3,A,27,"27,46,89"
+scot-premier,Premiership,Scotland,2024-2025,2024-12-21,15:00,2024-12-21T15:00:00Z,Aberdeen,Hibernian,1:2,1:3,1,3,4,A,14,"14,18,35,49"
+scot-premier,Premiership,Scotland,2024-2025,2024-12-22,12:00,2024-12-22T12:00:00Z,Dundee Utd,Celtic,0:0,0:0,0,0,0,D,,
+scot-premier,Premiership,Scotland,2024-2025,2024-12-22,15:00,2024-12-22T15:00:00Z,Hearts,St Johnstone,1:0,2:1,2,1,3,H,16,"16,53,58"
+scot-premier,Premiership,Scotland,2024-2025,2024-12-26,12:30,2024-12-26T12:30:00Z,Hearts,Hibernian,1:1,1:2,1,2,3,A,9,"9,47,78"
+scot-premier,Premiership,Scotland,2024-2025,2024-12-26,15:00,2024-12-26T15:00:00Z,Dundee FC,Ross County,0:1,0:3,0,3,3,A,23,"23,70,78"
+scot-premier,Premiership,Scotland,2024-2025,2024-12-26,15:00,2024-12-26T15:00:00Z,Celtic,Motherwell,1:0,4:0,4,0,4,H,46,"46,57,74,81"
+scot-premier,Premiership,Scotland,2024-2025,2024-12-26,15:00,2024-12-26T15:00:00Z,St Johnstone,Dundee Utd,1:0,1:2,1,2,3,A,44,"44,51,60"
+scot-premier,Premiership,Scotland,2024-2025,2024-12-26,15:00,2024-12-26T15:00:00Z,Kilmarnock,Aberdeen,1:0,4:0,4,0,4,H,18,"18,59,87,93"
+scot-premier,Premiership,Scotland,2024-2025,2024-12-26,17:45,2024-12-26T17:45:00Z,St. Mirren,Rangers,1:0,2:1,2,1,3,H,30,"30,61,93"
+scot-premier,Premiership,Scotland,2024-2025,2024-12-29,15:00,2024-12-29T15:00:00Z,Hibernian,Kilmarnock,1:0,1:0,1,0,1,H,25,25
+scot-premier,Premiership,Scotland,2024-2025,2024-12-29,15:00,2024-12-29T15:00:00Z,Celtic,St Johnstone,1:0,4:0,4,0,4,H,30,"30,59,64,73"
+scot-premier,Premiership,Scotland,2024-2025,2024-12-29,15:00,2024-12-29T15:00:00Z,Ross County,Hearts,0:1,2:2,2,2,4,D,2,"2,48,97,99"
+scot-premier,Premiership,Scotland,2024-2025,2024-12-29,15:00,2024-12-29T15:00:00Z,St. Mirren,Dundee FC,1:1,1:2,1,2,3,A,29,"29,40,66"
+scot-premier,Premiership,Scotland,2024-2025,2024-12-29,17:15,2024-12-29T17:15:00Z,Dundee Utd,Aberdeen,0:0,1:0,1,0,1,H,94,94
+scot-premier,Premiership,Scotland,2024-2025,2024-12-29,15:00,2024-12-29T15:00:00Z,Motherwell,Rangers,2:0,2:2,2,2,4,D,16,"16,35,50,68"
+scot-premier,Premiership,Scotland,2024-2025,2025-01-02,15:00,2025-01-02T15:00:00Z,Hearts,Motherwell,1:0,1:0,1,0,1,H,7,7
+scot-premier,Premiership,Scotland,2024-2025,2025-01-02,17:30,2025-01-02T17:30:00Z,Dundee FC,Dundee Utd,0:0,1:2,1,2,3,A,61,"61,65,88"
+scot-premier,Premiership,Scotland,2024-2025,2025-01-02,15:00,2025-01-02T15:00:00Z,Kilmarnock,St. Mirren,1:0,2:0,2,0,2,H,8,"8,65"
+scot-premier,Premiership,Scotland,2024-2025,2025-01-02,15:00,2025-01-02T15:00:00Z,Rangers,Celtic,1:0,3:0,3,0,3,H,7,"7,66,81"
+scot-premier,Premiership,Scotland,2024-2025,2025-01-02,15:00,2025-01-02T15:00:00Z,St Johnstone,Hibernian,1:0,1:1,1,1,2,D,49,"49,79"
+scot-premier,Premiership,Scotland,2024-2025,2025-01-02,15:00,2025-01-02T15:00:00Z,Aberdeen,Ross County,1:1,1:2,1,2,3,A,24,"24,56,60"
+scot-premier,Premiership,Scotland,2024-2025,2025-01-05,15:00,2025-01-05T15:00:00Z,Kilmarnock,Ross County,0:0,0:1,0,1,1,A,86,86
+scot-premier,Premiership,Scotland,2024-2025,2025-01-05,12:00,2025-01-05T12:00:00Z,Hibernian,Rangers,1:2,3:3,3,3,6,D,4,"4,19,32,61,74,83"
+scot-premier,Premiership,Scotland,2024-2025,2025-01-05,14:30,2025-01-05T14:30:00Z,Motherwell,Aberdeen,2:0,2:0,2,0,2,H,34,"34,45"
+scot-premier,Premiership,Scotland,2024-2025,2025-01-05,15:00,2025-01-05T15:00:00Z,Celtic,St. Mirren,2:0,3:0,3,0,3,H,33,"33,43,68"
+scot-premier,Premiership,Scotland,2024-2025,2025-01-05,15:00,2025-01-05T15:00:00Z,St Johnstone,Dundee FC,0:3,1:3,1,3,4,A,3,"3,10,22,67"
+scot-premier,Premiership,Scotland,2024-2025,2025-01-05,15:00,2025-01-05T15:00:00Z,Dundee Utd,Hearts,0:0,0:1,0,1,1,A,73,73
+scot-premier,Premiership,Scotland,2024-2025,2025-01-08,19:45,2025-01-08T19:45:00Z,Kilmarnock,Motherwell,0:0,0:0,0,0,0,D,,
+scot-premier,Premiership,Scotland,2024-2025,2025-01-08,19:45,2025-01-08T19:45:00Z,Celtic,Dundee Utd,1:0,2:0,2,0,2,H,23,"23,83"
+scot-premier,Premiership,Scotland,2024-2025,2025-01-09,20:00,2025-01-09T20:00:00Z,Dundee FC,Rangers,1:1,1:1,1,1,2,D,6,"6,34"
+scot-premier,Premiership,Scotland,2024-2025,2025-01-11,15:00,2025-01-11T15:00:00Z,St. Mirren,Dundee Utd,0:0,0:1,0,1,1,A,88,88
+scot-premier,Premiership,Scotland,2024-2025,2025-01-11,15:00,2025-01-11T15:00:00Z,Hibernian,Motherwell,2:0,3:1,3,1,4,H,27,"27,30,76,81"
+scot-premier,Premiership,Scotland,2024-2025,2025-01-11,12:30,2025-01-11T12:30:00Z,Ross County,Celtic,0:1,1:4,1,4,5,A,40,"40,60,81,96,98"
+scot-premier,Premiership,Scotland,2024-2025,2025-01-12,15:00,2025-01-12T15:00:00Z,Aberdeen,Hearts,0:0,0:0,0,0,0,D,,
+scot-premier,Premiership,Scotland,2024-2025,2025-01-12,15:00,2025-01-12T15:00:00Z,Rangers,St Johnstone,3:0,3:1,3,1,4,H,16,"16,20,25,54"
+scot-premier,Premiership,Scotland,2024-2025,2025-01-14,20:00,2025-01-14T20:00:00Z,Dundee FC,Celtic,1:1,3:3,3,3,6,D,5,"5,41,53,54,78,93"
+scot-premier,Premiership,Scotland,2024-2025,2025-01-15,20:00,2025-01-15T20:00:00Z,Rangers,Aberdeen,1:0,3:0,3,0,3,H,13,"13,93,97"
+scot-premier,Premiership,Scotland,2024-2025,2025-01-25,15:00,2025-01-25T15:00:00Z,Ross County,Hibernian,0:1,1:1,1,1,2,D,42,"42,87"
+scot-premier,Premiership,Scotland,2024-2025,2025-01-25,15:00,2025-01-25T15:00:00Z,Hearts,Kilmarnock,1:0,3:2,3,2,5,H,7,"7,50,58,61,67"
+scot-premier,Premiership,Scotland,2024-2025,2025-01-25,15:00,2025-01-25T15:00:00Z,Aberdeen,St. Mirren,0:2,0:3,0,3,3,A,7,"7,36,78"
+scot-premier,Premiership,Scotland,2024-2025,2025-01-25,15:00,2025-01-25T15:00:00Z,St Johnstone,Motherwell,0:1,2:1,2,1,3,H,4,"4,86,88"
+scot-premier,Premiership,Scotland,2024-2025,2025-01-26,12:00,2025-01-26T12:00:00Z,Dundee Utd,Rangers,1:1,1:3,1,3,4,A,19,"19,37,49,86"
+scot-premier,Premiership,Scotland,2024-2025,2025-02-01,15:00,2025-02-01T15:00:00Z,Hibernian,Aberdeen,1:0,2:0,2,0,2,H,24,"24,48"
+scot-premier,Premiership,Scotland,2024-2025,2025-02-01,15:00,2025-02-01T15:00:00Z,Dundee FC,Hearts,0:2,0:6,0,6,6,A,15,"15,17,51,67,77,92"
+scot-premier,Premiership,Scotland,2024-2025,2025-02-01,15:00,2025-02-01T15:00:00Z,St. Mirren,St Johnstone,0:0,0:1,0,1,1,A,71,71
+scot-premier,Premiership,Scotland,2024-2025,2025-02-01,17:45,2025-02-01T17:45:00Z,Kilmarnock,Dundee Utd,0:0,1:0,1,0,1,H,72,72
+scot-premier,Premiership,Scotland,2024-2025,2025-02-02,15:00,2025-02-02T15:00:00Z,Motherwell,Celtic,1:2,1:3,1,3,4,A,1,"1,23,29,94"
+scot-premier,Premiership,Scotland,2024-2025,2025-02-02,15:00,2025-02-02T15:00:00Z,Rangers,Ross County,3:0,4:0,4,0,4,H,18,"18,25,36,79"
+scot-premier,Premiership,Scotland,2024-2025,2025-02-05,19:45,2025-02-05T19:45:00Z,Celtic,Dundee FC,2:0,6:0,6,0,6,H,18,"18,46,55,59,71,81"
+scot-premier,Premiership,Scotland,2024-2025,2025-02-15,15:00,2025-02-15T15:00:00Z,Motherwell,Ross County,0:1,0:3,0,3,3,A,32,"32,59,89"
+scot-premier,Premiership,Scotland,2024-2025,2025-02-15,15:00,2025-02-15T15:00:00Z,Dundee FC,Aberdeen,0:1,1:2,1,2,3,A,29,"29,52,54"
+scot-premier,Premiership,Scotland,2024-2025,2025-02-15,15:00,2025-02-15T15:00:00Z,Kilmarnock,St Johnstone,1:0,3:1,3,1,4,H,9,"9,56,60,91"
+scot-premier,Premiership,Scotland,2024-2025,2025-02-15,15:00,2025-02-15T15:00:00Z,Celtic,Dundee Utd,2:0,3:0,3,0,3,H,23,"23,35,84"
+scot-premier,Premiership,Scotland,2024-2025,2025-02-16,12:00,2025-02-16T12:00:00Z,Hearts,Rangers,0:1,1:3,1,3,4,A,20,"20,49,61,73"
+scot-premier,Premiership,Scotland,2024-2025,2025-02-16,14:00,2025-02-16T14:00:00Z,St. Mirren,Hibernian,0:0,0:0,0,0,0,D,,
+scot-premier,Premiership,Scotland,2024-2025,2025-02-22,15:00,2025-02-22T15:00:00Z,Ross County,Dundee FC,1:1,3:1,3,1,4,H,4,"4,18,47,49"
+scot-premier,Premiership,Scotland,2024-2025,2025-02-22,15:00,2025-02-22T15:00:00Z,Rangers,St. Mirren,0:0,0:2,0,2,2,A,51,"51,70"
+scot-premier,Premiership,Scotland,2024-2025,2025-02-22,12:30,2025-02-22T12:30:00Z,Hibernian,Celtic,2:0,2:1,2,1,3,H,2,"2,49,68"
+scot-premier,Premiership,Scotland,2024-2025,2025-02-22,15:00,2025-02-22T15:00:00Z,Dundee Utd,Motherwell,1:0,1:0,1,0,1,H,31,31
+scot-premier,Premiership,Scotland,2024-2025,2025-02-22,15:00,2025-02-22T15:00:00Z,Aberdeen,Kilmarnock,0:0,1:0,1,0,1,H,91,91
+scot-premier,Premiership,Scotland,2024-2025,2025-02-23,12:00,2025-02-23T12:00:00Z,St Johnstone,Hearts,0:1,1:2,1,2,3,A,36,"36,53,57"
+scot-premier,Premiership,Scotland,2024-2025,2025-02-25,20:00,2025-02-25T20:00:00Z,Celtic,Aberdeen,3:0,5:1,5,1,6,H,24,"24,30,45,72,90,92"
+scot-premier,Premiership,Scotland,2024-2025,2025-02-26,19:45,2025-02-26T19:45:00Z,Hearts,St. Mirren,0:1,3:1,3,1,4,H,37,"37,56,63,95"
+scot-premier,Premiership,Scotland,2024-2025,2025-02-26,20:00,2025-02-26T20:00:00Z,Kilmarnock,Rangers,2:1,2:4,2,4,6,A,11,"11,14,35,53,62,85"
+scot-premier,Premiership,Scotland,2024-2025,2025-02-26,19:45,2025-02-26T19:45:00Z,Motherwell,Dundee FC,1:0,2:1,2,1,3,H,12,"12,79,84"
+scot-premier,Premiership,Scotland,2024-2025,2025-02-26,19:45,2025-02-26T19:45:00Z,Dundee Utd,Hibernian,1:1,1:3,1,3,4,A,6,"6,18,90,100"
+scot-premier,Premiership,Scotland,2024-2025,2025-02-26,19:45,2025-02-26T19:45:00Z,St Johnstone,Ross County,0:0,1:0,1,0,1,H,66,66
+scot-premier,Premiership,Scotland,2024-2025,2025-03-01,15:00,2025-03-01T15:00:00Z,Dundee FC,St Johnstone,1:1,1:1,1,1,2,D,40,"40,43"
+scot-premier,Premiership,Scotland,2024-2025,2025-03-01,15:00,2025-03-01T15:00:00Z,Ross County,Kilmarnock,1:0,1:0,1,0,1,H,35,35
+scot-premier,Premiership,Scotland,2024-2025,2025-03-01,17:30,2025-03-01T17:30:00Z,St. Mirren,Celtic,1:2,2:5,2,5,7,A,28,"28,33,46,48,68,88,93"
+scot-premier,Premiership,Scotland,2024-2025,2025-03-01,15:00,2025-03-01T15:00:00Z,Rangers,Motherwell,0:2,1:2,1,2,3,A,9,"9,30,54"
+scot-premier,Premiership,Scotland,2024-2025,2025-03-02,12:30,2025-03-02T12:30:00Z,Hibernian,Hearts,1:1,2:1,2,1,3,H,6,"6,9,74"
+scot-premier,Premiership,Scotland,2024-2025,2025-03-02,15:00,2025-03-02T15:00:00Z,Aberdeen,Dundee Utd,0:2,2:2,2,2,4,D,20,"20,54,75,91"
+scot-premier,Premiership,Scotland,2024-2025,2025-03-15,15:00,2025-03-15T15:00:00Z,Kilmarnock,Hibernian,0:1,1:1,1,1,2,D,25,"25,92"
+scot-premier,Premiership,Scotland,2024-2025,2025-03-15,15:00,2025-03-15T15:00:00Z,St Johnstone,Aberdeen,0:0,0:0,0,0,0,D,,
+scot-premier,Premiership,Scotland,2024-2025,2025-03-15,15:00,2025-03-15T15:00:00Z,Motherwell,St. Mirren,1:2,2:2,2,2,4,D,23,"23,33,35,71"
+scot-premier,Premiership,Scotland,2024-2025,2025-03-15,15:00,2025-03-15T15:00:00Z,Hearts,Ross County,1:0,2:0,2,0,2,H,26,"26,89"
+scot-premier,Premiership,Scotland,2024-2025,2025-03-16,12:30,2025-03-16T12:30:00Z,Celtic,Rangers,0:2,2:3,2,3,5,A,4,"4,37,49,74,88"
+scot-premier,Premiership,Scotland,2024-2025,2025-03-16,15:00,2025-03-16T15:00:00Z,Dundee Utd,Dundee FC,1:3,2:4,2,4,6,A,17,"17,23,31,39,49,97"
+scot-premier,Premiership,Scotland,2024-2025,2025-03-29,15:00,2025-03-29T15:00:00Z,Celtic,Hearts,3:0,3:0,3,0,3,H,17,"17,24,41"
+scot-premier,Premiership,Scotland,2024-2025,2025-03-29,15:00,2025-03-29T15:00:00Z,St. Mirren,Kilmarnock,2:0,5:1,5,1,6,H,6,"6,9,58,65,69,88"
+scot-premier,Premiership,Scotland,2024-2025,2025-03-29,15:00,2025-03-29T15:00:00Z,Hibernian,St Johnstone,2:0,3:0,3,0,3,H,18,"18,29,95"
+scot-premier,Premiership,Scotland,2024-2025,2025-03-29,15:00,2025-03-29T15:00:00Z,Aberdeen,Motherwell,2:1,4:1,4,1,5,H,5,"5,13,37,77,92"
+scot-premier,Premiership,Scotland,2024-2025,2025-03-29,17:30,2025-03-29T17:30:00Z,Dundee FC,Rangers,2:1,3:4,3,4,7,A,2,"2,19,43,62,75,81,93"
+scot-premier,Premiership,Scotland,2024-2025,2025-03-30,13:30,2025-03-30T13:30:00Z,Ross County,Dundee Utd,0:0,0:1,0,1,1,A,74,74
+scot-premier,Premiership,Scotland,2024-2025,2025-04-05,14:00,2025-04-05T14:00:00Z,Rangers,Hibernian,0:1,0:2,0,2,2,A,8,"8,69"
+scot-premier,Premiership,Scotland,2024-2025,2025-04-05,14:00,2025-04-05T14:00:00Z,Ross County,Aberdeen,0:1,0:1,0,1,1,A,33,33
+scot-premier,Premiership,Scotland,2024-2025,2025-04-05,14:00,2025-04-05T14:00:00Z,Kilmarnock,Motherwell,1:0,2:0,2,0,2,H,22,"22,53"
+scot-premier,Premiership,Scotland,2024-2025,2025-04-05,14:00,2025-04-05T14:00:00Z,Dundee FC,St. Mirren,1:0,2:0,2,0,2,H,2,"2,63"
+scot-premier,Premiership,Scotland,2024-2025,2025-04-06,11:00,2025-04-06T11:00:00Z,St Johnstone,Celtic,1:0,1:0,1,0,1,H,4,4
+scot-premier,Premiership,Scotland,2024-2025,2025-04-06,13:30,2025-04-06T13:30:00Z,Hearts,Dundee Utd,0:0,0:1,0,1,1,A,67,67
+scot-premier,Premiership,Scotland,2024-2025,2025-04-12,14:00,2025-04-12T14:00:00Z,St. Mirren,Ross County,1:1,3:2,3,2,5,H,22,"22,36,50,63,86"
+scot-premier,Premiership,Scotland,2024-2025,2025-04-12,14:00,2025-04-12T14:00:00Z,Motherwell,Hearts,0:0,0:0,0,0,0,D,,
+scot-premier,Premiership,Scotland,2024-2025,2025-04-12,14:00,2025-04-12T14:00:00Z,Dundee Utd,St Johnstone,1:0,1:0,1,0,1,H,25,25
+scot-premier,Premiership,Scotland,2024-2025,2025-04-12,11:30,2025-04-12T11:30:00Z,Celtic,Kilmarnock,4:1,5:1,5,1,6,H,9,"9,11,21,24,29,93"
+scot-premier,Premiership,Scotland,2024-2025,2025-04-13,13:30,2025-04-13T13:30:00Z,Hibernian,Dundee FC,1:0,4:0,4,0,4,H,26,"26,68,78,84"
+scot-premier,Premiership,Scotland,2024-2025,2025-04-13,11:00,2025-04-13T11:00:00Z,Aberdeen,Rangers,2:0,2:2,2,2,4,D,31,"31,44,49,96"
+scot-premier,Premiership,Scotland,2025-2026,2025-08-02,16:30,2025-08-02T16:30:00Z,Motherwell,Rangers,0:1,1:1,1,1,2,D,14,"14,87"
+scot-premier,Premiership,Scotland,2025-2026,2025-08-02,14:00,2025-08-02T14:00:00Z,Kilmarnock,Livingston,2:0,2:2,2,2,4,D,38,"38,42,66,86"
+scot-premier,Premiership,Scotland,2025-2026,2025-08-03,14:00,2025-08-03T14:00:00Z,Dundee FC,Hibernian,1:2,1:2,1,2,3,A,28,"28,31,36"
+scot-premier,Premiership,Scotland,2025-2026,2025-08-03,15:30,2025-08-03T15:30:00Z,Celtic,St. Mirren,0:0,1:0,1,0,1,H,87,87
+scot-premier,Premiership,Scotland,2025-2026,2025-08-03,13:00,2025-08-03T13:00:00Z,Falkirk,Dundee Utd,0:1,2:2,2,2,4,D,40,"40,50,71,73"
+scot-premier,Premiership,Scotland,2025-2026,2025-08-04,19:00,2025-08-04T19:00:00Z,Hearts,Aberdeen,1:0,2:0,2,0,2,H,11,"11,73"
+scot-premier,Premiership,Scotland,2025-2026,2025-08-09,14:00,2025-08-09T14:00:00Z,St. Mirren,Motherwell,0:0,0:0,0,0,0,D,,
+scot-premier,Premiership,Scotland,2025-2026,2025-08-09,16:45,2025-08-09T16:45:00Z,Rangers,Dundee FC,0:0,1:1,1,1,2,D,51,"51,92"
+scot-premier,Premiership,Scotland,2025-2026,2025-08-09,14:00,2025-08-09T14:00:00Z,Livingston,Falkirk,2:0,3:1,3,1,4,H,18,"18,48,74,88"
+scot-premier,Premiership,Scotland,2025-2026,2025-08-10,14:00,2025-08-10T14:00:00Z,Dundee Utd,Hearts,2:1,2:3,2,3,5,A,19,"19,22,41,58,94"
+scot-premier,Premiership,Scotland,2025-2026,2025-08-10,11:30,2025-08-10T11:30:00Z,Aberdeen,Celtic,0:1,0:2,0,2,2,A,27,"27,66"
+scot-premier,Premiership,Scotland,2025-2026,2025-08-10,14:00,2025-08-10T14:00:00Z,Hibernian,Kilmarnock,2:1,2:2,2,2,4,D,20,"20,27,45,48"
+scot-premier,Premiership,Scotland,2025-2026,2025-08-23,14:00,2025-08-23T14:00:00Z,Hearts,Motherwell,0:1,3:3,3,3,6,D,21,"21,49,62,65,74,83"
+scot-premier,Premiership,Scotland,2025-2026,2025-08-23,14:00,2025-08-23T14:00:00Z,Kilmarnock,Dundee FC,0:0,0:0,0,0,0,D,,
+scot-premier,Premiership,Scotland,2025-2026,2025-08-23,14:00,2025-08-23T14:00:00Z,Celtic,Livingston,0:0,3:0,3,0,3,H,48,"48,72,76"
+scot-premier,Premiership,Scotland,2025-2026,2025-08-24,11:00,2025-08-24T11:00:00Z,St. Mirren,Rangers,1:0,1:1,1,1,2,D,32,"32,78"
+scot-premier,Premiership,Scotland,2025-2026,2025-08-30,14:00,2025-08-30T14:00:00Z,Livingston,Hearts,1:0,1:2,1,2,3,A,26,"26,47,91"
+scot-premier,Premiership,Scotland,2025-2026,2025-08-30,14:00,2025-08-30T14:00:00Z,Motherwell,Kilmarnock,1:1,2:2,2,2,4,D,19,"19,46,62,81"
+scot-premier,Premiership,Scotland,2025-2026,2025-08-31,14:00,2025-08-31T14:00:00Z,Aberdeen,Falkirk,0:0,0:1,0,1,1,A,75,75
+scot-premier,Premiership,Scotland,2025-2026,2025-08-31,11:00,2025-08-31T11:00:00Z,Rangers,Celtic,0:0,0:0,0,0,0,D,,
+scot-premier,Premiership,Scotland,2025-2026,2025-08-31,14:00,2025-08-31T14:00:00Z,Hibernian,St. Mirren,0:0,1:1,1,1,2,D,61,"61,70"
+scot-premier,Premiership,Scotland,2025-2026,2025-08-31,13:00,2025-08-31T13:00:00Z,Dundee FC,Dundee Utd,0:1,0:2,0,2,2,A,14,"14,77"
+scot-premier,Premiership,Scotland,2025-2026,2025-09-13,16:45,2025-09-13T16:45:00Z,Hibernian,Dundee Utd,1:2,3:3,3,3,6,D,15,"15,27,44,47,50,86"
+scot-premier,Premiership,Scotland,2025-2026,2025-09-13,14:00,2025-09-13T14:00:00Z,Aberdeen,Livingston,0:0,0:0,0,0,0,D,,
+scot-premier,Premiership,Scotland,2025-2026,2025-09-13,14:00,2025-09-13T14:00:00Z,Falkirk,St. Mirren,0:0,1:2,1,2,3,A,64,"64,81,88"
+scot-premier,Premiership,Scotland,2025-2026,2025-09-13,14:00,2025-09-13T14:00:00Z,Rangers,Hearts,0:1,0:2,0,2,2,A,21,"21,82"
+scot-premier,Premiership,Scotland,2025-2026,2025-09-13,14:00,2025-09-13T14:00:00Z,Dundee FC,Motherwell,0:1,1:1,1,1,2,D,33,"33,48"
+scot-premier,Premiership,Scotland,2025-2026,2025-09-14,14:00,2025-09-14T14:00:00Z,Kilmarnock,Celtic,0:0,1:2,1,2,3,A,56,"56,83,96"
+scot-premier,Premiership,Scotland,2025-2026,2025-09-20,14:00,2025-09-20T14:00:00Z,Dundee FC,Livingston,1:0,3:2,3,2,5,H,43,"43,66,74,83,97"
+scot-premier,Premiership,Scotland,2025-2026,2025-09-23,18:45,2025-09-23T18:45:00Z,Dundee Utd,Aberdeen,1:0,2:0,2,0,2,H,45,"45,50"
+scot-premier,Premiership,Scotland,2025-2026,2025-09-23,18:45,2025-09-23T18:45:00Z,Falkirk,Hibernian,1:2,2:2,2,2,4,D,30,"30,42,46,65"
+scot-premier,Premiership,Scotland,2025-2026,2025-09-27,14:00,2025-09-27T14:00:00Z,St. Mirren,Dundee FC,1:0,1:0,1,0,1,H,39,39
+scot-premier,Premiership,Scotland,2025-2026,2025-09-27,14:00,2025-09-27T14:00:00Z,Hearts,Falkirk,2:0,3:0,3,0,3,H,22,"22,41,48"
+scot-premier,Premiership,Scotland,2025-2026,2025-09-27,14:00,2025-09-27T14:00:00Z,Dundee Utd,Kilmarnock,0:1,0:2,0,2,2,A,26,"26,56"
+scot-premier,Premiership,Scotland,2025-2026,2025-09-27,14:00,2025-09-27T14:00:00Z,Celtic,Hibernian,0:0,0:0,0,0,0,D,,
+scot-premier,Premiership,Scotland,2025-2026,2025-09-27,16:45,2025-09-27T16:45:00Z,Motherwell,Aberdeen,0:0,2:0,2,0,2,H,93,"93,97"
+scot-premier,Premiership,Scotland,2025-2026,2025-09-28,14:00,2025-09-28T14:00:00Z,Livingston,Rangers,0:1,1:2,1,2,3,A,23,"23,68,94"
+scot-premier,Premiership,Scotland,2025-2026,2025-10-04,14:00,2025-10-04T14:00:00Z,Kilmarnock,St. Mirren,2:0,2:0,2,0,2,H,28,"28,36"
+scot-premier,Premiership,Scotland,2025-2026,2025-10-04,14:00,2025-10-04T14:00:00Z,Dundee Utd,Livingston,0:1,1:1,1,1,2,D,34,"34,48"
+scot-premier,Premiership,Scotland,2025-2026,2025-10-04,16:45,2025-10-04T16:45:00Z,Hearts,Hibernian,0:0,1:0,1,0,1,H,91,91
+scot-premier,Premiership,Scotland,2025-2026,2025-10-05,14:00,2025-10-05T14:00:00Z,Celtic,Motherwell,1:1,3:2,3,2,5,H,28,"28,40,56,69,92"
+scot-premier,Premiership,Scotland,2025-2026,2025-10-05,14:00,2025-10-05T14:00:00Z,Falkirk,Rangers,0:1,1:1,1,1,2,D,41,"41,73"
+scot-premier,Premiership,Scotland,2025-2026,2025-10-05,14:00,2025-10-05T14:00:00Z,Aberdeen,Dundee FC,3:0,4:0,4,0,4,H,22,"22,30,33,63"
+scot-premier,Premiership,Scotland,2025-2026,2025-10-18,14:00,2025-10-18T14:00:00Z,Motherwell,Falkirk,1:0,1:2,1,2,3,A,22,"22,57,79"
+scot-premier,Premiership,Scotland,2025-2026,2025-10-18,16:45,2025-10-18T16:45:00Z,Kilmarnock,Hearts,0:1,0:3,0,3,3,A,19,"19,57,61"
+scot-premier,Premiership,Scotland,2025-2026,2025-10-18,14:00,2025-10-18T14:00:00Z,St. Mirren,Aberdeen,0:0,0:1,0,1,1,A,96,96
+scot-premier,Premiership,Scotland,2025-2026,2025-10-18,14:00,2025-10-18T14:00:00Z,Rangers,Dundee Utd,1:0,2:2,2,2,4,D,25,"25,66,75,87"
+scot-premier,Premiership,Scotland,2025-2026,2025-10-18,14:00,2025-10-18T14:00:00Z,Hibernian,Livingston,1:0,4:0,4,0,4,H,9,"9,52,79,89"
+scot-premier,Premiership,Scotland,2025-2026,2025-10-19,11:00,2025-10-19T11:00:00Z,Dundee FC,Celtic,2:0,2:0,2,0,2,H,18,"18,46"
+scot-premier,Premiership,Scotland,2025-2026,2025-10-25,14:00,2025-10-25T14:00:00Z,Falkirk,Dundee FC,0:1,2:1,2,1,3,H,26,"26,55,89"
+scot-premier,Premiership,Scotland,2025-2026,2025-10-25,14:00,2025-10-25T14:00:00Z,Dundee Utd,St. Mirren,1:1,3:1,3,1,4,H,18,"18,42,84,90"
+scot-premier,Premiership,Scotland,2025-2026,2025-10-25,14:00,2025-10-25T14:00:00Z,Livingston,Motherwell,1:0,1:2,1,2,3,A,26,"26,59,93"
+scot-premier,Premiership,Scotland,2025-2026,2025-10-26,15:00,2025-10-26T15:00:00Z,Rangers,Kilmarnock,1:1,3:1,3,1,4,H,15,"15,39,51,72"
+scot-premier,Premiership,Scotland,2025-2026,2025-10-26,14:30,2025-10-26T14:30:00Z,Aberdeen,Hibernian,0:1,1:2,1,2,3,A,34,"34,87,94"
+scot-premier,Premiership,Scotland,2025-2026,2025-10-26,12:00,2025-10-26T12:00:00Z,Hearts,Celtic,1:1,3:1,3,1,4,H,8,"8,12,52,55"
+scot-premier,Premiership,Scotland,2025-2026,2025-10-29,19:45,2025-10-29T19:45:00Z,Motherwell,Dundee Utd,1:0,2:0,2,0,2,H,42,"42,77"
+scot-premier,Premiership,Scotland,2025-2026,2025-10-29,19:45,2025-10-29T19:45:00Z,Celtic,Falkirk,2:0,4:0,4,0,4,H,30,"30,40,58,73"
+scot-premier,Premiership,Scotland,2025-2026,2025-10-29,19:45,2025-10-29T19:45:00Z,Hibernian,Rangers,0:1,0:1,0,1,1,A,5,5
+scot-premier,Premiership,Scotland,2025-2026,2025-10-29,19:45,2025-10-29T19:45:00Z,St. Mirren,Hearts,1:1,2:2,2,2,4,D,28,"28,34,55,70"
+scot-premier,Premiership,Scotland,2025-2026,2025-10-29,19:45,2025-10-29T19:45:00Z,Kilmarnock,Aberdeen,0:1,0:1,0,1,1,A,18,18
+scot-premier,Premiership,Scotland,2025-2026,2025-11-01,15:00,2025-11-01T15:00:00Z,Hearts,Dundee FC,2:0,4:0,4,0,4,H,31,"31,38,56,79"
+scot-premier,Premiership,Scotland,2025-2026,2025-11-01,15:00,2025-11-01T15:00:00Z,Livingston,Hibernian,1:1,2:2,2,2,4,D,1,"1,37,55,91"
+scot-premier,Premiership,Scotland,2025-2026,2025-11-01,15:00,2025-11-01T15:00:00Z,Falkirk,Kilmarnock,3:0,3:1,3,1,4,H,7,"7,22,38,69"
+scot-premier,Premiership,Scotland,2025-2026,2025-11-08,17:45,2025-11-08T17:45:00Z,St. Mirren,Hibernian,0:1,0:3,0,3,3,A,24,"24,53,80"
+scot-premier,Premiership,Scotland,2025-2026,2025-11-08,15:00,2025-11-08T15:00:00Z,Falkirk,Livingston,1:0,1:1,1,1,2,D,16,"16,89"
+scot-premier,Premiership,Scotland,2025-2026,2025-11-09,16:00,2025-11-09T16:00:00Z,Celtic,Kilmarnock,1:0,4:0,4,0,4,H,10,"10,51,85,93"
+scot-premier,Premiership,Scotland,2025-2026,2025-11-09,15:00,2025-11-09T15:00:00Z,Dundee FC,Rangers,0:2,0:3,0,3,3,A,9,"9,14,90"
+scot-premier,Premiership,Scotland,2025-2026,2025-11-09,15:00,2025-11-09T15:00:00Z,Aberdeen,Motherwell,0:0,1:1,1,1,2,D,61,"61,64"
+scot-premier,Premiership,Scotland,2025-2026,2025-11-09,15:00,2025-11-09T15:00:00Z,Hearts,Dundee Utd,1:1,1:1,1,1,2,D,25,"25,45"
+scot-premier,Premiership,Scotland,2025-2026,2025-11-22,15:00,2025-11-22T15:00:00Z,Kilmarnock,Motherwell,0:2,1:3,1,3,4,A,16,"16,26,49,68"
+scot-premier,Premiership,Scotland,2025-2026,2025-11-22,15:00,2025-11-22T15:00:00Z,Dundee Utd,Falkirk,0:2,0:3,0,3,3,A,3,"3,22,63"
+scot-premier,Premiership,Scotland,2025-2026,2025-11-22,15:00,2025-11-22T15:00:00Z,Hibernian,Dundee FC,1:0,2:0,2,0,2,H,30,"30,59"
+scot-premier,Premiership,Scotland,2025-2026,2025-11-22,15:00,2025-11-22T15:00:00Z,Rangers,Livingston,1:1,2:1,2,1,3,H,9,"9,18,78"
+scot-premier,Premiership,Scotland,2025-2026,2025-11-22,20:00,2025-11-22T20:00:00Z,St. Mirren,Celtic,0:0,0:1,0,1,1,A,95,95
+scot-premier,Premiership,Scotland,2025-2026,2025-11-23,15:00,2025-11-23T15:00:00Z,Aberdeen,Hearts,1:0,1:0,1,0,1,H,39,39
+scot-premier,Premiership,Scotland,2025-2026,2025-11-25,19:45,2025-11-25T19:45:00Z,Motherwell,Hibernian,2:0,2:0,2,0,2,H,19,"19,22"
+scot-premier,Premiership,Scotland,2025-2026,2025-11-29,15:00,2025-11-29T15:00:00Z,Motherwell,Hearts,0:0,0:0,0,0,0,D,,
+scot-premier,Premiership,Scotland,2025-2026,2025-11-29,17:45,2025-11-29T17:45:00Z,Kilmarnock,Dundee Utd,1:0,1:1,1,1,2,D,34,"34,63"
+scot-premier,Premiership,Scotland,2025-2026,2025-11-29,15:00,2025-11-29T15:00:00Z,Dundee FC,St. Mirren,2:1,3:1,3,1,4,H,27,"27,29,39,87"
+scot-premier,Premiership,Scotland,2025-2026,2025-11-30,14:00,2025-11-30T14:00:00Z,Rangers,Falkirk,0:0,0:0,0,0,0,D,,
+scot-premier,Premiership,Scotland,2025-2026,2025-11-30,12:00,2025-11-30T12:00:00Z,Hibernian,Celtic,0:2,1:2,1,2,3,A,27,"27,28,56"
+scot-premier,Premiership,Scotland,2025-2026,2025-11-30,15:00,2025-11-30T15:00:00Z,Livingston,Aberdeen,0:0,0:1,0,1,1,A,80,80
+scot-premier,Premiership,Scotland,2025-2026,2025-12-03,19:45,2025-12-03T19:45:00Z,Dundee Utd,Rangers,1:1,2:2,2,2,4,D,11,"11,23,66,98"
+scot-premier,Premiership,Scotland,2025-2026,2025-12-03,19:45,2025-12-03T19:45:00Z,Aberdeen,St. Mirren,0:0,3:3,3,3,6,D,55,"55,71,73,82,85,99"
+scot-premier,Premiership,Scotland,2025-2026,2025-12-03,19:45,2025-12-03T19:45:00Z,Hearts,Kilmarnock,0:0,1:1,1,1,2,D,49,"49,90"
+scot-premier,Premiership,Scotland,2025-2026,2025-12-03,19:45,2025-12-03T19:45:00Z,Falkirk,Motherwell,0:0,0:0,0,0,0,D,,
+scot-premier,Premiership,Scotland,2025-2026,2025-12-03,19:45,2025-12-03T19:45:00Z,Celtic,Dundee FC,1:0,1:0,1,0,1,H,11,11
+scot-premier,Premiership,Scotland,2025-2026,2025-12-06,15:00,2025-12-06T15:00:00Z,Hibernian,Falkirk,2:0,3:0,3,0,3,H,36,"36,41,80"
+scot-premier,Premiership,Scotland,2025-2026,2025-12-06,20:00,2025-12-06T20:00:00Z,Kilmarnock,Rangers,0:1,0:3,0,3,3,A,33,"33,54,81"
+scot-premier,Premiership,Scotland,2025-2026,2025-12-06,15:00,2025-12-06T15:00:00Z,Dundee FC,Aberdeen,0:2,1:3,1,3,4,A,16,"16,30,60,92"
+scot-premier,Premiership,Scotland,2025-2026,2025-12-06,15:00,2025-12-06T15:00:00Z,Motherwell,Livingston,1:0,3:0,3,0,3,H,18,"18,60,88"
+scot-premier,Premiership,Scotland,2025-2026,2025-12-06,15:00,2025-12-06T15:00:00Z,St. Mirren,Dundee Utd,1:0,2:0,2,0,2,H,17,"17,66"
+scot-premier,Premiership,Scotland,2025-2026,2025-12-07,15:00,2025-12-07T15:00:00Z,Celtic,Hearts,0:1,1:2,1,2,3,A,43,"43,64,93"
+scot-premier,Premiership,Scotland,2025-2026,2025-12-13,15:00,2025-12-13T15:00:00Z,Dundee Utd,Motherwell,0:0,0:0,0,0,0,D,,
+scot-premier,Premiership,Scotland,2025-2026,2025-12-13,15:00,2025-12-13T15:00:00Z,Livingston,Dundee FC,0:2,2:2,2,2,4,D,13,"13,18,64,85"
+scot-premier,Premiership,Scotland,2025-2026,2025-12-13,20:00,2025-12-13T20:00:00Z,Falkirk,Hearts,0:1,0:2,0,2,2,A,2,"2,77"
+scot-premier,Premiership,Scotland,2025-2026,2025-12-14,15:00,2025-12-14T15:00:00Z,Aberdeen,Kilmarnock,0:1,2:1,2,1,3,H,17,"17,79,85"
+scot-premier,Premiership,Scotland,2025-2026,2025-12-15,19:45,2025-12-15T19:45:00Z,Rangers,Hibernian,1:0,1:0,1,0,1,H,35,35
+scot-premier,Premiership,Scotland,2025-2026,2025-12-17,20:00,2025-12-17T20:00:00Z,Dundee Utd,Celtic,0:1,2:1,2,1,3,H,13,"13,58,61"
+scot-premier,Premiership,Scotland,2025-2026,2025-12-20,15:00,2025-12-20T15:00:00Z,Kilmarnock,Falkirk,0:0,0:1,0,1,1,A,54,54
+scot-premier,Premiership,Scotland,2025-2026,2025-12-20,15:00,2025-12-20T15:00:00Z,Motherwell,Dundee FC,0:0,1:0,1,0,1,H,82,82
+scot-premier,Premiership,Scotland,2025-2026,2025-12-20,15:00,2025-12-20T15:00:00Z,Dundee Utd,Hibernian,1:1,1:1,1,1,2,D,20,"20,38"
+scot-premier,Premiership,Scotland,2025-2026,2025-12-20,15:00,2025-12-20T15:00:00Z,St. Mirren,Livingston,0:0,1:0,1,0,1,H,72,72
+scot-premier,Premiership,Scotland,2025-2026,2025-12-21,15:00,2025-12-21T15:00:00Z,Celtic,Aberdeen,1:0,3:1,3,1,4,H,39,"39,74,88,92"
+scot-premier,Premiership,Scotland,2025-2026,2025-12-21,13:30,2025-12-21T13:30:00Z,Hearts,Rangers,2:0,2:1,2,1,3,H,38,"38,42,95"
+scot-premier,Premiership,Scotland,2025-2026,2025-12-27,17:45,2025-12-27T17:45:00Z,Aberdeen,Dundee Utd,0:1,1:1,1,1,2,D,30,"30,60"
+scot-premier,Premiership,Scotland,2025-2026,2025-12-27,15:00,2025-12-27T15:00:00Z,Dundee FC,Falkirk,1:0,1:0,1,0,1,H,50,50
+scot-premier,Premiership,Scotland,2025-2026,2025-12-27,15:00,2025-12-27T15:00:00Z,St. Mirren,Kilmarnock,0:0,0:0,0,0,0,D,,
+scot-premier,Premiership,Scotland,2025-2026,2025-12-27,15:00,2025-12-27T15:00:00Z,Rangers,Motherwell,0:0,1:0,1,0,1,H,67,67
+scot-premier,Premiership,Scotland,2025-2026,2025-12-27,15:00,2025-12-27T15:00:00Z,Livingston,Celtic,2:4,2:4,2,4,6,A,3,"3,6,8,10,31,39"
+scot-premier,Premiership,Scotland,2025-2026,2025-12-27,12:30,2025-12-27T12:30:00Z,Hibernian,Hearts,2:0,3:2,3,2,5,H,3,"3,45,48,75,89"
+scot-premier,Premiership,Scotland,2025-2026,2025-12-30,20:00,2025-12-30T20:00:00Z,Motherwell,Celtic,1:0,2:0,2,0,2,H,14,"14,58"
+scot-premier,Premiership,Scotland,2025-2026,2025-12-30,19:45,2025-12-30T19:45:00Z,Dundee FC,Kilmarnock,0:1,2:1,2,1,3,H,38,"38,57,72"
+scot-premier,Premiership,Scotland,2025-2026,2025-12-30,19:45,2025-12-30T19:45:00Z,Livingston,Dundee Utd,0:1,1:3,1,3,4,A,33,"33,86,90,91"
+scot-premier,Premiership,Scotland,2025-2026,2025-12-30,19:45,2025-12-30T19:45:00Z,Rangers,St. Mirren,1:0,2:1,2,1,3,H,39,"39,52,82"
+scot-premier,Premiership,Scotland,2025-2026,2025-12-30,19:45,2025-12-30T19:45:00Z,Hibernian,Aberdeen,0:0,2:0,2,0,2,H,60,"60,91"
+scot-premier,Premiership,Scotland,2025-2026,2026-01-03,15:00,2026-01-03T15:00:00Z,Hearts,Livingston,1:0,1:0,1,0,1,H,18,18
+scot-premier,Premiership,Scotland,2025-2026,2026-01-03,15:00,2026-01-03T15:00:00Z,Falkirk,Aberdeen,0:0,1:0,1,0,1,H,58,58
+scot-premier,Premiership,Scotland,2025-2026,2026-01-03,15:00,2026-01-03T15:00:00Z,Dundee Utd,Dundee FC,0:1,0:1,0,1,1,A,45,45
+scot-premier,Premiership,Scotland,2025-2026,2026-01-03,15:00,2026-01-03T15:00:00Z,Kilmarnock,Hibernian,0:1,1:3,1,3,4,A,5,"5,57,71,91"
+scot-premier,Premiership,Scotland,2025-2026,2026-01-03,12:30,2026-01-03T12:30:00Z,Celtic,Rangers,1:0,1:3,1,3,4,A,20,"20,50,59,71"
+scot-premier,Premiership,Scotland,2025-2026,2026-01-03,15:00,2026-01-03T15:00:00Z,Motherwell,St. Mirren,1:0,2:0,2,0,2,H,35,"35,57"
+scot-premier,Premiership,Scotland,2025-2026,2026-01-06,20:00,2026-01-06T20:00:00Z,Rangers,Aberdeen,2:0,2:0,2,0,2,H,11,"11,41"
+scot-premier,Premiership,Scotland,2025-2026,2026-01-10,15:00,2026-01-10T15:00:00Z,Livingston,Kilmarnock,1:0,1:1,1,1,2,D,46,"46,70"
+scot-premier,Premiership,Scotland,2025-2026,2026-01-10,15:00,2026-01-10T15:00:00Z,Celtic,Dundee Utd,2:0,4:0,4,0,4,H,27,"27,32,63,69"
+scot-premier,Premiership,Scotland,2025-2026,2026-01-10,15:00,2026-01-10T15:00:00Z,St. Mirren,Falkirk,0:0,0:2,0,2,2,A,55,"55,61"
+scot-premier,Premiership,Scotland,2025-2026,2026-01-10,15:00,2026-01-10T15:00:00Z,Hibernian,Motherwell,0:0,1:1,1,1,2,D,52,"52,69"
+scot-premier,Premiership,Scotland,2025-2026,2026-01-11,16:30,2026-01-11T16:30:00Z,Aberdeen,Rangers,0:1,0:2,0,2,2,A,23,"23,74"
+scot-premier,Premiership,Scotland,2025-2026,2026-01-11,14:00,2026-01-11T14:00:00Z,Dundee FC,Hearts,0:1,0:1,0,1,1,A,27,27
+scot-premier,Premiership,Scotland,2025-2026,2026-01-14,19:45,2026-01-14T19:45:00Z,Falkirk,Celtic,0:1,0:1,0,1,1,A,43,43
+scot-premier,Premiership,Scotland,2025-2026,2026-01-14,19:45,2026-01-14T19:45:00Z,Hearts,St. Mirren,0:0,2:0,2,0,2,H,60,"60,80"
+scot-premier,Premiership,Scotland,2025-2026,2026-01-20,19:45,2026-01-20T19:45:00Z,Livingston,St. Mirren,0:0,1:1,1,1,2,D,56,"56,89"
+scot-premier,Premiership,Scotland,2025-2026,2026-01-24,15:00,2026-01-24T15:00:00Z,Falkirk,Hibernian,2:0,4:1,4,1,5,H,17,"17,43,59,83,89"
+scot-premier,Premiership,Scotland,2025-2026,2026-01-24,15:00,2026-01-24T15:00:00Z,Aberdeen,Livingston,3:2,6:2,6,2,8,H,9,"9,28,31,49,53,75,85,92"
+scot-premier,Premiership,Scotland,2025-2026,2026-01-24,15:00,2026-01-24T15:00:00Z,Motherwell,Kilmarnock,2:0,4:0,4,0,4,H,29,"29,46,56,82"
+scot-premier,Premiership,Scotland,2025-2026,2026-01-25,15:00,2026-01-25T15:00:00Z,Rangers,Dundee FC,0:0,3:0,3,0,3,H,48,"48,91,94"
+scot-premier,Premiership,Scotland,2025-2026,2026-01-25,15:00,2026-01-25T15:00:00Z,Hearts,Celtic,0:1,2:2,2,2,4,D,7,"7,48,62,87"
+scot-premier,Premiership,Scotland,2025-2026,2026-01-31,20:00,2026-01-31T20:00:00Z,Dundee Utd,Hearts,0:2,0:3,0,3,3,A,11,"11,29,81"
+scot-premier,Premiership,Scotland,2025-2026,2026-01-31,15:00,2026-01-31T15:00:00Z,St. Mirren,Dundee FC,0:0,0:0,0,0,0,D,,
+scot-premier,Premiership,Scotland,2025-2026,2026-01-31,15:00,2026-01-31T15:00:00Z,Livingston,Motherwell,0:2,0:2,0,2,2,A,5,"5,28"
+scot-premier,Premiership,Scotland,2025-2026,2026-01-31,15:00,2026-01-31T15:00:00Z,Kilmarnock,Aberdeen,2:0,3:0,3,0,3,H,12,"12,14,59"
+scot-premier,Premiership,Scotland,2025-2026,2026-02-01,14:00,2026-02-01T14:00:00Z,Hibernian,Rangers,0:0,0:0,0,0,0,D,,
+scot-premier,Premiership,Scotland,2025-2026,2026-02-01,15:00,2026-02-01T15:00:00Z,Celtic,Falkirk,1:0,2:0,2,0,2,H,39,"39,62"
+scot-premier,Premiership,Scotland,2025-2026,2026-02-03,20:00,2026-02-03T20:00:00Z,St. Mirren,Hearts,0:0,1:0,1,0,1,H,88,88
+scot-premier,Premiership,Scotland,2025-2026,2026-02-04,19:45,2026-02-04T19:45:00Z,Hibernian,Dundee Utd,1:0,3:2,3,2,5,H,36,"36,74,81,89,93"
+scot-premier,Premiership,Scotland,2025-2026,2026-02-04,19:45,2026-02-04T19:45:00Z,Livingston,Falkirk,0:2,1:2,1,2,3,A,6,"6,25,47"
+scot-premier,Premiership,Scotland,2025-2026,2026-02-04,19:45,2026-02-04T19:45:00Z,Rangers,Kilmarnock,1:0,5:1,5,1,6,H,5,"5,58,74,84,89,93"
+scot-premier,Premiership,Scotland,2025-2026,2026-02-10,20:00,2026-02-10T20:00:00Z,Hearts,Hibernian,0:0,1:0,1,0,1,H,88,88
+scot-premier,Premiership,Scotland,2025-2026,2026-02-11,19:45,2026-02-11T19:45:00Z,Kilmarnock,St. Mirren,2:1,4:3,4,3,7,H,8,"8,43,46,48,76,82,93"
+scot-premier,Premiership,Scotland,2025-2026,2026-02-11,19:45,2026-02-11T19:45:00Z,Falkirk,Dundee FC,0:0,1:0,1,0,1,H,55,55
+scot-premier,Premiership,Scotland,2025-2026,2026-02-11,20:00,2026-02-11T20:00:00Z,Motherwell,Rangers,0:1,1:1,1,1,2,D,6,"6,89"
+scot-premier,Premiership,Scotland,2025-2026,2026-02-11,19:45,2026-02-11T19:45:00Z,Celtic,Livingston,1:0,2:1,2,1,3,H,15,"15,57,91"
+scot-premier,Premiership,Scotland,2025-2026,2026-02-14,15:00,2026-02-14T15:00:00Z,Hibernian,St. Mirren,1:0,2:0,2,0,2,H,42,"42,66"
+scot-premier,Premiership,Scotland,2025-2026,2026-02-14,15:00,2026-02-14T15:00:00Z,Falkirk,Dundee Utd,1:1,2:3,2,3,5,A,17,"17,24,53,55,83"
+scot-premier,Premiership,Scotland,2025-2026,2026-02-14,15:00,2026-02-14T15:00:00Z,Dundee FC,Livingston,2:2,2:2,2,2,4,D,3,"3,5,15,19"
+scot-premier,Premiership,Scotland,2025-2026,2026-02-15,14:30,2026-02-15T14:30:00Z,Motherwell,Aberdeen,1:0,2:0,2,0,2,H,28,"28,93"
+scot-premier,Premiership,Scotland,2025-2026,2026-02-15,16:30,2026-02-15T16:30:00Z,Rangers,Hearts,2:2,4:2,4,2,6,H,16,"16,19,30,39,57,90"
+scot-premier,Premiership,Scotland,2025-2026,2026-02-15,14:00,2026-02-15T14:00:00Z,Kilmarnock,Celtic,2:0,2:3,2,3,5,A,21,"21,28,56,64,97"
+scot-premier,Premiership,Scotland,2025-2026,2026-02-21,15:00,2026-02-21T15:00:00Z,Hearts,Falkirk,1:0,1:0,1,0,1,H,45,45
+scot-premier,Premiership,Scotland,2025-2026,2026-02-21,15:00,2026-02-21T15:00:00Z,Dundee Utd,Kilmarnock,0:0,1:1,1,1,2,D,74,"74,91"
+scot-premier,Premiership,Scotland,2025-2026,2026-02-21,19:30,2026-02-21T19:30:00Z,St. Mirren,Motherwell,0:2,0:5,0,5,5,A,14,"14,30,49,58,66"
+scot-premier,Premiership,Scotland,2025-2026,2026-02-21,15:00,2026-02-21T15:00:00Z,Aberdeen,Dundee FC,1:2,2:3,2,3,5,A,13,"13,40,46,68,84"
+scot-premier,Premiership,Scotland,2025-2026,2026-02-22,15:00,2026-02-22T15:00:00Z,Celtic,Hibernian,1:1,1:2,1,2,3,A,24,"24,45,87"
+scot-premier,Premiership,Scotland,2025-2026,2026-02-22,15:00,2026-02-22T15:00:00Z,Livingston,Rangers,1:0,2:2,2,2,4,D,14,"14,55,81,88"
+scot-premier,Premiership,Scotland,2025-2026,2026-02-24,19:45,2026-02-24T19:45:00Z,Dundee Utd,Aberdeen,0:0,0:0,0,0,0,D,,
+scot-premier,Premiership,Scotland,2025-2026,2026-02-28,15:00,2026-02-28T15:00:00Z,Falkirk,Kilmarnock,3:1,5:1,5,1,6,H,1,"1,28,36,40,50,56"
+scot-premier,Premiership,Scotland,2025-2026,2026-02-28,15:00,2026-02-28T15:00:00Z,Motherwell,Dundee Utd,1:0,2:0,2,0,2,H,37,"37,46"
+scot-premier,Premiership,Scotland,2025-2026,2026-02-28,15:00,2026-02-28T15:00:00Z,Dundee FC,Hibernian,1:1,3:3,3,3,6,D,11,"11,15,72,84,89,95"
+scot-premier,Premiership,Scotland,2025-2026,2026-02-28,15:00,2026-02-28T15:00:00Z,Hearts,Aberdeen,1:0,1:0,1,0,1,H,28,28
+scot-premier,Premiership,Scotland,2025-2026,2026-02-28,15:00,2026-02-28T15:00:00Z,Livingston,St. Mirren,0:1,1:1,1,1,2,D,44,"44,76"
+scot-premier,Premiership,Scotland,2025-2026,2026-03-01,12:00,2026-03-01T12:00:00Z,Rangers,Celtic,2:0,2:2,2,2,4,D,8,"8,26,56,91"
+scot-premier,Premiership,Scotland,2025-2026,2026-03-03,19:45,2026-03-03T19:45:00Z,Dundee Utd,St. Mirren,1:0,2:1,2,1,3,H,8,"8,47,83"
+scot-premier,Premiership,Scotland,2025-2026,2026-03-04,20:00,2026-03-04T20:00:00Z,Aberdeen,Celtic,1:1,1:2,1,2,3,A,5,"5,19,67"
+scot-premier,Premiership,Scotland,2025-2026,2026-03-07,15:00,2026-03-07T15:00:00Z,Dundee FC,Motherwell,1:0,2:1,2,1,3,H,32,"32,78,84"
+scot-premier,Premiership,Scotland,2025-2026,2026-03-14,15:00,2026-03-14T15:00:00Z,Aberdeen,Falkirk,0:0,1:1,1,1,2,D,73,"73,89"
+scot-premier,Premiership,Scotland,2025-2026,2026-03-14,15:00,2026-03-14T15:00:00Z,Celtic,Motherwell,1:1,3:1,3,1,4,H,32,"32,38,72,79"
+scot-premier,Premiership,Scotland,2025-2026,2026-03-14,15:00,2026-03-14T15:00:00Z,Hibernian,Livingston,0:0,0:0,0,0,0,D,,
+scot-premier,Premiership,Scotland,2025-2026,2026-03-14,20:00,2026-03-14T20:00:00Z,Kilmarnock,Hearts,1:0,1:0,1,0,1,H,17,17
+scot-premier,Premiership,Scotland,2025-2026,2026-03-15,12:00,2026-03-15T12:00:00Z,St. Mirren,Rangers,0:1,0:1,0,1,1,A,31,31
+scot-premier,Premiership,Scotland,2025-2026,2026-03-15,14:00,2026-03-15T14:00:00Z,Dundee FC,Dundee Utd,0:0,2:2,2,2,4,D,50,"50,66,94,96"
+scot-premier,Premiership,Scotland,2025-2026,2026-03-21,15:00,2026-03-21T15:00:00Z,Falkirk,St. Mirren,1:1,1:2,1,2,3,A,15,"15,18,63"
+scot-premier,Premiership,Scotland,2025-2026,2026-03-21,15:00,2026-03-21T15:00:00Z,Motherwell,Hibernian,0:0,0:0,0,0,0,D,,
+scot-premier,Premiership,Scotland,2025-2026,2026-03-21,15:00,2026-03-21T15:00:00Z,Kilmarnock,Livingston,1:0,2:0,2,0,2,H,25,"25,77"
+scot-premier,Premiership,Scotland,2025-2026,2026-03-21,15:00,2026-03-21T15:00:00Z,Hearts,Dundee FC,0:0,1:0,1,0,1,H,77,77
+scot-premier,Premiership,Scotland,2025-2026,2026-03-21,17:45,2026-03-21T17:45:00Z,Rangers,Aberdeen,1:0,4:1,4,1,5,H,35,"35,48,52,62,96"
+scot-premier,Premiership,Scotland,2025-2026,2026-03-22,12:30,2026-03-22T12:30:00Z,Dundee Utd,Celtic,0:0,2:0,2,0,2,H,51,"51,66"
+scot-premier,Premiership,Scotland,2025-2026,2026-04-04,14:00,2026-04-04T14:00:00Z,St. Mirren,Aberdeen,1:0,2:0,2,0,2,H,40,"40,83"
+scot-premier,Premiership,Scotland,2025-2026,2026-04-04,14:00,2026-04-04T14:00:00Z,Motherwell,Falkirk,1:2,2:3,2,3,5,A,3,"3,34,45,62,94"
+scot-premier,Premiership,Scotland,2025-2026,2026-04-04,14:00,2026-04-04T14:00:00Z,Hibernian,Kilmarnock,2:0,3:0,3,0,3,H,1,"1,12,93"
+scot-premier,Premiership,Scotland,2025-2026,2026-04-04,14:00,2026-04-04T14:00:00Z,Rangers,Dundee Utd,2:1,4:2,4,2,6,H,30,"30,40,45,52,72,85"
+scot-premier,Premiership,Scotland,2025-2026,2026-04-05,13:00,2026-04-05T13:00:00Z,Livingston,Hearts,1:1,2:2,2,2,4,D,5,"5,24,51,58"
+scot-premier,Premiership,Scotland,2025-2026,2026-04-05,15:30,2026-04-05T15:30:00Z,Dundee FC,Celtic,0:1,1:2,1,2,3,A,8,"8,57,82"
+scot-premier,Premiership,Scotland,2025-2026,2026-04-11,14:00,2026-04-11T14:00:00Z,Aberdeen,Hibernian,1:0,2:0,2,0,2,H,17,"17,75"
+scot-premier,Premiership,Scotland,2025-2026,2026-04-11,14:00,2026-04-11T14:00:00Z,Dundee Utd,Livingston,1:0,3:2,3,2,5,H,19,"19,49,53,75,93"
+scot-premier,Premiership,Scotland,2025-2026,2026-04-11,14:00,2026-04-11T14:00:00Z,Hearts,Motherwell,0:0,3:1,3,1,4,H,50,"50,61,87,92"
+scot-premier,Premiership,Scotland,2025-2026,2026-04-11,14:00,2026-04-11T14:00:00Z,Celtic,St. Mirren,1:0,1:0,1,0,1,H,15,15
+scot-premier,Premiership,Scotland,2025-2026,2026-04-11,14:00,2026-04-11T14:00:00Z,Kilmarnock,Dundee FC,2:1,2:2,2,2,4,D,14,"14,24,33,81"
+scot-premier,Premiership,Scotland,2025-2026,2026-04-12,11:00,2026-04-12T11:00:00Z,Falkirk,Rangers,2:1,3:6,3,6,9,A,6,"6,26,42,47,52,58,70,75,88"
+scot-premier,Premiership,Scotland,2025-2026,2026-04-25,14:00,2026-04-25T14:00:00Z,Aberdeen,Kilmarnock,1:0,1:0,1,0,1,H,1,1
+scot-premier,Premiership,Scotland,2025-2026,2026-04-25,16:30,2026-04-25T16:30:00Z,Celtic,Falkirk,2:0,3:1,3,1,4,H,30,"30,44,70,83"
+scot-premier,Premiership,Scotland,2025-2026,2026-04-25,14:00,2026-04-25T14:00:00Z,St. Mirren,Livingston,0:0,0:2,0,2,2,A,67,"67,81"
+scot-premier,Premiership,Scotland,2025-2026,2026-04-26,14:00,2026-04-26T14:00:00Z,Rangers,Motherwell,0:2,2:3,2,3,5,A,16,"16,25,51,70,90"
+scot-premier,Premiership,Scotland,2025-2026,2026-04-26,13:00,2026-04-26T13:00:00Z,Dundee Utd,Dundee FC,1:0,3:0,3,0,3,H,14,"14,70,72"
+scot-premier,Premiership,Scotland,2025-2026,2026-04-26,15:30,2026-04-26T15:30:00Z,Hibernian,Hearts,1:0,1:2,1,2,3,A,7,"7,65,86"
+scot-premier,Premiership,Scotland,2025-2026,2026-05-01,18:45,2026-05-01T18:45:00Z,Livingston,Aberdeen,0:1,2:2,2,2,4,D,24,"24,47,71,78"
+scot-premier,Premiership,Scotland,2025-2026,2026-05-02,14:00,2026-05-02T14:00:00Z,Dundee FC,St. Mirren,1:0,1:0,1,0,1,H,12,12
+scot-premier,Premiership,Scotland,2025-2026,2026-05-02,14:00,2026-05-02T14:00:00Z,Falkirk,Motherwell,0:0,1:0,1,0,1,H,63,63
+scot-premier,Premiership,Scotland,2025-2026,2026-05-02,14:00,2026-05-02T14:00:00Z,Kilmarnock,Dundee Utd,1:0,3:0,3,0,3,H,20,"20,51,64"
+scot-premier,Premiership,Scotland,2025-2026,2026-05-03,11:00,2026-05-03T11:00:00Z,Hibernian,Celtic,1:1,1:2,1,2,3,A,41,"41,48,72"
+scot-premier,Premiership,Scotland,2025-2026,2026-05-04,16:30,2026-05-04T16:30:00Z,Hearts,Rangers,0:1,2:1,2,1,3,H,23,"23,54,71"
+scot-premier,Premiership,Scotland,2025-2026,2026-05-05,18:45,2026-05-05T18:45:00Z,Dunfermline,Arbroath,1:0,1:0,1,0,1,H,7,7
+scot-premier,Premiership,Scotland,2025-2026,2026-05-08,18:30,2026-05-08T18:30:00Z,Arbroath,Dunfermline,0:0,0:0,0,0,0,D,,
+scot-premier,Premiership,Scotland,2025-2026,2026-05-09,14:00,2026-05-09T14:00:00Z,Falkirk,Hibernian,0:3,1:3,1,3,4,A,3,"3,20,40,72"
+scot-premier,Premiership,Scotland,2025-2026,2026-05-09,14:00,2026-05-09T14:00:00Z,Dundee FC,Livingston,1:0,3:0,3,0,3,H,13,"13,71,83"
+scot-premier,Premiership,Scotland,2025-2026,2026-05-09,14:00,2026-05-09T14:00:00Z,St. Mirren,Kilmarnock,0:1,0:3,0,3,3,A,9,"9,46,68"
+scot-premier,Premiership,Scotland,2025-2026,2026-05-09,14:00,2026-05-09T14:00:00Z,Aberdeen,Dundee Utd,1:0,2:0,2,0,2,H,19,"19,88"
+scot-premier,Premiership,Scotland,2025-2026,2026-05-09,19:00,2026-05-09T19:00:00Z,Motherwell,Hearts,1:1,1:1,1,1,2,D,25,"25,43"
+scot-premier,Premiership,Scotland,2025-2026,2026-05-10,11:00,2026-05-10T11:00:00Z,Celtic,Rangers,1:1,3:1,3,1,4,H,9,"9,23,53,57"
+scot-premier,Premiership,Scotland,2025-2026,2026-05-12,18:45,2026-05-12T18:45:00Z,Aberdeen,St. Mirren,0:1,0:2,0,2,2,A,42,"42,80"
+scot-premier,Premiership,Scotland,2025-2026,2026-05-12,18:45,2026-05-12T18:45:00Z,Kilmarnock,Dundee FC,0:0,3:1,3,1,4,H,62,"62,77,85,94"
+scot-premier,Premiership,Scotland,2025-2026,2026-05-12,18:45,2026-05-12T18:45:00Z,Dunfermline,Partick Thistle,1:1,1:1,1,1,2,D,23,"23,24"
+scot-premier,Premiership,Scotland,2025-2026,2026-05-12,18:45,2026-05-12T18:45:00Z,Dundee Utd,Livingston,0:0,0:0,0,0,0,D,,
+scot-premier,Premiership,Scotland,2025-2026,2026-05-13,19:00,2026-05-13T19:00:00Z,Hearts,Falkirk,2:0,3:0,3,0,3,H,29,"29,34,86"
+scot-premier,Premiership,Scotland,2025-2026,2026-05-13,19:00,2026-05-13T19:00:00Z,Rangers,Hibernian,1:1,1:2,1,2,3,A,5,"5,41,89"
+scot-premier,Premiership,Scotland,2025-2026,2026-05-13,19:00,2026-05-13T19:00:00Z,Motherwell,Celtic,1:1,2:3,2,3,5,A,17,"17,41,58,85,99"
+scot-premier,Premiership,Scotland,2025-2026,2026-05-15,18:45,2026-05-15T18:45:00Z,Partick Thistle,Dunfermline,0:1,2:1,2,1,3,H,34,"34,50,75"
+scot-premier,Premiership,Scotland,2025-2026,2026-05-16,11:30,2026-05-16T11:30:00Z,Celtic,Hearts,1:1,3:1,3,1,4,H,43,"43,49,87,98"
+scot-premier,Premiership,Scotland,2025-2026,2026-05-16,11:30,2026-05-16T11:30:00Z,Falkirk,Rangers,2:3,2:5,2,5,7,A,2,"2,6,7,27,44,47,79"
+scot-premier,Premiership,Scotland,2025-2026,2026-05-16,11:30,2026-05-16T11:30:00Z,Hibernian,Motherwell,0:1,0:1,0,1,1,A,35,35
+scot-premier,Premiership,Scotland,2025-2026,2026-05-17,13:00,2026-05-17T13:00:00Z,Dundee FC,Aberdeen,1:2,3:2,3,2,5,H,10,"10,23,51,61,90"
+scot-premier,Premiership,Scotland,2025-2026,2026-05-17,13:00,2026-05-17T13:00:00Z,Livingston,Kilmarnock,1:2,1:4,1,4,5,A,19,"19,24,34,53,58"
+scot-premier,Premiership,Scotland,2025-2026,2026-05-17,13:00,2026-05-17T13:00:00Z,St. Mirren,Dundee Utd,0:1,1:1,1,1,2,D,27,"27,69"
+scot-premier,Premiership,Scotland,2025-2026,2026-05-21,19:00,2026-05-21T19:00:00Z,Partick Thistle,St. Mirren,0:1,1:1,1,1,2,D,39,"39,62"
+scot-premier,Premiership,Scotland,2025-2026,2026-05-25,19:00,2026-05-25T19:00:00Z,St. Mirren,Partick Thistle,0:0,1:0,1,0,1,H,65,65

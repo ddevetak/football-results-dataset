@@ -1,0 +1,1134 @@
+league,league_name,country,season,match_date,time,kickoff_utc,home_team,away_team,ht_result,ft_result,home_goals,away_goals,total_goals,result,first_goal_time,all_goal_times
+brazil2,Serie B Superbet,Brazil,2023,2023-04-15,21:15,2023-04-15T21:15:00Z,Juventude,Botafogo SP,0:1,1:2,1,2,3,A,46,"46,52,60"
+brazil2,Serie B Superbet,Brazil,2023,2023-04-15,20:00,2023-04-15T20:00:00Z,Mirassol,Chapecoense-SC,0:0,1:0,1,0,1,H,63,63
+brazil2,Serie B Superbet,Brazil,2023,2023-04-15,20:00,2023-04-15T20:00:00Z,Sampaio Correa,Atletico GO,1:2,3:3,3,3,6,D,24,"24,43,44,81,83,96"
+brazil2,Serie B Superbet,Brazil,2023,2023-04-15,00:30,2023-04-15T00:30:00Z,Ituano,Ceara,1:0,2:0,2,0,2,H,39,"39,98"
+brazil2,Serie B Superbet,Brazil,2023,2023-04-14,22:00,2023-04-14T22:00:00Z,Guarani,Avai,1:0,4:1,4,1,5,H,14,"14,55,77,84,92"
+brazil2,Serie B Superbet,Brazil,2023,2023-04-15,19:00,2023-04-15T19:00:00Z,Vila Nova FC,Novorizontino,2:0,2:1,2,1,3,H,10,"10,51,95"
+brazil2,Serie B Superbet,Brazil,2023,2023-04-16,21:00,2023-04-16T21:00:00Z,Vitoria,Ponte Preta,2:0,3:0,3,0,3,H,20,"20,45,86"
+brazil2,Serie B Superbet,Brazil,2023,2023-04-16,14:00,2023-04-16T14:00:00Z,Criciuma,Tombense,1:0,2:0,2,0,2,H,2,"2,68"
+brazil2,Serie B Superbet,Brazil,2023,2023-04-16,18:30,2023-04-16T18:30:00Z,Londrina,ABC,0:0,1:0,1,0,1,H,89,89
+brazil2,Serie B Superbet,Brazil,2023,2023-04-21,19:30,2023-04-21T19:30:00Z,Atletico GO,CRB,2:0,2:1,2,1,3,H,13,"13,38,92"
+brazil2,Serie B Superbet,Brazil,2023,2023-04-22,14:00,2023-04-22T14:00:00Z,Tombense,Ituano,1:0,3:0,3,0,3,H,42,"42,68,81"
+brazil2,Serie B Superbet,Brazil,2023,2023-04-22,19:00,2023-04-22T19:00:00Z,Avai,Mirassol,0:0,1:0,1,0,1,H,96,96
+brazil2,Serie B Superbet,Brazil,2023,2023-04-22,21:15,2023-04-22T21:15:00Z,Ceara,Guarani,0:2,0:3,0,3,3,A,11,"11,25,96"
+brazil2,Serie B Superbet,Brazil,2023,2023-04-22,00:30,2023-04-22T00:30:00Z,Ponte Preta,Criciuma,1:2,1:2,1,2,3,A,12,"12,14,32"
+brazil2,Serie B Superbet,Brazil,2023,2023-04-21,22:00,2023-04-21T22:00:00Z,Botafogo SP,Sampaio Correa,1:0,1:0,1,0,1,H,11,11
+brazil2,Serie B Superbet,Brazil,2023,2023-04-22,20:00,2023-04-22T20:00:00Z,Novorizontino,Juventude,1:0,1:0,1,0,1,H,38,38
+brazil2,Serie B Superbet,Brazil,2023,2023-04-23,21:00,2023-04-23T21:00:00Z,ABC,Vitoria,0:0,0:3,0,3,3,A,76,"76,84,94"
+brazil2,Serie B Superbet,Brazil,2023,2023-04-23,18:30,2023-04-23T18:30:00Z,Chapecoense-SC,Londrina,0:0,3:0,3,0,3,H,53,"53,58,75"
+brazil2,Serie B Superbet,Brazil,2023,2023-04-29,20:00,2023-04-29T20:00:00Z,Botafogo SP,CRB,1:0,2:0,2,0,2,H,23,"23,97"
+brazil2,Serie B Superbet,Brazil,2023,2023-04-29,21:15,2023-04-29T21:15:00Z,Tombense,Atletico GO,0:1,1:1,1,1,2,D,17,"17,70"
+brazil2,Serie B Superbet,Brazil,2023,2023-04-29,19:00,2023-04-29T19:00:00Z,Sampaio Correa,Mirassol,0:1,1:3,1,3,4,A,6,"6,69,77,80"
+brazil2,Serie B Superbet,Brazil,2023,2023-04-29,20:00,2023-04-29T20:00:00Z,Chapecoense-SC,Ponte Preta,0:1,1:1,1,1,2,D,33,"33,97"
+brazil2,Serie B Superbet,Brazil,2023,2023-04-29,00:30,2023-04-29T00:30:00Z,Guarani,Ituano,1:0,1:0,1,0,1,H,51,51
+brazil2,Serie B Superbet,Brazil,2023,2023-04-28,22:00,2023-04-28T22:00:00Z,Vitoria,Londrina,2:0,2:0,2,0,2,H,8,"8,18"
+brazil2,Serie B Superbet,Brazil,2023,2023-04-28,22:00,2023-04-28T22:00:00Z,Criciuma,Avai,1:0,1:0,1,0,1,H,33,33
+brazil2,Serie B Superbet,Brazil,2023,2023-04-30,18:30,2023-04-30T18:30:00Z,Novorizontino,Sport Recife,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2023,2023-04-30,21:15,2023-04-30T21:15:00Z,Vila Nova FC,Juventude,1:0,1:0,1,0,1,H,25,25
+brazil2,Serie B Superbet,Brazil,2023,2023-04-30,21:00,2023-04-30T21:00:00Z,ABC,Ceara,1:2,1:2,1,2,3,A,6,"6,33,42"
+brazil2,Serie B Superbet,Brazil,2023,2023-05-01,19:00,2023-05-01T19:00:00Z,Londrina,Criciuma,1:1,1:1,1,1,2,D,10,"10,29"
+brazil2,Serie B Superbet,Brazil,2023,2023-05-02,22:00,2023-05-02T22:00:00Z,CRB,Sampaio Correa,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2023,2023-05-03,00:30,2023-05-03T00:30:00Z,Atletico GO,Chapecoense-SC,1:0,2:1,2,1,3,H,20,"20,67,89"
+brazil2,Serie B Superbet,Brazil,2023,2023-05-02,22:00,2023-05-02T22:00:00Z,Ponte Preta,Botafogo SP,0:0,2:0,2,0,2,H,62,"62,72"
+brazil2,Serie B Superbet,Brazil,2023,2023-05-03,22:00,2023-05-03T22:00:00Z,Juventude,Guarani,1:0,1:0,1,0,1,H,9,9
+brazil2,Serie B Superbet,Brazil,2023,2023-05-04,00:15,2023-05-04T00:15:00Z,Avai,Vila Nova FC,0:2,0:3,0,3,3,A,30,"30,39,55"
+brazil2,Serie B Superbet,Brazil,2023,2023-05-03,22:00,2023-05-03T22:00:00Z,Ituano,ABC,2:0,3:0,3,0,3,H,10,"10,13,62"
+brazil2,Serie B Superbet,Brazil,2023,2023-05-03,22:00,2023-05-03T22:00:00Z,Mirassol,Novorizontino,0:1,0:2,0,2,2,A,41,"41,65"
+brazil2,Serie B Superbet,Brazil,2023,2023-05-06,21:15,2023-05-06T21:15:00Z,Tombense,Avai,0:1,0:1,0,1,1,A,39,39
+brazil2,Serie B Superbet,Brazil,2023,2023-05-06,21:15,2023-05-06T21:15:00Z,Sampaio Correa,Juventude,0:1,2:1,2,1,3,H,50,"50,59,78"
+brazil2,Serie B Superbet,Brazil,2023,2023-05-06,19:00,2023-05-06T19:00:00Z,Criciuma,Ituano,0:0,2:1,2,1,3,H,50,"50,56,67"
+brazil2,Serie B Superbet,Brazil,2023,2023-05-06,21:15,2023-05-06T21:15:00Z,Mirassol,Vila Nova FC,1:1,1:1,1,1,2,D,2,"2,12"
+brazil2,Serie B Superbet,Brazil,2023,2023-05-06,00:30,2023-05-06T00:30:00Z,Botafogo SP,Vitoria,0:1,0:3,0,3,3,A,35,"35,62,93"
+brazil2,Serie B Superbet,Brazil,2023,2023-05-07,14:00,2023-05-07T14:00:00Z,Ponte Preta,Ceara,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2023,2023-05-06,23:30,2023-05-06T23:30:00Z,Chapecoense-SC,Novorizontino,1:1,1:1,1,1,2,D,4,"4,33"
+brazil2,Serie B Superbet,Brazil,2023,2023-05-06,23:30,2023-05-06T23:30:00Z,CRB,ABC,0:0,1:1,1,1,2,D,67,"67,92"
+brazil2,Serie B Superbet,Brazil,2023,2023-05-07,22:00,2023-05-07T22:00:00Z,Sport Recife,Guarani,2:0,2:0,2,0,2,H,29,"29,44"
+brazil2,Serie B Superbet,Brazil,2023,2023-05-08,23:00,2023-05-08T23:00:00Z,Atletico GO,Londrina,1:0,2:1,2,1,3,H,15,"15,75,79"
+brazil2,Serie B Superbet,Brazil,2023,2023-05-11,00:30,2023-05-11T00:30:00Z,Sport Recife,Tombense,2:1,3:2,3,2,5,H,14,"14,32,35,54,70"
+brazil2,Serie B Superbet,Brazil,2023,2023-05-10,22:00,2023-05-10T22:00:00Z,Ceara,Vitoria,0:0,0:2,0,2,2,A,49,"49,62"
+brazil2,Serie B Superbet,Brazil,2023,2023-05-12,22:00,2023-05-12T22:00:00Z,Vila Nova FC,Criciuma,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2023,2023-05-13,00:30,2023-05-13T00:30:00Z,Avai,Chapecoense-SC,0:1,1:4,1,4,5,A,8,"8,58,90,95,101"
+brazil2,Serie B Superbet,Brazil,2023,2023-05-13,19:00,2023-05-13T19:00:00Z,Juventude,Mirassol,0:0,0:1,0,1,1,A,53,53
+brazil2,Serie B Superbet,Brazil,2023,2023-05-13,21:15,2023-05-13T21:15:00Z,Ceara,Tombense,1:0,2:0,2,0,2,H,20,"20,77"
+brazil2,Serie B Superbet,Brazil,2023,2023-05-13,20:00,2023-05-13T20:00:00Z,Guarani,Sampaio Correa,2:0,2:0,2,0,2,H,4,"4,8"
+brazil2,Serie B Superbet,Brazil,2023,2023-05-13,20:00,2023-05-13T20:00:00Z,Novorizontino,CRB,0:0,0:1,0,1,1,A,63,63
+brazil2,Serie B Superbet,Brazil,2023,2023-05-14,21:00,2023-05-14T21:00:00Z,Vitoria,Atletico GO,0:2,2:3,2,3,5,A,26,"26,28,64,78,90"
+brazil2,Serie B Superbet,Brazil,2023,2023-05-14,18:30,2023-05-14T18:30:00Z,Londrina,Ponte Preta,0:0,3:0,3,0,3,H,66,"66,82,94"
+brazil2,Serie B Superbet,Brazil,2023,2023-05-14,21:00,2023-05-14T21:00:00Z,ABC,Botafogo SP,1:2,1:2,1,2,3,A,10,"10,21,35"
+brazil2,Serie B Superbet,Brazil,2023,2023-05-14,23:30,2023-05-14T23:30:00Z,Ituano,Sport Recife,1:1,1:1,1,1,2,D,20,"20,32"
+brazil2,Serie B Superbet,Brazil,2023,2023-05-20,20:00,2023-05-20T20:00:00Z,Sampaio Correa,ABC,1:0,1:0,1,0,1,H,6,6
+brazil2,Serie B Superbet,Brazil,2023,2023-05-19,22:00,2023-05-19T22:00:00Z,Mirassol,Vitoria,1:0,2:0,2,0,2,H,49,"49,50"
+brazil2,Serie B Superbet,Brazil,2023,2023-05-20,19:00,2023-05-20T19:00:00Z,Sport Recife,Botafogo SP,1:0,3:0,3,0,3,H,50,"50,60,93"
+brazil2,Serie B Superbet,Brazil,2023,2023-05-20,20:00,2023-05-20T20:00:00Z,Ituano,Novorizontino,0:0,0:2,0,2,2,A,72,"72,85"
+brazil2,Serie B Superbet,Brazil,2023,2023-05-20,00:30,2023-05-20T00:30:00Z,Atletico GO,Avai,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2023,2023-05-19,22:00,2023-05-19T22:00:00Z,Tombense,Londrina,0:0,0:2,0,2,2,A,71,"71,89"
+brazil2,Serie B Superbet,Brazil,2023,2023-05-21,14:00,2023-05-21T14:00:00Z,Chapecoense-SC,Juventude,0:1,0:2,0,2,2,A,39,"39,84"
+brazil2,Serie B Superbet,Brazil,2023,2023-05-21,21:00,2023-05-21T21:00:00Z,Ponte Preta,Guarani,0:0,1:1,1,1,2,D,91,"91,96"
+brazil2,Serie B Superbet,Brazil,2023,2023-05-21,18:30,2023-05-21T18:30:00Z,Criciuma,Ceara,1:2,1:2,1,2,3,A,3,"3,32,44"
+brazil2,Serie B Superbet,Brazil,2023,2023-05-21,21:15,2023-05-21T21:15:00Z,CRB,Vila Nova FC,0:2,0:3,0,3,3,A,33,"33,45,87"
+brazil2,Serie B Superbet,Brazil,2023,2023-05-24,00:30,2023-05-24T00:30:00Z,ABC,Tombense,0:0,1:0,1,0,1,H,72,72
+brazil2,Serie B Superbet,Brazil,2023,2023-05-24,00:30,2023-05-24T00:30:00Z,Novorizontino,Avai,0:0,2:0,2,0,2,H,58,"58,91"
+brazil2,Serie B Superbet,Brazil,2023,2023-05-23,22:00,2023-05-23T22:00:00Z,Botafogo SP,Mirassol,0:0,1:0,1,0,1,H,90,90
+brazil2,Serie B Superbet,Brazil,2023,2023-05-25,00:15,2023-05-25T00:15:00Z,Guarani,Chapecoense-SC,3:1,3:3,3,3,6,D,7,"7,11,42,48,62,95"
+brazil2,Serie B Superbet,Brazil,2023,2023-05-24,22:00,2023-05-24T22:00:00Z,Londrina,Ceara,0:3,1:3,1,3,4,A,2,"2,17,36,94"
+brazil2,Serie B Superbet,Brazil,2023,2023-05-25,00:30,2023-05-25T00:30:00Z,Sampaio Correa,Ponte Preta,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2023,2023-05-24,22:00,2023-05-24T22:00:00Z,Vitoria,CRB,0:0,1:0,1,0,1,H,96,96
+brazil2,Serie B Superbet,Brazil,2023,2023-05-24,22:00,2023-05-24T22:00:00Z,Vila Nova FC,Ituano,1:0,1:0,1,0,1,H,12,12
+brazil2,Serie B Superbet,Brazil,2023,2023-05-24,22:00,2023-05-24T22:00:00Z,Juventude,Atletico GO,2:0,3:0,3,0,3,H,9,"9,35,55"
+brazil2,Serie B Superbet,Brazil,2023,2023-05-25,00:30,2023-05-25T00:30:00Z,Criciuma,Sport Recife,1:0,1:0,1,0,1,H,4,4
+brazil2,Serie B Superbet,Brazil,2023,2023-05-27,21:00,2023-05-27T21:00:00Z,Atletico GO,Botafogo SP,0:0,1:1,1,1,2,D,47,"47,95"
+brazil2,Serie B Superbet,Brazil,2023,2023-05-27,20:00,2023-05-27T20:00:00Z,Ituano,Londrina,2:1,3:1,3,1,4,H,16,"16,19,46,58"
+brazil2,Serie B Superbet,Brazil,2023,2023-05-27,20:00,2023-05-27T20:00:00Z,CRB,Juventude,0:2,1:2,1,2,3,A,4,"4,49,63"
+brazil2,Serie B Superbet,Brazil,2023,2023-05-27,20:30,2023-05-27T20:30:00Z,Avai,Vitoria,0:1,1:1,1,1,2,D,19,"19,84"
+brazil2,Serie B Superbet,Brazil,2023,2023-05-28,18:30,2023-05-28T18:30:00Z,Mirassol,Criciuma,0:0,1:0,1,0,1,H,47,47
+brazil2,Serie B Superbet,Brazil,2023,2023-05-28,18:30,2023-05-28T18:30:00Z,Ceara,Novorizontino,0:1,0:3,0,3,3,A,39,"39,54,74"
+brazil2,Serie B Superbet,Brazil,2023,2023-05-28,21:15,2023-05-28T21:15:00Z,Tombense,Guarani,0:1,1:1,1,1,2,D,22,"22,57"
+brazil2,Serie B Superbet,Brazil,2023,2023-05-28,21:00,2023-05-28T21:00:00Z,Sport Recife,ABC,1:1,4:1,4,1,5,H,34,"34,48,55,62,80"
+brazil2,Serie B Superbet,Brazil,2023,2023-05-28,14:00,2023-05-28T14:00:00Z,Ponte Preta,Vila Nova FC,1:0,1:0,1,0,1,H,37,37
+brazil2,Serie B Superbet,Brazil,2023,2023-05-29,23:00,2023-05-29T23:00:00Z,Chapecoense-SC,Sampaio Correa,0:1,0:1,0,1,1,A,34,34
+brazil2,Serie B Superbet,Brazil,2023,2023-06-02,22:00,2023-06-02T22:00:00Z,Ceara,Chapecoense-SC,1:0,2:0,2,0,2,H,30,"30,103"
+brazil2,Serie B Superbet,Brazil,2023,2023-06-03,00:30,2023-06-03T00:30:00Z,Vitoria,Ituano,2:0,3:0,3,0,3,H,31,"31,48,77"
+brazil2,Serie B Superbet,Brazil,2023,2023-06-03,20:00,2023-06-03T20:00:00Z,ABC,Novorizontino,0:0,0:1,0,1,1,A,66,66
+brazil2,Serie B Superbet,Brazil,2023,2023-06-02,22:00,2023-06-02T22:00:00Z,Botafogo SP,Tombense,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2023,2023-06-03,20:00,2023-06-03T20:00:00Z,Mirassol,Ponte Preta,0:0,1:0,1,0,1,H,67,67
+brazil2,Serie B Superbet,Brazil,2023,2023-06-03,19:00,2023-06-03T19:00:00Z,Juventude,Avai,2:1,3:2,3,2,5,H,18,"18,28,40,47,61"
+brazil2,Serie B Superbet,Brazil,2023,2023-06-03,00:30,2023-06-03T00:30:00Z,Criciuma,Atletico GO,0:0,3:0,3,0,3,H,66,"66,86,94"
+brazil2,Serie B Superbet,Brazil,2023,2023-06-04,18:30,2023-06-04T18:30:00Z,Guarani,CRB,0:1,0:1,0,1,1,A,14,14
+brazil2,Serie B Superbet,Brazil,2023,2023-06-03,22:00,2023-06-03T22:00:00Z,Vila Nova FC,Sampaio Correa,1:0,3:0,3,0,3,H,42,"42,48,77"
+brazil2,Serie B Superbet,Brazil,2023,2023-06-04,21:00,2023-06-04T21:00:00Z,Londrina,Sport Recife,1:0,1:2,1,2,3,A,4,"4,67,76"
+brazil2,Serie B Superbet,Brazil,2023,2023-06-06,22:00,2023-06-06T22:00:00Z,Chapecoense-SC,Vila Nova FC,0:0,0:1,0,1,1,A,94,94
+brazil2,Serie B Superbet,Brazil,2023,2023-06-06,22:00,2023-06-06T22:00:00Z,Tombense,Vitoria,0:1,1:2,1,2,3,A,23,"23,52,86"
+brazil2,Serie B Superbet,Brazil,2023,2023-06-06,22:00,2023-06-06T22:00:00Z,Ponte Preta,ABC,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2023,2023-06-07,00:30,2023-06-07T00:30:00Z,Botafogo SP,Ituano,0:0,0:2,0,2,2,A,51,"51,69"
+brazil2,Serie B Superbet,Brazil,2023,2023-06-07,00:30,2023-06-07T00:30:00Z,Atletico GO,Ceara,0:1,0:3,0,3,3,A,15,"15,47,85"
+brazil2,Serie B Superbet,Brazil,2023,2023-06-07,22:00,2023-06-07T22:00:00Z,Novorizontino,Guarani,0:0,1:0,1,0,1,H,47,47
+brazil2,Serie B Superbet,Brazil,2023,2023-06-08,00:30,2023-06-08T00:30:00Z,CRB,Mirassol,1:0,2:0,2,0,2,H,36,"36,57"
+brazil2,Serie B Superbet,Brazil,2023,2023-06-07,22:00,2023-06-07T22:00:00Z,Sport Recife,Avai,1:0,2:1,2,1,3,H,3,"3,49,92"
+brazil2,Serie B Superbet,Brazil,2023,2023-06-08,19:00,2023-06-08T19:00:00Z,Criciuma,Juventude,0:0,0:1,0,1,1,A,77,77
+brazil2,Serie B Superbet,Brazil,2023,2023-06-07,22:00,2023-06-07T22:00:00Z,Sampaio Correa,Londrina,1:0,2:0,2,0,2,H,6,"6,66"
+brazil2,Serie B Superbet,Brazil,2023,2023-06-10,20:00,2023-06-10T20:00:00Z,Novorizontino,Sampaio Correa,1:0,1:0,1,0,1,H,8,8
+brazil2,Serie B Superbet,Brazil,2023,2023-06-10,20:00,2023-06-10T20:00:00Z,Ituano,Atletico GO,0:0,1:1,1,1,2,D,56,"56,87"
+brazil2,Serie B Superbet,Brazil,2023,2023-06-10,19:00,2023-06-10T19:00:00Z,Vila Nova FC,Guarani,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2023,2023-06-10,00:30,2023-06-10T00:30:00Z,ABC,Chapecoense-SC,0:0,1:1,1,1,2,D,59,"59,89"
+brazil2,Serie B Superbet,Brazil,2023,2023-06-11,18:30,2023-06-11T18:30:00Z,Avai,Botafogo SP,1:0,1:1,1,1,2,D,11,"11,69"
+brazil2,Serie B Superbet,Brazil,2023,2023-06-10,22:30,2023-06-10T22:30:00Z,Ceara,CRB,1:1,1:3,1,3,4,A,32,"32,38,59,95"
+brazil2,Serie B Superbet,Brazil,2023,2023-06-11,21:15,2023-06-11T21:15:00Z,Juventude,Tombense,0:0,1:2,1,2,3,A,59,"59,67,99"
+brazil2,Serie B Superbet,Brazil,2023,2023-06-11,14:00,2023-06-11T14:00:00Z,Londrina,Mirassol,1:0,1:2,1,2,3,A,45,"45,76,96"
+brazil2,Serie B Superbet,Brazil,2023,2023-06-11,14:00,2023-06-11T14:00:00Z,Ponte Preta,Sport Recife,1:1,1:1,1,1,2,D,21,"21,52"
+brazil2,Serie B Superbet,Brazil,2023,2023-06-11,21:00,2023-06-11T21:00:00Z,Vitoria,Criciuma,0:1,0:1,0,1,1,A,15,15
+brazil2,Serie B Superbet,Brazil,2023,2023-06-18,21:00,2023-06-18T21:00:00Z,Sport Recife,Vila Nova FC,1:0,1:0,1,0,1,H,25,25
+brazil2,Serie B Superbet,Brazil,2023,2023-06-21,22:00,2023-06-21T22:00:00Z,CRB,Ituano,2:1,2:2,2,2,4,D,15,"15,35,38,67"
+brazil2,Serie B Superbet,Brazil,2023,2023-06-23,00:30,2023-06-23T00:30:00Z,Sport Recife,Juventude,2:0,3:0,3,0,3,H,11,"11,32,64"
+brazil2,Serie B Superbet,Brazil,2023,2023-06-24,14:00,2023-06-24T14:00:00Z,Botafogo SP,Vila Nova FC,0:2,0:3,0,3,3,A,23,"23,34,55"
+brazil2,Serie B Superbet,Brazil,2023,2023-06-24,20:00,2023-06-24T20:00:00Z,Chapecoense-SC,Criciuma,0:1,1:1,1,1,2,D,32,"32,60"
+brazil2,Serie B Superbet,Brazil,2023,2023-06-23,22:00,2023-06-23T22:00:00Z,Atletico GO,Ponte Preta,1:0,1:0,1,0,1,H,4,4
+brazil2,Serie B Superbet,Brazil,2023,2023-06-24,19:00,2023-06-24T19:00:00Z,Avai,Londrina,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2023,2023-06-24,21:15,2023-06-24T21:15:00Z,Tombense,Novorizontino,0:0,1:2,1,2,3,A,47,"47,53,68"
+brazil2,Serie B Superbet,Brazil,2023,2023-06-25,18:30,2023-06-25T18:30:00Z,Sampaio Correa,Ceara,1:1,1:1,1,1,2,D,15,"15,40"
+brazil2,Serie B Superbet,Brazil,2023,2023-06-25,14:00,2023-06-25T14:00:00Z,Mirassol,ABC,1:1,3:2,3,2,5,H,34,"34,48,48,61,82"
+brazil2,Serie B Superbet,Brazil,2023,2023-06-25,21:00,2023-06-25T21:00:00Z,Guarani,Vitoria,1:0,2:0,2,0,2,H,11,"11,55"
+brazil2,Serie B Superbet,Brazil,2023,2023-06-27,22:00,2023-06-27T22:00:00Z,Criciuma,CRB,2:0,2:1,2,1,3,H,12,"12,34,89"
+brazil2,Serie B Superbet,Brazil,2023,2023-06-28,00:30,2023-06-28T00:30:00Z,Vila Nova FC,Tombense,0:0,1:0,1,0,1,H,92,92
+brazil2,Serie B Superbet,Brazil,2023,2023-06-28,00:30,2023-06-28T00:30:00Z,Novorizontino,Botafogo SP,0:1,0:1,0,1,1,A,37,37
+brazil2,Serie B Superbet,Brazil,2023,2023-06-27,22:00,2023-06-27T22:00:00Z,Chapecoense-SC,Sport Recife,0:1,1:1,1,1,2,D,40,"40,90"
+brazil2,Serie B Superbet,Brazil,2023,2023-06-29,00:30,2023-06-29T00:30:00Z,Vitoria,Sampaio Correa,0:1,2:1,2,1,3,H,5,"5,60,63"
+brazil2,Serie B Superbet,Brazil,2023,2023-06-29,00:30,2023-06-29T00:30:00Z,Ituano,Ponte Preta,0:0,0:1,0,1,1,A,79,79
+brazil2,Serie B Superbet,Brazil,2023,2023-06-29,00:30,2023-06-29T00:30:00Z,Guarani,Mirassol,1:0,2:1,2,1,3,H,26,"26,50,86"
+brazil2,Serie B Superbet,Brazil,2023,2023-06-28,22:00,2023-06-28T22:00:00Z,Ceara,Avai,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2023,2023-06-28,22:00,2023-06-28T22:00:00Z,ABC,Atletico GO,0:0,1:1,1,1,2,D,81,"81,104"
+brazil2,Serie B Superbet,Brazil,2023,2023-06-29,00:30,2023-06-29T00:30:00Z,Londrina,Juventude,1:0,1:2,1,2,3,A,33,"33,66,68"
+brazil2,Serie B Superbet,Brazil,2023,2023-07-01,19:00,2023-07-01T19:00:00Z,Atletico GO,Vila Nova FC,0:0,1:1,1,1,2,D,88,"88,96"
+brazil2,Serie B Superbet,Brazil,2023,2023-07-01,20:00,2023-07-01T20:00:00Z,Avai,ABC,0:1,0:2,0,2,2,A,38,"38,70"
+brazil2,Serie B Superbet,Brazil,2023,2023-07-01,21:15,2023-07-01T21:15:00Z,CRB,Londrina,2:0,2:1,2,1,3,H,34,"34,50,58"
+brazil2,Serie B Superbet,Brazil,2023,2023-07-01,20:00,2023-07-01T20:00:00Z,Sampaio Correa,Criciuma,0:1,0:2,0,2,2,A,23,"23,86"
+brazil2,Serie B Superbet,Brazil,2023,2023-07-01,00:30,2023-07-01T00:30:00Z,Tombense,Chapecoense-SC,1:0,4:2,4,2,6,H,35,"35,54,67,87,91,95"
+brazil2,Serie B Superbet,Brazil,2023,2023-07-02,18:30,2023-07-02T18:30:00Z,Juventude,Vitoria,0:0,1:0,1,0,1,H,62,62
+brazil2,Serie B Superbet,Brazil,2023,2023-07-02,21:00,2023-07-02T21:00:00Z,Sport Recife,Ceara,2:0,2:0,2,0,2,H,30,"30,50"
+brazil2,Serie B Superbet,Brazil,2023,2023-07-02,23:30,2023-07-02T23:30:00Z,Ponte Preta,Novorizontino,0:0,1:0,1,0,1,H,83,83
+brazil2,Serie B Superbet,Brazil,2023,2023-07-03,21:00,2023-07-03T21:00:00Z,Mirassol,Ituano,0:0,0:1,0,1,1,A,97,97
+brazil2,Serie B Superbet,Brazil,2023,2023-07-03,23:15,2023-07-03T23:15:00Z,Botafogo SP,Guarani,0:0,1:0,1,0,1,H,68,68
+brazil2,Serie B Superbet,Brazil,2023,2023-07-05,22:00,2023-07-05T22:00:00Z,CRB,Sport Recife,1:0,2:0,2,0,2,H,17,"17,86"
+brazil2,Serie B Superbet,Brazil,2023,2023-07-08,21:00,2023-07-08T21:00:00Z,Tombense,Sampaio Correa,0:0,0:1,0,1,1,A,67,67
+brazil2,Serie B Superbet,Brazil,2023,2023-07-08,18:30,2023-07-08T18:30:00Z,ABC,Criciuma,0:1,0:1,0,1,1,A,32,32
+brazil2,Serie B Superbet,Brazil,2023,2023-07-08,20:00,2023-07-08T20:00:00Z,Ituano,Juventude,0:0,1:1,1,1,2,D,53,"53,94"
+brazil2,Serie B Superbet,Brazil,2023,2023-07-08,14:00,2023-07-08T14:00:00Z,Guarani,Londrina,1:1,2:1,2,1,3,H,24,"24,43,95"
+brazil2,Serie B Superbet,Brazil,2023,2023-07-08,20:00,2023-07-08T20:00:00Z,Avai,Ponte Preta,0:1,0:1,0,1,1,A,42,42
+brazil2,Serie B Superbet,Brazil,2023,2023-07-07,22:00,2023-07-07T22:00:00Z,Novorizontino,Atletico GO,1:0,2:2,2,2,4,D,48,"48,76,90,96"
+brazil2,Serie B Superbet,Brazil,2023,2023-07-08,00:30,2023-07-08T00:30:00Z,Ceara,Botafogo SP,1:0,3:0,3,0,3,H,32,"32,80,93"
+brazil2,Serie B Superbet,Brazil,2023,2023-07-09,18:30,2023-07-09T18:30:00Z,Chapecoense-SC,CRB,0:0,2:1,2,1,3,H,52,"52,56,81"
+brazil2,Serie B Superbet,Brazil,2023,2023-07-09,21:00,2023-07-09T21:00:00Z,Sport Recife,Mirassol,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2023,2023-07-10,23:00,2023-07-10T23:00:00Z,Vila Nova FC,Vitoria,0:0,1:0,1,0,1,H,76,76
+brazil2,Serie B Superbet,Brazil,2023,2023-07-13,23:00,2023-07-13T23:00:00Z,Criciuma,Guarani,0:1,1:1,1,1,2,D,9,"9,58"
+brazil2,Serie B Superbet,Brazil,2023,2023-07-15,20:00,2023-07-15T20:00:00Z,Londrina,Vila Nova FC,1:0,1:0,1,0,1,H,2,2
+brazil2,Serie B Superbet,Brazil,2023,2023-07-15,20:00,2023-07-15T20:00:00Z,Ponte Preta,Tombense,0:0,0:1,0,1,1,A,85,85
+brazil2,Serie B Superbet,Brazil,2023,2023-07-15,00:30,2023-07-15T00:30:00Z,Sampaio Correa,Ituano,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2023,2023-07-15,14:00,2023-07-15T14:00:00Z,Juventude,ABC,0:1,1:1,1,1,2,D,32,"32,74"
+brazil2,Serie B Superbet,Brazil,2023,2023-07-15,00:30,2023-07-15T00:30:00Z,Atletico GO,Sport Recife,3:1,3:1,3,1,4,H,3,"3,10,16,42"
+brazil2,Serie B Superbet,Brazil,2023,2023-07-16,18:30,2023-07-16T18:30:00Z,Mirassol,Ceara,1:1,1:1,1,1,2,D,44,"44,52"
+brazil2,Serie B Superbet,Brazil,2023,2023-07-16,21:00,2023-07-16T21:00:00Z,Vitoria,Novorizontino,2:0,2:1,2,1,3,H,33,"33,42,69"
+brazil2,Serie B Superbet,Brazil,2023,2023-07-18,21:00,2023-07-18T21:00:00Z,Tombense,CRB,0:0,2:1,2,1,3,H,58,"58,70,90"
+brazil2,Serie B Superbet,Brazil,2023,2023-07-17,23:00,2023-07-17T23:00:00Z,Botafogo SP,Criciuma,0:0,1:0,1,0,1,H,76,76
+brazil2,Serie B Superbet,Brazil,2023,2023-07-18,22:00,2023-07-18T22:00:00Z,Chapecoense-SC,Ituano,0:0,1:0,1,0,1,H,64,64
+brazil2,Serie B Superbet,Brazil,2023,2023-07-19,00:30,2023-07-19T00:30:00Z,Ponte Preta,Juventude,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2023,2023-07-19,22:00,2023-07-19T22:00:00Z,Atletico GO,Mirassol,0:1,2:2,2,2,4,D,8,"8,52,61,99"
+brazil2,Serie B Superbet,Brazil,2023,2023-07-20,00:30,2023-07-20T00:30:00Z,ABC,Guarani,0:0,0:1,0,1,1,A,53,53
+brazil2,Serie B Superbet,Brazil,2023,2023-07-20,00:30,2023-07-20T00:30:00Z,Avai,Sampaio Correa,1:0,2:0,2,0,2,H,13,"13,48"
+brazil2,Serie B Superbet,Brazil,2023,2023-07-20,00:30,2023-07-20T00:30:00Z,Ceara,Vila Nova FC,0:0,1:0,1,0,1,H,91,91
+brazil2,Serie B Superbet,Brazil,2023,2023-07-19,22:00,2023-07-19T22:00:00Z,Novorizontino,Londrina,3:0,3:0,3,0,3,H,8,"8,38,46"
+brazil2,Serie B Superbet,Brazil,2023,2023-07-20,00:30,2023-07-20T00:30:00Z,Sport Recife,Vitoria,0:1,1:2,1,2,3,A,46,"46,51,66"
+brazil2,Serie B Superbet,Brazil,2023,2023-07-22,20:00,2023-07-22T20:00:00Z,Vila Nova FC,ABC,0:0,1:1,1,1,2,D,81,"81,97"
+brazil2,Serie B Superbet,Brazil,2023,2023-07-21,22:00,2023-07-21T22:00:00Z,CRB,Ponte Preta,1:0,1:0,1,0,1,H,34,34
+brazil2,Serie B Superbet,Brazil,2023,2023-07-22,18:30,2023-07-22T18:30:00Z,Mirassol,Tombense,2:0,2:0,2,0,2,H,34,"34,56"
+brazil2,Serie B Superbet,Brazil,2023,2023-07-22,21:00,2023-07-22T21:00:00Z,Ituano,Avai,0:1,0:1,0,1,1,A,37,37
+brazil2,Serie B Superbet,Brazil,2023,2023-07-22,20:00,2023-07-22T20:00:00Z,Criciuma,Novorizontino,0:0,0:1,0,1,1,A,86,86
+brazil2,Serie B Superbet,Brazil,2023,2023-07-23,21:00,2023-07-23T21:00:00Z,Sampaio Correa,Sport Recife,1:1,1:2,1,2,3,A,12,"12,25,55"
+brazil2,Serie B Superbet,Brazil,2023,2023-07-23,14:00,2023-07-23T14:00:00Z,Guarani,Atletico GO,1:0,1:0,1,0,1,H,33,33
+brazil2,Serie B Superbet,Brazil,2023,2023-07-23,18:30,2023-07-23T18:30:00Z,Juventude,Ceara,0:0,1:0,1,0,1,H,95,95
+brazil2,Serie B Superbet,Brazil,2023,2023-07-24,22:00,2023-07-24T22:00:00Z,Vitoria,Chapecoense-SC,0:0,1:0,1,0,1,H,89,89
+brazil2,Serie B Superbet,Brazil,2023,2023-07-24,22:00,2023-07-24T22:00:00Z,Londrina,Botafogo SP,1:1,1:2,1,2,3,A,22,"22,51,99"
+brazil2,Serie B Superbet,Brazil,2023,2023-07-29,20:00,2023-07-29T20:00:00Z,Avai,Guarani,1:1,1:2,1,2,3,A,5,"5,49,51"
+brazil2,Serie B Superbet,Brazil,2023,2023-07-29,21:00,2023-07-29T21:00:00Z,Atletico GO,Sampaio Correa,0:2,2:2,2,2,4,D,30,"30,49,71,100"
+brazil2,Serie B Superbet,Brazil,2023,2023-07-29,20:00,2023-07-29T20:00:00Z,ABC,Londrina,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2023,2023-07-29,14:00,2023-07-29T14:00:00Z,Chapecoense-SC,Mirassol,0:0,0:1,0,1,1,A,91,91
+brazil2,Serie B Superbet,Brazil,2023,2023-07-28,22:00,2023-07-28T22:00:00Z,Ceara,Ituano,1:0,1:1,1,1,2,D,47,"47,80"
+brazil2,Serie B Superbet,Brazil,2023,2023-07-29,00:30,2023-07-29T00:30:00Z,Sport Recife,CRB,0:0,2:0,2,0,2,H,50,"50,63"
+brazil2,Serie B Superbet,Brazil,2023,2023-07-29,18:30,2023-07-29T18:30:00Z,Botafogo SP,Juventude,0:1,0:2,0,2,2,A,8,"8,60"
+brazil2,Serie B Superbet,Brazil,2023,2023-07-30,21:00,2023-07-30T21:00:00Z,Ponte Preta,Vitoria,2:0,2:2,2,2,4,D,9,"9,13,61,87"
+brazil2,Serie B Superbet,Brazil,2023,2023-07-30,14:00,2023-07-30T14:00:00Z,Tombense,Criciuma,0:1,2:2,2,2,4,D,6,"6,65,90,96"
+brazil2,Serie B Superbet,Brazil,2023,2023-07-30,18:30,2023-07-30T18:30:00Z,Novorizontino,Vila Nova FC,2:0,3:1,3,1,4,H,38,"38,51,80,86"
+brazil2,Serie B Superbet,Brazil,2023,2023-08-01,22:00,2023-08-01T22:00:00Z,Mirassol,Avai,0:0,2:2,2,2,4,D,60,"60,73,91,94"
+brazil2,Serie B Superbet,Brazil,2023,2023-08-02,00:30,2023-08-02T00:30:00Z,CRB,Atletico GO,1:0,2:1,2,1,3,H,49,"49,73,101"
+brazil2,Serie B Superbet,Brazil,2023,2023-08-01,22:00,2023-08-01T22:00:00Z,Sampaio Correa,Botafogo SP,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2023,2023-08-03,00:30,2023-08-03T00:30:00Z,Guarani,Ceara,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2023,2023-08-02,22:00,2023-08-02T22:00:00Z,Ituano,Tombense,1:0,1:0,1,0,1,H,10,10
+brazil2,Serie B Superbet,Brazil,2023,2023-08-03,00:30,2023-08-03T00:30:00Z,Vila Nova FC,Sport Recife,0:0,0:1,0,1,1,A,69,69
+brazil2,Serie B Superbet,Brazil,2023,2023-08-03,00:30,2023-08-03T00:30:00Z,Londrina,Chapecoense-SC,1:0,1:1,1,1,2,D,10,"10,54"
+brazil2,Serie B Superbet,Brazil,2023,2023-08-03,00:30,2023-08-03T00:30:00Z,Vitoria,ABC,0:0,2:0,2,0,2,H,90,"90,100"
+brazil2,Serie B Superbet,Brazil,2023,2023-08-02,22:00,2023-08-02T22:00:00Z,Criciuma,Ponte Preta,2:1,2:1,2,1,3,H,5,"5,19,32"
+brazil2,Serie B Superbet,Brazil,2023,2023-08-03,00:30,2023-08-03T00:30:00Z,Juventude,Novorizontino,1:0,1:0,1,0,1,H,55,55
+brazil2,Serie B Superbet,Brazil,2023,2023-08-05,21:00,2023-08-05T21:00:00Z,Sport Recife,Novorizontino,0:0,1:0,1,0,1,H,70,70
+brazil2,Serie B Superbet,Brazil,2023,2023-08-05,18:30,2023-08-05T18:30:00Z,Avai,Criciuma,1:0,1:0,1,0,1,H,43,43
+brazil2,Serie B Superbet,Brazil,2023,2023-08-05,20:00,2023-08-05T20:00:00Z,CRB,Botafogo SP,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2023,2023-08-05,20:00,2023-08-05T20:00:00Z,Ituano,Guarani,0:1,1:1,1,1,2,D,37,"37,58"
+brazil2,Serie B Superbet,Brazil,2023,2023-08-05,00:30,2023-08-05T00:30:00Z,Mirassol,Sampaio Correa,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2023,2023-08-06,18:30,2023-08-06T18:30:00Z,Ponte Preta,Chapecoense-SC,0:0,1:0,1,0,1,H,83,83
+brazil2,Serie B Superbet,Brazil,2023,2023-08-06,21:00,2023-08-06T21:00:00Z,Ceara,ABC,1:0,1:0,1,0,1,H,5,5
+brazil2,Serie B Superbet,Brazil,2023,2023-08-07,21:00,2023-08-07T21:00:00Z,Juventude,Vila Nova FC,0:0,0:2,0,2,2,A,52,"52,62"
+brazil2,Serie B Superbet,Brazil,2023,2023-08-07,23:00,2023-08-07T23:00:00Z,Londrina,Vitoria,0:0,2:0,2,0,2,H,61,"61,82"
+brazil2,Serie B Superbet,Brazil,2023,2023-08-07,23:00,2023-08-07T23:00:00Z,Atletico GO,Tombense,0:2,3:2,3,2,5,H,12,"12,51,55,67,85"
+brazil2,Serie B Superbet,Brazil,2023,2023-08-12,21:00,2023-08-12T21:00:00Z,Vila Nova FC,Avai,0:1,1:1,1,1,2,D,24,"24,79"
+brazil2,Serie B Superbet,Brazil,2023,2023-08-12,00:30,2023-08-12T00:30:00Z,Tombense,Sport Recife,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2023,2023-08-12,20:00,2023-08-12T20:00:00Z,Sampaio Correa,CRB,0:0,1:1,1,1,2,D,49,"49,93"
+brazil2,Serie B Superbet,Brazil,2023,2023-08-11,22:00,2023-08-11T22:00:00Z,Novorizontino,Mirassol,1:1,2:1,2,1,3,H,2,"2,18,83"
+brazil2,Serie B Superbet,Brazil,2023,2023-08-12,18:30,2023-08-12T18:30:00Z,Criciuma,Londrina,1:0,2:0,2,0,2,H,8,"8,48"
+brazil2,Serie B Superbet,Brazil,2023,2023-08-12,20:00,2023-08-12T20:00:00Z,Botafogo SP,Ponte Preta,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2023,2023-08-13,14:00,2023-08-13T14:00:00Z,Chapecoense-SC,Atletico GO,0:0,0:1,0,1,1,A,96,96
+brazil2,Serie B Superbet,Brazil,2023,2023-08-13,21:00,2023-08-13T21:00:00Z,Vitoria,Ceara,1:0,1:0,1,0,1,H,13,13
+brazil2,Serie B Superbet,Brazil,2023,2023-08-13,18:45,2023-08-13T18:45:00Z,Guarani,Juventude,0:0,0:1,0,1,1,A,72,72
+brazil2,Serie B Superbet,Brazil,2023,2023-08-14,23:00,2023-08-14T23:00:00Z,ABC,Ituano,0:0,1:1,1,1,2,D,54,"54,61"
+brazil2,Serie B Superbet,Brazil,2023,2023-08-17,22:00,2023-08-17T22:00:00Z,Londrina,Atletico GO,0:0,0:2,0,2,2,A,58,"58,94"
+brazil2,Serie B Superbet,Brazil,2023,2023-08-18,00:30,2023-08-18T00:30:00Z,Vila Nova FC,Mirassol,2:0,2:0,2,0,2,H,8,"8,43"
+brazil2,Serie B Superbet,Brazil,2023,2023-08-18,22:00,2023-08-18T22:00:00Z,Vitoria,Botafogo SP,0:0,2:0,2,0,2,H,63,"63,72"
+brazil2,Serie B Superbet,Brazil,2023,2023-08-19,21:00,2023-08-19T21:00:00Z,Juventude,Sampaio Correa,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2023,2023-08-19,18:30,2023-08-19T18:30:00Z,Avai,Tombense,1:1,4:2,4,2,6,H,11,"11,42,54,71,81,99"
+brazil2,Serie B Superbet,Brazil,2023,2023-08-19,00:30,2023-08-19T00:30:00Z,Guarani,Sport Recife,3:1,3:1,3,1,4,H,6,"6,10,27,35"
+brazil2,Serie B Superbet,Brazil,2023,2023-08-19,20:00,2023-08-19T20:00:00Z,Ituano,Criciuma,2:0,3:0,3,0,3,H,23,"23,37,75"
+brazil2,Serie B Superbet,Brazil,2023,2023-08-19,20:00,2023-08-19T20:00:00Z,ABC,CRB,0:1,1:2,1,2,3,A,17,"17,87,92"
+brazil2,Serie B Superbet,Brazil,2023,2023-08-20,21:00,2023-08-20T21:00:00Z,Ceara,Ponte Preta,0:0,1:1,1,1,2,D,47,"47,70"
+brazil2,Serie B Superbet,Brazil,2023,2023-08-20,18:45,2023-08-20T18:45:00Z,Novorizontino,Chapecoense-SC,1:0,1:2,1,2,3,A,12,"12,47,56"
+brazil2,Serie B Superbet,Brazil,2023,2023-08-23,00:30,2023-08-23T00:30:00Z,Criciuma,Vila Nova FC,1:0,1:0,1,0,1,H,23,23
+brazil2,Serie B Superbet,Brazil,2023,2023-08-22,22:00,2023-08-22T22:00:00Z,Mirassol,Juventude,0:0,0:1,0,1,1,A,48,48
+brazil2,Serie B Superbet,Brazil,2023,2023-08-24,00:30,2023-08-24T00:30:00Z,Botafogo SP,Chapecoense-SC,0:2,1:2,1,2,3,A,5,"5,54,57"
+brazil2,Serie B Superbet,Brazil,2023,2023-08-23,22:00,2023-08-23T22:00:00Z,CRB,Avai,1:0,1:1,1,1,2,D,47,"47,66"
+brazil2,Serie B Superbet,Brazil,2023,2023-08-26,20:00,2023-08-26T20:00:00Z,Sampaio Correa,Guarani,0:1,1:1,1,1,2,D,9,"9,77"
+brazil2,Serie B Superbet,Brazil,2023,2023-08-26,20:00,2023-08-26T20:00:00Z,Tombense,Ceara,0:2,2:2,2,2,4,D,3,"3,10,84,96"
+brazil2,Serie B Superbet,Brazil,2023,2023-08-25,22:00,2023-08-25T22:00:00Z,Ponte Preta,Londrina,1:0,1:0,1,0,1,H,4,4
+brazil2,Serie B Superbet,Brazil,2023,2023-08-26,21:00,2023-08-26T21:00:00Z,CRB,Novorizontino,1:0,1:0,1,0,1,H,38,38
+brazil2,Serie B Superbet,Brazil,2023,2023-08-26,00:30,2023-08-26T00:30:00Z,Sport Recife,Ituano,0:2,1:2,1,2,3,A,2,"2,7,65"
+brazil2,Serie B Superbet,Brazil,2023,2023-08-27,21:00,2023-08-27T21:00:00Z,Atletico GO,Vitoria,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2023,2023-08-27,18:45,2023-08-27T18:45:00Z,Chapecoense-SC,Avai,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2023,2023-08-28,23:00,2023-08-28T23:00:00Z,Botafogo SP,ABC,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2023,2023-08-30,22:00,2023-08-30T22:00:00Z,Novorizontino,Ituano,1:0,2:0,2,0,2,H,18,"18,83"
+brazil2,Serie B Superbet,Brazil,2023,2023-09-01,00:30,2023-09-01T00:30:00Z,Juventude,Chapecoense-SC,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2023,2023-09-02,18:30,2023-09-02T18:30:00Z,Avai,Atletico GO,0:1,0:2,0,2,2,A,38,"38,100"
+brazil2,Serie B Superbet,Brazil,2023,2023-09-02,20:00,2023-09-02T20:00:00Z,ABC,Sampaio Correa,0:1,1:1,1,1,2,D,7,"7,92"
+brazil2,Serie B Superbet,Brazil,2023,2023-09-02,21:00,2023-09-02T21:00:00Z,Guarani,Ponte Preta,1:0,1:0,1,0,1,H,42,42
+brazil2,Serie B Superbet,Brazil,2023,2023-09-02,00:30,2023-09-02T00:30:00Z,Londrina,Tombense,0:1,1:1,1,1,2,D,49,"49,85"
+brazil2,Serie B Superbet,Brazil,2023,2023-09-01,22:15,2023-09-01T22:15:00Z,Vitoria,Mirassol,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2023,2023-09-02,20:00,2023-09-02T20:00:00Z,Ceara,Criciuma,1:0,1:0,1,0,1,H,6,6
+brazil2,Serie B Superbet,Brazil,2023,2023-09-03,18:45,2023-09-03T18:45:00Z,Vila Nova FC,CRB,0:0,0:1,0,1,1,A,93,93
+brazil2,Serie B Superbet,Brazil,2023,2023-09-03,21:00,2023-09-03T21:00:00Z,Botafogo SP,Sport Recife,1:1,1:1,1,1,2,D,18,"18,26"
+brazil2,Serie B Superbet,Brazil,2023,2023-09-06,00:30,2023-09-06T00:30:00Z,Chapecoense-SC,Guarani,0:1,0:1,0,1,1,A,36,36
+brazil2,Serie B Superbet,Brazil,2023,2023-09-07,21:30,2023-09-07T21:30:00Z,Tombense,ABC,1:0,3:0,3,0,3,H,21,"21,67,91"
+brazil2,Serie B Superbet,Brazil,2023,2023-09-07,00:30,2023-09-07T00:30:00Z,Ceara,Londrina,3:1,3:1,3,1,4,H,6,"6,24,30,40"
+brazil2,Serie B Superbet,Brazil,2023,2023-09-08,21:00,2023-09-08T21:00:00Z,Ituano,Vila Nova FC,0:2,1:2,1,2,3,A,6,"6,10,86"
+brazil2,Serie B Superbet,Brazil,2023,2023-09-09,20:00,2023-09-09T20:00:00Z,Ponte Preta,Sampaio Correa,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2023,2023-09-10,18:45,2023-09-10T18:45:00Z,Atletico GO,Juventude,1:0,3:0,3,0,3,H,38,"38,73,86"
+brazil2,Serie B Superbet,Brazil,2023,2023-09-10,21:00,2023-09-10T21:00:00Z,CRB,Vitoria,3:0,6:0,6,0,6,H,24,"24,49,52,78,80,84"
+brazil2,Serie B Superbet,Brazil,2023,2023-09-09,23:30,2023-09-09T23:30:00Z,Mirassol,Botafogo SP,0:0,1:0,1,0,1,H,79,79
+brazil2,Serie B Superbet,Brazil,2023,2023-09-09,23:45,2023-09-09T23:45:00Z,Sport Recife,Criciuma,2:1,3:3,3,3,6,D,17,"17,31,34,69,70,97"
+brazil2,Serie B Superbet,Brazil,2023,2023-09-11,23:30,2023-09-11T23:30:00Z,Avai,Novorizontino,0:0,1:0,1,0,1,H,78,78
+brazil2,Serie B Superbet,Brazil,2023,2023-09-14,21:30,2023-09-14T21:30:00Z,Londrina,Ituano,2:2,2:2,2,2,4,D,4,"4,29,36,41"
+brazil2,Serie B Superbet,Brazil,2023,2023-09-16,20:00,2023-09-16T20:00:00Z,Botafogo SP,Atletico GO,1:0,1:0,1,0,1,H,28,28
+brazil2,Serie B Superbet,Brazil,2023,2023-09-16,00:30,2023-09-16T00:30:00Z,ABC,Sport Recife,0:0,0:1,0,1,1,A,91,91
+brazil2,Serie B Superbet,Brazil,2023,2023-09-16,20:00,2023-09-16T20:00:00Z,Sampaio Correa,Chapecoense-SC,2:0,2:0,2,0,2,H,9,"9,20"
+brazil2,Serie B Superbet,Brazil,2023,2023-09-16,18:30,2023-09-16T18:30:00Z,Criciuma,Mirassol,1:1,2:1,2,1,3,H,23,"23,27,97"
+brazil2,Serie B Superbet,Brazil,2023,2023-09-15,22:00,2023-09-15T22:00:00Z,Vila Nova FC,Ponte Preta,1:1,1:1,1,1,2,D,33,"33,36"
+brazil2,Serie B Superbet,Brazil,2023,2023-09-16,21:00,2023-09-16T21:00:00Z,Juventude,CRB,0:0,3:1,3,1,4,H,65,"65,76,91,99"
+brazil2,Serie B Superbet,Brazil,2023,2023-09-17,21:00,2023-09-17T21:00:00Z,Vitoria,Avai,1:0,3:0,3,0,3,H,40,"40,64,90"
+brazil2,Serie B Superbet,Brazil,2023,2023-09-17,18:45,2023-09-17T18:45:00Z,Guarani,Tombense,2:0,3:0,3,0,3,H,21,"21,31,57"
+brazil2,Serie B Superbet,Brazil,2023,2023-09-19,00:00,2023-09-19T00:00:00Z,Novorizontino,Ceara,3:0,4:1,4,1,5,H,9,"9,41,48,79,91"
+brazil2,Serie B Superbet,Brazil,2023,2023-09-20,00:30,2023-09-20T00:30:00Z,Sampaio Correa,Vila Nova FC,1:1,2:1,2,1,3,H,13,"13,39,69"
+brazil2,Serie B Superbet,Brazil,2023,2023-09-23,20:00,2023-09-23T20:00:00Z,CRB,Guarani,0:0,1:0,1,0,1,H,51,51
+brazil2,Serie B Superbet,Brazil,2023,2023-09-23,21:00,2023-09-23T21:00:00Z,Tombense,Botafogo SP,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2023,2023-09-22,22:00,2023-09-22T22:00:00Z,Ponte Preta,Mirassol,0:1,0:3,0,3,3,A,23,"23,71,95"
+brazil2,Serie B Superbet,Brazil,2023,2023-09-23,00:30,2023-09-23T00:30:00Z,Ituano,Vitoria,0:1,0:2,0,2,2,A,7,"7,92"
+brazil2,Serie B Superbet,Brazil,2023,2023-09-23,00:30,2023-09-23T00:30:00Z,Atletico GO,Criciuma,0:0,3:1,3,1,4,H,51,"51,63,67,72"
+brazil2,Serie B Superbet,Brazil,2023,2023-09-23,20:00,2023-09-23T20:00:00Z,Chapecoense-SC,Ceara,1:0,1:1,1,1,2,D,37,"37,99"
+brazil2,Serie B Superbet,Brazil,2023,2023-09-23,23:45,2023-09-23T23:45:00Z,Sport Recife,Londrina,1:0,4:0,4,0,4,H,31,"31,50,74,86"
+brazil2,Serie B Superbet,Brazil,2023,2023-09-25,21:30,2023-09-25T21:30:00Z,Avai,Juventude,0:2,0:2,0,2,2,A,24,"24,30"
+brazil2,Serie B Superbet,Brazil,2023,2023-09-26,00:00,2023-09-26T00:00:00Z,Novorizontino,ABC,2:0,2:1,2,1,3,H,2,"2,52,97"
+brazil2,Serie B Superbet,Brazil,2023,2023-09-28,22:00,2023-09-28T22:00:00Z,Mirassol,CRB,1:0,1:0,1,0,1,H,36,36
+brazil2,Serie B Superbet,Brazil,2023,2023-09-29,00:30,2023-09-29T00:30:00Z,Londrina,Sampaio Correa,1:0,1:0,1,0,1,H,20,20
+brazil2,Serie B Superbet,Brazil,2023,2023-09-29,22:00,2023-09-29T22:00:00Z,Avai,Sport Recife,2:1,2:2,2,2,4,D,2,"2,5,38,97"
+brazil2,Serie B Superbet,Brazil,2023,2023-09-30,18:30,2023-09-30T18:30:00Z,Juventude,Criciuma,0:0,1:0,1,0,1,H,54,54
+brazil2,Serie B Superbet,Brazil,2023,2023-09-30,00:30,2023-09-30T00:30:00Z,Vitoria,Tombense,0:0,1:0,1,0,1,H,56,56
+brazil2,Serie B Superbet,Brazil,2023,2023-09-30,21:00,2023-09-30T21:00:00Z,ABC,Ponte Preta,0:0,2:0,2,0,2,H,73,"73,92"
+brazil2,Serie B Superbet,Brazil,2023,2023-09-30,20:00,2023-09-30T20:00:00Z,Ituano,Botafogo SP,1:1,1:1,1,1,2,D,19,"19,38"
+brazil2,Serie B Superbet,Brazil,2023,2023-09-30,20:00,2023-09-30T20:00:00Z,Guarani,Novorizontino,1:1,2:1,2,1,3,H,9,"9,34,83"
+brazil2,Serie B Superbet,Brazil,2023,2023-10-01,21:00,2023-10-01T21:00:00Z,Ceara,Atletico GO,0:0,0:1,0,1,1,A,68,68
+brazil2,Serie B Superbet,Brazil,2023,2023-10-01,18:45,2023-10-01T18:45:00Z,Vila Nova FC,Chapecoense-SC,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2023,2023-10-03,22:30,2023-10-03T22:30:00Z,Mirassol,Londrina,2:0,2:0,2,0,2,H,11,"11,21"
+brazil2,Serie B Superbet,Brazil,2023,2023-10-05,22:15,2023-10-05T22:15:00Z,Chapecoense-SC,ABC,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2023,2023-10-07,20:00,2023-10-07T20:00:00Z,Sampaio Correa,Novorizontino,0:0,1:1,1,1,2,D,48,"48,90"
+brazil2,Serie B Superbet,Brazil,2023,2023-10-07,18:30,2023-10-07T18:30:00Z,Tombense,Juventude,1:0,1:1,1,1,2,D,44,"44,89"
+brazil2,Serie B Superbet,Brazil,2023,2023-10-07,21:00,2023-10-07T21:00:00Z,Guarani,Vila Nova FC,0:1,1:1,1,1,2,D,35,"35,96"
+brazil2,Serie B Superbet,Brazil,2023,2023-10-07,00:30,2023-10-07T00:30:00Z,CRB,Ceara,1:0,2:0,2,0,2,H,33,"33,50"
+brazil2,Serie B Superbet,Brazil,2023,2023-10-07,00:30,2023-10-07T00:30:00Z,Atletico GO,Ituano,1:0,1:0,1,0,1,H,52,52
+brazil2,Serie B Superbet,Brazil,2023,2023-10-07,20:00,2023-10-07T20:00:00Z,Botafogo SP,Avai,0:0,0:1,0,1,1,A,56,56
+brazil2,Serie B Superbet,Brazil,2023,2023-10-08,21:00,2023-10-08T21:00:00Z,Criciuma,Vitoria,1:0,1:0,1,0,1,H,23,23
+brazil2,Serie B Superbet,Brazil,2023,2023-10-09,23:00,2023-10-09T23:00:00Z,Sport Recife,Ponte Preta,1:3,3:3,3,3,6,D,27,"27,30,38,52,70,80"
+brazil2,Serie B Superbet,Brazil,2023,2023-10-11,00:30,2023-10-11T00:30:00Z,ABC,Mirassol,0:2,1:2,1,2,3,A,10,"10,21,75"
+brazil2,Serie B Superbet,Brazil,2023,2023-10-12,00:30,2023-10-12T00:30:00Z,Vila Nova FC,Botafogo SP,2:0,3:1,3,1,4,H,15,"15,41,57,74"
+brazil2,Serie B Superbet,Brazil,2023,2023-10-14,00:30,2023-10-14T00:30:00Z,Criciuma,Chapecoense-SC,0:1,1:2,1,2,3,A,26,"26,61,98"
+brazil2,Serie B Superbet,Brazil,2023,2023-10-14,21:30,2023-10-14T21:30:00Z,Ceara,Sampaio Correa,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2023,2023-10-14,20:00,2023-10-14T20:00:00Z,Novorizontino,Tombense,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2023,2023-10-14,20:00,2023-10-14T20:00:00Z,Ituano,CRB,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2023,2023-10-15,21:30,2023-10-15T21:30:00Z,Londrina,Avai,1:0,1:1,1,1,2,D,12,"12,66"
+brazil2,Serie B Superbet,Brazil,2023,2023-10-15,18:45,2023-10-15T18:45:00Z,Ponte Preta,Atletico GO,0:1,0:2,0,2,2,A,17,"17,96"
+brazil2,Serie B Superbet,Brazil,2023,2023-10-15,21:00,2023-10-15T21:00:00Z,Vitoria,Guarani,1:0,2:0,2,0,2,H,20,"20,50"
+brazil2,Serie B Superbet,Brazil,2023,2023-10-16,23:00,2023-10-16T23:00:00Z,Juventude,Sport Recife,1:1,2:2,2,2,4,D,15,"15,41,61,94"
+brazil2,Serie B Superbet,Brazil,2023,2023-10-19,22:00,2023-10-19T22:00:00Z,Atletico GO,ABC,1:0,3:1,3,1,4,H,4,"4,52,82,85"
+brazil2,Serie B Superbet,Brazil,2023,2023-10-19,22:00,2023-10-19T22:00:00Z,Tombense,Vila Nova FC,0:1,2:1,2,1,3,H,18,"18,87,95"
+brazil2,Serie B Superbet,Brazil,2023,2023-10-20,22:00,2023-10-20T22:00:00Z,Sampaio Correa,Vitoria,0:1,0:1,0,1,1,A,39,39
+brazil2,Serie B Superbet,Brazil,2023,2023-10-21,21:00,2023-10-21T21:00:00Z,Juventude,Londrina,1:2,2:2,2,2,4,D,11,"11,31,37,77"
+brazil2,Serie B Superbet,Brazil,2023,2023-10-21,20:00,2023-10-21T20:00:00Z,CRB,Criciuma,0:0,0:1,0,1,1,A,50,50
+brazil2,Serie B Superbet,Brazil,2023,2023-10-21,20:00,2023-10-21T20:00:00Z,Botafogo SP,Novorizontino,1:0,2:0,2,0,2,H,46,"46,60"
+brazil2,Serie B Superbet,Brazil,2023,2023-10-21,00:30,2023-10-21T00:30:00Z,Mirassol,Guarani,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2023,2023-10-22,21:00,2023-10-22T21:00:00Z,Sport Recife,Chapecoense-SC,0:1,2:1,2,1,3,H,34,"34,50,62"
+brazil2,Serie B Superbet,Brazil,2023,2023-10-22,21:00,2023-10-22T21:00:00Z,Avai,Ceara,0:0,1:0,1,0,1,H,47,47
+brazil2,Serie B Superbet,Brazil,2023,2023-10-23,23:00,2023-10-23T23:00:00Z,Ponte Preta,Ituano,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2023,2023-10-26,22:00,2023-10-26T22:00:00Z,ABC,Avai,0:1,1:1,1,1,2,D,35,"35,86"
+brazil2,Serie B Superbet,Brazil,2023,2023-10-27,22:00,2023-10-27T22:00:00Z,Ceara,Sport Recife,1:1,2:1,2,1,3,H,12,"12,17,68"
+brazil2,Serie B Superbet,Brazil,2023,2023-10-28,18:30,2023-10-28T18:30:00Z,Criciuma,Sampaio Correa,3:0,3:0,3,0,3,H,16,"16,35,48"
+brazil2,Serie B Superbet,Brazil,2023,2023-10-28,00:30,2023-10-28T00:30:00Z,Guarani,Botafogo SP,0:0,0:1,0,1,1,A,91,91
+brazil2,Serie B Superbet,Brazil,2023,2023-10-28,18:30,2023-10-28T18:30:00Z,Ituano,Mirassol,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2023,2023-10-28,00:30,2023-10-28T00:30:00Z,Novorizontino,Ponte Preta,0:0,2:0,2,0,2,H,55,"55,74"
+brazil2,Serie B Superbet,Brazil,2023,2023-10-29,22:00,2023-10-29T22:00:00Z,Vitoria,Juventude,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2023,2023-10-29,21:30,2023-10-29T21:30:00Z,Londrina,CRB,0:0,1:1,1,1,2,D,50,"50,86"
+brazil2,Serie B Superbet,Brazil,2023,2023-10-28,22:00,2023-10-28T22:00:00Z,Vila Nova FC,Atletico GO,0:0,2:1,2,1,3,H,48,"48,80,94"
+brazil2,Serie B Superbet,Brazil,2023,2023-10-30,23:00,2023-10-30T23:00:00Z,Chapecoense-SC,Tombense,0:1,1:2,1,2,3,A,48,"48,53,94"
+brazil2,Serie B Superbet,Brazil,2023,2023-11-01,23:00,2023-11-01T23:00:00Z,Atletico GO,Novorizontino,1:2,2:2,2,2,4,D,17,"17,25,43,48"
+brazil2,Serie B Superbet,Brazil,2023,2023-11-03,22:00,2023-11-03T22:00:00Z,Mirassol,Sport Recife,1:0,2:1,2,1,3,H,46,"46,50,92"
+brazil2,Serie B Superbet,Brazil,2023,2023-11-04,20:00,2023-11-04T20:00:00Z,Botafogo SP,Ceara,1:1,2:2,2,2,4,D,9,"9,44,69,78"
+brazil2,Serie B Superbet,Brazil,2023,2023-11-04,22:30,2023-11-04T22:30:00Z,Sampaio Correa,Tombense,1:1,1:2,1,2,3,A,26,"26,43,95"
+brazil2,Serie B Superbet,Brazil,2023,2023-11-04,20:00,2023-11-04T20:00:00Z,Ponte Preta,Avai,0:0,0:1,0,1,1,A,65,65
+brazil2,Serie B Superbet,Brazil,2023,2023-11-04,00:30,2023-11-04T00:30:00Z,Londrina,Guarani,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2023,2023-11-04,00:30,2023-11-04T00:30:00Z,Juventude,Ituano,1:0,2:1,2,1,3,H,18,"18,73,101"
+brazil2,Serie B Superbet,Brazil,2023,2023-11-05,21:00,2023-11-05T21:00:00Z,Vitoria,Vila Nova FC,0:1,1:1,1,1,2,D,5,"5,83"
+brazil2,Serie B Superbet,Brazil,2023,2023-11-07,22:00,2023-11-07T22:00:00Z,CRB,Chapecoense-SC,2:1,3:2,3,2,5,H,12,"12,17,50,71,74"
+brazil2,Serie B Superbet,Brazil,2023,2023-11-08,00:30,2023-11-08T00:30:00Z,Criciuma,ABC,1:0,1:0,1,0,1,H,25,25
+brazil2,Serie B Superbet,Brazil,2023,2023-11-10,22:00,2023-11-10T22:00:00Z,Vila Nova FC,Londrina,2:0,4:1,4,1,5,H,10,"10,31,59,64,69"
+brazil2,Serie B Superbet,Brazil,2023,2023-11-11,20:00,2023-11-11T20:00:00Z,Chapecoense-SC,Botafogo SP,0:0,2:0,2,0,2,H,46,"46,80"
+brazil2,Serie B Superbet,Brazil,2023,2023-11-11,20:00,2023-11-11T20:00:00Z,Avai,CRB,1:0,1:1,1,1,2,D,34,"34,61"
+brazil2,Serie B Superbet,Brazil,2023,2023-11-11,00:30,2023-11-11T00:30:00Z,Sport Recife,Atletico GO,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2023,2023-11-11,21:00,2023-11-11T21:00:00Z,Tombense,Ponte Preta,0:0,0:1,0,1,1,A,67,67
+brazil2,Serie B Superbet,Brazil,2023,2023-11-11,18:30,2023-11-11T18:30:00Z,Ituano,Sampaio Correa,2:0,2:1,2,1,3,H,18,"18,43,49"
+brazil2,Serie B Superbet,Brazil,2023,2023-11-12,21:00,2023-11-12T21:00:00Z,Novorizontino,Vitoria,1:1,1:2,1,2,3,A,20,"20,50,100"
+brazil2,Serie B Superbet,Brazil,2023,2023-11-12,18:45,2023-11-12T18:45:00Z,Ceara,Mirassol,0:0,2:0,2,0,2,H,46,"46,70"
+brazil2,Serie B Superbet,Brazil,2023,2023-11-14,22:00,2023-11-14T22:00:00Z,Guarani,Criciuma,0:1,1:1,1,1,2,D,15,"15,76"
+brazil2,Serie B Superbet,Brazil,2023,2023-11-15,00:30,2023-11-15T00:30:00Z,ABC,Juventude,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2023,2023-11-17,22:00,2023-11-17T22:00:00Z,Ituano,Chapecoense-SC,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2023,2023-11-18,20:00,2023-11-18T20:00:00Z,Vila Nova FC,Ceara,1:1,3:1,3,1,4,H,4,"4,41,55,57"
+brazil2,Serie B Superbet,Brazil,2023,2023-11-18,00:30,2023-11-18T00:30:00Z,Londrina,Novorizontino,0:0,0:1,0,1,1,A,70,70
+brazil2,Serie B Superbet,Brazil,2023,2023-11-18,20:00,2023-11-18T20:00:00Z,Juventude,Ponte Preta,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2023,2023-11-18,20:00,2023-11-18T20:00:00Z,Vitoria,Sport Recife,0:0,1:0,1,0,1,H,65,65
+brazil2,Serie B Superbet,Brazil,2023,2023-11-18,20:00,2023-11-18T20:00:00Z,Mirassol,Atletico GO,2:0,4:1,4,1,5,H,4,"4,48,50,66,81"
+brazil2,Serie B Superbet,Brazil,2023,2023-11-18,20:00,2023-11-18T20:00:00Z,Criciuma,Botafogo SP,1:0,3:0,3,0,3,H,36,"36,82,94"
+brazil2,Serie B Superbet,Brazil,2023,2023-11-19,21:00,2023-11-19T21:00:00Z,CRB,Tombense,0:0,2:0,2,0,2,H,60,"60,75"
+brazil2,Serie B Superbet,Brazil,2023,2023-11-19,18:45,2023-11-19T18:45:00Z,Guarani,ABC,1:1,2:3,2,3,5,A,2,"2,33,52,72,94"
+brazil2,Serie B Superbet,Brazil,2023,2023-11-20,23:00,2023-11-20T23:00:00Z,Sampaio Correa,Avai,3:0,4:0,4,0,4,H,22,"22,32,51,72"
+brazil2,Serie B Superbet,Brazil,2023,2023-11-25,20:00,2023-11-25T20:00:00Z,Ponte Preta,CRB,1:0,3:0,3,0,3,H,21,"21,47,84"
+brazil2,Serie B Superbet,Brazil,2023,2023-11-25,20:00,2023-11-25T20:00:00Z,Ceara,Juventude,1:1,1:3,1,3,4,A,17,"17,42,79,84"
+brazil2,Serie B Superbet,Brazil,2023,2023-11-25,20:00,2023-11-25T20:00:00Z,Botafogo SP,Londrina,0:0,0:1,0,1,1,A,60,60
+brazil2,Serie B Superbet,Brazil,2023,2023-11-25,20:00,2023-11-25T20:00:00Z,Avai,Ituano,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2023,2023-11-25,20:00,2023-11-25T20:00:00Z,Sport Recife,Sampaio Correa,3:0,4:1,4,1,5,H,27,"27,43,49,50,67"
+brazil2,Serie B Superbet,Brazil,2023,2023-11-25,20:00,2023-11-25T20:00:00Z,Tombense,Mirassol,0:0,0:1,0,1,1,A,89,89
+brazil2,Serie B Superbet,Brazil,2023,2023-11-25,20:00,2023-11-25T20:00:00Z,Atletico GO,Guarani,0:0,3:0,3,0,3,H,51,"51,54,93"
+brazil2,Serie B Superbet,Brazil,2023,2023-11-25,20:00,2023-11-25T20:00:00Z,ABC,Vila Nova FC,2:0,3:2,3,2,5,H,14,"14,42,79,94,109"
+brazil2,Serie B Superbet,Brazil,2023,2023-11-25,20:00,2023-11-25T20:00:00Z,Chapecoense-SC,Vitoria,1:1,3:1,3,1,4,H,27,"27,35,60,67"
+brazil2,Serie B Superbet,Brazil,2023,2023-11-25,20:00,2023-11-25T20:00:00Z,Novorizontino,Criciuma,1:0,2:0,2,0,2,H,3,"3,74"
+brazil2,Serie B Superbet,Brazil,2024,2024-04-20,19:30,2024-04-20T19:30:00Z,Santos,Paysandu PA,0:0,2:0,2,0,2,H,69,"69,90"
+brazil2,Serie B Superbet,Brazil,2024,2024-04-20,00:00,2024-04-20T00:00:00Z,Operario-PR,Avai,0:0,1:0,1,0,1,H,95,95
+brazil2,Serie B Superbet,Brazil,2024,2024-04-20,18:30,2024-04-20T18:30:00Z,Chapecoense-SC,Ituano,1:0,3:1,3,1,4,H,44,"44,50,67,97"
+brazil2,Serie B Superbet,Brazil,2024,2024-04-19,22:00,2024-04-19T22:00:00Z,Novorizontino,CRB,0:1,2:1,2,1,3,H,14,"14,75,95"
+brazil2,Serie B Superbet,Brazil,2024,2024-04-20,20:00,2024-04-20T20:00:00Z,Amazonas,Sport Recife,0:1,2:3,2,3,5,A,31,"31,50,67,70,92"
+brazil2,Serie B Superbet,Brazil,2024,2024-04-19,22:00,2024-04-19T22:00:00Z,Botafogo SP,America MG,0:0,1:1,1,1,2,D,62,"62,91"
+brazil2,Serie B Superbet,Brazil,2024,2024-04-20,21:00,2024-04-20T21:00:00Z,Ceara,Goias,1:1,1:1,1,1,2,D,19,"19,46"
+brazil2,Serie B Superbet,Brazil,2024,2024-04-21,21:00,2024-04-21T21:00:00Z,Ponte Preta,Coritiba,1:0,1:1,1,1,2,D,14,"14,60"
+brazil2,Serie B Superbet,Brazil,2024,2024-04-23,00:00,2024-04-23T00:00:00Z,Vila Nova FC,Guarani,1:0,2:0,2,0,2,H,32,"32,56"
+brazil2,Serie B Superbet,Brazil,2024,2024-04-24,00:00,2024-04-24T00:00:00Z,Brusque,Mirassol,1:0,3:1,3,1,4,H,8,"8,50,68,98"
+brazil2,Serie B Superbet,Brazil,2024,2024-04-26,22:00,2024-04-26T22:00:00Z,Ituano,Operario-PR,0:1,0:2,0,2,2,A,27,"27,99"
+brazil2,Serie B Superbet,Brazil,2024,2024-04-27,20:00,2024-04-27T20:00:00Z,Paysandu PA,Botafogo SP,0:0,1:1,1,1,2,D,68,"68,80"
+brazil2,Serie B Superbet,Brazil,2024,2024-04-26,22:00,2024-04-26T22:00:00Z,Sport Recife,Vila Nova FC,1:0,2:0,2,0,2,H,27,"27,51"
+brazil2,Serie B Superbet,Brazil,2024,2024-04-27,00:00,2024-04-27T00:00:00Z,Guarani,Chapecoense-SC,0:1,0:1,0,1,1,A,30,30
+brazil2,Serie B Superbet,Brazil,2024,2024-04-27,20:00,2024-04-27T20:00:00Z,CRB,Amazonas,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2024,2024-04-26,23:00,2024-04-26T23:00:00Z,Avai,Santos,0:0,0:2,0,2,2,A,58,"58,79"
+brazil2,Serie B Superbet,Brazil,2024,2024-04-27,21:00,2024-04-27T21:00:00Z,America MG,Novorizontino,1:0,2:0,2,0,2,H,47,"47,54"
+brazil2,Serie B Superbet,Brazil,2024,2024-04-28,21:30,2024-04-28T21:30:00Z,Goias,Ponte Preta,1:0,3:0,3,0,3,H,32,"32,62,73"
+brazil2,Serie B Superbet,Brazil,2024,2024-04-28,19:00,2024-04-28T19:00:00Z,Coritiba,Brusque,0:0,1:0,1,0,1,H,85,85
+brazil2,Serie B Superbet,Brazil,2024,2024-04-29,22:30,2024-04-29T22:30:00Z,Mirassol,Ceara,2:0,3:2,3,2,5,H,22,"22,42,67,70,84"
+brazil2,Serie B Superbet,Brazil,2024,2024-05-04,21:00,2024-05-04T21:00:00Z,Vila Nova FC,Operario-PR,0:0,1:0,1,0,1,H,95,95
+brazil2,Serie B Superbet,Brazil,2024,2024-05-04,20:00,2024-05-04T20:00:00Z,Chapecoense-SC,America MG,1:0,2:2,2,2,4,D,36,"36,77,79,84"
+brazil2,Serie B Superbet,Brazil,2024,2024-05-04,00:30,2024-05-04T00:30:00Z,Coritiba,Sport Recife,0:1,0:1,0,1,1,A,21,21
+brazil2,Serie B Superbet,Brazil,2024,2024-05-03,22:00,2024-05-03T22:00:00Z,Paysandu PA,Avai,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2024,2024-05-05,19:00,2024-05-05T19:00:00Z,Brusque,Goias,0:1,0:2,0,2,2,A,7,"7,57"
+brazil2,Serie B Superbet,Brazil,2024,2024-05-05,00:00,2024-05-05T00:00:00Z,Ituano,Novorizontino,1:1,1:3,1,3,4,A,23,"23,48,52,84"
+brazil2,Serie B Superbet,Brazil,2024,2024-05-06,22:00,2024-05-06T22:00:00Z,Ceara,CRB,1:1,2:2,2,2,4,D,30,"30,47,50,76"
+brazil2,Serie B Superbet,Brazil,2024,2024-05-07,00:00,2024-05-07T00:00:00Z,Santos,Guarani,2:0,4:1,4,1,5,H,33,"33,41,56,62,73"
+brazil2,Serie B Superbet,Brazil,2024,2024-05-06,23:00,2024-05-06T23:00:00Z,Ponte Preta,Amazonas,2:0,3:0,3,0,3,H,18,"18,34,95"
+brazil2,Serie B Superbet,Brazil,2024,2024-05-08,00:00,2024-05-08T00:00:00Z,Botafogo SP,Mirassol,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2024,2024-05-09,00:00,2024-05-09T00:00:00Z,America MG,Vila Nova FC,2:1,3:1,3,1,4,H,10,"10,22,43,89"
+brazil2,Serie B Superbet,Brazil,2024,2024-05-11,20:00,2024-05-11T20:00:00Z,Sport Recife,Brusque,1:0,4:1,4,1,5,H,43,"43,62,74,81,87"
+brazil2,Serie B Superbet,Brazil,2024,2024-05-10,22:00,2024-05-10T22:00:00Z,Novorizontino,Ceara,0:1,0:3,0,3,3,A,11,"11,58,88"
+brazil2,Serie B Superbet,Brazil,2024,2024-05-11,20:00,2024-05-11T20:00:00Z,Amazonas,Santos,1:0,1:0,1,0,1,H,19,19
+brazil2,Serie B Superbet,Brazil,2024,2024-05-11,20:00,2024-05-11T20:00:00Z,Operario-PR,Ponte Preta,1:0,1:1,1,1,2,D,26,"26,98"
+brazil2,Serie B Superbet,Brazil,2024,2024-05-11,00:30,2024-05-11T00:30:00Z,CRB,Chapecoense-SC,2:0,2:0,2,0,2,H,20,"20,47"
+brazil2,Serie B Superbet,Brazil,2024,2024-05-11,00:30,2024-05-11T00:30:00Z,Goias,Ituano,1:0,2:0,2,0,2,H,11,"11,73"
+brazil2,Serie B Superbet,Brazil,2024,2024-05-11,20:00,2024-05-11T20:00:00Z,Guarani,Botafogo SP,1:0,2:0,2,0,2,H,23,"23,67"
+brazil2,Serie B Superbet,Brazil,2024,2024-05-12,19:00,2024-05-12T19:00:00Z,Mirassol,Paysandu PA,2:0,2:1,2,1,3,H,11,"11,16,59"
+brazil2,Serie B Superbet,Brazil,2024,2024-05-12,00:00,2024-05-12T00:00:00Z,Avai,Coritiba,0:0,1:0,1,0,1,H,85,85
+brazil2,Serie B Superbet,Brazil,2024,2024-05-15,00:30,2024-05-15T00:30:00Z,Coritiba,Guarani,1:0,1:0,1,0,1,H,18,18
+brazil2,Serie B Superbet,Brazil,2024,2024-05-15,00:30,2024-05-15T00:30:00Z,Botafogo SP,Chapecoense-SC,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2024,2024-05-14,22:00,2024-05-14T22:00:00Z,Vila Nova FC,Novorizontino,0:0,2:1,2,1,3,H,69,"69,82,94"
+brazil2,Serie B Superbet,Brazil,2024,2024-05-14,22:00,2024-05-14T22:00:00Z,Avai,CRB,2:0,2:1,2,1,3,H,33,"33,37,91"
+brazil2,Serie B Superbet,Brazil,2024,2024-05-15,22:00,2024-05-15T22:00:00Z,America MG,Mirassol,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2024,2024-05-16,00:30,2024-05-16T00:30:00Z,Paysandu PA,Goias,1:0,1:1,1,1,2,D,19,"19,85"
+brazil2,Serie B Superbet,Brazil,2024,2024-05-16,00:30,2024-05-16T00:30:00Z,Ponte Preta,Santos,0:2,1:2,1,2,3,A,17,"17,23,53"
+brazil2,Serie B Superbet,Brazil,2024,2024-05-15,22:00,2024-05-15T22:00:00Z,Ituano,Sport Recife,0:0,1:0,1,0,1,H,70,70
+brazil2,Serie B Superbet,Brazil,2024,2024-05-16,00:30,2024-05-16T00:30:00Z,Ceara,Amazonas,2:0,2:1,2,1,3,H,2,"2,18,62"
+brazil2,Serie B Superbet,Brazil,2024,2024-05-15,22:00,2024-05-15T22:00:00Z,Brusque,Operario-PR,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2024,2024-05-18,21:30,2024-05-18T21:30:00Z,Goias,Botafogo SP,2:0,4:0,4,0,4,H,24,"24,41,70,91"
+brazil2,Serie B Superbet,Brazil,2024,2024-05-17,22:00,2024-05-17T22:00:00Z,CRB,Vila Nova FC,1:0,1:0,1,0,1,H,15,15
+brazil2,Serie B Superbet,Brazil,2024,2024-05-18,20:30,2024-05-18T20:30:00Z,Amazonas,Paysandu PA,1:1,1:1,1,1,2,D,40,"40,48"
+brazil2,Serie B Superbet,Brazil,2024,2024-05-18,00:30,2024-05-18T00:30:00Z,Novorizontino,Coritiba,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2024,2024-05-19,19:00,2024-05-19T19:00:00Z,Operario-PR,Ceara,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2024,2024-05-19,00:00,2024-05-19T00:00:00Z,Sport Recife,Avai,1:0,1:2,1,2,3,A,4,"4,90,96"
+brazil2,Serie B Superbet,Brazil,2024,2024-05-19,19:00,2024-05-19T19:00:00Z,Mirassol,Ituano,0:0,2:0,2,0,2,H,68,"68,77"
+brazil2,Serie B Superbet,Brazil,2024,2024-05-19,14:00,2024-05-19T14:00:00Z,Santos,Brusque,3:0,4:0,4,0,4,H,23,"23,34,41,80"
+brazil2,Serie B Superbet,Brazil,2024,2024-05-21,20:00,2024-05-21T20:00:00Z,Chapecoense-SC,Ponte Preta,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2024,2024-05-21,00:00,2024-05-21T00:00:00Z,Guarani,America MG,1:1,1:2,1,2,3,A,19,"19,30,80"
+brazil2,Serie B Superbet,Brazil,2024,2024-05-25,00:30,2024-05-25T00:30:00Z,America MG,Santos,1:1,2:1,2,1,3,H,16,"16,30,67"
+brazil2,Serie B Superbet,Brazil,2024,2024-05-26,19:00,2024-05-26T19:00:00Z,Ituano,Ponte Preta,0:0,2:0,2,0,2,H,57,"57,61"
+brazil2,Serie B Superbet,Brazil,2024,2024-05-26,21:30,2024-05-26T21:30:00Z,Ceara,Chapecoense-SC,1:1,2:1,2,1,3,H,18,"18,44,101"
+brazil2,Serie B Superbet,Brazil,2024,2024-05-26,20:00,2024-05-26T20:00:00Z,Vila Nova FC,Brusque,1:1,2:2,2,2,4,D,21,"21,25,48,55"
+brazil2,Serie B Superbet,Brazil,2024,2024-05-26,00:00,2024-05-26T00:00:00Z,Guarani,Paysandu PA,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2024,2024-05-28,00:00,2024-05-28T00:00:00Z,Botafogo SP,Novorizontino,0:0,0:1,0,1,1,A,90,90
+brazil2,Serie B Superbet,Brazil,2024,2024-05-27,22:00,2024-05-27T22:00:00Z,Coritiba,Operario-PR,3:0,3:0,3,0,3,H,3,"3,9,28"
+brazil2,Serie B Superbet,Brazil,2024,2024-05-28,00:30,2024-05-28T00:30:00Z,Avai,Goias,0:0,2:0,2,0,2,H,72,"72,88"
+brazil2,Serie B Superbet,Brazil,2024,2024-05-28,22:00,2024-05-28T22:00:00Z,Amazonas,Mirassol,0:0,1:0,1,0,1,H,74,74
+brazil2,Serie B Superbet,Brazil,2024,2024-06-01,20:00,2024-06-01T20:00:00Z,Brusque,Novorizontino,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2024,2024-06-01,00:30,2024-06-01T00:30:00Z,Goias,Sport Recife,1:0,3:0,3,0,3,H,5,"5,71,96"
+brazil2,Serie B Superbet,Brazil,2024,2024-05-31,22:00,2024-05-31T22:00:00Z,Ceara,Coritiba,0:0,1:0,1,0,1,H,49,49
+brazil2,Serie B Superbet,Brazil,2024,2024-06-02,19:00,2024-06-02T19:00:00Z,Ponte Preta,CRB,0:0,4:2,4,2,6,H,47,"47,63,66,76,79,98"
+brazil2,Serie B Superbet,Brazil,2024,2024-06-02,21:30,2024-06-02T21:30:00Z,Ituano,Avai,0:1,0:1,0,1,1,A,28,28
+brazil2,Serie B Superbet,Brazil,2024,2024-06-02,19:00,2024-06-02T19:00:00Z,Chapecoense-SC,Vila Nova FC,0:0,1:1,1,1,2,D,84,"84,93"
+brazil2,Serie B Superbet,Brazil,2024,2024-06-03,23:00,2024-06-03T23:00:00Z,Santos,Botafogo SP,0:1,1:2,1,2,3,A,43,"43,51,74"
+brazil2,Serie B Superbet,Brazil,2024,2024-06-04,00:00,2024-06-04T00:00:00Z,Operario-PR,Amazonas,1:0,1:0,1,0,1,H,35,35
+brazil2,Serie B Superbet,Brazil,2024,2024-06-04,22:00,2024-06-04T22:00:00Z,Mirassol,Guarani,1:0,3:0,3,0,3,H,22,"22,77,86"
+brazil2,Serie B Superbet,Brazil,2024,2024-06-05,00:30,2024-06-05T00:30:00Z,Paysandu PA,America MG,0:0,2:0,2,0,2,H,59,"59,67"
+brazil2,Serie B Superbet,Brazil,2024,2024-06-07,22:00,2024-06-07T22:00:00Z,Coritiba,Ituano,3:0,4:2,4,2,6,H,12,"12,20,46,52,70,80"
+brazil2,Serie B Superbet,Brazil,2024,2024-06-08,20:00,2024-06-08T20:00:00Z,Amazonas,Brusque,0:0,2:1,2,1,3,H,51,"51,63,89"
+brazil2,Serie B Superbet,Brazil,2024,2024-06-08,00:00,2024-06-08T00:00:00Z,Novorizontino,Santos,1:0,3:1,3,1,4,H,21,"21,48,52,82"
+brazil2,Serie B Superbet,Brazil,2024,2024-06-08,20:00,2024-06-08T20:00:00Z,Guarani,Operario-PR,0:1,0:1,0,1,1,A,42,42
+brazil2,Serie B Superbet,Brazil,2024,2024-06-09,21:30,2024-06-09T21:30:00Z,America MG,Ponte Preta,1:0,2:0,2,0,2,H,14,"14,51"
+brazil2,Serie B Superbet,Brazil,2024,2024-06-09,19:00,2024-06-09T19:00:00Z,Avai,Chapecoense-SC,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2024,2024-06-10,22:00,2024-06-10T22:00:00Z,Vila Nova FC,Ceara,1:1,3:2,3,2,5,H,9,"9,44,57,72,97"
+brazil2,Serie B Superbet,Brazil,2024,2024-06-11,00:30,2024-06-11T00:30:00Z,Sport Recife,Paysandu PA,0:0,1:0,1,0,1,H,73,73
+brazil2,Serie B Superbet,Brazil,2024,2024-06-11,22:00,2024-06-11T22:00:00Z,Mirassol,Goias,0:0,1:0,1,0,1,H,69,69
+brazil2,Serie B Superbet,Brazil,2024,2024-06-14,00:00,2024-06-14T00:00:00Z,Amazonas,Chapecoense-SC,0:0,0:1,0,1,1,A,67,67
+brazil2,Serie B Superbet,Brazil,2024,2024-06-14,22:00,2024-06-14T22:00:00Z,Operario-PR,Santos,1:0,1:0,1,0,1,H,22,22
+brazil2,Serie B Superbet,Brazil,2024,2024-06-15,00:00,2024-06-15T00:00:00Z,Avai,Guarani,1:2,3:2,3,2,5,H,11,"11,21,28,49,63"
+brazil2,Serie B Superbet,Brazil,2024,2024-06-15,20:00,2024-06-15T20:00:00Z,Ponte Preta,Novorizontino,1:0,1:0,1,0,1,H,34,34
+brazil2,Serie B Superbet,Brazil,2024,2024-06-15,21:00,2024-06-15T21:00:00Z,Ituano,Paysandu PA,2:3,3:5,3,5,8,A,21,"21,27,30,42,45,56,72,92"
+brazil2,Serie B Superbet,Brazil,2024,2024-06-15,18:30,2024-06-15T18:30:00Z,America MG,CRB,0:1,2:1,2,1,3,H,19,"19,48,56"
+brazil2,Serie B Superbet,Brazil,2024,2024-06-16,21:30,2024-06-16T21:30:00Z,Goias,Coritiba,1:1,1:1,1,1,2,D,3,"3,27"
+brazil2,Serie B Superbet,Brazil,2024,2024-06-16,19:00,2024-06-16T19:00:00Z,Brusque,Ceara,0:0,1:0,1,0,1,H,66,66
+brazil2,Serie B Superbet,Brazil,2024,2024-06-16,21:30,2024-06-16T21:30:00Z,Sport Recife,Mirassol,0:0,1:0,1,0,1,H,67,67
+brazil2,Serie B Superbet,Brazil,2024,2024-06-16,14:00,2024-06-16T14:00:00Z,Botafogo SP,Vila Nova FC,1:0,1:0,1,0,1,H,47,47
+brazil2,Serie B Superbet,Brazil,2024,2024-06-18,00:00,2024-06-18T00:00:00Z,Chapecoense-SC,Operario-PR,0:0,0:1,0,1,1,A,73,73
+brazil2,Serie B Superbet,Brazil,2024,2024-06-19,00:30,2024-06-19T00:30:00Z,Paysandu PA,CRB,0:0,1:1,1,1,2,D,60,"60,65"
+brazil2,Serie B Superbet,Brazil,2024,2024-06-18,22:00,2024-06-18T22:00:00Z,Guarani,Ituano,0:1,3:3,3,3,6,D,43,"43,57,76,83,87,89"
+brazil2,Serie B Superbet,Brazil,2024,2024-06-19,00:00,2024-06-19T00:00:00Z,Novorizontino,Amazonas,0:1,1:1,1,1,2,D,35,"35,97"
+brazil2,Serie B Superbet,Brazil,2024,2024-06-19,22:00,2024-06-19T22:00:00Z,Santos,Goias,0:0,2:0,2,0,2,H,81,"81,85"
+brazil2,Serie B Superbet,Brazil,2024,2024-06-20,00:00,2024-06-20T00:00:00Z,Botafogo SP,Ponte Preta,0:0,2:0,2,0,2,H,56,"56,92"
+brazil2,Serie B Superbet,Brazil,2024,2024-06-20,00:30,2024-06-20T00:30:00Z,Coritiba,America MG,0:0,1:0,1,0,1,H,57,57
+brazil2,Serie B Superbet,Brazil,2024,2024-06-20,00:30,2024-06-20T00:30:00Z,Brusque,Avai,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2024,2024-06-20,22:00,2024-06-20T22:00:00Z,Vila Nova FC,Mirassol,0:0,1:0,1,0,1,H,68,68
+brazil2,Serie B Superbet,Brazil,2024,2024-06-21,00:30,2024-06-21T00:30:00Z,Ceara,Sport Recife,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2024,2024-06-22,20:00,2024-06-22T20:00:00Z,CRB,Guarani,1:0,1:0,1,0,1,H,29,29
+brazil2,Serie B Superbet,Brazil,2024,2024-06-22,20:00,2024-06-22T20:00:00Z,Operario-PR,Botafogo SP,0:0,0:1,0,1,1,A,95,95
+brazil2,Serie B Superbet,Brazil,2024,2024-06-23,21:30,2024-06-23T21:30:00Z,Vila Nova FC,Goias,0:0,1:0,1,0,1,H,62,62
+brazil2,Serie B Superbet,Brazil,2024,2024-06-23,00:00,2024-06-23T00:00:00Z,Ituano,Brusque,0:0,1:1,1,1,2,D,54,"54,65"
+brazil2,Serie B Superbet,Brazil,2024,2024-06-23,19:00,2024-06-23T19:00:00Z,Chapecoense-SC,Paysandu PA,1:1,1:2,1,2,3,A,16,"16,45,81"
+brazil2,Serie B Superbet,Brazil,2024,2024-06-24,22:00,2024-06-24T22:00:00Z,Sport Recife,Novorizontino,0:2,1:2,1,2,3,A,2,"2,38,77"
+brazil2,Serie B Superbet,Brazil,2024,2024-06-25,22:00,2024-06-25T22:00:00Z,America MG,Avai,1:1,1:1,1,1,2,D,2,"2,49"
+brazil2,Serie B Superbet,Brazil,2024,2024-06-26,00:00,2024-06-26T00:00:00Z,Ponte Preta,Ceara,2:0,3:1,3,1,4,H,11,"11,35,60,69"
+brazil2,Serie B Superbet,Brazil,2024,2024-06-25,22:00,2024-06-25T22:00:00Z,Mirassol,Santos,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2024,2024-06-26,00:30,2024-06-26T00:30:00Z,Amazonas,Coritiba,0:0,1:0,1,0,1,H,53,53
+brazil2,Serie B Superbet,Brazil,2024,2024-06-29,19:00,2024-06-29T19:00:00Z,Coritiba,Vila Nova FC,0:0,1:1,1,1,2,D,47,"47,93"
+brazil2,Serie B Superbet,Brazil,2024,2024-06-29,20:00,2024-06-29T20:00:00Z,Botafogo SP,Sport Recife,1:0,1:1,1,1,2,D,6,"6,95"
+brazil2,Serie B Superbet,Brazil,2024,2024-06-30,21:30,2024-06-30T21:30:00Z,Guarani,Ponte Preta,1:0,1:1,1,1,2,D,25,"25,55"
+brazil2,Serie B Superbet,Brazil,2024,2024-06-30,14:00,2024-06-30T14:00:00Z,Avai,Amazonas,1:1,1:1,1,1,2,D,16,"16,21"
+brazil2,Serie B Superbet,Brazil,2024,2024-06-30,19:00,2024-06-30T19:00:00Z,Paysandu PA,Operario-PR,1:0,1:1,1,1,2,D,31,"31,89"
+brazil2,Serie B Superbet,Brazil,2024,2024-06-30,00:00,2024-06-30T00:00:00Z,Ceara,Ituano,3:1,4:2,4,2,6,H,8,"8,21,31,39,73,78"
+brazil2,Serie B Superbet,Brazil,2024,2024-07-02,00:00,2024-07-02T00:00:00Z,CRB,Brusque,0:0,1:1,1,1,2,D,80,"80,102"
+brazil2,Serie B Superbet,Brazil,2024,2024-07-01,22:00,2024-07-01T22:00:00Z,Santos,Chapecoense-SC,0:0,1:0,1,0,1,H,93,93
+brazil2,Serie B Superbet,Brazil,2024,2024-07-02,21:30,2024-07-02T21:30:00Z,Goias,America MG,0:0,2:1,2,1,3,H,49,"49,66,88"
+brazil2,Serie B Superbet,Brazil,2024,2024-07-02,23:00,2024-07-02T23:00:00Z,Novorizontino,Mirassol,1:1,1:1,1,1,2,D,9,"9,48"
+brazil2,Serie B Superbet,Brazil,2024,2024-07-06,00:00,2024-07-06T00:00:00Z,Brusque,Ponte Preta,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2024,2024-07-06,20:00,2024-07-06T20:00:00Z,Goias,Chapecoense-SC,0:1,1:2,1,2,3,A,40,"40,50,68"
+brazil2,Serie B Superbet,Brazil,2024,2024-07-05,22:00,2024-07-05T22:00:00Z,Ceara,Santos,0:1,0:1,0,1,1,A,24,24
+brazil2,Serie B Superbet,Brazil,2024,2024-07-06,14:00,2024-07-06T14:00:00Z,America MG,Operario-PR,0:0,2:0,2,0,2,H,57,"57,72"
+brazil2,Serie B Superbet,Brazil,2024,2024-07-07,21:30,2024-07-07T21:30:00Z,Guarani,Sport Recife,0:0,0:1,0,1,1,A,77,77
+brazil2,Serie B Superbet,Brazil,2024,2024-07-07,19:00,2024-07-07T19:00:00Z,Ituano,Botafogo SP,3:1,3:2,3,2,5,H,3,"3,27,32,33,48"
+brazil2,Serie B Superbet,Brazil,2024,2024-07-07,14:00,2024-07-07T14:00:00Z,Coritiba,Paysandu PA,1:1,1:1,1,1,2,D,32,"32,46"
+brazil2,Serie B Superbet,Brazil,2024,2024-07-09,00:00,2024-07-09T00:00:00Z,Amazonas,Vila Nova FC,1:0,1:2,1,2,3,A,17,"17,53,64"
+brazil2,Serie B Superbet,Brazil,2024,2024-07-08,23:00,2024-07-08T23:00:00Z,Avai,Novorizontino,0:1,0:1,0,1,1,A,44,44
+brazil2,Serie B Superbet,Brazil,2024,2024-07-10,00:00,2024-07-10T00:00:00Z,Mirassol,CRB,0:0,1:0,1,0,1,H,85,85
+brazil2,Serie B Superbet,Brazil,2024,2024-07-13,18:30,2024-07-13T18:30:00Z,Novorizontino,Guarani,1:1,1:1,1,1,2,D,21,"21,44"
+brazil2,Serie B Superbet,Brazil,2024,2024-07-13,00:00,2024-07-13T00:00:00Z,Botafogo SP,Amazonas,0:1,0:1,0,1,1,A,20,20
+brazil2,Serie B Superbet,Brazil,2024,2024-07-13,21:00,2024-07-13T21:00:00Z,CRB,Coritiba,0:1,2:1,2,1,3,H,35,"35,54,86"
+brazil2,Serie B Superbet,Brazil,2024,2024-07-13,00:30,2024-07-13T00:30:00Z,Paysandu PA,Ceara,1:1,2:1,2,1,3,H,3,"3,37,87"
+brazil2,Serie B Superbet,Brazil,2024,2024-07-12,22:00,2024-07-12T22:00:00Z,Ponte Preta,Mirassol,1:1,4:2,4,2,6,H,27,"27,30,50,72,90,101"
+brazil2,Serie B Superbet,Brazil,2024,2024-07-13,20:00,2024-07-13T20:00:00Z,Sport Recife,America MG,0:1,1:1,1,1,2,D,17,"17,62"
+brazil2,Serie B Superbet,Brazil,2024,2024-07-14,21:30,2024-07-14T21:30:00Z,Chapecoense-SC,Brusque,0:1,1:1,1,1,2,D,34,"34,86"
+brazil2,Serie B Superbet,Brazil,2024,2024-07-14,19:00,2024-07-14T19:00:00Z,Vila Nova FC,Avai,0:1,2:1,2,1,3,H,29,"29,65,95"
+brazil2,Serie B Superbet,Brazil,2024,2024-07-15,23:00,2024-07-15T23:00:00Z,Santos,Ituano,2:0,2:0,2,0,2,H,11,"11,18"
+brazil2,Serie B Superbet,Brazil,2024,2024-07-18,00:00,2024-07-18T00:00:00Z,Operario-PR,Goias,1:0,2:0,2,0,2,H,43,"43,92"
+brazil2,Serie B Superbet,Brazil,2024,2024-07-17,23:30,2024-07-17T23:30:00Z,CRB,Botafogo SP,2:1,4:1,4,1,5,H,1,"1,20,44,73,96"
+brazil2,Serie B Superbet,Brazil,2024,2024-07-19,00:00,2024-07-19T00:00:00Z,Novorizontino,Chapecoense-SC,1:0,1:0,1,0,1,H,46,46
+brazil2,Serie B Superbet,Brazil,2024,2024-07-18,23:00,2024-07-18T23:00:00Z,Vila Nova FC,Santos,0:0,1:1,1,1,2,D,55,"55,65"
+brazil2,Serie B Superbet,Brazil,2024,2024-07-20,20:00,2024-07-20T20:00:00Z,America MG,Amazonas,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2024,2024-07-19,22:00,2024-07-19T22:00:00Z,Avai,Ceara,0:0,0:1,0,1,1,A,69,69
+brazil2,Serie B Superbet,Brazil,2024,2024-07-20,00:30,2024-07-20T00:30:00Z,Coritiba,Mirassol,0:0,0:1,0,1,1,A,79,79
+brazil2,Serie B Superbet,Brazil,2024,2024-07-20,20:00,2024-07-20T20:00:00Z,CRB,Ituano,0:0,1:0,1,0,1,H,94,94
+brazil2,Serie B Superbet,Brazil,2024,2024-07-20,21:00,2024-07-20T21:00:00Z,Paysandu PA,Ponte Preta,1:0,1:0,1,0,1,H,38,38
+brazil2,Serie B Superbet,Brazil,2024,2024-07-21,19:00,2024-07-21T19:00:00Z,Guarani,Goias,1:1,2:3,2,3,5,A,32,"32,45,75,94,103"
+brazil2,Serie B Superbet,Brazil,2024,2024-07-21,21:30,2024-07-21T21:30:00Z,Botafogo SP,Brusque,1:0,2:2,2,2,4,D,8,"8,56,71,88"
+brazil2,Serie B Superbet,Brazil,2024,2024-07-22,23:00,2024-07-22T23:00:00Z,Santos,Coritiba,2:0,4:0,4,0,4,H,4,"4,9,73,83"
+brazil2,Serie B Superbet,Brazil,2024,2024-07-23,23:00,2024-07-23T23:00:00Z,Mirassol,Avai,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2024,2024-07-24,00:30,2024-07-24T00:30:00Z,Ponte Preta,Vila Nova FC,1:0,2:0,2,0,2,H,39,"39,70"
+brazil2,Serie B Superbet,Brazil,2024,2024-07-23,22:00,2024-07-23T22:00:00Z,Operario-PR,Novorizontino,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2024,2024-07-24,00:00,2024-07-24T00:00:00Z,Ituano,America MG,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2024,2024-07-23,22:00,2024-07-23T22:00:00Z,Chapecoense-SC,Sport Recife,0:1,1:1,1,1,2,D,29,"29,96"
+brazil2,Serie B Superbet,Brazil,2024,2024-07-25,00:00,2024-07-25T00:00:00Z,Brusque,Paysandu PA,1:0,1:0,1,0,1,H,13,13
+brazil2,Serie B Superbet,Brazil,2024,2024-07-25,00:30,2024-07-25T00:30:00Z,Amazonas,Guarani,1:1,1:1,1,1,2,D,47,"47,49"
+brazil2,Serie B Superbet,Brazil,2024,2024-07-26,00:30,2024-07-26T00:30:00Z,Ceara,Botafogo SP,3:1,4:1,4,1,5,H,22,"22,24,33,43,55"
+brazil2,Serie B Superbet,Brazil,2024,2024-07-26,00:30,2024-07-26T00:30:00Z,Goias,CRB,0:0,1:1,1,1,2,D,48,"48,54"
+brazil2,Serie B Superbet,Brazil,2024,2024-07-27,20:00,2024-07-27T20:00:00Z,Mirassol,Operario-PR,1:0,1:0,1,0,1,H,18,18
+brazil2,Serie B Superbet,Brazil,2024,2024-07-27,21:00,2024-07-27T21:00:00Z,Sport Recife,Ponte Preta,1:1,3:1,3,1,4,H,25,"25,48,84,99"
+brazil2,Serie B Superbet,Brazil,2024,2024-07-27,20:00,2024-07-27T20:00:00Z,Coritiba,Chapecoense-SC,0:0,1:0,1,0,1,H,62,62
+brazil2,Serie B Superbet,Brazil,2024,2024-07-27,00:30,2024-07-27T00:30:00Z,Ituano,Vila Nova FC,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2024,2024-07-28,19:00,2024-07-28T19:00:00Z,Guarani,Brusque,0:0,1:0,1,0,1,H,50,50
+brazil2,Serie B Superbet,Brazil,2024,2024-07-28,21:30,2024-07-28T21:30:00Z,America MG,Ceara,2:2,2:2,2,2,4,D,6,"6,7,18,44"
+brazil2,Serie B Superbet,Brazil,2024,2024-07-28,21:30,2024-07-28T21:30:00Z,CRB,Santos,0:0,1:1,1,1,2,D,57,"57,76"
+brazil2,Serie B Superbet,Brazil,2024,2024-07-29,21:30,2024-07-29T21:30:00Z,Paysandu PA,Novorizontino,1:1,1:3,1,3,4,A,35,"35,49,84,97"
+brazil2,Serie B Superbet,Brazil,2024,2024-08-03,00:30,2024-08-03T00:30:00Z,Santos,Sport Recife,1:0,1:1,1,1,2,D,29,"29,82"
+brazil2,Serie B Superbet,Brazil,2024,2024-08-03,20:00,2024-08-03T20:00:00Z,Botafogo SP,Coritiba,0:0,2:0,2,0,2,H,68,"68,72"
+brazil2,Serie B Superbet,Brazil,2024,2024-08-02,22:00,2024-08-02T22:00:00Z,Brusque,America MG,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2024,2024-08-04,19:00,2024-08-04T19:00:00Z,Ponte Preta,Avai,0:0,1:0,1,0,1,H,78,78
+brazil2,Serie B Superbet,Brazil,2024,2024-08-10,20:00,2024-08-10T20:00:00Z,Sport Recife,Amazonas,2:1,3:2,3,2,5,H,9,"9,15,40,62,84"
+brazil2,Serie B Superbet,Brazil,2024,2024-08-10,00:30,2024-08-10T00:30:00Z,America MG,Botafogo SP,2:0,3:1,3,1,4,H,13,"13,28,50,85"
+brazil2,Serie B Superbet,Brazil,2024,2024-08-09,23:00,2024-08-09T23:00:00Z,Paysandu PA,Santos,0:1,0:3,0,3,3,A,39,"39,91,98"
+brazil2,Serie B Superbet,Brazil,2024,2024-08-10,20:00,2024-08-10T20:00:00Z,Ituano,Chapecoense-SC,1:1,2:1,2,1,3,H,9,"9,43,72"
+brazil2,Serie B Superbet,Brazil,2024,2024-08-10,00:00,2024-08-10T00:00:00Z,Mirassol,Brusque,2:0,2:0,2,0,2,H,25,"25,36"
+brazil2,Serie B Superbet,Brazil,2024,2024-08-09,22:15,2024-08-09T22:15:00Z,Avai,Operario-PR,1:0,1:0,1,0,1,H,32,32
+brazil2,Serie B Superbet,Brazil,2024,2024-08-11,19:00,2024-08-11T19:00:00Z,Coritiba,Ponte Preta,1:0,1:1,1,1,2,D,44,"44,96"
+brazil2,Serie B Superbet,Brazil,2024,2024-08-11,21:30,2024-08-11T21:30:00Z,CRB,Novorizontino,0:0,0:1,0,1,1,A,78,78
+brazil2,Serie B Superbet,Brazil,2024,2024-08-12,23:00,2024-08-12T23:00:00Z,Guarani,Vila Nova FC,2:0,2:0,2,0,2,H,38,"38,48"
+brazil2,Serie B Superbet,Brazil,2024,2024-08-13,00:00,2024-08-13T00:00:00Z,Goias,Ceara,1:1,2:1,2,1,3,H,13,"13,34,101"
+brazil2,Serie B Superbet,Brazil,2024,2024-08-16,00:00,2024-08-16T00:00:00Z,Operario-PR,Ituano,1:2,1:2,1,2,3,A,17,"17,22,35"
+brazil2,Serie B Superbet,Brazil,2024,2024-08-17,00:00,2024-08-17T00:00:00Z,Vila Nova FC,Sport Recife,1:0,2:0,2,0,2,H,46,"46,77"
+brazil2,Serie B Superbet,Brazil,2024,2024-08-17,21:00,2024-08-17T21:00:00Z,Amazonas,CRB,1:0,2:0,2,0,2,H,35,"35,49"
+brazil2,Serie B Superbet,Brazil,2024,2024-08-17,20:00,2024-08-17T20:00:00Z,Ceara,Mirassol,0:1,1:2,1,2,3,A,7,"7,73,99"
+brazil2,Serie B Superbet,Brazil,2024,2024-08-17,18:30,2024-08-17T18:30:00Z,Chapecoense-SC,Guarani,0:2,0:4,0,4,4,A,4,"4,25,54,77"
+brazil2,Serie B Superbet,Brazil,2024,2024-08-17,00:30,2024-08-17T00:30:00Z,Novorizontino,America MG,1:1,1:1,1,1,2,D,2,"2,39"
+brazil2,Serie B Superbet,Brazil,2024,2024-08-16,22:00,2024-08-16T22:00:00Z,Ponte Preta,Goias,0:1,1:1,1,1,2,D,42,"42,88"
+brazil2,Serie B Superbet,Brazil,2024,2024-08-17,19:00,2024-08-17T19:00:00Z,Santos,Avai,0:1,0:1,0,1,1,A,38,38
+brazil2,Serie B Superbet,Brazil,2024,2024-08-18,19:00,2024-08-18T19:00:00Z,Brusque,Coritiba,0:1,0:1,0,1,1,A,27,27
+brazil2,Serie B Superbet,Brazil,2024,2024-08-18,21:30,2024-08-18T21:30:00Z,Botafogo SP,Paysandu PA,1:1,1:1,1,1,2,D,13,"13,46"
+brazil2,Serie B Superbet,Brazil,2024,2024-08-21,00:30,2024-08-21T00:30:00Z,Operario-PR,Vila Nova FC,1:0,2:3,2,3,5,A,3,"3,51,72,82,84"
+brazil2,Serie B Superbet,Brazil,2024,2024-08-21,00:00,2024-08-21T00:00:00Z,Amazonas,Ponte Preta,1:0,2:1,2,1,3,H,8,"8,48,56"
+brazil2,Serie B Superbet,Brazil,2024,2024-08-20,22:00,2024-08-20T22:00:00Z,Novorizontino,Ituano,0:0,1:0,1,0,1,H,75,75
+brazil2,Serie B Superbet,Brazil,2024,2024-08-21,22:00,2024-08-21T22:00:00Z,America MG,Chapecoense-SC,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2024,2024-08-21,22:00,2024-08-21T22:00:00Z,Guarani,Santos,0:0,1:1,1,1,2,D,69,"69,88"
+brazil2,Serie B Superbet,Brazil,2024,2024-08-21,23:00,2024-08-21T23:00:00Z,CRB,Ceara,0:1,0:2,0,2,2,A,27,"27,58"
+brazil2,Serie B Superbet,Brazil,2024,2024-08-21,22:00,2024-08-21T22:00:00Z,Mirassol,Botafogo SP,0:0,1:2,1,2,3,A,60,"60,68,85"
+brazil2,Serie B Superbet,Brazil,2024,2024-08-22,00:00,2024-08-22T00:00:00Z,Goias,Brusque,2:0,4:1,4,1,5,H,35,"35,49,57,60,68"
+brazil2,Serie B Superbet,Brazil,2024,2024-08-23,00:00,2024-08-23T00:00:00Z,Sport Recife,Coritiba,0:0,0:1,0,1,1,A,61,61
+brazil2,Serie B Superbet,Brazil,2024,2024-08-22,23:00,2024-08-22T23:00:00Z,Avai,Paysandu PA,1:0,1:0,1,0,1,H,49,49
+brazil2,Serie B Superbet,Brazil,2024,2024-08-24,20:00,2024-08-24T20:00:00Z,Ituano,Goias,1:0,1:0,1,0,1,H,8,8
+brazil2,Serie B Superbet,Brazil,2024,2024-08-24,19:00,2024-08-24T19:00:00Z,Santos,Amazonas,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2024,2024-08-24,00:30,2024-08-24T00:30:00Z,Ponte Preta,Operario-PR,0:0,0:1,0,1,1,A,74,74
+brazil2,Serie B Superbet,Brazil,2024,2024-08-25,21:30,2024-08-25T21:30:00Z,Vila Nova FC,America MG,0:0,1:0,1,0,1,H,61,61
+brazil2,Serie B Superbet,Brazil,2024,2024-08-25,21:30,2024-08-25T21:30:00Z,Chapecoense-SC,CRB,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2024,2024-08-26,21:30,2024-08-26T21:30:00Z,Paysandu PA,Mirassol,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2024,2024-08-27,00:00,2024-08-27T00:00:00Z,Ceara,Novorizontino,0:0,1:0,1,0,1,H,88,88
+brazil2,Serie B Superbet,Brazil,2024,2024-08-28,00:00,2024-08-28T00:00:00Z,Brusque,Sport Recife,1:0,1:0,1,0,1,H,42,42
+brazil2,Serie B Superbet,Brazil,2024,2024-08-28,00:30,2024-08-28T00:30:00Z,Coritiba,Avai,0:0,1:0,1,0,1,H,62,62
+brazil2,Serie B Superbet,Brazil,2024,2024-08-31,21:00,2024-08-31T21:00:00Z,CRB,Avai,0:2,1:2,1,2,3,A,42,"42,49,61"
+brazil2,Serie B Superbet,Brazil,2024,2024-08-31,20:00,2024-08-31T20:00:00Z,Chapecoense-SC,Botafogo SP,1:0,1:1,1,1,2,D,25,"25,85"
+brazil2,Serie B Superbet,Brazil,2024,2024-08-31,20:00,2024-08-31T20:00:00Z,Novorizontino,Vila Nova FC,0:0,2:0,2,0,2,H,60,"60,77"
+brazil2,Serie B Superbet,Brazil,2024,2024-08-31,00:30,2024-08-31T00:30:00Z,Santos,Ponte Preta,2:0,2:2,2,2,4,D,24,"24,33,56,91"
+brazil2,Serie B Superbet,Brazil,2024,2024-09-01,19:00,2024-09-01T19:00:00Z,Amazonas,Ceara,1:0,1:1,1,1,2,D,7,"7,87"
+brazil2,Serie B Superbet,Brazil,2024,2024-09-01,21:30,2024-09-01T21:30:00Z,Goias,Paysandu PA,0:0,1:1,1,1,2,D,62,"62,78"
+brazil2,Serie B Superbet,Brazil,2024,2024-09-03,00:30,2024-09-03T00:30:00Z,Operario-PR,Brusque,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2024,2024-09-02,22:30,2024-09-02T22:30:00Z,Sport Recife,Ituano,1:1,3:2,3,2,5,H,1,"1,11,71,86,94"
+brazil2,Serie B Superbet,Brazil,2024,2024-09-03,22:00,2024-09-03T22:00:00Z,Mirassol,America MG,1:0,1:0,1,0,1,H,12,12
+brazil2,Serie B Superbet,Brazil,2024,2024-09-04,00:30,2024-09-04T00:30:00Z,Guarani,Coritiba,1:0,2:1,2,1,3,H,42,"42,49,51"
+brazil2,Serie B Superbet,Brazil,2024,2024-09-04,23:00,2024-09-04T23:00:00Z,Vila Nova FC,CRB,0:0,1:0,1,0,1,H,84,84
+brazil2,Serie B Superbet,Brazil,2024,2024-09-06,00:30,2024-09-06T00:30:00Z,Paysandu PA,Amazonas,0:1,0:1,0,1,1,A,14,14
+brazil2,Serie B Superbet,Brazil,2024,2024-09-07,19:00,2024-09-07T19:00:00Z,Brusque,Santos,0:1,0:1,0,1,1,A,9,9
+brazil2,Serie B Superbet,Brazil,2024,2024-09-07,19:00,2024-09-07T19:00:00Z,Ituano,Mirassol,1:1,3:2,3,2,5,H,5,"5,18,71,73,75"
+brazil2,Serie B Superbet,Brazil,2024,2024-09-08,21:30,2024-09-08T21:30:00Z,Coritiba,Novorizontino,1:1,2:2,2,2,4,D,17,"17,40,55,73"
+brazil2,Serie B Superbet,Brazil,2024,2024-09-07,22:00,2024-09-07T22:00:00Z,Avai,Sport Recife,0:1,0:2,0,2,2,A,13,"13,62"
+brazil2,Serie B Superbet,Brazil,2024,2024-09-08,19:00,2024-09-08T19:00:00Z,Ceara,Operario-PR,1:0,2:1,2,1,3,H,44,"44,74,96"
+brazil2,Serie B Superbet,Brazil,2024,2024-09-08,21:30,2024-09-08T21:30:00Z,America MG,Guarani,2:0,3:0,3,0,3,H,19,"19,42,90"
+brazil2,Serie B Superbet,Brazil,2024,2024-09-09,23:00,2024-09-09T23:00:00Z,Botafogo SP,Goias,0:0,1:0,1,0,1,H,83,83
+brazil2,Serie B Superbet,Brazil,2024,2024-09-10,00:30,2024-09-10T00:30:00Z,Ponte Preta,Chapecoense-SC,0:1,0:2,0,2,2,A,37,"37,88"
+brazil2,Serie B Superbet,Brazil,2024,2024-09-12,00:30,2024-09-12T00:30:00Z,CRB,Sport Recife,1:0,1:1,1,1,2,D,14,"14,67"
+brazil2,Serie B Superbet,Brazil,2024,2024-09-14,20:00,2024-09-14T20:00:00Z,Paysandu PA,Guarani,0:1,2:1,2,1,3,H,21,"21,48,54"
+brazil2,Serie B Superbet,Brazil,2024,2024-09-13,22:00,2024-09-13T22:00:00Z,Novorizontino,Botafogo SP,2:0,2:0,2,0,2,H,11,"11,46"
+brazil2,Serie B Superbet,Brazil,2024,2024-09-14,21:00,2024-09-14T21:00:00Z,Mirassol,Amazonas,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2024,2024-09-14,00:30,2024-09-14T00:30:00Z,Goias,Avai,0:0,2:1,2,1,3,H,47,"47,71,82"
+brazil2,Serie B Superbet,Brazil,2024,2024-09-14,20:00,2024-09-14T20:00:00Z,Brusque,Vila Nova FC,1:0,3:1,3,1,4,H,1,"1,50,83,86"
+brazil2,Serie B Superbet,Brazil,2024,2024-09-14,00:30,2024-09-14T00:30:00Z,Ponte Preta,Ituano,1:1,1:4,1,4,5,A,4,"4,15,56,69,74"
+brazil2,Serie B Superbet,Brazil,2024,2024-09-15,19:00,2024-09-15T19:00:00Z,Operario-PR,Coritiba,0:1,2:1,2,1,3,H,14,"14,82,107"
+brazil2,Serie B Superbet,Brazil,2024,2024-09-15,21:30,2024-09-15T21:30:00Z,Chapecoense-SC,Ceara,1:1,2:1,2,1,3,H,40,"40,50,59"
+brazil2,Serie B Superbet,Brazil,2024,2024-09-15,19:00,2024-09-15T19:00:00Z,Santos,America MG,0:0,2:1,2,1,3,H,61,"61,71,94"
+brazil2,Serie B Superbet,Brazil,2024,2024-09-15,21:30,2024-09-15T21:30:00Z,Sport Recife,CRB,1:0,2:0,2,0,2,H,36,"36,55"
+brazil2,Serie B Superbet,Brazil,2024,2024-09-18,00:30,2024-09-18T00:30:00Z,Guarani,Mirassol,1:0,1:0,1,0,1,H,48,48
+brazil2,Serie B Superbet,Brazil,2024,2024-09-17,22:00,2024-09-17T22:00:00Z,Novorizontino,Brusque,1:0,1:0,1,0,1,H,40,40
+brazil2,Serie B Superbet,Brazil,2024,2024-09-18,00:30,2024-09-18T00:30:00Z,Avai,Ituano,2:0,2:0,2,0,2,H,24,"24,45"
+brazil2,Serie B Superbet,Brazil,2024,2024-09-18,22:30,2024-09-18T22:30:00Z,Vila Nova FC,Chapecoense-SC,2:0,3:2,3,2,5,H,4,"4,23,50,73,89"
+brazil2,Serie B Superbet,Brazil,2024,2024-09-19,00:30,2024-09-19T00:30:00Z,Coritiba,Ceara,0:0,3:1,3,1,4,H,60,"60,64,79,82"
+brazil2,Serie B Superbet,Brazil,2024,2024-09-18,22:00,2024-09-18T22:00:00Z,Sport Recife,Goias,1:1,1:1,1,1,2,D,11,"11,23"
+brazil2,Serie B Superbet,Brazil,2024,2024-09-19,00:00,2024-09-19T00:00:00Z,Amazonas,Operario-PR,1:1,2:1,2,1,3,H,10,"10,37,93"
+brazil2,Serie B Superbet,Brazil,2024,2024-09-19,00:30,2024-09-19T00:30:00Z,America MG,Paysandu PA,1:0,2:0,2,0,2,H,6,"6,52"
+brazil2,Serie B Superbet,Brazil,2024,2024-09-19,22:30,2024-09-19T22:30:00Z,CRB,Ponte Preta,0:0,0:1,0,1,1,A,96,96
+brazil2,Serie B Superbet,Brazil,2024,2024-09-20,00:30,2024-09-20T00:30:00Z,Botafogo SP,Santos,0:1,0:1,0,1,1,A,40,40
+brazil2,Serie B Superbet,Brazil,2024,2024-09-21,20:00,2024-09-21T20:00:00Z,Goias,Mirassol,0:0,0:1,0,1,1,A,83,83
+brazil2,Serie B Superbet,Brazil,2024,2024-09-21,21:00,2024-09-21T21:00:00Z,Ituano,Coritiba,0:0,0:1,0,1,1,A,82,82
+brazil2,Serie B Superbet,Brazil,2024,2024-09-22,19:00,2024-09-22T19:00:00Z,Chapecoense-SC,Avai,1:0,1:0,1,0,1,H,39,39
+brazil2,Serie B Superbet,Brazil,2024,2024-09-22,21:30,2024-09-22T21:30:00Z,Ceara,Vila Nova FC,3:0,4:0,4,0,4,H,7,"7,39,48,94"
+brazil2,Serie B Superbet,Brazil,2024,2024-09-23,21:30,2024-09-23T21:30:00Z,Paysandu PA,Sport Recife,0:0,0:1,0,1,1,A,64,64
+brazil2,Serie B Superbet,Brazil,2024,2024-09-24,00:30,2024-09-24T00:30:00Z,Brusque,Amazonas,0:0,1:0,1,0,1,H,66,66
+brazil2,Serie B Superbet,Brazil,2024,2024-09-24,00:00,2024-09-24T00:00:00Z,Santos,Novorizontino,1:1,1:1,1,1,2,D,4,"4,32"
+brazil2,Serie B Superbet,Brazil,2024,2024-09-25,00:30,2024-09-25T00:30:00Z,Botafogo SP,CRB,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2024,2024-09-25,00:30,2024-09-25T00:30:00Z,Ponte Preta,America MG,0:1,0:2,0,2,2,A,36,"36,87"
+brazil2,Serie B Superbet,Brazil,2024,2024-09-24,22:00,2024-09-24T22:00:00Z,Operario-PR,Guarani,0:0,1:0,1,0,1,H,64,64
+brazil2,Serie B Superbet,Brazil,2024,2024-09-26,22:00,2024-09-26T22:00:00Z,Chapecoense-SC,Amazonas,0:0,2:0,2,0,2,H,48,"48,69"
+brazil2,Serie B Superbet,Brazil,2024,2024-09-28,00:30,2024-09-28T00:30:00Z,Paysandu PA,Ituano,1:0,1:0,1,0,1,H,7,7
+brazil2,Serie B Superbet,Brazil,2024,2024-09-28,21:00,2024-09-28T21:00:00Z,Santos,Operario-PR,1:0,1:0,1,0,1,H,22,22
+brazil2,Serie B Superbet,Brazil,2024,2024-09-28,20:00,2024-09-28T20:00:00Z,Vila Nova FC,Botafogo SP,1:0,1:1,1,1,2,D,47,"47,73"
+brazil2,Serie B Superbet,Brazil,2024,2024-09-28,00:30,2024-09-28T00:30:00Z,Coritiba,Goias,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2024,2024-09-27,22:00,2024-09-27T22:00:00Z,Ceara,Brusque,0:0,1:0,1,0,1,H,63,63
+brazil2,Serie B Superbet,Brazil,2024,2024-09-29,21:30,2024-09-29T21:30:00Z,Mirassol,Sport Recife,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2024,2024-09-29,19:00,2024-09-29T19:00:00Z,CRB,America MG,1:1,2:1,2,1,3,H,5,"5,16,69"
+brazil2,Serie B Superbet,Brazil,2024,2024-10-01,00:00,2024-10-01T00:00:00Z,Novorizontino,Ponte Preta,2:0,2:1,2,1,3,H,4,"4,38,75"
+brazil2,Serie B Superbet,Brazil,2024,2024-10-01,00:30,2024-10-01T00:30:00Z,Guarani,Avai,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2024,2024-10-04,00:30,2024-10-04T00:30:00Z,Operario-PR,Chapecoense-SC,1:1,3:2,3,2,5,H,13,"13,39,82,91,93"
+brazil2,Serie B Superbet,Brazil,2024,2024-10-05,00:30,2024-10-05T00:30:00Z,Amazonas,Novorizontino,0:0,1:0,1,0,1,H,64,64
+brazil2,Serie B Superbet,Brazil,2024,2024-10-05,21:00,2024-10-05T21:00:00Z,Mirassol,Vila Nova FC,0:0,1:0,1,0,1,H,97,97
+brazil2,Serie B Superbet,Brazil,2024,2024-10-05,20:00,2024-10-05T20:00:00Z,Ponte Preta,Botafogo SP,1:0,1:0,1,0,1,H,10,10
+brazil2,Serie B Superbet,Brazil,2024,2024-10-05,20:00,2024-10-05T20:00:00Z,Ituano,Guarani,0:0,1:0,1,0,1,H,65,65
+brazil2,Serie B Superbet,Brazil,2024,2024-10-05,00:30,2024-10-05T00:30:00Z,Avai,Brusque,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2024,2024-10-04,23:00,2024-10-04T23:00:00Z,CRB,Paysandu PA,1:1,3:2,3,2,5,H,22,"22,39,55,60,67"
+brazil2,Serie B Superbet,Brazil,2024,2024-10-04,22:00,2024-10-04T22:00:00Z,America MG,Coritiba,0:1,2:1,2,1,3,H,18,"18,69,86"
+brazil2,Serie B Superbet,Brazil,2024,2024-10-08,00:00,2024-10-08T00:00:00Z,Goias,Santos,2:1,3:1,3,1,4,H,10,"10,14,41,62"
+brazil2,Serie B Superbet,Brazil,2024,2024-10-08,00:00,2024-10-08T00:00:00Z,Sport Recife,Ceara,0:0,2:1,2,1,3,H,60,"60,78,94"
+brazil2,Serie B Superbet,Brazil,2024,2024-10-09,23:00,2024-10-09T23:00:00Z,Botafogo SP,Guarani,1:2,3:2,3,2,5,H,2,"2,19,46,81,97"
+brazil2,Serie B Superbet,Brazil,2024,2024-10-10,00:00,2024-10-10T00:00:00Z,Paysandu PA,Chapecoense-SC,1:0,2:0,2,0,2,H,40,"40,50"
+brazil2,Serie B Superbet,Brazil,2024,2024-10-11,21:30,2024-10-11T21:30:00Z,Novorizontino,Sport Recife,0:2,1:3,1,3,4,A,38,"38,42,59,78"
+brazil2,Serie B Superbet,Brazil,2024,2024-10-12,21:30,2024-10-12T21:30:00Z,Santos,Mirassol,2:1,3:2,3,2,5,H,3,"3,7,13,73,84"
+brazil2,Serie B Superbet,Brazil,2024,2024-10-12,00:00,2024-10-12T00:00:00Z,Avai,America MG,1:2,2:2,2,2,4,D,1,"1,25,35,66"
+brazil2,Serie B Superbet,Brazil,2024,2024-10-12,20:00,2024-10-12T20:00:00Z,Ceara,Ponte Preta,1:0,1:0,1,0,1,H,22,22
+brazil2,Serie B Superbet,Brazil,2024,2024-10-13,00:30,2024-10-13T00:30:00Z,Botafogo SP,Operario-PR,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2024,2024-10-13,21:30,2024-10-13T21:30:00Z,Goias,Vila Nova FC,0:1,0:1,0,1,1,A,34,34
+brazil2,Serie B Superbet,Brazil,2024,2024-10-13,19:00,2024-10-13T19:00:00Z,Coritiba,Amazonas,1:0,3:1,3,1,4,H,46,"46,61,74,84"
+brazil2,Serie B Superbet,Brazil,2024,2024-10-14,21:30,2024-10-14T21:30:00Z,Brusque,Ituano,0:0,1:0,1,0,1,H,55,55
+brazil2,Serie B Superbet,Brazil,2024,2024-10-15,00:00,2024-10-15T00:00:00Z,Guarani,CRB,1:1,2:1,2,1,3,H,32,"32,37,64"
+brazil2,Serie B Superbet,Brazil,2024,2024-10-17,00:30,2024-10-17T00:30:00Z,Sport Recife,Operario-PR,1:1,1:2,1,2,3,A,4,"4,22,83"
+brazil2,Serie B Superbet,Brazil,2024,2024-10-16,23:00,2024-10-16T23:00:00Z,Chapecoense-SC,Santos,1:1,3:2,3,2,5,H,44,"44,48,68,79,87"
+brazil2,Serie B Superbet,Brazil,2024,2024-10-17,23:00,2024-10-17T23:00:00Z,America MG,Goias,1:2,2:2,2,2,4,D,12,"12,34,37,68"
+brazil2,Serie B Superbet,Brazil,2024,2024-10-19,00:30,2024-10-19T00:30:00Z,Amazonas,Avai,0:1,2:1,2,1,3,H,40,"40,84,87"
+brazil2,Serie B Superbet,Brazil,2024,2024-10-19,19:00,2024-10-19T19:00:00Z,Vila Nova FC,Coritiba,0:2,0:3,0,3,3,A,33,"33,43,87"
+brazil2,Serie B Superbet,Brazil,2024,2024-10-18,22:00,2024-10-18T22:00:00Z,Brusque,CRB,1:0,1:2,1,2,3,A,24,"24,72,86"
+brazil2,Serie B Superbet,Brazil,2024,2024-10-19,20:00,2024-10-19T20:00:00Z,Ituano,Ceara,1:0,1:2,1,2,3,A,14,"14,73,79"
+brazil2,Serie B Superbet,Brazil,2024,2024-10-19,20:00,2024-10-19T20:00:00Z,Mirassol,Novorizontino,0:0,1:0,1,0,1,H,74,74
+brazil2,Serie B Superbet,Brazil,2024,2024-10-20,21:30,2024-10-20T21:30:00Z,Ponte Preta,Guarani,0:0,0:1,0,1,1,A,69,69
+brazil2,Serie B Superbet,Brazil,2024,2024-10-20,14:00,2024-10-20T14:00:00Z,Operario-PR,Paysandu PA,0:1,1:1,1,1,2,D,16,"16,59"
+brazil2,Serie B Superbet,Brazil,2024,2024-10-20,22:30,2024-10-20T22:30:00Z,Sport Recife,Botafogo SP,2:0,3:1,3,1,4,H,21,"21,30,63,76"
+brazil2,Serie B Superbet,Brazil,2024,2024-10-21,23:00,2024-10-21T23:00:00Z,Chapecoense-SC,Goias,0:2,0:4,0,4,4,A,17,"17,43,64,74"
+brazil2,Serie B Superbet,Brazil,2024,2024-10-23,00:30,2024-10-23T00:30:00Z,Vila Nova FC,Amazonas,0:0,1:0,1,0,1,H,97,97
+brazil2,Serie B Superbet,Brazil,2024,2024-10-23,00:30,2024-10-23T00:30:00Z,Novorizontino,Avai,2:0,2:0,2,0,2,H,5,"5,28"
+brazil2,Serie B Superbet,Brazil,2024,2024-10-22,22:00,2024-10-22T22:00:00Z,CRB,Mirassol,0:0,0:1,0,1,1,A,89,89
+brazil2,Serie B Superbet,Brazil,2024,2024-10-22,22:00,2024-10-22T22:00:00Z,Santos,Ceara,1:0,1:0,1,0,1,H,14,14
+brazil2,Serie B Superbet,Brazil,2024,2024-10-23,23:00,2024-10-23T23:00:00Z,Botafogo SP,Ituano,0:0,0:1,0,1,1,A,81,81
+brazil2,Serie B Superbet,Brazil,2024,2024-10-23,22:00,2024-10-23T22:00:00Z,Ponte Preta,Brusque,0:0,2:0,2,0,2,H,56,"56,85"
+brazil2,Serie B Superbet,Brazil,2024,2024-10-24,00:30,2024-10-24T00:30:00Z,Operario-PR,America MG,0:0,1:0,1,0,1,H,71,71
+brazil2,Serie B Superbet,Brazil,2024,2024-10-23,22:30,2024-10-23T22:30:00Z,Paysandu PA,Coritiba,0:1,2:1,2,1,3,H,26,"26,76,91"
+brazil2,Serie B Superbet,Brazil,2024,2024-10-25,00:30,2024-10-25T00:30:00Z,Sport Recife,Guarani,3:0,4:0,4,0,4,H,30,"30,39,45,89"
+brazil2,Serie B Superbet,Brazil,2024,2024-10-26,00:30,2024-10-26T00:30:00Z,Avai,Vila Nova FC,2:0,3:0,3,0,3,H,15,"15,30,48"
+brazil2,Serie B Superbet,Brazil,2024,2024-10-26,00:30,2024-10-26T00:30:00Z,Goias,Amazonas,1:0,1:0,1,0,1,H,49,49
+brazil2,Serie B Superbet,Brazil,2024,2024-10-26,20:00,2024-10-26T20:00:00Z,Mirassol,Ponte Preta,1:0,3:0,3,0,3,H,40,"40,89,92"
+brazil2,Serie B Superbet,Brazil,2024,2024-10-26,20:00,2024-10-26T20:00:00Z,Ceara,Paysandu PA,1:0,2:1,2,1,3,H,22,"22,47,55"
+brazil2,Serie B Superbet,Brazil,2024,2024-10-28,21:00,2024-10-28T21:00:00Z,Coritiba,CRB,1:1,2:1,2,1,3,H,30,"30,50,92"
+brazil2,Serie B Superbet,Brazil,2024,2024-10-28,22:00,2024-10-28T22:00:00Z,Ituano,Santos,0:1,0:2,0,2,2,A,18,"18,52"
+brazil2,Serie B Superbet,Brazil,2024,2024-10-29,00:00,2024-10-29T00:00:00Z,America MG,Sport Recife,1:0,2:1,2,1,3,H,9,"9,69,79"
+brazil2,Serie B Superbet,Brazil,2024,2024-10-29,22:00,2024-10-29T22:00:00Z,Goias,Operario-PR,1:0,3:0,3,0,3,H,17,"17,56,73"
+brazil2,Serie B Superbet,Brazil,2024,2024-10-29,22:00,2024-10-29T22:00:00Z,Brusque,Chapecoense-SC,0:0,0:1,0,1,1,A,81,81
+brazil2,Serie B Superbet,Brazil,2024,2024-10-30,00:30,2024-10-30T00:30:00Z,Guarani,Novorizontino,0:2,0:2,0,2,2,A,27,"27,47"
+brazil2,Serie B Superbet,Brazil,2024,2024-10-30,00:30,2024-10-30T00:30:00Z,Amazonas,Botafogo SP,0:0,0:1,0,1,1,A,57,57
+brazil2,Serie B Superbet,Brazil,2024,2024-11-02,20:00,2024-11-02T20:00:00Z,Chapecoense-SC,Novorizontino,0:1,0:2,0,2,2,A,4,"4,91"
+brazil2,Serie B Superbet,Brazil,2024,2024-11-02,20:00,2024-11-02T20:00:00Z,Goias,Guarani,1:0,1:0,1,0,1,H,7,7
+brazil2,Serie B Superbet,Brazil,2024,2024-11-02,19:30,2024-11-02T19:30:00Z,Santos,Vila Nova FC,0:0,3:0,3,0,3,H,56,"56,96,99"
+brazil2,Serie B Superbet,Brazil,2024,2024-11-03,21:30,2024-11-03T21:30:00Z,Ceara,Avai,0:0,2:0,2,0,2,H,58,"58,72"
+brazil2,Serie B Superbet,Brazil,2024,2024-11-04,22:00,2024-11-04T22:00:00Z,Operario-PR,Sport Recife,0:1,2:1,2,1,3,H,39,"39,71,82"
+brazil2,Serie B Superbet,Brazil,2024,2024-11-05,22:00,2024-11-05T22:00:00Z,Amazonas,America MG,0:0,1:0,1,0,1,H,71,71
+brazil2,Serie B Superbet,Brazil,2024,2024-11-05,00:15,2024-11-05T00:15:00Z,Ituano,CRB,1:1,1:2,1,2,3,A,21,"21,23,90"
+brazil2,Serie B Superbet,Brazil,2024,2024-11-05,00:00,2024-11-05T00:00:00Z,Ponte Preta,Paysandu PA,1:1,1:2,1,2,3,A,33,"33,38,81"
+brazil2,Serie B Superbet,Brazil,2024,2024-11-06,00:30,2024-11-06T00:30:00Z,Mirassol,Coritiba,2:1,4:1,4,1,5,H,24,"24,37,46,47,52"
+brazil2,Serie B Superbet,Brazil,2024,2024-11-06,00:00,2024-11-06T00:00:00Z,Brusque,Botafogo SP,0:0,0:1,0,1,1,A,93,93
+brazil2,Serie B Superbet,Brazil,2024,2024-11-09,20:00,2024-11-09T20:00:00Z,CRB,Goias,0:0,0:1,0,1,1,A,93,93
+brazil2,Serie B Superbet,Brazil,2024,2024-11-09,20:00,2024-11-09T20:00:00Z,Novorizontino,Operario-PR,0:0,0:1,0,1,1,A,86,86
+brazil2,Serie B Superbet,Brazil,2024,2024-11-10,21:30,2024-11-10T21:30:00Z,Sport Recife,Chapecoense-SC,0:0,1:1,1,1,2,D,47,"47,84"
+brazil2,Serie B Superbet,Brazil,2024,2024-11-10,22:00,2024-11-10T22:00:00Z,Avai,Mirassol,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2024,2024-11-11,21:30,2024-11-11T21:30:00Z,Vila Nova FC,Ponte Preta,1:1,2:1,2,1,3,H,32,"32,40,84"
+brazil2,Serie B Superbet,Brazil,2024,2024-11-12,00:00,2024-11-12T00:00:00Z,Paysandu PA,Brusque,0:0,1:0,1,0,1,H,81,81
+brazil2,Serie B Superbet,Brazil,2024,2024-11-12,00:00,2024-11-12T00:00:00Z,Coritiba,Santos,0:2,0:2,0,2,2,A,20,"20,41"
+brazil2,Serie B Superbet,Brazil,2024,2024-11-12,22:00,2024-11-12T22:00:00Z,America MG,Ituano,1:1,3:2,3,2,5,H,15,"15,41,61,65,88"
+brazil2,Serie B Superbet,Brazil,2024,2024-11-13,00:00,2024-11-13T00:00:00Z,Guarani,Amazonas,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2024,2024-11-13,00:30,2024-11-13T00:30:00Z,Botafogo SP,Ceara,0:1,1:4,1,4,5,A,38,"38,47,52,53,66"
+brazil2,Serie B Superbet,Brazil,2024,2024-11-15,19:00,2024-11-15T19:00:00Z,Operario-PR,Mirassol,1:0,1:1,1,1,2,D,28,"28,87"
+brazil2,Serie B Superbet,Brazil,2024,2024-11-16,22:00,2024-11-16T22:00:00Z,Amazonas,Goias,0:3,0:4,0,4,4,A,8,"8,16,23,77"
+brazil2,Serie B Superbet,Brazil,2024,2024-11-16,20:00,2024-11-16T20:00:00Z,Novorizontino,Paysandu PA,0:0,1:1,1,1,2,D,54,"54,76"
+brazil2,Serie B Superbet,Brazil,2024,2024-11-17,14:00,2024-11-17T14:00:00Z,Brusque,Guarani,1:0,2:1,2,1,3,H,8,"8,69,94"
+brazil2,Serie B Superbet,Brazil,2024,2024-11-17,00:00,2024-11-17T00:00:00Z,Vila Nova FC,Ituano,2:2,3:4,3,4,7,A,6,"6,18,34,37,56,85,100"
+brazil2,Serie B Superbet,Brazil,2024,2024-11-17,19:00,2024-11-17T19:00:00Z,Santos,CRB,0:1,0:2,0,2,2,A,16,"16,64"
+brazil2,Serie B Superbet,Brazil,2024,2024-11-17,19:00,2024-11-17T19:00:00Z,Chapecoense-SC,Coritiba,0:1,2:1,2,1,3,H,43,"43,60,66"
+brazil2,Serie B Superbet,Brazil,2024,2024-11-17,00:30,2024-11-17T00:30:00Z,Ponte Preta,Sport Recife,0:2,0:4,0,4,4,A,8,"8,34,48,86"
+brazil2,Serie B Superbet,Brazil,2024,2024-11-19,00:00,2024-11-19T00:00:00Z,Botafogo SP,Avai,1:0,1:3,1,3,4,A,37,"37,60,88,93"
+brazil2,Serie B Superbet,Brazil,2024,2024-11-19,00:45,2024-11-19T00:45:00Z,Ceara,America MG,1:0,1:0,1,0,1,H,28,28
+brazil2,Serie B Superbet,Brazil,2024,2024-11-22,22:00,2024-11-22T22:00:00Z,Coritiba,Botafogo SP,0:2,1:3,1,3,4,A,29,"29,42,53,59"
+brazil2,Serie B Superbet,Brazil,2024,2024-11-23,00:30,2024-11-23T00:30:00Z,Ituano,Amazonas,0:1,0:1,0,1,1,A,15,15
+brazil2,Serie B Superbet,Brazil,2024,2024-11-22,23:00,2024-11-22T23:00:00Z,Avai,Ponte Preta,1:0,2:1,2,1,3,H,43,"43,63,71"
+brazil2,Serie B Superbet,Brazil,2024,2024-11-24,21:30,2024-11-24T21:30:00Z,Mirassol,Chapecoense-SC,1:0,1:0,1,0,1,H,16,16
+brazil2,Serie B Superbet,Brazil,2024,2024-11-24,19:00,2024-11-24T19:00:00Z,Paysandu PA,Vila Nova FC,0:1,2:1,2,1,3,H,34,"34,57,91"
+brazil2,Serie B Superbet,Brazil,2024,2024-11-24,21:30,2024-11-24T21:30:00Z,Sport Recife,Santos,1:0,2:1,2,1,3,H,49,"49,63,76"
+brazil2,Serie B Superbet,Brazil,2024,2024-11-24,21:30,2024-11-24T21:30:00Z,America MG,Brusque,2:0,3:0,3,0,3,H,23,"23,37,76"
+brazil2,Serie B Superbet,Brazil,2024,2024-11-24,19:00,2024-11-24T19:00:00Z,CRB,Operario-PR,0:0,1:1,1,1,2,D,55,"55,58"
+brazil2,Serie B Superbet,Brazil,2024,2024-11-24,21:30,2024-11-24T21:30:00Z,Goias,Novorizontino,0:0,1:0,1,0,1,H,84,84
+brazil2,Serie B Superbet,Brazil,2024,2024-11-24,21:30,2024-11-24T21:30:00Z,Guarani,Ceara,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2025,2025-04-05,00:00,2025-04-05T00:00:00Z,Paysandu PA,Athletico-PR,1:1,1:2,1,2,3,A,33,"33,43,72"
+brazil2,Serie B Superbet,Brazil,2025,2025-04-04,22:00,2025-04-04T22:00:00Z,Goias,Amazonas,1:0,1:0,1,0,1,H,4,4
+brazil2,Serie B Superbet,Brazil,2025,2025-04-05,00:00,2025-04-05T00:00:00Z,Criciuma,Operario-PR,1:1,1:2,1,2,3,A,11,"11,37,59"
+brazil2,Serie B Superbet,Brazil,2025,2025-04-05,19:00,2025-04-05T19:00:00Z,CRB,Chapecoense-SC,1:0,1:0,1,0,1,H,11,11
+brazil2,Serie B Superbet,Brazil,2025,2025-04-05,19:00,2025-04-05T19:00:00Z,Coritiba,Vila Nova FC,0:0,1:0,1,0,1,H,96,96
+brazil2,Serie B Superbet,Brazil,2025,2025-04-05,21:30,2025-04-05T21:30:00Z,America MG,Botafogo SP,0:0,1:0,1,0,1,H,82,82
+brazil2,Serie B Superbet,Brazil,2025,2025-04-06,22:00,2025-04-06T22:00:00Z,Volta Redonda,Cuiaba,0:1,0:1,0,1,1,A,11,11
+brazil2,Serie B Superbet,Brazil,2025,2025-04-06,23:00,2025-04-06T23:00:00Z,Avai,Novorizontino,1:1,1:1,1,1,2,D,14,"14,26"
+brazil2,Serie B Superbet,Brazil,2025,2025-04-06,22:00,2025-04-06T22:00:00Z,Ferroviaria,Remo,0:1,1:1,1,1,2,D,38,"38,95"
+brazil2,Serie B Superbet,Brazil,2025,2025-04-07,22:00,2025-04-07T22:00:00Z,Atletico GO,Athletic Club,1:1,4:2,4,2,6,H,9,"9,43,69,79,88,93"
+brazil2,Serie B Superbet,Brazil,2025,2025-04-10,22:00,2025-04-10T22:00:00Z,Athletico-PR,Criciuma,1:0,2:1,2,1,3,H,22,"22,76,84"
+brazil2,Serie B Superbet,Brazil,2025,2025-04-11,00:30,2025-04-11T00:30:00Z,Cuiaba,Avai,1:0,2:2,2,2,4,D,7,"7,66,69,82"
+brazil2,Serie B Superbet,Brazil,2025,2025-04-12,21:00,2025-04-12T21:00:00Z,Vila Nova FC,Paysandu PA,1:0,1:0,1,0,1,H,12,12
+brazil2,Serie B Superbet,Brazil,2025,2025-04-12,19:00,2025-04-12T19:00:00Z,Chapecoense-SC,Coritiba,0:0,1:2,1,2,3,A,48,"48,60,78"
+brazil2,Serie B Superbet,Brazil,2025,2025-04-13,19:00,2025-04-13T19:00:00Z,Athletic Club,CRB,1:0,1:2,1,2,3,A,29,"29,52,91"
+brazil2,Serie B Superbet,Brazil,2025,2025-04-12,23:00,2025-04-12T23:00:00Z,Operario-PR,Goias,0:0,1:2,1,2,3,A,51,"51,84,86"
+brazil2,Serie B Superbet,Brazil,2025,2025-04-12,22:00,2025-04-12T22:00:00Z,Novorizontino,Volta Redonda,0:0,1:0,1,0,1,H,57,57
+brazil2,Serie B Superbet,Brazil,2025,2025-04-12,22:00,2025-04-12T22:00:00Z,Amazonas,Ferroviaria,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2025,2025-04-13,19:00,2025-04-13T19:00:00Z,Remo,America MG,1:0,2:0,2,0,2,H,13,"13,48"
+brazil2,Serie B Superbet,Brazil,2025,2025-04-13,22:00,2025-04-13T22:00:00Z,Botafogo SP,Atletico GO,1:0,1:1,1,1,2,D,11,"11,90"
+brazil2,Serie B Superbet,Brazil,2025,2025-04-15,22:00,2025-04-15T22:00:00Z,Cuiaba,Athletico-PR,0:1,2:1,2,1,3,H,15,"15,60,72"
+brazil2,Serie B Superbet,Brazil,2025,2025-04-16,23:00,2025-04-16T23:00:00Z,Avai,Operario-PR,1:0,1:0,1,0,1,H,43,43
+brazil2,Serie B Superbet,Brazil,2025,2025-04-16,23:00,2025-04-16T23:00:00Z,Paysandu PA,Chapecoense-SC,0:2,0:2,0,2,2,A,26,"26,36"
+brazil2,Serie B Superbet,Brazil,2025,2025-04-17,00:00,2025-04-17T00:00:00Z,Coritiba,Novorizontino,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2025,2025-04-18,00:00,2025-04-18T00:00:00Z,Ferroviaria,Atletico GO,1:0,2:0,2,0,2,H,47,"47,60"
+brazil2,Serie B Superbet,Brazil,2025,2025-04-17,22:00,2025-04-17T22:00:00Z,Goias,Vila Nova FC,1:1,2:2,2,2,4,D,27,"27,41,66,90"
+brazil2,Serie B Superbet,Brazil,2025,2025-04-17,23:00,2025-04-17T23:00:00Z,Criciuma,Athletic Club,3:0,4:0,4,0,4,H,6,"6,46,48,87"
+brazil2,Serie B Superbet,Brazil,2025,2025-04-17,23:00,2025-04-17T23:00:00Z,Botafogo SP,Remo,1:1,2:2,2,2,4,D,11,"11,47,49,85"
+brazil2,Serie B Superbet,Brazil,2025,2025-04-18,00:35,2025-04-18T00:35:00Z,America MG,Amazonas,1:1,3:1,3,1,4,H,5,"5,36,50,63"
+brazil2,Serie B Superbet,Brazil,2025,2025-04-17,23:00,2025-04-17T23:00:00Z,CRB,Volta Redonda,1:0,1:0,1,0,1,H,26,26
+brazil2,Serie B Superbet,Brazil,2025,2025-04-19,19:00,2025-04-19T19:00:00Z,Operario-PR,Paysandu PA,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2025,2025-04-20,21:00,2025-04-20T21:00:00Z,Chapecoense-SC,Athletic Club,0:0,1:0,1,0,1,H,56,56
+brazil2,Serie B Superbet,Brazil,2025,2025-04-20,19:00,2025-04-20T19:00:00Z,Vila Nova FC,Botafogo SP,2:0,2:0,2,0,2,H,15,"15,44"
+brazil2,Serie B Superbet,Brazil,2025,2025-04-20,22:00,2025-04-20T22:00:00Z,Athletico-PR,CRB,1:0,2:0,2,0,2,H,7,"7,82"
+brazil2,Serie B Superbet,Brazil,2025,2025-04-20,23:00,2025-04-20T23:00:00Z,America MG,Goias,1:0,1:0,1,0,1,H,13,13
+brazil2,Serie B Superbet,Brazil,2025,2025-04-21,21:00,2025-04-21T21:00:00Z,Amazonas,Avai,0:2,0:2,0,2,2,A,8,"8,49"
+brazil2,Serie B Superbet,Brazil,2025,2025-04-22,00:30,2025-04-22T00:30:00Z,Remo,Coritiba,1:0,1:0,1,0,1,H,47,47
+brazil2,Serie B Superbet,Brazil,2025,2025-04-21,22:00,2025-04-21T22:00:00Z,Novorizontino,Criciuma,0:1,1:1,1,1,2,D,18,"18,56"
+brazil2,Serie B Superbet,Brazil,2025,2025-04-22,23:00,2025-04-22T23:00:00Z,Volta Redonda,Ferroviaria,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2025,2025-04-22,22:30,2025-04-22T22:30:00Z,Atletico GO,Cuiaba,1:0,1:1,1,1,2,D,5,"5,79"
+brazil2,Serie B Superbet,Brazil,2025,2025-04-25,00:35,2025-04-25T00:35:00Z,Novorizontino,Athletico-PR,1:0,2:1,2,1,3,H,12,"12,65,75"
+brazil2,Serie B Superbet,Brazil,2025,2025-04-26,00:00,2025-04-26T00:00:00Z,Vila Nova FC,Chapecoense-SC,0:0,1:0,1,0,1,H,48,48
+brazil2,Serie B Superbet,Brazil,2025,2025-04-26,19:00,2025-04-26T19:00:00Z,Coritiba,Operario-PR,2:0,2:0,2,0,2,H,19,"19,46"
+brazil2,Serie B Superbet,Brazil,2025,2025-04-25,22:00,2025-04-25T22:00:00Z,Criciuma,Remo,0:0,1:1,1,1,2,D,47,"47,93"
+brazil2,Serie B Superbet,Brazil,2025,2025-04-27,19:00,2025-04-27T19:00:00Z,Athletic Club,Volta Redonda,1:0,2:1,2,1,3,H,4,"4,73,96"
+brazil2,Serie B Superbet,Brazil,2025,2025-04-27,19:30,2025-04-27T19:30:00Z,Amazonas,Atletico GO,0:1,1:1,1,1,2,D,47,"47,82"
+brazil2,Serie B Superbet,Brazil,2025,2025-04-27,20:00,2025-04-27T20:00:00Z,Paysandu PA,CRB,1:1,1:1,1,1,2,D,41,"41,44"
+brazil2,Serie B Superbet,Brazil,2025,2025-04-26,23:00,2025-04-26T23:00:00Z,Avai,America MG,1:0,3:0,3,0,3,H,33,"33,88,92"
+brazil2,Serie B Superbet,Brazil,2025,2025-04-27,22:00,2025-04-27T22:00:00Z,Cuiaba,Ferroviaria,0:0,1:0,1,0,1,H,73,73
+brazil2,Serie B Superbet,Brazil,2025,2025-04-28,22:30,2025-04-28T22:30:00Z,Botafogo SP,Goias,0:1,0:1,0,1,1,A,45,45
+brazil2,Serie B Superbet,Brazil,2025,2025-05-03,00:35,2025-05-03T00:35:00Z,Ferroviaria,Coritiba,0:1,2:1,2,1,3,H,18,"18,64,82"
+brazil2,Serie B Superbet,Brazil,2025,2025-05-03,19:00,2025-05-03T19:00:00Z,Remo,Amazonas,1:0,1:0,1,0,1,H,20,20
+brazil2,Serie B Superbet,Brazil,2025,2025-05-04,19:00,2025-05-04T19:00:00Z,Atletico GO,Novorizontino,1:0,1:0,1,0,1,H,31,31
+brazil2,Serie B Superbet,Brazil,2025,2025-05-03,23:30,2025-05-03T23:30:00Z,Volta Redonda,Paysandu PA,0:0,1:0,1,0,1,H,96,96
+brazil2,Serie B Superbet,Brazil,2025,2025-05-04,21:30,2025-05-04T21:30:00Z,Chapecoense-SC,Criciuma,1:1,2:1,2,1,3,H,2,"2,35,54"
+brazil2,Serie B Superbet,Brazil,2025,2025-05-04,21:30,2025-05-04T21:30:00Z,Athletico-PR,Botafogo SP,1:2,1:4,1,4,5,A,16,"16,24,48,60,68"
+brazil2,Serie B Superbet,Brazil,2025,2025-05-04,23:30,2025-05-04T23:30:00Z,Operario-PR,America MG,1:0,1:0,1,0,1,H,6,6
+brazil2,Serie B Superbet,Brazil,2025,2025-05-05,22:00,2025-05-05T22:00:00Z,Goias,Avai,2:1,2:1,2,1,3,H,22,"22,24,30"
+brazil2,Serie B Superbet,Brazil,2025,2025-05-06,22:30,2025-05-06T22:30:00Z,CRB,Cuiaba,1:1,1:1,1,1,2,D,14,"14,22"
+brazil2,Serie B Superbet,Brazil,2025,2025-05-07,00:30,2025-05-07T00:30:00Z,Athletic Club,Vila Nova FC,0:0,0:1,0,1,1,A,94,94
+brazil2,Serie B Superbet,Brazil,2025,2025-05-09,00:35,2025-05-09T00:35:00Z,Athletico-PR,Chapecoense-SC,0:0,1:1,1,1,2,D,91,"91,101"
+brazil2,Serie B Superbet,Brazil,2025,2025-05-10,19:00,2025-05-10T19:00:00Z,Avai,Atletico GO,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2025,2025-05-10,21:30,2025-05-10T21:30:00Z,Goias,Coritiba,0:0,1:0,1,0,1,H,68,68
+brazil2,Serie B Superbet,Brazil,2025,2025-05-11,21:30,2025-05-11T21:30:00Z,Cuiaba,Operario-PR,0:2,2:3,2,3,5,A,7,"7,10,57,89,97"
+brazil2,Serie B Superbet,Brazil,2025,2025-05-11,21:30,2025-05-11T21:30:00Z,Novorizontino,Ferroviaria,1:1,2:2,2,2,4,D,3,"3,31,49,55"
+brazil2,Serie B Superbet,Brazil,2025,2025-05-11,19:00,2025-05-11T19:00:00Z,Criciuma,Volta Redonda,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2025,2025-05-12,22:00,2025-05-12T22:00:00Z,Botafogo SP,Athletic Club,0:2,0:3,0,3,3,A,18,"18,21,79"
+brazil2,Serie B Superbet,Brazil,2025,2025-05-13,00:00,2025-05-13T00:00:00Z,Amazonas,CRB,1:0,1:1,1,1,2,D,9,"9,93"
+brazil2,Serie B Superbet,Brazil,2025,2025-05-14,22:30,2025-05-14T22:30:00Z,America MG,Paysandu PA,0:0,2:2,2,2,4,D,58,"58,70,86,89"
+brazil2,Serie B Superbet,Brazil,2025,2025-05-14,22:00,2025-05-14T22:00:00Z,Remo,Vila Nova FC,1:0,2:0,2,0,2,H,35,"35,79"
+brazil2,Serie B Superbet,Brazil,2025,2025-05-16,00:35,2025-05-16T00:35:00Z,Ferroviaria,Avai,1:1,1:1,1,1,2,D,6,"6,42"
+brazil2,Serie B Superbet,Brazil,2025,2025-05-16,22:00,2025-05-16T22:00:00Z,Chapecoense-SC,Cuiaba,1:0,2:1,2,1,3,H,9,"9,68,77"
+brazil2,Serie B Superbet,Brazil,2025,2025-05-17,21:30,2025-05-17T21:30:00Z,Vila Nova FC,Athletico-PR,2:0,2:1,2,1,3,H,13,"13,33,78"
+brazil2,Serie B Superbet,Brazil,2025,2025-05-17,19:00,2025-05-17T19:00:00Z,Operario-PR,Botafogo SP,0:0,3:0,3,0,3,H,55,"55,60,62"
+brazil2,Serie B Superbet,Brazil,2025,2025-05-17,23:30,2025-05-17T23:30:00Z,Athletic Club,Novorizontino,0:0,0:2,0,2,2,A,56,"56,67"
+brazil2,Serie B Superbet,Brazil,2025,2025-05-18,21:30,2025-05-18T21:30:00Z,Paysandu PA,Goias,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2025,2025-05-18,19:00,2025-05-18T19:00:00Z,CRB,Criciuma,0:0,1:0,1,0,1,H,57,57
+brazil2,Serie B Superbet,Brazil,2025,2025-05-18,19:00,2025-05-18T19:00:00Z,Atletico GO,Remo,0:0,1:1,1,1,2,D,53,"53,96"
+brazil2,Serie B Superbet,Brazil,2025,2025-05-19,22:00,2025-05-19T22:00:00Z,Volta Redonda,Amazonas,0:1,1:1,1,1,2,D,25,"25,94"
+brazil2,Serie B Superbet,Brazil,2025,2025-05-20,00:35,2025-05-20T00:35:00Z,Coritiba,America MG,1:0,1:0,1,0,1,H,24,24
+brazil2,Serie B Superbet,Brazil,2025,2025-05-24,21:00,2025-05-24T21:00:00Z,Remo,Volta Redonda,1:1,1:1,1,1,2,D,31,"31,35"
+brazil2,Serie B Superbet,Brazil,2025,2025-05-24,21:30,2025-05-24T21:30:00Z,Avai,Chapecoense-SC,0:0,2:1,2,1,3,H,49,"49,75,84"
+brazil2,Serie B Superbet,Brazil,2025,2025-05-24,00:35,2025-05-24T00:35:00Z,Goias,Ferroviaria,1:0,2:0,2,0,2,H,38,"38,84"
+brazil2,Serie B Superbet,Brazil,2025,2025-05-24,19:00,2025-05-24T19:00:00Z,Athletico-PR,Athletic Club,0:0,1:0,1,0,1,H,59,59
+brazil2,Serie B Superbet,Brazil,2025,2025-05-25,19:00,2025-05-25T19:00:00Z,Novorizontino,Paysandu PA,1:1,3:1,3,1,4,H,13,"13,27,60,82"
+brazil2,Serie B Superbet,Brazil,2025,2025-05-25,21:30,2025-05-25T21:30:00Z,Amazonas,Operario-PR,0:0,2:0,2,0,2,H,51,"51,83"
+brazil2,Serie B Superbet,Brazil,2025,2025-05-26,22:00,2025-05-26T22:00:00Z,Criciuma,Coritiba,0:0,0:1,0,1,1,A,61,61
+brazil2,Serie B Superbet,Brazil,2025,2025-05-27,00:00,2025-05-27T00:00:00Z,Cuiaba,Vila Nova FC,1:0,1:0,1,0,1,H,13,13
+brazil2,Serie B Superbet,Brazil,2025,2025-05-26,23:00,2025-05-26T23:00:00Z,Botafogo SP,CRB,1:0,2:1,2,1,3,H,1,"1,46,64"
+brazil2,Serie B Superbet,Brazil,2025,2025-05-27,22:30,2025-05-27T22:30:00Z,America MG,Atletico GO,2:1,2:1,2,1,3,H,24,"24,28,36"
+brazil2,Serie B Superbet,Brazil,2025,2025-05-30,00:35,2025-05-30T00:35:00Z,Ferroviaria,Botafogo SP,1:0,1:1,1,1,2,D,12,"12,86"
+brazil2,Serie B Superbet,Brazil,2025,2025-05-31,21:30,2025-05-31T21:30:00Z,Atletico GO,Goias,1:2,1:2,1,2,3,A,9,"9,30,52"
+brazil2,Serie B Superbet,Brazil,2025,2025-05-30,22:00,2025-05-30T22:00:00Z,Vila Nova FC,Novorizontino,0:1,0:1,0,1,1,A,47,47
+brazil2,Serie B Superbet,Brazil,2025,2025-05-31,19:00,2025-05-31T19:00:00Z,Coritiba,Avai,1:0,2:1,2,1,3,H,35,"35,78,87"
+brazil2,Serie B Superbet,Brazil,2025,2025-05-31,23:30,2025-05-31T23:30:00Z,Athletic Club,Cuiaba,0:1,0:2,0,2,2,A,13,"13,87"
+brazil2,Serie B Superbet,Brazil,2025,2025-06-01,19:00,2025-06-01T19:00:00Z,Operario-PR,Athletico-PR,2:1,2:2,2,2,4,D,9,"9,17,26,62"
+brazil2,Serie B Superbet,Brazil,2025,2025-06-01,21:00,2025-06-01T21:00:00Z,CRB,Remo,1:0,2:0,2,0,2,H,10,"10,62"
+brazil2,Serie B Superbet,Brazil,2025,2025-06-01,23:30,2025-06-01T23:30:00Z,Volta Redonda,America MG,0:0,1:0,1,0,1,H,97,97
+brazil2,Serie B Superbet,Brazil,2025,2025-06-03,00:00,2025-06-03T00:00:00Z,Paysandu PA,Criciuma,0:0,0:1,0,1,1,A,53,53
+brazil2,Serie B Superbet,Brazil,2025,2025-06-02,22:00,2025-06-02T22:00:00Z,Chapecoense-SC,Amazonas,2:0,4:0,4,0,4,H,15,"15,27,57,94"
+brazil2,Serie B Superbet,Brazil,2025,2025-06-05,21:00,2025-06-05T21:00:00Z,Botafogo SP,Coritiba,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2025,2025-06-07,00:35,2025-06-07T00:35:00Z,Cuiaba,Paysandu PA,0:0,1:0,1,0,1,H,84,84
+brazil2,Serie B Superbet,Brazil,2025,2025-06-07,19:00,2025-06-07T19:00:00Z,America MG,Ferroviaria,1:0,1:2,1,2,3,A,33,"33,72,80"
+brazil2,Serie B Superbet,Brazil,2025,2025-06-06,22:00,2025-06-06T22:00:00Z,Novorizontino,Chapecoense-SC,0:0,1:0,1,0,1,H,57,57
+brazil2,Serie B Superbet,Brazil,2025,2025-06-08,21:00,2025-06-08T21:00:00Z,Athletico-PR,Atletico GO,0:1,0:1,0,1,1,A,6,6
+brazil2,Serie B Superbet,Brazil,2025,2025-06-08,19:00,2025-06-08T19:00:00Z,Goias,Volta Redonda,1:0,2:0,2,0,2,H,22,"22,94"
+brazil2,Serie B Superbet,Brazil,2025,2025-06-07,23:30,2025-06-07T23:30:00Z,Avai,CRB,0:0,1:0,1,0,1,H,92,92
+brazil2,Serie B Superbet,Brazil,2025,2025-06-08,22:00,2025-06-08T22:00:00Z,Remo,Operario-PR,0:0,2:1,2,1,3,H,49,"49,67,91"
+brazil2,Serie B Superbet,Brazil,2025,2025-06-09,22:00,2025-06-09T22:00:00Z,Criciuma,Vila Nova FC,0:0,1:0,1,0,1,H,77,77
+brazil2,Serie B Superbet,Brazil,2025,2025-06-09,22:30,2025-06-09T22:30:00Z,Amazonas,Athletic Club,0:0,1:0,1,0,1,H,64,64
+brazil2,Serie B Superbet,Brazil,2025,2025-06-14,00:35,2025-06-14T00:35:00Z,Paysandu PA,Botafogo SP,0:0,1:0,1,0,1,H,91,91
+brazil2,Serie B Superbet,Brazil,2025,2025-06-13,22:00,2025-06-13T22:00:00Z,Vila Nova FC,America MG,0:0,0:3,0,3,3,A,61,"61,82,94"
+brazil2,Serie B Superbet,Brazil,2025,2025-06-14,21:30,2025-06-14T21:30:00Z,Athletico-PR,Remo,0:1,2:1,2,1,3,H,2,"2,55,91"
+brazil2,Serie B Superbet,Brazil,2025,2025-06-14,19:00,2025-06-14T19:00:00Z,CRB,Goias,1:0,2:0,2,0,2,H,34,"34,76"
+brazil2,Serie B Superbet,Brazil,2025,2025-06-14,23:30,2025-06-14T23:30:00Z,Athletic Club,Operario-PR,1:1,2:1,2,1,3,H,30,"30,39,96"
+brazil2,Serie B Superbet,Brazil,2025,2025-06-15,19:00,2025-06-15T19:00:00Z,Atletico GO,Coritiba,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2025,2025-06-15,19:00,2025-06-15T19:00:00Z,Novorizontino,Cuiaba,1:0,3:0,3,0,3,H,21,"21,82,97"
+brazil2,Serie B Superbet,Brazil,2025,2025-06-15,23:30,2025-06-15T23:30:00Z,Criciuma,Amazonas,1:1,3:2,3,2,5,H,19,"19,31,48,59,93"
+brazil2,Serie B Superbet,Brazil,2025,2025-06-16,22:00,2025-06-16T22:00:00Z,Chapecoense-SC,Ferroviaria,1:0,2:1,2,1,3,H,29,"29,53,83"
+brazil2,Serie B Superbet,Brazil,2025,2025-06-17,22:30,2025-06-17T22:30:00Z,Volta Redonda,Avai,0:1,1:1,1,1,2,D,28,"28,52"
+brazil2,Serie B Superbet,Brazil,2025,2025-06-20,22:00,2025-06-20T22:00:00Z,Botafogo SP,Chapecoense-SC,0:0,1:0,1,0,1,H,95,95
+brazil2,Serie B Superbet,Brazil,2025,2025-06-21,19:00,2025-06-21T19:00:00Z,Avai,Athletico-PR,0:1,1:2,1,2,3,A,26,"26,76,78"
+brazil2,Serie B Superbet,Brazil,2025,2025-06-21,21:30,2025-06-21T21:30:00Z,Remo,Paysandu PA,0:0,0:1,0,1,1,A,73,73
+brazil2,Serie B Superbet,Brazil,2025,2025-06-21,00:35,2025-06-21T00:35:00Z,America MG,Criciuma,1:1,1:1,1,1,2,D,25,"25,39"
+brazil2,Serie B Superbet,Brazil,2025,2025-06-22,19:00,2025-06-22T19:00:00Z,Coritiba,Cuiaba,0:0,2:0,2,0,2,H,61,"61,78"
+brazil2,Serie B Superbet,Brazil,2025,2025-06-21,23:30,2025-06-21T23:30:00Z,Ferroviaria,CRB,1:0,1:0,1,0,1,H,43,43
+brazil2,Serie B Superbet,Brazil,2025,2025-06-22,19:00,2025-06-22T19:00:00Z,Atletico GO,Volta Redonda,0:0,2:0,2,0,2,H,88,"88,98"
+brazil2,Serie B Superbet,Brazil,2025,2025-06-22,21:00,2025-06-22T21:00:00Z,Amazonas,Vila Nova FC,1:1,2:1,2,1,3,H,20,"20,32,71"
+brazil2,Serie B Superbet,Brazil,2025,2025-06-23,22:00,2025-06-23T22:00:00Z,Operario-PR,Novorizontino,1:0,2:0,2,0,2,H,31,"31,62"
+brazil2,Serie B Superbet,Brazil,2025,2025-06-24,00:00,2025-06-24T00:00:00Z,Goias,Athletic Club,0:1,1:2,1,2,3,A,41,"41,53,95"
+brazil2,Serie B Superbet,Brazil,2025,2025-06-27,00:35,2025-06-27T00:35:00Z,CRB,America MG,1:1,1:2,1,2,3,A,6,"6,25,47"
+brazil2,Serie B Superbet,Brazil,2025,2025-06-28,21:30,2025-06-28T21:30:00Z,Athletico-PR,Coritiba,0:0,0:1,0,1,1,A,64,64
+brazil2,Serie B Superbet,Brazil,2025,2025-06-28,19:00,2025-06-28T19:00:00Z,Vila Nova FC,Atletico GO,0:0,1:0,1,0,1,H,84,84
+brazil2,Serie B Superbet,Brazil,2025,2025-06-27,23:30,2025-06-27T23:30:00Z,Criciuma,Avai,1:1,1:2,1,2,3,A,13,"13,20,88"
+brazil2,Serie B Superbet,Brazil,2025,2025-06-29,19:00,2025-06-29T19:00:00Z,Athletic Club,Remo,0:0,1:2,1,2,3,A,71,"71,79,95"
+brazil2,Serie B Superbet,Brazil,2025,2025-06-29,19:00,2025-06-29T19:00:00Z,Volta Redonda,Operario-PR,0:0,1:0,1,0,1,H,82,82
+brazil2,Serie B Superbet,Brazil,2025,2025-06-29,22:00,2025-06-29T22:00:00Z,Novorizontino,Amazonas,1:1,1:1,1,1,2,D,6,"6,47"
+brazil2,Serie B Superbet,Brazil,2025,2025-06-29,22:00,2025-06-29T22:00:00Z,Chapecoense-SC,Goias,1:0,1:2,1,2,3,A,16,"16,89,96"
+brazil2,Serie B Superbet,Brazil,2025,2025-07-01,00:00,2025-07-01T00:00:00Z,Cuiaba,Botafogo SP,0:0,0:1,0,1,1,A,75,75
+brazil2,Serie B Superbet,Brazil,2025,2025-06-30,22:00,2025-06-30T22:00:00Z,Paysandu PA,Ferroviaria,0:1,2:1,2,1,3,H,43,"43,65,69"
+brazil2,Serie B Superbet,Brazil,2025,2025-07-04,00:35,2025-07-04T00:35:00Z,Atletico GO,CRB,1:1,2:1,2,1,3,H,7,"7,14,61"
+brazil2,Serie B Superbet,Brazil,2025,2025-07-04,22:00,2025-07-04T22:00:00Z,Coritiba,Volta Redonda,2:0,2:0,2,0,2,H,18,"18,23"
+brazil2,Serie B Superbet,Brazil,2025,2025-07-05,19:00,2025-07-05T19:00:00Z,Remo,Cuiaba,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2025,2025-07-06,21:30,2025-07-06T21:30:00Z,Botafogo SP,Novorizontino,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2025,2025-07-06,19:00,2025-07-06T19:00:00Z,Ferroviaria,Vila Nova FC,1:1,1:3,1,3,4,A,3,"3,13,61,99"
+brazil2,Serie B Superbet,Brazil,2025,2025-07-05,22:30,2025-07-05T22:30:00Z,Avai,Paysandu PA,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2025,2025-07-05,23:30,2025-07-05T23:30:00Z,Amazonas,Athletico-PR,0:1,0:1,0,1,1,A,20,20
+brazil2,Serie B Superbet,Brazil,2025,2025-07-07,22:00,2025-07-07T22:00:00Z,Operario-PR,Chapecoense-SC,1:0,1:2,1,2,3,A,26,"26,67,99"
+brazil2,Serie B Superbet,Brazil,2025,2025-07-08,00:00,2025-07-08T00:00:00Z,America MG,Athletic Club,0:1,0:1,0,1,1,A,18,18
+brazil2,Serie B Superbet,Brazil,2025,2025-07-08,22:30,2025-07-08T22:30:00Z,Goias,Criciuma,0:1,1:1,1,1,2,D,4,"4,49"
+brazil2,Serie B Superbet,Brazil,2025,2025-07-11,00:35,2025-07-11T00:35:00Z,CRB,Coritiba,0:0,0:1,0,1,1,A,90,90
+brazil2,Serie B Superbet,Brazil,2025,2025-07-12,21:30,2025-07-12T21:30:00Z,Paysandu PA,Atletico GO,1:2,2:2,2,2,4,D,27,"27,41,47,56"
+brazil2,Serie B Superbet,Brazil,2025,2025-07-11,22:00,2025-07-11T22:00:00Z,Vila Nova FC,Operario-PR,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2025,2025-07-12,19:00,2025-07-12T19:00:00Z,Novorizontino,America MG,1:1,3:1,3,1,4,H,35,"35,45,71,92"
+brazil2,Serie B Superbet,Brazil,2025,2025-07-13,19:00,2025-07-13T19:00:00Z,Criciuma,Ferroviaria,1:1,2:1,2,1,3,H,10,"10,43,77"
+brazil2,Serie B Superbet,Brazil,2025,2025-07-12,23:30,2025-07-12T23:30:00Z,Athletico-PR,Goias,0:0,0:1,0,1,1,A,77,77
+brazil2,Serie B Superbet,Brazil,2025,2025-07-13,21:30,2025-07-13T21:30:00Z,Chapecoense-SC,Remo,0:0,1:1,1,1,2,D,46,"46,95"
+brazil2,Serie B Superbet,Brazil,2025,2025-07-14,22:00,2025-07-14T22:00:00Z,Athletic Club,Avai,2:0,4:0,4,0,4,H,9,"9,20,57,84"
+brazil2,Serie B Superbet,Brazil,2025,2025-07-15,00:30,2025-07-15T00:30:00Z,Botafogo SP,Volta Redonda,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2025,2025-07-15,22:30,2025-07-15T22:30:00Z,Cuiaba,Amazonas,2:1,3:1,3,1,4,H,4,"4,29,35,74"
+brazil2,Serie B Superbet,Brazil,2025,2025-07-18,00:35,2025-07-18T00:35:00Z,Remo,Novorizontino,1:1,1:1,1,1,2,D,10,"10,45"
+brazil2,Serie B Superbet,Brazil,2025,2025-07-17,22:30,2025-07-17T22:30:00Z,Operario-PR,CRB,1:1,1:1,1,1,2,D,2,"2,18"
+brazil2,Serie B Superbet,Brazil,2025,2025-07-19,00:30,2025-07-19T00:30:00Z,Ferroviaria,Athletic Club,1:1,1:2,1,2,3,A,10,"10,53,58"
+brazil2,Serie B Superbet,Brazil,2025,2025-07-19,21:30,2025-07-19T21:30:00Z,Coritiba,Paysandu PA,1:3,2:5,2,5,7,A,26,"26,28,31,44,57,69,87"
+brazil2,Serie B Superbet,Brazil,2025,2025-07-19,19:00,2025-07-19T19:00:00Z,Goias,Cuiaba,1:0,3:1,3,1,4,H,17,"17,50,78,95"
+brazil2,Serie B Superbet,Brazil,2025,2025-07-18,22:00,2025-07-18T22:00:00Z,Atletico GO,Criciuma,0:0,0:1,0,1,1,A,74,74
+brazil2,Serie B Superbet,Brazil,2025,2025-07-19,21:30,2025-07-19T21:30:00Z,Avai,Vila Nova FC,0:0,1:1,1,1,2,D,72,"72,87"
+brazil2,Serie B Superbet,Brazil,2025,2025-07-19,23:30,2025-07-19T23:30:00Z,Volta Redonda,Athletico-PR,0:2,3:2,3,2,5,H,24,"24,39,55,67,81"
+brazil2,Serie B Superbet,Brazil,2025,2025-07-20,19:00,2025-07-20T19:00:00Z,Amazonas,Botafogo SP,1:0,3:0,3,0,3,H,3,"3,52,60"
+brazil2,Serie B Superbet,Brazil,2025,2025-07-20,21:30,2025-07-20T21:30:00Z,America MG,Chapecoense-SC,0:1,0:1,0,1,1,A,5,5
+brazil2,Serie B Superbet,Brazil,2025,2025-07-22,23:00,2025-07-22T23:00:00Z,Athletico-PR,Ferroviaria,0:0,1:1,1,1,2,D,63,"63,82"
+brazil2,Serie B Superbet,Brazil,2025,2025-07-23,00:30,2025-07-23T00:30:00Z,Athletic Club,Coritiba,1:1,1:1,1,1,2,D,18,"18,37"
+brazil2,Serie B Superbet,Brazil,2025,2025-07-23,00:35,2025-07-23T00:35:00Z,Vila Nova FC,CRB,1:0,2:0,2,0,2,H,19,"19,46"
+brazil2,Serie B Superbet,Brazil,2025,2025-07-22,22:00,2025-07-22T22:00:00Z,Operario-PR,Atletico GO,0:0,3:0,3,0,3,H,67,"67,87,101"
+brazil2,Serie B Superbet,Brazil,2025,2025-07-24,00:30,2025-07-24T00:30:00Z,Cuiaba,America MG,1:1,3:1,3,1,4,H,41,"41,50,51,85"
+brazil2,Serie B Superbet,Brazil,2025,2025-07-23,22:00,2025-07-23T22:00:00Z,Chapecoense-SC,Volta Redonda,3:1,4:2,4,2,6,H,11,"11,16,36,40,72,80"
+brazil2,Serie B Superbet,Brazil,2025,2025-07-24,00:30,2025-07-24T00:30:00Z,Amazonas,Paysandu PA,0:1,1:1,1,1,2,D,30,"30,53"
+brazil2,Serie B Superbet,Brazil,2025,2025-07-23,22:00,2025-07-23T22:00:00Z,Novorizontino,Goias,1:0,1:0,1,0,1,H,21,21
+brazil2,Serie B Superbet,Brazil,2025,2025-07-25,00:35,2025-07-25T00:35:00Z,Remo,Avai,2:1,2:1,2,1,3,H,3,"3,29,47"
+brazil2,Serie B Superbet,Brazil,2025,2025-07-24,22:00,2025-07-24T22:00:00Z,Botafogo SP,Criciuma,0:1,0:2,0,2,2,A,6,"6,56"
+brazil2,Serie B Superbet,Brazil,2025,2025-07-26,21:30,2025-07-26T21:30:00Z,Ferroviaria,Operario-PR,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2025,2025-07-27,19:00,2025-07-27T19:00:00Z,Coritiba,Amazonas,1:0,1:1,1,1,2,D,39,"39,77"
+brazil2,Serie B Superbet,Brazil,2025,2025-07-27,19:00,2025-07-27T19:00:00Z,Volta Redonda,Vila Nova FC,1:0,2:1,2,1,3,H,28,"28,55,81"
+brazil2,Serie B Superbet,Brazil,2025,2025-07-26,23:30,2025-07-26T23:30:00Z,CRB,Novorizontino,1:0,4:0,4,0,4,H,37,"37,51,54,66"
+brazil2,Serie B Superbet,Brazil,2025,2025-07-27,21:30,2025-07-27T21:30:00Z,America MG,Athletico-PR,0:1,2:2,2,2,4,D,36,"36,53,67,97"
+brazil2,Serie B Superbet,Brazil,2025,2025-07-27,22:00,2025-07-27T22:00:00Z,Atletico GO,Chapecoense-SC,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2025,2025-07-29,00:30,2025-07-29T00:30:00Z,Paysandu PA,Athletic Club,1:1,1:1,1,1,2,D,24,"24,26"
+brazil2,Serie B Superbet,Brazil,2025,2025-07-28,22:00,2025-07-28T22:00:00Z,Avai,Botafogo SP,4:0,5:0,5,0,5,H,9,"9,13,39,47,88"
+brazil2,Serie B Superbet,Brazil,2025,2025-07-30,00:35,2025-07-30T00:35:00Z,Goias,Remo,0:1,1:1,1,1,2,D,15,"15,90"
+brazil2,Serie B Superbet,Brazil,2025,2025-07-29,23:30,2025-07-29T23:30:00Z,Criciuma,Cuiaba,1:0,1:0,1,0,1,H,17,17
+brazil2,Serie B Superbet,Brazil,2025,2025-08-01,00:35,2025-08-01T00:35:00Z,Vila Nova FC,Coritiba,1:2,1:2,1,2,3,A,14,"14,25,47"
+brazil2,Serie B Superbet,Brazil,2025,2025-08-02,00:30,2025-08-02T00:30:00Z,Operario-PR,Criciuma,0:0,1:0,1,0,1,H,90,90
+brazil2,Serie B Superbet,Brazil,2025,2025-08-01,22:00,2025-08-01T22:00:00Z,Remo,Ferroviaria,0:1,0:2,0,2,2,A,49,"49,55"
+brazil2,Serie B Superbet,Brazil,2025,2025-08-02,21:30,2025-08-02T21:30:00Z,Botafogo SP,America MG,1:1,2:1,2,1,3,H,20,"20,35,70"
+brazil2,Serie B Superbet,Brazil,2025,2025-08-03,19:00,2025-08-03T19:00:00Z,Chapecoense-SC,CRB,3:0,3:2,3,2,5,H,6,"6,27,37,67,73"
+brazil2,Serie B Superbet,Brazil,2025,2025-08-03,19:00,2025-08-03T19:00:00Z,Novorizontino,Avai,1:1,1:1,1,1,2,D,26,"26,32"
+brazil2,Serie B Superbet,Brazil,2025,2025-08-02,23:30,2025-08-02T23:30:00Z,Amazonas,Goias,1:2,2:2,2,2,4,D,11,"11,16,32,73"
+brazil2,Serie B Superbet,Brazil,2025,2025-08-03,21:30,2025-08-03T21:30:00Z,Athletico-PR,Paysandu PA,0:0,1:1,1,1,2,D,83,"83,86"
+brazil2,Serie B Superbet,Brazil,2025,2025-08-05,00:30,2025-08-05T00:30:00Z,Cuiaba,Volta Redonda,1:0,2:0,2,0,2,H,20,"20,59"
+brazil2,Serie B Superbet,Brazil,2025,2025-08-04,22:00,2025-08-04T22:00:00Z,Athletic Club,Atletico GO,1:1,1:1,1,1,2,D,2,"2,11"
+brazil2,Serie B Superbet,Brazil,2025,2025-08-09,00:35,2025-08-09T00:35:00Z,Coritiba,Chapecoense-SC,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2025,2025-08-09,21:30,2025-08-09T21:30:00Z,Goias,Operario-PR,1:1,2:1,2,1,3,H,25,"25,38,59"
+brazil2,Serie B Superbet,Brazil,2025,2025-08-09,19:00,2025-08-09T19:00:00Z,America MG,Remo,0:1,0:1,0,1,1,A,5,5
+brazil2,Serie B Superbet,Brazil,2025,2025-08-08,22:00,2025-08-08T22:00:00Z,Ferroviaria,Amazonas,1:0,2:1,2,1,3,H,10,"10,46,85"
+brazil2,Serie B Superbet,Brazil,2025,2025-08-09,23:30,2025-08-09T23:30:00Z,Volta Redonda,Novorizontino,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2025,2025-08-10,19:00,2025-08-10T19:00:00Z,Avai,Cuiaba,2:0,2:0,2,0,2,H,21,"21,35"
+brazil2,Serie B Superbet,Brazil,2025,2025-08-10,21:30,2025-08-10T21:30:00Z,Atletico GO,Botafogo SP,0:0,2:0,2,0,2,H,64,"64,88"
+brazil2,Serie B Superbet,Brazil,2025,2025-08-11,22:00,2025-08-11T22:00:00Z,Criciuma,Athletico-PR,1:2,4:2,4,2,6,H,30,"30,32,47,55,66,82"
+brazil2,Serie B Superbet,Brazil,2025,2025-08-12,00:30,2025-08-12T00:30:00Z,Paysandu PA,Vila Nova FC,0:0,0:1,0,1,1,A,71,71
+brazil2,Serie B Superbet,Brazil,2025,2025-08-12,22:30,2025-08-12T22:30:00Z,CRB,Athletic Club,0:0,1:0,1,0,1,H,60,60
+brazil2,Serie B Superbet,Brazil,2025,2025-08-15,00:35,2025-08-15T00:35:00Z,Novorizontino,Coritiba,0:1,1:2,1,2,3,A,18,"18,77,88"
+brazil2,Serie B Superbet,Brazil,2025,2025-08-16,19:00,2025-08-16T19:00:00Z,Remo,Botafogo SP,1:0,1:1,1,1,2,D,27,"27,50"
+brazil2,Serie B Superbet,Brazil,2025,2025-08-15,23:00,2025-08-15T23:00:00Z,Amazonas,America MG,1:0,2:2,2,2,4,D,38,"38,55,79,99"
+brazil2,Serie B Superbet,Brazil,2025,2025-08-16,21:30,2025-08-16T21:30:00Z,Vila Nova FC,Goias,1:0,2:0,2,0,2,H,1,"1,80"
+brazil2,Serie B Superbet,Brazil,2025,2025-08-17,19:00,2025-08-17T19:00:00Z,Chapecoense-SC,Paysandu PA,1:0,2:0,2,0,2,H,20,"20,56"
+brazil2,Serie B Superbet,Brazil,2025,2025-08-17,21:30,2025-08-17T21:30:00Z,Atletico GO,Ferroviaria,0:1,1:3,1,3,4,A,21,"21,53,56,99"
+brazil2,Serie B Superbet,Brazil,2025,2025-08-16,23:30,2025-08-16T23:30:00Z,Athletico-PR,Cuiaba,0:0,1:1,1,1,2,D,92,"92,94"
+brazil2,Serie B Superbet,Brazil,2025,2025-08-18,22:00,2025-08-18T22:00:00Z,Volta Redonda,CRB,0:1,0:1,0,1,1,A,16,16
+brazil2,Serie B Superbet,Brazil,2025,2025-08-19,00:00,2025-08-19T00:00:00Z,Athletic Club,Criciuma,0:1,1:1,1,1,2,D,4,"4,60"
+brazil2,Serie B Superbet,Brazil,2025,2025-08-19,22:30,2025-08-19T22:30:00Z,Operario-PR,Avai,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2025,2025-08-23,00:35,2025-08-23T00:35:00Z,Criciuma,Novorizontino,0:0,2:0,2,0,2,H,63,"63,79"
+brazil2,Serie B Superbet,Brazil,2025,2025-08-22,22:00,2025-08-22T22:00:00Z,Athletic Club,Chapecoense-SC,0:0,0:4,0,4,4,A,53,"53,58,68,80"
+brazil2,Serie B Superbet,Brazil,2025,2025-08-23,21:00,2025-08-23T21:00:00Z,Goias,America MG,0:0,1:0,1,0,1,H,54,54
+brazil2,Serie B Superbet,Brazil,2025,2025-08-23,19:00,2025-08-23T19:00:00Z,Coritiba,Remo,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2025,2025-08-24,19:00,2025-08-24T19:00:00Z,Paysandu PA,Operario-PR,1:1,1:2,1,2,3,A,27,"27,40,50"
+brazil2,Serie B Superbet,Brazil,2025,2025-08-23,23:30,2025-08-23T23:30:00Z,CRB,Athletico-PR,0:0,0:1,0,1,1,A,48,48
+brazil2,Serie B Superbet,Brazil,2025,2025-08-24,21:30,2025-08-24T21:30:00Z,Ferroviaria,Volta Redonda,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2025,2025-08-24,23:30,2025-08-24T23:30:00Z,Cuiaba,Atletico GO,1:1,2:2,2,2,4,D,14,"14,19,47,90"
+brazil2,Serie B Superbet,Brazil,2025,2025-08-26,00:30,2025-08-26T00:30:00Z,Avai,Amazonas,0:0,1:2,1,2,3,A,55,"55,93,97"
+brazil2,Serie B Superbet,Brazil,2025,2025-08-25,22:00,2025-08-25T22:00:00Z,Botafogo SP,Vila Nova FC,0:0,2:0,2,0,2,H,59,"59,87"
+brazil2,Serie B Superbet,Brazil,2025,2025-08-29,00:35,2025-08-29T00:35:00Z,Remo,Criciuma,0:0,0:1,0,1,1,A,101,101
+brazil2,Serie B Superbet,Brazil,2025,2025-08-29,22:00,2025-08-29T22:00:00Z,Operario-PR,Coritiba,1:0,1:0,1,0,1,H,1,1
+brazil2,Serie B Superbet,Brazil,2025,2025-08-30,21:30,2025-08-30T21:30:00Z,Goias,Botafogo SP,1:1,2:3,2,3,5,A,1,"1,8,71,82,85"
+brazil2,Serie B Superbet,Brazil,2025,2025-08-30,19:00,2025-08-30T19:00:00Z,CRB,Paysandu PA,0:0,2:0,2,0,2,H,49,"49,97"
+brazil2,Serie B Superbet,Brazil,2025,2025-08-31,21:30,2025-08-31T21:30:00Z,Volta Redonda,Athletic Club,0:0,0:2,0,2,2,A,63,"63,78"
+brazil2,Serie B Superbet,Brazil,2025,2025-08-30,23:30,2025-08-30T23:30:00Z,Athletico-PR,Novorizontino,1:1,2:1,2,1,3,H,29,"29,36,49"
+brazil2,Serie B Superbet,Brazil,2025,2025-08-31,19:00,2025-08-31T19:00:00Z,Atletico GO,Amazonas,1:0,2:0,2,0,2,H,45,"45,56"
+brazil2,Serie B Superbet,Brazil,2025,2025-09-02,00:30,2025-09-02T00:30:00Z,Ferroviaria,Cuiaba,2:0,2:2,2,2,4,D,30,"30,43,71,77"
+brazil2,Serie B Superbet,Brazil,2025,2025-09-01,22:00,2025-09-01T22:00:00Z,Chapecoense-SC,Vila Nova FC,1:1,2:2,2,2,4,D,41,"41,55,62,64"
+brazil2,Serie B Superbet,Brazil,2025,2025-09-02,22:30,2025-09-02T22:30:00Z,America MG,Avai,1:0,2:0,2,0,2,H,34,"34,53"
+brazil2,Serie B Superbet,Brazil,2025,2025-09-05,20:00,2025-09-05T20:00:00Z,Amazonas,Remo,0:1,1:3,1,3,4,A,25,"25,67,90,96"
+brazil2,Serie B Superbet,Brazil,2025,2025-09-05,22:00,2025-09-05T22:00:00Z,Paysandu PA,Volta Redonda,1:0,1:2,1,2,3,A,25,"25,90,94"
+brazil2,Serie B Superbet,Brazil,2025,2025-09-06,19:00,2025-09-06T19:00:00Z,Botafogo SP,Athletico-PR,0:1,1:3,1,3,4,A,16,"16,66,91,104"
+brazil2,Serie B Superbet,Brazil,2025,2025-09-06,00:30,2025-09-06T00:30:00Z,Coritiba,Ferroviaria,0:0,4:0,4,0,4,H,47,"47,59,73,88"
+brazil2,Serie B Superbet,Brazil,2025,2025-09-07,19:00,2025-09-07T19:00:00Z,Criciuma,Chapecoense-SC,2:0,2:0,2,0,2,H,10,"10,14"
+brazil2,Serie B Superbet,Brazil,2025,2025-09-07,21:30,2025-09-07T21:30:00Z,America MG,Operario-PR,1:1,1:1,1,1,2,D,21,"21,33"
+brazil2,Serie B Superbet,Brazil,2025,2025-09-07,23:30,2025-09-07T23:30:00Z,Avai,Goias,1:0,2:1,2,1,3,H,17,"17,52,62"
+brazil2,Serie B Superbet,Brazil,2025,2025-09-08,22:30,2025-09-08T22:30:00Z,Novorizontino,Atletico GO,0:0,1:1,1,1,2,D,69,"69,86"
+brazil2,Serie B Superbet,Brazil,2025,2025-09-08,23:00,2025-09-08T23:00:00Z,Cuiaba,CRB,1:0,1:0,1,0,1,H,8,8
+brazil2,Serie B Superbet,Brazil,2025,2025-09-09,00:30,2025-09-09T00:30:00Z,Vila Nova FC,Athletic Club,1:0,1:1,1,1,2,D,29,"29,67"
+brazil2,Serie B Superbet,Brazil,2025,2025-09-13,19:00,2025-09-13T19:00:00Z,Paysandu PA,America MG,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2025,2025-09-13,00:30,2025-09-13T00:30:00Z,Coritiba,Goias,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2025,2025-09-13,21:30,2025-09-13T21:30:00Z,Vila Nova FC,Remo,0:0,1:1,1,1,2,D,57,"57,83"
+brazil2,Serie B Superbet,Brazil,2025,2025-09-12,22:00,2025-09-12T22:00:00Z,Volta Redonda,Criciuma,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2025,2025-09-14,21:30,2025-09-14T21:30:00Z,Athletic Club,Botafogo SP,0:0,2:0,2,0,2,H,52,"52,80"
+brazil2,Serie B Superbet,Brazil,2025,2025-09-14,19:00,2025-09-14T19:00:00Z,Operario-PR,Cuiaba,0:1,1:1,1,1,2,D,19,"19,78"
+brazil2,Serie B Superbet,Brazil,2025,2025-09-15,22:00,2025-09-15T22:00:00Z,Ferroviaria,Novorizontino,1:1,1:2,1,2,3,A,3,"3,44,46"
+brazil2,Serie B Superbet,Brazil,2025,2025-09-16,00:30,2025-09-16T00:30:00Z,CRB,Amazonas,1:0,2:0,2,0,2,H,18,"18,80"
+brazil2,Serie B Superbet,Brazil,2025,2025-09-17,00:35,2025-09-17T00:35:00Z,Chapecoense-SC,Athletico-PR,0:1,2:3,2,3,5,A,42,"42,48,53,58,72"
+brazil2,Serie B Superbet,Brazil,2025,2025-09-16,22:30,2025-09-16T22:30:00Z,Atletico GO,Avai,1:1,2:1,2,1,3,H,26,"26,33,81"
+brazil2,Serie B Superbet,Brazil,2025,2025-09-18,22:00,2025-09-18T22:00:00Z,Botafogo SP,Operario-PR,0:1,1:1,1,1,2,D,47,"47,84"
+brazil2,Serie B Superbet,Brazil,2025,2025-09-20,19:00,2025-09-20T19:00:00Z,Goias,Paysandu PA,0:0,1:0,1,0,1,H,87,87
+brazil2,Serie B Superbet,Brazil,2025,2025-09-19,22:00,2025-09-19T22:00:00Z,Novorizontino,Athletic Club,0:0,1:0,1,0,1,H,92,92
+brazil2,Serie B Superbet,Brazil,2025,2025-09-20,21:30,2025-09-20T21:30:00Z,Avai,Ferroviaria,1:1,2:2,2,2,4,D,10,"10,41,49,90"
+brazil2,Serie B Superbet,Brazil,2025,2025-09-20,21:30,2025-09-20T21:30:00Z,Amazonas,Volta Redonda,1:0,1:0,1,0,1,H,16,16
+brazil2,Serie B Superbet,Brazil,2025,2025-09-21,19:00,2025-09-21T19:00:00Z,America MG,Coritiba,0:0,1:0,1,0,1,H,70,70
+brazil2,Serie B Superbet,Brazil,2025,2025-09-20,23:30,2025-09-20T23:30:00Z,Remo,Atletico GO,0:1,0:1,0,1,1,A,13,13
+brazil2,Serie B Superbet,Brazil,2025,2025-09-21,19:00,2025-09-21T19:00:00Z,Criciuma,CRB,1:0,1:0,1,0,1,H,22,22
+brazil2,Serie B Superbet,Brazil,2025,2025-09-21,23:30,2025-09-21T23:30:00Z,Cuiaba,Chapecoense-SC,0:0,1:0,1,0,1,H,87,87
+brazil2,Serie B Superbet,Brazil,2025,2025-09-21,22:00,2025-09-21T22:00:00Z,Athletico-PR,Vila Nova FC,1:0,2:0,2,0,2,H,16,"16,83"
+brazil2,Serie B Superbet,Brazil,2025,2025-09-23,22:30,2025-09-23T22:30:00Z,Paysandu PA,Novorizontino,0:0,0:1,0,1,1,A,89,89
+brazil2,Serie B Superbet,Brazil,2025,2025-09-24,00:35,2025-09-24T00:35:00Z,Ferroviaria,Goias,0:1,1:1,1,1,2,D,4,"4,91"
+brazil2,Serie B Superbet,Brazil,2025,2025-09-24,23:00,2025-09-24T23:00:00Z,Operario-PR,Amazonas,1:1,2:1,2,1,3,H,21,"21,29,76"
+brazil2,Serie B Superbet,Brazil,2025,2025-09-24,22:00,2025-09-24T22:00:00Z,Athletic Club,Athletico-PR,0:1,0:3,0,3,3,A,47,"47,77,93"
+brazil2,Serie B Superbet,Brazil,2025,2025-09-24,22:00,2025-09-24T22:00:00Z,CRB,Botafogo SP,2:0,3:2,3,2,5,H,20,"20,43,75,83,93"
+brazil2,Serie B Superbet,Brazil,2025,2025-09-24,22:00,2025-09-24T22:00:00Z,Vila Nova FC,Cuiaba,0:0,2:2,2,2,4,D,46,"46,54,70,78"
+brazil2,Serie B Superbet,Brazil,2025,2025-09-25,00:30,2025-09-25T00:30:00Z,Volta Redonda,Remo,1:0,2:1,2,1,3,H,14,"14,89,98"
+brazil2,Serie B Superbet,Brazil,2025,2025-09-25,22:00,2025-09-25T22:00:00Z,Coritiba,Criciuma,0:2,0:2,0,2,2,A,33,"33,36"
+brazil2,Serie B Superbet,Brazil,2025,2025-09-26,00:35,2025-09-26T00:35:00Z,Chapecoense-SC,Avai,0:0,0:1,0,1,1,A,81,81
+brazil2,Serie B Superbet,Brazil,2025,2025-09-26,00:30,2025-09-26T00:30:00Z,Atletico GO,America MG,0:0,1:0,1,0,1,H,94,94
+brazil2,Serie B Superbet,Brazil,2025,2025-09-27,23:30,2025-09-27T23:30:00Z,Athletico-PR,Operario-PR,1:0,1:0,1,0,1,H,9,9
+brazil2,Serie B Superbet,Brazil,2025,2025-09-28,21:00,2025-09-28T21:00:00Z,Remo,CRB,2:1,4:2,4,2,6,H,24,"24,27,35,56,75,94"
+brazil2,Serie B Superbet,Brazil,2025,2025-09-28,21:30,2025-09-28T21:30:00Z,Botafogo SP,Ferroviaria,0:0,1:2,1,2,3,A,54,"54,60,71"
+brazil2,Serie B Superbet,Brazil,2025,2025-09-28,19:00,2025-09-28T19:00:00Z,Criciuma,Paysandu PA,2:2,2:4,2,4,6,A,14,"14,31,44,49,68,79"
+brazil2,Serie B Superbet,Brazil,2025,2025-09-28,19:00,2025-09-28T19:00:00Z,Novorizontino,Vila Nova FC,0:1,1:1,1,1,2,D,18,"18,76"
+brazil2,Serie B Superbet,Brazil,2025,2025-09-30,00:30,2025-09-30T00:30:00Z,Amazonas,Chapecoense-SC,1:1,1:3,1,3,4,A,7,"7,48,84,91"
+brazil2,Serie B Superbet,Brazil,2025,2025-09-28,23:30,2025-09-28T23:30:00Z,Cuiaba,Athletic Club,1:1,2:1,2,1,3,H,21,"21,34,69"
+brazil2,Serie B Superbet,Brazil,2025,2025-09-29,22:30,2025-09-29T22:30:00Z,Avai,Coritiba,0:1,0:2,0,2,2,A,41,"41,80"
+brazil2,Serie B Superbet,Brazil,2025,2025-09-29,22:00,2025-09-29T22:00:00Z,America MG,Volta Redonda,1:0,2:1,2,1,3,H,31,"31,55,81"
+brazil2,Serie B Superbet,Brazil,2025,2025-10-01,00:35,2025-10-01T00:35:00Z,Goias,Atletico GO,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2025,2025-10-03,00:30,2025-10-03T00:30:00Z,Vila Nova FC,Criciuma,1:0,1:1,1,1,2,D,6,"6,58"
+brazil2,Serie B Superbet,Brazil,2025,2025-10-02,22:00,2025-10-02T22:00:00Z,Paysandu PA,Cuiaba,0:1,1:1,1,1,2,D,32,"32,88"
+brazil2,Serie B Superbet,Brazil,2025,2025-10-04,19:00,2025-10-04T19:00:00Z,Chapecoense-SC,Novorizontino,0:0,1:0,1,0,1,H,60,60
+brazil2,Serie B Superbet,Brazil,2025,2025-10-04,21:30,2025-10-04T21:30:00Z,Volta Redonda,Goias,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2025,2025-10-03,22:00,2025-10-03T22:00:00Z,Athletic Club,Amazonas,1:1,2:2,2,2,4,D,11,"11,42,46,58"
+brazil2,Serie B Superbet,Brazil,2025,2025-10-04,00:35,2025-10-04T00:35:00Z,CRB,Avai,1:0,1:0,1,0,1,H,45,45
+brazil2,Serie B Superbet,Brazil,2025,2025-10-04,00:30,2025-10-04T00:30:00Z,Coritiba,Botafogo SP,2:0,2:0,2,0,2,H,15,"15,37"
+brazil2,Serie B Superbet,Brazil,2025,2025-10-05,19:00,2025-10-05T19:00:00Z,Operario-PR,Remo,0:0,0:1,0,1,1,A,90,90
+brazil2,Serie B Superbet,Brazil,2025,2025-10-04,23:30,2025-10-04T23:30:00Z,Ferroviaria,America MG,1:1,1:3,1,3,4,A,16,"16,30,91,97"
+brazil2,Serie B Superbet,Brazil,2025,2025-10-05,23:30,2025-10-05T23:30:00Z,Atletico GO,Athletico-PR,2:0,3:0,3,0,3,H,15,"15,49,62"
+brazil2,Serie B Superbet,Brazil,2025,2025-10-08,00:35,2025-10-08T00:35:00Z,Botafogo SP,Paysandu PA,0:0,1:0,1,0,1,H,89,89
+brazil2,Serie B Superbet,Brazil,2025,2025-10-07,23:00,2025-10-07T23:00:00Z,Amazonas,Criciuma,0:1,2:1,2,1,3,H,46,"46,58,86"
+brazil2,Serie B Superbet,Brazil,2025,2025-10-08,00:30,2025-10-08T00:30:00Z,Goias,CRB,1:1,1:2,1,2,3,A,1,"1,28,62"
+brazil2,Serie B Superbet,Brazil,2025,2025-10-09,00:00,2025-10-09T00:00:00Z,Avai,Volta Redonda,1:0,3:0,3,0,3,H,1,"1,60,77"
+brazil2,Serie B Superbet,Brazil,2025,2025-10-09,00:30,2025-10-09T00:30:00Z,America MG,Vila Nova FC,0:1,1:1,1,1,2,D,34,"34,51"
+brazil2,Serie B Superbet,Brazil,2025,2025-10-08,22:00,2025-10-08T22:00:00Z,Operario-PR,Athletic Club,1:4,1:4,1,4,5,A,15,"15,16,27,44,46"
+brazil2,Serie B Superbet,Brazil,2025,2025-10-08,22:00,2025-10-08T22:00:00Z,Cuiaba,Novorizontino,0:0,0:1,0,1,1,A,57,57
+brazil2,Serie B Superbet,Brazil,2025,2025-10-09,22:00,2025-10-09T22:00:00Z,Ferroviaria,Chapecoense-SC,0:0,0:1,0,1,1,A,71,71
+brazil2,Serie B Superbet,Brazil,2025,2025-10-09,22:30,2025-10-09T22:30:00Z,Coritiba,Atletico GO,0:0,2:1,2,1,3,H,74,"74,89,94"
+brazil2,Serie B Superbet,Brazil,2025,2025-10-10,00:35,2025-10-10T00:35:00Z,Remo,Athletico-PR,1:0,2:1,2,1,3,H,46,"46,65,73"
+brazil2,Serie B Superbet,Brazil,2025,2025-10-11,19:00,2025-10-11T19:00:00Z,Athletic Club,Goias,1:0,1:1,1,1,2,D,22,"22,53"
+brazil2,Serie B Superbet,Brazil,2025,2025-10-12,21:30,2025-10-12T21:30:00Z,Criciuma,America MG,0:0,2:1,2,1,3,H,64,"64,74,76"
+brazil2,Serie B Superbet,Brazil,2025,2025-10-12,19:00,2025-10-12T19:00:00Z,Novorizontino,Operario-PR,0:0,3:0,3,0,3,H,64,"64,76,87"
+brazil2,Serie B Superbet,Brazil,2025,2025-10-12,21:30,2025-10-12T21:30:00Z,Vila Nova FC,Amazonas,0:0,1:0,1,0,1,H,89,89
+brazil2,Serie B Superbet,Brazil,2025,2025-10-12,23:30,2025-10-12T23:30:00Z,Cuiaba,Coritiba,1:0,1:0,1,0,1,H,6,6
+brazil2,Serie B Superbet,Brazil,2025,2025-10-14,00:30,2025-10-14T00:30:00Z,CRB,Ferroviaria,2:1,2:2,2,2,4,D,12,"12,45,49,53"
+brazil2,Serie B Superbet,Brazil,2025,2025-10-13,22:00,2025-10-13T22:00:00Z,Volta Redonda,Atletico GO,0:0,3:0,3,0,3,H,47,"47,76,86"
+brazil2,Serie B Superbet,Brazil,2025,2025-10-14,22:30,2025-10-14T22:30:00Z,Chapecoense-SC,Botafogo SP,0:0,1:1,1,1,2,D,88,"88,92"
+brazil2,Serie B Superbet,Brazil,2025,2025-10-14,22:30,2025-10-14T22:30:00Z,Paysandu PA,Remo,0:1,2:3,2,3,5,A,17,"17,49,52,63,93"
+brazil2,Serie B Superbet,Brazil,2025,2025-10-15,00:30,2025-10-15T00:30:00Z,Athletico-PR,Avai,0:1,1:1,1,1,2,D,22,"22,51"
+brazil2,Serie B Superbet,Brazil,2025,2025-10-18,21:30,2025-10-18T21:30:00Z,America MG,CRB,0:1,1:1,1,1,2,D,19,"19,57"
+brazil2,Serie B Superbet,Brazil,2025,2025-10-18,19:00,2025-10-18T19:00:00Z,Atletico GO,Vila Nova FC,0:0,1:0,1,0,1,H,66,66
+brazil2,Serie B Superbet,Brazil,2025,2025-10-17,23:00,2025-10-17T23:00:00Z,Amazonas,Novorizontino,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2025,2025-10-19,21:30,2025-10-19T21:30:00Z,Coritiba,Athletico-PR,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2025,2025-10-19,19:00,2025-10-19T19:00:00Z,Avai,Criciuma,0:0,1:1,1,1,2,D,74,"74,99"
+brazil2,Serie B Superbet,Brazil,2025,2025-10-19,19:00,2025-10-19T19:00:00Z,Operario-PR,Volta Redonda,2:0,2:1,2,1,3,H,5,"5,18,77"
+brazil2,Serie B Superbet,Brazil,2025,2025-10-18,23:30,2025-10-18T23:30:00Z,Remo,Athletic Club,2:0,3:1,3,1,4,H,14,"14,19,68,74"
+brazil2,Serie B Superbet,Brazil,2025,2025-10-19,21:30,2025-10-19T21:30:00Z,Botafogo SP,Cuiaba,1:2,2:2,2,2,4,D,20,"20,29,49,91"
+brazil2,Serie B Superbet,Brazil,2025,2025-10-19,23:30,2025-10-19T23:30:00Z,Goias,Chapecoense-SC,0:1,1:3,1,3,4,A,4,"4,52,69,87"
+brazil2,Serie B Superbet,Brazil,2025,2025-10-20,22:30,2025-10-20T22:30:00Z,Ferroviaria,Paysandu PA,1:2,2:2,2,2,4,D,2,"2,15,31,66"
+brazil2,Serie B Superbet,Brazil,2025,2025-10-24,22:00,2025-10-24T22:00:00Z,Novorizontino,Botafogo SP,0:0,1:1,1,1,2,D,69,"69,81"
+brazil2,Serie B Superbet,Brazil,2025,2025-10-25,19:00,2025-10-25T19:00:00Z,Volta Redonda,Coritiba,0:1,0:1,0,1,1,A,46,46
+brazil2,Serie B Superbet,Brazil,2025,2025-10-25,21:30,2025-10-25T21:30:00Z,Paysandu PA,Avai,0:2,1:2,1,2,3,A,18,"18,26,77"
+brazil2,Serie B Superbet,Brazil,2025,2025-10-25,00:35,2025-10-25T00:35:00Z,Cuiaba,Remo,0:2,1:3,1,3,4,A,15,"15,43,74,95"
+brazil2,Serie B Superbet,Brazil,2025,2025-10-25,19:00,2025-10-25T19:00:00Z,Athletic Club,America MG,0:0,0:2,0,2,2,A,60,"60,74"
+brazil2,Serie B Superbet,Brazil,2025,2025-10-25,23:30,2025-10-25T23:30:00Z,Criciuma,Goias,1:1,1:2,1,2,3,A,9,"9,45,64"
+brazil2,Serie B Superbet,Brazil,2025,2025-10-26,21:30,2025-10-26T21:30:00Z,Vila Nova FC,Ferroviaria,2:1,2:2,2,2,4,D,34,"34,43,46,66"
+brazil2,Serie B Superbet,Brazil,2025,2025-10-26,19:00,2025-10-26T19:00:00Z,CRB,Atletico GO,0:1,2:1,2,1,3,H,46,"46,76,90"
+brazil2,Serie B Superbet,Brazil,2025,2025-10-27,22:00,2025-10-27T22:00:00Z,Chapecoense-SC,Operario-PR,2:0,2:0,2,0,2,H,7,"7,42"
+brazil2,Serie B Superbet,Brazil,2025,2025-10-28,00:30,2025-10-28T00:30:00Z,Athletico-PR,Amazonas,1:0,2:0,2,0,2,H,18,"18,71"
+brazil2,Serie B Superbet,Brazil,2025,2025-10-31,22:00,2025-10-31T22:00:00Z,Coritiba,CRB,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2025,2025-10-31,22:00,2025-10-31T22:00:00Z,Atletico GO,Paysandu PA,0:1,2:1,2,1,3,H,47,"47,61,76"
+brazil2,Serie B Superbet,Brazil,2025,2025-11-01,19:00,2025-11-01T19:00:00Z,Goias,Athletico-PR,0:0,0:1,0,1,1,A,47,47
+brazil2,Serie B Superbet,Brazil,2025,2025-11-01,00:35,2025-11-01T00:35:00Z,Ferroviaria,Criciuma,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2025,2025-11-01,21:30,2025-11-01T21:30:00Z,Avai,Athletic Club,1:0,2:1,2,1,3,H,48,"48,50,81"
+brazil2,Serie B Superbet,Brazil,2025,2025-11-02,19:00,2025-11-02T19:00:00Z,Amazonas,Cuiaba,1:0,2:0,2,0,2,H,17,"17,96"
+brazil2,Serie B Superbet,Brazil,2025,2025-11-02,21:30,2025-11-02T21:30:00Z,Remo,Chapecoense-SC,1:0,1:1,1,1,2,D,31,"31,97"
+brazil2,Serie B Superbet,Brazil,2025,2025-11-02,23:30,2025-11-02T23:30:00Z,Operario-PR,Vila Nova FC,0:1,2:2,2,2,4,D,26,"26,50,71,75"
+brazil2,Serie B Superbet,Brazil,2025,2025-11-03,22:00,2025-11-03T22:00:00Z,Volta Redonda,Botafogo SP,0:0,0:1,0,1,1,A,68,68
+brazil2,Serie B Superbet,Brazil,2025,2025-11-03,22:00,2025-11-03T22:00:00Z,America MG,Novorizontino,1:1,2:2,2,2,4,D,29,"29,50,87,94"
+brazil2,Serie B Superbet,Brazil,2025,2025-11-07,22:00,2025-11-07T22:00:00Z,Athletic Club,Ferroviaria,1:1,2:1,2,1,3,H,9,"9,38,96"
+brazil2,Serie B Superbet,Brazil,2025,2025-11-08,00:30,2025-11-08T00:30:00Z,Cuiaba,Goias,0:1,0:1,0,1,1,A,44,44
+brazil2,Serie B Superbet,Brazil,2025,2025-11-08,19:00,2025-11-08T19:00:00Z,Novorizontino,Remo,1:0,1:1,1,1,2,D,9,"9,61"
+brazil2,Serie B Superbet,Brazil,2025,2025-11-08,21:30,2025-11-08T21:30:00Z,Athletico-PR,Volta Redonda,1:0,2:0,2,0,2,H,26,"26,57"
+brazil2,Serie B Superbet,Brazil,2025,2025-11-09,20:00,2025-11-09T20:00:00Z,Criciuma,Atletico GO,0:0,1:0,1,0,1,H,83,83
+brazil2,Serie B Superbet,Brazil,2025,2025-11-08,23:30,2025-11-08T23:30:00Z,Vila Nova FC,Avai,1:0,2:2,2,2,4,D,7,"7,53,62,90"
+brazil2,Serie B Superbet,Brazil,2025,2025-11-09,21:30,2025-11-09T21:30:00Z,CRB,Operario-PR,1:1,2:2,2,2,4,D,20,"20,46,64,67"
+brazil2,Serie B Superbet,Brazil,2025,2025-11-09,23:30,2025-11-09T23:30:00Z,Paysandu PA,Coritiba,0:2,1:2,1,2,3,A,6,"6,40,65"
+brazil2,Serie B Superbet,Brazil,2025,2025-11-10,22:00,2025-11-10T22:00:00Z,Botafogo SP,Amazonas,0:0,1:0,1,0,1,H,68,68
+brazil2,Serie B Superbet,Brazil,2025,2025-11-10,22:00,2025-11-10T22:00:00Z,Chapecoense-SC,America MG,0:0,0:1,0,1,1,A,51,51
+brazil2,Serie B Superbet,Brazil,2025,2025-11-15,19:30,2025-11-15T19:30:00Z,Coritiba,Athletic Club,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2025,2025-11-15,19:30,2025-11-15T19:30:00Z,Avai,Remo,1:0,3:1,3,1,4,H,37,"37,49,71,81"
+brazil2,Serie B Superbet,Brazil,2025,2025-11-15,19:30,2025-11-15T19:30:00Z,Atletico GO,Operario-PR,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2025,2025-11-14,23:00,2025-11-14T23:00:00Z,Paysandu PA,Amazonas,0:0,2:2,2,2,4,D,71,"71,77,78,92"
+brazil2,Serie B Superbet,Brazil,2025,2025-11-15,19:30,2025-11-15T19:30:00Z,Volta Redonda,Chapecoense-SC,0:0,1:1,1,1,2,D,52,"52,94"
+brazil2,Serie B Superbet,Brazil,2025,2025-11-15,19:30,2025-11-15T19:30:00Z,CRB,Vila Nova FC,1:0,2:0,2,0,2,H,39,"39,85"
+brazil2,Serie B Superbet,Brazil,2025,2025-11-16,19:30,2025-11-16T19:30:00Z,America MG,Cuiaba,0:0,1:1,1,1,2,D,49,"49,58"
+brazil2,Serie B Superbet,Brazil,2025,2025-11-16,19:30,2025-11-16T19:30:00Z,Ferroviaria,Athletico-PR,0:0,1:2,1,2,3,A,73,"73,85,96"
+brazil2,Serie B Superbet,Brazil,2025,2025-11-16,19:30,2025-11-16T19:30:00Z,Goias,Novorizontino,0:0,1:0,1,0,1,H,61,61
+brazil2,Serie B Superbet,Brazil,2025,2025-11-16,19:30,2025-11-16T19:30:00Z,Criciuma,Botafogo SP,1:0,2:0,2,0,2,H,11,"11,87"
+brazil2,Serie B Superbet,Brazil,2025,2025-11-19,22:30,2025-11-19T22:30:00Z,Vila Nova FC,Volta Redonda,1:1,2:2,2,2,4,D,12,"12,39,73,84"
+brazil2,Serie B Superbet,Brazil,2025,2025-11-22,22:30,2025-11-22T22:30:00Z,Novorizontino,CRB,2:0,3:0,3,0,3,H,5,"5,33,58"
+brazil2,Serie B Superbet,Brazil,2025,2025-11-23,19:30,2025-11-23T19:30:00Z,Cuiaba,Criciuma,0:0,1:0,1,0,1,H,57,57
+brazil2,Serie B Superbet,Brazil,2025,2025-11-23,19:30,2025-11-23T19:30:00Z,Amazonas,Coritiba,0:2,1:2,1,2,3,A,39,"39,44,50"
+brazil2,Serie B Superbet,Brazil,2025,2025-11-23,19:30,2025-11-23T19:30:00Z,Athletic Club,Paysandu PA,0:1,2:1,2,1,3,H,8,"8,77,87"
+brazil2,Serie B Superbet,Brazil,2025,2025-11-23,19:30,2025-11-23T19:30:00Z,Athletico-PR,America MG,1:0,1:0,1,0,1,H,41,41
+brazil2,Serie B Superbet,Brazil,2025,2025-11-23,19:30,2025-11-23T19:30:00Z,Botafogo SP,Avai,0:0,0:0,0,0,0,D,,
+brazil2,Serie B Superbet,Brazil,2025,2025-11-23,19:30,2025-11-23T19:30:00Z,Chapecoense-SC,Atletico GO,1:0,1:0,1,0,1,H,45,45
+brazil2,Serie B Superbet,Brazil,2025,2025-11-23,19:30,2025-11-23T19:30:00Z,Operario-PR,Ferroviaria,0:1,2:1,2,1,3,H,8,"8,78,96"
+brazil2,Serie B Superbet,Brazil,2025,2025-11-23,19:30,2025-11-23T19:30:00Z,Remo,Goias,1:1,3:1,3,1,4,H,7,"7,49,63,84"

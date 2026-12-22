@@ -1,0 +1,874 @@
+league,league_name,country,season,match_date,time,kickoff_utc,home_team,away_team,ht_result,ft_result,home_goals,away_goals,total_goals,result,first_goal_time,all_goal_times
+japan1,J1 League,Japan,2024,2024-02-23,05:00,2024-02-23T05:00:00Z,Sanfrecce Hiroshima,Urawa Reds,1:0,2:0,2,0,2,H,45,"45,55"
+japan1,J1 League,Japan,2024,2024-02-23,09:00,2024-02-23T09:00:00Z,Nagoya Grampus,Kashima Antlers,0:1,0:3,0,3,3,A,19,"19,47,62"
+japan1,J1 League,Japan,2024,2024-02-24,06:00,2024-02-24T06:00:00Z,Cerezo Osaka,FC Tokyo,1:1,2:2,2,2,4,D,27,"27,34,51,76"
+japan1,J1 League,Japan,2024,2024-02-24,04:00,2024-02-24T04:00:00Z,Iwata,Vissel Kobe,0:1,0:2,0,2,2,A,5,"5,49"
+japan1,J1 League,Japan,2024,2024-02-24,06:00,2024-02-24T06:00:00Z,Machida,Gamba Osaka,1:0,1:1,1,1,2,D,17,"17,84"
+japan1,J1 League,Japan,2024,2024-02-24,05:00,2024-02-24T05:00:00Z,Sagan Tosu,Albirex Niigata,1:1,1:2,1,2,3,A,5,"5,48,54"
+japan1,J1 League,Japan,2024,2024-02-24,06:00,2024-02-24T06:00:00Z,Shonan Bellmare,Kawasaki Frontale,1:1,1:2,1,2,3,A,7,"7,24,56"
+japan1,J1 League,Japan,2024,2024-02-24,05:00,2024-02-24T05:00:00Z,Avispa Fukuoka,Hokkaido Consadole Sapporo,0:0,0:0,0,0,0,D,,
+japan1,J1 League,Japan,2024,2024-02-25,05:00,2024-02-25T05:00:00Z,Kashiwa Reysol,Kyoto,0:0,1:1,1,1,2,D,77,"77,94"
+japan1,J1 League,Japan,2024,2024-02-25,05:00,2024-02-25T05:00:00Z,Verdy,Yokohama F. Marinos,1:0,1:2,1,2,3,A,7,"7,89,93"
+japan1,J1 League,Japan,2024,2024-03-01,10:00,2024-03-01T10:00:00Z,Yokohama F. Marinos,Avispa Fukuoka,0:0,0:1,0,1,1,A,51,51
+japan1,J1 League,Japan,2024,2024-03-01,10:00,2024-03-01T10:00:00Z,Kawasaki Frontale,Iwata,1:3,4:5,4,5,9,A,6,"6,18,29,36,55,59,80,85,97"
+japan1,J1 League,Japan,2024,2024-03-02,06:00,2024-03-02T06:00:00Z,Gamba Osaka,Albirex Niigata,0:0,1:0,1,0,1,H,75,75
+japan1,J1 League,Japan,2024,2024-03-02,05:00,2024-03-02T05:00:00Z,Kyoto,Shonan Bellmare,1:1,1:2,1,2,3,A,15,"15,19,82"
+japan1,J1 League,Japan,2024,2024-03-02,05:00,2024-03-02T05:00:00Z,Nagoya Grampus,Machida,0:1,0:1,0,1,1,A,21,21
+japan1,J1 League,Japan,2024,2024-03-02,05:00,2024-03-02T05:00:00Z,Sagan Tosu,Hokkaido Consadole Sapporo,1:0,4:0,4,0,4,H,14,"14,64,83,95"
+japan1,J1 League,Japan,2024,2024-03-02,04:00,2024-03-02T04:00:00Z,Vissel Kobe,Kashiwa Reysol,0:0,0:1,0,1,1,A,83,83
+japan1,J1 League,Japan,2024,2024-03-02,06:00,2024-03-02T06:00:00Z,Kashima Antlers,Cerezo Osaka,0:0,1:1,1,1,2,D,58,"58,85"
+japan1,J1 League,Japan,2024,2024-03-02,06:00,2024-03-02T06:00:00Z,FC Tokyo,Sanfrecce Hiroshima,0:0,1:1,1,1,2,D,69,"69,71"
+japan1,J1 League,Japan,2024,2024-03-03,07:00,2024-03-03T07:00:00Z,Urawa Reds,Verdy,0:1,1:1,1,1,2,D,42,"42,89"
+japan1,J1 League,Japan,2024,2024-03-09,06:00,2024-03-09T06:00:00Z,Avispa Fukuoka,Shonan Bellmare,1:1,1:1,1,1,2,D,6,"6,13"
+japan1,J1 League,Japan,2024,2024-03-09,07:00,2024-03-09T07:00:00Z,FC Tokyo,Vissel Kobe,0:0,1:2,1,2,3,A,50,"50,57,74"
+japan1,J1 League,Japan,2024,2024-03-09,05:00,2024-03-09T05:00:00Z,Iwata,Kashiwa Reysol,0:1,0:1,0,1,1,A,35,35
+japan1,J1 League,Japan,2024,2024-03-09,07:00,2024-03-09T07:00:00Z,Kawasaki Frontale,Kyoto,0:0,0:1,0,1,1,A,65,65
+japan1,J1 League,Japan,2024,2024-03-09,05:00,2024-03-09T05:00:00Z,Machida,Kashima Antlers,1:0,1:0,1,0,1,H,13,13
+japan1,J1 League,Japan,2024,2024-03-09,06:00,2024-03-09T06:00:00Z,Sanfrecce Hiroshima,Sagan Tosu,2:0,4:0,4,0,4,H,18,"18,31,51,96"
+japan1,J1 League,Japan,2024,2024-03-09,05:00,2024-03-09T05:00:00Z,Albirex Niigata,Nagoya Grampus,0:0,1:0,1,0,1,H,88,88
+japan1,J1 League,Japan,2024,2024-03-09,07:00,2024-03-09T07:00:00Z,Cerezo Osaka,Verdy,1:0,2:1,2,1,3,H,42,"42,54,93"
+japan1,J1 League,Japan,2024,2024-03-10,04:05,2024-03-10T04:05:00Z,Hokkaido Consadole Sapporo,Urawa Reds,0:1,0:1,0,1,1,A,31,31
+japan1,J1 League,Japan,2024,2024-03-16,04:00,2024-03-16T04:00:00Z,Avispa Fukuoka,FC Tokyo,0:2,1:3,1,3,4,A,28,"28,32,57,82"
+japan1,J1 League,Japan,2024,2024-03-16,06:00,2024-03-16T06:00:00Z,Sagan Tosu,Cerezo Osaka,0:0,0:2,0,2,2,A,48,"48,64"
+japan1,J1 League,Japan,2024,2024-03-16,06:00,2024-03-16T06:00:00Z,Kashiwa Reysol,Nagoya Grampus,0:1,0:2,0,2,2,A,18,"18,62"
+japan1,J1 League,Japan,2024,2024-03-16,05:00,2024-03-16T05:00:00Z,Hokkaido Consadole Sapporo,Machida,0:0,1:2,1,2,3,A,53,"53,66,84"
+japan1,J1 League,Japan,2024,2024-03-16,06:00,2024-03-16T06:00:00Z,Gamba Osaka,Iwata,1:0,2:1,2,1,3,H,4,"4,57,60"
+japan1,J1 League,Japan,2024,2024-03-16,07:00,2024-03-16T07:00:00Z,Verdy,Albirex Niigata,1:1,2:2,2,2,4,D,8,"8,32,69,90"
+japan1,J1 League,Japan,2024,2024-03-16,05:00,2024-03-16T05:00:00Z,Vissel Kobe,Sanfrecce Hiroshima,0:0,0:0,0,0,0,D,,
+japan1,J1 League,Japan,2024,2024-03-17,06:00,2024-03-17T06:00:00Z,Shonan Bellmare,Urawa Reds,2:1,4:4,4,4,8,D,11,"11,23,32,46,55,64,75,81"
+japan1,J1 League,Japan,2024,2024-03-17,05:00,2024-03-17T05:00:00Z,Kyoto,Yokohama F. Marinos,2:2,2:3,2,3,5,A,5,"5,33,45,48,52"
+japan1,J1 League,Japan,2024,2024-03-17,06:00,2024-03-17T06:00:00Z,Kashima Antlers,Kawasaki Frontale,0:1,2:1,2,1,3,H,36,"36,47,50"
+japan1,J1 League,Japan,2024,2024-03-29,10:00,2024-03-29T10:00:00Z,Verdy,Kyoto,0:2,2:2,2,2,4,D,22,"22,26,80,93"
+japan1,J1 League,Japan,2024,2024-03-30,07:00,2024-03-30T07:00:00Z,Cerezo Osaka,Shonan Bellmare,0:0,2:0,2,0,2,H,60,"60,82"
+japan1,J1 League,Japan,2024,2024-03-30,06:00,2024-03-30T06:00:00Z,Kashima Antlers,Iwata,1:0,1:0,1,0,1,H,33,33
+japan1,J1 League,Japan,2024,2024-03-30,05:00,2024-03-30T05:00:00Z,Albirex Niigata,Kashiwa Reysol,0:1,1:1,1,1,2,D,15,"15,57"
+japan1,J1 League,Japan,2024,2024-03-30,07:00,2024-03-30T07:00:00Z,Nagoya Grampus,Yokohama F. Marinos,0:0,2:1,2,1,3,H,54,"54,77,92"
+japan1,J1 League,Japan,2024,2024-03-30,06:00,2024-03-30T06:00:00Z,Kawasaki Frontale,FC Tokyo,1:0,3:0,3,0,3,H,34,"34,83,92"
+japan1,J1 League,Japan,2024,2024-03-30,06:00,2024-03-30T06:00:00Z,Machida,Sagan Tosu,1:1,3:1,3,1,4,H,5,"5,34,54,57"
+japan1,J1 League,Japan,2024,2024-03-30,04:00,2024-03-30T04:00:00Z,Sanfrecce Hiroshima,Gamba Osaka,0:0,1:1,1,1,2,D,76,"76,78"
+japan1,J1 League,Japan,2024,2024-03-30,05:00,2024-03-30T05:00:00Z,Vissel Kobe,Hokkaido Consadole Sapporo,3:0,6:1,6,1,7,H,8,"8,24,43,49,72,73,95"
+japan1,J1 League,Japan,2024,2024-03-30,06:00,2024-03-30T06:00:00Z,Urawa Reds,Avispa Fukuoka,0:1,2:1,2,1,3,H,28,"28,65,73"
+japan1,J1 League,Japan,2024,2024-04-03,10:00,2024-04-03T10:00:00Z,Kashiwa Reysol,Cerezo Osaka,1:1,1:1,1,1,2,D,19,"19,20"
+japan1,J1 League,Japan,2024,2024-04-03,10:00,2024-04-03T10:00:00Z,Iwata,Albirex Niigata,0:0,2:0,2,0,2,H,75,"75,79"
+japan1,J1 League,Japan,2024,2024-04-03,10:30,2024-04-03T10:30:00Z,Hokkaido Consadole Sapporo,Nagoya Grampus,1:0,1:2,1,2,3,A,30,"30,55,90"
+japan1,J1 League,Japan,2024,2024-04-03,10:00,2024-04-03T10:00:00Z,Gamba Osaka,Kyoto,0:0,0:0,0,0,0,D,,
+japan1,J1 League,Japan,2024,2024-04-03,10:30,2024-04-03T10:30:00Z,FC Tokyo,Urawa Reds,0:1,2:1,2,1,3,H,24,"24,50,58"
+japan1,J1 League,Japan,2024,2024-04-03,10:00,2024-04-03T10:00:00Z,Avispa Fukuoka,Kashima Antlers,0:0,1:0,1,0,1,H,52,52
+japan1,J1 League,Japan,2024,2024-04-03,10:00,2024-04-03T10:00:00Z,Shonan Bellmare,Verdy,1:0,1:2,1,2,3,A,15,"15,75,86"
+japan1,J1 League,Japan,2024,2024-04-03,10:00,2024-04-03T10:00:00Z,Yokohama F. Marinos,Kawasaki Frontale,0:0,0:0,0,0,0,D,,
+japan1,J1 League,Japan,2024,2024-04-03,10:00,2024-04-03T10:00:00Z,Sagan Tosu,Vissel Kobe,0:0,0:0,0,0,0,D,,
+japan1,J1 League,Japan,2024,2024-04-03,10:00,2024-04-03T10:00:00Z,Machida,Sanfrecce Hiroshima,0:1,1:2,1,2,3,A,31,"31,55,82"
+japan1,J1 League,Japan,2024,2024-04-06,05:00,2024-04-06T05:00:00Z,Hokkaido Consadole Sapporo,Gamba Osaka,0:0,1:0,1,0,1,H,73,73
+japan1,J1 League,Japan,2024,2024-04-07,05:00,2024-04-07T05:00:00Z,Albirex Niigata,Cerezo Osaka,0:0,0:1,0,1,1,A,69,69
+japan1,J1 League,Japan,2024,2024-04-07,08:00,2024-04-07T08:00:00Z,FC Tokyo,Kashima Antlers,0:0,2:0,2,0,2,H,55,"55,97"
+japan1,J1 League,Japan,2024,2024-04-07,06:00,2024-04-07T06:00:00Z,Kawasaki Frontale,Machida,0:1,0:1,0,1,1,A,32,32
+japan1,J1 League,Japan,2024,2024-04-07,05:00,2024-04-07T05:00:00Z,Kyoto,Iwata,0:0,0:3,0,3,3,A,51,"51,65,71"
+japan1,J1 League,Japan,2024,2024-04-07,06:00,2024-04-07T06:00:00Z,Nagoya Grampus,Avispa Fukuoka,0:0,0:0,0,0,0,D,,
+japan1,J1 League,Japan,2024,2024-04-07,05:00,2024-04-07T05:00:00Z,Sanfrecce Hiroshima,Shonan Bellmare,0:0,2:0,2,0,2,H,52,"52,96"
+japan1,J1 League,Japan,2024,2024-04-07,06:00,2024-04-07T06:00:00Z,Urawa Reds,Sagan Tosu,1:0,3:0,3,0,3,H,5,"5,53,83"
+japan1,J1 League,Japan,2024,2024-04-07,04:00,2024-04-07T04:00:00Z,Verdy,Kashiwa Reysol,1:0,1:1,1,1,2,D,10,"10,73"
+japan1,J1 League,Japan,2024,2024-04-07,05:00,2024-04-07T05:00:00Z,Vissel Kobe,Yokohama F. Marinos,0:0,1:2,1,2,3,A,47,"47,66,83"
+japan1,J1 League,Japan,2024,2024-04-10,10:00,2024-04-10T10:00:00Z,Yokohama F. Marinos,Gamba Osaka,0:0,2:0,2,0,2,H,53,"53,98"
+japan1,J1 League,Japan,2024,2024-04-12,10:00,2024-04-12T10:00:00Z,Kashiwa Reysol,Urawa Reds,0:0,1:0,1,0,1,H,72,72
+japan1,J1 League,Japan,2024,2024-04-13,06:00,2024-04-13T06:00:00Z,Kashima Antlers,Kyoto,0:0,1:0,1,0,1,H,85,85
+japan1,J1 League,Japan,2024,2024-04-13,06:00,2024-04-13T06:00:00Z,Machida,Vissel Kobe,0:1,1:2,1,2,3,A,45,"45,89,96"
+japan1,J1 League,Japan,2024,2024-04-13,06:00,2024-04-13T06:00:00Z,Cerezo Osaka,Kawasaki Frontale,0:0,1:0,1,0,1,H,70,70
+japan1,J1 League,Japan,2024,2024-04-13,05:00,2024-04-13T05:00:00Z,Yokohama F. Marinos,Shonan Bellmare,1:1,2:2,2,2,4,D,21,"21,41,48,80"
+japan1,J1 League,Japan,2024,2024-04-13,07:00,2024-04-13T07:00:00Z,Verdy,FC Tokyo,2:0,2:2,2,2,4,D,28,"28,33,68,94"
+japan1,J1 League,Japan,2024,2024-04-13,05:00,2024-04-13T05:00:00Z,Iwata,Nagoya Grampus,0:1,0:1,0,1,1,A,8,8
+japan1,J1 League,Japan,2024,2024-04-13,05:00,2024-04-13T05:00:00Z,Avispa Fukuoka,Sanfrecce Hiroshima,1:1,1:1,1,1,2,D,22,"22,25"
+japan1,J1 League,Japan,2024,2024-04-13,05:00,2024-04-13T05:00:00Z,Albirex Niigata,Hokkaido Consadole Sapporo,0:1,1:1,1,1,2,D,20,"20,80"
+japan1,J1 League,Japan,2024,2024-04-14,06:00,2024-04-14T06:00:00Z,Gamba Osaka,Sagan Tosu,1:1,2:1,2,1,3,H,41,"41,48,99"
+japan1,J1 League,Japan,2024,2024-04-20,07:00,2024-04-20T07:00:00Z,Urawa Reds,Gamba Osaka,0:0,0:1,0,1,1,A,78,78
+japan1,J1 League,Japan,2024,2024-04-20,06:00,2024-04-20T06:00:00Z,Shonan Bellmare,Vissel Kobe,0:0,0:1,0,1,1,A,93,93
+japan1,J1 League,Japan,2024,2024-04-20,05:00,2024-04-20T05:00:00Z,Sagan Tosu,Kashima Antlers,2:1,4:2,4,2,6,H,11,"11,30,48,80,86,88"
+japan1,J1 League,Japan,2024,2024-04-20,05:00,2024-04-20T05:00:00Z,Kyoto,Albirex Niigata,0:0,0:1,0,1,1,A,59,59
+japan1,J1 League,Japan,2024,2024-04-20,07:00,2024-04-20T07:00:00Z,Kawasaki Frontale,Verdy,0:0,0:0,0,0,0,D,,
+japan1,J1 League,Japan,2024,2024-04-20,06:00,2024-04-20T06:00:00Z,Avispa Fukuoka,Iwata,0:1,2:2,2,2,4,D,30,"30,47,60,78"
+japan1,J1 League,Japan,2024,2024-04-20,05:00,2024-04-20T05:00:00Z,Hokkaido Consadole Sapporo,Sanfrecce Hiroshima,1:0,1:1,1,1,2,D,10,"10,50"
+japan1,J1 League,Japan,2024,2024-04-21,06:00,2024-04-21T06:00:00Z,FC Tokyo,Machida,1:2,1:2,1,2,3,A,14,"14,21,25"
+japan1,J1 League,Japan,2024,2024-04-21,06:00,2024-04-21T06:00:00Z,Nagoya Grampus,Cerezo Osaka,0:0,2:1,2,1,3,H,65,"65,67,82"
+japan1,J1 League,Japan,2024,2024-04-27,05:00,2024-04-27T05:00:00Z,Albirex Niigata,FC Tokyo,0:1,1:3,1,3,4,A,39,"39,49,62,90"
+japan1,J1 League,Japan,2024,2024-04-27,06:00,2024-04-27T06:00:00Z,Cerezo Osaka,Yokohama F. Marinos,1:1,2:2,2,2,4,D,17,"17,53,59,68"
+japan1,J1 League,Japan,2024,2024-04-27,05:00,2024-04-27T05:00:00Z,Vissel Kobe,Kyoto,0:0,0:1,0,1,1,A,55,55
+japan1,J1 League,Japan,2024,2024-04-27,04:00,2024-04-27T04:00:00Z,Hokkaido Consadole Sapporo,Shonan Bellmare,2:0,3:3,3,3,6,D,23,"23,42,54,67,85,93"
+japan1,J1 League,Japan,2024,2024-04-27,05:00,2024-04-27T05:00:00Z,Iwata,Machida,0:0,2:0,2,0,2,H,46,"46,70"
+japan1,J1 League,Japan,2024,2024-04-28,05:00,2024-04-28T05:00:00Z,Verdy,Avispa Fukuoka,0:0,0:0,0,0,0,D,,
+japan1,J1 League,Japan,2024,2024-04-28,06:00,2024-04-28T06:00:00Z,Kashiwa Reysol,Sagan Tosu,1:1,1:1,1,1,2,D,14,"14,40"
+japan1,J1 League,Japan,2024,2024-04-28,06:00,2024-04-28T06:00:00Z,Gamba Osaka,Kashima Antlers,1:1,1:2,1,2,3,A,27,"27,39,54"
+japan1,J1 League,Japan,2024,2024-04-28,05:00,2024-04-28T05:00:00Z,Sanfrecce Hiroshima,Kawasaki Frontale,1:0,2:2,2,2,4,D,38,"38,65,74,75"
+japan1,J1 League,Japan,2024,2024-04-28,06:00,2024-04-28T06:00:00Z,Urawa Reds,Nagoya Grampus,1:0,2:1,2,1,3,H,24,"24,70,92"
+japan1,J1 League,Japan,2024,2024-05-03,06:00,2024-05-03T06:00:00Z,Kashima Antlers,Shonan Bellmare,0:0,3:1,3,1,4,H,50,"50,62,66,85"
+japan1,J1 League,Japan,2024,2024-05-03,05:00,2024-05-03T05:00:00Z,Albirex Niigata,Sanfrecce Hiroshima,0:0,1:1,1,1,2,D,70,"70,94"
+japan1,J1 League,Japan,2024,2024-05-03,07:00,2024-05-03T07:00:00Z,Avispa Fukuoka,Gamba Osaka,1:0,1:0,1,0,1,H,22,22
+japan1,J1 League,Japan,2024,2024-05-03,06:00,2024-05-03T06:00:00Z,Cerezo Osaka,Hokkaido Consadole Sapporo,0:1,1:1,1,1,2,D,27,"27,71"
+japan1,J1 League,Japan,2024,2024-05-03,06:00,2024-05-03T06:00:00Z,FC Tokyo,Kyoto,2:0,2:1,2,1,3,H,4,"4,21,79"
+japan1,J1 League,Japan,2024,2024-05-03,05:00,2024-05-03T05:00:00Z,Yokohama F. Marinos,Iwata,0:0,1:1,1,1,2,D,64,"64,84"
+japan1,J1 League,Japan,2024,2024-05-03,06:00,2024-05-03T06:00:00Z,Sagan Tosu,Verdy,0:1,0:2,0,2,2,A,20,"20,97"
+japan1,J1 League,Japan,2024,2024-05-03,10:00,2024-05-03T10:00:00Z,Nagoya Grampus,Vissel Kobe,0:1,0:2,0,2,2,A,40,"40,81"
+japan1,J1 League,Japan,2024,2024-05-03,06:00,2024-05-03T06:00:00Z,Machida,Kashiwa Reysol,1:0,2:0,2,0,2,H,9,"9,69"
+japan1,J1 League,Japan,2024,2024-05-03,07:00,2024-05-03T07:00:00Z,Kawasaki Frontale,Urawa Reds,1:1,3:1,3,1,4,H,18,"18,34,49,93"
+japan1,J1 League,Japan,2024,2024-05-06,04:05,2024-05-06T04:05:00Z,Gamba Osaka,Cerezo Osaka,1:0,1:0,1,0,1,H,28,28
+japan1,J1 League,Japan,2024,2024-05-06,05:00,2024-05-06T05:00:00Z,Avispa Fukuoka,Kawasaki Frontale,0:0,1:1,1,1,2,D,75,"75,85"
+japan1,J1 League,Japan,2024,2024-05-06,04:00,2024-05-06T04:00:00Z,Verdy,Iwata,2:0,3:2,3,2,5,H,35,"35,41,55,66,99"
+japan1,J1 League,Japan,2024,2024-05-06,06:00,2024-05-06T06:00:00Z,Sanfrecce Hiroshima,Nagoya Grampus,1:2,2:3,2,3,5,A,2,"2,18,23,48,84"
+japan1,J1 League,Japan,2024,2024-05-06,08:00,2024-05-06T08:00:00Z,Urawa Reds,Yokohama F. Marinos,1:0,2:1,2,1,3,H,42,"42,66,86"
+japan1,J1 League,Japan,2024,2024-05-06,04:00,2024-05-06T04:00:00Z,Vissel Kobe,Albirex Niigata,2:0,3:2,3,2,5,H,15,"15,25,51,55,76"
+japan1,J1 League,Japan,2024,2024-05-06,07:00,2024-05-06T07:00:00Z,Shonan Bellmare,Sagan Tosu,1:1,2:1,2,1,3,H,13,"13,25,46"
+japan1,J1 League,Japan,2024,2024-05-06,05:00,2024-05-06T05:00:00Z,Kyoto,Machida,0:1,0:3,0,3,3,A,22,"22,64,75"
+japan1,J1 League,Japan,2024,2024-05-06,07:00,2024-05-06T07:00:00Z,Kashiwa Reysol,Kashima Antlers,0:1,1:2,1,2,3,A,4,"4,65,92"
+japan1,J1 League,Japan,2024,2024-05-06,05:00,2024-05-06T05:00:00Z,Hokkaido Consadole Sapporo,FC Tokyo,1:1,1:2,1,2,3,A,5,"5,27,65"
+japan1,J1 League,Japan,2024,2024-05-11,05:00,2024-05-11T05:00:00Z,Albirex Niigata,Urawa Reds,0:1,2:4,2,4,6,A,4,"4,65,69,75,87,102"
+japan1,J1 League,Japan,2024,2024-05-11,06:00,2024-05-11T06:00:00Z,Kawasaki Frontale,Hokkaido Consadole Sapporo,3:0,3:0,3,0,3,H,30,"30,43,48"
+japan1,J1 League,Japan,2024,2024-05-11,07:00,2024-05-11T07:00:00Z,Nagoya Grampus,Gamba Osaka,0:0,0:1,0,1,1,A,67,67
+japan1,J1 League,Japan,2024,2024-05-11,05:00,2024-05-11T05:00:00Z,Kyoto,Avispa Fukuoka,1:1,2:3,2,3,5,A,19,"19,21,49,52,53"
+japan1,J1 League,Japan,2024,2024-05-11,05:00,2024-05-11T05:00:00Z,Iwata,Sagan Tosu,0:1,0:3,0,3,3,A,46,"46,58,77"
+japan1,J1 League,Japan,2024,2024-05-11,08:00,2024-05-11T08:00:00Z,FC Tokyo,Kashiwa Reysol,3:1,3:3,3,3,6,D,2,"2,6,32,37,46,58"
+japan1,J1 League,Japan,2024,2024-05-11,07:00,2024-05-11T07:00:00Z,Cerezo Osaka,Vissel Kobe,0:2,1:4,1,4,5,A,38,"38,44,49,57,93"
+japan1,J1 League,Japan,2024,2024-05-11,06:00,2024-05-11T06:00:00Z,Shonan Bellmare,Machida,0:0,0:0,0,0,0,D,,
+japan1,J1 League,Japan,2024,2024-05-12,04:05,2024-05-12T04:05:00Z,Kashima Antlers,Verdy,2:0,3:3,3,3,6,D,5,"5,8,50,69,81,93"
+japan1,J1 League,Japan,2024,2024-05-15,10:00,2024-05-15T10:00:00Z,Sagan Tosu,Kawasaki Frontale,3:2,5:2,5,2,7,H,13,"13,26,37,44,47,48,75"
+japan1,J1 League,Japan,2024,2024-05-15,10:00,2024-05-15T10:00:00Z,Kashiwa Reysol,Shonan Bellmare,0:0,2:1,2,1,3,H,73,"73,77,91"
+japan1,J1 League,Japan,2024,2024-05-15,10:00,2024-05-15T10:00:00Z,Vissel Kobe,Avispa Fukuoka,0:0,1:0,1,0,1,H,72,72
+japan1,J1 League,Japan,2024,2024-05-15,10:00,2024-05-15T10:00:00Z,Verdy,Gamba Osaka,0:0,0:0,0,0,0,D,,
+japan1,J1 League,Japan,2024,2024-05-15,10:30,2024-05-15T10:30:00Z,Urawa Reds,Kyoto,1:0,3:0,3,0,3,H,42,"42,55,77"
+japan1,J1 League,Japan,2024,2024-05-15,10:00,2024-05-15T10:00:00Z,Sanfrecce Hiroshima,Kashima Antlers,0:2,1:3,1,3,4,A,5,"5,15,65,84"
+japan1,J1 League,Japan,2024,2024-05-15,10:00,2024-05-15T10:00:00Z,Nagoya Grampus,FC Tokyo,1:0,3:1,3,1,4,H,33,"33,66,71,78"
+japan1,J1 League,Japan,2024,2024-05-15,10:00,2024-05-15T10:00:00Z,Machida,Cerezo Osaka,0:0,2:1,2,1,3,H,70,"70,84,93"
+japan1,J1 League,Japan,2024,2024-05-15,10:00,2024-05-15T10:00:00Z,Hokkaido Consadole Sapporo,Iwata,1:0,1:0,1,0,1,H,25,25
+japan1,J1 League,Japan,2024,2024-05-15,10:00,2024-05-15T10:00:00Z,Albirex Niigata,Yokohama F. Marinos,0:1,3:1,3,1,4,H,25,"25,51,53,82"
+japan1,J1 League,Japan,2024,2024-05-18,07:00,2024-05-18T07:00:00Z,Avispa Fukuoka,Cerezo Osaka,0:2,0:3,0,3,3,A,9,"9,29,97"
+japan1,J1 League,Japan,2024,2024-05-18,10:00,2024-05-18T10:00:00Z,Sagan Tosu,Nagoya Grampus,0:1,0:2,0,2,2,A,6,"6,50"
+japan1,J1 League,Japan,2024,2024-05-19,05:00,2024-05-19T05:00:00Z,Iwata,Urawa Reds,0:0,1:1,1,1,2,D,68,"68,71"
+japan1,J1 League,Japan,2024,2024-05-19,06:00,2024-05-19T06:00:00Z,FC Tokyo,Yokohama F. Marinos,0:1,1:1,1,1,2,D,25,"25,55"
+japan1,J1 League,Japan,2024,2024-05-19,05:00,2024-05-19T05:00:00Z,Kyoto,Sanfrecce Hiroshima,0:3,0:5,0,5,5,A,9,"9,12,25,55,69"
+japan1,J1 League,Japan,2024,2024-05-19,07:00,2024-05-19T07:00:00Z,Kashiwa Reysol,Hokkaido Consadole Sapporo,1:0,2:1,2,1,3,H,20,"20,47,91"
+japan1,J1 League,Japan,2024,2024-05-19,06:00,2024-05-19T06:00:00Z,Kashima Antlers,Vissel Kobe,0:0,1:0,1,0,1,H,81,81
+japan1,J1 League,Japan,2024,2024-05-19,06:00,2024-05-19T06:00:00Z,Gamba Osaka,Kawasaki Frontale,1:1,3:1,3,1,4,H,26,"26,28,70,81"
+japan1,J1 League,Japan,2024,2024-05-19,07:00,2024-05-19T07:00:00Z,Shonan Bellmare,Albirex Niigata,1:1,2:1,2,1,3,H,30,"30,35,60"
+japan1,J1 League,Japan,2024,2024-05-19,05:00,2024-05-19T05:00:00Z,Machida,Verdy,2:0,5:0,5,0,5,H,11,"11,29,60,80,93"
+japan1,J1 League,Japan,2024,2024-05-25,07:00,2024-05-25T07:00:00Z,Albirex Niigata,Avispa Fukuoka,0:1,1:2,1,2,3,A,37,"37,85,93"
+japan1,J1 League,Japan,2024,2024-05-25,05:00,2024-05-25T05:00:00Z,Hokkaido Consadole Sapporo,Kashima Antlers,0:1,0:3,0,3,3,A,40,"40,55,87"
+japan1,J1 League,Japan,2024,2024-05-25,05:00,2024-05-25T05:00:00Z,Iwata,Shonan Bellmare,1:2,3:2,3,2,5,H,1,"1,29,50,82,86"
+japan1,J1 League,Japan,2024,2024-05-25,07:00,2024-05-25T07:00:00Z,Kawasaki Frontale,Kashiwa Reysol,1:0,1:1,1,1,2,D,30,"30,59"
+japan1,J1 League,Japan,2024,2024-05-26,06:00,2024-05-26T06:00:00Z,Nagoya Grampus,Kyoto,0:1,1:1,1,1,2,D,35,"35,75"
+japan1,J1 League,Japan,2024,2024-05-26,06:00,2024-05-26T06:00:00Z,Cerezo Osaka,Sanfrecce Hiroshima,0:0,1:1,1,1,2,D,53,"53,66"
+japan1,J1 League,Japan,2024,2024-05-26,05:00,2024-05-26T05:00:00Z,Vissel Kobe,Verdy,0:0,0:1,0,1,1,A,65,65
+japan1,J1 League,Japan,2024,2024-05-26,07:00,2024-05-26T07:00:00Z,Urawa Reds,Machida,0:0,1:2,1,2,3,A,52,"52,54,96"
+japan1,J1 League,Japan,2024,2024-05-26,06:00,2024-05-26T06:00:00Z,FC Tokyo,Gamba Osaka,0:0,0:1,0,1,1,A,85,85
+japan1,J1 League,Japan,2024,2024-05-29,10:00,2024-05-29T10:00:00Z,Yokohama F. Marinos,Kashiwa Reysol,2:0,4:0,4,0,4,H,11,"11,43,65,96"
+japan1,J1 League,Japan,2024,2024-05-31,10:00,2024-05-31T10:00:00Z,Sagan Tosu,FC Tokyo,0:1,0:1,0,1,1,A,11,11
+japan1,J1 League,Japan,2024,2024-06-01,06:00,2024-06-01T06:00:00Z,Shonan Bellmare,Gamba Osaka,0:1,1:2,1,2,3,A,29,"29,65,78"
+japan1,J1 League,Japan,2024,2024-06-01,06:00,2024-06-01T06:00:00Z,Kashima Antlers,Yokohama F. Marinos,0:1,3:2,3,2,5,H,10,"10,57,74,84,94"
+japan1,J1 League,Japan,2024,2024-06-01,06:00,2024-06-01T06:00:00Z,Machida,Albirex Niigata,1:2,1:3,1,3,4,A,24,"24,27,45,52"
+japan1,J1 League,Japan,2024,2024-06-01,10:00,2024-06-01T10:00:00Z,Kyoto,Cerezo Osaka,0:1,1:1,1,1,2,D,33,"33,55"
+japan1,J1 League,Japan,2024,2024-06-01,07:00,2024-06-01T07:00:00Z,Urawa Reds,Vissel Kobe,0:1,1:1,1,1,2,D,15,"15,61"
+japan1,J1 League,Japan,2024,2024-06-01,05:00,2024-06-01T05:00:00Z,Sanfrecce Hiroshima,Iwata,1:0,2:0,2,0,2,H,38,"38,60"
+japan1,J1 League,Japan,2024,2024-06-02,08:00,2024-06-02T08:00:00Z,Kawasaki Frontale,Nagoya Grampus,2:0,2:1,2,1,3,H,6,"6,18,89"
+japan1,J1 League,Japan,2024,2024-06-02,10:00,2024-06-02T10:00:00Z,Kashiwa Reysol,Avispa Fukuoka,0:2,0:2,0,2,2,A,26,"26,39"
+japan1,J1 League,Japan,2024,2024-06-02,04:05,2024-06-02T04:05:00Z,Verdy,Hokkaido Consadole Sapporo,3:1,5:3,5,3,8,H,10,"10,20,32,43,46,59,78,94"
+japan1,J1 League,Japan,2024,2024-06-15,09:30,2024-06-15T09:30:00Z,Sanfrecce Hiroshima,Verdy,1:0,4:1,4,1,5,H,2,"2,47,62,82,95"
+japan1,J1 League,Japan,2024,2024-06-15,07:00,2024-06-15T07:00:00Z,Yokohama F. Marinos,Machida,1:1,1:3,1,3,4,A,14,"14,43,57,61"
+japan1,J1 League,Japan,2024,2024-06-15,10:00,2024-06-15T10:00:00Z,Cerezo Osaka,Urawa Reds,1:0,2:1,2,1,3,H,42,"42,49,77"
+japan1,J1 League,Japan,2024,2024-06-15,10:00,2024-06-15T10:00:00Z,Kyoto,Hokkaido Consadole Sapporo,2:0,2:0,2,0,2,H,18,"18,20"
+japan1,J1 League,Japan,2024,2024-06-16,09:00,2024-06-16T09:00:00Z,Nagoya Grampus,Shonan Bellmare,1:0,1:1,1,1,2,D,33,"33,60"
+japan1,J1 League,Japan,2024,2024-06-16,05:00,2024-06-16T05:00:00Z,Vissel Kobe,Kawasaki Frontale,1:0,1:0,1,0,1,H,43,43
+japan1,J1 League,Japan,2024,2024-06-16,06:30,2024-06-16T06:30:00Z,Avispa Fukuoka,Sagan Tosu,1:0,2:0,2,0,2,H,45,"45,65"
+japan1,J1 League,Japan,2024,2024-06-16,09:00,2024-06-16T09:00:00Z,FC Tokyo,Iwata,0:1,1:1,1,1,2,D,21,"21,84"
+japan1,J1 League,Japan,2024,2024-06-16,09:00,2024-06-16T09:00:00Z,Gamba Osaka,Kashiwa Reysol,2:0,2:1,2,1,3,H,15,"15,26,79"
+japan1,J1 League,Japan,2024,2024-06-16,09:00,2024-06-16T09:00:00Z,Kashima Antlers,Albirex Niigata,0:1,1:1,1,1,2,D,43,"43,50"
+japan1,J1 League,Japan,2024,2024-06-19,10:00,2024-06-19T10:00:00Z,Yokohama F. Marinos,Sanfrecce Hiroshima,1:1,3:2,3,2,5,H,2,"2,27,77,87,90"
+japan1,J1 League,Japan,2024,2024-06-22,10:00,2024-06-22T10:00:00Z,Kashiwa Reysol,Sanfrecce Hiroshima,0:1,0:1,0,1,1,A,33,33
+japan1,J1 League,Japan,2024,2024-06-22,10:00,2024-06-22T10:00:00Z,Sagan Tosu,Kyoto,0:0,3:0,3,0,3,H,58,"58,60,76"
+japan1,J1 League,Japan,2024,2024-06-22,10:00,2024-06-22T10:00:00Z,Shonan Bellmare,FC Tokyo,0:0,0:1,0,1,1,A,79,79
+japan1,J1 League,Japan,2024,2024-06-22,10:00,2024-06-22T10:00:00Z,Urawa Reds,Kashima Antlers,0:2,2:2,2,2,4,D,3,"3,42,77,92"
+japan1,J1 League,Japan,2024,2024-06-22,09:00,2024-06-22T09:00:00Z,Verdy,Nagoya Grampus,0:0,1:0,1,0,1,H,52,52
+japan1,J1 League,Japan,2024,2024-06-22,06:00,2024-06-22T06:00:00Z,Machida,Avispa Fukuoka,0:0,0:0,0,0,0,D,,
+japan1,J1 League,Japan,2024,2024-06-22,09:30,2024-06-22T09:30:00Z,Iwata,Cerezo Osaka,0:0,1:1,1,1,2,D,53,"53,76"
+japan1,J1 League,Japan,2024,2024-06-22,09:00,2024-06-22T09:00:00Z,Albirex Niigata,Kawasaki Frontale,0:1,2:2,2,2,4,D,17,"17,61,97,101"
+japan1,J1 League,Japan,2024,2024-06-22,09:30,2024-06-22T09:30:00Z,Gamba Osaka,Vissel Kobe,0:0,2:1,2,1,3,H,70,"70,85,91"
+japan1,J1 League,Japan,2024,2024-06-23,05:00,2024-06-23T05:00:00Z,Hokkaido Consadole Sapporo,Yokohama F. Marinos,0:0,0:1,0,1,1,A,63,63
+japan1,J1 League,Japan,2024,2024-06-26,10:00,2024-06-26T10:00:00Z,Kawasaki Frontale,Shonan Bellmare,0:0,1:1,1,1,2,D,62,"62,78"
+japan1,J1 League,Japan,2024,2024-06-26,10:00,2024-06-26T10:00:00Z,Nagoya Grampus,Urawa Reds,0:1,0:1,0,1,1,A,7,7
+japan1,J1 League,Japan,2024,2024-06-26,10:00,2024-06-26T10:00:00Z,Sanfrecce Hiroshima,Albirex Niigata,1:1,1:1,1,1,2,D,11,"11,27"
+japan1,J1 League,Japan,2024,2024-06-26,10:00,2024-06-26T10:00:00Z,Vissel Kobe,Machida,0:0,0:0,0,0,0,D,,
+japan1,J1 League,Japan,2024,2024-06-26,10:00,2024-06-26T10:00:00Z,Iwata,Verdy,0:0,3:0,3,0,3,H,51,"51,61,95"
+japan1,J1 League,Japan,2024,2024-06-26,10:00,2024-06-26T10:00:00Z,FC Tokyo,Hokkaido Consadole Sapporo,0:0,1:0,1,0,1,H,84,84
+japan1,J1 League,Japan,2024,2024-06-26,10:00,2024-06-26T10:00:00Z,Cerezo Osaka,Sagan Tosu,1:0,1:0,1,0,1,H,8,8
+japan1,J1 League,Japan,2024,2024-06-26,10:00,2024-06-26T10:00:00Z,Avispa Fukuoka,Yokohama F. Marinos,1:0,2:1,2,1,3,H,20,"20,70,83"
+japan1,J1 League,Japan,2024,2024-06-26,10:00,2024-06-26T10:00:00Z,Kashima Antlers,Gamba Osaka,0:0,0:0,0,0,0,D,,
+japan1,J1 League,Japan,2024,2024-06-26,10:00,2024-06-26T10:00:00Z,Kyoto,Kashiwa Reysol,1:1,2:2,2,2,4,D,36,"36,42,47,97"
+japan1,J1 League,Japan,2024,2024-06-29,05:00,2024-06-29T05:00:00Z,Hokkaido Consadole Sapporo,Albirex Niigata,0:0,0:1,0,1,1,A,52,52
+japan1,J1 League,Japan,2024,2024-06-29,10:00,2024-06-29T10:00:00Z,Kawasaki Frontale,Sanfrecce Hiroshima,1:0,1:1,1,1,2,D,23,"23,88"
+japan1,J1 League,Japan,2024,2024-06-29,10:00,2024-06-29T10:00:00Z,Yokohama F. Marinos,Verdy,1:2,1:2,1,2,3,A,12,"12,22,50"
+japan1,J1 League,Japan,2024,2024-06-30,10:00,2024-06-30T10:00:00Z,Sagan Tosu,Kashiwa Reysol,1:0,1:4,1,4,5,A,37,"37,62,64,72,90"
+japan1,J1 League,Japan,2024,2024-06-30,10:00,2024-06-30T10:00:00Z,Shonan Bellmare,Kyoto,0:1,0:1,0,1,1,A,24,24
+japan1,J1 League,Japan,2024,2024-06-30,09:00,2024-06-30T09:00:00Z,Gamba Osaka,Machida,1:1,1:3,1,3,4,A,9,"9,47,61,69"
+japan1,J1 League,Japan,2024,2024-06-30,09:30,2024-06-30T09:30:00Z,FC Tokyo,Avispa Fukuoka,0:0,0:1,0,1,1,A,66,66
+japan1,J1 League,Japan,2024,2024-06-30,09:00,2024-06-30T09:00:00Z,Cerezo Osaka,Nagoya Grampus,1:0,2:1,2,1,3,H,26,"26,65,76"
+japan1,J1 League,Japan,2024,2024-06-30,10:00,2024-06-30T10:00:00Z,Vissel Kobe,Kashima Antlers,2:1,3:1,3,1,4,H,8,"8,18,38,62"
+japan1,J1 League,Japan,2024,2024-06-30,09:30,2024-06-30T09:30:00Z,Urawa Reds,Iwata,1:0,3:0,3,0,3,H,21,"21,52,74"
+japan1,J1 League,Japan,2024,2024-07-03,10:00,2024-07-03T10:00:00Z,Yokohama F. Marinos,Sagan Tosu,0:0,0:1,0,1,1,A,54,54
+japan1,J1 League,Japan,2024,2024-07-05,10:03,2024-07-05T10:03:00Z,Sanfrecce Hiroshima,Vissel Kobe,1:1,1:3,1,3,4,A,11,"11,17,52,71"
+japan1,J1 League,Japan,2024,2024-07-06,10:00,2024-07-06T10:00:00Z,Gamba Osaka,Yokohama F. Marinos,2:0,4:0,4,0,4,H,4,"4,48,70,88"
+japan1,J1 League,Japan,2024,2024-07-06,09:30,2024-07-06T09:30:00Z,Urawa Reds,Shonan Bellmare,0:1,2:3,2,3,5,A,32,"32,62,74,90,92"
+japan1,J1 League,Japan,2024,2024-07-06,09:00,2024-07-06T09:00:00Z,Machida,Nagoya Grampus,1:0,1:0,1,0,1,H,30,30
+japan1,J1 League,Japan,2024,2024-07-06,10:00,2024-07-06T10:00:00Z,Kashiwa Reysol,FC Tokyo,2:1,3:2,3,2,5,H,2,"2,14,32,86,94"
+japan1,J1 League,Japan,2024,2024-07-06,09:00,2024-07-06T09:00:00Z,Kashima Antlers,Hokkaido Consadole Sapporo,0:0,2:0,2,0,2,H,61,"61,66"
+japan1,J1 League,Japan,2024,2024-07-06,09:30,2024-07-06T09:30:00Z,Iwata,Kawasaki Frontale,1:0,2:2,2,2,4,D,20,"20,51,80,92"
+japan1,J1 League,Japan,2024,2024-07-06,09:30,2024-07-06T09:30:00Z,Albirex Niigata,Sagan Tosu,1:2,3:4,3,4,7,A,13,"13,17,32,51,53,61,84"
+japan1,J1 League,Japan,2024,2024-07-06,09:00,2024-07-06T09:00:00Z,Verdy,Cerezo Osaka,0:0,1:1,1,1,2,D,49,"49,76"
+japan1,J1 League,Japan,2024,2024-07-07,10:00,2024-07-07T10:00:00Z,Avispa Fukuoka,Kyoto,0:0,1:2,1,2,3,A,47,"47,93,99"
+japan1,J1 League,Japan,2024,2024-07-13,05:00,2024-07-13T05:00:00Z,Hokkaido Consadole Sapporo,Vissel Kobe,1:0,1:1,1,1,2,D,39,"39,48"
+japan1,J1 League,Japan,2024,2024-07-13,10:00,2024-07-13T10:00:00Z,FC Tokyo,Albirex Niigata,1:0,2:0,2,0,2,H,6,"6,78"
+japan1,J1 League,Japan,2024,2024-07-14,09:00,2024-07-14T09:00:00Z,Verdy,Machida,0:1,0:1,0,1,1,A,6,6
+japan1,J1 League,Japan,2024,2024-07-14,10:00,2024-07-14T10:00:00Z,Shonan Bellmare,Iwata,3:0,5:0,5,0,5,H,22,"22,38,44,52,75"
+japan1,J1 League,Japan,2024,2024-07-14,09:30,2024-07-14T09:30:00Z,Sanfrecce Hiroshima,Avispa Fukuoka,0:0,1:0,1,0,1,H,60,60
+japan1,J1 League,Japan,2024,2024-07-14,10:00,2024-07-14T10:00:00Z,Sagan Tosu,Gamba Osaka,0:1,0:2,0,2,2,A,19,"19,84"
+japan1,J1 League,Japan,2024,2024-07-14,09:00,2024-07-14T09:00:00Z,Nagoya Grampus,Kashiwa Reysol,0:1,2:1,2,1,3,H,7,"7,54,56"
+japan1,J1 League,Japan,2024,2024-07-14,09:30,2024-07-14T09:30:00Z,Kyoto,Urawa Reds,0:0,0:0,0,0,0,D,,
+japan1,J1 League,Japan,2024,2024-07-14,10:30,2024-07-14T10:30:00Z,Yokohama F. Marinos,Kashima Antlers,1:1,4:1,4,1,5,H,29,"29,48,52,71,96"
+japan1,J1 League,Japan,2024,2024-07-14,10:00,2024-07-14T10:00:00Z,Kawasaki Frontale,Cerezo Osaka,1:0,1:1,1,1,2,D,36,"36,77"
+japan1,J1 League,Japan,2024,2024-07-20,10:00,2024-07-20T10:00:00Z,Iwata,Kyoto,1:0,1:2,1,2,3,A,39,"39,79,82"
+japan1,J1 League,Japan,2024,2024-07-20,10:00,2024-07-20T10:00:00Z,Vissel Kobe,Nagoya Grampus,1:1,3:3,3,3,6,D,22,"22,33,54,90,93,100"
+japan1,J1 League,Japan,2024,2024-07-20,10:00,2024-07-20T10:00:00Z,Urawa Reds,Hokkaido Consadole Sapporo,0:2,3:4,3,4,7,A,37,"37,47,51,57,77,81,90"
+japan1,J1 League,Japan,2024,2024-07-20,09:00,2024-07-20T09:00:00Z,Machida,Yokohama F. Marinos,0:2,1:2,1,2,3,A,33,"33,43,85"
+japan1,J1 League,Japan,2024,2024-07-20,10:00,2024-07-20T10:00:00Z,Gamba Osaka,Shonan Bellmare,0:0,0:1,0,1,1,A,83,83
+japan1,J1 League,Japan,2024,2024-07-20,10:00,2024-07-20T10:00:00Z,Cerezo Osaka,Albirex Niigata,0:1,1:2,1,2,3,A,36,"36,47,100"
+japan1,J1 League,Japan,2024,2024-07-20,10:00,2024-07-20T10:00:00Z,Avispa Fukuoka,Verdy,0:1,0:1,0,1,1,A,38,38
+japan1,J1 League,Japan,2024,2024-07-20,09:00,2024-07-20T09:00:00Z,Kashima Antlers,FC Tokyo,1:1,2:1,2,1,3,H,30,"30,41,47"
+japan1,J1 League,Japan,2024,2024-07-20,10:00,2024-07-20T10:00:00Z,Kashiwa Reysol,Kawasaki Frontale,1:2,2:3,2,3,5,A,4,"4,10,12,67,79"
+japan1,J1 League,Japan,2024,2024-07-21,10:00,2024-07-21T10:00:00Z,Sagan Tosu,Sanfrecce Hiroshima,0:1,1:4,1,4,5,A,21,"21,46,71,87,95"
+japan1,J1 League,Japan,2024,2024-08-07,10:00,2024-08-07T10:00:00Z,Shonan Bellmare,Avispa Fukuoka,0:0,1:1,1,1,2,D,61,"61,94"
+japan1,J1 League,Japan,2024,2024-08-07,10:00,2024-08-07T10:00:00Z,Verdy,Sanfrecce Hiroshima,0:0,0:1,0,1,1,A,78,78
+japan1,J1 League,Japan,2024,2024-08-07,10:00,2024-08-07T10:00:00Z,Kyoto,Nagoya Grampus,0:2,3:2,3,2,5,H,5,"5,19,59,71,79"
+japan1,J1 League,Japan,2024,2024-08-07,10:30,2024-08-07T10:30:00Z,Yokohama F. Marinos,Hokkaido Consadole Sapporo,2:1,3:2,3,2,5,H,4,"4,13,31,51,58"
+japan1,J1 League,Japan,2024,2024-08-07,10:00,2024-08-07T10:00:00Z,Cerezo Osaka,Machida,0:0,0:0,0,0,0,D,,
+japan1,J1 League,Japan,2024,2024-08-07,10:00,2024-08-07T10:00:00Z,Albirex Niigata,Iwata,2:0,2:2,2,2,4,D,14,"14,27,66,91"
+japan1,J1 League,Japan,2024,2024-08-07,10:00,2024-08-07T10:00:00Z,Kawasaki Frontale,Vissel Kobe,0:0,3:0,3,0,3,H,57,"57,71,85"
+japan1,J1 League,Japan,2024,2024-08-07,10:00,2024-08-07T10:00:00Z,Kashima Antlers,Sagan Tosu,1:0,3:0,3,0,3,H,18,"18,53,79"
+japan1,J1 League,Japan,2024,2024-08-07,10:00,2024-08-07T10:00:00Z,Gamba Osaka,FC Tokyo,0:0,0:0,0,0,0,D,,
+japan1,J1 League,Japan,2024,2024-08-10,05:00,2024-08-10T05:00:00Z,Hokkaido Consadole Sapporo,Avispa Fukuoka,0:1,2:2,2,2,4,D,14,"14,65,96,99"
+japan1,J1 League,Japan,2024,2024-08-11,10:00,2024-08-11T10:00:00Z,Nagoya Grampus,Verdy,1:0,1:0,1,0,1,H,7,7
+japan1,J1 League,Japan,2024,2024-08-11,10:30,2024-08-11T10:30:00Z,Yokohama F. Marinos,Vissel Kobe,1:1,1:2,1,2,3,A,42,"42,48,65"
+japan1,J1 League,Japan,2024,2024-08-11,09:00,2024-08-11T09:00:00Z,Machida,Shonan Bellmare,0:0,0:1,0,1,1,A,48,48
+japan1,J1 League,Japan,2024,2024-08-11,10:00,2024-08-11T10:00:00Z,Kashiwa Reysol,Gamba Osaka,0:0,0:0,0,0,0,D,,
+japan1,J1 League,Japan,2024,2024-08-11,10:00,2024-08-11T10:00:00Z,Iwata,Kashima Antlers,0:1,2:1,2,1,3,H,38,"38,77,89"
+japan1,J1 League,Japan,2024,2024-08-11,10:00,2024-08-11T10:00:00Z,FC Tokyo,Kawasaki Frontale,0:2,0:3,0,3,3,A,15,"15,20,72"
+japan1,J1 League,Japan,2024,2024-08-11,10:00,2024-08-11T10:00:00Z,Sagan Tosu,Urawa Reds,0:0,1:1,1,1,2,D,73,"73,84"
+japan1,J1 League,Japan,2024,2024-08-11,09:30,2024-08-11T09:30:00Z,Sanfrecce Hiroshima,Cerezo Osaka,0:0,2:0,2,0,2,H,78,"78,85"
+japan1,J1 League,Japan,2024,2024-08-12,10:00,2024-08-12T10:00:00Z,Albirex Niigata,Kyoto,1:0,2:0,2,0,2,H,25,"25,70"
+japan1,J1 League,Japan,2024,2024-08-16,10:30,2024-08-16T10:30:00Z,Hokkaido Consadole Sapporo,Sagan Tosu,3:0,5:3,5,3,8,H,10,"10,11,16,57,60,70,77,89"
+japan1,J1 League,Japan,2024,2024-08-17,10:00,2024-08-17T10:00:00Z,Cerezo Osaka,Kyoto,1:3,3:5,3,5,8,A,12,"12,17,28,45,56,64,79,96"
+japan1,J1 League,Japan,2024,2024-08-17,10:30,2024-08-17T10:30:00Z,Avispa Fukuoka,Albirex Niigata,0:0,0:1,0,1,1,A,49,49
+japan1,J1 League,Japan,2024,2024-08-17,09:00,2024-08-17T09:00:00Z,Kashima Antlers,Urawa Reds,0:0,0:0,0,0,0,D,,
+japan1,J1 League,Japan,2024,2024-08-17,10:00,2024-08-17T10:00:00Z,FC Tokyo,Verdy,0:0,0:0,0,0,0,D,,
+japan1,J1 League,Japan,2024,2024-08-17,10:00,2024-08-17T10:00:00Z,Nagoya Grampus,Sanfrecce Hiroshima,0:0,1:2,1,2,3,A,48,"48,55,88"
+japan1,J1 League,Japan,2024,2024-08-17,10:00,2024-08-17T10:00:00Z,Shonan Bellmare,Kashiwa Reysol,0:0,1:2,1,2,3,A,53,"53,76,99"
+japan1,J1 League,Japan,2024,2024-08-17,10:00,2024-08-17T10:00:00Z,Vissel Kobe,Gamba Osaka,1:0,2:2,2,2,4,D,48,"48,56,84,95"
+japan1,J1 League,Japan,2024,2024-08-17,09:00,2024-08-17T09:00:00Z,Machida,Iwata,3:0,4:0,4,0,4,H,4,"4,29,47,58"
+japan1,J1 League,Japan,2024,2024-08-17,10:00,2024-08-17T10:00:00Z,Kawasaki Frontale,Yokohama F. Marinos,0:0,1:3,1,3,4,A,58,"58,60,79,89"
+japan1,J1 League,Japan,2024,2024-08-24,10:00,2024-08-24T10:00:00Z,Yokohama F. Marinos,Cerezo Osaka,0:0,4:0,4,0,4,H,49,"49,73,83,95"
+japan1,J1 League,Japan,2024,2024-08-24,09:30,2024-08-24T09:30:00Z,Gamba Osaka,Avispa Fukuoka,1:2,2:2,2,2,4,D,22,"22,27,32,48"
+japan1,J1 League,Japan,2024,2024-08-24,10:00,2024-08-24T10:00:00Z,Kyoto,FC Tokyo,2:0,3:0,3,0,3,H,2,"2,36,50"
+japan1,J1 League,Japan,2024,2024-08-24,10:00,2024-08-24T10:00:00Z,Shonan Bellmare,Nagoya Grampus,0:1,0:1,0,1,1,A,7,7
+japan1,J1 League,Japan,2024,2024-08-25,09:00,2024-08-25T09:00:00Z,Verdy,Kashima Antlers,0:0,2:1,2,1,3,H,63,"63,75,90"
+japan1,J1 League,Japan,2024,2024-08-25,09:30,2024-08-25T09:30:00Z,Sanfrecce Hiroshima,Kashiwa Reysol,1:0,2:0,2,0,2,H,38,"38,65"
+japan1,J1 League,Japan,2024,2024-08-25,10:00,2024-08-25T10:00:00Z,Albirex Niigata,Machida,0:0,0:0,0,0,0,D,,
+japan1,J1 League,Japan,2024,2024-08-25,10:00,2024-08-25T10:00:00Z,Iwata,Hokkaido Consadole Sapporo,0:1,0:2,0,2,2,A,9,"9,89"
+japan1,J1 League,Japan,2024,2024-08-25,10:00,2024-08-25T10:00:00Z,Vissel Kobe,Sagan Tosu,1:0,2:0,2,0,2,H,33,"33,59"
+japan1,J1 League,Japan,2024,2024-08-31,09:00,2024-08-31T09:00:00Z,Machida,Urawa Reds,0:1,2:2,2,2,4,D,37,"37,49,87,98"
+japan1,J1 League,Japan,2024,2024-08-31,10:00,2024-08-31T10:00:00Z,Sagan Tosu,Shonan Bellmare,0:1,1:2,1,2,3,A,31,"31,84,87"
+japan1,J1 League,Japan,2024,2024-08-31,10:00,2024-08-31T10:00:00Z,Kashiwa Reysol,Verdy,2:2,2:3,2,3,5,A,8,"8,15,30,46,55"
+japan1,J1 League,Japan,2024,2024-08-31,09:30,2024-08-31T09:30:00Z,Sanfrecce Hiroshima,FC Tokyo,2:0,3:2,3,2,5,H,5,"5,32,63,79,91"
+japan1,J1 League,Japan,2024,2024-09-01,10:00,2024-09-01T10:00:00Z,Avispa Fukuoka,Vissel Kobe,0:1,0:2,0,2,2,A,46,"46,82"
+japan1,J1 League,Japan,2024,2024-09-01,05:00,2024-09-01T05:00:00Z,Hokkaido Consadole Sapporo,Kawasaki Frontale,0:0,2:0,2,0,2,H,71,"71,80"
+japan1,J1 League,Japan,2024,2024-09-13,10:00,2024-09-13T10:00:00Z,Yokohama F. Marinos,Kyoto,1:1,1:2,1,2,3,A,23,"23,38,53"
+japan1,J1 League,Japan,2024,2024-09-13,10:00,2024-09-13T10:00:00Z,Vissel Kobe,Cerezo Osaka,2:0,2:1,2,1,3,H,2,"2,11,51"
+japan1,J1 League,Japan,2024,2024-09-13,10:00,2024-09-13T10:00:00Z,Kawasaki Frontale,Sagan Tosu,1:0,3:2,3,2,5,H,11,"11,51,61,91,100"
+japan1,J1 League,Japan,2024,2024-09-14,10:00,2024-09-14T10:00:00Z,Gamba Osaka,Urawa Reds,0:0,0:1,0,1,1,A,49,49
+japan1,J1 League,Japan,2024,2024-09-14,09:00,2024-09-14T09:00:00Z,Avispa Fukuoka,Machida,0:0,0:3,0,3,3,A,51,"51,56,69"
+japan1,J1 League,Japan,2024,2024-09-14,10:00,2024-09-14T10:00:00Z,FC Tokyo,Nagoya Grampus,2:0,4:1,4,1,5,H,13,"13,31,65,81,85"
+japan1,J1 League,Japan,2024,2024-09-14,10:00,2024-09-14T10:00:00Z,Albirex Niigata,Shonan Bellmare,2:0,3:1,3,1,4,H,8,"8,32,75,93"
+japan1,J1 League,Japan,2024,2024-09-14,09:00,2024-09-14T09:00:00Z,Kashima Antlers,Sanfrecce Hiroshima,1:2,2:2,2,2,4,D,17,"17,19,36,82"
+japan1,J1 League,Japan,2024,2024-09-14,10:00,2024-09-14T10:00:00Z,Kashiwa Reysol,Iwata,0:2,0:2,0,2,2,A,5,"5,26"
+japan1,J1 League,Japan,2024,2024-09-14,05:00,2024-09-14T05:00:00Z,Hokkaido Consadole Sapporo,Verdy,0:0,0:2,0,2,2,A,54,"54,97"
+japan1,J1 League,Japan,2024,2024-09-18,10:00,2024-09-18T10:00:00Z,Nagoya Grampus,Albirex Niigata,2:0,3:0,3,0,3,H,15,"15,44,78"
+japan1,J1 League,Japan,2024,2024-09-21,10:00,2024-09-21T10:00:00Z,Machida,Hokkaido Consadole Sapporo,0:0,0:0,0,0,0,D,,
+japan1,J1 League,Japan,2024,2024-09-21,10:00,2024-09-21T10:00:00Z,Iwata,Avispa Fukuoka,0:0,0:0,0,0,0,D,,
+japan1,J1 League,Japan,2024,2024-09-21,10:00,2024-09-21T10:00:00Z,Urawa Reds,FC Tokyo,0:2,0:2,0,2,2,A,9,"9,17"
+japan1,J1 League,Japan,2024,2024-09-21,09:00,2024-09-21T09:00:00Z,Kashima Antlers,Kashiwa Reysol,0:0,0:0,0,0,0,D,,
+japan1,J1 League,Japan,2024,2024-09-22,10:00,2024-09-22T10:00:00Z,Kyoto,Gamba Osaka,1:1,2:2,2,2,4,D,20,"20,27,60,87"
+japan1,J1 League,Japan,2024,2024-09-22,07:00,2024-09-22T07:00:00Z,Nagoya Grampus,Kawasaki Frontale,1:0,2:0,2,0,2,H,34,"34,67"
+japan1,J1 League,Japan,2024,2024-09-22,09:30,2024-09-22T09:30:00Z,Sanfrecce Hiroshima,Yokohama F. Marinos,3:2,6:2,6,2,8,H,3,"3,19,22,40,46,48,83,92"
+japan1,J1 League,Japan,2024,2024-09-22,10:00,2024-09-22T10:00:00Z,Shonan Bellmare,Cerezo Osaka,1:2,1:2,1,2,3,A,12,"12,21,24"
+japan1,J1 League,Japan,2024,2024-09-22,09:00,2024-09-22T09:00:00Z,Verdy,Sagan Tosu,1:0,2:0,2,0,2,H,19,"19,81"
+japan1,J1 League,Japan,2024,2024-09-22,09:00,2024-09-22T09:00:00Z,Albirex Niigata,Vissel Kobe,2:1,2:3,2,3,5,A,15,"15,31,36,73,96"
+japan1,J1 League,Japan,2024,2024-09-27,10:00,2024-09-27T10:00:00Z,Kawasaki Frontale,Albirex Niigata,2:0,5:1,5,1,6,H,14,"14,18,63,65,73,86"
+japan1,J1 League,Japan,2024,2024-09-28,04:00,2024-09-28T04:00:00Z,Hokkaido Consadole Sapporo,Kyoto,1:0,2:0,2,0,2,H,42,"42,76"
+japan1,J1 League,Japan,2024,2024-09-28,08:00,2024-09-28T08:00:00Z,Yokohama F. Marinos,FC Tokyo,1:1,1:3,1,3,4,A,5,"5,19,60,89"
+japan1,J1 League,Japan,2024,2024-09-28,10:00,2024-09-28T10:00:00Z,Vissel Kobe,Urawa Reds,1:0,1:0,1,0,1,H,16,16
+japan1,J1 League,Japan,2024,2024-09-28,07:00,2024-09-28T07:00:00Z,Nagoya Grampus,Iwata,0:0,2:0,2,0,2,H,52,"52,94"
+japan1,J1 League,Japan,2024,2024-09-28,08:00,2024-09-28T08:00:00Z,Gamba Osaka,Verdy,0:0,1:1,1,1,2,D,74,"74,94"
+japan1,J1 League,Japan,2024,2024-09-28,09:00,2024-09-28T09:00:00Z,Cerezo Osaka,Kashiwa Reysol,0:0,0:0,0,0,0,D,,
+japan1,J1 League,Japan,2024,2024-09-28,10:00,2024-09-28T10:00:00Z,Sagan Tosu,Avispa Fukuoka,0:0,0:0,0,0,0,D,,
+japan1,J1 League,Japan,2024,2024-09-28,10:00,2024-09-28T10:00:00Z,Shonan Bellmare,Kashima Antlers,1:2,3:2,3,2,5,H,22,"22,27,48,65,67"
+japan1,J1 League,Japan,2024,2024-09-28,10:00,2024-09-28T10:00:00Z,Sanfrecce Hiroshima,Machida,2:0,2:0,2,0,2,H,3,"3,23"
+japan1,J1 League,Japan,2024,2024-10-02,10:00,2024-10-02T10:00:00Z,Cerezo Osaka,Gamba Osaka,0:0,1:0,1,0,1,H,48,48
+japan1,J1 League,Japan,2024,2024-10-04,10:00,2024-10-04T10:00:00Z,Avispa Fukuoka,Nagoya Grampus,0:0,1:0,1,0,1,H,88,88
+japan1,J1 League,Japan,2024,2024-10-05,07:00,2024-10-05T07:00:00Z,Urawa Reds,Cerezo Osaka,0:1,0:1,0,1,1,A,17,17
+japan1,J1 League,Japan,2024,2024-10-05,05:00,2024-10-05T05:00:00Z,Albirex Niigata,Kashima Antlers,0:3,0:4,0,4,4,A,12,"12,15,47,53"
+japan1,J1 League,Japan,2024,2024-10-05,06:00,2024-10-05T06:00:00Z,FC Tokyo,Sagan Tosu,0:0,1:1,1,1,2,D,73,"73,82"
+japan1,J1 League,Japan,2024,2024-10-05,08:30,2024-10-05T08:30:00Z,Gamba Osaka,Hokkaido Consadole Sapporo,0:1,2:1,2,1,3,H,8,"8,94,98"
+japan1,J1 League,Japan,2024,2024-10-05,07:00,2024-10-05T07:00:00Z,Kashiwa Reysol,Yokohama F. Marinos,1:0,1:0,1,0,1,H,9,9
+japan1,J1 League,Japan,2024,2024-10-05,06:00,2024-10-05T06:00:00Z,Machida,Kawasaki Frontale,1:2,1:4,1,4,5,A,13,"13,28,38,50,71"
+japan1,J1 League,Japan,2024,2024-10-06,07:00,2024-10-06T07:00:00Z,Verdy,Shonan Bellmare,0:1,0:2,0,2,2,A,32,"32,51"
+japan1,J1 League,Japan,2024,2024-10-06,07:00,2024-10-06T07:00:00Z,Iwata,Sanfrecce Hiroshima,0:1,1:2,1,2,3,A,41,"41,52,78"
+japan1,J1 League,Japan,2024,2024-10-06,05:00,2024-10-06T05:00:00Z,Kyoto,Vissel Kobe,0:2,2:3,2,3,5,A,17,"17,47,51,59,83"
+japan1,J1 League,Japan,2024,2024-10-18,10:00,2024-10-18T10:00:00Z,Kawasaki Frontale,Gamba Osaka,0:1,1:1,1,1,2,D,7,"7,81"
+japan1,J1 League,Japan,2024,2024-10-18,10:00,2024-10-18T10:00:00Z,Vissel Kobe,FC Tokyo,0:1,0:2,0,2,2,A,24,"24,54"
+japan1,J1 League,Japan,2024,2024-10-18,10:33,2024-10-18T10:33:00Z,Yokohama F. Marinos,Albirex Niigata,0:0,0:0,0,0,0,D,,
+japan1,J1 League,Japan,2024,2024-10-19,08:00,2024-10-19T08:00:00Z,Verdy,Urawa Reds,0:1,2:1,2,1,3,H,27,"27,59,76"
+japan1,J1 League,Japan,2024,2024-10-19,06:00,2024-10-19T06:00:00Z,Shonan Bellmare,Sanfrecce Hiroshima,0:1,2:1,2,1,3,H,28,"28,48,92"
+japan1,J1 League,Japan,2024,2024-10-19,05:00,2024-10-19T05:00:00Z,Kashima Antlers,Avispa Fukuoka,0:0,0:0,0,0,0,D,,
+japan1,J1 League,Japan,2024,2024-10-19,06:00,2024-10-19T06:00:00Z,Cerezo Osaka,Iwata,0:1,1:2,1,2,3,A,5,"5,71,88"
+japan1,J1 League,Japan,2024,2024-10-19,05:00,2024-10-19T05:00:00Z,Kashiwa Reysol,Machida,0:0,1:1,1,1,2,D,63,"63,95"
+japan1,J1 League,Japan,2024,2024-10-19,05:00,2024-10-19T05:00:00Z,Kyoto,Sagan Tosu,0:0,2:0,2,0,2,H,65,"65,89"
+japan1,J1 League,Japan,2024,2024-10-19,05:00,2024-10-19T05:00:00Z,Nagoya Grampus,Hokkaido Consadole Sapporo,0:1,0:2,0,2,2,A,35,"35,88"
+japan1,J1 League,Japan,2024,2024-10-23,10:30,2024-10-23T10:30:00Z,Urawa Reds,Kashiwa Reysol,0:0,1:0,1,0,1,H,100,100
+japan1,J1 League,Japan,2024,2024-10-23,10:00,2024-10-23T10:00:00Z,Albirex Niigata,Verdy,0:0,0:2,0,2,2,A,49,"49,87"
+japan1,J1 League,Japan,2024,2024-10-23,10:00,2024-10-23T10:00:00Z,Gamba Osaka,Nagoya Grampus,2:1,3:2,3,2,5,H,5,"5,21,28,56,78"
+japan1,J1 League,Japan,2024,2024-10-30,10:00,2024-10-30T10:00:00Z,Yokohama F. Marinos,Urawa Reds,0:0,0:0,0,0,0,D,,
+japan1,J1 League,Japan,2024,2024-11-01,10:00,2024-11-01T10:00:00Z,Vissel Kobe,Iwata,0:0,2:0,2,0,2,H,47,"47,53"
+japan1,J1 League,Japan,2024,2024-11-01,10:00,2024-11-01T10:00:00Z,Kawasaki Frontale,Kashima Antlers,0:3,1:3,1,3,4,A,10,"10,18,28,92"
+japan1,J1 League,Japan,2024,2024-11-03,04:00,2024-11-03T04:00:00Z,Sanfrecce Hiroshima,Kyoto,0:0,0:1,0,1,1,A,62,62
+japan1,J1 League,Japan,2024,2024-11-03,05:00,2024-11-03T05:00:00Z,Sagan Tosu,Machida,1:0,2:1,2,1,3,H,20,"20,66,84"
+japan1,J1 League,Japan,2024,2024-11-03,04:00,2024-11-03T04:00:00Z,Hokkaido Consadole Sapporo,Cerezo Osaka,1:0,1:1,1,1,2,D,9,"9,85"
+japan1,J1 League,Japan,2024,2024-11-03,05:00,2024-11-03T05:00:00Z,FC Tokyo,Shonan Bellmare,0:1,0:2,0,2,2,A,43,"43,49"
+japan1,J1 League,Japan,2024,2024-11-03,06:00,2024-11-03T06:00:00Z,Avispa Fukuoka,Kashiwa Reysol,1:0,2:1,2,1,3,H,40,"40,49,92"
+japan1,J1 League,Japan,2024,2024-11-09,06:00,2024-11-09T06:00:00Z,Kashiwa Reysol,Albirex Niigata,0:0,1:1,1,1,2,D,74,"74,94"
+japan1,J1 League,Japan,2024,2024-11-09,05:00,2024-11-09T05:00:00Z,Kashima Antlers,Nagoya Grampus,0:0,0:0,0,0,0,D,,
+japan1,J1 League,Japan,2024,2024-11-09,06:00,2024-11-09T06:00:00Z,Iwata,Gamba Osaka,1:2,3:4,3,4,7,A,23,"23,27,54,62,87,91,93"
+japan1,J1 League,Japan,2024,2024-11-09,06:00,2024-11-09T06:00:00Z,Cerezo Osaka,Avispa Fukuoka,0:0,1:0,1,0,1,H,81,81
+japan1,J1 League,Japan,2024,2024-11-09,05:00,2024-11-09T05:00:00Z,Kyoto,Kawasaki Frontale,0:0,1:1,1,1,2,D,59,"59,79"
+japan1,J1 League,Japan,2024,2024-11-09,05:00,2024-11-09T05:00:00Z,Shonan Bellmare,Hokkaido Consadole Sapporo,0:0,1:1,1,1,2,D,50,"50,59"
+japan1,J1 League,Japan,2024,2024-11-09,05:00,2024-11-09T05:00:00Z,Sagan Tosu,Yokohama F. Marinos,1:1,1:2,1,2,3,A,26,"26,47,80"
+japan1,J1 League,Japan,2024,2024-11-09,05:00,2024-11-09T05:00:00Z,Machida,FC Tokyo,1:0,3:0,3,0,3,H,15,"15,49,79"
+japan1,J1 League,Japan,2024,2024-11-10,05:03,2024-11-10T05:03:00Z,Verdy,Vissel Kobe,0:1,1:1,1,1,2,D,7,"7,91"
+japan1,J1 League,Japan,2024,2024-11-10,06:00,2024-11-10T06:00:00Z,Urawa Reds,Sanfrecce Hiroshima,1:0,3:0,3,0,3,H,45,"45,56,86"
+japan1,J1 League,Japan,2024,2024-11-16,05:00,2024-11-16T05:00:00Z,Iwata,Yokohama F. Marinos,1:1,3:4,3,4,7,A,5,"5,47,49,64,71,83,92"
+japan1,J1 League,Japan,2024,2024-11-17,05:03,2024-11-17T05:03:00Z,Kyoto,Kashima Antlers,0:0,0:0,0,0,0,D,,
+japan1,J1 League,Japan,2024,2024-11-22,10:00,2024-11-22T10:00:00Z,Urawa Reds,Kawasaki Frontale,1:0,1:1,1,1,2,D,23,"23,55"
+japan1,J1 League,Japan,2024,2024-11-30,05:00,2024-11-30T05:00:00Z,Iwata,FC Tokyo,0:0,2:1,2,1,3,H,53,"53,80,89"
+japan1,J1 League,Japan,2024,2024-11-30,05:00,2024-11-30T05:00:00Z,Shonan Bellmare,Yokohama F. Marinos,1:0,2:3,2,3,5,A,27,"27,53,67,89,94"
+japan1,J1 League,Japan,2024,2024-11-30,05:00,2024-11-30T05:00:00Z,Machida,Kyoto,0:0,1:0,1,0,1,H,67,67
+japan1,J1 League,Japan,2024,2024-11-30,05:00,2024-11-30T05:00:00Z,Nagoya Grampus,Sagan Tosu,0:2,0:3,0,3,3,A,8,"8,10,67"
+japan1,J1 League,Japan,2024,2024-11-30,05:00,2024-11-30T05:00:00Z,Kashiwa Reysol,Vissel Kobe,1:0,1:1,1,1,2,D,5,"5,100"
+japan1,J1 League,Japan,2024,2024-11-30,05:00,2024-11-30T05:00:00Z,Verdy,Kawasaki Frontale,1:2,4:5,4,5,9,A,16,"16,22,42,49,57,65,71,83,94"
+japan1,J1 League,Japan,2024,2024-11-30,05:00,2024-11-30T05:00:00Z,Albirex Niigata,Gamba Osaka,0:1,0:1,0,1,1,A,18,18
+japan1,J1 League,Japan,2024,2024-11-30,05:00,2024-11-30T05:00:00Z,Avispa Fukuoka,Urawa Reds,1:0,1:0,1,0,1,H,40,40
+japan1,J1 League,Japan,2024,2024-11-30,05:00,2024-11-30T05:00:00Z,Cerezo Osaka,Kashima Antlers,0:2,0:2,0,2,2,A,10,"10,14"
+japan1,J1 League,Japan,2024,2024-12-01,05:00,2024-12-01T05:00:00Z,Sanfrecce Hiroshima,Hokkaido Consadole Sapporo,2:1,5:1,5,1,6,H,8,"8,42,47,55,79,87"
+japan1,J1 League,Japan,2024,2024-12-08,05:00,2024-12-08T05:00:00Z,Kawasaki Frontale,Avispa Fukuoka,2:0,3:1,3,1,4,H,8,"8,27,48,51"
+japan1,J1 League,Japan,2024,2024-12-08,05:00,2024-12-08T05:00:00Z,Gamba Osaka,Sanfrecce Hiroshima,1:0,3:1,3,1,4,H,13,"13,81,89,93"
+japan1,J1 League,Japan,2024,2024-12-08,05:00,2024-12-08T05:00:00Z,FC Tokyo,Cerezo Osaka,2:0,3:0,3,0,3,H,12,"12,42,88"
+japan1,J1 League,Japan,2024,2024-12-08,05:00,2024-12-08T05:00:00Z,Hokkaido Consadole Sapporo,Kashiwa Reysol,1:0,1:0,1,0,1,H,5,5
+japan1,J1 League,Japan,2024,2024-12-08,05:00,2024-12-08T05:00:00Z,Kashima Antlers,Machida,3:1,3:1,3,1,4,H,5,"5,16,23,47"
+japan1,J1 League,Japan,2024,2024-12-08,05:00,2024-12-08T05:00:00Z,Kyoto,Verdy,0:0,0:0,0,0,0,D,,
+japan1,J1 League,Japan,2024,2024-12-08,05:00,2024-12-08T05:00:00Z,Sagan Tosu,Iwata,2:0,3:0,3,0,3,H,16,"16,30,60"
+japan1,J1 League,Japan,2024,2024-12-08,05:00,2024-12-08T05:00:00Z,Urawa Reds,Albirex Niigata,0:0,0:0,0,0,0,D,,
+japan1,J1 League,Japan,2024,2024-12-08,05:00,2024-12-08T05:00:00Z,Vissel Kobe,Shonan Bellmare,2:0,3:0,3,0,3,H,26,"26,43,70"
+japan1,J1 League,Japan,2024,2024-12-08,05:00,2024-12-08T05:00:00Z,Yokohama F. Marinos,Nagoya Grampus,0:1,0:2,0,2,2,A,24,"24,71"
+japan1,J1 League,Japan,2025,2025-02-14,10:00,2025-02-14T10:00:00Z,Gamba Osaka,Cerezo Osaka,1:1,2:5,2,5,7,A,7,"7,31,46,52,55,63,94"
+japan1,J1 League,Japan,2025,2025-02-15,05:00,2025-02-15T05:00:00Z,Avispa Fukuoka,Kashiwa Reysol,0:0,0:1,0,1,1,A,75,75
+japan1,J1 League,Japan,2025,2025-02-15,05:00,2025-02-15T05:00:00Z,Yokohama F. Marinos,Albirex Niigata,0:1,1:1,1,1,2,D,26,"26,77"
+japan1,J1 League,Japan,2025,2025-02-15,05:00,2025-02-15T05:00:00Z,Yokohama FC,FC Tokyo,0:0,0:1,0,1,1,A,61,61
+japan1,J1 League,Japan,2025,2025-02-15,05:00,2025-02-15T05:00:00Z,Vissel Kobe,Urawa Reds,0:0,0:0,0,0,0,D,,
+japan1,J1 League,Japan,2025,2025-02-15,06:00,2025-02-15T06:00:00Z,Shonan Bellmare,Kashima Antlers,0:0,1:0,1,0,1,H,64,64
+japan1,J1 League,Japan,2025,2025-02-15,05:00,2025-02-15T05:00:00Z,Okayama,Kyoto,2:0,2:0,2,0,2,H,23,"23,36"
+japan1,J1 League,Japan,2025,2025-02-15,06:00,2025-02-15T06:00:00Z,Kawasaki Frontale,Nagoya Grampus,0:0,4:0,4,0,4,H,58,"58,67,79,88"
+japan1,J1 League,Japan,2025,2025-02-16,05:00,2025-02-16T05:00:00Z,Verdy,Shimizu S-Pulse,0:1,0:1,0,1,1,A,40,40
+japan1,J1 League,Japan,2025,2025-02-16,05:00,2025-02-16T05:00:00Z,Machida,Sanfrecce Hiroshima,1:0,1:2,1,2,3,A,26,"26,59,77"
+japan1,J1 League,Japan,2025,2025-02-22,06:00,2025-02-22T06:00:00Z,Kashima Antlers,Verdy,3:0,4:0,4,0,4,H,22,"22,25,42,75"
+japan1,J1 League,Japan,2025,2025-02-22,05:00,2025-02-22T05:00:00Z,Kashiwa Reysol,Kawasaki Frontale,0:0,1:1,1,1,2,D,50,"50,57"
+japan1,J1 League,Japan,2025,2025-02-22,05:00,2025-02-22T05:00:00Z,Yokohama FC,Okayama,0:0,1:0,1,0,1,H,57,57
+japan1,J1 League,Japan,2025,2025-02-22,05:00,2025-02-22T05:00:00Z,Nagoya Grampus,Vissel Kobe,0:0,2:2,2,2,4,D,56,"56,70,75,85"
+japan1,J1 League,Japan,2025,2025-02-22,06:00,2025-02-22T06:00:00Z,Cerezo Osaka,Shonan Bellmare,0:1,1:2,1,2,3,A,32,"32,51,57"
+japan1,J1 League,Japan,2025,2025-02-22,05:00,2025-02-22T05:00:00Z,Kyoto,Urawa Reds,0:0,1:1,1,1,2,D,60,"60,73"
+japan1,J1 League,Japan,2025,2025-02-22,05:00,2025-02-22T05:00:00Z,Shimizu S-Pulse,Albirex Niigata,1:0,2:0,2,0,2,H,47,"47,62"
+japan1,J1 League,Japan,2025,2025-02-22,06:00,2025-02-22T06:00:00Z,Gamba Osaka,Avispa Fukuoka,1:0,2:1,2,1,3,H,22,"22,58,87"
+japan1,J1 League,Japan,2025,2025-02-22,06:00,2025-02-22T06:00:00Z,FC Tokyo,Machida,0:0,0:1,0,1,1,A,82,82
+japan1,J1 League,Japan,2025,2025-02-23,05:00,2025-02-23T05:00:00Z,Sanfrecce Hiroshima,Yokohama F. Marinos,0:0,1:0,1,0,1,H,49,49
+japan1,J1 League,Japan,2025,2025-02-26,10:00,2025-02-26T10:00:00Z,FC Tokyo,Nagoya Grampus,1:0,3:1,3,1,4,H,31,"31,59,64,96"
+japan1,J1 League,Japan,2025,2025-02-26,10:00,2025-02-26T10:00:00Z,Kashima Antlers,Albirex Niigata,1:1,2:1,2,1,3,H,10,"10,44,78"
+japan1,J1 League,Japan,2025,2025-02-26,10:00,2025-02-26T10:00:00Z,Kashiwa Reysol,Cerezo Osaka,0:1,2:1,2,1,3,H,13,"13,66,74"
+japan1,J1 League,Japan,2025,2025-02-26,10:00,2025-02-26T10:00:00Z,Machida,Verdy,0:1,0:1,0,1,1,A,13,13
+japan1,J1 League,Japan,2025,2025-02-26,10:00,2025-02-26T10:00:00Z,Okayama,Gamba Osaka,1:0,2:0,2,0,2,H,45,"45,48"
+japan1,J1 League,Japan,2025,2025-02-26,10:00,2025-02-26T10:00:00Z,Shonan Bellmare,Urawa Reds,1:0,2:1,2,1,3,H,26,"26,49,62"
+japan1,J1 League,Japan,2025,2025-02-26,10:00,2025-02-26T10:00:00Z,Vissel Kobe,Kyoto,0:1,1:1,1,1,2,D,13,"13,101"
+japan1,J1 League,Japan,2025,2025-02-26,10:00,2025-02-26T10:00:00Z,Shimizu S-Pulse,Sanfrecce Hiroshima,1:0,1:1,1,1,2,D,12,"12,65"
+japan1,J1 League,Japan,2025,2025-02-26,10:00,2025-02-26T10:00:00Z,Yokohama F. Marinos,Yokohama FC,0:0,0:0,0,0,0,D,,
+japan1,J1 League,Japan,2025,2025-02-26,10:00,2025-02-26T10:00:00Z,Avispa Fukuoka,Kawasaki Frontale,1:1,1:2,1,2,3,A,15,"15,42,85"
+japan1,J1 League,Japan,2025,2025-03-01,05:00,2025-03-01T05:00:00Z,Kashima Antlers,FC Tokyo,0:0,2:0,2,0,2,H,74,"74,91"
+japan1,J1 League,Japan,2025,2025-03-01,06:00,2025-03-01T06:00:00Z,Vissel Kobe,Avispa Fukuoka,0:1,0:1,0,1,1,A,40,40
+japan1,J1 League,Japan,2025,2025-03-01,04:00,2025-03-01T04:00:00Z,Yokohama F. Marinos,Shonan Bellmare,1:0,1:1,1,1,2,D,38,"38,55"
+japan1,J1 League,Japan,2025,2025-03-01,06:00,2025-03-01T06:00:00Z,Kawasaki Frontale,Kyoto,0:0,0:1,0,1,1,A,49,49
+japan1,J1 League,Japan,2025,2025-03-02,06:00,2025-03-02T06:00:00Z,Urawa Reds,Kashiwa Reysol,0:2,0:2,0,2,2,A,14,"14,31"
+japan1,J1 League,Japan,2025,2025-03-02,05:00,2025-03-02T05:00:00Z,Albirex Niigata,Cerezo Osaka,1:1,2:2,2,2,4,D,17,"17,28,62,91"
+japan1,J1 League,Japan,2025,2025-03-02,05:00,2025-03-02T05:00:00Z,Verdy,Gamba Osaka,0:0,0:1,0,1,1,A,85,85
+japan1,J1 League,Japan,2025,2025-03-02,05:00,2025-03-02T05:00:00Z,Nagoya Grampus,Machida,1:1,1:2,1,2,3,A,13,"13,20,74"
+japan1,J1 League,Japan,2025,2025-03-02,05:00,2025-03-02T05:00:00Z,Okayama,Shimizu S-Pulse,0:0,1:1,1,1,2,D,68,"68,75"
+japan1,J1 League,Japan,2025,2025-03-02,05:30,2025-03-02T05:30:00Z,Sanfrecce Hiroshima,Yokohama FC,0:0,1:0,1,0,1,H,78,78
+japan1,J1 League,Japan,2025,2025-03-08,07:00,2025-03-08T07:00:00Z,Yokohama FC,Machida,0:0,0:2,0,2,2,A,51,"51,86"
+japan1,J1 League,Japan,2025,2025-03-08,07:00,2025-03-08T07:00:00Z,Cerezo Osaka,Nagoya Grampus,1:0,1:1,1,1,2,D,49,"49,85"
+japan1,J1 League,Japan,2025,2025-03-08,07:00,2025-03-08T07:00:00Z,FC Tokyo,Shonan Bellmare,0:0,0:0,0,0,0,D,,
+japan1,J1 League,Japan,2025,2025-03-08,06:00,2025-03-08T06:00:00Z,Gamba Osaka,Shimizu S-Pulse,1:0,1:0,1,0,1,H,36,36
+japan1,J1 League,Japan,2025,2025-03-08,07:00,2025-03-08T07:00:00Z,Kashiwa Reysol,Kashima Antlers,0:1,1:3,1,3,4,A,26,"26,50,57,63"
+japan1,J1 League,Japan,2025,2025-03-08,05:00,2025-03-08T05:00:00Z,Urawa Reds,Okayama,0:0,1:0,1,0,1,H,49,49
+japan1,J1 League,Japan,2025,2025-03-08,05:05,2025-03-08T05:05:00Z,Albirex Niigata,Verdy,1:1,2:2,2,2,4,D,10,"10,42,58,75"
+japan1,J1 League,Japan,2025,2025-03-09,05:00,2025-03-09T05:00:00Z,Kyoto,Avispa Fukuoka,0:0,0:1,0,1,1,A,65,65
+japan1,J1 League,Japan,2025,2025-03-15,05:00,2025-03-15T05:00:00Z,Yokohama FC,Cerezo Osaka,1:0,2:0,2,0,2,H,27,"27,53"
+japan1,J1 League,Japan,2025,2025-03-15,05:00,2025-03-15T05:00:00Z,Avispa Fukuoka,FC Tokyo,0:0,1:0,1,0,1,H,95,95
+japan1,J1 League,Japan,2025,2025-03-15,05:00,2025-03-15T05:00:00Z,Verdy,Nagoya Grampus,0:1,2:1,2,1,3,H,21,"21,63,73"
+japan1,J1 League,Japan,2025,2025-03-15,05:00,2025-03-15T05:00:00Z,Machida,Albirex Niigata,1:0,1:0,1,0,1,H,25,25
+japan1,J1 League,Japan,2025,2025-03-16,04:00,2025-03-16T04:00:00Z,Shimizu S-Pulse,Kyoto,0:1,1:2,1,2,3,A,38,"38,67,82"
+japan1,J1 League,Japan,2025,2025-03-16,05:03,2025-03-16T05:03:00Z,Okayama,Kawasaki Frontale,0:0,0:0,0,0,0,D,,
+japan1,J1 League,Japan,2025,2025-03-16,05:03,2025-03-16T05:03:00Z,Kashima Antlers,Urawa Reds,0:1,1:1,1,1,2,D,49,"49,90"
+japan1,J1 League,Japan,2025,2025-03-16,06:03,2025-03-16T06:03:00Z,Shonan Bellmare,Vissel Kobe,0:2,1:2,1,2,3,A,24,"24,37,51"
+japan1,J1 League,Japan,2025,2025-03-16,05:03,2025-03-16T05:03:00Z,Yokohama F. Marinos,Gamba Osaka,1:0,2:0,2,0,2,H,20,"20,75"
+japan1,J1 League,Japan,2025,2025-03-16,05:03,2025-03-16T05:03:00Z,Sanfrecce Hiroshima,Kashiwa Reysol,0:0,1:1,1,1,2,D,72,"72,86"
+japan1,J1 League,Japan,2025,2025-03-28,10:00,2025-03-28T10:00:00Z,Cerezo Osaka,Urawa Reds,1:0,1:1,1,1,2,D,2,"2,83"
+japan1,J1 League,Japan,2025,2025-03-29,08:00,2025-03-29T08:00:00Z,FC Tokyo,Kawasaki Frontale,0:0,0:3,0,3,3,A,55,"55,73,83"
+japan1,J1 League,Japan,2025,2025-03-29,06:00,2025-03-29T06:00:00Z,Kashima Antlers,Vissel Kobe,1:0,1:0,1,0,1,H,33,33
+japan1,J1 League,Japan,2025,2025-03-29,06:00,2025-03-29T06:00:00Z,Avispa Fukuoka,Machida,1:1,2:2,2,2,4,D,10,"10,22,65,84"
+japan1,J1 League,Japan,2025,2025-03-29,05:00,2025-03-29T05:00:00Z,Kashiwa Reysol,Verdy,0:0,0:0,0,0,0,D,,
+japan1,J1 League,Japan,2025,2025-03-29,05:00,2025-03-29T05:00:00Z,Kyoto,Sanfrecce Hiroshima,0:0,1:0,1,0,1,H,60,60
+japan1,J1 League,Japan,2025,2025-03-29,05:00,2025-03-29T05:00:00Z,Nagoya Grampus,Yokohama FC,1:0,2:1,2,1,3,H,16,"16,54,95"
+japan1,J1 League,Japan,2025,2025-03-29,04:00,2025-03-29T04:00:00Z,Okayama,Yokohama F. Marinos,0:0,1:0,1,0,1,H,67,67
+japan1,J1 League,Japan,2025,2025-03-29,05:00,2025-03-29T05:00:00Z,Albirex Niigata,Gamba Osaka,1:1,3:3,3,3,6,D,18,"18,43,67,74,82,97"
+japan1,J1 League,Japan,2025,2025-03-29,04:00,2025-03-29T04:00:00Z,Shimizu S-Pulse,Shonan Bellmare,2:0,3:0,3,0,3,H,11,"11,28,67"
+japan1,J1 League,Japan,2025,2025-04-02,10:00,2025-04-02T10:00:00Z,Gamba Osaka,Machida,0:1,0:1,0,1,1,A,43,43
+japan1,J1 League,Japan,2025,2025-04-02,10:00,2025-04-02T10:00:00Z,Cerezo Osaka,Okayama,2:1,2:1,2,1,3,H,3,"3,44,48"
+japan1,J1 League,Japan,2025,2025-04-02,10:00,2025-04-02T10:00:00Z,Albirex Niigata,Avispa Fukuoka,0:0,0:1,0,1,1,A,60,60
+japan1,J1 League,Japan,2025,2025-04-02,10:00,2025-04-02T10:00:00Z,Verdy,FC Tokyo,1:1,2:2,2,2,4,D,20,"20,43,52,89"
+japan1,J1 League,Japan,2025,2025-04-02,10:30,2025-04-02T10:30:00Z,Urawa Reds,Shimizu S-Pulse,1:0,2:1,2,1,3,H,4,"4,59,79"
+japan1,J1 League,Japan,2025,2025-04-02,10:00,2025-04-02T10:00:00Z,Sanfrecce Hiroshima,Kashima Antlers,1:0,1:0,1,0,1,H,22,22
+japan1,J1 League,Japan,2025,2025-04-02,10:00,2025-04-02T10:00:00Z,Nagoya Grampus,Yokohama F. Marinos,0:0,2:0,2,0,2,H,51,"51,84"
+japan1,J1 League,Japan,2025,2025-04-02,10:00,2025-04-02T10:00:00Z,Yokohama FC,Vissel Kobe,0:0,0:1,0,1,1,A,74,74
+japan1,J1 League,Japan,2025,2025-04-02,10:00,2025-04-02T10:00:00Z,Kyoto,Kashiwa Reysol,0:1,1:1,1,1,2,D,12,"12,98"
+japan1,J1 League,Japan,2025,2025-04-02,10:00,2025-04-02T10:00:00Z,Kawasaki Frontale,Shonan Bellmare,0:0,2:0,2,0,2,H,50,"50,92"
+japan1,J1 League,Japan,2025,2025-04-05,05:00,2025-04-05T05:00:00Z,Yokohama F. Marinos,Verdy,0:0,0:0,0,0,0,D,,
+japan1,J1 League,Japan,2025,2025-04-06,06:00,2025-04-06T06:00:00Z,Kashima Antlers,Kyoto,2:0,3:4,3,4,7,A,18,"18,30,61,80,82,92,95"
+japan1,J1 League,Japan,2025,2025-04-06,05:00,2025-04-06T05:00:00Z,Avispa Fukuoka,Urawa Reds,0:0,1:0,1,0,1,H,68,68
+japan1,J1 League,Japan,2025,2025-04-06,05:00,2025-04-06T05:00:00Z,Machida,Kawasaki Frontale,1:1,2:2,2,2,4,D,16,"16,34,53,73"
+japan1,J1 League,Japan,2025,2025-04-06,05:00,2025-04-06T05:00:00Z,Yokohama FC,Shimizu S-Pulse,0:0,2:0,2,0,2,H,50,"50,97"
+japan1,J1 League,Japan,2025,2025-04-06,06:00,2025-04-06T06:00:00Z,Kashiwa Reysol,Gamba Osaka,0:0,1:0,1,0,1,H,65,65
+japan1,J1 League,Japan,2025,2025-04-06,05:00,2025-04-06T05:00:00Z,Vissel Kobe,Albirex Niigata,0:1,0:1,0,1,1,A,12,12
+japan1,J1 League,Japan,2025,2025-04-06,04:00,2025-04-06T04:00:00Z,Okayama,FC Tokyo,0:0,1:0,1,0,1,H,61,61
+japan1,J1 League,Japan,2025,2025-04-06,06:00,2025-04-06T06:00:00Z,Sanfrecce Hiroshima,Cerezo Osaka,1:1,2:1,2,1,3,H,15,"15,18,86"
+japan1,J1 League,Japan,2025,2025-04-06,06:00,2025-04-06T06:00:00Z,Shonan Bellmare,Nagoya Grampus,2:1,2:1,2,1,3,H,10,"10,45,50"
+japan1,J1 League,Japan,2025,2025-04-09,10:00,2025-04-09T10:00:00Z,Kawasaki Frontale,Yokohama F. Marinos,1:1,3:3,3,3,6,D,7,"7,41,66,89,92,99"
+japan1,J1 League,Japan,2025,2025-04-11,10:00,2025-04-11T10:00:00Z,FC Tokyo,Kashiwa Reysol,1:0,1:1,1,1,2,D,35,"35,94"
+japan1,J1 League,Japan,2025,2025-04-12,05:00,2025-04-12T05:00:00Z,Shimizu S-Pulse,Kawasaki Frontale,0:0,1:1,1,1,2,D,62,"62,68"
+japan1,J1 League,Japan,2025,2025-04-12,05:00,2025-04-12T05:00:00Z,Avispa Fukuoka,Yokohama F. Marinos,1:1,2:1,2,1,3,H,11,"11,37,81"
+japan1,J1 League,Japan,2025,2025-04-12,05:00,2025-04-12T05:00:00Z,Sanfrecce Hiroshima,Okayama,0:0,0:1,0,1,1,A,58,58
+japan1,J1 League,Japan,2025,2025-04-12,06:00,2025-04-12T06:00:00Z,Cerezo Osaka,Kashima Antlers,0:0,1:0,1,0,1,H,102,102
+japan1,J1 League,Japan,2025,2025-04-12,06:00,2025-04-12T06:00:00Z,Verdy,Vissel Kobe,0:0,0:1,0,1,1,A,51,51
+japan1,J1 League,Japan,2025,2025-04-12,05:00,2025-04-12T05:00:00Z,Gamba Osaka,Nagoya Grampus,0:0,2:0,2,0,2,H,63,"63,76"
+japan1,J1 League,Japan,2025,2025-04-12,07:00,2025-04-12T07:00:00Z,Kyoto,Shonan Bellmare,1:0,2:0,2,0,2,H,40,"40,63"
+japan1,J1 League,Japan,2025,2025-04-13,05:00,2025-04-13T05:00:00Z,Albirex Niigata,Yokohama FC,0:0,0:0,0,0,0,D,,
+japan1,J1 League,Japan,2025,2025-04-13,05:00,2025-04-13T05:00:00Z,Machida,Urawa Reds,0:2,0:2,0,2,2,A,15,"15,38"
+japan1,J1 League,Japan,2025,2025-04-16,10:00,2025-04-16T10:00:00Z,Yokohama F. Marinos,Shimizu S-Pulse,1:0,2:3,2,3,5,A,29,"29,51,54,70,82"
+japan1,J1 League,Japan,2025,2025-04-16,10:00,2025-04-16T10:00:00Z,Vissel Kobe,Kawasaki Frontale,2:1,2:1,2,1,3,H,31,"31,45,48"
+japan1,J1 League,Japan,2025,2025-04-16,10:30,2025-04-16T10:30:00Z,Urawa Reds,Kyoto,1:0,2:1,2,1,3,H,24,"24,55,61"
+japan1,J1 League,Japan,2025,2025-04-19,05:03,2025-04-19T05:03:00Z,Albirex Niigata,Kyoto,1:0,1:2,1,2,3,A,19,"19,72,86"
+japan1,J1 League,Japan,2025,2025-04-20,05:00,2025-04-20T05:00:00Z,Shimizu S-Pulse,Avispa Fukuoka,3:1,3:1,3,1,4,H,3,"3,9,47,50"
+japan1,J1 League,Japan,2025,2025-04-20,05:00,2025-04-20T05:00:00Z,Vissel Kobe,Machida,0:0,1:0,1,0,1,H,62,62
+japan1,J1 League,Japan,2025,2025-04-20,07:00,2025-04-20T07:00:00Z,Urawa Reds,Yokohama F. Marinos,1:0,3:1,3,1,4,H,46,"46,53,59,88"
+japan1,J1 League,Japan,2025,2025-04-20,06:00,2025-04-20T06:00:00Z,Shonan Bellmare,Kashiwa Reysol,0:0,0:1,0,1,1,A,48,48
+japan1,J1 League,Japan,2025,2025-04-20,05:00,2025-04-20T05:00:00Z,Okayama,Kashima Antlers,1:0,1:2,1,2,3,A,43,"43,50,73"
+japan1,J1 League,Japan,2025,2025-04-20,05:00,2025-04-20T05:00:00Z,Nagoya Grampus,Sanfrecce Hiroshima,1:0,2:1,2,1,3,H,40,"40,48,81"
+japan1,J1 League,Japan,2025,2025-04-20,06:00,2025-04-20T06:00:00Z,Kawasaki Frontale,Verdy,0:0,0:0,0,0,0,D,,
+japan1,J1 League,Japan,2025,2025-04-20,06:00,2025-04-20T06:00:00Z,Cerezo Osaka,FC Tokyo,1:1,1:1,1,1,2,D,6,"6,19"
+japan1,J1 League,Japan,2025,2025-04-20,05:00,2025-04-20T05:00:00Z,Yokohama FC,Gamba Osaka,1:1,1:1,1,1,2,D,7,"7,15"
+japan1,J1 League,Japan,2025,2025-04-25,10:00,2025-04-25T10:00:00Z,Kyoto,Yokohama FC,1:0,2:1,2,1,3,H,15,"15,49,70"
+japan1,J1 League,Japan,2025,2025-04-25,10:00,2025-04-25T10:00:00Z,Machida,Shonan Bellmare,0:0,0:1,0,1,1,A,93,93
+japan1,J1 League,Japan,2025,2025-04-25,10:00,2025-04-25T10:00:00Z,Verdy,Cerezo Osaka,1:0,1:0,1,0,1,H,33,33
+japan1,J1 League,Japan,2025,2025-04-25,10:30,2025-04-25T10:30:00Z,FC Tokyo,Gamba Osaka,0:0,3:0,3,0,3,H,86,"86,90,94"
+japan1,J1 League,Japan,2025,2025-04-25,10:00,2025-04-25T10:00:00Z,Avispa Fukuoka,Okayama,1:0,1:1,1,1,2,D,7,"7,95"
+japan1,J1 League,Japan,2025,2025-04-25,10:00,2025-04-25T10:00:00Z,Kashima Antlers,Nagoya Grampus,0:0,1:0,1,0,1,H,54,54
+japan1,J1 League,Japan,2025,2025-04-25,10:30,2025-04-25T10:30:00Z,Urawa Reds,Sanfrecce Hiroshima,0:0,1:0,1,0,1,H,57,57
+japan1,J1 League,Japan,2025,2025-04-26,05:00,2025-04-26T05:00:00Z,Kashiwa Reysol,Albirex Niigata,1:1,1:1,1,1,2,D,14,"14,32"
+japan1,J1 League,Japan,2025,2025-04-29,05:00,2025-04-29T05:00:00Z,Nagoya Grampus,Kashiwa Reysol,1:1,1:2,1,2,3,A,2,"2,33,50"
+japan1,J1 League,Japan,2025,2025-04-29,05:00,2025-04-29T05:00:00Z,Yokohama FC,Kashima Antlers,0:0,0:3,0,3,3,A,49,"49,67,77"
+japan1,J1 League,Japan,2025,2025-04-29,06:00,2025-04-29T06:00:00Z,Shonan Bellmare,Avispa Fukuoka,0:0,0:0,0,0,0,D,,
+japan1,J1 League,Japan,2025,2025-04-29,05:00,2025-04-29T05:00:00Z,Sanfrecce Hiroshima,Albirex Niigata,0:0,0:1,0,1,1,A,85,85
+japan1,J1 League,Japan,2025,2025-04-29,06:00,2025-04-29T06:00:00Z,Cerezo Osaka,Machida,0:0,1:2,1,2,3,A,49,"49,78,96"
+japan1,J1 League,Japan,2025,2025-04-29,04:09,2025-04-29T04:09:00Z,FC Tokyo,Shimizu S-Pulse,0:1,0:2,0,2,2,A,46,"46,79"
+japan1,J1 League,Japan,2025,2025-04-29,06:00,2025-04-29T06:00:00Z,Gamba Osaka,Kyoto,2:1,2:1,2,1,3,H,10,"10,27,34"
+japan1,J1 League,Japan,2025,2025-04-29,05:00,2025-04-29T05:00:00Z,Okayama,Verdy,0:0,0:1,0,1,1,A,66,66
+japan1,J1 League,Japan,2025,2025-05-03,06:00,2025-05-03T06:00:00Z,Gamba Osaka,Shonan Bellmare,4:0,4:0,4,0,4,H,2,"2,13,29,35"
+japan1,J1 League,Japan,2025,2025-05-03,06:00,2025-05-03T06:00:00Z,Urawa Reds,Verdy,2:0,2:0,2,0,2,H,6,"6,31"
+japan1,J1 League,Japan,2025,2025-05-03,06:00,2025-05-03T06:00:00Z,Vissel Kobe,Okayama,0:0,2:0,2,0,2,H,51,"51,73"
+japan1,J1 League,Japan,2025,2025-05-03,05:00,2025-05-03T05:00:00Z,Shimizu S-Pulse,Nagoya Grampus,0:1,0:3,0,3,3,A,36,"36,48,50"
+japan1,J1 League,Japan,2025,2025-05-03,10:00,2025-05-03T10:00:00Z,Kyoto,Cerezo Osaka,2:2,2:3,2,3,5,A,12,"12,14,18,43,65"
+japan1,J1 League,Japan,2025,2025-05-03,06:00,2025-05-03T06:00:00Z,Kashima Antlers,Machida,1:0,1:0,1,0,1,H,39,39
+japan1,J1 League,Japan,2025,2025-05-03,05:00,2025-05-03T05:00:00Z,Albirex Niigata,FC Tokyo,0:1,2:3,2,3,5,A,8,"8,52,66,82,99"
+japan1,J1 League,Japan,2025,2025-05-03,04:00,2025-05-03T04:00:00Z,Sanfrecce Hiroshima,Avispa Fukuoka,0:0,2:1,2,1,3,H,67,"67,86,98"
+japan1,J1 League,Japan,2025,2025-05-06,05:00,2025-05-06T05:00:00Z,Vissel Kobe,Cerezo Osaka,1:1,1:3,1,3,4,A,45,"45,47,83,96"
+japan1,J1 League,Japan,2025,2025-05-06,05:00,2025-05-06T05:00:00Z,Avispa Fukuoka,Kashima Antlers,0:1,0:1,0,1,1,A,43,43
+japan1,J1 League,Japan,2025,2025-05-06,07:00,2025-05-06T07:00:00Z,Kashiwa Reysol,Shimizu S-Pulse,0:0,1:0,1,0,1,H,52,52
+japan1,J1 League,Japan,2025,2025-05-06,06:00,2025-05-06T06:00:00Z,Nagoya Grampus,Okayama,0:0,0:0,0,0,0,D,,
+japan1,J1 League,Japan,2025,2025-05-06,05:00,2025-05-06T05:00:00Z,Urawa Reds,Gamba Osaka,0:0,0:1,0,1,1,A,53,53
+japan1,J1 League,Japan,2025,2025-05-06,07:00,2025-05-06T07:00:00Z,Verdy,Yokohama FC,1:0,2:0,2,0,2,H,36,"36,91"
+japan1,J1 League,Japan,2025,2025-05-07,10:00,2025-05-07T10:00:00Z,Machida,Kyoto,1:0,1:2,1,2,3,A,39,"39,73,95"
+japan1,J1 League,Japan,2025,2025-05-07,10:00,2025-05-07T10:00:00Z,Shonan Bellmare,Sanfrecce Hiroshima,0:1,0:1,0,1,1,A,6,6
+japan1,J1 League,Japan,2025,2025-05-10,07:00,2025-05-10T07:00:00Z,Kashiwa Reysol,Okayama,0:0,2:0,2,0,2,H,76,"76,90"
+japan1,J1 League,Japan,2025,2025-05-10,06:00,2025-05-10T06:00:00Z,FC Tokyo,Vissel Kobe,0:0,1:0,1,0,1,H,103,103
+japan1,J1 League,Japan,2025,2025-05-10,05:00,2025-05-10T05:00:00Z,Yokohama FC,Avispa Fukuoka,0:0,1:0,1,0,1,H,59,59
+japan1,J1 League,Japan,2025,2025-05-11,06:00,2025-05-11T06:00:00Z,Gamba Osaka,Sanfrecce Hiroshima,0:1,0:1,0,1,1,A,33,33
+japan1,J1 League,Japan,2025,2025-05-11,04:05,2025-05-11T04:05:00Z,Kashima Antlers,Kawasaki Frontale,1:1,2:1,2,1,3,H,7,"7,46,65"
+japan1,J1 League,Japan,2025,2025-05-11,06:00,2025-05-11T06:00:00Z,Cerezo Osaka,Yokohama F. Marinos,1:0,1:0,1,0,1,H,24,24
+japan1,J1 League,Japan,2025,2025-05-11,04:05,2025-05-11T04:05:00Z,Shimizu S-Pulse,Machida,0:1,2:2,2,2,4,D,21,"21,66,67,84"
+japan1,J1 League,Japan,2025,2025-05-11,06:00,2025-05-11T06:00:00Z,Verdy,Shonan Bellmare,0:0,0:2,0,2,2,A,62,"62,94"
+japan1,J1 League,Japan,2025,2025-05-11,05:05,2025-05-11T05:05:00Z,Albirex Niigata,Urawa Reds,0:0,1:1,1,1,2,D,74,"74,80"
+japan1,J1 League,Japan,2025,2025-05-11,05:00,2025-05-11T05:00:00Z,Kyoto,Nagoya Grampus,0:0,1:1,1,1,2,D,70,"70,84"
+japan1,J1 League,Japan,2025,2025-05-14,10:00,2025-05-14T10:00:00Z,Yokohama F. Marinos,Kashiwa Reysol,0:0,0:2,0,2,2,A,56,"56,91"
+japan1,J1 League,Japan,2025,2025-05-14,10:00,2025-05-14T10:00:00Z,Kawasaki Frontale,Yokohama FC,1:1,2:1,2,1,3,H,4,"4,33,84"
+japan1,J1 League,Japan,2025,2025-05-17,05:30,2025-05-17T05:30:00Z,Avispa Fukuoka,Nagoya Grampus,0:0,1:1,1,1,2,D,81,"81,95"
+japan1,J1 League,Japan,2025,2025-05-17,05:00,2025-05-17T05:00:00Z,Vissel Kobe,Gamba Osaka,0:0,3:2,3,2,5,H,50,"50,56,59,73,96"
+japan1,J1 League,Japan,2025,2025-05-17,07:00,2025-05-17T07:00:00Z,Urawa Reds,FC Tokyo,1:1,3:2,3,2,5,H,9,"9,32,68,80,93"
+japan1,J1 League,Japan,2025,2025-05-17,06:00,2025-05-17T06:00:00Z,Shonan Bellmare,Yokohama FC,0:1,0:1,0,1,1,A,26,26
+japan1,J1 League,Japan,2025,2025-05-17,05:00,2025-05-17T05:00:00Z,Sanfrecce Hiroshima,Verdy,0:0,2:1,2,1,3,H,77,"77,87,89"
+japan1,J1 League,Japan,2025,2025-05-17,05:00,2025-05-17T05:00:00Z,Machida,Kashiwa Reysol,3:0,3:0,3,0,3,H,4,"4,16,47"
+japan1,J1 League,Japan,2025,2025-05-17,06:00,2025-05-17T06:00:00Z,Kashima Antlers,Shimizu S-Pulse,1:0,1:0,1,0,1,H,7,7
+japan1,J1 League,Japan,2025,2025-05-17,05:00,2025-05-17T05:00:00Z,Yokohama F. Marinos,Kyoto,0:1,0:3,0,3,3,A,31,"31,67,81"
+japan1,J1 League,Japan,2025,2025-05-18,06:00,2025-05-18T06:00:00Z,Kawasaki Frontale,Cerezo Osaka,0:0,2:0,2,0,2,H,85,"85,88"
+japan1,J1 League,Japan,2025,2025-05-18,06:00,2025-05-18T06:00:00Z,Okayama,Albirex Niigata,1:1,2:1,2,1,3,H,10,"10,15,58"
+japan1,J1 League,Japan,2025,2025-05-21,10:00,2025-05-21T10:00:00Z,Yokohama F. Marinos,Vissel Kobe,1:1,1:2,1,2,3,A,19,"19,43,51"
+japan1,J1 League,Japan,2025,2025-05-21,10:00,2025-05-21T10:00:00Z,Kawasaki Frontale,Urawa Reds,1:1,2:2,2,2,4,D,42,"42,47,86,94"
+japan1,J1 League,Japan,2025,2025-05-24,06:00,2025-05-24T06:00:00Z,Cerezo Osaka,Avispa Fukuoka,0:0,2:0,2,0,2,H,84,"84,98"
+japan1,J1 League,Japan,2025,2025-05-24,08:30,2025-05-24T08:30:00Z,Nagoya Grampus,Urawa Reds,0:0,2:1,2,1,3,H,51,"51,83,93"
+japan1,J1 League,Japan,2025,2025-05-25,05:00,2025-05-25T05:00:00Z,Shimizu S-Pulse,Vissel Kobe,2:0,3:2,3,2,5,H,15,"15,24,57,72,91"
+japan1,J1 League,Japan,2025,2025-05-25,06:00,2025-05-25T06:00:00Z,Verdy,Kyoto,0:0,1:0,1,0,1,H,94,94
+japan1,J1 League,Japan,2025,2025-05-25,05:00,2025-05-25T05:00:00Z,Yokohama FC,Kashiwa Reysol,1:1,1:1,1,1,2,D,19,"19,32"
+japan1,J1 League,Japan,2025,2025-05-25,05:00,2025-05-25T05:00:00Z,Yokohama F. Marinos,Kashima Antlers,3:1,3:1,3,1,4,H,4,"4,13,27,36"
+japan1,J1 League,Japan,2025,2025-05-25,05:00,2025-05-25T05:00:00Z,Albirex Niigata,Shonan Bellmare,1:1,2:1,2,1,3,H,20,"20,31,71"
+japan1,J1 League,Japan,2025,2025-05-25,06:00,2025-05-25T06:00:00Z,FC Tokyo,Sanfrecce Hiroshima,0:0,0:3,0,3,3,A,49,"49,59,88"
+japan1,J1 League,Japan,2025,2025-05-25,07:00,2025-05-25T07:00:00Z,Kawasaki Frontale,Gamba Osaka,1:0,2:2,2,2,4,D,32,"32,53,60,79"
+japan1,J1 League,Japan,2025,2025-05-25,04:00,2025-05-25T04:00:00Z,Okayama,Machida,1:0,2:2,2,2,4,D,26,"26,55,76,81"
+japan1,J1 League,Japan,2025,2025-05-28,10:30,2025-05-28T10:30:00Z,Urawa Reds,Cerezo Osaka,0:0,0:0,0,0,0,D,,
+japan1,J1 League,Japan,2025,2025-05-31,08:30,2025-05-31T08:30:00Z,Sanfrecce Hiroshima,Kawasaki Frontale,0:0,1:2,1,2,3,A,50,"50,86,91"
+japan1,J1 League,Japan,2025,2025-05-31,09:00,2025-05-31T09:00:00Z,Gamba Osaka,Kashima Antlers,0:1,0:1,0,1,1,A,9,9
+japan1,J1 League,Japan,2025,2025-05-31,05:00,2025-05-31T05:00:00Z,Nagoya Grampus,Albirex Niigata,0:0,3:0,3,0,3,H,55,"55,90,92"
+japan1,J1 League,Japan,2025,2025-05-31,07:00,2025-05-31T07:00:00Z,Kashiwa Reysol,Vissel Kobe,1:2,1:3,1,3,4,A,18,"18,26,40,96"
+japan1,J1 League,Japan,2025,2025-05-31,05:00,2025-05-31T05:00:00Z,Avispa Fukuoka,Verdy,0:0,0:0,0,0,0,D,,
+japan1,J1 League,Japan,2025,2025-05-31,10:00,2025-05-31T10:00:00Z,Kyoto,FC Tokyo,1:0,3:0,3,0,3,H,32,"32,70,75"
+japan1,J1 League,Japan,2025,2025-05-31,05:00,2025-05-31T05:00:00Z,Machida,Yokohama F. Marinos,0:2,0:3,0,3,3,A,23,"23,27,94"
+japan1,J1 League,Japan,2025,2025-06-01,06:03,2025-06-01T06:03:00Z,Cerezo Osaka,Shimizu S-Pulse,2:1,4:2,4,2,6,H,4,"4,13,18,54,70,89"
+japan1,J1 League,Japan,2025,2025-06-01,07:04,2025-06-01T07:04:00Z,Urawa Reds,Yokohama FC,0:1,2:1,2,1,3,H,43,"43,53,83"
+japan1,J1 League,Japan,2025,2025-06-01,06:03,2025-06-01T06:03:00Z,Shonan Bellmare,Okayama,0:1,1:1,1,1,2,D,37,"37,65"
+japan1,J1 League,Japan,2025,2025-06-14,10:00,2025-06-14T10:00:00Z,FC Tokyo,Cerezo Osaka,1:1,2:2,2,2,4,D,3,"3,42,71,81"
+japan1,J1 League,Japan,2025,2025-06-14,08:30,2025-06-14T08:30:00Z,Shonan Bellmare,Machida,0:1,1:2,1,2,3,A,47,"47,62,83"
+japan1,J1 League,Japan,2025,2025-06-14,09:00,2025-06-14T09:00:00Z,Yokohama FC,Kawasaki Frontale,0:0,0:1,0,1,1,A,58,58
+japan1,J1 League,Japan,2025,2025-06-14,09:00,2025-06-14T09:00:00Z,Kashima Antlers,Sanfrecce Hiroshima,0:1,1:1,1,1,2,D,19,"19,92"
+japan1,J1 League,Japan,2025,2025-06-15,05:00,2025-06-15T05:00:00Z,Albirex Niigata,Yokohama F. Marinos,0:0,1:0,1,0,1,H,73,73
+japan1,J1 League,Japan,2025,2025-06-15,09:30,2025-06-15T09:30:00Z,Shimizu S-Pulse,Gamba Osaka,0:0,0:0,0,0,0,D,,
+japan1,J1 League,Japan,2025,2025-06-15,09:00,2025-06-15T09:00:00Z,Verdy,Kashiwa Reysol,0:2,0:3,0,3,3,A,27,"27,46,93"
+japan1,J1 League,Japan,2025,2025-06-15,09:00,2025-06-15T09:00:00Z,Okayama,Avispa Fukuoka,0:0,0:1,0,1,1,A,69,69
+japan1,J1 League,Japan,2025,2025-06-15,09:00,2025-06-15T09:00:00Z,Vissel Kobe,Nagoya Grampus,2:0,2:1,2,1,3,H,44,"44,47,57"
+japan1,J1 League,Japan,2025,2025-06-21,07:00,2025-06-21T07:00:00Z,Machida,Kashima Antlers,2:0,2:1,2,1,3,H,6,"6,34,85"
+japan1,J1 League,Japan,2025,2025-06-21,07:00,2025-06-21T07:00:00Z,Avispa Fukuoka,Albirex Niigata,3:2,3:2,3,2,5,H,4,"4,9,16,36,45"
+japan1,J1 League,Japan,2025,2025-06-21,09:30,2025-06-21T09:30:00Z,Cerezo Osaka,Verdy,1:1,2:1,2,1,3,H,20,"20,47,62"
+japan1,J1 League,Japan,2025,2025-06-21,10:00,2025-06-21T10:00:00Z,Kashiwa Reysol,Kyoto,2:1,3:3,3,3,6,D,19,"19,24,31,53,74,84"
+japan1,J1 League,Japan,2025,2025-06-21,10:00,2025-06-21T10:00:00Z,Nagoya Grampus,Shimizu S-Pulse,0:0,1:1,1,1,2,D,64,"64,88"
+japan1,J1 League,Japan,2025,2025-06-21,10:00,2025-06-21T10:00:00Z,Kawasaki Frontale,Vissel Kobe,1:1,1:2,1,2,3,A,6,"6,10,52"
+japan1,J1 League,Japan,2025,2025-06-21,10:00,2025-06-21T10:00:00Z,Yokohama F. Marinos,Okayama,0:1,0:1,0,1,1,A,17,17
+japan1,J1 League,Japan,2025,2025-06-22,09:30,2025-06-22T09:30:00Z,Gamba Osaka,FC Tokyo,1:0,2:0,2,0,2,H,33,"33,93"
+japan1,J1 League,Japan,2025,2025-06-22,09:00,2025-06-22T09:00:00Z,Yokohama FC,Sanfrecce Hiroshima,0:3,0:4,0,4,4,A,17,"17,23,39,75"
+japan1,J1 League,Japan,2025,2025-06-25,10:30,2025-06-25T10:30:00Z,Yokohama F. Marinos,FC Tokyo,0:0,0:3,0,3,3,A,51,"51,68,85"
+japan1,J1 League,Japan,2025,2025-06-25,10:00,2025-06-25T10:00:00Z,Kawasaki Frontale,Albirex Niigata,2:0,3:1,3,1,4,H,12,"12,35,91,95"
+japan1,J1 League,Japan,2025,2025-06-28,10:00,2025-06-28T10:00:00Z,Kyoto,Gamba Osaka,2:0,3:1,3,1,4,H,17,"17,25,52,88"
+japan1,J1 League,Japan,2025,2025-06-28,10:00,2025-06-28T10:00:00Z,FC Tokyo,Yokohama FC,0:1,2:1,2,1,3,H,4,"4,85,103"
+japan1,J1 League,Japan,2025,2025-06-28,09:00,2025-06-28T09:00:00Z,Kashima Antlers,Okayama,1:0,1:2,1,2,3,A,18,"18,50,59"
+japan1,J1 League,Japan,2025,2025-06-28,10:00,2025-06-28T10:00:00Z,Sanfrecce Hiroshima,Nagoya Grampus,0:2,1:2,1,2,3,A,21,"21,40,90"
+japan1,J1 League,Japan,2025,2025-06-28,10:00,2025-06-28T10:00:00Z,Shonan Bellmare,Yokohama F. Marinos,1:0,1:1,1,1,2,D,41,"41,61"
+japan1,J1 League,Japan,2025,2025-06-28,10:00,2025-06-28T10:00:00Z,Avispa Fukuoka,Vissel Kobe,0:0,0:0,0,0,0,D,,
+japan1,J1 League,Japan,2025,2025-06-28,09:30,2025-06-28T09:30:00Z,Shimizu S-Pulse,Kashiwa Reysol,0:2,0:2,0,2,2,A,8,"8,23"
+japan1,J1 League,Japan,2025,2025-06-29,09:00,2025-06-29T09:00:00Z,Verdy,Kawasaki Frontale,1:0,1:0,1,0,1,H,32,32
+japan1,J1 League,Japan,2025,2025-06-29,09:00,2025-06-29T09:00:00Z,Albirex Niigata,Machida,0:1,0:4,0,4,4,A,43,"43,61,67,76"
+japan1,J1 League,Japan,2025,2025-07-02,10:00,2025-07-02T10:00:00Z,Vissel Kobe,Sanfrecce Hiroshima,0:0,1:0,1,0,1,H,66,66
+japan1,J1 League,Japan,2025,2025-07-05,10:00,2025-07-05T10:00:00Z,Kyoto,Albirex Niigata,2:1,2:1,2,1,3,H,29,"29,34,50"
+japan1,J1 League,Japan,2025,2025-07-05,10:00,2025-07-05T10:00:00Z,Cerezo Osaka,Gamba Osaka,0:0,0:1,0,1,1,A,70,70
+japan1,J1 League,Japan,2025,2025-07-05,09:00,2025-07-05T09:00:00Z,Machida,Shimizu S-Pulse,1:0,3:0,3,0,3,H,14,"14,75,94"
+japan1,J1 League,Japan,2025,2025-07-05,10:00,2025-07-05T10:00:00Z,Nagoya Grampus,Verdy,0:0,0:0,0,0,0,D,,
+japan1,J1 League,Japan,2025,2025-07-05,09:55,2025-07-05T09:55:00Z,Okayama,Sanfrecce Hiroshima,0:0,0:1,0,1,1,A,97,97
+japan1,J1 League,Japan,2025,2025-07-05,10:00,2025-07-05T10:00:00Z,Vissel Kobe,Shonan Bellmare,1:0,4:0,4,0,4,H,14,"14,48,77,93"
+japan1,J1 League,Japan,2025,2025-07-05,10:00,2025-07-05T10:00:00Z,Yokohama FC,Yokohama F. Marinos,0:0,0:1,0,1,1,A,78,78
+japan1,J1 League,Japan,2025,2025-07-05,10:00,2025-07-05T10:00:00Z,Kawasaki Frontale,Kashima Antlers,1:1,2:1,2,1,3,H,25,"25,49,58"
+japan1,J1 League,Japan,2025,2025-07-05,10:00,2025-07-05T10:00:00Z,Kashiwa Reysol,FC Tokyo,0:0,1:0,1,0,1,H,73,73
+japan1,J1 League,Japan,2025,2025-07-19,10:00,2025-07-19T10:00:00Z,Shonan Bellmare,Cerezo Osaka,2:1,3:3,3,3,6,D,6,"6,14,42,47,73,89"
+japan1,J1 League,Japan,2025,2025-07-19,10:00,2025-07-19T10:00:00Z,FC Tokyo,Urawa Reds,1:2,3:2,3,2,5,H,6,"6,15,20,66,88"
+japan1,J1 League,Japan,2025,2025-07-20,10:00,2025-07-20T10:00:00Z,Okayama,Vissel Kobe,0:1,1:2,1,2,3,A,30,"30,64,95"
+japan1,J1 League,Japan,2025,2025-07-20,10:00,2025-07-20T10:00:00Z,Albirex Niigata,Sanfrecce Hiroshima,0:1,0:2,0,2,2,A,2,"2,48"
+japan1,J1 League,Japan,2025,2025-07-20,09:00,2025-07-20T09:00:00Z,Verdy,Machida,0:0,0:1,0,1,1,A,63,63
+japan1,J1 League,Japan,2025,2025-07-20,10:00,2025-07-20T10:00:00Z,Yokohama F. Marinos,Nagoya Grampus,2:0,3:0,3,0,3,H,35,"35,47,94"
+japan1,J1 League,Japan,2025,2025-07-20,10:00,2025-07-20T10:00:00Z,Gamba Osaka,Kawasaki Frontale,1:1,2:1,2,1,3,H,9,"9,48,57"
+japan1,J1 League,Japan,2025,2025-07-20,09:30,2025-07-20T09:30:00Z,Shimizu S-Pulse,Yokohama FC,0:0,2:0,2,0,2,H,59,"59,72"
+japan1,J1 League,Japan,2025,2025-07-20,09:00,2025-07-20T09:00:00Z,Kashima Antlers,Kashiwa Reysol,2:1,3:2,3,2,5,H,5,"5,39,43,76,94"
+japan1,J1 League,Japan,2025,2025-07-21,09:00,2025-07-21T09:00:00Z,Avispa Fukuoka,Kyoto,0:0,2:2,2,2,4,D,54,"54,58,93,95"
+japan1,J1 League,Japan,2025,2025-07-23,10:30,2025-07-23T10:30:00Z,Urawa Reds,Shonan Bellmare,2:0,4:1,4,1,5,H,33,"33,49,71,77,94"
+japan1,J1 League,Japan,2025,2025-07-27,10:00,2025-07-27T10:00:00Z,Urawa Reds,Avispa Fukuoka,0:0,0:0,0,0,0,D,,
+japan1,J1 League,Japan,2025,2025-08-09,09:00,2025-08-09T09:00:00Z,Yokohama FC,Urawa Reds,0:1,1:2,1,2,3,A,8,"8,53,99"
+japan1,J1 League,Japan,2025,2025-08-09,09:00,2025-08-09T09:00:00Z,Verdy,Yokohama F. Marinos,0:0,1:0,1,0,1,H,62,62
+japan1,J1 League,Japan,2025,2025-08-09,10:00,2025-08-09T10:00:00Z,Kawasaki Frontale,Avispa Fukuoka,2:2,2:5,2,5,7,A,4,"4,24,28,35,73,85,88"
+japan1,J1 League,Japan,2025,2025-08-10,10:00,2025-08-10T10:00:00Z,Gamba Osaka,Okayama,0:2,0:3,0,3,3,A,10,"10,36,89"
+japan1,J1 League,Japan,2025,2025-08-10,09:30,2025-08-10T09:30:00Z,Sanfrecce Hiroshima,Shimizu S-Pulse,0:0,0:0,0,0,0,D,,
+japan1,J1 League,Japan,2025,2025-08-10,10:00,2025-08-10T10:00:00Z,Kashiwa Reysol,Shonan Bellmare,1:0,2:0,2,0,2,H,44,"44,90"
+japan1,J1 League,Japan,2025,2025-08-10,10:00,2025-08-10T10:00:00Z,Nagoya Grampus,Kyoto,0:0,1:2,1,2,3,A,61,"61,70,81"
+japan1,J1 League,Japan,2025,2025-08-10,10:00,2025-08-10T10:00:00Z,Machida,Vissel Kobe,2:0,2:0,2,0,2,H,6,"6,36"
+japan1,J1 League,Japan,2025,2025-08-10,10:00,2025-08-10T10:00:00Z,FC Tokyo,Kashima Antlers,0:0,0:1,0,1,1,A,81,81
+japan1,J1 League,Japan,2025,2025-08-11,10:00,2025-08-11T10:00:00Z,Cerezo Osaka,Albirex Niigata,1:1,3:1,3,1,4,H,2,"2,13,54,81"
+japan1,J1 League,Japan,2025,2025-08-16,10:00,2025-08-16T10:00:00Z,Machida,Cerezo Osaka,2:0,3:0,3,0,3,H,21,"21,42,78"
+japan1,J1 League,Japan,2025,2025-08-16,09:30,2025-08-16T09:30:00Z,Shimizu S-Pulse,Yokohama F. Marinos,0:2,1:3,1,3,4,A,16,"16,29,80,90"
+japan1,J1 League,Japan,2025,2025-08-16,10:00,2025-08-16T10:00:00Z,Shonan Bellmare,FC Tokyo,0:1,2:2,2,2,4,D,6,"6,52,66,97"
+japan1,J1 League,Japan,2025,2025-08-16,10:00,2025-08-16T10:00:00Z,Sanfrecce Hiroshima,Gamba Osaka,1:0,1:0,1,0,1,H,19,19
+japan1,J1 League,Japan,2025,2025-08-16,10:00,2025-08-16T10:00:00Z,Urawa Reds,Nagoya Grampus,2:0,2:1,2,1,3,H,7,"7,32,66"
+japan1,J1 League,Japan,2025,2025-08-16,10:00,2025-08-16T10:00:00Z,Kyoto,Verdy,0:0,1:0,1,0,1,H,66,66
+japan1,J1 League,Japan,2025,2025-08-16,10:00,2025-08-16T10:00:00Z,Albirex Niigata,Kawasaki Frontale,1:1,1:1,1,1,2,D,7,"7,46"
+japan1,J1 League,Japan,2025,2025-08-16,10:00,2025-08-16T10:00:00Z,Vissel Kobe,Yokohama FC,0:0,0:1,0,1,1,A,94,94
+japan1,J1 League,Japan,2025,2025-08-16,09:00,2025-08-16T09:00:00Z,Kashima Antlers,Avispa Fukuoka,0:0,1:1,1,1,2,D,50,"50,84"
+japan1,J1 League,Japan,2025,2025-08-17,09:00,2025-08-17T09:00:00Z,Okayama,Kashiwa Reysol,1:0,2:1,2,1,3,H,4,"4,90,95"
+japan1,J1 League,Japan,2025,2025-08-20,10:00,2025-08-20T10:00:00Z,Machida,Gamba Osaka,1:0,3:1,3,1,4,H,17,"17,61,78,90"
+japan1,J1 League,Japan,2025,2025-08-20,10:00,2025-08-20T10:00:00Z,Sanfrecce Hiroshima,Vissel Kobe,0:0,0:1,0,1,1,A,87,87
+japan1,J1 League,Japan,2025,2025-08-22,10:00,2025-08-22T10:00:00Z,Kashiwa Reysol,Urawa Reds,0:2,4:2,4,2,6,H,5,"5,43,54,83,90,96"
+japan1,J1 League,Japan,2025,2025-08-23,10:00,2025-08-23T10:00:00Z,Nagoya Grampus,Kawasaki Frontale,2:2,3:4,3,4,7,A,7,"7,17,32,48,80,81,95"
+japan1,J1 League,Japan,2025,2025-08-23,10:00,2025-08-23T10:00:00Z,Albirex Niigata,Kashima Antlers,1:1,1:2,1,2,3,A,4,"4,17,87"
+japan1,J1 League,Japan,2025,2025-08-23,09:00,2025-08-23T09:00:00Z,Avispa Fukuoka,Shimizu S-Pulse,0:0,0:0,0,0,0,D,,
+japan1,J1 League,Japan,2025,2025-08-23,10:00,2025-08-23T10:00:00Z,Cerezo Osaka,Vissel Kobe,1:0,1:1,1,1,2,D,35,"35,48"
+japan1,J1 League,Japan,2025,2025-08-23,10:00,2025-08-23T10:00:00Z,Gamba Osaka,Yokohama FC,1:1,3:2,3,2,5,H,41,"41,49,56,81,92"
+japan1,J1 League,Japan,2025,2025-08-23,10:30,2025-08-23T10:30:00Z,Yokohama F. Marinos,Machida,0:0,0:0,0,0,0,D,,
+japan1,J1 League,Japan,2025,2025-08-23,10:00,2025-08-23T10:00:00Z,Verdy,Sanfrecce Hiroshima,0:1,0:3,0,3,3,A,6,"6,62,83"
+japan1,J1 League,Japan,2025,2025-08-23,10:00,2025-08-23T10:00:00Z,Okayama,Shonan Bellmare,0:0,1:0,1,0,1,H,65,65
+japan1,J1 League,Japan,2025,2025-08-24,10:00,2025-08-24T10:00:00Z,FC Tokyo,Kyoto,0:3,0:4,0,4,4,A,8,"8,13,45,81"
+japan1,J1 League,Japan,2025,2025-08-30,09:00,2025-08-30T09:00:00Z,Yokohama FC,Verdy,0:0,0:0,0,0,0,D,,
+japan1,J1 League,Japan,2025,2025-08-30,10:00,2025-08-30T10:00:00Z,Kyoto,Okayama,3:0,5:0,5,0,5,H,15,"15,20,30,80,93"
+japan1,J1 League,Japan,2025,2025-08-30,10:00,2025-08-30T10:00:00Z,Vissel Kobe,Yokohama F. Marinos,1:0,1:0,1,0,1,H,37,37
+japan1,J1 League,Japan,2025,2025-08-31,10:00,2025-08-31T10:00:00Z,Shonan Bellmare,Gamba Osaka,3:1,4:5,4,5,9,A,13,"13,37,40,49,49,53,88,97,100"
+japan1,J1 League,Japan,2025,2025-08-31,10:00,2025-08-31T10:00:00Z,Urawa Reds,Albirex Niigata,1:0,1:0,1,0,1,H,30,30
+japan1,J1 League,Japan,2025,2025-08-31,10:00,2025-08-31T10:00:00Z,Cerezo Osaka,Sanfrecce Hiroshima,1:0,1:1,1,1,2,D,35,"35,72"
+japan1,J1 League,Japan,2025,2025-08-31,10:00,2025-08-31T10:00:00Z,Kashiwa Reysol,Avispa Fukuoka,1:1,2:1,2,1,3,H,34,"34,50,76"
+japan1,J1 League,Japan,2025,2025-08-31,10:00,2025-08-31T10:00:00Z,Kawasaki Frontale,Machida,2:2,5:3,5,3,8,H,20,"20,28,36,49,65,71,78,100"
+japan1,J1 League,Japan,2025,2025-08-31,10:00,2025-08-31T10:00:00Z,Nagoya Grampus,FC Tokyo,0:0,1:1,1,1,2,D,65,"65,82"
+japan1,J1 League,Japan,2025,2025-08-31,09:30,2025-08-31T09:30:00Z,Shimizu S-Pulse,Kashima Antlers,1:0,1:1,1,1,2,D,20,"20,75"
+japan1,J1 League,Japan,2025,2025-09-12,10:00,2025-09-12T10:00:00Z,Vissel Kobe,Kashiwa Reysol,0:0,0:0,0,0,0,D,,
+japan1,J1 League,Japan,2025,2025-09-12,10:00,2025-09-12T10:00:00Z,Machida,Yokohama FC,0:0,1:1,1,1,2,D,56,"56,88"
+japan1,J1 League,Japan,2025,2025-09-12,10:00,2025-09-12T10:00:00Z,Sanfrecce Hiroshima,Kyoto,0:0,1:1,1,1,2,D,63,"63,88"
+japan1,J1 League,Japan,2025,2025-09-13,10:00,2025-09-13T10:00:00Z,Gamba Osaka,Urawa Reds,0:0,1:0,1,0,1,H,85,85
+japan1,J1 League,Japan,2025,2025-09-13,10:00,2025-09-13T10:00:00Z,Albirex Niigata,Shimizu S-Pulse,0:1,0:1,0,1,1,A,16,16
+japan1,J1 League,Japan,2025,2025-09-13,09:55,2025-09-13T09:55:00Z,Okayama,Nagoya Grampus,0:0,0:1,0,1,1,A,61,61
+japan1,J1 League,Japan,2025,2025-09-13,09:00,2025-09-13T09:00:00Z,Avispa Fukuoka,Cerezo Osaka,1:0,2:4,2,4,6,A,41,"41,54,64,77,89,98"
+japan1,J1 League,Japan,2025,2025-09-13,10:00,2025-09-13T10:00:00Z,Yokohama F. Marinos,Kawasaki Frontale,0:1,0:3,0,3,3,A,4,"4,62,98"
+japan1,J1 League,Japan,2025,2025-09-13,10:00,2025-09-13T10:00:00Z,Kashima Antlers,Shonan Bellmare,0:0,3:0,3,0,3,H,48,"48,55,68"
+japan1,J1 League,Japan,2025,2025-09-15,10:00,2025-09-15T10:00:00Z,FC Tokyo,Verdy,0:0,1:0,1,0,1,H,60,60
+japan1,J1 League,Japan,2025,2025-09-20,10:00,2025-09-20T10:00:00Z,Urawa Reds,Kashima Antlers,0:1,0:1,0,1,1,A,14,14
+japan1,J1 League,Japan,2025,2025-09-20,10:00,2025-09-20T10:00:00Z,Yokohama F. Marinos,Avispa Fukuoka,2:0,2:0,2,0,2,H,20,"20,42"
+japan1,J1 League,Japan,2025,2025-09-20,09:30,2025-09-20T09:30:00Z,Cerezo Osaka,Kashiwa Reysol,1:1,1:1,1,1,2,D,25,"25,41"
+japan1,J1 League,Japan,2025,2025-09-20,10:00,2025-09-20T10:00:00Z,Kawasaki Frontale,FC Tokyo,0:1,0:1,0,1,1,A,23,23
+japan1,J1 League,Japan,2025,2025-09-20,10:00,2025-09-20T10:00:00Z,Kyoto,Shimizu S-Pulse,0:0,0:1,0,1,1,A,75,75
+japan1,J1 League,Japan,2025,2025-09-20,09:00,2025-09-20T09:00:00Z,Verdy,Okayama,2:2,4:2,4,2,6,H,8,"8,37,48,49,69,88"
+japan1,J1 League,Japan,2025,2025-09-20,08:00,2025-09-20T08:00:00Z,Nagoya Grampus,Shonan Bellmare,3:0,3:1,3,1,4,H,19,"19,31,48,78"
+japan1,J1 League,Japan,2025,2025-09-20,09:00,2025-09-20T09:00:00Z,Yokohama FC,Albirex Niigata,0:0,1:0,1,0,1,H,86,86
+japan1,J1 League,Japan,2025,2025-09-23,09:00,2025-09-23T09:00:00Z,Okayama,Yokohama FC,0:0,0:0,0,0,0,D,,
+japan1,J1 League,Japan,2025,2025-09-23,10:00,2025-09-23T10:00:00Z,Vissel Kobe,Verdy,2:0,4:0,4,0,4,H,10,"10,38,55,67"
+japan1,J1 League,Japan,2025,2025-09-23,10:00,2025-09-23T10:00:00Z,Kyoto,Machida,0:1,1:1,1,1,2,D,16,"16,93"
+japan1,J1 League,Japan,2025,2025-09-23,10:00,2025-09-23T10:00:00Z,Kashiwa Reysol,Sanfrecce Hiroshima,0:0,0:0,0,0,0,D,,
+japan1,J1 League,Japan,2025,2025-09-23,09:00,2025-09-23T09:00:00Z,Kashima Antlers,Cerezo Osaka,1:1,3:1,3,1,4,H,28,"28,31,53,68"
+japan1,J1 League,Japan,2025,2025-09-23,10:00,2025-09-23T10:00:00Z,Gamba Osaka,Yokohama F. Marinos,0:0,3:1,3,1,4,H,60,"60,65,70,79"
+japan1,J1 League,Japan,2025,2025-09-23,09:00,2025-09-23T09:00:00Z,FC Tokyo,Avispa Fukuoka,1:0,1:0,1,0,1,H,41,41
+japan1,J1 League,Japan,2025,2025-09-23,05:00,2025-09-23T05:00:00Z,Albirex Niigata,Nagoya Grampus,0:0,0:0,0,0,0,D,,
+japan1,J1 League,Japan,2025,2025-09-23,09:00,2025-09-23T09:00:00Z,Shimizu S-Pulse,Urawa Reds,0:0,0:0,0,0,0,D,,
+japan1,J1 League,Japan,2025,2025-09-23,10:00,2025-09-23T10:00:00Z,Shonan Bellmare,Kawasaki Frontale,0:1,1:2,1,2,3,A,28,"28,80,82"
+japan1,J1 League,Japan,2025,2025-09-27,08:00,2025-09-27T08:00:00Z,Gamba Osaka,Albirex Niigata,1:1,4:2,4,2,6,H,15,"15,37,49,60,64,75"
+japan1,J1 League,Japan,2025,2025-09-27,09:00,2025-09-27T09:00:00Z,Verdy,Urawa Reds,0:0,0:0,0,0,0,D,,
+japan1,J1 League,Japan,2025,2025-09-27,10:00,2025-09-27T10:00:00Z,Vissel Kobe,Shimizu S-Pulse,0:1,2:1,2,1,3,H,40,"40,65,91"
+japan1,J1 League,Japan,2025,2025-09-27,07:00,2025-09-27T07:00:00Z,Machida,Okayama,0:0,1:0,1,0,1,H,95,95
+japan1,J1 League,Japan,2025,2025-09-27,08:00,2025-09-27T08:00:00Z,Nagoya Grampus,Kashima Antlers,0:2,0:4,0,4,4,A,10,"10,18,87,90"
+japan1,J1 League,Japan,2025,2025-09-27,09:00,2025-09-27T09:00:00Z,Avispa Fukuoka,Sanfrecce Hiroshima,0:1,1:2,1,2,3,A,17,"17,86,92"
+japan1,J1 League,Japan,2025,2025-09-28,09:00,2025-09-28T09:00:00Z,FC Tokyo,Yokohama F. Marinos,0:0,2:3,2,3,5,A,51,"51,59,62,89,97"
+japan1,J1 League,Japan,2025,2025-09-28,10:00,2025-09-28T10:00:00Z,Kawasaki Frontale,Kashiwa Reysol,2:2,4:4,4,4,8,D,7,"7,15,39,50,52,66,79,90"
+japan1,J1 League,Japan,2025,2025-09-28,08:00,2025-09-28T08:00:00Z,Yokohama FC,Shonan Bellmare,1:0,1:0,1,0,1,H,32,32
+japan1,J1 League,Japan,2025,2025-09-28,09:30,2025-09-28T09:30:00Z,Cerezo Osaka,Kyoto,0:1,1:2,1,2,3,A,44,"44,57,87"
+japan1,J1 League,Japan,2025,2025-10-03,10:00,2025-10-03T10:00:00Z,Shonan Bellmare,Verdy,0:0,0:1,0,1,1,A,55,55
+japan1,J1 League,Japan,2025,2025-10-04,08:00,2025-10-04T08:00:00Z,Urawa Reds,Vissel Kobe,0:0,1:0,1,0,1,H,47,47
+japan1,J1 League,Japan,2025,2025-10-04,05:00,2025-10-04T05:00:00Z,Albirex Niigata,Okayama,0:1,1:1,1,1,2,D,24,"24,67"
+japan1,J1 League,Japan,2025,2025-10-04,06:00,2025-10-04T06:00:00Z,Avispa Fukuoka,Yokohama FC,0:0,1:0,1,0,1,H,51,51
+japan1,J1 League,Japan,2025,2025-10-04,08:30,2025-10-04T08:30:00Z,Kashiwa Reysol,Yokohama F. Marinos,1:0,1:0,1,0,1,H,41,41
+japan1,J1 League,Japan,2025,2025-10-04,10:00,2025-10-04T10:00:00Z,Kyoto,Kawasaki Frontale,1:1,1:1,1,1,2,D,8,"8,38"
+japan1,J1 League,Japan,2025,2025-10-04,04:00,2025-10-04T04:00:00Z,Shimizu S-Pulse,FC Tokyo,1:0,1:1,1,1,2,D,34,"34,76"
+japan1,J1 League,Japan,2025,2025-10-04,04:30,2025-10-04T04:30:00Z,Nagoya Grampus,Cerezo Osaka,2:0,2:1,2,1,3,H,37,"37,45,85"
+japan1,J1 League,Japan,2025,2025-10-04,07:00,2025-10-04T07:00:00Z,Sanfrecce Hiroshima,Machida,0:0,2:1,2,1,3,H,50,"50,88,95"
+japan1,J1 League,Japan,2025,2025-10-05,06:00,2025-10-05T06:00:00Z,Kashima Antlers,Gamba Osaka,0:0,0:0,0,0,0,D,,
+japan1,J1 League,Japan,2025,2025-10-17,10:00,2025-10-17T10:00:00Z,Sanfrecce Hiroshima,FC Tokyo,0:0,0:0,0,0,0,D,,
+japan1,J1 League,Japan,2025,2025-10-17,10:00,2025-10-17T10:00:00Z,Vissel Kobe,Kashima Antlers,0:0,0:0,0,0,0,D,,
+japan1,J1 League,Japan,2025,2025-10-18,05:00,2025-10-18T05:00:00Z,Yokohama F. Marinos,Urawa Reds,4:0,4:0,4,0,4,H,6,"6,34,45,49"
+japan1,J1 League,Japan,2025,2025-10-18,05:00,2025-10-18T05:00:00Z,Yokohama FC,Nagoya Grampus,1:0,2:2,2,2,4,D,20,"20,71,80,94"
+japan1,J1 League,Japan,2025,2025-10-18,05:00,2025-10-18T05:00:00Z,Kawasaki Frontale,Shimizu S-Pulse,4:1,5:3,5,3,8,H,4,"4,7,13,37,46,51,69,92"
+japan1,J1 League,Japan,2025,2025-10-18,05:00,2025-10-18T05:00:00Z,Machida,Avispa Fukuoka,0:0,0:0,0,0,0,D,,
+japan1,J1 League,Japan,2025,2025-10-18,05:00,2025-10-18T05:00:00Z,Gamba Osaka,Kashiwa Reysol,0:3,0:5,0,5,5,A,7,"7,15,19,51,73"
+japan1,J1 League,Japan,2025,2025-10-18,05:00,2025-10-18T05:00:00Z,Okayama,Cerezo Osaka,1:1,1:2,1,2,3,A,20,"20,32,63"
+japan1,J1 League,Japan,2025,2025-10-18,05:00,2025-10-18T05:00:00Z,Verdy,Albirex Niigata,1:0,1:0,1,0,1,H,36,36
+japan1,J1 League,Japan,2025,2025-10-19,06:00,2025-10-19T06:00:00Z,Shonan Bellmare,Kyoto,1:0,1:1,1,1,2,D,29,"29,100"
+japan1,J1 League,Japan,2025,2025-10-25,05:00,2025-10-25T05:00:00Z,Nagoya Grampus,Gamba Osaka,0:0,0:2,0,2,2,A,56,"56,93"
+japan1,J1 League,Japan,2025,2025-10-25,05:00,2025-10-25T05:00:00Z,Yokohama F. Marinos,Sanfrecce Hiroshima,1:0,3:0,3,0,3,H,12,"12,86,92"
+japan1,J1 League,Japan,2025,2025-10-25,05:00,2025-10-25T05:00:00Z,Shimizu S-Pulse,Verdy,1:0,1:0,1,0,1,H,18,18
+japan1,J1 League,Japan,2025,2025-10-25,05:00,2025-10-25T05:00:00Z,Urawa Reds,Machida,0:0,0:0,0,0,0,D,,
+japan1,J1 League,Japan,2025,2025-10-25,05:00,2025-10-25T05:00:00Z,Kyoto,Kashima Antlers,1:0,1:1,1,1,2,D,36,"36,96"
+japan1,J1 League,Japan,2025,2025-10-25,05:00,2025-10-25T05:00:00Z,Kashiwa Reysol,Yokohama FC,0:0,2:0,2,0,2,H,72,"72,76"
+japan1,J1 League,Japan,2025,2025-10-25,05:00,2025-10-25T05:00:00Z,FC Tokyo,Okayama,0:0,3:1,3,1,4,H,48,"48,72,88,91"
+japan1,J1 League,Japan,2025,2025-10-25,06:00,2025-10-25T06:00:00Z,Cerezo Osaka,Kawasaki Frontale,2:0,2:0,2,0,2,H,4,"4,7"
+japan1,J1 League,Japan,2025,2025-10-26,05:00,2025-10-26T05:00:00Z,Albirex Niigata,Vissel Kobe,0:1,2:2,2,2,4,D,48,"48,52,74,90"
+japan1,J1 League,Japan,2025,2025-10-26,05:40,2025-10-26T05:40:00Z,Avispa Fukuoka,Shonan Bellmare,0:0,1:0,1,0,1,H,93,93
+japan1,J1 League,Japan,2025,2025-11-08,06:00,2025-11-08T06:00:00Z,Kawasaki Frontale,Okayama,0:0,1:1,1,1,2,D,84,"84,95"
+japan1,J1 League,Japan,2025,2025-11-08,05:00,2025-11-08T05:00:00Z,Kashima Antlers,Yokohama FC,0:0,2:1,2,1,3,H,62,"62,65,67"
+japan1,J1 League,Japan,2025,2025-11-08,05:00,2025-11-08T05:00:00Z,Verdy,Avispa Fukuoka,0:0,0:0,0,0,0,D,,
+japan1,J1 League,Japan,2025,2025-11-08,06:00,2025-11-08T06:00:00Z,Shonan Bellmare,Albirex Niigata,2:0,5:2,5,2,7,H,35,"35,38,52,70,72,85,91"
+japan1,J1 League,Japan,2025,2025-11-08,07:00,2025-11-08T07:00:00Z,Kashiwa Reysol,Nagoya Grampus,0:0,1:0,1,0,1,H,47,47
+japan1,J1 League,Japan,2025,2025-11-09,05:00,2025-11-09T05:00:00Z,Machida,FC Tokyo,0:0,0:1,0,1,1,A,87,87
+japan1,J1 League,Japan,2025,2025-11-09,06:00,2025-11-09T06:00:00Z,Gamba Osaka,Vissel Kobe,0:0,1:1,1,1,2,D,80,"80,89"
+japan1,J1 League,Japan,2025,2025-11-09,04:00,2025-11-09T04:00:00Z,Sanfrecce Hiroshima,Urawa Reds,1:0,3:0,3,0,3,H,43,"43,75,82"
+japan1,J1 League,Japan,2025,2025-11-09,05:00,2025-11-09T05:00:00Z,Kyoto,Yokohama F. Marinos,0:1,0:3,0,3,3,A,35,"35,72,92"
+japan1,J1 League,Japan,2025,2025-11-09,06:00,2025-11-09T06:00:00Z,Shimizu S-Pulse,Cerezo Osaka,0:3,1:4,1,4,5,A,3,"3,11,42,84,93"
+japan1,J1 League,Japan,2025,2025-11-30,05:00,2025-11-30T05:00:00Z,Avispa Fukuoka,Gamba Osaka,0:0,1:0,1,0,1,H,55,55
+japan1,J1 League,Japan,2025,2025-11-30,05:00,2025-11-30T05:00:00Z,Yokohama FC,Kyoto,0:1,0:1,0,1,1,A,23,23
+japan1,J1 League,Japan,2025,2025-11-30,05:00,2025-11-30T05:00:00Z,Vissel Kobe,FC Tokyo,0:0,0:0,0,0,0,D,,
+japan1,J1 League,Japan,2025,2025-11-30,05:00,2025-11-30T05:00:00Z,Verdy,Kashima Antlers,0:0,0:1,0,1,1,A,73,73
+japan1,J1 League,Japan,2025,2025-11-30,05:00,2025-11-30T05:00:00Z,Okayama,Urawa Reds,0:0,0:1,0,1,1,A,72,72
+japan1,J1 League,Japan,2025,2025-11-30,05:00,2025-11-30T05:00:00Z,Machida,Nagoya Grampus,1:0,3:1,3,1,4,H,42,"42,50,61,72"
+japan1,J1 League,Japan,2025,2025-11-30,05:00,2025-11-30T05:00:00Z,Kawasaki Frontale,Sanfrecce Hiroshima,1:1,1:2,1,2,3,A,12,"12,49,56"
+japan1,J1 League,Japan,2025,2025-11-30,05:00,2025-11-30T05:00:00Z,Albirex Niigata,Kashiwa Reysol,0:2,1:3,1,3,4,A,20,"20,45,55,72"
+japan1,J1 League,Japan,2025,2025-11-30,05:00,2025-11-30T05:00:00Z,Yokohama F. Marinos,Cerezo Osaka,1:1,3:1,3,1,4,H,25,"25,48,61,96"
+japan1,J1 League,Japan,2025,2025-11-30,05:00,2025-11-30T05:00:00Z,Shonan Bellmare,Shimizu S-Pulse,1:0,1:0,1,0,1,H,44,44
+japan1,J1 League,Japan,2025,2025-12-06,05:00,2025-12-06T05:00:00Z,Urawa Reds,Kawasaki Frontale,1:0,4:0,4,0,4,H,44,"44,54,58,77"
+japan1,J1 League,Japan,2025,2025-12-06,05:00,2025-12-06T05:00:00Z,Shimizu S-Pulse,Okayama,0:0,1:2,1,2,3,A,63,"63,76,90"
+japan1,J1 League,Japan,2025,2025-12-06,05:00,2025-12-06T05:00:00Z,Sanfrecce Hiroshima,Shonan Bellmare,0:0,2:1,2,1,3,H,78,"78,86,90"
+japan1,J1 League,Japan,2025,2025-12-06,05:00,2025-12-06T05:00:00Z,Nagoya Grampus,Avispa Fukuoka,0:0,1:0,1,0,1,H,96,96
+japan1,J1 League,Japan,2025,2025-12-06,05:00,2025-12-06T05:00:00Z,Gamba Osaka,Verdy,2:0,4:1,4,1,5,H,43,"43,49,50,77,94"
+japan1,J1 League,Japan,2025,2025-12-06,05:00,2025-12-06T05:00:00Z,Kashima Antlers,Yokohama F. Marinos,1:0,2:1,2,1,3,H,20,"20,57,90"
+japan1,J1 League,Japan,2025,2025-12-06,05:00,2025-12-06T05:00:00Z,Kashiwa Reysol,Machida,0:0,1:0,1,0,1,H,63,63
+japan1,J1 League,Japan,2025,2025-12-06,05:00,2025-12-06T05:00:00Z,Cerezo Osaka,Yokohama FC,1:2,1:3,1,3,4,A,20,"20,30,42,64"
+japan1,J1 League,Japan,2025,2025-12-06,05:00,2025-12-06T05:00:00Z,Kyoto,Vissel Kobe,1:0,2:0,2,0,2,H,38,"38,77"
+japan1,J1 League,Japan,2025,2025-12-06,05:00,2025-12-06T05:00:00Z,FC Tokyo,Albirex Niigata,1:1,1:1,1,1,2,D,9,"9,46"
+japan1,J1 League,Japan,2026,2026-02-06,10:00,2026-02-06T10:00:00Z,Yokohama F. Marinos,Machida,1:3,2:3,2,3,5,A,8,"8,16,17,47,67"
+japan1,J1 League,Japan,2026,2026-02-06,10:00,2026-02-06T10:00:00Z,V-Varen Nagasaki,Sanfrecce Hiroshima,0:1,1:3,1,3,4,A,35,"35,50,54,81"
+japan1,J1 League,Japan,2026,2026-02-07,04:00,2026-02-07T04:00:00Z,Chiba,Urawa Reds,0:2,0:2,0,2,2,A,5,"5,12"
+japan1,J1 League,Japan,2026,2026-02-08,07:00,2026-02-08T07:00:00Z,Verdy,Mito,2:0,3:1,3,1,4,H,8,"8,21,49,59"
+japan1,J1 League,Japan,2026,2026-02-08,05:00,2026-02-08T05:00:00Z,Nagoya Grampus,Shimizu S-Pulse,0:0,1:0,1,0,1,H,58,58
+japan1,J1 League,Japan,2026,2026-02-08,06:00,2026-02-08T06:00:00Z,Kawasaki Frontale,Kashiwa Reysol,3:1,5:3,5,3,8,H,6,"6,11,25,38,60,68,81,94"
+japan1,J1 League,Japan,2026,2026-02-13,10:00,2026-02-13T10:00:00Z,Vissel Kobe,V-Varen Nagasaki,2:0,2:0,2,0,2,H,25,"25,42"
+japan1,J1 League,Japan,2026,2026-02-14,06:00,2026-02-14T06:00:00Z,Kashima Antlers,Yokohama F. Marinos,0:0,1:0,1,0,1,H,76,76
+japan1,J1 League,Japan,2026,2026-02-15,05:00,2026-02-15T05:00:00Z,Kashiwa Reysol,Verdy,1:0,1:2,1,2,3,A,33,"33,63,92"
+japan1,J1 League,Japan,2026,2026-02-15,06:00,2026-02-15T06:00:00Z,Avispa Fukuoka,Cerezo Osaka,0:2,0:2,0,2,2,A,19,"19,44"
+japan1,J1 League,Japan,2026,2026-02-21,07:00,2026-02-21T07:00:00Z,Kashima Antlers,Kashiwa Reysol,1:0,2:0,2,0,2,H,36,"36,53"
+japan1,J1 League,Japan,2026,2026-02-21,05:00,2026-02-21T05:00:00Z,Yokohama F. Marinos,Urawa Reds,0:0,0:2,0,2,2,A,55,"55,84"
+japan1,J1 League,Japan,2026,2026-02-21,06:00,2026-02-21T06:00:00Z,Kawasaki Frontale,FC Tokyo,1:2,1:2,1,2,3,A,18,"18,31,37"
+japan1,J1 League,Japan,2026,2026-02-21,05:30,2026-02-21T05:30:00Z,Shimizu S-Pulse,Vissel Kobe,0:0,1:0,1,0,1,H,55,55
+japan1,J1 League,Japan,2026,2026-02-21,06:00,2026-02-21T06:00:00Z,Nagoya Grampus,V-Varen Nagasaki,0:0,1:3,1,3,4,A,58,"58,79,94,96"
+japan1,J1 League,Japan,2026,2026-02-22,06:00,2026-02-22T06:00:00Z,Cerezo Osaka,Sanfrecce Hiroshima,0:0,1:2,1,2,3,A,55,"55,95,97"
+japan1,J1 League,Japan,2026,2026-02-22,05:00,2026-02-22T05:00:00Z,Kyoto,Avispa Fukuoka,1:0,2:0,2,0,2,H,32,"32,77"
+japan1,J1 League,Japan,2026,2026-02-22,05:00,2026-02-22T05:00:00Z,Okayama,Gamba Osaka,1:1,1:2,1,2,3,A,14,"14,32,76"
+japan1,J1 League,Japan,2026,2026-02-27,10:00,2026-02-27T10:00:00Z,Vissel Kobe,Avispa Fukuoka,0:0,2:1,2,1,3,H,53,"53,60,90"
+japan1,J1 League,Japan,2026,2026-02-27,10:00,2026-02-27T10:00:00Z,Machida,Chiba,1:0,2:1,2,1,3,H,5,"5,59,64"
+japan1,J1 League,Japan,2026,2026-02-27,10:00,2026-02-27T10:00:00Z,Sanfrecce Hiroshima,Kyoto,1:0,1:2,1,2,3,A,39,"39,81,93"
+japan1,J1 League,Japan,2026,2026-02-28,05:00,2026-02-28T05:00:00Z,Urawa Reds,Kashima Antlers,2:1,2:3,2,3,5,A,14,"14,19,45,55,90"
+japan1,J1 League,Japan,2026,2026-02-28,06:00,2026-02-28T06:00:00Z,FC Tokyo,Kashiwa Reysol,0:0,0:2,0,2,2,A,54,"54,82"
+japan1,J1 League,Japan,2026,2026-02-28,04:00,2026-02-28T04:00:00Z,Yokohama F. Marinos,Verdy,1:0,3:2,3,2,5,H,47,"47,49,49,69,91"
+japan1,J1 League,Japan,2026,2026-02-28,08:00,2026-02-28T08:00:00Z,V-Varen Nagasaki,Cerezo Osaka,1:0,1:0,1,0,1,H,38,38
+japan1,J1 League,Japan,2026,2026-03-07,07:00,2026-03-07T07:00:00Z,Avispa Fukuoka,Nagoya Grampus,0:3,1:5,1,5,6,A,12,"12,25,39,64,89,96"
+japan1,J1 League,Japan,2026,2026-03-07,04:00,2026-03-07T04:00:00Z,Chiba,Kashiwa Reysol,0:0,2:1,2,1,3,H,48,"48,61,88"
+japan1,J1 League,Japan,2026,2026-03-07,06:00,2026-03-07T06:00:00Z,Urawa Reds,Mito,1:0,2:0,2,0,2,H,41,"41,93"
+japan1,J1 League,Japan,2026,2026-03-07,05:00,2026-03-07T05:00:00Z,FC Tokyo,Yokohama F. Marinos,2:0,3:0,3,0,3,H,1,"1,16,46"
+japan1,J1 League,Japan,2026,2026-03-07,07:00,2026-03-07T07:00:00Z,Kashima Antlers,Verdy,2:0,2:0,2,0,2,H,26,"26,50"
+japan1,J1 League,Japan,2026,2026-03-08,03:55,2026-03-08T03:55:00Z,Okayama,Kyoto,0:0,1:0,1,0,1,H,84,84
+japan1,J1 League,Japan,2026,2026-03-08,06:00,2026-03-08T06:00:00Z,Gamba Osaka,V-Varen Nagasaki,1:2,3:2,3,2,5,H,13,"13,21,27,51,83"
+japan1,J1 League,Japan,2026,2026-03-14,05:00,2026-03-14T05:00:00Z,Kashiwa Reysol,Machida,0:1,0:1,0,1,1,A,29,29
+japan1,J1 League,Japan,2026,2026-03-14,06:00,2026-03-14T06:00:00Z,Sanfrecce Hiroshima,Gamba Osaka,1:0,2:0,2,0,2,H,41,"41,67"
+japan1,J1 League,Japan,2026,2026-03-14,05:00,2026-03-14T05:00:00Z,Kyoto,Cerezo Osaka,0:0,1:2,1,2,3,A,48,"48,71,96"
+japan1,J1 League,Japan,2026,2026-03-14,05:00,2026-03-14T05:00:00Z,Nagoya Grampus,Vissel Kobe,0:1,0:3,0,3,3,A,12,"12,58,88"
+japan1,J1 League,Japan,2026,2026-03-14,06:00,2026-03-14T06:00:00Z,Kashima Antlers,Kawasaki Frontale,0:0,1:0,1,0,1,H,79,79
+japan1,J1 League,Japan,2026,2026-03-14,07:00,2026-03-14T07:00:00Z,Verdy,Urawa Reds,1:0,1:0,1,0,1,H,14,14
+japan1,J1 League,Japan,2026,2026-03-14,04:00,2026-03-14T04:00:00Z,Yokohama F. Marinos,Chiba,0:0,2:0,2,0,2,H,52,"52,74"
+japan1,J1 League,Japan,2026,2026-03-15,05:00,2026-03-15T05:00:00Z,V-Varen Nagasaki,Avispa Fukuoka,0:0,1:0,1,0,1,H,76,76
+japan1,J1 League,Japan,2026,2026-03-18,10:00,2026-03-18T10:00:00Z,Mito,Yokohama F. Marinos,0:0,1:0,1,0,1,H,62,62
+japan1,J1 League,Japan,2026,2026-03-18,10:00,2026-03-18T10:00:00Z,Nagoya Grampus,Sanfrecce Hiroshima,1:0,2:1,2,1,3,H,4,"4,50,69"
+japan1,J1 League,Japan,2026,2026-03-18,10:00,2026-03-18T10:00:00Z,Verdy,Kawasaki Frontale,0:2,0:2,0,2,2,A,9,"9,23"
+japan1,J1 League,Japan,2026,2026-03-18,10:30,2026-03-18T10:30:00Z,Machida,Kashima Antlers,0:2,0:3,0,3,3,A,5,"5,44,91"
+japan1,J1 League,Japan,2026,2026-03-18,09:30,2026-03-18T09:30:00Z,Cerezo Osaka,Okayama,1:1,1:2,1,2,3,A,19,"19,45,69"
+japan1,J1 League,Japan,2026,2026-03-18,10:00,2026-03-18T10:00:00Z,V-Varen Nagasaki,Kyoto,1:1,1:2,1,2,3,A,5,"5,42,75"
+japan1,J1 League,Japan,2026,2026-03-18,10:00,2026-03-18T10:00:00Z,Chiba,FC Tokyo,0:1,1:2,1,2,3,A,31,"31,78,80"
+japan1,J1 League,Japan,2026,2026-03-21,05:00,2026-03-21T05:00:00Z,Okayama,V-Varen Nagasaki,0:0,0:1,0,1,1,A,93,93
+japan1,J1 League,Japan,2026,2026-03-22,04:00,2026-03-22T04:00:00Z,Shimizu S-Pulse,Sanfrecce Hiroshima,2:0,3:1,3,1,4,H,19,"19,21,66,84"
+japan1,J1 League,Japan,2026,2026-03-22,06:00,2026-03-22T06:00:00Z,Kashima Antlers,Chiba,1:0,2:1,2,1,3,H,4,"4,70,84"
+japan1,J1 League,Japan,2026,2026-03-22,07:00,2026-03-22T07:00:00Z,Kashiwa Reysol,Mito,2:0,3:0,3,0,3,H,15,"15,31,83"
+japan1,J1 League,Japan,2026,2026-03-22,07:00,2026-03-22T07:00:00Z,Urawa Reds,Machida,0:1,1:2,1,2,3,A,26,"26,55,81"
+japan1,J1 League,Japan,2026,2026-03-22,06:00,2026-03-22T06:00:00Z,Kawasaki Frontale,Yokohama F. Marinos,0:1,0:5,0,5,5,A,30,"30,53,62,72,78"
+japan1,J1 League,Japan,2026,2026-03-27,10:00,2026-03-27T10:00:00Z,Vissel Kobe,Sanfrecce Hiroshima,0:0,2:1,2,1,3,H,49,"49,84,94"
+japan1,J1 League,Japan,2026,2026-04-01,10:00,2026-04-01T10:00:00Z,Vissel Kobe,Shimizu S-Pulse,1:0,2:0,2,0,2,H,28,"28,61"
+japan1,J1 League,Japan,2026,2026-04-01,10:00,2026-04-01T10:00:00Z,Machida,FC Tokyo,0:1,0:3,0,3,3,A,32,"32,64,77"
+japan1,J1 League,Japan,2026,2026-04-04,06:00,2026-04-04T06:00:00Z,Nagoya Grampus,Cerezo Osaka,0:0,3:0,3,0,3,H,46,"46,53,61"
+japan1,J1 League,Japan,2026,2026-04-04,07:00,2026-04-04T07:00:00Z,Gamba Osaka,Kyoto,1:0,2:0,2,0,2,H,13,"13,75"
+japan1,J1 League,Japan,2026,2026-04-04,04:00,2026-04-04T04:00:00Z,Chiba,Verdy,2:0,3:2,3,2,5,H,19,"19,40,46,62,85"
+japan1,J1 League,Japan,2026,2026-04-05,05:00,2026-04-05T05:00:00Z,Okayama,Vissel Kobe,0:2,1:4,1,4,5,A,8,"8,45,62,65,88"
+japan1,J1 League,Japan,2026,2026-04-05,05:00,2026-04-05T05:00:00Z,Sanfrecce Hiroshima,Avispa Fukuoka,0:1,0:1,0,1,1,A,16,16
+japan1,J1 League,Japan,2026,2026-04-05,05:00,2026-04-05T05:00:00Z,Kashiwa Reysol,Yokohama F. Marinos,1:0,3:0,3,0,3,H,18,"18,80,82"
+japan1,J1 League,Japan,2026,2026-04-05,04:00,2026-04-05T04:00:00Z,V-Varen Nagasaki,Shimizu S-Pulse,0:3,0:3,0,3,3,A,1,"1,4,48"
+japan1,J1 League,Japan,2026,2026-04-05,07:00,2026-04-05T07:00:00Z,Kawasaki Frontale,Urawa Reds,1:1,3:2,3,2,5,H,2,"2,9,56,77,94"
+japan1,J1 League,Japan,2026,2026-04-11,06:00,2026-04-11T06:00:00Z,Yokohama F. Marinos,FC Tokyo,0:1,1:3,1,3,4,A,45,"45,64,74,78"
+japan1,J1 League,Japan,2026,2026-04-11,06:00,2026-04-11T06:00:00Z,Vissel Kobe,Nagoya Grampus,1:1,3:2,3,2,5,H,27,"27,29,52,68,81"
+japan1,J1 League,Japan,2026,2026-04-11,05:00,2026-04-11T05:00:00Z,Machida,Kashiwa Reysol,0:0,1:0,1,0,1,H,75,75
+japan1,J1 League,Japan,2026,2026-04-11,07:00,2026-04-11T07:00:00Z,Gamba Osaka,Cerezo Osaka,0:1,0:1,0,1,1,A,40,40
+japan1,J1 League,Japan,2026,2026-04-11,07:00,2026-04-11T07:00:00Z,Kyoto,Okayama,3:1,5:1,5,1,6,H,12,"12,31,50,53,56,91"
+japan1,J1 League,Japan,2026,2026-04-11,05:00,2026-04-11T05:00:00Z,Avispa Fukuoka,V-Varen Nagasaki,0:0,1:0,1,0,1,H,62,62
+japan1,J1 League,Japan,2026,2026-04-12,07:00,2026-04-12T07:00:00Z,Kawasaki Frontale,Kashima Antlers,0:0,0:2,0,2,2,A,53,"53,64"
+japan1,J1 League,Japan,2026,2026-04-18,05:00,2026-04-18T05:00:00Z,Kashima Antlers,Urawa Reds,0:0,1:0,1,0,1,H,81,81
+japan1,J1 League,Japan,2026,2026-04-18,07:00,2026-04-18T07:00:00Z,Cerezo Osaka,Kyoto,1:0,3:0,3,0,3,H,18,"18,66,96"
+japan1,J1 League,Japan,2026,2026-04-18,05:00,2026-04-18T05:00:00Z,Sanfrecce Hiroshima,V-Varen Nagasaki,1:0,2:0,2,0,2,H,10,"10,52"
+japan1,J1 League,Japan,2026,2026-04-18,06:00,2026-04-18T06:00:00Z,Verdy,Chiba,0:0,1:0,1,0,1,H,51,51
+japan1,J1 League,Japan,2026,2026-04-18,04:00,2026-04-18T04:00:00Z,Yokohama F. Marinos,Kawasaki Frontale,1:1,1:2,1,2,3,A,15,"15,48,98"
+japan1,J1 League,Japan,2026,2026-04-19,04:00,2026-04-19T04:00:00Z,Mito,Kashiwa Reysol,0:0,2:0,2,0,2,H,60,"60,65"
+japan1,J1 League,Japan,2026,2026-04-22,10:00,2026-04-22T10:00:00Z,Gamba Osaka,Avispa Fukuoka,1:2,1:2,1,2,3,A,9,"9,43,50"
+japan1,J1 League,Japan,2026,2026-04-24,10:00,2026-04-24T10:00:00Z,Kashiwa Reysol,Kashima Antlers,0:1,0:1,0,1,1,A,46,46
+japan1,J1 League,Japan,2026,2026-04-24,10:00,2026-04-24T10:00:00Z,FC Tokyo,Mito,3:1,5:2,5,2,7,H,17,"17,35,43,50,68,70,74"
+japan1,J1 League,Japan,2026,2026-04-25,07:00,2026-04-25T07:00:00Z,Sanfrecce Hiroshima,Cerezo Osaka,0:1,2:1,2,1,3,H,12,"12,86,93"
+japan1,J1 League,Japan,2026,2026-04-25,05:00,2026-04-25T05:00:00Z,Okayama,Avispa Fukuoka,1:0,2:0,2,0,2,H,27,"27,61"
+japan1,J1 League,Japan,2026,2026-04-25,05:00,2026-04-25T05:00:00Z,Shimizu S-Pulse,Nagoya Grampus,0:1,0:2,0,2,2,A,45,"45,88"
+japan1,J1 League,Japan,2026,2026-04-25,05:00,2026-04-25T05:00:00Z,Urawa Reds,Yokohama F. Marinos,1:1,2:3,2,3,5,A,21,"21,28,62,79,90"
+japan1,J1 League,Japan,2026,2026-04-25,06:00,2026-04-25T06:00:00Z,Kawasaki Frontale,Chiba,1:0,2:1,2,1,3,H,5,"5,85,89"
+japan1,J1 League,Japan,2026,2026-04-29,05:00,2026-04-29T05:00:00Z,Chiba,Yokohama F. Marinos,1:0,2:3,2,3,5,A,18,"18,48,58,63,98"
+japan1,J1 League,Japan,2026,2026-04-29,06:00,2026-04-29T06:00:00Z,Urawa Reds,Kawasaki Frontale,0:0,2:0,2,0,2,H,54,"54,71"
+japan1,J1 League,Japan,2026,2026-04-29,04:00,2026-04-29T04:00:00Z,Shimizu S-Pulse,V-Varen Nagasaki,1:1,1:2,1,2,3,A,21,"21,33,46"
+japan1,J1 League,Japan,2026,2026-04-29,04:00,2026-04-29T04:00:00Z,Verdy,Kashima Antlers,2:1,2:1,2,1,3,H,19,"19,34,40"
+japan1,J1 League,Japan,2026,2026-04-29,07:00,2026-04-29T07:00:00Z,Kashiwa Reysol,FC Tokyo,0:1,1:3,1,3,4,A,43,"43,60,72,89"
+japan1,J1 League,Japan,2026,2026-05-02,06:00,2026-05-02T06:00:00Z,Gamba Osaka,Vissel Kobe,2:0,5:0,5,0,5,H,22,"22,36,52,80,82"
+japan1,J1 League,Japan,2026,2026-05-02,07:00,2026-05-02T07:00:00Z,Urawa Reds,Chiba,1:0,2:0,2,0,2,H,41,"41,64"
+japan1,J1 League,Japan,2026,2026-05-02,05:00,2026-05-02T05:00:00Z,FC Tokyo,Kawasaki Frontale,1:0,2:0,2,0,2,H,41,"41,56"
+japan1,J1 League,Japan,2026,2026-05-02,04:00,2026-05-02T04:00:00Z,Okayama,Sanfrecce Hiroshima,0:0,1:0,1,0,1,H,83,83
+japan1,J1 League,Japan,2026,2026-05-02,05:00,2026-05-02T05:00:00Z,Kyoto,Shimizu S-Pulse,1:0,1:2,1,2,3,A,16,"16,64,68"
+japan1,J1 League,Japan,2026,2026-05-03,05:03,2026-05-03T05:03:00Z,Verdy,Kashiwa Reysol,0:0,1:0,1,0,1,H,90,90
+japan1,J1 League,Japan,2026,2026-05-03,08:00,2026-05-03T08:00:00Z,V-Varen Nagasaki,Nagoya Grampus,1:1,1:2,1,2,3,A,29,"29,34,54"
+japan1,J1 League,Japan,2026,2026-05-06,10:00,2026-05-06T10:00:00Z,Kashiwa Reysol,Urawa Reds,0:0,0:1,0,1,1,A,58,58
+japan1,J1 League,Japan,2026,2026-05-06,07:00,2026-05-06T07:00:00Z,Machida,Yokohama F. Marinos,0:0,2:0,2,0,2,H,53,"53,66"
+japan1,J1 League,Japan,2026,2026-05-06,08:00,2026-05-06T08:00:00Z,Kawasaki Frontale,Verdy,0:0,1:0,1,0,1,H,73,73
+japan1,J1 League,Japan,2026,2026-05-06,07:00,2026-05-06T07:00:00Z,Kashima Antlers,Mito,0:0,3:0,3,0,3,H,58,"58,71,79"
+japan1,J1 League,Japan,2026,2026-05-06,06:00,2026-05-06T06:00:00Z,FC Tokyo,Chiba,0:1,0:3,0,3,3,A,6,"6,73,79"
+japan1,J1 League,Japan,2026,2026-05-06,05:00,2026-05-06T05:00:00Z,Nagoya Grampus,Gamba Osaka,2:0,2:1,2,1,3,H,8,"8,31,95"
+japan1,J1 League,Japan,2026,2026-05-06,04:03,2026-05-06T04:03:00Z,V-Varen Nagasaki,Okayama,2:0,2:1,2,1,3,H,19,"19,43,50"
+japan1,J1 League,Japan,2026,2026-05-09,05:00,2026-05-09T05:00:00Z,Mito,Urawa Reds,0:1,1:4,1,4,5,A,24,"24,70,77,79,84"
+japan1,J1 League,Japan,2026,2026-05-09,07:00,2026-05-09T07:00:00Z,Cerezo Osaka,V-Varen Nagasaki,1:1,3:2,3,2,5,H,25,"25,28,63,72,94"
+japan1,J1 League,Japan,2026,2026-05-10,05:00,2026-05-10T05:00:00Z,Vissel Kobe,Okayama,0:2,0:3,0,3,3,A,28,"28,43,89"
+japan1,J1 League,Japan,2026,2026-05-10,06:00,2026-05-10T06:00:00Z,FC Tokyo,Verdy,1:1,2:1,2,1,3,H,29,"29,41,95"
+japan1,J1 League,Japan,2026,2026-05-10,07:00,2026-05-10T07:00:00Z,Nagoya Grampus,Kyoto,2:0,3:0,3,0,3,H,9,"9,29,90"
+japan1,J1 League,Japan,2026,2026-05-10,06:00,2026-05-10T06:00:00Z,Gamba Osaka,Sanfrecce Hiroshima,0:0,0:1,0,1,1,A,68,68
+japan1,J1 League,Japan,2026,2026-05-10,07:00,2026-05-10T07:00:00Z,Kashiwa Reysol,Kawasaki Frontale,0:0,1:0,1,0,1,H,73,73
+japan1,J1 League,Japan,2026,2026-05-10,08:00,2026-05-10T08:00:00Z,Chiba,Machida,0:2,0:2,0,2,2,A,7,"7,36"
+japan1,J1 League,Japan,2026,2026-05-13,10:00,2026-05-13T10:00:00Z,Vissel Kobe,Kyoto,0:0,1:0,1,0,1,H,78,78

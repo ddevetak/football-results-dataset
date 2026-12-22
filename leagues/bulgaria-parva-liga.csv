@@ -1,0 +1,774 @@
+league,league_name,country,season,match_date,time,kickoff_utc,home_team,away_team,ht_result,ft_result,home_goals,away_goals,total_goals,result,first_goal_time,all_goal_times
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-07-14,18:00,2023-07-14T18:00:00Z,Krumovgrad,Ludogorets,2:1,3:1,3,1,4,H,6,"6,17,39,68"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-07-14,15:45,2023-07-14T15:45:00Z,Pirin Blagoevgrad,Beroe,1:1,1:2,1,2,3,A,22,"22,48,50"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-07-15,18:00,2023-07-15T18:00:00Z,Arda,Cherno More,0:1,3:3,3,3,6,D,44,"44,53,62,64,79,83"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-07-15,15:45,2023-07-15T15:45:00Z,Levski Sofia,CSKA 1948 Sofia,1:1,1:2,1,2,3,A,32,"32,41,80"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-07-16,15:30,2023-07-16T15:30:00Z,Lok. Plovdiv,Botev Plovdiv,0:1,1:1,1,1,2,D,14,"14,77"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-07-16,18:00,2023-07-16T18:00:00Z,Hebar,CSKA Sofia,0:0,0:0,0,0,0,D,,
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-07-17,17:45,2023-07-17T17:45:00Z,Etar,Slavia Sofia,0:1,0:1,0,1,1,A,43,43
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-07-17,15:30,2023-07-17T15:30:00Z,Lok. Sofia,Botev Vratsa,0:0,1:0,1,0,1,H,58,58
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-07-21,18:15,2023-07-21T18:15:00Z,CSKA Sofia,Krumovgrad,1:0,1:0,1,0,1,H,24,24
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-07-21,16:00,2023-07-21T16:00:00Z,CSKA 1948 Sofia,Pirin Blagoevgrad,2:0,3:0,3,0,3,H,9,"9,22,91"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-07-22,18:30,2023-07-22T18:30:00Z,Ludogorets,Etar,1:0,5:0,5,0,5,H,18,"18,46,49,57,71"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-07-22,16:15,2023-07-22T16:15:00Z,Botev Plovdiv,Levski Sofia,0:0,1:3,1,3,4,A,56,"56,74,81,86"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-07-23,18:15,2023-07-23T18:15:00Z,Lok. Sofia,Lok. Plovdiv,1:1,2:4,2,4,6,A,21,"21,27,61,71,80,88"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-07-23,16:00,2023-07-23T16:00:00Z,Cherno More,Hebar,1:0,1:0,1,0,1,H,32,32
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-07-24,18:15,2023-07-24T18:15:00Z,Beroe,Arda,1:0,1:0,1,0,1,H,8,8
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-07-24,16:00,2023-07-24T16:00:00Z,Botev Vratsa,Slavia Sofia,0:0,2:0,2,0,2,H,46,"46,74"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-07-28,18:15,2023-07-28T18:15:00Z,Krumovgrad,Cherno More,1:1,1:3,1,3,4,A,39,"39,45,86,95"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-07-29,16:00,2023-07-29T16:00:00Z,Hebar,Beroe,0:0,1:0,1,0,1,H,71,71
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-07-29,18:15,2023-07-29T18:15:00Z,Pirin Blagoevgrad,Botev Plovdiv,0:0,0:0,0,0,0,D,,
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-07-30,18:15,2023-07-30T18:15:00Z,Levski Sofia,Lok. Sofia,2:0,6:0,6,0,6,H,20,"20,38,51,65,72,79"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-07-31,18:15,2023-07-31T18:15:00Z,Lok. Plovdiv,Botev Vratsa,2:0,4:0,4,0,4,H,22,"22,27,81,96"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-08-04,16:00,2023-08-04T16:00:00Z,Cherno More,Etar,0:0,2:1,2,1,3,H,48,"48,69,83"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-08-04,18:15,2023-08-04T18:15:00Z,Botev Plovdiv,Arda,0:2,0:2,0,2,2,A,40,"40,42"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-08-05,18:15,2023-08-05T18:15:00Z,Lok. Sofia,Pirin Blagoevgrad,1:0,2:0,2,0,2,H,48,"48,82"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-08-05,16:00,2023-08-05T16:00:00Z,Botev Vratsa,Ludogorets,0:1,0:5,0,5,5,A,8,"8,48,62,64,72"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-08-06,18:15,2023-08-06T18:15:00Z,Lok. Plovdiv,Levski Sofia,2:1,2:1,2,1,3,H,8,"8,32,40"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-08-06,15:45,2023-08-06T15:45:00Z,CSKA Sofia,Slavia Sofia,0:0,1:1,1,1,2,D,76,"76,82"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-08-07,18:15,2023-08-07T18:15:00Z,Beroe,Krumovgrad,2:0,2:0,2,0,2,H,12,"12,47"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-08-07,16:00,2023-08-07T16:00:00Z,CSKA 1948 Sofia,Hebar,0:0,1:1,1,1,2,D,46,"46,80"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-08-11,18:15,2023-08-11T18:15:00Z,Pirin Blagoevgrad,Lok. Plovdiv,0:0,0:1,0,1,1,A,71,71
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-08-11,16:00,2023-08-11T16:00:00Z,Arda,Lok. Sofia,1:0,1:0,1,0,1,H,21,21
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-08-12,18:15,2023-08-12T18:15:00Z,Slavia Sofia,Cherno More,1:2,1:5,1,5,6,A,4,"4,22,37,63,90,95"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-08-12,16:00,2023-08-12T16:00:00Z,Hebar,Botev Plovdiv,0:0,1:0,1,0,1,H,48,48
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-08-13,18:15,2023-08-13T18:15:00Z,Ludogorets,CSKA Sofia,2:0,3:0,3,0,3,H,8,"8,33,56"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-08-13,15:45,2023-08-13T15:45:00Z,Levski Sofia,Botev Vratsa,0:0,1:0,1,0,1,H,83,83
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-08-14,18:15,2023-08-14T18:15:00Z,Krumovgrad,CSKA 1948 Sofia,0:0,1:0,1,0,1,H,73,73
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-08-14,16:00,2023-08-14T16:00:00Z,Etar,Beroe,1:1,2:2,2,2,4,D,25,"25,41,59,77"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-08-18,18:15,2023-08-18T18:15:00Z,Lok. Plovdiv,Arda,0:0,1:0,1,0,1,H,69,69
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-08-18,16:00,2023-08-18T16:00:00Z,Lok. Sofia,Hebar,0:1,0:1,0,1,1,A,25,25
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-08-19,18:15,2023-08-19T18:15:00Z,Botev Vratsa,CSKA Sofia,0:1,0:2,0,2,2,A,6,"6,84"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-08-19,16:00,2023-08-19T16:00:00Z,Beroe,Slavia Sofia,3:0,3:0,3,0,3,H,17,"17,39,42"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-08-20,18:15,2023-08-20T18:15:00Z,Cherno More,Ludogorets,0:0,1:0,1,0,1,H,56,56
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-08-20,16:00,2023-08-20T16:00:00Z,Botev Plovdiv,Krumovgrad,1:0,1:2,1,2,3,A,21,"21,53,83"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-08-21,17:30,2023-08-21T17:30:00Z,CSKA 1948 Sofia,Etar,1:0,1:0,1,0,1,H,30,30
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-08-25,16:00,2023-08-25T16:00:00Z,Pirin Blagoevgrad,Botev Vratsa,0:0,0:1,0,1,1,A,79,79
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-08-25,18:15,2023-08-25T18:15:00Z,Hebar,Lok. Plovdiv,3:4,3:4,3,4,7,A,3,"3,11,18,25,38,44,48"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-08-26,16:00,2023-08-26T16:00:00Z,Krumovgrad,Lok. Sofia,1:0,2:0,2,0,2,H,2,"2,85"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-08-26,18:15,2023-08-26T18:15:00Z,CSKA Sofia,Cherno More,1:0,1:1,1,1,2,D,15,"15,77"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-08-27,18:15,2023-08-27T18:15:00Z,Ludogorets,Beroe,2:0,5:0,5,0,5,H,19,"19,30,66,74,84"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-08-27,16:00,2023-08-27T16:00:00Z,Etar,Botev Plovdiv,0:0,1:2,1,2,3,A,66,"66,73,89"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-08-28,17:30,2023-08-28T17:30:00Z,Slavia Sofia,CSKA 1948 Sofia,0:2,0:2,0,2,2,A,13,"13,30"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-09-01,14:00,2023-09-01T14:00:00Z,Pirin Blagoevgrad,Arda,0:1,0:2,0,2,2,A,41,"41,88"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-09-01,16:15,2023-09-01T16:15:00Z,Botev Vratsa,Cherno More,0:0,0:1,0,1,1,A,81,81
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-09-01,18:30,2023-09-01T18:30:00Z,Botev Plovdiv,Slavia Sofia,3:0,3:1,3,1,4,H,26,"26,38,40,82"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-09-02,16:00,2023-09-02T16:00:00Z,Lok. Sofia,Etar,1:2,1:3,1,3,4,A,7,"7,23,45,52"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-09-02,18:15,2023-09-02T18:15:00Z,Beroe,CSKA Sofia,0:2,0:3,0,3,3,A,18,"18,20,63"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-09-03,16:00,2023-09-03T16:00:00Z,Lok. Plovdiv,Krumovgrad,2:0,4:0,4,0,4,H,10,"10,24,79,91"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-09-03,18:15,2023-09-03T18:15:00Z,Levski Sofia,Hebar,0:0,1:0,1,0,1,H,94,94
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-09-14,17:30,2023-09-14T17:30:00Z,Levski Sofia,Pirin Blagoevgrad,0:0,2:0,2,0,2,H,78,"78,87"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-09-15,17:00,2023-09-15T17:00:00Z,Cherno More,Beroe,1:0,2:0,2,0,2,H,43,"43,46"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-09-15,14:30,2023-09-15T14:30:00Z,Arda,Botev Vratsa,2:0,4:0,4,0,4,H,2,"2,39,50,58"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-09-16,17:00,2023-09-16T17:00:00Z,Ludogorets,Botev Plovdiv,1:0,2:2,2,2,4,D,43,"43,57,83,99"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-09-16,14:30,2023-09-16T14:30:00Z,Slavia Sofia,Lok. Sofia,0:1,1:2,1,2,3,A,34,"34,70,77"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-09-17,17:15,2023-09-17T17:15:00Z,CSKA Sofia,CSKA 1948 Sofia,0:0,2:0,2,0,2,H,74,"74,81"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-09-17,14:45,2023-09-17T14:45:00Z,Etar,Lok. Plovdiv,0:1,0:1,0,1,1,A,52,52
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-09-18,17:00,2023-09-18T17:00:00Z,Krumovgrad,Levski Sofia,1:2,2:2,2,2,4,D,21,"21,26,32,75"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-09-18,14:30,2023-09-18T14:30:00Z,Hebar,Pirin Blagoevgrad,0:0,1:2,1,2,3,A,51,"51,55,67"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-09-22,12:00,2023-09-22T12:00:00Z,Botev Vratsa,Beroe,0:0,1:0,1,0,1,H,56,56
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-09-22,14:30,2023-09-22T14:30:00Z,CSKA 1948 Sofia,Cherno More,0:1,1:1,1,1,2,D,47,"47,73"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-09-22,17:00,2023-09-22T17:00:00Z,Botev Plovdiv,CSKA Sofia,0:1,1:2,1,2,3,A,21,"21,67,79"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-09-23,12:00,2023-09-23T12:00:00Z,Arda,Hebar,1:0,3:1,3,1,4,H,18,"18,70,76,85"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-09-23,17:00,2023-09-23T17:00:00Z,Levski Sofia,Etar,0:0,1:0,1,0,1,H,81,81
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-09-23,14:30,2023-09-23T14:30:00Z,Lok. Plovdiv,Slavia Sofia,0:0,2:0,2,0,2,H,69,"69,72"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-09-24,17:30,2023-09-24T17:30:00Z,Lok. Sofia,Ludogorets,1:0,1:3,1,3,4,A,12,"12,59,67,76"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-09-24,15:00,2023-09-24T15:00:00Z,Pirin Blagoevgrad,Krumovgrad,1:0,1:0,1,0,1,H,47,47
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-09-26,14:00,2023-09-26T14:00:00Z,Beroe,CSKA 1948 Sofia,0:0,0:0,0,0,0,D,,
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-09-26,16:30,2023-09-26T16:30:00Z,Cherno More,Botev Plovdiv,1:0,1:0,1,0,1,H,19,19
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-09-27,12:30,2023-09-27T12:30:00Z,Hebar,Botev Vratsa,1:0,1:1,1,1,2,D,44,"44,67"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-09-27,17:30,2023-09-27T17:30:00Z,Ludogorets,Lok. Plovdiv,1:0,1:1,1,1,2,D,9,"9,85"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-09-27,15:00,2023-09-27T15:00:00Z,Slavia Sofia,Levski Sofia,0:1,0:2,0,2,2,A,34,"34,54"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-09-28,17:30,2023-09-28T17:30:00Z,CSKA Sofia,Lok. Sofia,2:0,2:0,2,0,2,H,40,"40,45"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-09-28,15:00,2023-09-28T15:00:00Z,Krumovgrad,Arda,0:3,1:3,1,3,4,A,4,"4,17,30,63"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-09-28,12:30,2023-09-28T12:30:00Z,Etar,Pirin Blagoevgrad,0:2,0:2,0,2,2,A,7,"7,47"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-09-30,17:00,2023-09-30T17:00:00Z,Botev Plovdiv,Beroe,1:0,4:1,4,1,5,H,35,"35,47,70,85,87"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-09-30,14:30,2023-09-30T14:30:00Z,Botev Vratsa,CSKA 1948 Sofia,1:1,1:2,1,2,3,A,17,"17,36,92"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-10-01,12:15,2023-10-01T12:15:00Z,Arda,Etar,1:0,3:0,3,0,3,H,7,"7,58,67"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-10-01,14:45,2023-10-01T14:45:00Z,Lok. Sofia,Cherno More,0:0,0:0,0,0,0,D,,
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-10-01,17:30,2023-10-01T17:30:00Z,Levski Sofia,Ludogorets,0:1,0:1,0,1,1,A,25,25
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-10-02,17:00,2023-10-02T17:00:00Z,Lok. Plovdiv,CSKA Sofia,0:2,0:2,0,2,2,A,20,"20,39"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-10-02,14:30,2023-10-02T14:30:00Z,Pirin Blagoevgrad,Slavia Sofia,0:1,1:1,1,1,2,D,13,"13,81"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-10-02,12:00,2023-10-02T12:00:00Z,Hebar,Krumovgrad,0:0,0:0,0,0,0,D,,
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-10-06,17:00,2023-10-06T17:00:00Z,Beroe,Lok. Sofia,0:0,0:1,0,1,1,A,86,86
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-10-06,14:30,2023-10-06T14:30:00Z,Krumovgrad,Botev Vratsa,1:0,1:0,1,0,1,H,24,24
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-10-07,14:45,2023-10-07T14:45:00Z,Slavia Sofia,Arda,1:0,1:0,1,0,1,H,46,46
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-10-07,11:45,2023-10-07T11:45:00Z,CSKA Sofia,Levski Sofia,0:1,1:1,1,1,2,D,43,"43,49"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-10-07,17:15,2023-10-07T17:15:00Z,Cherno More,Lok. Plovdiv,1:2,2:2,2,2,4,D,39,"39,46,49,95"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-10-08,17:15,2023-10-08T17:15:00Z,Ludogorets,Pirin Blagoevgrad,1:0,4:0,4,0,4,H,6,"6,61,72,79"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-10-08,14:45,2023-10-08T14:45:00Z,CSKA 1948 Sofia,Botev Plovdiv,0:0,1:0,1,0,1,H,86,86
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-10-08,12:15,2023-10-08T12:15:00Z,Etar,Hebar,2:2,2:5,2,5,7,A,4,"4,12,34,46,49,53,70"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-10-20,16:15,2023-10-20T16:15:00Z,Lok. Plovdiv,Beroe,0:2,1:2,1,2,3,A,29,"29,43,94"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-10-20,13:45,2023-10-20T13:45:00Z,Krumovgrad,Etar,0:0,0:0,0,0,0,D,,
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-10-21,11:00,2023-10-21T11:00:00Z,Botev Vratsa,Botev Plovdiv,1:2,3:5,3,5,8,A,3,"3,5,27,50,55,63,77,80"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-10-21,13:30,2023-10-21T13:30:00Z,Lok. Sofia,CSKA 1948 Sofia,0:0,0:0,0,0,0,D,,
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-10-21,16:00,2023-10-21T16:00:00Z,Pirin Blagoevgrad,CSKA Sofia,1:0,1:2,1,2,3,A,46,"46,79,80"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-10-22,16:00,2023-10-22T16:00:00Z,Arda,Ludogorets,0:0,0:0,0,0,0,D,,
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-10-22,13:30,2023-10-22T13:30:00Z,Levski Sofia,Cherno More,0:0,1:0,1,0,1,H,57,57
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-10-22,11:00,2023-10-22T11:00:00Z,Hebar,Slavia Sofia,0:0,1:0,1,0,1,H,98,98
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-10-25,14:30,2023-10-25T14:30:00Z,Etar,Botev Vratsa,1:1,2:1,2,1,3,H,5,"5,11,50"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-10-26,14:30,2023-10-26T14:30:00Z,CSKA 1948 Sofia,Lok. Plovdiv,1:1,1:1,1,1,2,D,15,"15,44"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-10-26,09:30,2023-10-26T09:30:00Z,Botev Plovdiv,Lok. Sofia,3:0,6:0,6,0,6,H,5,"5,12,46,57,66,78"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-10-26,12:00,2023-10-26T12:00:00Z,Cherno More,Pirin Blagoevgrad,1:1,2:1,2,1,3,H,9,"9,17,83"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-10-27,11:00,2023-10-27T11:00:00Z,Slavia Sofia,Krumovgrad,1:0,2:0,2,0,2,H,16,"16,81"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-10-27,16:00,2023-10-27T16:00:00Z,Beroe,Levski Sofia,1:1,2:1,2,1,3,H,4,"4,45,73"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-10-27,13:30,2023-10-27T13:30:00Z,CSKA Sofia,Arda,0:0,0:0,0,0,0,D,,
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-10-29,16:15,2023-10-29T16:15:00Z,Ludogorets,Hebar,2:0,3:1,3,1,4,H,11,"11,37,86,88"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-11-01,15:00,2023-11-01T15:00:00Z,Etar,CSKA Sofia,0:0,0:1,0,1,1,A,49,49
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-11-01,17:30,2023-11-01T17:30:00Z,Arda,Levski Sofia,0:0,0:0,0,0,0,D,,
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-11-02,16:00,2023-11-02T16:00:00Z,Slavia Sofia,Ludogorets,0:0,0:2,0,2,2,A,68,"68,77"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-11-03,17:30,2023-11-03T17:30:00Z,Botev Plovdiv,Lok. Plovdiv,0:0,0:0,0,0,0,D,,
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-11-03,15:00,2023-11-03T15:00:00Z,Beroe,Pirin Blagoevgrad,0:0,0:0,0,0,0,D,,
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-11-05,13:30,2023-11-05T13:30:00Z,Ludogorets,Krumovgrad,1:0,1:0,1,0,1,H,16,16
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-11-06,13:30,2023-11-06T13:30:00Z,Slavia Sofia,Etar,1:0,1:0,1,0,1,H,18,18
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-11-06,16:00,2023-11-06T16:00:00Z,CSKA Sofia,Hebar,1:0,3:0,3,0,3,H,46,"46,59,91"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-11-06,11:00,2023-11-06T11:00:00Z,Botev Vratsa,Lok. Sofia,0:1,0:2,0,2,2,A,30,"30,60"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-11-07,15:30,2023-11-07T15:30:00Z,CSKA 1948 Sofia,Levski Sofia,0:0,1:0,1,0,1,H,59,59
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-11-07,13:00,2023-11-07T13:00:00Z,Cherno More,Arda,0:0,1:0,1,0,1,H,81,81
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-11-10,15:30,2023-11-10T15:30:00Z,Lok. Plovdiv,Lok. Sofia,1:1,2:1,2,1,3,H,12,"12,27,53"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-11-10,13:00,2023-11-10T13:00:00Z,Slavia Sofia,Botev Vratsa,1:0,1:0,1,0,1,H,44,44
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-11-11,10:45,2023-11-11T10:45:00Z,Hebar,Cherno More,0:0,1:1,1,1,2,D,67,"67,96"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-11-11,15:45,2023-11-11T15:45:00Z,Arda,Beroe,0:0,1:0,1,0,1,H,71,71
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-11-11,13:15,2023-11-11T13:15:00Z,Pirin Blagoevgrad,CSKA 1948 Sofia,0:0,2:1,2,1,3,H,58,"58,68,86"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-11-12,11:00,2023-11-12T11:00:00Z,Krumovgrad,CSKA Sofia,1:1,1:4,1,4,5,A,34,"34,38,78,83,91"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-11-12,16:00,2023-11-12T16:00:00Z,Etar,Ludogorets,0:4,0:4,0,4,4,A,3,"3,32,37,41"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-11-12,13:30,2023-11-12T13:30:00Z,Levski Sofia,Botev Plovdiv,1:0,1:1,1,1,2,D,19,"19,54"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-11-24,15:30,2023-11-24T15:30:00Z,Beroe,Hebar,1:0,2:1,2,1,3,H,34,"34,54,64"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-11-25,10:30,2023-11-25T10:30:00Z,Botev Vratsa,Lok. Plovdiv,1:0,2:0,2,0,2,H,20,"20,58"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-11-25,13:00,2023-11-25T13:00:00Z,Botev Plovdiv,Pirin Blagoevgrad,1:1,3:1,3,1,4,H,1,"1,22,46,92"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-11-26,16:30,2023-11-26T16:30:00Z,CSKA Sofia,Etar,0:0,2:0,2,0,2,H,84,"84,86"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-11-26,15:45,2023-11-26T15:45:00Z,Cherno More,Krumovgrad,2:0,3:2,3,2,5,H,15,"15,44,54,67,87"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-11-27,13:15,2023-11-27T13:15:00Z,Ludogorets,Slavia Sofia,1:1,2:3,2,3,5,A,30,"30,43,48,54,67"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-11-27,15:30,2023-11-27T15:30:00Z,Lok. Sofia,Levski Sofia,0:1,2:2,2,2,4,D,27,"27,70,76,95"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-11-27,10:45,2023-11-27T10:45:00Z,Arda,CSKA 1948 Sofia,0:2,0:3,0,3,3,A,18,"18,29,48"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-12-01,15:30,2023-12-01T15:30:00Z,Slavia Sofia,CSKA Sofia,0:0,1:1,1,1,2,D,67,"67,86"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-12-01,13:00,2023-12-01T13:00:00Z,Arda,Botev Plovdiv,0:0,0:2,0,2,2,A,63,"63,80"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-12-02,15:30,2023-12-02T15:30:00Z,Levski Sofia,Lok. Plovdiv,2:0,3:0,3,0,3,H,14,"14,42,85"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-12-02,13:00,2023-12-02T13:00:00Z,Etar,Cherno More,0:0,1:2,1,2,3,A,59,"59,95,98"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-12-02,10:30,2023-12-02T10:30:00Z,Hebar,CSKA 1948 Sofia,0:1,1:3,1,3,4,A,19,"19,53,68,78"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-12-03,10:45,2023-12-03T10:45:00Z,Pirin Blagoevgrad,Lok. Sofia,1:0,1:1,1,1,2,D,45,"45,96"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-12-03,15:45,2023-12-03T15:45:00Z,Krumovgrad,Beroe,1:0,1:0,1,0,1,H,14,14
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-12-03,13:15,2023-12-03T13:15:00Z,Ludogorets,Botev Vratsa,1:0,5:0,5,0,5,H,20,"20,56,59,74,88"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-12-09,10:30,2023-12-09T10:30:00Z,Lok. Sofia,Arda,0:0,0:1,0,1,1,A,84,84
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-12-09,15:30,2023-12-09T15:30:00Z,Botev Vratsa,Levski Sofia,0:1,0:1,0,1,1,A,32,32
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-12-09,13:00,2023-12-09T13:00:00Z,Cherno More,Slavia Sofia,1:0,3:0,3,0,3,H,25,"25,57,69"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-12-10,15:45,2023-12-10T15:45:00Z,CSKA Sofia,Ludogorets,0:0,0:1,0,1,1,A,108,108
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-12-10,10:30,2023-12-10T10:30:00Z,CSKA 1948 Sofia,Krumovgrad,0:1,0:3,0,3,3,A,27,"27,49,94"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-12-10,13:00,2023-12-10T13:00:00Z,Botev Plovdiv,Hebar,0:0,1:0,1,0,1,H,57,57
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-12-11,15:30,2023-12-11T15:30:00Z,Beroe,Etar,0:0,0:0,0,0,0,D,,
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-12-11,13:00,2023-12-11T13:00:00Z,Lok. Plovdiv,Pirin Blagoevgrad,0:0,3:0,3,0,3,H,51,"51,54,64"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2023-12-14,15:30,2023-12-14T15:30:00Z,CSKA 1948 Sofia,Arda,1:0,1:0,1,0,1,H,12,12
+bulgaria1,Parva liga,Bulgaria,2023-2024,2024-02-16,15:30,2024-02-16T15:30:00Z,Hebar,Lok. Sofia,0:1,0:1,0,1,1,A,5,5
+bulgaria1,Parva liga,Bulgaria,2023-2024,2024-02-17,12:30,2024-02-17T12:30:00Z,Slavia Sofia,Beroe,2:0,3:0,3,0,3,H,7,"7,37,83"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2024-02-17,15:00,2024-02-17T15:00:00Z,Pirin Blagoevgrad,Levski Sofia,1:2,1:2,1,2,3,A,7,"7,16,40"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2024-02-17,10:00,2024-02-17T10:00:00Z,Krumovgrad,Botev Plovdiv,1:1,2:1,2,1,3,H,6,"6,24,92"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2024-02-18,13:15,2024-02-18T13:15:00Z,Arda,Lok. Plovdiv,1:1,1:2,1,2,3,A,5,"5,31,71"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2024-02-18,10:45,2024-02-18T10:45:00Z,Etar,CSKA 1948 Sofia,0:0,1:1,1,1,2,D,50,"50,91"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2024-02-18,15:45,2024-02-18T15:45:00Z,CSKA Sofia,Botev Vratsa,2:0,3:0,3,0,3,H,21,"21,36,61"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2024-02-19,14:00,2024-02-19T14:00:00Z,Ludogorets,Cherno More,3:1,3:1,3,1,4,H,8,"8,12,36,42"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2024-02-23,13:00,2024-02-23T13:00:00Z,Botev Vratsa,Pirin Blagoevgrad,0:1,1:2,1,2,3,A,29,"29,68,89"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2024-02-23,15:30,2024-02-23T15:30:00Z,Botev Plovdiv,Etar,0:0,2:0,2,0,2,H,71,"71,86"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2024-02-24,10:45,2024-02-24T10:45:00Z,Lok. Plovdiv,Hebar,1:0,1:2,1,2,3,A,10,"10,51,101"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2024-02-24,15:45,2024-02-24T15:45:00Z,Levski Sofia,Arda,3:0,4:0,4,0,4,H,9,"9,33,44,49"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2024-02-24,13:15,2024-02-24T13:15:00Z,Cherno More,CSKA Sofia,0:0,1:0,1,0,1,H,88,88
+bulgaria1,Parva liga,Bulgaria,2023-2024,2024-02-25,12:30,2024-02-25T12:30:00Z,Lok. Sofia,Krumovgrad,0:1,0:2,0,2,2,A,19,"19,95"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2024-02-25,14:45,2024-02-25T14:45:00Z,CSKA 1948 Sofia,Slavia Sofia,0:1,1:1,1,1,2,D,12,"12,84"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2024-02-26,15:30,2024-02-26T15:30:00Z,Beroe,Ludogorets,0:1,0:2,0,2,2,A,24,"24,63"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2024-03-01,15:30,2024-03-01T15:30:00Z,Cherno More,Botev Vratsa,1:0,2:1,2,1,3,H,41,"41,71,80"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2024-03-02,13:15,2024-03-02T13:15:00Z,Krumovgrad,Lok. Plovdiv,0:0,3:1,3,1,4,H,54,"54,76,80,92"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2024-03-02,10:45,2024-03-02T10:45:00Z,Etar,Lok. Sofia,0:0,1:2,1,2,3,A,53,"53,81,89"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2024-03-02,15:45,2024-03-02T15:45:00Z,Slavia Sofia,Botev Plovdiv,1:0,2:2,2,2,4,D,10,"10,48,50,87"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2024-03-03,12:30,2024-03-03T12:30:00Z,CSKA Sofia,Beroe,2:0,3:0,3,0,3,H,3,"3,32,48"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2024-03-03,15:00,2024-03-03T15:00:00Z,Ludogorets,CSKA 1948 Sofia,1:0,2:0,2,0,2,H,42,"42,53"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2024-03-04,15:30,2024-03-04T15:30:00Z,Hebar,Levski Sofia,0:0,0:1,0,1,1,A,74,74
+bulgaria1,Parva liga,Bulgaria,2023-2024,2024-03-04,13:00,2024-03-04T13:00:00Z,Arda,Pirin Blagoevgrad,0:0,0:0,0,0,0,D,,
+bulgaria1,Parva liga,Bulgaria,2023-2024,2024-03-08,16:30,2024-03-08T16:30:00Z,Lok. Plovdiv,Etar,0:0,3:0,3,0,3,H,60,"60,78,93"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2024-03-09,13:00,2024-03-09T13:00:00Z,CSKA 1948 Sofia,CSKA Sofia,1:0,1:2,1,2,3,A,11,"11,66,94"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2024-03-09,10:30,2024-03-09T10:30:00Z,Lok. Sofia,Slavia Sofia,1:0,1:2,1,2,3,A,24,"24,47,63"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2024-03-09,15:30,2024-03-09T15:30:00Z,Beroe,Cherno More,2:0,2:0,2,0,2,H,12,"12,37"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2024-03-10,10:45,2024-03-10T10:45:00Z,Botev Vratsa,Arda,0:0,1:2,1,2,3,A,63,"63,76,93"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2024-03-10,13:15,2024-03-10T13:15:00Z,Levski Sofia,Krumovgrad,0:0,0:0,0,0,0,D,,
+bulgaria1,Parva liga,Bulgaria,2023-2024,2024-03-10,15:45,2024-03-10T15:45:00Z,Botev Plovdiv,Ludogorets,0:2,0:2,0,2,2,A,13,"13,27"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2024-03-11,15:30,2024-03-11T15:30:00Z,Pirin Blagoevgrad,Hebar,1:0,1:1,1,1,2,D,36,"36,72"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2024-03-15,14:15,2024-03-15T14:15:00Z,Beroe,Botev Vratsa,1:0,2:2,2,2,4,D,17,"17,59,71,94"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2024-03-15,16:45,2024-03-15T16:45:00Z,Cherno More,CSKA 1948 Sofia,1:1,2:1,2,1,3,H,4,"4,31,65"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2024-03-16,10:45,2024-03-16T10:45:00Z,Slavia Sofia,Lok. Plovdiv,0:1,1:2,1,2,3,A,42,"42,70,72"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2024-03-16,15:45,2024-03-16T15:45:00Z,Ludogorets,Lok. Sofia,3:0,6:0,6,0,6,H,2,"2,38,43,53,57,88"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2024-03-16,13:15,2024-03-16T13:15:00Z,Etar,Levski Sofia,0:0,0:3,0,3,3,A,52,"52,82,97"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2024-03-17,13:15,2024-03-17T13:15:00Z,Hebar,Arda,0:0,1:0,1,0,1,H,48,48
+bulgaria1,Parva liga,Bulgaria,2023-2024,2024-03-17,10:45,2024-03-17T10:45:00Z,Krumovgrad,Pirin Blagoevgrad,2:1,2:2,2,2,4,D,7,"7,11,49,83"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2024-03-17,15:45,2024-03-17T15:45:00Z,CSKA Sofia,Botev Plovdiv,3:0,4:0,4,0,4,H,25,"25,33,42,65"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2024-03-29,14:30,2024-03-29T14:30:00Z,Arda,Krumovgrad,1:1,1:1,1,1,2,D,5,"5,29"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2024-03-29,12:00,2024-03-29T12:00:00Z,Pirin Blagoevgrad,Etar,1:1,2:1,2,1,3,H,11,"11,24,88"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2024-03-29,17:00,2024-03-29T17:00:00Z,Levski Sofia,Slavia Sofia,1:0,2:0,2,0,2,H,38,"38,95"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2024-03-30,17:00,2024-03-30T17:00:00Z,Lok. Sofia,CSKA Sofia,0:1,0:1,0,1,1,A,17,17
+bulgaria1,Parva liga,Bulgaria,2023-2024,2024-03-30,14:30,2024-03-30T14:30:00Z,Lok. Plovdiv,Ludogorets,1:1,1:2,1,2,3,A,30,"30,36,90"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2024-03-30,12:00,2024-03-30T12:00:00Z,Botev Vratsa,Hebar,1:0,3:2,3,2,5,H,16,"16,52,69,92,95"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2024-03-31,16:00,2024-03-31T16:00:00Z,CSKA 1948 Sofia,Beroe,0:0,0:1,0,1,1,A,88,88
+bulgaria1,Parva liga,Bulgaria,2023-2024,2024-03-31,13:30,2024-03-31T13:30:00Z,Botev Plovdiv,Cherno More,0:0,0:0,0,0,0,D,,
+bulgaria1,Parva liga,Bulgaria,2023-2024,2024-04-02,16:30,2024-04-02T16:30:00Z,Slavia Sofia,Pirin Blagoevgrad,0:0,0:0,0,0,0,D,,
+bulgaria1,Parva liga,Bulgaria,2023-2024,2024-04-02,14:00,2024-04-02T14:00:00Z,Etar,Arda,1:0,2:1,2,1,3,H,45,"45,75,93"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2024-04-03,11:30,2024-04-03T11:30:00Z,Krumovgrad,Hebar,2:0,3:2,3,2,5,H,9,"9,35,58,79,81"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2024-04-03,16:30,2024-04-03T16:30:00Z,Ludogorets,Levski Sofia,1:1,5:1,5,1,6,H,3,"3,16,47,56,63,92"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2024-04-03,14:00,2024-04-03T14:00:00Z,CSKA Sofia,Lok. Plovdiv,0:0,1:2,1,2,3,A,60,"60,73,93"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2024-04-04,14:00,2024-04-04T14:00:00Z,Beroe,Botev Plovdiv,0:2,0:3,0,3,3,A,22,"22,31,53"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2024-04-04,16:30,2024-04-04T16:30:00Z,Cherno More,Lok. Sofia,3:0,3:0,3,0,3,H,21,"21,26,38"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2024-04-04,11:30,2024-04-04T11:30:00Z,CSKA 1948 Sofia,Botev Vratsa,0:0,0:0,0,0,0,D,,
+bulgaria1,Parva liga,Bulgaria,2023-2024,2024-04-06,14:45,2024-04-06T14:45:00Z,Hebar,Etar,1:0,3:0,3,0,3,H,17,"17,78,94"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2024-04-06,17:15,2024-04-06T17:15:00Z,Arda,Slavia Sofia,2:1,2:1,2,1,3,H,9,"9,12,35"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2024-04-07,14:45,2024-04-07T14:45:00Z,Botev Plovdiv,CSKA 1948 Sofia,0:0,0:0,0,0,0,D,,
+bulgaria1,Parva liga,Bulgaria,2023-2024,2024-04-07,17:15,2024-04-07T17:15:00Z,Pirin Blagoevgrad,Ludogorets,0:0,0:2,0,2,2,A,59,"59,74"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2024-04-07,11:45,2024-04-07T11:45:00Z,Levski Sofia,CSKA Sofia,0:0,0:2,0,2,2,A,61,"61,77"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2024-04-08,14:00,2024-04-08T14:00:00Z,Botev Vratsa,Krumovgrad,0:0,0:0,0,0,0,D,,
+bulgaria1,Parva liga,Bulgaria,2023-2024,2024-04-08,16:30,2024-04-08T16:30:00Z,Lok. Plovdiv,Cherno More,1:0,1:0,1,0,1,H,30,30
+bulgaria1,Parva liga,Bulgaria,2023-2024,2024-04-09,15:30,2024-04-09T15:30:00Z,Lok. Sofia,Beroe,1:0,1:0,1,0,1,H,39,39
+bulgaria1,Parva liga,Bulgaria,2023-2024,2024-04-11,15:45,2024-04-11T15:45:00Z,CSKA 1948 Sofia,Ludogorets,0:0,0:1,0,1,1,A,82,82
+bulgaria1,Parva liga,Bulgaria,2023-2024,2024-04-12,17:15,2024-04-12T17:15:00Z,CSKA Sofia,Pirin Blagoevgrad,1:1,1:2,1,2,3,A,15,"15,26,79"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2024-04-12,14:45,2024-04-12T14:45:00Z,Botev Plovdiv,Botev Vratsa,1:0,2:0,2,0,2,H,39,"39,63"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2024-04-13,17:15,2024-04-13T17:15:00Z,Cherno More,Levski Sofia,1:0,3:1,3,1,4,H,40,"40,51,67,81"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2024-04-13,14:45,2024-04-13T14:45:00Z,Slavia Sofia,Hebar,1:0,3:1,3,1,4,H,10,"10,60,65,75"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2024-04-14,14:00,2024-04-14T14:00:00Z,Etar,Krumovgrad,0:0,0:0,0,0,0,D,,
+bulgaria1,Parva liga,Bulgaria,2023-2024,2024-04-14,16:30,2024-04-14T16:30:00Z,Beroe,Lok. Plovdiv,1:1,2:2,2,2,4,D,16,"16,32,47,50"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2024-04-15,14:30,2024-04-15T14:30:00Z,CSKA 1948 Sofia,Lok. Sofia,1:1,2:1,2,1,3,H,12,"12,29,53"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2024-04-15,17:00,2024-04-15T17:00:00Z,Ludogorets,Arda,2:0,2:0,2,0,2,H,30,"30,42"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2024-04-19,14:30,2024-04-19T14:30:00Z,Botev Vratsa,Etar,1:0,2:0,2,0,2,H,32,"32,94"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2024-04-19,17:00,2024-04-19T17:00:00Z,Krumovgrad,Slavia Sofia,2:0,2:0,2,0,2,H,36,"36,44"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2024-04-20,17:15,2024-04-20T17:15:00Z,Levski Sofia,Beroe,0:0,1:0,1,0,1,H,76,76
+bulgaria1,Parva liga,Bulgaria,2023-2024,2024-04-20,12:15,2024-04-20T12:15:00Z,Pirin Blagoevgrad,Cherno More,0:0,0:0,0,0,0,D,,
+bulgaria1,Parva liga,Bulgaria,2023-2024,2024-04-20,14:45,2024-04-20T14:45:00Z,Hebar,Ludogorets,0:2,0:3,0,3,3,A,7,"7,19,78"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2024-04-21,14:45,2024-04-21T14:45:00Z,Lok. Sofia,Botev Plovdiv,0:2,0:4,0,4,4,A,19,"19,42,65,67"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2024-04-21,12:15,2024-04-21T12:15:00Z,Lok. Plovdiv,CSKA 1948 Sofia,0:0,1:1,1,1,2,D,53,"53,59"
+bulgaria1,Parva liga,Bulgaria,2023-2024,2024-04-21,17:15,2024-04-21T17:15:00Z,Arda,CSKA Sofia,2:1,2:3,2,3,5,A,12,"12,19,21,58,67"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-07-19,18:15,2024-07-19T18:15:00Z,Krumovgrad,Slavia Sofia,1:0,1:0,1,0,1,H,11,11
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-07-19,15:45,2024-07-19T15:45:00Z,Cherno More,CSKA 1948 Sofia,0:0,0:0,0,0,0,D,,
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-07-20,18:15,2024-07-20T18:15:00Z,Lok. Sofia,Levski Sofia,1:4,1:6,1,6,7,A,5,"5,12,21,46,48,91,97"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-07-20,16:00,2024-07-20T16:00:00Z,Lok. Plovdiv,Arda,1:0,1:0,1,0,1,H,41,41
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-07-21,16:00,2024-07-21T16:00:00Z,Botev Vratsa,Botev Plovdiv,0:0,1:3,1,3,4,A,54,"54,57,60,77"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-07-21,18:15,2024-07-21T18:15:00Z,Ludogorets,CSKA Sofia,0:0,1:0,1,0,1,H,53,53
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-07-22,16:00,2024-07-22T16:00:00Z,Hebar,Spartak Varna,0:1,0:2,0,2,2,A,47,"47,93"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-07-22,18:15,2024-07-22T18:15:00Z,Septemvri Sofia,Beroe,0:0,0:1,0,1,1,A,51,51
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-07-26,16:00,2024-07-26T16:00:00Z,Arda,Krumovgrad,1:0,1:0,1,0,1,H,21,21
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-07-26,18:15,2024-07-26T18:15:00Z,Levski Sofia,Botev Vratsa,1:0,4:0,4,0,4,H,41,"41,66,79,90"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-07-27,16:00,2024-07-27T16:00:00Z,CSKA Sofia,Hebar,2:0,3:1,3,1,4,H,18,"18,43,81,83"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-07-28,18:15,2024-07-28T18:15:00Z,Botev Plovdiv,Lok. Plovdiv,1:0,2:2,2,2,4,D,17,"17,56,72,92"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-07-28,16:00,2024-07-28T16:00:00Z,CSKA 1948 Sofia,Spartak Varna,2:1,2:2,2,2,4,D,16,"16,41,45,72"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-07-29,18:15,2024-07-29T18:15:00Z,Cherno More,Septemvri Sofia,0:0,2:0,2,0,2,H,55,"55,87"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-07-29,16:00,2024-07-29T16:00:00Z,Beroe,Lok. Sofia,0:0,0:0,0,0,0,D,,
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-08-02,16:00,2024-08-02T16:00:00Z,Hebar,Slavia Sofia,0:1,1:1,1,1,2,D,5,"5,49"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-08-02,18:15,2024-08-02T18:15:00Z,Lok. Plovdiv,Levski Sofia,0:1,0:2,0,2,2,A,9,"9,85"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-08-03,18:15,2024-08-03T18:15:00Z,Ludogorets,Arda,2:0,5:1,5,1,6,H,8,"8,44,47,57,73,88"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-08-03,16:00,2024-08-03T16:00:00Z,Spartak Varna,CSKA Sofia,2:0,3:0,3,0,3,H,14,"14,39,59"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-08-04,16:00,2024-08-04T16:00:00Z,Lok. Sofia,Cherno More,0:0,2:1,2,1,3,H,52,"52,90,98"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-08-04,18:15,2024-08-04T18:15:00Z,Krumovgrad,Botev Plovdiv,0:0,0:1,0,1,1,A,52,52
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-08-05,18:15,2024-08-05T18:15:00Z,Botev Vratsa,Beroe,1:1,1:2,1,2,3,A,20,"20,37,88"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-08-09,16:00,2024-08-09T16:00:00Z,Slavia Sofia,Spartak Varna,2:1,3:1,3,1,4,H,10,"10,34,46,49"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-08-09,18:15,2024-08-09T18:15:00Z,Arda,Hebar,1:0,2:1,2,1,3,H,37,"37,52,71"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-08-10,18:15,2024-08-10T18:15:00Z,Levski Sofia,Krumovgrad,1:0,3:0,3,0,3,H,10,"10,59,93"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-08-10,16:00,2024-08-10T16:00:00Z,Beroe,Lok. Plovdiv,0:0,0:2,0,2,2,A,58,"58,88"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-08-12,18:15,2024-08-12T18:15:00Z,Cherno More,Botev Vratsa,1:1,2:1,2,1,3,H,35,"35,40,70"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-08-12,16:00,2024-08-12T16:00:00Z,Septemvri Sofia,Lok. Sofia,0:1,0:1,0,1,1,A,11,11
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-08-16,16:00,2024-08-16T16:00:00Z,Spartak Varna,Arda,1:0,1:0,1,0,1,H,10,10
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-08-16,18:15,2024-08-16T18:15:00Z,Krumovgrad,Beroe,0:0,0:1,0,1,1,A,61,61
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-08-17,18:15,2024-08-17T18:15:00Z,Ludogorets,Levski Sofia,0:0,1:0,1,0,1,H,85,85
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-08-17,16:00,2024-08-17T16:00:00Z,CSKA Sofia,Slavia Sofia,0:1,0:1,0,1,1,A,13,13
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-08-18,18:15,2024-08-18T18:15:00Z,Hebar,Botev Plovdiv,0:0,0:1,0,1,1,A,51,51
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-08-18,16:00,2024-08-18T16:00:00Z,Lok. Sofia,CSKA 1948 Sofia,0:0,0:0,0,0,0,D,,
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-08-19,18:15,2024-08-19T18:15:00Z,Lok. Plovdiv,Cherno More,0:0,1:2,1,2,3,A,62,"62,75,82"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-08-19,16:00,2024-08-19T16:00:00Z,Botev Vratsa,Septemvri Sofia,2:0,2:0,2,0,2,H,34,"34,48"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-08-23,16:00,2024-08-23T16:00:00Z,Lok. Sofia,Botev Vratsa,0:1,0:1,0,1,1,A,3,3
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-08-23,18:15,2024-08-23T18:15:00Z,Levski Sofia,Hebar,1:0,1:0,1,0,1,H,3,3
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-08-24,18:15,2024-08-24T18:15:00Z,Botev Plovdiv,Spartak Varna,0:0,0:1,0,1,1,A,69,69
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-08-24,16:00,2024-08-24T16:00:00Z,Arda,CSKA Sofia,1:0,2:1,2,1,3,H,42,"42,53,85"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-08-25,16:00,2024-08-25T16:00:00Z,CSKA 1948 Sofia,Slavia Sofia,1:0,2:0,2,0,2,H,24,"24,52"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-08-25,18:15,2024-08-25T18:15:00Z,Beroe,Ludogorets,0:0,0:1,0,1,1,A,65,65
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-08-26,16:00,2024-08-26T16:00:00Z,Septemvri Sofia,Lok. Plovdiv,1:0,2:3,2,3,5,A,39,"39,67,71,76,82"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-08-26,18:15,2024-08-26T18:15:00Z,Cherno More,Krumovgrad,1:0,3:0,3,0,3,H,37,"37,61,74"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-08-30,18:30,2024-08-30T18:30:00Z,CSKA Sofia,Botev Plovdiv,0:0,0:1,0,1,1,A,57,57
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-08-30,14:00,2024-08-30T14:00:00Z,Slavia Sofia,Arda,0:1,1:1,1,1,2,D,2,"2,79"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-08-30,16:15,2024-08-30T16:15:00Z,Botev Vratsa,CSKA 1948 Sofia,0:2,0:3,0,3,3,A,8,"8,46,68"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-08-31,16:00,2024-08-31T16:00:00Z,Spartak Varna,Levski Sofia,0:0,0:0,0,0,0,D,,
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-08-31,18:15,2024-08-31T18:15:00Z,Krumovgrad,Septemvri Sofia,1:0,2:0,2,0,2,H,26,"26,49"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-09-01,14:00,2024-09-01T14:00:00Z,Lok. Plovdiv,Lok. Sofia,0:1,1:1,1,1,2,D,1,"1,79"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-09-01,16:15,2024-09-01T16:15:00Z,Hebar,Beroe,1:0,3:1,3,1,4,H,11,"11,56,66,85"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-09-01,18:30,2024-09-01T18:30:00Z,Ludogorets,Cherno More,0:0,0:0,0,0,0,D,,
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-09-13,14:00,2024-09-13T14:00:00Z,Lok. Plovdiv,Hebar,2:1,3:3,3,3,6,D,3,"3,15,33,54,91,97"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-09-13,16:30,2024-09-13T16:30:00Z,Botev Vratsa,Spartak Varna,0:0,1:1,1,1,2,D,56,"56,77"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-09-14,17:00,2024-09-14T17:00:00Z,Beroe,Botev Plovdiv,0:1,0:1,0,1,1,A,38,38
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-09-14,14:30,2024-09-14T14:30:00Z,Septemvri Sofia,Slavia Sofia,1:0,3:2,3,2,5,H,38,"38,58,64,69,85"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-09-15,14:00,2024-09-15T14:00:00Z,Cherno More,Arda,0:1,1:1,1,1,2,D,14,"14,95"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-09-15,16:15,2024-09-15T16:15:00Z,CSKA 1948 Sofia,Levski Sofia,1:2,2:4,2,4,6,A,16,"16,26,39,58,77,90"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-09-15,18:30,2024-09-15T18:30:00Z,Krumovgrad,Ludogorets,0:1,0:3,0,3,3,A,9,"9,59,83"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-09-16,16:45,2024-09-16T16:45:00Z,Lok. Sofia,CSKA Sofia,0:2,0:3,0,3,3,A,8,"8,17,59"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-09-18,14:30,2024-09-18T14:30:00Z,Slavia Sofia,Ludogorets,0:1,0:1,0,1,1,A,32,32
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-09-19,14:00,2024-09-19T14:00:00Z,Lok. Plovdiv,CSKA 1948 Sofia,0:0,0:2,0,2,2,A,71,"71,78"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-09-20,14:00,2024-09-20T14:00:00Z,Hebar,Septemvri Sofia,1:1,1:2,1,2,3,A,16,"16,47,74"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-09-21,14:30,2024-09-21T14:30:00Z,CSKA Sofia,Beroe,1:0,1:0,1,0,1,H,49,49
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-09-21,17:00,2024-09-21T17:00:00Z,Ludogorets,Lok. Sofia,1:0,2:0,2,0,2,H,33,"33,60"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-09-22,14:30,2024-09-22T14:30:00Z,Slavia Sofia,Levski Sofia,0:1,0:1,0,1,1,A,50,50
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-09-22,17:00,2024-09-22T17:00:00Z,Spartak Varna,Cherno More,0:1,0:2,0,2,2,A,8,"8,58"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-09-23,17:00,2024-09-23T17:00:00Z,Arda,Botev Plovdiv,0:0,1:0,1,0,1,H,59,59
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-09-23,14:30,2024-09-23T14:30:00Z,Krumovgrad,Botev Vratsa,1:0,3:0,3,0,3,H,34,"34,47,71"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-09-25,14:30,2024-09-25T14:30:00Z,Septemvri Sofia,CSKA 1948 Sofia,1:1,1:1,1,1,2,D,16,"16,21"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-09-27,14:30,2024-09-27T14:30:00Z,Lok. Sofia,Hebar,0:0,0:0,0,0,0,D,,
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-09-27,17:00,2024-09-27T17:00:00Z,Beroe,Slavia Sofia,0:0,1:0,1,0,1,H,91,91
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-09-28,14:00,2024-09-28T14:00:00Z,Lok. Plovdiv,Krumovgrad,0:2,0:2,0,2,2,A,23,"23,32"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-09-28,17:00,2024-09-28T17:00:00Z,Cherno More,CSKA Sofia,0:0,0:0,0,0,0,D,,
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-09-29,15:45,2024-09-29T15:45:00Z,Levski Sofia,Arda,1:1,2:1,2,1,3,H,12,"12,39,72"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-09-29,18:15,2024-09-29T18:15:00Z,Botev Vratsa,Ludogorets,0:2,0:2,0,2,2,A,33,"33,39"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-09-29,13:15,2024-09-29T13:15:00Z,CSKA 1948 Sofia,Botev Plovdiv,0:0,0:1,0,1,1,A,84,84
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-09-30,17:00,2024-09-30T17:00:00Z,Septemvri Sofia,Spartak Varna,0:0,0:1,0,1,1,A,67,67
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-10-04,17:00,2024-10-04T17:00:00Z,Slavia Sofia,Cherno More,0:0,1:0,1,0,1,H,77,77
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-10-04,14:30,2024-10-04T14:30:00Z,Arda,Beroe,0:0,1:1,1,1,2,D,61,"61,80"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-10-04,12:00,2024-10-04T12:00:00Z,Krumovgrad,CSKA 1948 Sofia,1:0,1:1,1,1,2,D,7,"7,50"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-10-05,14:30,2024-10-05T14:30:00Z,CSKA Sofia,Septemvri Sofia,0:1,0:1,0,1,1,A,38,38
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-10-05,17:00,2024-10-05T17:00:00Z,Botev Plovdiv,Levski Sofia,0:0,1:0,1,0,1,H,87,87
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-10-06,12:00,2024-10-06T12:00:00Z,Hebar,Botev Vratsa,1:1,1:1,1,1,2,D,10,"10,21"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-10-06,17:00,2024-10-06T17:00:00Z,Ludogorets,Lok. Plovdiv,0:0,1:0,1,0,1,H,84,84
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-10-06,14:30,2024-10-06T14:30:00Z,Spartak Varna,Lok. Sofia,1:2,3:2,3,2,5,H,2,"2,13,28,60,90"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-10-18,16:30,2024-10-18T16:30:00Z,Botev Vratsa,Lok. Plovdiv,0:0,0:0,0,0,0,D,,
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-10-18,14:00,2024-10-18T14:00:00Z,Beroe,Spartak Varna,2:0,3:0,3,0,3,H,26,"26,40,78"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-10-19,12:45,2024-10-19T12:45:00Z,Levski Sofia,CSKA Sofia,0:0,1:0,1,0,1,H,86,86
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-10-19,09:45,2024-10-19T09:45:00Z,Lok. Sofia,Krumovgrad,0:0,0:0,0,0,0,D,,
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-10-19,15:45,2024-10-19T15:45:00Z,Botev Plovdiv,Slavia Sofia,0:0,1:0,1,0,1,H,60,60
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-10-20,16:15,2024-10-20T16:15:00Z,Septemvri Sofia,Ludogorets,0:1,0:2,0,2,2,A,47,"47,55"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-10-20,13:45,2024-10-20T13:45:00Z,Cherno More,Hebar,0:0,1:0,1,0,1,H,75,75
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-10-21,15:00,2024-10-21T15:00:00Z,CSKA 1948 Sofia,Arda,0:1,1:2,1,2,3,A,35,"35,58,89"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-10-23,14:30,2024-10-23T14:30:00Z,Spartak Varna,Lok. Plovdiv,0:0,1:0,1,0,1,H,87,87
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-10-24,12:00,2024-10-24T12:00:00Z,Slavia Sofia,Lok. Sofia,3:1,3:2,3,2,5,H,9,"9,16,37,49,63"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-10-24,14:30,2024-10-24T14:30:00Z,CSKA Sofia,Botev Vratsa,1:0,2:0,2,0,2,H,42,"42,80"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-10-25,11:00,2024-10-25T11:00:00Z,Arda,Septemvri Sofia,2:0,2:1,2,1,3,H,32,"32,40,89"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-10-25,16:00,2024-10-25T16:00:00Z,Levski Sofia,Beroe,0:0,0:2,0,2,2,A,63,"63,83"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-10-25,13:30,2024-10-25T13:30:00Z,Botev Plovdiv,Cherno More,1:0,1:0,1,0,1,H,5,5
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-10-26,11:00,2024-10-26T11:00:00Z,Hebar,Krumovgrad,0:0,0:0,0,0,0,D,,
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-10-28,16:00,2024-10-28T16:00:00Z,Ludogorets,CSKA 1948 Sofia,2:0,3:0,3,0,3,H,15,"15,24,49"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-11-01,15:30,2024-11-01T15:30:00Z,Botev Vratsa,Slavia Sofia,0:1,3:2,3,2,5,H,32,"32,46,52,73,80"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-11-02,12:30,2024-11-02T12:30:00Z,Lok. Plovdiv,CSKA Sofia,1:1,2:2,2,2,4,D,15,"15,34,50,92"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-11-02,10:00,2024-11-02T10:00:00Z,Lok. Sofia,Arda,0:1,0:2,0,2,2,A,9,"9,58"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-11-02,15:00,2024-11-02T15:00:00Z,Krumovgrad,Spartak Varna,0:0,0:1,0,1,1,A,79,79
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-11-03,10:30,2024-11-03T10:30:00Z,CSKA 1948 Sofia,Beroe,1:1,1:1,1,1,2,D,15,"15,31"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-11-03,13:00,2024-11-03T13:00:00Z,Ludogorets,Hebar,3:0,3:0,3,0,3,H,14,"14,33,45"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-11-03,15:30,2024-11-03T15:30:00Z,Cherno More,Levski Sofia,2:0,2:1,2,1,3,H,26,"26,44,61"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-11-04,15:30,2024-11-04T15:30:00Z,Septemvri Sofia,Botev Plovdiv,1:0,1:0,1,0,1,H,31,31
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-11-07,15:30,2024-11-07T15:30:00Z,CSKA 1948 Sofia,CSKA Sofia,1:2,1:3,1,3,4,A,5,"5,21,33,94"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-11-08,13:00,2024-11-08T13:00:00Z,Arda,Botev Vratsa,1:0,2:0,2,0,2,H,20,"20,58"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-11-08,15:30,2024-11-08T15:30:00Z,Botev Plovdiv,Lok. Sofia,0:0,2:0,2,0,2,H,61,"61,68"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-11-09,10:30,2024-11-09T10:30:00Z,Slavia Sofia,Lok. Plovdiv,2:0,2:1,2,1,3,H,18,"18,30,49"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-11-09,13:00,2024-11-09T13:00:00Z,Beroe,Cherno More,0:0,0:1,0,1,1,A,46,46
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-11-09,15:30,2024-11-09T15:30:00Z,Levski Sofia,Septemvri Sofia,1:2,2:3,2,3,5,A,4,"4,41,47,66,71"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-11-10,13:00,2024-11-10T13:00:00Z,CSKA Sofia,Krumovgrad,1:0,2:2,2,2,4,D,27,"27,58,74,95"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-11-10,15:30,2024-11-10T15:30:00Z,Spartak Varna,Ludogorets,1:1,1:3,1,3,4,A,9,"9,48,64,80"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-11-10,10:30,2024-11-10T10:30:00Z,Hebar,CSKA 1948 Sofia,0:1,1:1,1,1,2,D,20,"20,60"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-11-22,15:00,2024-11-22T15:00:00Z,Spartak Varna,Hebar,2:0,4:0,4,0,4,H,9,"9,14,55,66"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-11-23,10:30,2024-11-23T10:30:00Z,Arda,Lok. Plovdiv,3:1,4:2,4,2,6,H,26,"26,28,46,47,57,77"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-11-23,15:30,2024-11-23T15:30:00Z,Levski Sofia,Lok. Sofia,2:0,2:0,2,0,2,H,18,"18,38"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-11-23,13:00,2024-11-23T13:00:00Z,Botev Plovdiv,Botev Vratsa,2:0,3:1,3,1,4,H,33,"33,46,58,92"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-11-24,10:15,2024-11-24T10:15:00Z,Beroe,Septemvri Sofia,1:0,2:0,2,0,2,H,7,"7,54"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-11-24,15:00,2024-11-24T15:00:00Z,CSKA Sofia,Ludogorets,1:1,2:2,2,2,4,D,8,"8,32,73,91"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-11-24,12:30,2024-11-24T12:30:00Z,CSKA 1948 Sofia,Cherno More,0:2,0:4,0,4,4,A,15,"15,45,59,69"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-11-25,15:30,2024-11-25T15:30:00Z,Slavia Sofia,Krumovgrad,0:1,0:1,0,1,1,A,44,44
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-11-29,12:30,2024-11-29T12:30:00Z,Spartak Varna,CSKA 1948 Sofia,0:1,1:1,1,1,2,D,21,"21,75"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-11-29,15:00,2024-11-29T15:00:00Z,Septemvri Sofia,Cherno More,0:2,1:2,1,2,3,A,19,"19,37,49"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-11-30,10:30,2024-11-30T10:30:00Z,Lok. Sofia,Beroe,1:0,2:1,2,1,3,H,13,"13,68,72"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-11-30,15:30,2024-11-30T15:30:00Z,Hebar,CSKA Sofia,0:1,0:1,0,1,1,A,31,31
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-11-30,13:00,2024-11-30T13:00:00Z,Botev Vratsa,Levski Sofia,0:0,0:2,0,2,2,A,85,"85,90"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-12-01,15:30,2024-12-01T15:30:00Z,Ludogorets,Slavia Sofia,1:0,2:0,2,0,2,H,39,"39,82"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-12-01,13:00,2024-12-01T13:00:00Z,Krumovgrad,Arda,0:0,0:0,0,0,0,D,,
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-12-01,10:30,2024-12-01T10:30:00Z,Lok. Plovdiv,Botev Plovdiv,0:0,0:1,0,1,1,A,79,79
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-12-03,13:00,2024-12-03T13:00:00Z,Cherno More,Lok. Sofia,2:0,4:0,4,0,4,H,30,"30,32,87,89"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-12-03,10:30,2024-12-03T10:30:00Z,CSKA 1948 Sofia,Septemvri Sofia,1:0,2:0,2,0,2,H,9,"9,95"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-12-03,15:30,2024-12-03T15:30:00Z,CSKA Sofia,Spartak Varna,1:0,3:1,3,1,4,H,8,"8,53,63,67"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-12-04,13:00,2024-12-04T13:00:00Z,Arda,Ludogorets,0:2,0:4,0,4,4,A,10,"10,36,76,87"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-12-04,10:30,2024-12-04T10:30:00Z,Beroe,Botev Vratsa,2:0,5:1,5,1,6,H,38,"38,47,55,65,74,83"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-12-04,15:30,2024-12-04T15:30:00Z,Levski Sofia,Lok. Plovdiv,1:0,2:1,2,1,3,H,9,"9,68,71"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-12-05,15:30,2024-12-05T15:30:00Z,Botev Plovdiv,Krumovgrad,0:0,1:0,1,0,1,H,56,56
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-12-05,13:00,2024-12-05T13:00:00Z,Slavia Sofia,Hebar,1:0,3:2,3,2,5,H,10,"10,59,67,82,91"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-12-07,15:30,2024-12-07T15:30:00Z,CSKA Sofia,CSKA 1948 Sofia,0:2,2:2,2,2,4,D,27,"27,40,57,88"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-12-07,10:30,2024-12-07T10:30:00Z,Lok. Plovdiv,Beroe,0:1,1:2,1,2,3,A,6,"6,65,83"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-12-07,13:00,2024-12-07T13:00:00Z,Botev Vratsa,Cherno More,2:2,2:3,2,3,5,A,25,"25,37,42,45,69"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-12-08,12:30,2024-12-08T12:30:00Z,Krumovgrad,Levski Sofia,0:2,0:2,0,2,2,A,1,"1,23"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-12-08,10:00,2024-12-08T10:00:00Z,Lok. Sofia,Septemvri Sofia,1:1,1:2,1,2,3,A,10,"10,30,82"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-12-08,15:00,2024-12-08T15:00:00Z,Ludogorets,Botev Plovdiv,1:0,3:0,3,0,3,H,11,"11,68,80"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-12-09,15:00,2024-12-09T15:00:00Z,Spartak Varna,Slavia Sofia,0:1,1:3,1,3,4,A,24,"24,55,83,93"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-12-09,12:45,2024-12-09T12:45:00Z,Hebar,Arda,0:0,0:2,0,2,2,A,60,"60,63"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2024-12-19,15:00,2024-12-19T15:00:00Z,Botev Plovdiv,Ludogorets,1:3,2:4,2,4,6,A,6,"6,21,41,46,55,63"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-02-07,15:30,2025-02-07T15:30:00Z,Arda,Spartak Varna,1:1,2:2,2,2,4,D,11,"11,17,72,81"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-02-08,13:00,2025-02-08T13:00:00Z,Cherno More,Lok. Plovdiv,0:2,1:2,1,2,3,A,21,"21,23,93"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-02-08,10:30,2025-02-08T10:30:00Z,Septemvri Sofia,Botev Vratsa,1:0,2:2,2,2,4,D,24,"24,46,50,75"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-02-08,15:30,2025-02-08T15:30:00Z,Slavia Sofia,CSKA Sofia,0:0,1:0,1,0,1,H,66,66
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-02-09,15:15,2025-02-09T15:15:00Z,Levski Sofia,Ludogorets,1:0,2:1,2,1,3,H,34,"34,62,92"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-02-09,12:30,2025-02-09T12:30:00Z,Botev Plovdiv,Hebar,1:1,1:1,1,1,2,D,33,"33,45"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-02-09,10:00,2025-02-09T10:00:00Z,CSKA 1948 Sofia,Lok. Sofia,0:3,1:4,1,4,5,A,1,"1,19,44,55,60"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-02-10,15:30,2025-02-10T15:30:00Z,Beroe,Krumovgrad,0:0,0:0,0,0,0,D,,
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-02-14,15:30,2025-02-14T15:30:00Z,Botev Vratsa,Lok. Sofia,0:0,0:3,0,3,3,A,58,"58,61,84"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-02-15,10:30,2025-02-15T10:30:00Z,Krumovgrad,Cherno More,0:1,1:1,1,1,2,D,41,"41,55"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-02-15,13:00,2025-02-15T13:00:00Z,Spartak Varna,Botev Plovdiv,0:0,1:0,1,0,1,H,57,57
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-02-15,15:30,2025-02-15T15:30:00Z,Hebar,Levski Sofia,0:2,1:4,1,4,5,A,17,"17,22,59,60,83"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-02-16,15:30,2025-02-16T15:30:00Z,CSKA Sofia,Arda,1:0,2:0,2,0,2,H,9,"9,64"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-02-16,13:00,2025-02-16T13:00:00Z,Ludogorets,Beroe,0:0,2:1,2,1,3,H,47,"47,70,85"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-02-16,10:30,2025-02-16T10:30:00Z,Lok. Plovdiv,Septemvri Sofia,0:0,0:1,0,1,1,A,60,60
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-02-17,16:00,2025-02-17T16:00:00Z,Slavia Sofia,CSKA 1948 Sofia,1:0,1:1,1,1,2,D,28,"28,73"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-02-21,10:45,2025-02-21T10:45:00Z,CSKA 1948 Sofia,Botev Vratsa,0:0,1:0,1,0,1,H,77,77
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-02-21,15:45,2025-02-21T15:45:00Z,Levski Sofia,Spartak Varna,1:0,2:0,2,0,2,H,18,"18,94"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-02-21,13:15,2025-02-21T13:15:00Z,Beroe,Hebar,1:1,2:1,2,1,3,H,7,"7,25,78"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-02-22,13:00,2025-02-22T13:00:00Z,Botev Plovdiv,CSKA Sofia,0:1,0:3,0,3,3,A,8,"8,47,61"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-02-22,10:30,2025-02-22T10:30:00Z,Arda,Slavia Sofia,1:0,1:1,1,1,2,D,43,"43,50"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-02-22,15:30,2025-02-22T15:30:00Z,Cherno More,Ludogorets,1:1,1:1,1,1,2,D,36,"36,47"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-02-23,15:00,2025-02-23T15:00:00Z,Lok. Sofia,Lok. Plovdiv,0:0,0:1,0,1,1,A,65,65
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-02-24,15:30,2025-02-24T15:30:00Z,Septemvri Sofia,Krumovgrad,1:0,1:0,1,0,1,H,32,32
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-03-01,14:45,2025-03-01T14:45:00Z,Spartak Varna,Beroe,0:2,0:3,0,3,3,A,12,"12,31,89"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-03-01,12:30,2025-03-01T12:30:00Z,Lok. Plovdiv,Botev Vratsa,1:0,1:0,1,0,1,H,48,48
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-03-01,10:00,2025-03-01T10:00:00Z,Krumovgrad,Lok. Sofia,0:2,0:2,0,2,2,A,29,"29,43"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-03-02,12:00,2025-03-02T12:00:00Z,CSKA Sofia,Levski Sofia,1:0,2:2,2,2,4,D,41,"41,85,95,102"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-03-02,15:15,2025-03-02T15:15:00Z,Hebar,Cherno More,0:0,0:1,0,1,1,A,91,91
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-03-03,10:30,2025-03-03T10:30:00Z,Arda,CSKA 1948 Sofia,1:0,1:0,1,0,1,H,11,11
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-03-03,13:00,2025-03-03T13:00:00Z,Slavia Sofia,Botev Plovdiv,2:1,3:2,3,2,5,H,2,"2,7,24,56,71"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-03-03,15:30,2025-03-03T15:30:00Z,Ludogorets,Septemvri Sofia,0:0,0:0,0,0,0,D,,
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-03-07,15:30,2025-03-07T15:30:00Z,Botev Vratsa,Krumovgrad,0:0,0:0,0,0,0,D,,
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-03-08,10:30,2025-03-08T10:30:00Z,CSKA 1948 Sofia,Lok. Plovdiv,1:0,2:1,2,1,3,H,40,"40,61,92"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-03-08,13:00,2025-03-08T13:00:00Z,Beroe,CSKA Sofia,0:0,0:2,0,2,2,A,53,"53,72"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-03-08,15:30,2025-03-08T15:30:00Z,Cherno More,Spartak Varna,1:0,1:1,1,1,2,D,43,"43,72"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-03-09,15:00,2025-03-09T15:00:00Z,Lok. Sofia,Ludogorets,0:1,1:2,1,2,3,A,34,"34,53,82"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-03-09,10:00,2025-03-09T10:00:00Z,Botev Plovdiv,Arda,1:0,1:1,1,1,2,D,3,"3,84"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-03-09,12:30,2025-03-09T12:30:00Z,Levski Sofia,Slavia Sofia,1:2,3:3,3,3,6,D,2,"2,7,14,84,95,97"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-03-10,15:30,2025-03-10T15:30:00Z,Septemvri Sofia,Hebar,3:0,6:1,6,1,7,H,30,"30,36,46,47,57,60,78"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-03-14,13:15,2025-03-14T13:15:00Z,Slavia Sofia,Beroe,1:1,2:1,2,1,3,H,8,"8,44,79"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-03-14,15:45,2025-03-14T15:45:00Z,Krumovgrad,Lok. Plovdiv,0:0,0:0,0,0,0,D,,
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-03-15,15:30,2025-03-15T15:30:00Z,CSKA Sofia,Cherno More,0:1,1:1,1,1,2,D,41,"41,71"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-03-15,13:00,2025-03-15T13:00:00Z,Ludogorets,Botev Vratsa,1:0,3:0,3,0,3,H,4,"4,57,92"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-03-15,10:30,2025-03-15T10:30:00Z,Hebar,Lok. Sofia,1:0,2:1,2,1,3,H,45,"45,67,93"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-03-16,12:30,2025-03-16T12:30:00Z,Botev Plovdiv,CSKA 1948 Sofia,0:2,0:5,0,5,5,A,39,"39,41,46,48,65"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-03-16,10:00,2025-03-16T10:00:00Z,Spartak Varna,Septemvri Sofia,2:0,4:2,4,2,6,H,23,"23,30,53,64,74,87"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-03-16,15:00,2025-03-16T15:00:00Z,Arda,Levski Sofia,0:1,1:1,1,1,2,D,22,"22,82"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-03-28,16:45,2025-03-28T16:45:00Z,Botev Vratsa,Hebar,0:0,1:0,1,0,1,H,59,59
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-03-28,14:15,2025-03-28T14:15:00Z,Lok. Sofia,Spartak Varna,1:0,2:1,2,1,3,H,16,"16,64,82"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-03-29,12:45,2025-03-29T12:45:00Z,Cherno More,Slavia Sofia,0:0,1:1,1,1,2,D,51,"51,84"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-03-29,10:15,2025-03-29T10:15:00Z,CSKA 1948 Sofia,Krumovgrad,3:1,4:1,4,1,5,H,6,"6,20,23,42,64"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-03-29,15:15,2025-03-29T15:15:00Z,Septemvri Sofia,CSKA Sofia,0:0,0:1,0,1,1,A,96,96
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-03-30,13:00,2025-03-30T13:00:00Z,Lok. Plovdiv,Ludogorets,1:0,1:0,1,0,1,H,12,12
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-03-30,15:30,2025-03-30T15:30:00Z,Levski Sofia,Botev Plovdiv,0:0,1:1,1,1,2,D,52,"52,54"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-03-30,10:30,2025-03-30T10:30:00Z,Beroe,Arda,1:1,1:4,1,4,5,A,23,"23,32,59,68,91"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-04-01,15:45,2025-04-01T15:45:00Z,Slavia Sofia,Septemvri Sofia,1:1,2:3,2,3,5,A,36,"36,43,62,78,80"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-04-01,13:15,2025-04-01T13:15:00Z,Spartak Varna,Botev Vratsa,1:0,1:0,1,0,1,H,38,38
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-04-02,16:15,2025-04-02T16:15:00Z,CSKA Sofia,Lok. Sofia,1:0,1:0,1,0,1,H,26,26
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-04-02,13:45,2025-04-02T13:45:00Z,Botev Plovdiv,Beroe,0:0,0:0,0,0,0,D,,
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-04-02,11:15,2025-04-02T11:15:00Z,Arda,Cherno More,3:0,4:0,4,0,4,H,22,"22,39,41,48"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-04-03,16:30,2025-04-03T16:30:00Z,Levski Sofia,CSKA 1948 Sofia,2:0,2:0,2,0,2,H,9,"9,23"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-04-03,14:00,2025-04-03T14:00:00Z,Ludogorets,Krumovgrad,1:0,3:0,3,0,3,H,22,"22,52,83"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-04-03,11:30,2025-04-03T11:30:00Z,Hebar,Lok. Plovdiv,0:0,0:0,0,0,0,D,,
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-04-05,13:30,2025-04-05T13:30:00Z,Cherno More,Botev Plovdiv,0:1,1:1,1,1,2,D,21,"21,58"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-04-05,16:00,2025-04-05T16:00:00Z,Botev Vratsa,CSKA Sofia,1:0,1:1,1,1,2,D,37,"37,91"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-04-06,11:45,2025-04-06T11:45:00Z,Lok. Sofia,Slavia Sofia,2:0,3:2,3,2,5,H,5,"5,23,76,86,97"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-04-06,14:15,2025-04-06T14:15:00Z,Beroe,Levski Sofia,0:0,0:1,0,1,1,A,73,73
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-04-06,09:15,2025-04-06T09:15:00Z,Krumovgrad,Hebar,1:0,1:0,1,0,1,H,6,6
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-04-07,12:00,2025-04-07T12:00:00Z,Septemvri Sofia,Arda,0:2,0:4,0,4,4,A,16,"16,43,61,94"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-04-07,17:00,2025-04-07T17:00:00Z,CSKA 1948 Sofia,Ludogorets,0:1,1:3,1,3,4,A,39,"39,82,91,95"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-04-07,14:30,2025-04-07T14:30:00Z,Lok. Plovdiv,Spartak Varna,0:2,1:2,1,2,3,A,7,"7,32,66"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-04-11,13:30,2025-04-11T13:30:00Z,Spartak Varna,Krumovgrad,1:0,1:0,1,0,1,H,23,23
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-04-11,16:00,2025-04-11T16:00:00Z,Beroe,CSKA 1948 Sofia,1:0,2:0,2,0,2,H,28,"28,79"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-04-12,13:30,2025-04-12T13:30:00Z,CSKA Sofia,Lok. Plovdiv,0:0,2:0,2,0,2,H,56,"56,64"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-04-12,11:00,2025-04-12T11:00:00Z,Botev Plovdiv,Septemvri Sofia,1:0,3:0,3,0,3,H,38,"38,60,89"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-04-13,14:30,2025-04-13T14:30:00Z,Levski Sofia,Cherno More,1:0,1:2,1,2,3,A,11,"11,79,83"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-04-13,12:00,2025-04-13T12:00:00Z,Arda,Lok. Sofia,3:0,5:0,5,0,5,H,21,"21,35,46,82,86"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-04-14,14:30,2025-04-14T14:30:00Z,Slavia Sofia,Botev Vratsa,1:0,4:2,4,2,6,H,6,"6,48,55,59,60,72"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-04-14,17:00,2025-04-14T17:00:00Z,Hebar,Ludogorets,0:0,0:2,0,2,2,A,78,"78,89"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-04-18,11:00,2025-04-18T11:00:00Z,Lok. Sofia,Botev Plovdiv,0:0,1:1,1,1,2,D,49,"49,57"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-04-18,16:00,2025-04-18T16:00:00Z,Krumovgrad,CSKA Sofia,0:0,1:0,1,0,1,H,54,54
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-04-18,13:30,2025-04-18T13:30:00Z,Cherno More,Beroe,1:0,1:1,1,1,2,D,17,"17,64"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-04-19,16:00,2025-04-19T16:00:00Z,Ludogorets,Spartak Varna,1:0,2:1,2,1,3,H,10,"10,76,88"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-04-19,13:30,2025-04-19T13:30:00Z,Lok. Plovdiv,Slavia Sofia,0:1,0:1,0,1,1,A,15,15
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-04-19,11:00,2025-04-19T11:00:00Z,Botev Vratsa,Arda,1:1,3:1,3,1,4,H,10,"10,30,73,77"
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-04-21,13:30,2025-04-21T13:30:00Z,Septemvri Sofia,Levski Sofia,0:0,0:1,0,1,1,A,83,83
+bulgaria1,Parva liga,Bulgaria,2024-2025,2025-04-21,16:00,2025-04-21T16:00:00Z,CSKA 1948 Sofia,Hebar,0:3,1:3,1,3,4,A,4,"4,26,46,48"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-07-18,18:15,2025-07-18T18:15:00Z,Lok. Sofia,Cherno More,1:1,1:1,1,1,2,D,19,"19,32"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-07-18,16:00,2025-07-18T16:00:00Z,CSKA 1948 Sofia,Arda,0:0,1:0,1,0,1,H,81,81
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-07-19,19:00,2025-07-19T19:00:00Z,Botev Plovdiv,CSKA Sofia,1:1,1:1,1,1,2,D,28,"28,48"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-07-19,17:00,2025-07-19T17:00:00Z,Ludogorets,Septemvri Sofia,1:0,5:0,5,0,5,H,9,"9,49,55,77,92"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-07-20,18:15,2025-07-20T18:15:00Z,Levski Sofia,Montana,2:0,5:0,5,0,5,H,6,"6,42,58,61,73"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-07-20,16:00,2025-07-20T16:00:00Z,Slavia Sofia,Botev Vratsa,0:2,2:2,2,2,4,D,14,"14,24,50,54"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-07-21,16:00,2025-07-21T16:00:00Z,Lok. Plovdiv,Dobrudzha,1:0,1:0,1,0,1,H,23,23
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-07-21,18:15,2025-07-21T18:15:00Z,Spartak Varna,Beroe,0:0,0:0,0,0,0,D,,
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-07-25,17:30,2025-07-25T17:30:00Z,Botev Vratsa,Ludogorets,0:0,0:1,0,1,1,A,93,93
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-07-26,16:00,2025-07-26T16:00:00Z,Beroe,CSKA 1948 Sofia,1:0,1:1,1,1,2,D,45,"45,72"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-07-26,18:15,2025-07-26T18:15:00Z,CSKA Sofia,Spartak Varna,1:0,1:1,1,1,2,D,7,"7,47"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-07-27,16:45,2025-07-27T16:45:00Z,Cherno More,Botev Plovdiv,2:0,2:1,2,1,3,H,17,"17,19,60"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-07-27,18:15,2025-07-27T18:15:00Z,Septemvri Sofia,Levski Sofia,1:0,1:2,1,2,3,A,43,"43,69,82"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-07-27,19:00,2025-07-27T19:00:00Z,Arda,Lok. Sofia,1:0,1:1,1,1,2,D,14,"14,68"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-07-28,18:15,2025-07-28T18:15:00Z,Montana,Lok. Plovdiv,1:1,1:1,1,1,2,D,23,"23,36"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-07-28,16:00,2025-07-28T16:00:00Z,Dobrudzha,Slavia Sofia,1:1,2:1,2,1,3,H,5,"5,46,59"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-08-01,18:15,2025-08-01T18:15:00Z,CSKA 1948 Sofia,Septemvri Sofia,2:1,2:1,2,1,3,H,9,"9,43,49"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-08-01,16:00,2025-08-01T16:00:00Z,Spartak Varna,Botev Vratsa,0:0,1:1,1,1,2,D,60,"60,93"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-08-02,16:00,2025-08-02T16:00:00Z,Lok. Plovdiv,CSKA Sofia,0:0,1:0,1,0,1,H,89,89
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-08-02,18:15,2025-08-02T18:15:00Z,Ludogorets,Dobrudzha,1:1,2:1,2,1,3,H,3,"3,22,78"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-08-03,18:15,2025-08-03T18:15:00Z,Levski Sofia,Slavia Sofia,0:0,2:0,2,0,2,H,70,"70,84"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-08-03,16:00,2025-08-03T16:00:00Z,Lok. Sofia,Montana,3:0,3:0,3,0,3,H,4,"4,16,20"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-08-04,18:15,2025-08-04T18:15:00Z,Botev Plovdiv,Arda,0:2,0:5,0,5,5,A,27,"27,45,68,86,89"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-08-04,16:00,2025-08-04T16:00:00Z,Cherno More,Beroe,1:0,4:0,4,0,4,H,39,"39,78,89,96"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-08-08,18:15,2025-08-08T18:15:00Z,Montana,Botev Vratsa,0:0,0:0,0,0,0,D,,
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-08-08,16:00,2025-08-08T16:00:00Z,Dobrudzha,CSKA 1948 Sofia,0:1,2:1,2,1,3,H,25,"25,75,89"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-08-09,18:15,2025-08-09T18:15:00Z,Slavia Sofia,Ludogorets,0:1,0:3,0,3,3,A,43,"43,55,83"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-08-09,16:00,2025-08-09T16:00:00Z,CSKA Sofia,Cherno More,0:0,0:0,0,0,0,D,,
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-08-10,16:00,2025-08-10T16:00:00Z,Levski Sofia,Spartak Varna,2:0,2:1,2,1,3,H,4,"4,45,86"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-08-10,18:15,2025-08-10T18:15:00Z,Botev Plovdiv,Lok. Sofia,0:1,0:1,0,1,1,A,29,29
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-08-11,16:00,2025-08-11T16:00:00Z,Septemvri Sofia,Beroe,1:2,2:3,2,3,5,A,23,"23,27,50,50,90"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-08-11,18:15,2025-08-11T18:15:00Z,Arda,Lok. Plovdiv,0:0,0:0,0,0,0,D,,
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-08-15,16:00,2025-08-15T16:00:00Z,CSKA 1948 Sofia,Montana,1:0,2:1,2,1,3,H,30,"30,55,73"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-08-15,18:15,2025-08-15T18:15:00Z,Lok. Plovdiv,Slavia Sofia,0:0,2:1,2,1,3,H,56,"56,84,91"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-08-16,18:15,2025-08-16T18:15:00Z,Beroe,Botev Plovdiv,0:0,1:2,1,2,3,A,46,"46,81,91"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-08-16,16:00,2025-08-16T16:00:00Z,Spartak Varna,Cherno More,1:2,1:3,1,3,4,A,2,"2,12,39,89"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-08-17,18:15,2025-08-17T18:15:00Z,Botev Vratsa,Levski Sofia,0:0,0:0,0,0,0,D,,
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-08-17,16:00,2025-08-17T16:00:00Z,Ludogorets,Lok. Sofia,0:0,0:0,0,0,0,D,,
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-08-18,16:00,2025-08-18T16:00:00Z,Septemvri Sofia,Dobrudzha,2:1,2:1,2,1,3,H,10,"10,18,34"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-08-22,17:30,2025-08-22T17:30:00Z,Lok. Sofia,Spartak Varna,0:0,0:0,0,0,0,D,,
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-08-23,18:15,2025-08-23T18:15:00Z,Cherno More,Lok. Plovdiv,1:0,1:1,1,1,2,D,29,"29,92"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-08-23,16:00,2025-08-23T16:00:00Z,Montana,Septemvri Sofia,1:0,2:0,2,0,2,H,23,"23,54"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-08-24,14:45,2025-08-24T14:45:00Z,Dobrudzha,Botev Vratsa,0:2,0:2,0,2,2,A,5,"5,40"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-08-24,17:15,2025-08-24T17:15:00Z,CSKA Sofia,CSKA 1948 Sofia,0:1,0:1,0,1,1,A,37,37
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-08-25,16:00,2025-08-25T16:00:00Z,Slavia Sofia,Arda,2:0,2:0,2,0,2,H,18,"18,23"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-08-29,19:00,2025-08-29T19:00:00Z,Septemvri Sofia,Lok. Sofia,0:0,1:0,1,0,1,H,77,77
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-08-29,14:30,2025-08-29T14:30:00Z,Montana,Dobrudzha,1:0,1:0,1,0,1,H,6,6
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-08-29,16:45,2025-08-29T16:45:00Z,Botev Vratsa,Cherno More,0:0,1:0,1,0,1,H,49,49
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-08-30,18:15,2025-08-30T18:15:00Z,Slavia Sofia,CSKA Sofia,2:1,2:2,2,2,4,D,3,"3,27,38,52"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-08-30,16:00,2025-08-30T16:00:00Z,Spartak Varna,Lok. Plovdiv,0:1,1:2,1,2,3,A,4,"4,77,83"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-08-31,18:30,2025-08-31T18:30:00Z,Ludogorets,Botev Plovdiv,1:1,2:1,2,1,3,H,22,"22,43,49"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-08-31,14:00,2025-08-31T14:00:00Z,Arda,Beroe,2:2,2:2,2,2,4,D,30,"30,35,43,47"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-08-31,16:15,2025-08-31T16:15:00Z,Levski Sofia,CSKA 1948 Sofia,2:0,2:1,2,1,3,H,8,"8,33,49"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-09-12,16:45,2025-09-12T16:45:00Z,Botev Plovdiv,Montana,0:0,0:1,0,1,1,A,72,72
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-09-12,14:30,2025-09-12T14:30:00Z,Beroe,Botev Vratsa,0:0,2:0,2,0,2,H,71,"71,85"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-09-13,17:15,2025-09-13T17:15:00Z,CSKA Sofia,Septemvri Sofia,1:0,3:1,3,1,4,H,10,"10,84,94,98"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-09-13,14:45,2025-09-13T14:45:00Z,Spartak Varna,Arda,1:0,3:0,3,0,3,H,30,"30,71,94"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-09-14,15:00,2025-09-14T15:00:00Z,Lok. Plovdiv,Ludogorets,1:0,1:1,1,1,2,D,6,"6,95"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-09-14,17:30,2025-09-14T17:30:00Z,Lok. Sofia,Levski Sofia,0:1,1:2,1,2,3,A,41,"41,57,96"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-09-15,15:00,2025-09-15T15:00:00Z,CSKA 1948 Sofia,Slavia Sofia,1:1,3:1,3,1,4,H,16,"16,32,64,76"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-09-15,17:30,2025-09-15T17:30:00Z,Cherno More,Dobrudzha,1:0,2:0,2,0,2,H,44,"44,93"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-09-18,14:30,2025-09-18T14:30:00Z,Arda,CSKA Sofia,0:0,1:0,1,0,1,H,89,89
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-09-19,17:30,2025-09-19T17:30:00Z,Levski Sofia,Ludogorets,0:0,0:0,0,0,0,D,,
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-09-19,14:45,2025-09-19T14:45:00Z,Montana,Spartak Varna,0:1,1:2,1,2,3,A,32,"32,50,58"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-09-20,14:00,2025-09-20T14:00:00Z,Dobrudzha,Lok. Sofia,0:0,2:2,2,2,4,D,53,"53,63,80,86"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-09-20,16:30,2025-09-20T16:30:00Z,CSKA 1948 Sofia,Lok. Plovdiv,1:0,4:0,4,0,4,H,43,"43,51,67,70"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-09-21,17:15,2025-09-21T17:15:00Z,Slavia Sofia,Beroe,0:0,0:0,0,0,0,D,,
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-09-21,14:45,2025-09-21T14:45:00Z,Septemvri Sofia,Botev Plovdiv,1:1,1:3,1,3,4,A,9,"9,34,77,95"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-09-22,17:30,2025-09-22T17:30:00Z,Botev Vratsa,CSKA Sofia,0:0,1:1,1,1,2,D,49,"49,75"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-09-22,15:00,2025-09-22T15:00:00Z,Arda,Cherno More,0:1,0:1,0,1,1,A,28,28
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-09-25,14:30,2025-09-25T14:30:00Z,Botev Plovdiv,CSKA 1948 Sofia,0:1,1:2,1,2,3,A,41,"41,60,69"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-09-26,17:00,2025-09-26T17:00:00Z,Lok. Plovdiv,Levski Sofia,1:0,1:0,1,0,1,H,33,33
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-09-27,14:30,2025-09-27T14:30:00Z,Cherno More,Septemvri Sofia,0:1,1:1,1,1,2,D,24,"24,58"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-09-27,17:00,2025-09-27T17:00:00Z,Lok. Sofia,CSKA Sofia,0:1,1:1,1,1,2,D,43,"43,77"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-09-28,17:00,2025-09-28T17:00:00Z,Ludogorets,Montana,1:0,3:0,3,0,3,H,28,"28,53,63"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-09-28,14:30,2025-09-28T14:30:00Z,Arda,Botev Vratsa,0:1,0:2,0,2,2,A,14,"14,47"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-09-28,12:00,2025-09-28T12:00:00Z,Spartak Varna,Slavia Sofia,1:0,1:1,1,1,2,D,48,"48,87"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-09-29,17:15,2025-09-29T17:15:00Z,Beroe,Dobrudzha,0:0,1:0,1,0,1,H,56,56
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-09-30,14:30,2025-09-30T14:30:00Z,Botev Plovdiv,Levski Sofia,0:0,0:1,0,1,1,A,75,75
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-10-03,16:45,2025-10-03T16:45:00Z,Slavia Sofia,Lok. Sofia,1:0,2:0,2,0,2,H,19,"19,62"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-10-03,14:30,2025-10-03T14:30:00Z,Septemvri Sofia,Lok. Plovdiv,0:1,2:2,2,2,4,D,47,"47,66,68,95"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-10-04,14:45,2025-10-04T14:45:00Z,Montana,Cherno More,0:2,1:3,1,3,4,A,8,"8,34,57,79"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-10-04,17:15,2025-10-04T17:15:00Z,Levski Sofia,Beroe,1:0,3:1,3,1,4,H,12,"12,73,81,92"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-10-04,12:15,2025-10-04T12:15:00Z,CSKA 1948 Sofia,Spartak Varna,1:0,1:1,1,1,2,D,33,"33,59"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-10-05,14:30,2025-10-05T14:30:00Z,Botev Vratsa,Botev Plovdiv,1:1,1:2,1,2,3,A,15,"15,21,78"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-10-05,17:15,2025-10-05T17:15:00Z,CSKA Sofia,Ludogorets,0:0,0:0,0,0,0,D,,
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-10-05,12:00,2025-10-05T12:00:00Z,Dobrudzha,Arda,0:1,0:2,0,2,2,A,21,"21,97"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-10-17,17:00,2025-10-17T17:00:00Z,Lok. Plovdiv,Botev Vratsa,3:0,3:0,3,0,3,H,2,"2,17,19"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-10-18,12:00,2025-10-18T12:00:00Z,Botev Plovdiv,Slavia Sofia,1:0,1:1,1,1,2,D,43,"43,77"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-10-18,14:30,2025-10-18T14:30:00Z,Ludogorets,Spartak Varna,0:1,1:1,1,1,2,D,27,"27,50"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-10-19,14:30,2025-10-19T14:30:00Z,Cherno More,Levski Sofia,1:0,1:3,1,3,4,A,22,"22,55,65,90"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-10-19,17:00,2025-10-19T17:00:00Z,Lok. Sofia,CSKA 1948 Sofia,0:0,0:1,0,1,1,A,74,74
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-10-19,12:00,2025-10-19T12:00:00Z,Dobrudzha,CSKA Sofia,0:1,0:1,0,1,1,A,17,17
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-10-20,14:30,2025-10-20T14:30:00Z,Arda,Septemvri Sofia,0:1,0:1,0,1,1,A,28,28
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-10-20,17:00,2025-10-20T17:00:00Z,Beroe,Montana,1:1,1:1,1,1,2,D,7,"7,16"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-10-24,14:30,2025-10-24T14:30:00Z,Spartak Varna,Botev Plovdiv,1:1,3:2,3,2,5,H,14,"14,42,50,68,77"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-10-24,17:00,2025-10-24T17:00:00Z,Lok. Sofia,Lok. Plovdiv,0:1,2:2,2,2,4,D,23,"23,68,77,99"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-10-24,12:00,2025-10-24T12:00:00Z,Montana,Arda,1:1,1:1,1,1,2,D,7,"7,46"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-10-25,10:00,2025-10-25T10:00:00Z,Botev Vratsa,Septemvri Sofia,0:0,2:1,2,1,3,H,52,"52,82,85"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-10-25,15:00,2025-10-25T15:00:00Z,Levski Sofia,Dobrudzha,2:0,3:0,3,0,3,H,13,"13,27,73"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-10-25,12:30,2025-10-25T12:30:00Z,Slavia Sofia,Cherno More,0:0,0:0,0,0,0,D,,
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-10-26,15:15,2025-10-26T15:15:00Z,CSKA Sofia,Beroe,2:0,5:1,5,1,6,H,39,"39,45,48,52,59,87"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-10-27,15:30,2025-10-27T15:30:00Z,CSKA 1948 Sofia,Ludogorets,3:1,5:4,5,4,9,H,3,"3,10,16,40,52,71,82,90,98"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-11-01,15:30,2025-11-01T15:30:00Z,Septemvri Sofia,Slavia Sofia,0:0,0:1,0,1,1,A,70,70
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-11-01,10:00,2025-11-01T10:00:00Z,Dobrudzha,Spartak Varna,1:0,2:0,2,0,2,H,35,"35,79"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-11-01,12:45,2025-11-01T12:45:00Z,Lok. Plovdiv,Botev Plovdiv,,0:4,0,4,4,A,,
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-11-02,13:15,2025-11-02T13:15:00Z,Arda,Levski Sofia,0:1,0:3,0,3,3,A,19,"19,50,85"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-11-02,15:45,2025-11-02T15:45:00Z,Cherno More,Ludogorets,0:0,0:0,0,0,0,D,,
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-11-02,10:45,2025-11-02T10:45:00Z,CSKA Sofia,Montana,2:1,3:1,3,1,4,H,12,"12,35,42,96"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-11-03,16:15,2025-11-03T16:15:00Z,Botev Vratsa,CSKA 1948 Sofia,0:0,0:0,0,0,0,D,,
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-11-03,14:00,2025-11-03T14:00:00Z,Beroe,Lok. Sofia,0:0,1:3,1,3,4,A,49,"49,62,77,93"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-11-07,15:30,2025-11-07T15:30:00Z,Botev Plovdiv,Dobrudzha,0:1,2:1,2,1,3,H,29,"29,61,74"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-11-07,13:00,2025-11-07T13:00:00Z,Spartak Varna,Septemvri Sofia,0:2,1:4,1,4,5,A,39,"39,49,61,79,91"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-11-08,16:00,2025-11-08T16:00:00Z,Lok. Plovdiv,Beroe,1:0,1:0,1,0,1,H,36,36
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-11-08,10:00,2025-11-08T10:00:00Z,Lok. Sofia,Botev Vratsa,0:0,0:1,0,1,1,A,49,49
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-11-08,13:00,2025-11-08T13:00:00Z,Levski Sofia,CSKA Sofia,0:0,0:1,0,1,1,A,76,76
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-11-09,15:30,2025-11-09T15:30:00Z,Ludogorets,Arda,1:2,2:3,2,3,5,A,12,"12,27,47,73,86"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-11-09,13:00,2025-11-09T13:00:00Z,CSKA 1948 Sofia,Cherno More,0:0,0:1,0,1,1,A,61,61
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-11-09,10:30,2025-11-09T10:30:00Z,Slavia Sofia,Montana,0:0,2:1,2,1,3,H,68,"68,87,92"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-11-21,15:45,2025-11-21T15:45:00Z,Beroe,Spartak Varna,0:0,0:0,0,0,0,D,,
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-11-22,10:00,2025-11-22T10:00:00Z,Arda,CSKA 1948 Sofia,2:0,3:0,3,0,3,H,31,"31,43,95"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-11-22,15:00,2025-11-22T15:00:00Z,CSKA Sofia,Botev Plovdiv,0:1,2:1,2,1,3,H,6,"6,72,93"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-11-22,12:30,2025-11-22T12:30:00Z,Cherno More,Lok. Sofia,0:1,0:1,0,1,1,A,19,19
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-11-23,15:00,2025-11-23T15:00:00Z,Montana,Levski Sofia,0:4,1:5,1,5,6,A,11,"11,17,25,47,48,61"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-11-23,10:00,2025-11-23T10:00:00Z,Dobrudzha,Lok. Plovdiv,0:1,1:1,1,1,2,D,41,"41,65"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-11-23,12:30,2025-11-23T12:30:00Z,Septemvri Sofia,Ludogorets,0:1,0:2,0,2,2,A,25,"25,67"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-11-24,15:30,2025-11-24T15:30:00Z,Botev Vratsa,Slavia Sofia,0:0,0:1,0,1,1,A,81,81
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-11-28,13:00,2025-11-28T13:00:00Z,Lok. Sofia,Arda,0:0,0:0,0,0,0,D,,
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-11-28,15:30,2025-11-28T15:30:00Z,Lok. Plovdiv,Montana,0:0,0:0,0,0,0,D,,
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-11-29,15:30,2025-11-29T15:30:00Z,Spartak Varna,CSKA Sofia,0:2,0:4,0,4,4,A,18,"18,34,70,77"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-11-29,13:00,2025-11-29T13:00:00Z,Botev Plovdiv,Cherno More,1:0,2:1,2,1,3,H,10,"10,69,77"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-11-29,10:30,2025-11-29T10:30:00Z,CSKA 1948 Sofia,Beroe,1:1,2:1,2,1,3,H,13,"13,45,67"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-11-30,13:00,2025-11-30T13:00:00Z,Ludogorets,Botev Vratsa,1:0,2:0,2,0,2,H,27,"27,71"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-11-30,10:30,2025-11-30T10:30:00Z,Slavia Sofia,Dobrudzha,2:1,3:1,3,1,4,H,34,"34,39,48,50"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-11-30,15:30,2025-11-30T15:30:00Z,Levski Sofia,Septemvri Sofia,1:0,7:0,7,0,7,H,38,"38,52,54,69,80,84,88"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-12-02,16:00,2025-12-02T16:00:00Z,Arda,Botev Plovdiv,0:0,0:0,0,0,0,D,,
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-12-02,13:30,2025-12-02T13:30:00Z,Montana,Lok. Sofia,0:1,1:2,1,2,3,A,19,"19,59,66"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-12-03,13:30,2025-12-03T13:30:00Z,Beroe,Cherno More,1:0,1:2,1,2,3,A,47,"47,53,93"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-12-03,16:00,2025-12-03T16:00:00Z,CSKA Sofia,Lok. Plovdiv,1:0,2:1,2,1,3,H,35,"35,84,95"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-12-03,11:00,2025-12-03T11:00:00Z,Septemvri Sofia,CSKA 1948 Sofia,0:1,1:4,1,4,5,A,44,"44,53,61,67,92"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-12-04,13:30,2025-12-04T13:30:00Z,Botev Vratsa,Spartak Varna,0:0,2:0,2,0,2,H,76,"76,101"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-12-04,11:00,2025-12-04T11:00:00Z,Dobrudzha,Ludogorets,0:1,0:2,0,2,2,A,47,"47,72"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-12-04,16:00,2025-12-04T16:00:00Z,Slavia Sofia,Levski Sofia,2:0,2:0,2,0,2,H,21,"21,27"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-12-06,15:30,2025-12-06T15:30:00Z,Cherno More,CSKA Sofia,1:0,2:0,2,0,2,H,40,"40,65"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-12-06,10:30,2025-12-06T10:30:00Z,Lok. Sofia,Botev Plovdiv,2:1,3:2,3,2,5,H,16,"16,18,30,87,90"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-12-06,13:00,2025-12-06T13:00:00Z,Lok. Plovdiv,Arda,0:2,0:2,0,2,2,A,9,"9,50"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-12-07,12:30,2025-12-07T12:30:00Z,Beroe,Septemvri Sofia,0:0,0:0,0,0,0,D,,
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-12-07,15:00,2025-12-07T15:00:00Z,Spartak Varna,Levski Sofia,0:2,1:3,1,3,4,A,21,"21,45,51,86"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-12-08,15:30,2025-12-08T15:30:00Z,Ludogorets,Slavia Sofia,0:1,1:1,1,1,2,D,1,"1,64"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-12-08,13:00,2025-12-08T13:00:00Z,CSKA 1948 Sofia,Dobrudzha,0:0,0:0,0,0,0,D,,
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-12-09,15:30,2025-12-09T15:30:00Z,Botev Vratsa,Montana,0:0,0:0,0,0,0,D,,
+bulgaria1,Parva liga,Bulgaria,2025-2026,2025-12-19,15:30,2025-12-19T15:30:00Z,Beroe,Ludogorets,0:2,0:4,0,4,4,A,44,"44,47,53,88"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-02-06,15:45,2026-02-06T15:45:00Z,CSKA Sofia,Arda,1:1,3:1,3,1,4,H,22,"22,44,53,71"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-02-06,13:15,2026-02-06T13:15:00Z,Montana,CSKA 1948 Sofia,0:1,0:1,0,1,1,A,20,20
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-02-07,10:30,2026-02-07T10:30:00Z,Cherno More,Spartak Varna,0:0,0:0,0,0,0,D,,
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-02-07,13:00,2026-02-07T13:00:00Z,Lok. Sofia,Ludogorets,1:0,1:3,1,3,4,A,8,"8,46,59,84"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-02-07,15:30,2026-02-07T15:30:00Z,Levski Sofia,Botev Vratsa,0:0,3:1,3,1,4,H,46,"46,51,53,58"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-02-08,12:15,2026-02-08T12:15:00Z,Slavia Sofia,Lok. Plovdiv,0:1,0:2,0,2,2,A,30,"30,58"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-02-08,14:45,2026-02-08T14:45:00Z,Botev Plovdiv,Beroe,0:0,0:0,0,0,0,D,,
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-02-08,10:00,2026-02-08T10:00:00Z,Dobrudzha,Septemvri Sofia,1:0,3:0,3,0,3,H,37,"37,58,66"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-02-13,15:45,2026-02-13T15:45:00Z,Spartak Varna,Lok. Sofia,1:0,2:2,2,2,4,D,12,"12,58,77,90"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-02-14,15:15,2026-02-14T15:15:00Z,Arda,Slavia Sofia,1:1,2:1,2,1,3,H,16,"16,36,88"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-02-14,12:45,2026-02-14T12:45:00Z,CSKA 1948 Sofia,CSKA Sofia,0:1,0:2,0,2,2,A,46,"46,89"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-02-15,15:00,2026-02-15T15:00:00Z,Levski Sofia,Botev Plovdiv,1:0,3:0,3,0,3,H,37,"37,50,54"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-02-15,12:30,2026-02-15T12:30:00Z,Ludogorets,Beroe,0:0,2:1,2,1,3,H,52,"52,83,87"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-02-15,10:00,2026-02-15T10:00:00Z,Lok. Plovdiv,Cherno More,0:0,1:1,1,1,2,D,61,"61,90"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-02-16,13:00,2026-02-16T13:00:00Z,Septemvri Sofia,Montana,0:0,1:0,1,0,1,H,53,53
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-02-16,15:30,2026-02-16T15:30:00Z,Botev Vratsa,Dobrudzha,0:0,0:0,0,0,0,D,,
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-02-20,15:45,2026-02-20T15:45:00Z,Cherno More,Botev Vratsa,0:0,0:0,0,0,0,D,,
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-02-21,15:30,2026-02-21T15:30:00Z,CSKA Sofia,Slavia Sofia,0:0,1:0,1,0,1,H,82,82
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-02-21,10:30,2026-02-21T10:30:00Z,Dobrudzha,Montana,1:0,1:0,1,0,1,H,8,8
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-02-21,13:00,2026-02-21T13:00:00Z,Lok. Plovdiv,Spartak Varna,0:0,1:1,1,1,2,D,56,"56,75"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-02-22,12:15,2026-02-22T12:15:00Z,Beroe,Arda,0:0,0:0,0,0,0,D,,
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-02-22,14:45,2026-02-22T14:45:00Z,CSKA 1948 Sofia,Levski Sofia,1:1,1:3,1,3,4,A,6,"6,43,58,89"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-02-23,16:00,2026-02-23T16:00:00Z,Botev Plovdiv,Ludogorets,0:0,2:1,2,1,3,H,48,"48,81,93"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-02-27,13:15,2026-02-27T13:15:00Z,Montana,Botev Plovdiv,0:0,0:0,0,0,0,D,,
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-02-27,10:45,2026-02-27T10:45:00Z,Arda,Spartak Varna,0:0,1:0,1,0,1,H,56,56
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-02-27,15:45,2026-02-27T15:45:00Z,Slavia Sofia,CSKA 1948 Sofia,0:2,0:2,0,2,2,A,10,"10,33"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-02-28,15:30,2026-02-28T15:30:00Z,Septemvri Sofia,CSKA Sofia,0:0,2:0,2,0,2,H,57,"57,92"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-02-28,13:00,2026-02-28T13:00:00Z,Dobrudzha,Cherno More,2:1,2:1,2,1,3,H,3,"3,18,32"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-02-28,10:30,2026-02-28T10:30:00Z,Botev Vratsa,Beroe,0:0,0:0,0,0,0,D,,
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-03-01,15:15,2026-03-01T15:15:00Z,Levski Sofia,Lok. Sofia,1:1,4:3,4,3,7,H,3,"3,26,69,74,76,84,93"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-03-02,16:00,2026-03-02T16:00:00Z,Ludogorets,Lok. Plovdiv,0:0,1:1,1,1,2,D,76,"76,86"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-03-03,16:30,2026-03-03T16:30:00Z,Botev Plovdiv,Septemvri Sofia,0:0,2:0,2,0,2,H,58,"58,62"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-03-03,14:00,2026-03-03T14:00:00Z,Beroe,Slavia Sofia,0:2,0:3,0,3,3,A,7,"7,39,53"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-03-03,11:30,2026-03-03T11:30:00Z,Spartak Varna,Montana,0:0,1:0,1,0,1,H,90,90
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-03-04,16:30,2026-03-04T16:30:00Z,CSKA Sofia,Botev Vratsa,0:0,1:0,1,0,1,H,69,69
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-03-04,14:00,2026-03-04T14:00:00Z,Cherno More,Arda,0:0,0:0,0,0,0,D,,
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-03-05,13:45,2026-03-05T13:45:00Z,Lok. Plovdiv,CSKA 1948 Sofia,0:2,0:5,0,5,5,A,14,"14,42,50,81,85"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-03-05,16:30,2026-03-05T16:30:00Z,Ludogorets,Levski Sofia,0:0,1:0,1,0,1,H,80,80
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-03-05,11:15,2026-03-05T11:15:00Z,Lok. Sofia,Dobrudzha,1:0,3:1,3,1,4,H,40,"40,51,82,95"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-03-06,16:00,2026-03-06T16:00:00Z,Slavia Sofia,Spartak Varna,2:0,4:0,4,0,4,H,23,"23,38,47,53"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-03-07,15:30,2026-03-07T15:30:00Z,Botev Vratsa,Arda,0:0,1:0,1,0,1,H,63,63
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-03-07,13:00,2026-03-07T13:00:00Z,Septemvri Sofia,Cherno More,0:1,0:3,0,3,3,A,18,"18,48,66"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-03-08,10:45,2026-03-08T10:45:00Z,Dobrudzha,Beroe,0:0,1:0,1,0,1,H,64,64
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-03-08,13:15,2026-03-08T13:15:00Z,CSKA 1948 Sofia,Botev Plovdiv,0:0,0:0,0,0,0,D,,
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-03-08,15:45,2026-03-08T15:45:00Z,CSKA Sofia,Lok. Sofia,1:0,2:0,2,0,2,H,13,"13,81"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-03-09,13:30,2026-03-09T13:30:00Z,Montana,Ludogorets,0:3,0:3,0,3,3,A,18,"18,43,47"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-03-09,16:00,2026-03-09T16:00:00Z,Levski Sofia,Lok. Plovdiv,0:0,1:0,1,0,1,H,89,89
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-03-13,14:45,2026-03-13T14:45:00Z,Lok. Plovdiv,Septemvri Sofia,1:0,1:0,1,0,1,H,31,31
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-03-13,17:00,2026-03-13T17:00:00Z,Lok. Sofia,Slavia Sofia,0:1,1:1,1,1,2,D,36,"36,71"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-03-14,15:45,2026-03-14T15:45:00Z,Ludogorets,CSKA Sofia,2:0,3:0,3,0,3,H,31,"31,42,71"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-03-14,10:45,2026-03-14T10:45:00Z,Spartak Varna,CSKA 1948 Sofia,0:0,1:2,1,2,3,A,46,"46,69,94"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-03-14,13:15,2026-03-14T13:15:00Z,Botev Plovdiv,Botev Vratsa,1:1,1:3,1,3,4,A,19,"19,24,63,80"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-03-15,12:30,2026-03-15T12:30:00Z,Cherno More,Montana,0:0,1:0,1,0,1,H,65,65
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-03-15,15:00,2026-03-15T15:00:00Z,Beroe,Levski Sofia,0:0,0:1,0,1,1,A,61,61
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-03-16,16:00,2026-03-16T16:00:00Z,Arda,Dobrudzha,1:0,2:0,2,0,2,H,32,"32,61"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-03-17,16:00,2026-03-17T16:00:00Z,Lok. Sofia,Septemvri Sofia,2:0,3:0,3,0,3,H,36,"36,45,49"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-03-19,16:00,2026-03-19T16:00:00Z,Spartak Varna,Ludogorets,0:1,1:5,1,5,6,A,29,"29,47,50,53,83,90"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-03-20,16:00,2026-03-20T16:00:00Z,Slavia Sofia,Botev Plovdiv,0:0,0:1,0,1,1,A,88,88
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-03-21,13:00,2026-03-21T13:00:00Z,CSKA 1948 Sofia,Lok. Sofia,2:2,3:2,3,2,5,H,8,"8,22,30,46,62"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-03-21,10:30,2026-03-21T10:30:00Z,Septemvri Sofia,Arda,1:1,1:4,1,4,5,A,3,"3,26,61,67,78"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-03-21,15:30,2026-03-21T15:30:00Z,Levski Sofia,Cherno More,0:0,2:1,2,1,3,H,53,"53,67,94"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-03-22,10:30,2026-03-22T10:30:00Z,Montana,Beroe,0:0,0:1,0,1,1,A,55,55
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-03-22,13:00,2026-03-22T13:00:00Z,CSKA Sofia,Dobrudzha,1:0,2:0,2,0,2,H,46,"46,69"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-03-22,15:30,2026-03-22T15:30:00Z,Botev Vratsa,Lok. Plovdiv,0:0,1:2,1,2,3,A,54,"54,58,91"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-04-03,16:45,2026-04-03T16:45:00Z,Lok. Plovdiv,Lok. Sofia,0:0,1:0,1,0,1,H,70,70
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-04-04,14:00,2026-04-04T14:00:00Z,Botev Plovdiv,Spartak Varna,3:0,5:0,5,0,5,H,12,"12,18,48,53,72"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-04-04,11:30,2026-04-04T11:30:00Z,Arda,Montana,1:1,2:1,2,1,3,H,22,"22,37,90"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-04-04,16:30,2026-04-04T16:30:00Z,Beroe,CSKA Sofia,0:1,0:3,0,3,3,A,4,"4,81,92"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-04-05,14:00,2026-04-05T14:00:00Z,Dobrudzha,Levski Sofia,0:0,2:2,2,2,4,D,63,"63,88,96,99"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-04-05,11:30,2026-04-05T11:30:00Z,Cherno More,Slavia Sofia,0:1,1:3,1,3,4,A,11,"11,56,71,78"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-04-05,16:30,2026-04-05T16:30:00Z,Ludogorets,CSKA 1948 Sofia,1:0,3:0,3,0,3,H,45,"45,55,83"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-04-06,14:00,2026-04-06T14:00:00Z,Septemvri Sofia,Botev Vratsa,0:0,0:0,0,0,0,D,,
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-04-08,17:30,2026-04-08T17:30:00Z,Botev Plovdiv,Lok. Plovdiv,1:1,1:1,1,1,2,D,23,"23,47"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-04-08,15:00,2026-04-08T15:00:00Z,Montana,CSKA Sofia,0:0,0:1,0,1,1,A,94,94
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-04-09,12:30,2026-04-09T12:30:00Z,Lok. Sofia,Beroe,0:1,2:1,2,1,3,H,42,"42,57,82"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-04-09,17:30,2026-04-09T17:30:00Z,Levski Sofia,Arda,0:0,1:0,1,0,1,H,64,64
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-04-09,15:00,2026-04-09T15:00:00Z,Ludogorets,Cherno More,0:0,0:0,0,0,0,D,,
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-04-10,15:00,2026-04-10T15:00:00Z,Slavia Sofia,Septemvri Sofia,1:1,1:2,1,2,3,A,24,"24,30,94"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-04-10,10:00,2026-04-10T10:00:00Z,Spartak Varna,Dobrudzha,1:0,1:0,1,0,1,H,34,34
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-04-10,12:30,2026-04-10T12:30:00Z,CSKA 1948 Sofia,Botev Vratsa,0:0,1:0,1,0,1,H,70,70
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-04-13,16:00,2026-04-13T16:00:00Z,Beroe,Lok. Plovdiv,0:0,0:0,0,0,0,D,,
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-04-13,13:00,2026-04-13T13:00:00Z,CSKA Sofia,Levski Sofia,0:0,1:1,1,1,2,D,71,"71,94"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-04-14,15:00,2026-04-14T15:00:00Z,Botev Vratsa,Lok. Sofia,1:2,3:2,3,2,5,H,12,"12,15,46,88,91"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-04-14,17:30,2026-04-14T17:30:00Z,Dobrudzha,Botev Plovdiv,0:0,0:3,0,3,3,A,52,"52,74,91"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-04-15,15:00,2026-04-15T15:00:00Z,Cherno More,CSKA 1948 Sofia,0:3,0:4,0,4,4,A,7,"7,24,42,80"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-04-15,17:30,2026-04-15T17:30:00Z,Arda,Ludogorets,1:0,1:0,1,0,1,H,4,4
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-04-16,16:30,2026-04-16T16:30:00Z,Montana,Slavia Sofia,0:0,0:0,0,0,0,D,,
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-04-16,14:00,2026-04-16T14:00:00Z,Septemvri Sofia,Spartak Varna,0:0,0:0,0,0,0,D,,
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-04-24,16:30,2026-04-24T16:30:00Z,Spartak Varna,Beroe,1:0,1:2,1,2,3,A,13,"13,82,86"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-04-25,13:00,2026-04-25T13:00:00Z,CSKA Sofia,Levski Sofia,1:2,1:3,1,3,4,A,11,"11,42,45,80"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-04-25,10:15,2026-04-25T10:15:00Z,Ludogorets,CSKA 1948 Sofia,1:2,1:2,1,2,3,A,8,"8,18,26"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-04-26,11:00,2026-04-26T11:00:00Z,Slavia Sofia,Botev Vratsa,1:0,1:1,1,1,2,D,17,"17,89"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-04-26,16:00,2026-04-26T16:00:00Z,Arda,Botev Plovdiv,0:1,0:2,0,2,2,A,35,"35,52"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-04-26,13:30,2026-04-26T13:30:00Z,Lok. Plovdiv,Cherno More,0:1,0:1,0,1,1,A,47,47
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-04-27,17:00,2026-04-27T17:00:00Z,Lok. Sofia,Septemvri Sofia,1:0,1:1,1,1,2,D,10,"10,53"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-04-27,14:30,2026-04-27T14:30:00Z,Montana,Dobrudzha,1:0,1:0,1,0,1,H,27,27
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-05-01,17:00,2026-05-01T17:00:00Z,Dobrudzha,Lok. Sofia,0:2,0:3,0,3,3,A,9,"9,17,76"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-05-01,14:30,2026-05-01T14:30:00Z,Septemvri Sofia,Montana,0:0,1:1,1,1,2,D,58,"58,82"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-05-02,13:30,2026-05-02T13:30:00Z,Botev Vratsa,Spartak Varna,2:0,2:1,2,1,3,H,9,"9,13,70"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-05-02,16:00,2026-05-02T16:00:00Z,Levski Sofia,CSKA 1948 Sofia,0:0,1:0,1,0,1,H,71,71
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-05-02,11:00,2026-05-02T11:00:00Z,Beroe,Slavia Sofia,1:0,3:0,3,0,3,H,1,"1,51,93"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-05-03,10:30,2026-05-03T10:30:00Z,Arda,Cherno More,0:0,0:0,0,0,0,D,,
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-05-03,16:00,2026-05-03T16:00:00Z,CSKA Sofia,Ludogorets,1:0,1:0,1,0,1,H,11,11
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-05-03,13:15,2026-05-03T13:15:00Z,Botev Plovdiv,Lok. Plovdiv,0:1,0:2,0,2,2,A,18,"18,93"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-05-05,14:30,2026-05-05T14:30:00Z,Beroe,Montana,0:2,2:2,2,2,4,D,7,"7,21,47,63"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-05-05,17:00,2026-05-05T17:00:00Z,Lok. Sofia,Botev Vratsa,0:2,2:2,2,2,4,D,1,"1,9,48,78"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-05-06,14:30,2026-05-06T14:30:00Z,Slavia Sofia,Septemvri Sofia,1:0,2:1,2,1,3,H,8,"8,50,87"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-05-06,17:00,2026-05-06T17:00:00Z,Spartak Varna,Dobrudzha,1:0,1:1,1,1,2,D,33,"33,96"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-05-08,17:00,2026-05-08T17:00:00Z,CSKA 1948 Sofia,CSKA Sofia,0:0,0:1,0,1,1,A,58,58
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-05-08,14:30,2026-05-08T14:30:00Z,Lok. Plovdiv,Arda,0:0,2:0,2,0,2,H,55,"55,81"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-05-09,10:45,2026-05-09T10:45:00Z,Montana,Lok. Sofia,2:0,2:2,2,2,4,D,14,"14,23,63,86"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-05-09,13:15,2026-05-09T13:15:00Z,Cherno More,Botev Plovdiv,1:0,2:0,2,0,2,H,41,"41,107"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-05-09,15:45,2026-05-09T15:45:00Z,Levski Sofia,Ludogorets,0:0,0:1,0,1,1,A,89,89
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-05-10,16:15,2026-05-10T16:15:00Z,Dobrudzha,Beroe,0:0,0:1,0,1,1,A,75,75
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-05-10,11:15,2026-05-10T11:15:00Z,Spartak Varna,Slavia Sofia,1:1,2:1,2,1,3,H,8,"8,22,64"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-05-10,13:45,2026-05-10T13:45:00Z,Botev Vratsa,Septemvri Sofia,0:0,1:1,1,1,2,D,49,"49,85"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-05-12,14:45,2026-05-12T14:45:00Z,Cherno More,Lok. Plovdiv,1:0,2:0,2,0,2,H,40,"40,65"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-05-12,17:15,2026-05-12T17:15:00Z,Botev Plovdiv,Arda,0:0,1:2,1,2,3,A,61,"61,68,70"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-05-13,12:15,2026-05-13T12:15:00Z,Slavia Sofia,Dobrudzha,0:1,0:2,0,2,2,A,3,"3,87"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-05-13,17:15,2026-05-13T17:15:00Z,Ludogorets,Levski Sofia,0:0,1:1,1,1,2,D,67,"67,81"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-05-13,14:45,2026-05-13T14:45:00Z,CSKA Sofia,CSKA 1948 Sofia,0:1,1:1,1,1,2,D,34,"34,66"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-05-14,17:15,2026-05-14T17:15:00Z,Lok. Sofia,Beroe,0:1,1:1,1,1,2,D,16,"16,51"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-05-14,14:45,2026-05-14T14:45:00Z,Botev Vratsa,Montana,0:0,1:0,1,0,1,H,70,70
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-05-14,12:15,2026-05-14T12:15:00Z,Septemvri Sofia,Spartak Varna,1:0,1:0,1,0,1,H,3,3
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-05-16,16:00,2026-05-16T16:00:00Z,Arda,Lok. Plovdiv,3:0,4:0,4,0,4,H,2,"2,13,25,52"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-05-16,13:00,2026-05-16T13:00:00Z,CSKA 1948 Sofia,Ludogorets,0:0,1:0,1,0,1,H,96,96
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-05-16,13:00,2026-05-16T13:00:00Z,Levski Sofia,CSKA Sofia,1:0,2:0,2,0,2,H,11,"11,74"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-05-16,16:00,2026-05-16T16:00:00Z,Botev Plovdiv,Cherno More,1:0,5:0,5,0,5,H,20,"20,50,56,57,77"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-05-18,16:30,2026-05-18T16:30:00Z,Montana,Spartak Varna,0:1,0:2,0,2,2,A,25,"25,49"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-05-18,16:30,2026-05-18T16:30:00Z,Beroe,Septemvri Sofia,0:0,0:1,0,1,1,A,73,73
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-05-18,16:30,2026-05-18T16:30:00Z,Dobrudzha,Botev Vratsa,0:2,1:2,1,2,3,A,3,"3,30,50"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-05-18,16:30,2026-05-18T16:30:00Z,Lok. Sofia,Slavia Sofia,1:0,2:0,2,0,2,H,12,"12,82"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-05-22,15:00,2026-05-22T15:00:00Z,Spartak Varna,Lok. Sofia,2:0,3:0,3,0,3,H,8,"8,30,62"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-05-22,15:00,2026-05-22T15:00:00Z,Botev Vratsa,Beroe,1:0,3:0,3,0,3,H,25,"25,48,91"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-05-22,15:00,2026-05-22T15:00:00Z,Septemvri Sofia,Dobrudzha,1:0,1:1,1,1,2,D,33,"33,72"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-05-22,15:00,2026-05-22T15:00:00Z,Slavia Sofia,Montana,1:0,2:0,2,0,2,H,48,"48,65"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-05-25,17:30,2026-05-25T17:30:00Z,CSKA 1948 Sofia,Levski Sofia,0:0,0:0,0,0,0,D,,
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-05-25,14:45,2026-05-25T14:45:00Z,Cherno More,Arda,1:0,2:3,2,3,5,A,8,"8,46,53,56,72"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-05-25,14:45,2026-05-25T14:45:00Z,Lok. Plovdiv,Botev Plovdiv,1:1,2:1,2,1,3,H,21,"21,34,54"
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-05-25,17:30,2026-05-25T17:30:00Z,Ludogorets,CSKA Sofia,0:0,1:0,1,0,1,H,94,94
+bulgaria1,Parva liga,Bulgaria,2025-2026,2026-05-28,14:00,2026-05-28T14:00:00Z,Septemvri Sofia,Yantra Gabrovo,0:1,2:1,2,1,3,H,42,"42,73,90"

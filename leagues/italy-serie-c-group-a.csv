@@ -1,0 +1,1141 @@
+league,league_name,country,season,match_date,time,kickoff_utc,home_team,away_team,ht_result,ft_result,home_goals,away_goals,total_goals,result,first_goal_time,all_goal_times
+italy3a,Serie C - Group A,Italy,2023-2024,2023-09-03,14:15,2023-09-03T14:15:00Z,Pro Patria,Giana Erminio,0:1,1:2,1,2,3,A,24,"24,54,68"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-09-03,14:15,2023-09-03T14:15:00Z,Atalanta U23,Virtus Verona,1:1,2:3,2,3,5,A,15,"15,45,61,76,92"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-09-03,14:15,2023-09-03T14:15:00Z,Legnago Salus,Arzignano,3:0,4:0,4,0,4,H,16,"16,38,47,93"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-09-04,18:45,2023-09-04T18:45:00Z,Mantova,Padova,1:0,1:1,1,1,2,D,11,"11,72"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-09-04,18:45,2023-09-04T18:45:00Z,L.R. Vicenza,AlbinoLeffe,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2023-2024,2023-09-04,18:45,2023-09-04T18:45:00Z,Triestina,Trento,0:0,0:1,0,1,1,A,71,71
+italy3a,Serie C - Group A,Italy,2023-2024,2023-09-04,18:45,2023-09-04T18:45:00Z,Pro Vercelli,Lumezzane,2:1,4:1,4,1,5,H,17,"17,18,32,49,84"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-09-04,18:45,2023-09-04T18:45:00Z,Fiorenzuola,Renate,0:0,0:1,0,1,1,A,48,48
+italy3a,Serie C - Group A,Italy,2023-2024,2023-09-04,18:45,2023-09-04T18:45:00Z,Alessandria,Novara,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2023-2024,2023-09-04,18:45,2023-09-04T18:45:00Z,Pergolettese,Pro Sesto,4:0,5:2,5,2,7,H,2,"2,14,19,38,55,65,90"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-09-10,16:30,2023-09-10T16:30:00Z,Trento,Atalanta U23,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2023-2024,2023-09-10,16:30,2023-09-10T16:30:00Z,Renate,Pro Vercelli,0:0,1:1,1,1,2,D,60,"60,92"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-09-10,16:30,2023-09-10T16:30:00Z,Novara,Pro Patria,0:2,1:2,1,2,3,A,32,"32,39,76"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-09-10,16:30,2023-09-10T16:30:00Z,Arzignano,Mantova,0:1,0:2,0,2,2,A,16,"16,61"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-09-10,16:30,2023-09-10T16:30:00Z,AlbinoLeffe,Triestina,0:0,1:2,1,2,3,A,63,"63,65,75"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-09-10,18:45,2023-09-10T18:45:00Z,Padova,Legnago Salus,1:0,2:0,2,0,2,H,33,"33,94"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-09-10,14:15,2023-09-10T14:15:00Z,Lumezzane,Pergolettese,0:0,1:0,1,0,1,H,94,94
+italy3a,Serie C - Group A,Italy,2023-2024,2023-09-10,14:15,2023-09-10T14:15:00Z,Giana Erminio,L.R. Vicenza,0:3,1:5,1,5,6,A,5,"5,12,32,70,78,90"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-09-10,14:15,2023-09-10T14:15:00Z,Virtus Verona,Alessandria,1:0,2:1,2,1,3,H,36,"36,47,54"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-09-10,16:30,2023-09-10T16:30:00Z,Pro Sesto,Fiorenzuola,1:1,3:1,3,1,4,H,3,"3,42,67,98"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-09-15,18:45,2023-09-15T18:45:00Z,Atalanta U23,Giana Erminio,2:1,3:2,3,2,5,H,9,"9,45,48,58,78"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-09-16,16:30,2023-09-16T16:30:00Z,Pergolettese,Renate,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2023-2024,2023-09-16,18:45,2023-09-16T18:45:00Z,Triestina,Pro Vercelli,1:0,2:0,2,0,2,H,14,"14,94"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-09-16,16:30,2023-09-16T16:30:00Z,Mantova,Pro Sesto,0:0,2:0,2,0,2,H,52,"52,74"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-09-17,16:30,2023-09-17T16:30:00Z,L.R. Vicenza,Lumezzane,0:0,1:0,1,0,1,H,82,82
+italy3a,Serie C - Group A,Italy,2023-2024,2023-09-17,14:15,2023-09-17T14:15:00Z,Pro Patria,Arzignano,0:0,1:1,1,1,2,D,55,"55,67"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-09-17,16:30,2023-09-17T16:30:00Z,Legnago Salus,Virtus Verona,0:0,1:4,1,4,5,A,52,"52,55,64,86,88"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-09-17,16:30,2023-09-17T16:30:00Z,Fiorenzuola,AlbinoLeffe,1:1,2:1,2,1,3,H,6,"6,27,70"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-09-17,16:30,2023-09-17T16:30:00Z,Alessandria,Padova,1:1,1:2,1,2,3,A,12,"12,26,93"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-09-17,16:30,2023-09-17T16:30:00Z,Novara,Trento,0:1,0:3,0,3,3,A,25,"25,63,94"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-09-19,16:30,2023-09-19T16:30:00Z,Pergolettese,Triestina,1:0,2:1,2,1,3,H,24,"24,72,82"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-09-20,18:45,2023-09-20T18:45:00Z,Renate,Atalanta U23,1:0,1:0,1,0,1,H,7,7
+italy3a,Serie C - Group A,Italy,2023-2024,2023-09-20,18:45,2023-09-20T18:45:00Z,Virtus Verona,L.R. Vicenza,0:0,1:1,1,1,2,D,46,"46,68"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-09-20,16:30,2023-09-20T16:30:00Z,Trento,Legnago Salus,0:1,1:1,1,1,2,D,7,"7,52"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-09-20,16:30,2023-09-20T16:30:00Z,Pro Vercelli,Pro Sesto,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2023-2024,2023-09-20,18:45,2023-09-20T18:45:00Z,Padova,Novara,2:0,2:0,2,0,2,H,29,"29,38"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-09-20,16:30,2023-09-20T16:30:00Z,Lumezzane,Fiorenzuola,1:0,2:0,2,0,2,H,41,"41,60"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-09-20,18:45,2023-09-20T18:45:00Z,Giana Erminio,Mantova,0:0,0:2,0,2,2,A,84,"84,89"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-09-20,16:30,2023-09-20T16:30:00Z,Arzignano,Alessandria,1:0,1:0,1,0,1,H,30,30
+italy3a,Serie C - Group A,Italy,2023-2024,2023-09-20,16:30,2023-09-20T16:30:00Z,AlbinoLeffe,Pro Patria,2:0,3:1,3,1,4,H,7,"7,22,61,91"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-09-24,14:15,2023-09-24T14:15:00Z,L.R. Vicenza,Pergolettese,0:0,1:0,1,0,1,H,51,51
+italy3a,Serie C - Group A,Italy,2023-2024,2023-09-24,12:00,2023-09-24T12:00:00Z,Pro Patria,Triestina,0:3,0:3,0,3,3,A,4,"4,11,34"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-09-24,16:30,2023-09-24T16:30:00Z,Pro Sesto,Arzignano,0:0,0:1,0,1,1,A,77,77
+italy3a,Serie C - Group A,Italy,2023-2024,2023-09-24,16:30,2023-09-24T16:30:00Z,Padova,Virtus Verona,0:0,2:0,2,0,2,H,71,"71,83"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-09-24,12:00,2023-09-24T12:00:00Z,Novara,Giana Erminio,0:0,1:1,1,1,2,D,65,"65,90"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-09-24,16:30,2023-09-24T16:30:00Z,Mantova,AlbinoLeffe,1:1,3:1,3,1,4,H,12,"12,15,66,87"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-09-24,16:30,2023-09-24T16:30:00Z,Legnago Salus,Renate,1:0,1:0,1,0,1,H,39,39
+italy3a,Serie C - Group A,Italy,2023-2024,2023-09-24,12:00,2023-09-24T12:00:00Z,Fiorenzuola,Trento,2:1,2:1,2,1,3,H,23,"23,26,30"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-09-24,18:45,2023-09-24T18:45:00Z,Atalanta U23,Pro Vercelli,2:0,2:0,2,0,2,H,4,"4,41"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-09-24,12:00,2023-09-24T12:00:00Z,Alessandria,Lumezzane,0:1,0:3,0,3,3,A,30,"30,92,94"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-09-29,18:45,2023-09-29T18:45:00Z,Virtus Verona,Novara,1:1,1:1,1,1,2,D,7,"7,19"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-09-29,18:45,2023-09-29T18:45:00Z,Pergolettese,Pro Patria,0:1,0:1,0,1,1,A,14,14
+italy3a,Serie C - Group A,Italy,2023-2024,2023-09-29,18:45,2023-09-29T18:45:00Z,Alessandria,Pro Sesto,0:1,0:2,0,2,2,A,44,"44,77"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-09-29,18:45,2023-09-29T18:45:00Z,Triestina,Mantova,2:0,4:1,4,1,5,H,18,"18,20,46,50,53"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-09-30,16:30,2023-09-30T16:30:00Z,Giana Erminio,Arzignano,0:0,0:1,0,1,1,A,47,47
+italy3a,Serie C - Group A,Italy,2023-2024,2023-09-30,18:45,2023-09-30T18:45:00Z,L.R. Vicenza,Atalanta U23,1:0,3:0,3,0,3,H,40,"40,56,78"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-09-30,16:30,2023-09-30T16:30:00Z,Trento,Padova,0:2,0:3,0,3,3,A,10,"10,18,78"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-09-30,14:15,2023-09-30T14:15:00Z,AlbinoLeffe,Legnago Salus,0:1,0:1,0,1,1,A,25,25
+italy3a,Serie C - Group A,Italy,2023-2024,2023-09-30,16:30,2023-09-30T16:30:00Z,Pro Vercelli,Fiorenzuola,4:0,4:1,4,1,5,H,28,"28,32,35,43,74"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-10-01,16:30,2023-10-01T16:30:00Z,Lumezzane,Renate,1:1,2:3,2,3,5,A,17,"17,29,51,66,83"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-10-06,18:45,2023-10-06T18:45:00Z,Mantova,Alessandria,1:0,2:0,2,0,2,H,5,"5,56"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-10-07,16:30,2023-10-07T16:30:00Z,Padova,Pro Patria,0:0,1:1,1,1,2,D,61,"61,82"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-10-07,16:30,2023-10-07T16:30:00Z,Arzignano,Virtus Verona,0:0,0:1,0,1,1,A,82,82
+italy3a,Serie C - Group A,Italy,2023-2024,2023-10-07,16:30,2023-10-07T16:30:00Z,Atalanta U23,AlbinoLeffe,0:0,1:1,1,1,2,D,70,"70,79"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-10-07,14:15,2023-10-07T14:15:00Z,Legnago Salus,Giana Erminio,0:1,1:2,1,2,3,A,8,"8,67,90"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-10-07,14:15,2023-10-07T14:15:00Z,Pro Sesto,Novara,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2023-2024,2023-10-07,14:15,2023-10-07T14:15:00Z,Renate,Triestina,1:0,1:1,1,1,2,D,11,"11,88"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-10-07,16:30,2023-10-07T16:30:00Z,Trento,Lumezzane,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2023-2024,2023-10-08,18:45,2023-10-08T18:45:00Z,Fiorenzuola,Pergolettese,0:2,0:2,0,2,2,A,13,"13,22"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-10-09,18:30,2023-10-09T18:30:00Z,Pro Vercelli,L.R. Vicenza,1:0,1:0,1,0,1,H,1,1
+italy3a,Serie C - Group A,Italy,2023-2024,2023-10-13,18:45,2023-10-13T18:45:00Z,Novara,Arzignano,0:1,0:1,0,1,1,A,39,39
+italy3a,Serie C - Group A,Italy,2023-2024,2023-10-13,18:45,2023-10-13T18:45:00Z,Fiorenzuola,Legnago Salus,0:2,0:4,0,4,4,A,10,"10,11,48,88"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-10-13,18:45,2023-10-13T18:45:00Z,AlbinoLeffe,Virtus Verona,0:0,1:0,1,0,1,H,64,64
+italy3a,Serie C - Group A,Italy,2023-2024,2023-10-14,12:00,2023-10-14T12:00:00Z,Pro Patria,Mantova,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2023-2024,2023-10-14,12:00,2023-10-14T12:00:00Z,Pergolettese,Trento,1:0,2:0,2,0,2,H,44,"44,70"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-10-14,14:15,2023-10-14T14:15:00Z,Pro Sesto,Padova,0:1,1:1,1,1,2,D,26,"26,80"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-10-14,12:00,2023-10-14T12:00:00Z,Triestina,Lumezzane,0:0,2:1,2,1,3,H,62,"62,91,93"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-10-15,12:00,2023-10-15T12:00:00Z,Giana Erminio,Pro Vercelli,1:1,2:3,2,3,5,A,5,"5,45,56,58,77"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-10-15,14:15,2023-10-15T14:15:00Z,L.R. Vicenza,Renate,0:0,1:2,1,2,3,A,72,"72,82,95"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-10-20,18:45,2023-10-20T18:45:00Z,Trento,Pro Sesto,0:0,3:1,3,1,4,H,48,"48,67,74,80"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-10-20,18:45,2023-10-20T18:45:00Z,Triestina,L.R. Vicenza,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2023-2024,2023-10-20,18:45,2023-10-20T18:45:00Z,Virtus Verona,Fiorenzuola,0:0,1:0,1,0,1,H,87,87
+italy3a,Serie C - Group A,Italy,2023-2024,2023-10-20,18:45,2023-10-20T18:45:00Z,Atalanta U23,Legnago Salus,0:0,1:0,1,0,1,H,91,91
+italy3a,Serie C - Group A,Italy,2023-2024,2023-10-21,14:15,2023-10-21T14:15:00Z,Pro Vercelli,Pergolettese,0:0,1:0,1,0,1,H,74,74
+italy3a,Serie C - Group A,Italy,2023-2024,2023-10-21,18:45,2023-10-21T18:45:00Z,AlbinoLeffe,Alessandria,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2023-2024,2023-10-21,14:15,2023-10-21T14:15:00Z,Renate,Pro Patria,1:0,1:2,1,2,3,A,28,"28,72,79"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-10-21,14:15,2023-10-21T14:15:00Z,Lumezzane,Giana Erminio,0:2,1:3,1,3,4,A,18,"18,21,73,88"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-10-21,18:45,2023-10-21T18:45:00Z,Arzignano,Padova,0:0,1:2,1,2,3,A,62,"62,72,86"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-10-21,16:30,2023-10-21T16:30:00Z,Mantova,Novara,0:0,2:1,2,1,3,H,67,"67,82,90"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-10-24,18:45,2023-10-24T18:45:00Z,Padova,Renate,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2023-2024,2023-10-24,18:45,2023-10-24T18:45:00Z,Mantova,Pro Vercelli,0:0,1:0,1,0,1,H,57,57
+italy3a,Serie C - Group A,Italy,2023-2024,2023-10-24,16:30,2023-10-24T16:30:00Z,Legnago Salus,Triestina,0:2,1:3,1,3,4,A,13,"13,19,65,70"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-10-24,16:30,2023-10-24T16:30:00Z,Giana Erminio,AlbinoLeffe,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2023-2024,2023-10-24,18:45,2023-10-24T18:45:00Z,Fiorenzuola,L.R. Vicenza,1:0,3:1,3,1,4,H,44,"44,68,82,84"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-10-24,16:30,2023-10-24T16:30:00Z,Arzignano,Lumezzane,1:0,2:0,2,0,2,H,8,"8,76"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-10-24,16:30,2023-10-24T16:30:00Z,Alessandria,Pergolettese,1:0,3:0,3,0,3,H,14,"14,50,54"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-10-24,16:30,2023-10-24T16:30:00Z,Pro Patria,Trento,0:1,0:2,0,2,2,A,15,"15,95"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-10-24,16:30,2023-10-24T16:30:00Z,Pro Sesto,Virtus Verona,0:1,0:1,0,1,1,A,3,3
+italy3a,Serie C - Group A,Italy,2023-2024,2023-10-24,18:30,2023-10-24T18:30:00Z,Novara,Atalanta U23,1:0,2:3,2,3,5,A,22,"22,48,50,61,85"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-10-28,16:30,2023-10-28T16:30:00Z,Pergolettese,Legnago Salus,1:0,3:2,3,2,5,H,42,"42,53,62,70,97"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-10-28,14:15,2023-10-28T14:15:00Z,Virtus Verona,Mantova,0:0,0:2,0,2,2,A,57,"57,72"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-10-28,16:30,2023-10-28T16:30:00Z,Triestina,Fiorenzuola,0:0,2:1,2,1,3,H,49,"49,64,75"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-10-28,16:30,2023-10-28T16:30:00Z,Renate,Novara,2:0,2:2,2,2,4,D,40,"40,42,73,90"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-10-28,14:15,2023-10-28T14:15:00Z,Pro Vercelli,Pro Patria,1:1,2:1,2,1,3,H,13,"13,29,57"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-10-28,14:15,2023-10-28T14:15:00Z,AlbinoLeffe,Arzignano,1:0,1:0,1,0,1,H,17,17
+italy3a,Serie C - Group A,Italy,2023-2024,2023-10-28,16:30,2023-10-28T16:30:00Z,Giana Erminio,Pro Sesto,0:1,1:1,1,1,2,D,31,"31,54"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-10-28,18:45,2023-10-28T18:45:00Z,Lumezzane,Atalanta U23,1:0,1:2,1,2,3,A,37,"37,46,52"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-10-28,16:30,2023-10-28T16:30:00Z,Trento,Alessandria,1:0,1:1,1,1,2,D,25,"25,67"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-10-29,13:00,2023-10-29T13:00:00Z,L.R. Vicenza,Padova,1:0,1:1,1,1,2,D,30,"30,83"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-10-31,19:45,2023-10-31T19:45:00Z,Alessandria,Atalanta U23,1:0,2:0,2,0,2,H,39,"39,88"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-11-03,19:45,2023-11-03T19:45:00Z,Pro Patria,Lumezzane,0:2,0:2,0,2,2,A,11,"11,42"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-11-03,19:45,2023-11-03T19:45:00Z,Pro Sesto,Renate,1:1,1:1,1,1,2,D,12,"12,51"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-11-03,19:45,2023-11-03T19:45:00Z,Arzignano,L.R. Vicenza,0:0,0:1,0,1,1,A,92,92
+italy3a,Serie C - Group A,Italy,2023-2024,2023-11-03,19:45,2023-11-03T19:45:00Z,Virtus Verona,Trento,3:0,4:0,4,0,4,H,7,"7,37,43,72"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-11-04,17:30,2023-11-04T17:30:00Z,Padova,Giana Erminio,1:0,3:1,3,1,4,H,6,"6,56,83,93"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-11-04,15:15,2023-11-04T15:15:00Z,Legnago Salus,Pro Vercelli,0:1,1:1,1,1,2,D,31,"31,51"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-11-04,17:30,2023-11-04T17:30:00Z,Novara,AlbinoLeffe,0:2,0:3,0,3,3,A,2,"2,6,91"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-11-04,15:15,2023-11-04T15:15:00Z,Alessandria,Triestina,0:2,0:3,0,3,3,A,9,"9,44,88"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-11-05,15:15,2023-11-05T15:15:00Z,Mantova,Pergolettese,2:1,4:1,4,1,5,H,10,"10,15,26,69,84"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-11-05,19:45,2023-11-05T19:45:00Z,Atalanta U23,Fiorenzuola,0:0,1:0,1,0,1,H,51,51
+italy3a,Serie C - Group A,Italy,2023-2024,2023-11-11,17:30,2023-11-11T17:30:00Z,Giana Erminio,Virtus Verona,3:0,4:0,4,0,4,H,19,"19,34,38,56"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-11-11,17:30,2023-11-11T17:30:00Z,Pergolettese,Atalanta U23,0:1,0:3,0,3,3,A,20,"20,49,77"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-11-11,17:30,2023-11-11T17:30:00Z,Trento,Arzignano,1:0,1:0,1,0,1,H,33,33
+italy3a,Serie C - Group A,Italy,2023-2024,2023-11-11,15:15,2023-11-11T15:15:00Z,Triestina,Pro Sesto,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2023-2024,2023-11-11,17:30,2023-11-11T17:30:00Z,L.R. Vicenza,Pro Patria,2:0,3:1,3,1,4,H,3,"3,40,58,93"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-11-11,19:45,2023-11-11T19:45:00Z,AlbinoLeffe,Padova,0:1,0:1,0,1,1,A,34,34
+italy3a,Serie C - Group A,Italy,2023-2024,2023-11-11,15:15,2023-11-11T15:15:00Z,Fiorenzuola,Mantova,1:3,2:3,2,3,5,A,25,"25,30,35,44,82"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-11-11,15:15,2023-11-11T15:15:00Z,Lumezzane,Legnago Salus,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2023-2024,2023-11-12,19:45,2023-11-12T19:45:00Z,Renate,Alessandria,0:2,0:2,0,2,2,A,10,"10,22"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-11-13,19:45,2023-11-13T19:45:00Z,Pro Vercelli,Novara,2:1,3:3,3,3,6,D,22,"22,35,46,55,57,62"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-11-18,13:00,2023-11-18T13:00:00Z,Virtus Verona,Lumezzane,0:1,0:2,0,2,2,A,22,"22,94"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-11-18,13:00,2023-11-18T13:00:00Z,Alessandria,Giana Erminio,1:0,1:2,1,2,3,A,37,"37,83,94"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-11-18,13:00,2023-11-18T13:00:00Z,Legnago Salus,L.R. Vicenza,0:0,1:0,1,0,1,H,70,70
+italy3a,Serie C - Group A,Italy,2023-2024,2023-11-18,13:00,2023-11-18T13:00:00Z,Arzignano,Renate,1:0,1:1,1,1,2,D,33,"33,88"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-11-18,13:00,2023-11-18T13:00:00Z,Pro Patria,Fiorenzuola,0:1,1:1,1,1,2,D,29,"29,77"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-11-18,15:15,2023-11-18T15:15:00Z,Pro Sesto,AlbinoLeffe,2:0,2:0,2,0,2,H,24,"24,41"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-11-19,13:00,2023-11-19T13:00:00Z,Mantova,Trento,0:0,0:1,0,1,1,A,66,66
+italy3a,Serie C - Group A,Italy,2023-2024,2023-11-19,13:00,2023-11-19T13:00:00Z,Novara,Pergolettese,0:1,2:1,2,1,3,H,17,"17,55,95"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-11-19,13:00,2023-11-19T13:00:00Z,Padova,Pro Vercelli,2:1,3:2,3,2,5,H,20,"20,24,34,88,96"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-11-24,19:45,2023-11-24T19:45:00Z,Atalanta U23,Mantova,0:1,0:2,0,2,2,A,32,"32,82"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-11-24,19:45,2023-11-24T19:45:00Z,Trento,AlbinoLeffe,0:1,1:2,1,2,3,A,37,"37,51,76"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-11-25,17:30,2023-11-25T17:30:00Z,Triestina,Arzignano,2:1,4:1,4,1,5,H,3,"3,4,23,71,76"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-11-25,19:45,2023-11-25T19:45:00Z,Legnago Salus,Pro Patria,0:0,1:1,1,1,2,D,48,"48,55"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-11-25,17:30,2023-11-25T17:30:00Z,Pro Vercelli,Alessandria,1:0,2:0,2,0,2,H,38,"38,86"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-11-25,17:30,2023-11-25T17:30:00Z,Renate,Virtus Verona,1:0,1:1,1,1,2,D,53,"53,65"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-11-25,19:45,2023-11-25T19:45:00Z,L.R. Vicenza,Pro Sesto,1:0,2:0,2,0,2,H,31,"31,67"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-11-26,13:00,2023-11-26T13:00:00Z,Fiorenzuola,Giana Erminio,0:1,1:2,1,2,3,A,39,"39,56,90"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-11-26,13:00,2023-11-26T13:00:00Z,Lumezzane,Novara,0:0,1:1,1,1,2,D,51,"51,90"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-11-27,19:45,2023-11-27T19:45:00Z,Pergolettese,Padova,0:0,1:1,1,1,2,D,67,"67,86"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-12-02,17:30,2023-12-02T17:30:00Z,Virtus Verona,Triestina,0:0,0:2,0,2,2,A,55,"55,79"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-12-02,17:30,2023-12-02T17:30:00Z,Pro Patria,Atalanta U23,0:0,1:0,1,0,1,H,59,59
+italy3a,Serie C - Group A,Italy,2023-2024,2023-12-03,17:30,2023-12-03T17:30:00Z,AlbinoLeffe,Pro Vercelli,0:0,0:1,0,1,1,A,56,56
+italy3a,Serie C - Group A,Italy,2023-2024,2023-12-03,15:15,2023-12-03T15:15:00Z,Alessandria,Fiorenzuola,0:1,0:1,0,1,1,A,38,38
+italy3a,Serie C - Group A,Italy,2023-2024,2023-12-03,17:30,2023-12-03T17:30:00Z,Giana Erminio,Trento,1:1,2:1,2,1,3,H,3,"3,5,73"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-12-03,17:30,2023-12-03T17:30:00Z,Padova,Lumezzane,1:1,1:1,1,1,2,D,6,"6,27"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-12-03,13:00,2023-12-03T13:00:00Z,Novara,L.R. Vicenza,1:0,2:2,2,2,4,D,31,"31,80,94,97"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-12-03,17:30,2023-12-03T17:30:00Z,Mantova,Renate,1:1,4:1,4,1,5,H,2,"2,23,59,70,88"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-12-03,17:30,2023-12-03T17:30:00Z,Arzignano,Pergolettese,1:0,2:0,2,0,2,H,41,"41,90"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-12-03,19:45,2023-12-03T19:45:00Z,Pro Sesto,Legnago Salus,0:1,0:1,0,1,1,A,33,33
+italy3a,Serie C - Group A,Italy,2023-2024,2023-12-05,15:15,2023-12-05T15:15:00Z,Atalanta U23,Triestina,2:0,2:1,2,1,3,H,4,"4,41,69"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-12-08,16:00,2023-12-08T16:00:00Z,Pergolettese,Virtus Verona,0:0,2:1,2,1,3,H,67,"67,76,87"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-12-08,16:00,2023-12-08T16:00:00Z,L.R. Vicenza,Mantova,0:2,0:2,0,2,2,A,36,"36,41"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-12-08,13:00,2023-12-08T13:00:00Z,Renate,AlbinoLeffe,0:1,0:2,0,2,2,A,11,"11,56"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-12-08,13:00,2023-12-08T13:00:00Z,Pro Vercelli,Trento,0:0,2:0,2,0,2,H,46,"46,52"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-12-08,13:00,2023-12-08T13:00:00Z,Pro Patria,Alessandria,1:0,1:1,1,1,2,D,8,"8,75"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-12-08,13:00,2023-12-08T13:00:00Z,Lumezzane,Pro Sesto,1:0,1:0,1,0,1,H,3,3
+italy3a,Serie C - Group A,Italy,2023-2024,2023-12-08,13:00,2023-12-08T13:00:00Z,Legnago Salus,Novara,0:1,1:1,1,1,2,D,10,"10,60"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-12-08,16:00,2023-12-08T16:00:00Z,Fiorenzuola,Arzignano,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2023-2024,2023-12-09,15:15,2023-12-09T15:15:00Z,Atalanta U23,Padova,0:1,0:1,0,1,1,A,29,29
+italy3a,Serie C - Group A,Italy,2023-2024,2023-12-09,17:30,2023-12-09T17:30:00Z,Triestina,Giana Erminio,0:0,2:1,2,1,3,H,54,"54,75,87"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-12-16,17:30,2023-12-16T17:30:00Z,Giana Erminio,Renate,1:0,2:1,2,1,3,H,39,"39,58,95"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-12-16,17:30,2023-12-16T17:30:00Z,Pro Sesto,Atalanta U23,0:0,0:1,0,1,1,A,56,56
+italy3a,Serie C - Group A,Italy,2023-2024,2023-12-16,17:30,2023-12-16T17:30:00Z,Mantova,Lumezzane,0:0,1:0,1,0,1,H,59,59
+italy3a,Serie C - Group A,Italy,2023-2024,2023-12-16,17:30,2023-12-16T17:30:00Z,AlbinoLeffe,Pergolettese,1:0,1:0,1,0,1,H,35,35
+italy3a,Serie C - Group A,Italy,2023-2024,2023-12-17,17:30,2023-12-17T17:30:00Z,Arzignano,Pro Vercelli,2:1,3:1,3,1,4,H,18,"18,21,30,68"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-12-17,13:00,2023-12-17T13:00:00Z,Novara,Triestina,1:1,2:3,2,3,5,A,15,"15,24,77,93,95"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-12-17,19:45,2023-12-17T19:45:00Z,Padova,Fiorenzuola,2:0,3:0,3,0,3,H,30,"30,45,61"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-12-17,13:00,2023-12-17T13:00:00Z,Trento,L.R. Vicenza,3:1,4:1,4,1,5,H,21,"21,26,40,41,71"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-12-17,19:45,2023-12-17T19:45:00Z,Virtus Verona,Pro Patria,0:0,2:0,2,0,2,H,69,"69,77"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-12-17,15:15,2023-12-17T15:15:00Z,Alessandria,Legnago Salus,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2023-2024,2023-12-22,17:30,2023-12-22T17:30:00Z,Atalanta U23,Arzignano,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2023-2024,2023-12-22,19:45,2023-12-22T19:45:00Z,L.R. Vicenza,Alessandria,0:0,1:0,1,0,1,H,61,61
+italy3a,Serie C - Group A,Italy,2023-2024,2023-12-22,19:45,2023-12-22T19:45:00Z,Triestina,Padova,0:0,0:1,0,1,1,A,56,56
+italy3a,Serie C - Group A,Italy,2023-2024,2023-12-22,15:15,2023-12-22T15:15:00Z,Pro Vercelli,Virtus Verona,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2023-2024,2023-12-22,17:30,2023-12-22T17:30:00Z,Legnago Salus,Mantova,0:1,1:2,1,2,3,A,45,"45,46,54"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-12-22,17:30,2023-12-22T17:30:00Z,Fiorenzuola,Novara,0:1,1:2,1,2,3,A,36,"36,68,86"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-12-23,17:30,2023-12-23T17:30:00Z,Pergolettese,Giana Erminio,0:1,0:1,0,1,1,A,30,30
+italy3a,Serie C - Group A,Italy,2023-2024,2023-12-23,13:00,2023-12-23T13:00:00Z,Lumezzane,AlbinoLeffe,1:0,3:1,3,1,4,H,43,"43,68,86,96"
+italy3a,Serie C - Group A,Italy,2023-2024,2023-12-23,17:30,2023-12-23T17:30:00Z,Renate,Trento,1:0,1:0,1,0,1,H,30,30
+italy3a,Serie C - Group A,Italy,2023-2024,2023-12-23,13:00,2023-12-23T13:00:00Z,Pro Patria,Pro Sesto,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2023-2024,2024-01-06,13:00,2024-01-06T13:00:00Z,Virtus Verona,Atalanta U23,0:0,0:1,0,1,1,A,72,72
+italy3a,Serie C - Group A,Italy,2023-2024,2024-01-06,13:00,2024-01-06T13:00:00Z,AlbinoLeffe,L.R. Vicenza,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2023-2024,2024-01-06,13:00,2024-01-06T13:00:00Z,Giana Erminio,Pro Patria,0:1,1:2,1,2,3,A,29,"29,57,85"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-01-06,13:00,2024-01-06T13:00:00Z,Novara,Alessandria,0:0,1:0,1,0,1,H,90,90
+italy3a,Serie C - Group A,Italy,2023-2024,2024-01-07,13:00,2024-01-07T13:00:00Z,Renate,Fiorenzuola,1:1,3:1,3,1,4,H,26,"26,44,73,88"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-01-07,13:00,2024-01-07T13:00:00Z,Trento,Triestina,0:0,0:1,0,1,1,A,89,89
+italy3a,Serie C - Group A,Italy,2023-2024,2024-01-07,13:00,2024-01-07T13:00:00Z,Arzignano,Legnago Salus,1:0,1:1,1,1,2,D,39,"39,78"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-01-07,15:15,2024-01-07T15:15:00Z,Pro Sesto,Pergolettese,0:1,0:2,0,2,2,A,24,"24,96"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-01-08,19:45,2024-01-08T19:45:00Z,Lumezzane,Pro Vercelli,0:2,0:3,0,3,3,A,15,"15,40,56"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-01-08,19:30,2024-01-08T19:30:00Z,Padova,Mantova,0:1,0:5,0,5,5,A,29,"29,51,68,93,95"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-01-13,17:30,2024-01-13T17:30:00Z,Atalanta U23,Trento,0:0,1:0,1,0,1,H,84,84
+italy3a,Serie C - Group A,Italy,2023-2024,2024-01-13,17:30,2024-01-13T17:30:00Z,Pro Patria,Novara,1:0,3:0,3,0,3,H,29,"29,51,79"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-01-13,17:30,2024-01-13T17:30:00Z,Fiorenzuola,Pro Sesto,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2023-2024,2024-01-13,15:15,2024-01-13T15:15:00Z,Pro Vercelli,Renate,0:0,0:1,0,1,1,A,46,46
+italy3a,Serie C - Group A,Italy,2023-2024,2024-01-13,17:30,2024-01-13T17:30:00Z,Triestina,AlbinoLeffe,2:1,2:3,2,3,5,A,13,"13,45,45,80,84"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-01-14,17:30,2024-01-14T17:30:00Z,Pergolettese,Lumezzane,0:0,0:1,0,1,1,A,92,92
+italy3a,Serie C - Group A,Italy,2023-2024,2024-01-14,17:30,2024-01-14T17:30:00Z,L.R. Vicenza,Giana Erminio,2:1,3:1,3,1,4,H,8,"8,13,42,88"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-01-14,13:00,2024-01-14T13:00:00Z,Alessandria,Virtus Verona,0:0,0:1,0,1,1,A,75,75
+italy3a,Serie C - Group A,Italy,2023-2024,2024-01-14,17:30,2024-01-14T17:30:00Z,Legnago Salus,Padova,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2023-2024,2024-01-14,17:30,2024-01-14T17:30:00Z,Mantova,Arzignano,1:0,1:1,1,1,2,D,37,"37,84"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-01-20,17:30,2024-01-20T17:30:00Z,Padova,Alessandria,1:0,1:0,1,0,1,H,2,2
+italy3a,Serie C - Group A,Italy,2023-2024,2024-01-20,17:30,2024-01-20T17:30:00Z,Giana Erminio,Atalanta U23,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2023-2024,2024-01-20,15:15,2024-01-20T15:15:00Z,Lumezzane,L.R. Vicenza,2:1,2:1,2,1,3,H,38,"38,39,47"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-01-20,17:30,2024-01-20T17:30:00Z,Renate,Pergolettese,1:2,1:5,1,5,6,A,6,"6,28,35,50,63,91"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-01-20,17:30,2024-01-20T17:30:00Z,Pro Vercelli,Triestina,1:1,1:2,1,2,3,A,14,"14,23,92"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-01-21,17:30,2024-01-21T17:30:00Z,Virtus Verona,Legnago Salus,1:1,1:1,1,1,2,D,32,"32,45"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-01-21,17:30,2024-01-21T17:30:00Z,AlbinoLeffe,Fiorenzuola,0:1,1:2,1,2,3,A,2,"2,53,61"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-01-21,13:00,2024-01-21T13:00:00Z,Arzignano,Pro Patria,0:0,0:1,0,1,1,A,69,69
+italy3a,Serie C - Group A,Italy,2023-2024,2024-01-21,17:30,2024-01-21T17:30:00Z,Pro Sesto,Mantova,0:0,0:2,0,2,2,A,62,"62,70"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-01-21,13:00,2024-01-21T13:00:00Z,Trento,Novara,0:1,1:1,1,1,2,D,3,"3,85"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-01-26,19:45,2024-01-26T19:45:00Z,Mantova,Giana Erminio,1:0,2:0,2,0,2,H,14,"14,61"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-01-27,15:15,2024-01-27T15:15:00Z,Pro Patria,AlbinoLeffe,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2023-2024,2024-01-27,17:30,2024-01-27T17:30:00Z,Fiorenzuola,Lumezzane,1:1,1:1,1,1,2,D,15,"15,35"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-01-27,15:15,2024-01-27T15:15:00Z,Alessandria,Arzignano,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2023-2024,2024-01-28,13:00,2024-01-28T13:00:00Z,Triestina,Pergolettese,0:0,1:1,1,1,2,D,61,"61,73"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-01-28,13:00,2024-01-28T13:00:00Z,Legnago Salus,Trento,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2023-2024,2024-01-28,13:00,2024-01-28T13:00:00Z,Novara,Padova,0:2,0:3,0,3,3,A,11,"11,27,74"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-01-28,17:30,2024-01-28T17:30:00Z,Pro Sesto,Pro Vercelli,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2023-2024,2024-01-28,17:30,2024-01-28T17:30:00Z,L.R. Vicenza,Virtus Verona,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2023-2024,2024-02-03,17:30,2024-02-03T17:30:00Z,Giana Erminio,Novara,0:1,0:1,0,1,1,A,32,32
+italy3a,Serie C - Group A,Italy,2023-2024,2024-02-03,17:30,2024-02-03T17:30:00Z,Renate,Legnago Salus,0:0,0:1,0,1,1,A,70,70
+italy3a,Serie C - Group A,Italy,2023-2024,2024-02-03,17:30,2024-02-03T17:30:00Z,Pergolettese,L.R. Vicenza,0:1,0:2,0,2,2,A,18,"18,65"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-02-03,17:30,2024-02-03T17:30:00Z,Arzignano,Pro Sesto,0:0,1:1,1,1,2,D,55,"55,82"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-02-04,17:30,2024-02-04T17:30:00Z,AlbinoLeffe,Mantova,0:0,2:1,2,1,3,H,54,"54,73,81"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-02-04,15:15,2024-02-04T15:15:00Z,Lumezzane,Alessandria,2:0,2:1,2,1,3,H,19,"19,39,79"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-02-04,13:00,2024-02-04T13:00:00Z,Pro Vercelli,Atalanta U23,0:0,1:1,1,1,2,D,57,"57,82"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-02-04,19:45,2024-02-04T19:45:00Z,Virtus Verona,Padova,0:0,1:1,1,1,2,D,49,"49,82"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-02-04,13:00,2024-02-04T13:00:00Z,Triestina,Pro Patria,0:1,1:2,1,2,3,A,28,"28,66,82"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-02-05,19:30,2024-02-05T19:30:00Z,Trento,Fiorenzuola,0:0,0:2,0,2,2,A,66,"66,94"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-02-09,19:45,2024-02-09T19:45:00Z,Mantova,Triestina,2:0,2:1,2,1,3,H,9,"9,13,87"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-02-10,17:30,2024-02-10T17:30:00Z,Fiorenzuola,Pro Vercelli,1:1,3:3,3,3,6,D,27,"27,36,68,78,80,82"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-02-10,15:15,2024-02-10T15:15:00Z,Pro Patria,Pergolettese,0:0,2:0,2,0,2,H,51,"51,76"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-02-10,19:45,2024-02-10T19:45:00Z,Legnago Salus,AlbinoLeffe,2:0,2:1,2,1,3,H,35,"35,36,95"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-02-10,17:30,2024-02-10T17:30:00Z,Novara,Virtus Verona,0:0,1:0,1,0,1,H,66,66
+italy3a,Serie C - Group A,Italy,2023-2024,2024-02-10,17:30,2024-02-10T17:30:00Z,Padova,Trento,1:0,1:1,1,1,2,D,4,"4,74"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-02-10,17:30,2024-02-10T17:30:00Z,Atalanta U23,L.R. Vicenza,0:1,1:2,1,2,3,A,26,"26,59,90"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-02-10,17:30,2024-02-10T17:30:00Z,Arzignano,Giana Erminio,1:0,3:0,3,0,3,H,42,"42,83,86"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-02-10,19:45,2024-02-10T19:45:00Z,Renate,Lumezzane,0:0,0:1,0,1,1,A,71,71
+italy3a,Serie C - Group A,Italy,2023-2024,2024-02-13,17:30,2024-02-13T17:30:00Z,Novara,Pro Sesto,0:0,1:0,1,0,1,H,60,60
+italy3a,Serie C - Group A,Italy,2023-2024,2024-02-13,17:30,2024-02-13T17:30:00Z,Giana Erminio,Legnago Salus,0:2,1:2,1,2,3,A,28,"28,34,66"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-02-13,19:45,2024-02-13T19:45:00Z,Alessandria,Mantova,0:1,0:1,0,1,1,A,14,14
+italy3a,Serie C - Group A,Italy,2023-2024,2024-02-13,17:30,2024-02-13T17:30:00Z,AlbinoLeffe,Atalanta U23,0:0,0:1,0,1,1,A,72,72
+italy3a,Serie C - Group A,Italy,2023-2024,2024-02-13,17:30,2024-02-13T17:30:00Z,Virtus Verona,Arzignano,1:0,1:0,1,0,1,H,40,40
+italy3a,Serie C - Group A,Italy,2023-2024,2024-02-13,19:30,2024-02-13T19:30:00Z,L.R. Vicenza,Pro Vercelli,2:0,2:0,2,0,2,H,21,"21,23"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-02-13,19:45,2024-02-13T19:45:00Z,Triestina,Renate,1:1,1:3,1,3,4,A,12,"12,16,86,95"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-02-13,17:30,2024-02-13T17:30:00Z,Pro Patria,Padova,0:1,0:2,0,2,2,A,29,"29,56"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-02-13,17:30,2024-02-13T17:30:00Z,Lumezzane,Trento,0:0,0:2,0,2,2,A,67,"67,81"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-02-14,17:30,2024-02-14T17:30:00Z,Pergolettese,Fiorenzuola,1:2,1:2,1,2,3,A,3,"3,12,43"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-02-17,15:15,2024-02-17T15:15:00Z,Arzignano,Novara,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2023-2024,2024-02-17,17:30,2024-02-17T17:30:00Z,Mantova,Pro Patria,2:0,3:1,3,1,4,H,11,"11,38,69,81"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-02-17,17:30,2024-02-17T17:30:00Z,Pro Vercelli,Giana Erminio,0:0,0:3,0,3,3,A,49,"49,58,80"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-02-17,15:15,2024-02-17T15:15:00Z,Renate,L.R. Vicenza,0:1,0:2,0,2,2,A,1,"1,83"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-02-17,15:15,2024-02-17T15:15:00Z,Virtus Verona,AlbinoLeffe,0:0,1:1,1,1,2,D,66,"66,72"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-02-17,17:30,2024-02-17T17:30:00Z,Padova,Pro Sesto,0:0,1:0,1,0,1,H,53,53
+italy3a,Serie C - Group A,Italy,2023-2024,2024-02-18,17:30,2024-02-18T17:30:00Z,Trento,Pergolettese,0:1,1:3,1,3,4,A,36,"36,48,61,80"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-02-18,17:30,2024-02-18T17:30:00Z,Atalanta U23,Alessandria,1:0,2:0,2,0,2,H,34,"34,49"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-02-18,13:00,2024-02-18T13:00:00Z,Lumezzane,Triestina,1:0,3:0,3,0,3,H,13,"13,48,52"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-02-19,19:45,2024-02-19T19:45:00Z,Legnago Salus,Fiorenzuola,1:1,2:1,2,1,3,H,2,"2,39,78"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-02-21,17:30,2024-02-21T17:30:00Z,Pro Sesto,Alessandria,0:1,1:2,1,2,3,A,37,"37,54,59"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-02-21,13:00,2024-02-21T13:00:00Z,Atalanta U23,Renate,1:0,2:2,2,2,4,D,24,"24,53,72,82"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-02-23,19:45,2024-02-23T19:45:00Z,Giana Erminio,Lumezzane,0:1,2:1,2,1,3,H,26,"26,49,71"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-02-24,17:30,2024-02-24T17:30:00Z,Alessandria,AlbinoLeffe,0:1,0:1,0,1,1,A,45,45
+italy3a,Serie C - Group A,Italy,2023-2024,2024-02-24,17:30,2024-02-24T17:30:00Z,Padova,Arzignano,2:0,4:0,4,0,4,H,5,"5,10,86,90"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-02-24,17:30,2024-02-24T17:30:00Z,Pergolettese,Pro Vercelli,0:0,3:0,3,0,3,H,63,"63,67,71"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-02-24,17:30,2024-02-24T17:30:00Z,Pro Sesto,Trento,0:0,0:1,0,1,1,A,59,59
+italy3a,Serie C - Group A,Italy,2023-2024,2024-02-25,15:15,2024-02-25T15:15:00Z,Novara,Mantova,1:0,1:1,1,1,2,D,4,"4,55"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-02-25,15:00,2024-02-25T15:00:00Z,L.R. Vicenza,Triestina,1:0,2:0,2,0,2,H,12,"12,56"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-02-25,13:00,2024-02-25T13:00:00Z,Pro Patria,Renate,1:1,1:3,1,3,4,A,9,"9,18,50,90"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-02-25,17:30,2024-02-25T17:30:00Z,Fiorenzuola,Virtus Verona,1:0,1:1,1,1,2,D,38,"38,83"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-02-26,19:45,2024-02-26T19:45:00Z,Legnago Salus,Atalanta U23,1:0,1:1,1,1,2,D,5,"5,84"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-03-01,19:45,2024-03-01T19:45:00Z,Trento,Pro Patria,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2023-2024,2024-03-01,19:45,2024-03-01T19:45:00Z,Pergolettese,Alessandria,0:0,0:1,0,1,1,A,95,95
+italy3a,Serie C - Group A,Italy,2023-2024,2024-03-01,19:45,2024-03-01T19:45:00Z,Virtus Verona,Pro Sesto,0:0,0:2,0,2,2,A,73,"73,95"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-03-01,19:45,2024-03-01T19:45:00Z,Lumezzane,Arzignano,0:0,2:2,2,2,4,D,47,"47,69,78,83"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-03-01,19:45,2024-03-01T19:45:00Z,AlbinoLeffe,Giana Erminio,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2023-2024,2024-03-02,17:30,2024-03-02T17:30:00Z,Pro Vercelli,Mantova,1:1,1:1,1,1,2,D,2,"2,31"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-03-02,17:30,2024-03-02T17:30:00Z,Triestina,Legnago Salus,0:1,2:2,2,2,4,D,26,"26,54,76,85"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-03-02,17:30,2024-03-02T17:30:00Z,Atalanta U23,Novara,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2023-2024,2024-03-03,13:00,2024-03-03T13:00:00Z,Renate,Padova,0:0,0:1,0,1,1,A,63,63
+italy3a,Serie C - Group A,Italy,2023-2024,2024-03-05,17:30,2024-03-05T17:30:00Z,Alessandria,Trento,0:0,0:1,0,1,1,A,74,74
+italy3a,Serie C - Group A,Italy,2023-2024,2024-03-05,17:30,2024-03-05T17:30:00Z,Atalanta U23,Lumezzane,1:0,1:0,1,0,1,H,43,43
+italy3a,Serie C - Group A,Italy,2023-2024,2024-03-05,17:30,2024-03-05T17:30:00Z,Pro Sesto,Giana Erminio,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2023-2024,2024-03-05,17:30,2024-03-05T17:30:00Z,Pro Patria,Pro Vercelli,1:0,2:1,2,1,3,H,2,"2,46,82"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-03-05,19:45,2024-03-05T19:45:00Z,Mantova,Virtus Verona,1:0,4:0,4,0,4,H,35,"35,78,88,91"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-03-05,17:30,2024-03-05T17:30:00Z,Arzignano,AlbinoLeffe,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2023-2024,2024-03-05,17:30,2024-03-05T17:30:00Z,Legnago Salus,Pergolettese,1:0,2:1,2,1,3,H,27,"27,64,79"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-03-06,19:45,2024-03-06T19:45:00Z,Padova,L.R. Vicenza,0:0,1:1,1,1,2,D,57,"57,95"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-03-06,17:30,2024-03-06T17:30:00Z,Novara,Renate,0:0,1:1,1,1,2,D,71,"71,91"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-03-06,17:30,2024-03-06T17:30:00Z,Fiorenzuola,Triestina,0:2,0:3,0,3,3,A,8,"8,32,79"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-03-09,17:30,2024-03-09T17:30:00Z,Lumezzane,Pro Patria,0:0,0:2,0,2,2,A,63,"63,95"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-03-09,17:30,2024-03-09T17:30:00Z,Pro Vercelli,Legnago Salus,0:1,1:3,1,3,4,A,6,"6,65,68,81"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-03-09,15:15,2024-03-09T15:15:00Z,Pergolettese,Mantova,0:1,0:4,0,4,4,A,5,"5,65,69,79"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-03-09,15:15,2024-03-09T15:15:00Z,Trento,Virtus Verona,1:0,2:1,2,1,3,H,45,"45,91,95"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-03-10,17:30,2024-03-10T17:30:00Z,AlbinoLeffe,Novara,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2023-2024,2024-03-10,15:15,2024-03-10T15:15:00Z,Giana Erminio,Padova,1:0,2:0,2,0,2,H,21,"21,87"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-03-10,19:45,2024-03-10T19:45:00Z,L.R. Vicenza,Arzignano,1:0,1:0,1,0,1,H,45,45
+italy3a,Serie C - Group A,Italy,2023-2024,2024-03-11,19:45,2024-03-11T19:45:00Z,Renate,Pro Sesto,0:0,0:1,0,1,1,A,62,62
+italy3a,Serie C - Group A,Italy,2023-2024,2024-03-11,19:45,2024-03-11T19:45:00Z,Fiorenzuola,Atalanta U23,0:1,2:1,2,1,3,H,24,"24,77,90"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-03-15,19:45,2024-03-15T19:45:00Z,Padova,AlbinoLeffe,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2023-2024,2024-03-16,15:15,2024-03-16T15:15:00Z,Atalanta U23,Pergolettese,0:1,0:2,0,2,2,A,37,"37,90"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-03-16,17:30,2024-03-16T17:30:00Z,Pro Patria,L.R. Vicenza,0:0,0:1,0,1,1,A,83,83
+italy3a,Serie C - Group A,Italy,2023-2024,2024-03-16,19:45,2024-03-16T19:45:00Z,Novara,Pro Vercelli,2:1,2:2,2,2,4,D,4,"4,7,20,90"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-03-16,15:15,2024-03-16T15:15:00Z,Mantova,Fiorenzuola,2:0,2:0,2,0,2,H,21,"21,42"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-03-16,15:15,2024-03-16T15:15:00Z,Legnago Salus,Lumezzane,0:0,2:1,2,1,3,H,66,"66,87,96"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-03-16,17:30,2024-03-16T17:30:00Z,Virtus Verona,Giana Erminio,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2023-2024,2024-03-17,17:30,2024-03-17T17:30:00Z,Arzignano,Trento,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2023-2024,2024-03-17,17:30,2024-03-17T17:30:00Z,Alessandria,Renate,0:0,0:1,0,1,1,A,54,54
+italy3a,Serie C - Group A,Italy,2023-2024,2024-03-17,13:00,2024-03-17T13:00:00Z,Pro Sesto,Triestina,0:1,0:1,0,1,1,A,45,45
+italy3a,Serie C - Group A,Italy,2023-2024,2024-03-19,18:30,2024-03-19T18:30:00Z,L.R. Vicenza,Fiorenzuola,0:0,1:1,1,1,2,D,47,"47,92"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-03-23,13:00,2024-03-23T13:00:00Z,Trento,Mantova,0:1,1:1,1,1,2,D,17,"17,61"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-03-23,13:00,2024-03-23T13:00:00Z,Lumezzane,Virtus Verona,1:1,3:1,3,1,4,H,8,"8,26,49,84"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-03-23,13:00,2024-03-23T13:00:00Z,AlbinoLeffe,Pro Sesto,1:1,1:1,1,1,2,D,4,"4,42"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-03-23,13:00,2024-03-23T13:00:00Z,Fiorenzuola,Pro Patria,0:1,3:1,3,1,4,H,27,"27,53,66,75"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-03-23,16:30,2024-03-23T16:30:00Z,L.R. Vicenza,Legnago Salus,0:0,1:1,1,1,2,D,61,"61,96"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-03-23,13:00,2024-03-23T13:00:00Z,Giana Erminio,Alessandria,2:0,3:0,3,0,3,H,30,"30,45,61"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-03-24,13:00,2024-03-24T13:00:00Z,Pro Vercelli,Padova,0:0,2:0,2,0,2,H,65,"65,69"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-03-24,15:15,2024-03-24T15:15:00Z,Renate,Arzignano,0:1,0:3,0,3,3,A,38,"38,48,80"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-03-24,13:00,2024-03-24T13:00:00Z,Pergolettese,Novara,1:0,1:1,1,1,2,D,47,"47,61"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-03-26,15:15,2024-03-26T15:15:00Z,Triestina,Alessandria,1:0,3:1,3,1,4,H,42,"42,47,68,79"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-03-28,19:45,2024-03-28T19:45:00Z,Padova,Pergolettese,1:1,2:1,2,1,3,H,20,"20,44,61"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-03-30,13:00,2024-03-30T13:00:00Z,AlbinoLeffe,Trento,0:1,2:2,2,2,4,D,10,"10,66,78,92"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-03-30,19:45,2024-03-30T19:45:00Z,Alessandria,Pro Vercelli,0:1,1:1,1,1,2,D,24,"24,68"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-03-30,17:30,2024-03-30T17:30:00Z,Mantova,Atalanta U23,0:1,1:1,1,1,2,D,19,"19,55"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-03-30,17:30,2024-03-30T17:30:00Z,Giana Erminio,Fiorenzuola,2:0,2:0,2,0,2,H,23,"23,36"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-03-30,15:15,2024-03-30T15:15:00Z,Arzignano,Triestina,1:1,1:2,1,2,3,A,11,"11,36,70"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-03-30,15:15,2024-03-30T15:15:00Z,Novara,Lumezzane,1:0,1:1,1,1,2,D,6,"6,85"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-03-30,17:30,2024-03-30T17:30:00Z,Virtus Verona,Renate,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2023-2024,2024-03-30,17:30,2024-03-30T17:30:00Z,Pro Patria,Legnago Salus,0:0,1:1,1,1,2,D,61,"61,89"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-04-03,14:15,2024-04-03T14:15:00Z,Triestina,Atalanta U23,0:0,1:1,1,1,2,D,76,"76,88"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-04-06,14:15,2024-04-06T14:15:00Z,Pro Vercelli,AlbinoLeffe,1:1,3:1,3,1,4,H,17,"17,40,64,73"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-04-06,16:30,2024-04-06T16:30:00Z,Legnago Salus,Pro Sesto,2:1,2:2,2,2,4,D,13,"13,33,45,71"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-04-06,14:15,2024-04-06T14:15:00Z,Trento,Giana Erminio,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2023-2024,2024-04-06,16:30,2024-04-06T16:30:00Z,Fiorenzuola,Alessandria,0:0,2:0,2,0,2,H,46,"46,48"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-04-07,18:45,2024-04-07T18:45:00Z,Atalanta U23,Pro Patria,3:1,4:1,4,1,5,H,24,"24,30,33,39,60"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-04-07,16:30,2024-04-07T16:30:00Z,L.R. Vicenza,Novara,1:0,2:1,2,1,3,H,11,"11,47,71"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-04-07,18:45,2024-04-07T18:45:00Z,Triestina,Virtus Verona,0:0,0:1,0,1,1,A,62,62
+italy3a,Serie C - Group A,Italy,2023-2024,2024-04-07,16:30,2024-04-07T16:30:00Z,Pergolettese,Arzignano,0:1,1:1,1,1,2,D,44,"44,49"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-04-07,16:30,2024-04-07T16:30:00Z,Lumezzane,Padova,0:1,1:1,1,1,2,D,9,"9,73"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-04-08,18:45,2024-04-08T18:45:00Z,Renate,Mantova,1:0,2:0,2,0,2,H,40,"40,66"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-04-10,16:00,2024-04-10T16:00:00Z,Pro Sesto,L.R. Vicenza,1:0,1:1,1,1,2,D,35,"35,88"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-04-12,18:45,2024-04-12T18:45:00Z,Arzignano,Fiorenzuola,0:0,3:0,3,0,3,H,66,"66,70,90"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-04-13,16:30,2024-04-13T16:30:00Z,Pro Sesto,Lumezzane,1:0,2:1,2,1,3,H,10,"10,66,71"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-04-13,18:45,2024-04-13T18:45:00Z,Virtus Verona,Pergolettese,0:1,1:2,1,2,3,A,27,"27,76,93"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-04-13,18:45,2024-04-13T18:45:00Z,Padova,Atalanta U23,2:0,2:0,2,0,2,H,18,"18,24"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-04-13,16:30,2024-04-13T16:30:00Z,Novara,Legnago Salus,1:0,2:0,2,0,2,H,38,"38,82"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-04-13,16:30,2024-04-13T16:30:00Z,Alessandria,Pro Patria,1:2,1:2,1,2,3,A,5,"5,15,25"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-04-13,14:15,2024-04-13T14:15:00Z,AlbinoLeffe,Renate,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2023-2024,2024-04-13,16:30,2024-04-13T16:30:00Z,Trento,Pro Vercelli,0:0,1:0,1,0,1,H,80,80
+italy3a,Serie C - Group A,Italy,2023-2024,2024-04-14,12:00,2024-04-14T12:00:00Z,Giana Erminio,Triestina,0:0,0:1,0,1,1,A,78,78
+italy3a,Serie C - Group A,Italy,2023-2024,2024-04-14,16:30,2024-04-14T16:30:00Z,Mantova,L.R. Vicenza,0:2,1:2,1,2,3,A,2,"2,4,53"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-04-20,16:30,2024-04-20T16:30:00Z,Lumezzane,Mantova,1:1,4:3,4,3,7,H,22,"22,37,51,60,64,72,79"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-04-20,16:30,2024-04-20T16:30:00Z,L.R. Vicenza,Trento,2:0,2:0,2,0,2,H,18,"18,25"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-04-20,16:30,2024-04-20T16:30:00Z,Triestina,Novara,1:1,2:2,2,2,4,D,27,"27,30,60,94"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-04-20,16:30,2024-04-20T16:30:00Z,Pro Patria,Virtus Verona,0:2,1:3,1,3,4,A,18,"18,26,81,89"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-04-20,16:30,2024-04-20T16:30:00Z,Pro Vercelli,Arzignano,2:0,2:0,2,0,2,H,19,"19,38"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-04-20,16:30,2024-04-20T16:30:00Z,Legnago Salus,Alessandria,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2023-2024,2024-04-20,16:30,2024-04-20T16:30:00Z,Renate,Giana Erminio,0:0,0:2,0,2,2,A,51,"51,73"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-04-20,16:30,2024-04-20T16:30:00Z,Pergolettese,AlbinoLeffe,0:1,1:1,1,1,2,D,23,"23,92"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-04-20,16:30,2024-04-20T16:30:00Z,Fiorenzuola,Padova,1:0,1:1,1,1,2,D,37,"37,75"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-04-20,16:30,2024-04-20T16:30:00Z,Atalanta U23,Pro Sesto,2:0,3:0,3,0,3,H,15,"15,33,86"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-04-28,14:30,2024-04-28T14:30:00Z,Trento,Renate,0:0,1:0,1,0,1,H,81,81
+italy3a,Serie C - Group A,Italy,2023-2024,2024-04-28,14:30,2024-04-28T14:30:00Z,Pro Sesto,Pro Patria,0:0,1:0,1,0,1,H,59,59
+italy3a,Serie C - Group A,Italy,2023-2024,2024-04-28,14:30,2024-04-28T14:30:00Z,Arzignano,Atalanta U23,1:1,1:1,1,1,2,D,1,"1,26"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-04-28,14:30,2024-04-28T14:30:00Z,Padova,Triestina,1:1,3:2,3,2,5,H,23,"23,40,55,62,81"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-04-28,14:30,2024-04-28T14:30:00Z,Mantova,Legnago Salus,0:1,1:1,1,1,2,D,45,"45,52"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-04-28,14:30,2024-04-28T14:30:00Z,Virtus Verona,Pro Vercelli,0:1,0:1,0,1,1,A,4,4
+italy3a,Serie C - Group A,Italy,2023-2024,2024-04-28,14:30,2024-04-28T14:30:00Z,Novara,Fiorenzuola,2:0,2:0,2,0,2,H,26,"26,45"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-04-28,14:30,2024-04-28T14:30:00Z,Alessandria,L.R. Vicenza,1:0,1:2,1,2,3,A,37,"37,89,95"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-04-28,14:30,2024-04-28T14:30:00Z,AlbinoLeffe,Lumezzane,0:2,2:3,2,3,5,A,1,"1,26,57,72,87"
+italy3a,Serie C - Group A,Italy,2023-2024,2024-04-28,14:30,2024-04-28T14:30:00Z,Giana Erminio,Pergolettese,0:0,0:1,0,1,1,A,78,78
+italy3a,Serie C - Group A,Italy,2024-2025,2024-08-23,18:45,2024-08-23T18:45:00Z,FeralpiSalo,Novara,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2024-2025,2024-08-24,16:00,2024-08-24T16:00:00Z,Atalanta U23,Alcione Milano,0:1,1:2,1,2,3,A,8,"8,47,79"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-08-24,16:00,2024-08-24T16:00:00Z,Triestina,Arzignano,0:0,3:0,3,0,3,H,60,"60,63,68"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-08-24,16:00,2024-08-24T16:00:00Z,AlbinoLeffe,Caldiero Terme,1:1,2:3,2,3,5,A,11,"11,46,48,62,91"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-08-25,16:00,2024-08-25T16:00:00Z,Virtus Verona,Lumezzane,0:1,0:1,0,1,1,A,19,19
+italy3a,Serie C - Group A,Italy,2024-2025,2024-08-25,16:00,2024-08-25T16:00:00Z,Pro Patria,Renate,0:0,0:1,0,1,1,A,74,74
+italy3a,Serie C - Group A,Italy,2024-2025,2024-08-25,16:00,2024-08-25T16:00:00Z,Lecco,Union Clodiense,0:0,1:0,1,0,1,H,75,75
+italy3a,Serie C - Group A,Italy,2024-2025,2024-08-25,18:45,2024-08-25T18:45:00Z,L.R. Vicenza,Giana Erminio,1:1,2:2,2,2,4,D,19,"19,42,79,86"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-08-26,18:45,2024-08-26T18:45:00Z,Padova,Trento,0:0,3:0,3,0,3,H,54,"54,57,84"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-08-26,18:45,2024-08-26T18:45:00Z,Pro Vercelli,Pergolettese,0:0,1:0,1,0,1,H,92,92
+italy3a,Serie C - Group A,Italy,2024-2025,2024-08-30,18:45,2024-08-30T18:45:00Z,Alcione Milano,Virtus Verona,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2024-2025,2024-08-31,18:45,2024-08-31T18:45:00Z,Union Clodiense,Triestina,1:0,1:0,1,0,1,H,5,5
+italy3a,Serie C - Group A,Italy,2024-2025,2024-08-31,16:00,2024-08-31T16:00:00Z,Renate,FeralpiSalo,0:0,1:0,1,0,1,H,65,65
+italy3a,Serie C - Group A,Italy,2024-2025,2024-08-31,16:00,2024-08-31T16:00:00Z,Giana Erminio,Pro Patria,0:1,1:1,1,1,2,D,10,"10,74"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-09-01,16:00,2024-09-01T16:00:00Z,Caldiero Terme,Padova,0:1,0:2,0,2,2,A,10,"10,96"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-09-01,16:00,2024-09-01T16:00:00Z,Trento,Lecco,0:1,1:1,1,1,2,D,14,"14,93"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-09-01,16:00,2024-09-01T16:00:00Z,Pergolettese,L.R. Vicenza,0:1,0:1,0,1,1,A,24,24
+italy3a,Serie C - Group A,Italy,2024-2025,2024-09-01,16:00,2024-09-01T16:00:00Z,Lumezzane,Pro Vercelli,0:1,0:2,0,2,2,A,37,"37,68"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-09-01,16:00,2024-09-01T16:00:00Z,Novara,Atalanta U23,0:1,0:3,0,3,3,A,33,"33,59,75"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-09-02,18:45,2024-09-02T18:45:00Z,Arzignano,AlbinoLeffe,0:0,1:1,1,1,2,D,51,"51,83"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-09-07,16:30,2024-09-07T16:30:00Z,Virtus Verona,Novara,0:0,1:0,1,0,1,H,76,76
+italy3a,Serie C - Group A,Italy,2024-2025,2024-09-07,18:45,2024-09-07T18:45:00Z,AlbinoLeffe,L.R. Vicenza,0:1,1:1,1,1,2,D,39,"39,74"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-09-07,14:15,2024-09-07T14:15:00Z,Pro Patria,FeralpiSalo,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2024-2025,2024-09-07,16:30,2024-09-07T16:30:00Z,Pergolettese,Union Clodiense,2:2,2:2,2,2,4,D,5,"5,9,15,36"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-09-07,16:30,2024-09-07T16:30:00Z,Lecco,Lumezzane,1:0,1:1,1,1,2,D,31,"31,54"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-09-07,16:30,2024-09-07T16:30:00Z,Atalanta U23,Trento,1:0,1:1,1,1,2,D,40,"40,49"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-09-07,16:30,2024-09-07T16:30:00Z,Alcione Milano,Renate,0:1,0:1,0,1,1,A,25,25
+italy3a,Serie C - Group A,Italy,2024-2025,2024-09-08,16:30,2024-09-08T16:30:00Z,Triestina,Caldiero Terme,0:1,0:1,0,1,1,A,1,1
+italy3a,Serie C - Group A,Italy,2024-2025,2024-09-08,16:30,2024-09-08T16:30:00Z,Pro Vercelli,Giana Erminio,0:0,0:1,0,1,1,A,88,88
+italy3a,Serie C - Group A,Italy,2024-2025,2024-09-08,18:45,2024-09-08T18:45:00Z,Arzignano,Padova,0:1,1:4,1,4,5,A,7,"7,60,65,82,95"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-09-13,18:45,2024-09-13T18:45:00Z,FeralpiSalo,Virtus Verona,0:0,1:0,1,0,1,H,66,66
+italy3a,Serie C - Group A,Italy,2024-2025,2024-09-13,18:45,2024-09-13T18:45:00Z,Renate,Giana Erminio,1:0,1:0,1,0,1,H,23,23
+italy3a,Serie C - Group A,Italy,2024-2025,2024-09-13,18:45,2024-09-13T18:45:00Z,AlbinoLeffe,Pergolettese,1:0,3:0,3,0,3,H,29,"29,74,82"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-09-14,18:45,2024-09-14T18:45:00Z,Padova,Alcione Milano,1:0,1:0,1,0,1,H,28,28
+italy3a,Serie C - Group A,Italy,2024-2025,2024-09-15,18:45,2024-09-15T18:45:00Z,Triestina,Atalanta U23,1:2,1:5,1,5,6,A,3,"3,27,34,63,80,85"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-09-15,16:30,2024-09-15T16:30:00Z,Caldiero Terme,Pro Vercelli,2:0,4:1,4,1,5,H,3,"3,37,70,72,85"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-09-15,16:30,2024-09-15T16:30:00Z,Union Clodiense,Lumezzane,0:1,1:1,1,1,2,D,30,"30,63"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-09-15,16:30,2024-09-15T16:30:00Z,L.R. Vicenza,Pro Patria,1:0,2:0,2,0,2,H,23,"23,49"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-09-15,16:30,2024-09-15T16:30:00Z,Trento,Arzignano,1:1,3:2,3,2,5,H,16,"16,40,51,57,83"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-09-16,18:45,2024-09-16T18:45:00Z,Novara,Lecco,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2024-2025,2024-09-20,18:45,2024-09-20T18:45:00Z,Giana Erminio,AlbinoLeffe,0:2,0:2,0,2,2,A,31,"31,34"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-09-20,18:45,2024-09-20T18:45:00Z,Pro Vercelli,Padova,1:1,1:3,1,3,4,A,10,"10,35,57,75"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-09-20,18:45,2024-09-20T18:45:00Z,Virtus Verona,Renate,1:0,1:2,1,2,3,A,48,"48,58,72"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-09-21,16:30,2024-09-21T16:30:00Z,Alcione Milano,L.R. Vicenza,0:0,1:2,1,2,3,A,47,"47,57,84"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-09-21,16:30,2024-09-21T16:30:00Z,Lecco,Triestina,1:1,2:1,2,1,3,H,30,"30,35,92"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-09-21,16:30,2024-09-21T16:30:00Z,Pergolettese,FeralpiSalo,0:2,2:2,2,2,4,D,7,"7,21,52,55"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-09-21,16:30,2024-09-21T16:30:00Z,Arzignano,Union Clodiense,0:0,1:0,1,0,1,H,91,91
+italy3a,Serie C - Group A,Italy,2024-2025,2024-09-22,16:30,2024-09-22T16:30:00Z,Lumezzane,Atalanta U23,2:0,2:1,2,1,3,H,33,"33,47,85"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-09-22,16:30,2024-09-22T16:30:00Z,Trento,Caldiero Terme,1:0,1:0,1,0,1,H,44,44
+italy3a,Serie C - Group A,Italy,2024-2025,2024-09-24,18:45,2024-09-24T18:45:00Z,Padova,Virtus Verona,0:1,4:1,4,1,5,H,6,"6,48,57,66,97"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-09-24,16:30,2024-09-24T16:30:00Z,AlbinoLeffe,Pro Patria,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2024-2025,2024-09-24,18:45,2024-09-24T18:45:00Z,L.R. Vicenza,Renate,0:0,1:0,1,0,1,H,59,59
+italy3a,Serie C - Group A,Italy,2024-2025,2024-09-24,18:45,2024-09-24T18:45:00Z,Novara,Pro Vercelli,0:0,1:0,1,0,1,H,59,59
+italy3a,Serie C - Group A,Italy,2024-2025,2024-09-25,16:30,2024-09-25T16:30:00Z,Lecco,Arzignano,0:2,3:2,3,2,5,H,8,"8,19,46,62,80"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-09-25,18:30,2024-09-25T18:30:00Z,FeralpiSalo,Giana Erminio,0:0,2:0,2,0,2,H,53,"53,73"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-09-25,16:30,2024-09-25T16:30:00Z,Atalanta U23,Pergolettese,0:0,5:1,5,1,6,H,48,"48,50,63,64,69,78"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-09-25,16:30,2024-09-25T16:30:00Z,Caldiero Terme,Alcione Milano,0:0,0:2,0,2,2,A,58,"58,83"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-09-26,16:30,2024-09-26T16:30:00Z,Union Clodiense,Trento,2:1,2:2,2,2,4,D,1,"1,5,44,67"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-09-26,18:45,2024-09-26T18:45:00Z,Triestina,Lumezzane,1:2,2:3,2,3,5,A,8,"8,21,33,59,70"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-09-28,16:30,2024-09-28T16:30:00Z,Pro Patria,Padova,1:0,1:1,1,1,2,D,16,"16,78"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-09-28,18:45,2024-09-28T18:45:00Z,L.R. Vicenza,FeralpiSalo,0:0,1:0,1,0,1,H,67,67
+italy3a,Serie C - Group A,Italy,2024-2025,2024-09-28,18:45,2024-09-28T18:45:00Z,Renate,AlbinoLeffe,0:1,0:2,0,2,2,A,4,"4,62"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-09-28,18:45,2024-09-28T18:45:00Z,Alcione Milano,Novara,1:0,2:1,2,1,3,H,34,"34,65,83"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-09-28,18:45,2024-09-28T18:45:00Z,Pro Vercelli,Lecco,2:2,3:2,3,2,5,H,14,"14,21,36,46,73"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-09-29,10:30,2024-09-29T10:30:00Z,Trento,Triestina,0:1,1:1,1,1,2,D,11,"11,90"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-09-29,18:45,2024-09-29T18:45:00Z,Virtus Verona,Atalanta U23,1:1,1:2,1,2,3,A,21,"21,24,83"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-09-29,18:45,2024-09-29T18:45:00Z,Giana Erminio,Union Clodiense,0:0,2:1,2,1,3,H,53,"53,90,93"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-09-30,18:45,2024-09-30T18:45:00Z,Lumezzane,Arzignano,1:0,1:0,1,0,1,H,30,30
+italy3a,Serie C - Group A,Italy,2024-2025,2024-09-30,18:45,2024-09-30T18:45:00Z,Pergolettese,Caldiero Terme,3:0,3:2,3,2,5,H,7,"7,11,24,49,82"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-10-01,16:30,2024-10-01T16:30:00Z,Pro Patria,Novara,1:1,1:1,1,1,2,D,22,"22,41"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-10-04,18:30,2024-10-04T18:30:00Z,Lecco,Renate,0:1,0:2,0,2,2,A,8,"8,68"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-10-04,18:30,2024-10-04T18:30:00Z,Atalanta U23,Giana Erminio,0:2,1:3,1,3,4,A,16,"16,43,50,89"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-10-05,15:30,2024-10-05T15:30:00Z,Arzignano,Alcione Milano,0:1,0:2,0,2,2,A,35,"35,74"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-10-05,15:30,2024-10-05T15:30:00Z,Lumezzane,Trento,0:1,0:2,0,2,2,A,37,"37,71"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-10-05,13:00,2024-10-05T13:00:00Z,Triestina,Pro Vercelli,0:0,1:1,1,1,2,D,67,"67,71"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-10-05,13:00,2024-10-05T13:00:00Z,Novara,Pergolettese,2:1,3:1,3,1,4,H,13,"13,17,27,50"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-10-06,15:30,2024-10-06T15:30:00Z,Caldiero Terme,Virtus Verona,0:2,0:3,0,3,3,A,20,"20,33,88"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-10-06,13:00,2024-10-06T13:00:00Z,Padova,L.R. Vicenza,1:0,1:0,1,0,1,H,47,47
+italy3a,Serie C - Group A,Italy,2024-2025,2024-10-06,15:30,2024-10-06T15:30:00Z,Union Clodiense,Pro Patria,0:2,1:2,1,2,3,A,4,"4,13,93"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-10-07,18:30,2024-10-07T18:30:00Z,FeralpiSalo,AlbinoLeffe,1:0,1:0,1,0,1,H,42,42
+italy3a,Serie C - Group A,Italy,2024-2025,2024-10-11,18:30,2024-10-11T18:30:00Z,Renate,Novara,0:0,0:1,0,1,1,A,50,50
+italy3a,Serie C - Group A,Italy,2024-2025,2024-10-12,13:00,2024-10-12T13:00:00Z,Alcione Milano,Triestina,1:0,1:0,1,0,1,H,27,27
+italy3a,Serie C - Group A,Italy,2024-2025,2024-10-12,15:30,2024-10-12T15:30:00Z,Pro Patria,Lecco,0:1,2:1,2,1,3,H,15,"15,56,76"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-10-12,13:00,2024-10-12T13:00:00Z,Virtus Verona,Arzignano,1:1,2:1,2,1,3,H,16,"16,44,93"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-10-12,15:30,2024-10-12T15:30:00Z,Giana Erminio,Padova,0:1,0:1,0,1,1,A,26,26
+italy3a,Serie C - Group A,Italy,2024-2025,2024-10-12,15:30,2024-10-12T15:30:00Z,AlbinoLeffe,Atalanta U23,1:0,2:2,2,2,4,D,13,"13,53,72,80"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-10-13,13:00,2024-10-13T13:00:00Z,Pergolettese,Trento,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2024-2025,2024-10-13,13:00,2024-10-13T13:00:00Z,Pro Vercelli,Union Clodiense,1:0,1:1,1,1,2,D,32,"32,87"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-10-13,13:00,2024-10-13T13:00:00Z,L.R. Vicenza,Lumezzane,0:1,1:1,1,1,2,D,6,"6,84"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-10-13,13:00,2024-10-13T13:00:00Z,FeralpiSalo,Caldiero Terme,0:0,2:0,2,0,2,H,77,"77,93"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-10-18,18:30,2024-10-18T18:30:00Z,Caldiero Terme,Pro Patria,1:0,1:1,1,1,2,D,17,"17,64"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-10-19,15:30,2024-10-19T15:30:00Z,Triestina,Virtus Verona,0:1,0:2,0,2,2,A,34,"34,97"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-10-19,15:30,2024-10-19T15:30:00Z,Novara,AlbinoLeffe,1:0,2:0,2,0,2,H,6,"6,95"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-10-19,13:00,2024-10-19T13:00:00Z,Lumezzane,Giana Erminio,1:0,3:2,3,2,5,H,25,"25,60,70,77,81"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-10-19,15:30,2024-10-19T15:30:00Z,Union Clodiense,Alcione Milano,1:2,1:3,1,3,4,A,8,"8,37,45,49"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-10-19,15:30,2024-10-19T15:30:00Z,Atalanta U23,Renate,2:0,4:0,4,0,4,H,14,"14,39,54,80"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-10-19,13:00,2024-10-19T13:00:00Z,Arzignano,L.R. Vicenza,0:1,1:2,1,2,3,A,4,"4,72,92"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-10-20,15:30,2024-10-20T15:30:00Z,Padova,FeralpiSalo,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2024-2025,2024-10-20,13:00,2024-10-20T13:00:00Z,Trento,Pro Vercelli,1:0,1:0,1,0,1,H,46,46
+italy3a,Serie C - Group A,Italy,2024-2025,2024-10-20,10:30,2024-10-20T10:30:00Z,Lecco,Pergolettese,1:0,1:0,1,0,1,H,22,22
+italy3a,Serie C - Group A,Italy,2024-2025,2024-10-25,18:30,2024-10-25T18:30:00Z,Pro Patria,Trento,0:1,1:1,1,1,2,D,16,"16,94"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-10-25,18:30,2024-10-25T18:30:00Z,Pro Vercelli,Arzignano,0:1,0:3,0,3,3,A,9,"9,55,88"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-10-25,18:30,2024-10-25T18:30:00Z,Giana Erminio,Novara,1:2,2:2,2,2,4,D,2,"2,8,44,78"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-10-26,13:00,2024-10-26T13:00:00Z,L.R. Vicenza,Atalanta U23,1:0,3:0,3,0,3,H,10,"10,69,82"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-10-26,15:30,2024-10-26T15:30:00Z,Alcione Milano,Lumezzane,1:0,1:0,1,0,1,H,7,7
+italy3a,Serie C - Group A,Italy,2024-2025,2024-10-26,13:00,2024-10-26T13:00:00Z,Pergolettese,Triestina,0:0,1:0,1,0,1,H,82,82
+italy3a,Serie C - Group A,Italy,2024-2025,2024-10-26,15:30,2024-10-26T15:30:00Z,Renate,Caldiero Terme,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2024-2025,2024-10-26,15:30,2024-10-26T15:30:00Z,Virtus Verona,Union Clodiense,3:0,4:1,4,1,5,H,6,"6,8,13,83,94"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-10-27,14:00,2024-10-27T14:00:00Z,AlbinoLeffe,Padova,0:0,0:2,0,2,2,A,86,"86,89"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-10-27,16:30,2024-10-27T16:30:00Z,FeralpiSalo,Lecco,0:0,2:1,2,1,3,H,49,"49,61,80"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-10-29,17:30,2024-10-29T17:30:00Z,Trento,Virtus Verona,0:0,1:1,1,1,2,D,63,"63,71"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-10-29,19:45,2024-10-29T19:45:00Z,Novara,L.R. Vicenza,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2024-2025,2024-10-29,17:30,2024-10-29T17:30:00Z,Arzignano,Pro Patria,0:0,1:0,1,0,1,H,79,79
+italy3a,Serie C - Group A,Italy,2024-2025,2024-10-29,17:30,2024-10-29T17:30:00Z,Caldiero Terme,Giana Erminio,0:0,1:0,1,0,1,H,76,76
+italy3a,Serie C - Group A,Italy,2024-2025,2024-10-29,17:30,2024-10-29T17:30:00Z,Atalanta U23,Pro Vercelli,0:0,2:0,2,0,2,H,48,"48,94"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-10-29,19:45,2024-10-29T19:45:00Z,Lumezzane,Pergolettese,0:2,0:2,0,2,2,A,43,"43,45"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-10-30,17:30,2024-10-30T17:30:00Z,Triestina,AlbinoLeffe,0:0,1:1,1,1,2,D,81,"81,94"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-10-30,19:45,2024-10-30T19:45:00Z,Padova,Renate,0:0,1:0,1,0,1,H,78,78
+italy3a,Serie C - Group A,Italy,2024-2025,2024-10-30,17:30,2024-10-30T17:30:00Z,Lecco,Alcione Milano,1:0,1:0,1,0,1,H,23,23
+italy3a,Serie C - Group A,Italy,2024-2025,2024-10-30,17:30,2024-10-30T17:30:00Z,Union Clodiense,FeralpiSalo,0:0,0:1,0,1,1,A,81,81
+italy3a,Serie C - Group A,Italy,2024-2025,2024-11-02,14:00,2024-11-02T14:00:00Z,Giana Erminio,Arzignano,0:1,0:1,0,1,1,A,5,5
+italy3a,Serie C - Group A,Italy,2024-2025,2024-11-02,14:00,2024-11-02T14:00:00Z,Virtus Verona,Pro Vercelli,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2024-2025,2024-11-02,14:00,2024-11-02T14:00:00Z,Renate,Lumezzane,0:1,1:2,1,2,3,A,7,"7,65,77"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-11-02,14:00,2024-11-02T14:00:00Z,Novara,Caldiero Terme,1:0,3:1,3,1,4,H,11,"11,46,51,89"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-11-02,16:30,2024-11-02T16:30:00Z,Alcione Milano,Trento,0:0,0:1,0,1,1,A,46,46
+italy3a,Serie C - Group A,Italy,2024-2025,2024-11-03,16:30,2024-11-03T16:30:00Z,Pro Patria,Triestina,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2024-2025,2024-11-03,16:30,2024-11-03T16:30:00Z,Pergolettese,Padova,0:1,1:2,1,2,3,A,40,"40,47,87"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-11-03,18:45,2024-11-03T18:45:00Z,FeralpiSalo,Atalanta U23,0:0,3:1,3,1,4,H,67,"67,77,79,92"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-11-03,16:30,2024-11-03T16:30:00Z,AlbinoLeffe,Union Clodiense,0:0,1:0,1,0,1,H,48,48
+italy3a,Serie C - Group A,Italy,2024-2025,2024-11-04,19:30,2024-11-04T19:30:00Z,L.R. Vicenza,Lecco,0:0,1:0,1,0,1,H,83,83
+italy3a,Serie C - Group A,Italy,2024-2025,2024-11-08,19:30,2024-11-08T19:30:00Z,Triestina,Giana Erminio,0:0,0:1,0,1,1,A,87,87
+italy3a,Serie C - Group A,Italy,2024-2025,2024-11-08,19:30,2024-11-08T19:30:00Z,Pro Vercelli,Alcione Milano,0:0,1:0,1,0,1,H,69,69
+italy3a,Serie C - Group A,Italy,2024-2025,2024-11-08,19:30,2024-11-08T19:30:00Z,Trento,FeralpiSalo,0:1,3:2,3,2,5,H,38,"38,48,50,59,87"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-11-09,14:00,2024-11-09T14:00:00Z,Atalanta U23,Pro Patria,0:1,2:1,2,1,3,H,40,"40,77,91"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-11-09,16:30,2024-11-09T16:30:00Z,Lecco,Virtus Verona,1:1,1:1,1,1,2,D,7,"7,14"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-11-09,14:00,2024-11-09T14:00:00Z,Caldiero Terme,L.R. Vicenza,0:1,0:2,0,2,2,A,38,"38,71"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-11-09,14:00,2024-11-09T14:00:00Z,Arzignano,Pergolettese,0:0,1:1,1,1,2,D,48,"48,80"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-11-10,16:30,2024-11-10T16:30:00Z,Lumezzane,AlbinoLeffe,0:0,1:0,1,0,1,H,93,93
+italy3a,Serie C - Group A,Italy,2024-2025,2024-11-10,16:30,2024-11-10T16:30:00Z,Union Clodiense,Renate,2:0,2:2,2,2,4,D,2,"2,8,73,95"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-11-11,19:30,2024-11-11T19:30:00Z,Padova,Novara,2:0,2:1,2,1,3,H,11,"11,44,75"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-11-15,19:30,2024-11-15T19:30:00Z,Caldiero Terme,Lumezzane,0:1,2:2,2,2,4,D,20,"20,55,82,88"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-11-16,14:00,2024-11-16T14:00:00Z,Pro Patria,Virtus Verona,0:1,1:1,1,1,2,D,40,"40,49"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-11-16,14:00,2024-11-16T14:00:00Z,AlbinoLeffe,Trento,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2024-2025,2024-11-16,16:30,2024-11-16T16:30:00Z,Giana Erminio,Lecco,1:0,1:0,1,0,1,H,21,21
+italy3a,Serie C - Group A,Italy,2024-2025,2024-11-16,14:00,2024-11-16T14:00:00Z,Renate,Arzignano,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2024-2025,2024-11-16,14:00,2024-11-16T14:00:00Z,Pergolettese,Alcione Milano,1:2,1:2,1,2,3,A,26,"26,37,38"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-11-17,11:30,2024-11-17T11:30:00Z,Novara,Union Clodiense,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2024-2025,2024-11-17,14:00,2024-11-17T14:00:00Z,L.R. Vicenza,Pro Vercelli,1:0,2:0,2,0,2,H,13,"13,77"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-11-17,16:30,2024-11-17T16:30:00Z,FeralpiSalo,Triestina,2:0,2:0,2,0,2,H,8,"8,44"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-11-22,19:30,2024-11-22T19:30:00Z,Union Clodiense,L.R. Vicenza,0:2,1:2,1,2,3,A,3,"3,10,65"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-11-22,19:30,2024-11-22T19:30:00Z,Triestina,Renate,0:0,0:1,0,1,1,A,84,84
+italy3a,Serie C - Group A,Italy,2024-2025,2024-11-23,14:00,2024-11-23T14:00:00Z,Pro Vercelli,AlbinoLeffe,0:0,0:2,0,2,2,A,75,"75,83"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-11-23,14:00,2024-11-23T14:00:00Z,Atalanta U23,Caldiero Terme,0:0,2:0,2,0,2,H,65,"65,68"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-11-23,16:30,2024-11-23T16:30:00Z,Lumezzane,FeralpiSalo,1:1,1:3,1,3,4,A,6,"6,31,72,86"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-11-23,14:00,2024-11-23T14:00:00Z,Trento,Giana Erminio,0:0,2:0,2,0,2,H,51,"51,54"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-11-23,16:30,2024-11-23T16:30:00Z,Lecco,Padova,0:0,0:3,0,3,3,A,61,"61,76,88"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-11-24,14:00,2024-11-24T14:00:00Z,Alcione Milano,Pro Patria,2:0,2:0,2,0,2,H,13,"13,42"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-11-24,14:00,2024-11-24T14:00:00Z,Virtus Verona,Pergolettese,0:2,1:2,1,2,3,A,11,"11,39,62"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-11-24,14:00,2024-11-24T14:00:00Z,Arzignano,Novara,0:1,0:2,0,2,2,A,15,"15,51"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-11-29,19:30,2024-11-29T19:30:00Z,FeralpiSalo,Alcione Milano,0:1,1:1,1,1,2,D,10,"10,75"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-11-30,16:30,2024-11-30T16:30:00Z,Renate,Trento,1:0,1:1,1,1,2,D,35,"35,57"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-11-30,14:00,2024-11-30T14:00:00Z,AlbinoLeffe,Lecco,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2024-2025,2024-12-01,16:30,2024-12-01T16:30:00Z,Pro Patria,Pro Vercelli,0:0,1:1,1,1,2,D,47,"47,91"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-12-01,11:30,2024-12-01T11:30:00Z,Caldiero Terme,Arzignano,0:1,1:2,1,2,3,A,29,"29,59,65"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-12-01,16:30,2024-12-01T16:30:00Z,Giana Erminio,Pergolettese,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2024-2025,2024-12-01,14:00,2024-12-01T14:00:00Z,Novara,Lumezzane,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2024-2025,2024-12-01,14:30,2024-12-01T14:30:00Z,Padova,Triestina,1:0,1:1,1,1,2,D,13,"13,76"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-12-01,18:30,2024-12-01T18:30:00Z,L.R. Vicenza,Virtus Verona,0:0,3:0,3,0,3,H,56,"56,61,79"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-12-04,19:00,2024-12-04T19:00:00Z,Padova,Atalanta U23,3:0,3:1,3,1,4,H,17,"17,20,34,76"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-12-06,19:30,2024-12-06T19:30:00Z,Lecco,Caldiero Terme,1:1,5:1,5,1,6,H,21,"21,45,65,79,83,87"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-12-06,19:30,2024-12-06T19:30:00Z,Trento,Novara,1:1,1:3,1,3,4,A,20,"20,30,66,74"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-12-07,14:00,2024-12-07T14:00:00Z,Virtus Verona,Giana Erminio,0:1,1:1,1,1,2,D,45,"45,61"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-12-07,14:00,2024-12-07T14:00:00Z,Lumezzane,Pro Patria,1:0,1:1,1,1,2,D,13,"13,53"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-12-07,16:30,2024-12-07T16:30:00Z,Pergolettese,Renate,0:0,0:1,0,1,1,A,81,81
+italy3a,Serie C - Group A,Italy,2024-2025,2024-12-08,14:00,2024-12-08T14:00:00Z,Pro Vercelli,FeralpiSalo,1:0,1:0,1,0,1,H,22,22
+italy3a,Serie C - Group A,Italy,2024-2025,2024-12-08,14:00,2024-12-08T14:00:00Z,Arzignano,Atalanta U23,2:0,3:1,3,1,4,H,13,"13,32,54,93"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-12-08,16:30,2024-12-08T16:30:00Z,Alcione Milano,AlbinoLeffe,0:0,0:2,0,2,2,A,56,"56,71"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-12-08,11:30,2024-12-08T11:30:00Z,Triestina,L.R. Vicenza,0:0,2:0,2,0,2,H,56,"56,84"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-12-11,13:30,2024-12-11T13:30:00Z,Atalanta U23,Union Clodiense,0:0,2:1,2,1,3,H,70,"70,77,80"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-12-13,19:30,2024-12-13T19:30:00Z,Renate,Pro Vercelli,1:0,1:0,1,0,1,H,4,4
+italy3a,Serie C - Group A,Italy,2024-2025,2024-12-13,19:30,2024-12-13T19:30:00Z,L.R. Vicenza,Trento,2:0,3:0,3,0,3,H,5,"5,41,69"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-12-14,14:00,2024-12-14T14:00:00Z,Atalanta U23,Lecco,3:1,5:2,5,2,7,H,15,"15,20,32,42,52,64,80"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-12-14,14:00,2024-12-14T14:00:00Z,Novara,Triestina,0:0,2:3,2,3,5,A,57,"57,69,73,76,93"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-12-14,16:30,2024-12-14T16:30:00Z,Padova,Lumezzane,1:0,2:0,2,0,2,H,17,"17,89"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-12-14,16:30,2024-12-14T16:30:00Z,Giana Erminio,Alcione Milano,0:1,0:2,0,2,2,A,2,"2,72"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-12-15,16:30,2024-12-15T16:30:00Z,Caldiero Terme,Union Clodiense,1:1,2:2,2,2,4,D,12,"12,43,70,87"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-12-15,14:00,2024-12-15T14:00:00Z,Pro Patria,Pergolettese,1:1,1:1,1,1,2,D,1,"1,13"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-12-15,16:30,2024-12-15T16:30:00Z,FeralpiSalo,Arzignano,0:1,1:1,1,1,2,D,17,"17,96"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-12-16,13:30,2024-12-16T13:30:00Z,AlbinoLeffe,Virtus Verona,1:1,3:1,3,1,4,H,8,"8,17,64,69"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-12-18,19:30,2024-12-18T19:30:00Z,Union Clodiense,Padova,0:1,1:2,1,2,3,A,32,"32,55,94"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-12-20,19:30,2024-12-20T19:30:00Z,Alcione Milano,Atalanta U23,0:0,0:1,0,1,1,A,85,85
+italy3a,Serie C - Group A,Italy,2024-2025,2024-12-21,14:00,2024-12-21T14:00:00Z,Novara,FeralpiSalo,0:1,0:1,0,1,1,A,4,4
+italy3a,Serie C - Group A,Italy,2024-2025,2024-12-21,14:00,2024-12-21T14:00:00Z,Arzignano,Triestina,2:0,3:0,3,0,3,H,3,"3,44,67"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-12-21,14:00,2024-12-21T14:00:00Z,Lumezzane,Virtus Verona,0:2,0:3,0,3,3,A,4,"4,19,66"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-12-21,14:00,2024-12-21T14:00:00Z,Union Clodiense,Lecco,0:0,1:1,1,1,2,D,82,"82,96"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-12-21,14:00,2024-12-21T14:00:00Z,Renate,Pro Patria,1:0,1:0,1,0,1,H,24,24
+italy3a,Serie C - Group A,Italy,2024-2025,2024-12-22,14:00,2024-12-22T14:00:00Z,Pergolettese,Pro Vercelli,0:0,1:0,1,0,1,H,95,95
+italy3a,Serie C - Group A,Italy,2024-2025,2024-12-22,14:00,2024-12-22T14:00:00Z,Giana Erminio,L.R. Vicenza,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2024-2025,2024-12-22,14:00,2024-12-22T14:00:00Z,Caldiero Terme,AlbinoLeffe,0:0,0:2,0,2,2,A,53,"53,75"
+italy3a,Serie C - Group A,Italy,2024-2025,2024-12-22,14:00,2024-12-22T14:00:00Z,Trento,Padova,0:1,0:1,0,1,1,A,19,19
+italy3a,Serie C - Group A,Italy,2024-2025,2025-01-04,14:00,2025-01-04T14:00:00Z,Virtus Verona,Alcione Milano,1:0,1:0,1,0,1,H,14,14
+italy3a,Serie C - Group A,Italy,2024-2025,2025-01-04,14:00,2025-01-04T14:00:00Z,Triestina,Union Clodiense,0:0,3:0,3,0,3,H,56,"56,68,95"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-01-04,16:30,2025-01-04T16:30:00Z,FeralpiSalo,Renate,2:0,3:1,3,1,4,H,39,"39,42,55,84"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-01-04,16:30,2025-01-04T16:30:00Z,Atalanta U23,Novara,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2024-2025,2025-01-04,16:30,2025-01-04T16:30:00Z,AlbinoLeffe,Arzignano,0:1,1:1,1,1,2,D,47,"47,74"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-01-05,16:30,2025-01-05T16:30:00Z,Padova,Caldiero Terme,1:0,1:0,1,0,1,H,37,37
+italy3a,Serie C - Group A,Italy,2024-2025,2025-01-05,16:30,2025-01-05T16:30:00Z,Lecco,Trento,0:0,1:2,1,2,3,A,47,"47,61,65"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-01-06,14:00,2025-01-06T14:00:00Z,Pro Patria,Giana Erminio,1:1,1:2,1,2,3,A,8,"8,36,75"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-01-06,16:30,2025-01-06T16:30:00Z,L.R. Vicenza,Pergolettese,1:0,2:0,2,0,2,H,19,"19,71"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-01-06,14:00,2025-01-06T14:00:00Z,Pro Vercelli,Lumezzane,2:0,3:3,3,3,6,D,11,"11,41,48,53,58,81"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-01-11,14:00,2025-01-11T14:00:00Z,Trento,Atalanta U23,1:2,2:2,2,2,4,D,6,"6,11,38,86"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-01-11,14:00,2025-01-11T14:00:00Z,Lumezzane,Lecco,1:0,4:0,4,0,4,H,36,"36,69,73,85"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-01-11,14:00,2025-01-11T14:00:00Z,Giana Erminio,Pro Vercelli,1:1,1:2,1,2,3,A,4,"4,24,65"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-01-11,14:00,2025-01-11T14:00:00Z,Novara,Virtus Verona,1:0,3:0,3,0,3,H,36,"36,84,92"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-01-11,16:30,2025-01-11T16:30:00Z,Renate,Alcione Milano,0:1,0:1,0,1,1,A,27,27
+italy3a,Serie C - Group A,Italy,2024-2025,2025-01-11,14:00,2025-01-11T14:00:00Z,Caldiero Terme,Triestina,0:0,0:2,0,2,2,A,64,"64,73"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-01-12,16:30,2025-01-12T16:30:00Z,FeralpiSalo,Pro Patria,0:0,1:0,1,0,1,H,93,93
+italy3a,Serie C - Group A,Italy,2024-2025,2025-01-12,14:00,2025-01-12T14:00:00Z,Padova,Arzignano,1:0,1:1,1,1,2,D,35,"35,68"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-01-12,14:00,2025-01-12T14:00:00Z,L.R. Vicenza,AlbinoLeffe,0:0,2:0,2,0,2,H,67,"67,78"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-01-12,16:30,2025-01-12T16:30:00Z,Union Clodiense,Pergolettese,0:1,0:1,0,1,1,A,4,4
+italy3a,Serie C - Group A,Italy,2024-2025,2025-01-17,19:30,2025-01-17T19:30:00Z,Lecco,Novara,1:1,1:1,1,1,2,D,10,"10,26"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-01-18,14:00,2025-01-18T14:00:00Z,Virtus Verona,FeralpiSalo,0:1,1:3,1,3,4,A,20,"20,55,56,57"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-01-18,14:00,2025-01-18T14:00:00Z,Giana Erminio,Renate,0:0,2:1,2,1,3,H,58,"58,74,93"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-01-18,14:00,2025-01-18T14:00:00Z,Pro Vercelli,Caldiero Terme,1:0,2:1,2,1,3,H,2,"2,60,69"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-01-18,14:00,2025-01-18T14:00:00Z,Atalanta U23,Triestina,2:0,3:1,3,1,4,H,9,"9,34,53,59"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-01-19,14:00,2025-01-19T14:00:00Z,Pergolettese,AlbinoLeffe,1:1,1:2,1,2,3,A,10,"10,33,92"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-01-19,16:30,2025-01-19T16:30:00Z,Lumezzane,Union Clodiense,0:1,0:2,0,2,2,A,17,"17,88"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-01-19,14:00,2025-01-19T14:00:00Z,Alcione Milano,Padova,0:1,0:2,0,2,2,A,24,"24,92"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-01-19,14:00,2025-01-19T14:00:00Z,Arzignano,Trento,1:1,1:2,1,2,3,A,35,"35,38,54"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-01-19,16:30,2025-01-19T16:30:00Z,Pro Patria,L.R. Vicenza,0:2,0:3,0,3,3,A,24,"24,47,87"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-01-24,19:30,2025-01-24T19:30:00Z,FeralpiSalo,Pergolettese,0:2,1:2,1,2,3,A,34,"34,39,73"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-01-25,14:00,2025-01-25T14:00:00Z,Renate,Virtus Verona,0:0,0:3,0,3,3,A,62,"62,67,85"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-01-25,14:00,2025-01-25T14:00:00Z,Novara,Pro Patria,0:1,2:1,2,1,3,H,20,"20,72,75"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-01-25,14:00,2025-01-25T14:00:00Z,Atalanta U23,Lumezzane,0:1,0:1,0,1,1,A,16,16
+italy3a,Serie C - Group A,Italy,2024-2025,2025-01-25,14:00,2025-01-25T14:00:00Z,Union Clodiense,Arzignano,1:0,1:1,1,1,2,D,27,"27,66"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-01-25,16:30,2025-01-25T16:30:00Z,Padova,Pro Vercelli,0:1,1:1,1,1,2,D,30,"30,61"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-01-26,16:30,2025-01-26T16:30:00Z,Caldiero Terme,Trento,1:0,2:0,2,0,2,H,6,"6,86"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-01-26,14:00,2025-01-26T14:00:00Z,L.R. Vicenza,Alcione Milano,2:1,4:1,4,1,5,H,8,"8,36,37,59,82"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-01-26,16:30,2025-01-26T16:30:00Z,AlbinoLeffe,Giana Erminio,0:2,0:3,0,3,3,A,9,"9,42,72"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-01-26,16:30,2025-01-26T16:30:00Z,Triestina,Lecco,1:0,1:1,1,1,2,D,33,"33,90"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-02-01,16:30,2025-02-01T16:30:00Z,Trento,Union Clodiense,1:0,5:0,5,0,5,H,2,"2,61,65,74,90"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-02-01,14:00,2025-02-01T14:00:00Z,Arzignano,Lecco,1:0,2:0,2,0,2,H,24,"24,86"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-02-01,16:30,2025-02-01T16:30:00Z,Alcione Milano,Caldiero Terme,0:1,1:1,1,1,2,D,40,"40,81"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-02-01,14:00,2025-02-01T14:00:00Z,Pro Patria,AlbinoLeffe,0:0,1:2,1,2,3,A,68,"68,74,81"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-02-01,16:30,2025-02-01T16:30:00Z,Renate,L.R. Vicenza,0:0,0:1,0,1,1,A,95,95
+italy3a,Serie C - Group A,Italy,2024-2025,2025-02-01,14:00,2025-02-01T14:00:00Z,Virtus Verona,Padova,1:0,1:0,1,0,1,H,23,23
+italy3a,Serie C - Group A,Italy,2024-2025,2025-02-02,14:00,2025-02-02T14:00:00Z,Pergolettese,Atalanta U23,0:1,3:1,3,1,4,H,13,"13,57,80,94"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-02-02,16:30,2025-02-02T16:30:00Z,Giana Erminio,FeralpiSalo,1:0,3:1,3,1,4,H,5,"5,51,66,81"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-02-02,16:30,2025-02-02T16:30:00Z,Lumezzane,Triestina,0:3,1:3,1,3,4,A,6,"6,12,27,90"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-02-03,19:45,2025-02-03T19:45:00Z,Pro Vercelli,Novara,0:0,1:0,1,0,1,H,49,49
+italy3a,Serie C - Group A,Italy,2024-2025,2025-02-08,16:30,2025-02-08T16:30:00Z,Arzignano,Lumezzane,0:0,1:1,1,1,2,D,48,"48,88"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-02-08,14:00,2025-02-08T14:00:00Z,Atalanta U23,Virtus Verona,0:0,0:3,0,3,3,A,51,"51,55,74"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-02-08,14:00,2025-02-08T14:00:00Z,Caldiero Terme,Pergolettese,0:1,0:1,0,1,1,A,34,34
+italy3a,Serie C - Group A,Italy,2024-2025,2025-02-08,14:00,2025-02-08T14:00:00Z,Union Clodiense,Giana Erminio,0:0,0:1,0,1,1,A,88,88
+italy3a,Serie C - Group A,Italy,2024-2025,2025-02-09,14:00,2025-02-09T14:00:00Z,Padova,Pro Patria,0:0,3:1,3,1,4,H,50,"50,70,74,81"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-02-09,14:00,2025-02-09T14:00:00Z,Novara,Alcione Milano,0:1,1:1,1,1,2,D,11,"11,89"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-02-09,16:30,2025-02-09T16:30:00Z,Lecco,Pro Vercelli,1:0,2:1,2,1,3,H,25,"25,56,63"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-02-09,14:00,2025-02-09T14:00:00Z,FeralpiSalo,L.R. Vicenza,2:0,2:0,2,0,2,H,20,"20,30"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-02-09,16:30,2025-02-09T16:30:00Z,AlbinoLeffe,Renate,0:0,1:0,1,0,1,H,93,93
+italy3a,Serie C - Group A,Italy,2024-2025,2025-02-10,19:30,2025-02-10T19:30:00Z,Triestina,Trento,0:0,1:0,1,0,1,H,59,59
+italy3a,Serie C - Group A,Italy,2024-2025,2025-02-15,14:00,2025-02-15T14:00:00Z,Pro Patria,Union Clodiense,1:1,3:1,3,1,4,H,36,"36,40,61,65"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-02-15,16:30,2025-02-15T16:30:00Z,Renate,Lecco,0:0,1:0,1,0,1,H,85,85
+italy3a,Serie C - Group A,Italy,2024-2025,2025-02-15,14:00,2025-02-15T14:00:00Z,Pro Vercelli,Triestina,0:0,0:1,0,1,1,A,79,79
+italy3a,Serie C - Group A,Italy,2024-2025,2025-02-15,14:00,2025-02-15T14:00:00Z,Pergolettese,Novara,1:1,1:2,1,2,3,A,16,"16,43,88"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-02-15,14:00,2025-02-15T14:00:00Z,Alcione Milano,Arzignano,0:0,0:1,0,1,1,A,56,56
+italy3a,Serie C - Group A,Italy,2024-2025,2025-02-16,14:00,2025-02-16T14:00:00Z,Trento,Lumezzane,1:2,2:2,2,2,4,D,3,"3,10,16,87"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-02-16,14:00,2025-02-16T14:00:00Z,L.R. Vicenza,Padova,1:0,1:1,1,1,2,D,27,"27,94"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-02-16,16:30,2025-02-16T16:30:00Z,Giana Erminio,Atalanta U23,2:0,2:1,2,1,3,H,14,"14,31,76"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-02-16,16:30,2025-02-16T16:30:00Z,AlbinoLeffe,FeralpiSalo,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2024-2025,2025-02-17,19:30,2025-02-17T19:30:00Z,Virtus Verona,Caldiero Terme,3:1,5:2,5,2,7,H,1,"1,9,17,27,52,87,95"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-02-21,19:30,2025-02-21T19:30:00Z,Trento,Pergolettese,0:0,1:1,1,1,2,D,56,"56,75"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-02-22,14:00,2025-02-22T14:00:00Z,Arzignano,Virtus Verona,0:1,0:2,0,2,2,A,22,"22,94"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-02-22,14:00,2025-02-22T14:00:00Z,Caldiero Terme,FeralpiSalo,1:2,2:3,2,3,5,A,5,"5,39,46,57,80"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-02-22,16:30,2025-02-22T16:30:00Z,Lecco,Pro Patria,0:1,2:1,2,1,3,H,14,"14,90,93"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-02-22,14:00,2025-02-22T14:00:00Z,Triestina,Alcione Milano,1:0,1:0,1,0,1,H,48,48
+italy3a,Serie C - Group A,Italy,2024-2025,2025-02-23,14:00,2025-02-23T14:00:00Z,Union Clodiense,Pro Vercelli,2:0,2:0,2,0,2,H,15,"15,46"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-02-23,16:30,2025-02-23T16:30:00Z,Novara,Renate,1:0,1:0,1,0,1,H,34,34
+italy3a,Serie C - Group A,Italy,2024-2025,2025-02-23,18:30,2025-02-23T18:30:00Z,Padova,Giana Erminio,1:0,3:0,3,0,3,H,3,"3,70,84"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-02-23,16:30,2025-02-23T16:30:00Z,Lumezzane,L.R. Vicenza,0:1,0:1,0,1,1,A,20,20
+italy3a,Serie C - Group A,Italy,2024-2025,2025-02-24,19:30,2025-02-24T19:30:00Z,Atalanta U23,AlbinoLeffe,1:1,1:1,1,1,2,D,21,"21,42"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-02-28,19:30,2025-02-28T19:30:00Z,Giana Erminio,Lumezzane,0:0,1:1,1,1,2,D,49,"49,91"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-02-28,19:30,2025-02-28T19:30:00Z,Alcione Milano,Union Clodiense,0:0,2:0,2,0,2,H,56,"56,59"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-03-01,14:00,2025-03-01T14:00:00Z,Virtus Verona,Triestina,0:2,2:2,2,2,4,D,19,"19,23,48,90"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-03-01,14:00,2025-03-01T14:00:00Z,Pergolettese,Lecco,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2024-2025,2025-03-01,16:30,2025-03-01T16:30:00Z,Pro Vercelli,Trento,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2024-2025,2025-03-01,14:00,2025-03-01T14:00:00Z,Pro Patria,Caldiero Terme,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2024-2025,2025-03-02,16:30,2025-03-02T16:30:00Z,AlbinoLeffe,Novara,0:1,1:1,1,1,2,D,34,"34,71"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-03-02,16:30,2025-03-02T16:30:00Z,L.R. Vicenza,Arzignano,2:0,4:0,4,0,4,H,9,"9,30,82,89"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-03-02,18:30,2025-03-02T18:30:00Z,FeralpiSalo,Padova,0:0,1:0,1,0,1,H,97,97
+italy3a,Serie C - Group A,Italy,2024-2025,2025-03-03,19:30,2025-03-03T19:30:00Z,Renate,Atalanta U23,1:0,1:0,1,0,1,H,29,29
+italy3a,Serie C - Group A,Italy,2024-2025,2025-03-09,14:00,2025-03-09T14:00:00Z,Arzignano,Pro Vercelli,1:0,3:1,3,1,4,H,21,"21,72,88,91"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-03-09,14:00,2025-03-09T14:00:00Z,Padova,AlbinoLeffe,1:0,3:0,3,0,3,H,7,"7,63,71"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-03-09,11:30,2025-03-09T11:30:00Z,Atalanta U23,L.R. Vicenza,2:0,2:2,2,2,4,D,7,"7,30,59,94"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-03-09,12:30,2025-03-09T12:30:00Z,Lecco,FeralpiSalo,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2024-2025,2025-03-09,14:00,2025-03-09T14:00:00Z,Trento,Pro Patria,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2024-2025,2025-03-09,14:00,2025-03-09T14:00:00Z,Triestina,Pergolettese,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2024-2025,2025-03-09,14:00,2025-03-09T14:00:00Z,Lumezzane,Alcione Milano,0:1,1:1,1,1,2,D,17,"17,52"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-03-09,16:30,2025-03-09T16:30:00Z,Union Clodiense,Virtus Verona,0:2,1:2,1,2,3,A,17,"17,26,84"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-03-09,16:30,2025-03-09T16:30:00Z,Caldiero Terme,Renate,0:1,2:2,2,2,4,D,29,"29,63,88,93"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-03-09,16:30,2025-03-09T16:30:00Z,Novara,Giana Erminio,0:1,0:1,0,1,1,A,26,26
+italy3a,Serie C - Group A,Italy,2024-2025,2025-03-13,17:30,2025-03-13T17:30:00Z,Renate,Padova,2:1,3:2,3,2,5,H,18,"18,31,33,78,83"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-03-13,17:30,2025-03-13T17:30:00Z,Virtus Verona,Trento,1:1,1:2,1,2,3,A,5,"5,25,50"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-03-13,19:45,2025-03-13T19:45:00Z,AlbinoLeffe,Triestina,1:0,2:0,2,0,2,H,41,"41,65"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-03-13,19:45,2025-03-13T19:45:00Z,Alcione Milano,Lecco,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2024-2025,2025-03-13,17:30,2025-03-13T17:30:00Z,FeralpiSalo,Union Clodiense,1:0,3:1,3,1,4,H,9,"9,59,71,83"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-03-13,17:30,2025-03-13T17:30:00Z,Giana Erminio,Caldiero Terme,1:0,3:1,3,1,4,H,6,"6,62,70,94"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-03-13,17:30,2025-03-13T17:30:00Z,Pergolettese,Lumezzane,1:0,1:0,1,0,1,H,33,33
+italy3a,Serie C - Group A,Italy,2024-2025,2025-03-13,17:30,2025-03-13T17:30:00Z,Pro Patria,Arzignano,1:0,1:0,1,0,1,H,15,15
+italy3a,Serie C - Group A,Italy,2024-2025,2025-03-13,19:45,2025-03-13T19:45:00Z,Pro Vercelli,Atalanta U23,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2024-2025,2025-03-13,19:45,2025-03-13T19:45:00Z,L.R. Vicenza,Novara,0:0,1:0,1,0,1,H,80,80
+italy3a,Serie C - Group A,Italy,2024-2025,2025-03-16,16:30,2025-03-16T16:30:00Z,Triestina,Pro Patria,0:0,1:0,1,0,1,H,74,74
+italy3a,Serie C - Group A,Italy,2024-2025,2025-03-16,16:30,2025-03-16T16:30:00Z,Pro Vercelli,Virtus Verona,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2024-2025,2025-03-16,16:30,2025-03-16T16:30:00Z,Caldiero Terme,Novara,1:0,2:0,2,0,2,H,20,"20,80"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-03-16,11:30,2025-03-16T11:30:00Z,Atalanta U23,FeralpiSalo,1:1,4:1,4,1,5,H,11,"11,18,55,62,70"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-03-16,19:30,2025-03-16T19:30:00Z,Arzignano,Giana Erminio,0:0,1:0,1,0,1,H,87,87
+italy3a,Serie C - Group A,Italy,2024-2025,2025-03-16,14:00,2025-03-16T14:00:00Z,Lumezzane,Renate,0:1,0:2,0,2,2,A,33,"33,95"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-03-16,16:30,2025-03-16T16:30:00Z,Union Clodiense,AlbinoLeffe,0:1,1:3,1,3,4,A,44,"44,54,64,94"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-03-17,19:30,2025-03-17T19:30:00Z,Padova,Pergolettese,0:1,2:1,2,1,3,H,20,"20,52,94"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-03-17,19:30,2025-03-17T19:30:00Z,Lecco,L.R. Vicenza,0:1,1:1,1,1,2,D,36,"36,74"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-03-17,19:30,2025-03-17T19:30:00Z,Trento,Alcione Milano,1:0,1:0,1,0,1,H,24,24
+italy3a,Serie C - Group A,Italy,2024-2025,2025-03-22,14:00,2025-03-22T14:00:00Z,Giana Erminio,Triestina,2:0,3:0,3,0,3,H,2,"2,21,81"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-03-22,16:30,2025-03-22T16:30:00Z,Alcione Milano,Pro Vercelli,0:1,1:2,1,2,3,A,20,"20,50,86"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-03-22,16:30,2025-03-22T16:30:00Z,Renate,Union Clodiense,1:0,2:1,2,1,3,H,22,"22,66,70"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-03-23,16:30,2025-03-23T16:30:00Z,Virtus Verona,Lecco,0:1,1:1,1,1,2,D,5,"5,79"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-03-23,16:30,2025-03-23T16:30:00Z,AlbinoLeffe,Lumezzane,1:0,2:0,2,0,2,H,41,"41,88"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-03-23,14:00,2025-03-23T14:00:00Z,FeralpiSalo,Trento,1:0,2:0,2,0,2,H,37,"37,62"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-03-23,14:00,2025-03-23T14:00:00Z,Novara,Padova,1:0,2:1,2,1,3,H,5,"5,49,70"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-03-23,11:30,2025-03-23T11:30:00Z,Pergolettese,Arzignano,0:1,0:2,0,2,2,A,15,"15,88"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-03-23,16:30,2025-03-23T16:30:00Z,L.R. Vicenza,Caldiero Terme,2:0,2:1,2,1,3,H,41,"41,43,88"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-03-28,19:30,2025-03-28T19:30:00Z,Arzignano,Renate,0:1,1:2,1,2,3,A,12,"12,55,60"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-03-29,16:30,2025-03-29T16:30:00Z,Alcione Milano,Pergolettese,1:0,2:1,2,1,3,H,30,"30,52,72"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-03-29,16:30,2025-03-29T16:30:00Z,Union Clodiense,Novara,0:1,2:1,2,1,3,H,36,"36,88,96"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-03-29,14:00,2025-03-29T14:00:00Z,Triestina,FeralpiSalo,0:1,1:2,1,2,3,A,3,"3,54,83"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-03-30,15:30,2025-03-30T15:30:00Z,Virtus Verona,Pro Patria,0:1,0:1,0,1,1,A,29,29
+italy3a,Serie C - Group A,Italy,2024-2025,2025-03-30,10:30,2025-03-30T10:30:00Z,Atalanta U23,Padova,0:1,1:1,1,1,2,D,32,"32,91"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-03-30,15:30,2025-03-30T15:30:00Z,Lumezzane,Caldiero Terme,0:1,2:2,2,2,4,D,19,"19,47,54,83"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-03-30,13:00,2025-03-30T13:00:00Z,Pro Vercelli,L.R. Vicenza,0:1,0:1,0,1,1,A,22,22
+italy3a,Serie C - Group A,Italy,2024-2025,2025-03-30,15:30,2025-03-30T15:30:00Z,Trento,AlbinoLeffe,0:1,5:1,5,1,6,H,42,"42,48,64,73,81,92"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-03-31,18:30,2025-03-31T18:30:00Z,Lecco,Giana Erminio,1:0,1:0,1,0,1,H,21,21
+italy3a,Serie C - Group A,Italy,2024-2025,2025-04-02,16:30,2025-04-02T16:30:00Z,Pro Patria,Atalanta U23,1:1,1:2,1,2,3,A,7,"7,16,73"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-04-05,13:00,2025-04-05T13:00:00Z,Giana Erminio,Trento,1:0,2:0,2,0,2,H,19,"19,78"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-04-05,15:30,2025-04-05T15:30:00Z,FeralpiSalo,Lumezzane,0:0,1:1,1,1,2,D,76,"76,80"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-04-05,15:30,2025-04-05T15:30:00Z,Novara,Arzignano,1:0,1:0,1,0,1,H,40,40
+italy3a,Serie C - Group A,Italy,2024-2025,2025-04-05,15:30,2025-04-05T15:30:00Z,Pergolettese,Virtus Verona,1:0,1:2,1,2,3,A,27,"27,47,88"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-04-06,13:00,2025-04-06T13:00:00Z,L.R. Vicenza,Union Clodiense,2:0,2:1,2,1,3,H,3,"3,35,82"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-04-06,15:30,2025-04-06T15:30:00Z,Renate,Triestina,0:0,0:1,0,1,1,A,79,79
+italy3a,Serie C - Group A,Italy,2024-2025,2025-04-06,15:30,2025-04-06T15:30:00Z,Pro Patria,Alcione Milano,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2024-2025,2025-04-06,15:30,2025-04-06T15:30:00Z,Caldiero Terme,Atalanta U23,1:1,1:1,1,1,2,D,35,"35,42"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-04-07,18:30,2025-04-07T18:30:00Z,AlbinoLeffe,Pro Vercelli,2:1,3:1,3,1,4,H,5,"5,11,37,52"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-04-07,18:30,2025-04-07T18:30:00Z,Padova,Lecco,2:0,2:1,2,1,3,H,2,"2,11,78"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-04-11,18:30,2025-04-11T18:30:00Z,Arzignano,Caldiero Terme,0:1,2:1,2,1,3,H,3,"3,61,92"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-04-11,18:30,2025-04-11T18:30:00Z,Lumezzane,Novara,0:2,2:2,2,2,4,D,16,"16,29,52,89"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-04-11,18:30,2025-04-11T18:30:00Z,Alcione Milano,FeralpiSalo,0:1,0:3,0,3,3,A,35,"35,82,89"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-04-12,13:00,2025-04-12T13:00:00Z,Trento,Renate,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2024-2025,2025-04-12,15:30,2025-04-12T15:30:00Z,Pro Vercelli,Pro Patria,0:0,2:2,2,2,4,D,68,"68,78,85,94"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-04-12,15:30,2025-04-12T15:30:00Z,Lecco,AlbinoLeffe,0:0,2:1,2,1,3,H,51,"51,66,75"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-04-12,13:00,2025-04-12T13:00:00Z,Union Clodiense,Atalanta U23,0:2,1:3,1,3,4,A,7,"7,39,79,87"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-04-13,15:30,2025-04-13T15:30:00Z,Pergolettese,Giana Erminio,0:1,0:1,0,1,1,A,35,35
+italy3a,Serie C - Group A,Italy,2024-2025,2025-04-13,13:00,2025-04-13T13:00:00Z,Triestina,Padova,0:1,0:1,0,1,1,A,11,11
+italy3a,Serie C - Group A,Italy,2024-2025,2025-04-13,13:00,2025-04-13T13:00:00Z,Virtus Verona,L.R. Vicenza,1:0,2:1,2,1,3,H,23,"23,75,97"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-04-18,18:00,2025-04-18T18:00:00Z,Giana Erminio,Virtus Verona,0:0,1:1,1,1,2,D,70,"70,72"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-04-18,18:00,2025-04-18T18:00:00Z,Pro Patria,Lumezzane,0:0,4:1,4,1,5,H,57,"57,75,78,79,81"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-04-18,18:00,2025-04-18T18:00:00Z,Novara,Trento,1:0,3:0,3,0,3,H,24,"24,67,91"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-04-18,18:00,2025-04-18T18:00:00Z,FeralpiSalo,Pro Vercelli,0:0,2:0,2,0,2,H,70,"70,93"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-04-18,18:00,2025-04-18T18:00:00Z,Caldiero Terme,Lecco,1:0,1:0,1,0,1,H,20,20
+italy3a,Serie C - Group A,Italy,2024-2025,2025-04-18,18:00,2025-04-18T18:00:00Z,Atalanta U23,Arzignano,1:2,1:3,1,3,4,A,10,"10,20,38,77"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-04-18,18:00,2025-04-18T18:00:00Z,AlbinoLeffe,Alcione Milano,0:0,1:0,1,0,1,H,88,88
+italy3a,Serie C - Group A,Italy,2024-2025,2025-04-18,18:00,2025-04-18T18:00:00Z,L.R. Vicenza,Triestina,1:0,1:0,1,0,1,H,37,37
+italy3a,Serie C - Group A,Italy,2024-2025,2025-04-18,18:00,2025-04-18T18:00:00Z,Renate,Pergolettese,1:1,2:1,2,1,3,H,6,"6,22,80"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-04-18,18:00,2025-04-18T18:00:00Z,Padova,Union Clodiense,1:0,2:1,2,1,3,H,3,"3,48,58"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-04-25,14:30,2025-04-25T14:30:00Z,Arzignano,FeralpiSalo,0:0,1:0,1,0,1,H,65,65
+italy3a,Serie C - Group A,Italy,2024-2025,2025-04-25,14:30,2025-04-25T14:30:00Z,Union Clodiense,Caldiero Terme,0:1,0:1,0,1,1,A,17,17
+italy3a,Serie C - Group A,Italy,2024-2025,2025-04-25,14:30,2025-04-25T14:30:00Z,Pergolettese,Pro Patria,2:1,2:1,2,1,3,H,4,"4,9,28"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-04-25,14:30,2025-04-25T14:30:00Z,Alcione Milano,Giana Erminio,1:1,2:2,2,2,4,D,7,"7,15,54,93"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-04-25,14:30,2025-04-25T14:30:00Z,Pro Vercelli,Renate,0:1,1:2,1,2,3,A,9,"9,69,89"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-04-25,14:30,2025-04-25T14:30:00Z,Virtus Verona,AlbinoLeffe,0:0,1:1,1,1,2,D,72,"72,95"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-04-25,14:30,2025-04-25T14:30:00Z,Triestina,Novara,5:0,6:0,6,0,6,H,2,"2,12,18,32,39,78"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-04-25,14:30,2025-04-25T14:30:00Z,Trento,L.R. Vicenza,1:1,3:1,3,1,4,H,6,"6,29,76,84"
+italy3a,Serie C - Group A,Italy,2024-2025,2025-04-25,14:30,2025-04-25T14:30:00Z,Lumezzane,Padova,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2024-2025,2025-04-25,14:30,2025-04-25T14:30:00Z,Lecco,Atalanta U23,0:0,0:1,0,1,1,A,70,70
+italy3a,Serie C - Group A,Italy,2025-2026,2025-08-23,16:00,2025-08-23T16:00:00Z,Giana Erminio,Trento,0:0,0:2,0,2,2,A,47,"47,71"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-08-23,19:00,2025-08-23T19:00:00Z,Lecco,Ospitaletto,2:0,2:1,2,1,3,H,16,"16,22,57"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-08-23,19:00,2025-08-23T19:00:00Z,Brescia,Arzignano,1:0,1:2,1,2,3,A,41,"41,65,90"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-08-23,19:00,2025-08-23T19:00:00Z,AlbinoLeffe,Dolomiti Bellunesi,1:2,2:2,2,2,4,D,20,"20,44,51,74"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-08-23,16:00,2025-08-23T16:00:00Z,Alcione Milano,Triestina,1:0,1:0,1,0,1,H,13,13
+italy3a,Serie C - Group A,Italy,2025-2026,2025-08-24,19:00,2025-08-24T19:00:00Z,Pro Patria,Pro Vercelli,1:1,2:3,2,3,5,A,27,"27,48,51,81,88"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-08-24,16:00,2025-08-24T16:00:00Z,Pergolettese,Renate,0:1,0:1,0,1,1,A,47,47
+italy3a,Serie C - Group A,Italy,2025-2026,2025-08-24,19:00,2025-08-24T19:00:00Z,L.R. Vicenza,Lumezzane,2:0,5:0,5,0,5,H,21,"21,29,76,84,85"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-08-24,16:00,2025-08-24T16:00:00Z,Virtus Verona,Cittadella,0:0,1:1,1,1,2,D,84,"84,94"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-08-25,18:30,2025-08-25T18:30:00Z,Novara,Inter U23,0:1,1:1,1,1,2,D,22,"22,64"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-08-29,19:00,2025-08-29T19:00:00Z,Pro Vercelli,AlbinoLeffe,1:0,2:1,2,1,3,H,29,"29,59,82"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-08-29,19:00,2025-08-29T19:00:00Z,Cittadella,Alcione Milano,0:0,1:0,1,0,1,H,65,65
+italy3a,Serie C - Group A,Italy,2025-2026,2025-08-30,16:00,2025-08-30T16:00:00Z,Renate,Giana Erminio,0:0,1:1,1,1,2,D,54,"54,90"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-08-30,16:00,2025-08-30T16:00:00Z,Triestina,Lecco,0:0,1:1,1,1,2,D,63,"63,70"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-08-31,19:00,2025-08-31T19:00:00Z,Ospitaletto,L.R. Vicenza,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2025-2026,2025-08-31,13:30,2025-08-31T13:30:00Z,Inter U23,Pro Patria,2:0,2:2,2,2,4,D,16,"16,41,49,65"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-08-31,16:00,2025-08-31T16:00:00Z,Arzignano,Virtus Verona,3:2,3:2,3,2,5,H,1,"1,5,13,31,44"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-08-31,13:30,2025-08-31T13:30:00Z,Dolomiti Bellunesi,Novara,1:1,1:1,1,1,2,D,16,"16,33"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-08-31,16:00,2025-08-31T16:00:00Z,Trento,Brescia,0:1,0:2,0,2,2,A,23,"23,96"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-08-31,13:30,2025-08-31T13:30:00Z,Lumezzane,Pergolettese,1:2,2:3,2,3,5,A,2,"2,21,42,70,88"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-09-06,18:30,2025-09-06T18:30:00Z,Pergolettese,Cittadella,2:1,3:1,3,1,4,H,3,"3,15,22,53"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-09-06,13:00,2025-09-06T13:00:00Z,Alcione Milano,Lumezzane,1:0,1:0,1,0,1,H,5,5
+italy3a,Serie C - Group A,Italy,2025-2026,2025-09-06,13:00,2025-09-06T13:00:00Z,AlbinoLeffe,Renate,0:1,2:3,2,3,5,A,3,"3,57,77,79,96"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-09-06,18:30,2025-09-06T18:30:00Z,Brescia,Pro Vercelli,2:0,5:0,5,0,5,H,17,"17,44,68,92,95"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-09-07,13:00,2025-09-07T13:00:00Z,Novara,Trento,1:1,1:1,1,1,2,D,37,"37,39"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-09-07,15:30,2025-09-07T15:30:00Z,L.R. Vicenza,Arzignano,0:1,2:1,2,1,3,H,35,"35,51,72"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-09-07,13:00,2025-09-07T13:00:00Z,Lecco,Dolomiti Bellunesi,2:0,3:0,3,0,3,H,22,"22,46,95"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-09-07,15:30,2025-09-07T15:30:00Z,Giana Erminio,Pro Patria,1:0,2:1,2,1,3,H,21,"21,58,92"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-09-07,13:00,2025-09-07T13:00:00Z,Triestina,Ospitaletto,1:0,1:1,1,1,2,D,40,"40,78"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-09-12,18:30,2025-09-12T18:30:00Z,Ospitaletto,Pergolettese,1:1,1:2,1,2,3,A,36,"36,39,75"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-09-12,18:30,2025-09-12T18:30:00Z,Arzignano,Giana Erminio,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2025-2026,2025-09-13,13:00,2025-09-13T13:00:00Z,Pro Vercelli,Virtus Verona,0:1,0:2,0,2,2,A,38,"38,85"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-09-13,13:00,2025-09-13T13:00:00Z,Lumezzane,Triestina,1:0,1:2,1,2,3,A,45,"45,66,73"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-09-13,13:00,2025-09-13T13:00:00Z,Dolomiti Bellunesi,Alcione Milano,1:1,1:1,1,1,2,D,13,"13,42"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-09-13,13:00,2025-09-13T13:00:00Z,Renate,Brescia,1:0,1:3,1,3,4,A,26,"26,81,86,94"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-09-14,13:00,2025-09-14T13:00:00Z,Trento,AlbinoLeffe,0:2,2:2,2,2,4,D,2,"2,36,56,79"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-09-14,13:00,2025-09-14T13:00:00Z,Inter U23,Lecco,0:0,0:1,0,1,1,A,64,64
+italy3a,Serie C - Group A,Italy,2025-2026,2025-09-14,15:30,2025-09-14T15:30:00Z,Pro Patria,Novara,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2025-2026,2025-09-15,18:30,2025-09-15T18:30:00Z,Cittadella,L.R. Vicenza,0:0,0:1,0,1,1,A,79,79
+italy3a,Serie C - Group A,Italy,2025-2026,2025-09-17,17:00,2025-09-17T17:00:00Z,Virtus Verona,Inter U23,1:1,1:2,1,2,3,A,7,"7,22,95"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-09-21,13:00,2025-09-21T13:00:00Z,L.R. Vicenza,Pro Patria,0:0,3:0,3,0,3,H,57,"57,62,76"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-09-21,10:30,2025-09-21T10:30:00Z,Pergolettese,Inter U23,0:2,0:2,0,2,2,A,35,"35,45"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-09-21,10:30,2025-09-21T10:30:00Z,Alcione Milano,Renate,0:1,1:1,1,1,2,D,19,"19,67"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-09-21,15:30,2025-09-21T15:30:00Z,Lumezzane,Ospitaletto,1:0,2:0,2,0,2,H,39,"39,70"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-09-21,18:30,2025-09-21T18:30:00Z,AlbinoLeffe,Cittadella,1:0,2:1,2,1,3,H,11,"11,75,89"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-09-21,13:00,2025-09-21T13:00:00Z,Novara,Pro Vercelli,0:1,0:1,0,1,1,A,45,45
+italy3a,Serie C - Group A,Italy,2025-2026,2025-09-21,15:30,2025-09-21T15:30:00Z,Triestina,Arzignano,0:1,2:1,2,1,3,H,27,"27,51,73"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-09-21,13:00,2025-09-21T13:00:00Z,Lecco,Trento,1:0,3:1,3,1,4,H,44,"44,48,63,99"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-09-21,18:30,2025-09-21T18:30:00Z,Brescia,Giana Erminio,2:0,2:0,2,0,2,H,3,"3,18"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-09-21,15:30,2025-09-21T15:30:00Z,Virtus Verona,Dolomiti Bellunesi,1:0,1:1,1,1,2,D,18,"18,57"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-09-25,16:30,2025-09-25T16:30:00Z,Trento,Pergolettese,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2025-2026,2025-09-25,16:30,2025-09-25T16:30:00Z,Giana Erminio,Virtus Verona,1:2,1:3,1,3,4,A,20,"20,22,46,94"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-09-25,18:45,2025-09-25T18:45:00Z,Pro Vercelli,Lecco,0:1,0:1,0,1,1,A,24,24
+italy3a,Serie C - Group A,Italy,2025-2026,2025-09-25,18:45,2025-09-25T18:45:00Z,Brescia,Novara,0:1,1:1,1,1,2,D,10,"10,97"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-09-25,16:30,2025-09-25T16:30:00Z,Renate,Ospitaletto,1:1,1:2,1,2,3,A,26,"26,45,86"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-09-25,16:30,2025-09-25T16:30:00Z,Cittadella,Lumezzane,0:1,0:1,0,1,1,A,24,24
+italy3a,Serie C - Group A,Italy,2025-2026,2025-09-25,18:45,2025-09-25T18:45:00Z,Inter U23,Triestina,1:0,2:0,2,0,2,H,14,"14,81"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-09-25,18:45,2025-09-25T18:45:00Z,Dolomiti Bellunesi,L.R. Vicenza,1:1,1:2,1,2,3,A,9,"9,48,64"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-09-25,16:30,2025-09-25T16:30:00Z,Arzignano,Alcione Milano,0:1,1:3,1,3,4,A,25,"25,54,72,82"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-09-25,16:30,2025-09-25T16:30:00Z,Pro Patria,AlbinoLeffe,0:3,0:3,0,3,3,A,4,"4,38,44"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-09-28,15:30,2025-09-28T15:30:00Z,Pergolettese,Dolomiti Bellunesi,1:1,1:2,1,2,3,A,15,"15,33,84"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-09-28,10:30,2025-09-28T10:30:00Z,Trento,Arzignano,1:0,2:2,2,2,4,D,35,"35,47,85,90"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-09-28,13:00,2025-09-28T13:00:00Z,Virtus Verona,Brescia,0:0,1:1,1,1,2,D,73,"73,97"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-09-28,13:00,2025-09-28T13:00:00Z,AlbinoLeffe,Novara,1:2,3:2,3,2,5,H,4,"4,7,17,74,90"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-09-28,13:00,2025-09-28T13:00:00Z,Triestina,Renate,0:0,3:0,3,0,3,H,59,"59,81,86"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-09-28,18:30,2025-09-28T18:30:00Z,Lumezzane,Inter U23,0:1,1:2,1,2,3,A,3,"3,68,74"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-09-28,18:30,2025-09-28T18:30:00Z,Lecco,Giana Erminio,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2025-2026,2025-09-29,18:30,2025-09-29T18:30:00Z,Ospitaletto,Alcione Milano,0:0,0:1,0,1,1,A,66,66
+italy3a,Serie C - Group A,Italy,2025-2026,2025-09-29,18:30,2025-09-29T18:30:00Z,Cittadella,Pro Patria,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2025-2026,2025-09-29,18:30,2025-09-29T18:30:00Z,L.R. Vicenza,Pro Vercelli,1:0,2:0,2,0,2,H,37,"37,92"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-10-04,12:30,2025-10-04T12:30:00Z,Giana Erminio,Lumezzane,0:1,2:1,2,1,3,H,19,"19,81,93"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-10-04,12:30,2025-10-04T12:30:00Z,Brescia,Pergolettese,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2025-2026,2025-10-04,15:30,2025-10-04T15:30:00Z,Renate,Cittadella,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2025-2026,2025-10-04,15:30,2025-10-04T15:30:00Z,Virtus Verona,Lecco,0:2,2:2,2,2,4,D,13,"13,37,58,88"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-10-05,10:30,2025-10-05T10:30:00Z,Novara,Triestina,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2025-2026,2025-10-05,12:30,2025-10-05T12:30:00Z,Pro Patria,Trento,1:0,2:2,2,2,4,D,32,"32,56,64,67"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-10-05,15:30,2025-10-05T15:30:00Z,Alcione Milano,L.R. Vicenza,0:1,0:1,0,1,1,A,45,45
+italy3a,Serie C - Group A,Italy,2025-2026,2025-10-05,18:30,2025-10-05T18:30:00Z,Inter U23,Ospitaletto,1:2,2:2,2,2,4,D,27,"27,44,46,97"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-10-05,12:30,2025-10-05T12:30:00Z,Pro Vercelli,Dolomiti Bellunesi,2:0,4:0,4,0,4,H,19,"19,28,59,92"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-10-05,18:30,2025-10-05T18:30:00Z,Arzignano,AlbinoLeffe,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2025-2026,2025-10-11,15:30,2025-10-11T15:30:00Z,L.R. Vicenza,Virtus Verona,1:1,2:1,2,1,3,H,5,"5,27,84"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-10-11,15:30,2025-10-11T15:30:00Z,Pergolettese,Alcione Milano,0:1,0:2,0,2,2,A,11,"11,64"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-10-11,12:30,2025-10-11T12:30:00Z,Giana Erminio,Novara,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2025-2026,2025-10-12,18:30,2025-10-12T18:30:00Z,Pro Patria,Brescia,0:0,0:2,0,2,2,A,47,"47,56"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-10-12,15:30,2025-10-12T15:30:00Z,AlbinoLeffe,Lecco,0:0,0:1,0,1,1,A,62,62
+italy3a,Serie C - Group A,Italy,2025-2026,2025-10-12,15:30,2025-10-12T15:30:00Z,Ospitaletto,Arzignano,1:0,2:1,2,1,3,H,6,"6,48,94"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-10-12,12:30,2025-10-12T12:30:00Z,Cittadella,Triestina,0:0,1:0,1,0,1,H,86,86
+italy3a,Serie C - Group A,Italy,2025-2026,2025-10-13,18:30,2025-10-13T18:30:00Z,Trento,Pro Vercelli,1:0,1:0,1,0,1,H,21,21
+italy3a,Serie C - Group A,Italy,2025-2026,2025-10-13,18:30,2025-10-13T18:30:00Z,Dolomiti Bellunesi,Lumezzane,1:0,2:0,2,0,2,H,23,"23,60"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-10-17,18:30,2025-10-17T18:30:00Z,Alcione Milano,Inter U23,0:2,1:2,1,2,3,A,41,"41,48,82"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-10-17,18:30,2025-10-17T18:30:00Z,Novara,Arzignano,0:0,1:0,1,0,1,H,63,63
+italy3a,Serie C - Group A,Italy,2025-2026,2025-10-18,12:30,2025-10-18T12:30:00Z,Renate,Dolomiti Bellunesi,1:0,2:0,2,0,2,H,12,"12,51"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-10-18,12:30,2025-10-18T12:30:00Z,Triestina,Pergolettese,1:1,1:1,1,1,2,D,37,"37,43"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-10-18,15:30,2025-10-18T15:30:00Z,Ospitaletto,Cittadella,0:1,1:2,1,2,3,A,7,"7,47,74"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-10-19,12:30,2025-10-19T12:30:00Z,L.R. Vicenza,AlbinoLeffe,1:0,3:1,3,1,4,H,40,"40,57,74,85"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-10-19,15:30,2025-10-19T15:30:00Z,Pro Vercelli,Giana Erminio,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2025-2026,2025-10-19,15:30,2025-10-19T15:30:00Z,Virtus Verona,Pro Patria,0:1,0:1,0,1,1,A,5,5
+italy3a,Serie C - Group A,Italy,2025-2026,2025-10-19,15:30,2025-10-19T15:30:00Z,Lumezzane,Trento,0:1,1:1,1,1,2,D,4,"4,86"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-10-19,18:30,2025-10-19T18:30:00Z,Lecco,Brescia,0:0,0:1,0,1,1,A,60,60
+italy3a,Serie C - Group A,Italy,2025-2026,2025-10-21,14:30,2025-10-21T14:30:00Z,Inter U23,Renate,1:1,1:1,1,1,2,D,6,"6,44"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-10-24,18:30,2025-10-24T18:30:00Z,Novara,Virtus Verona,1:1,1:1,1,1,2,D,20,"20,42"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-10-25,12:30,2025-10-25T12:30:00Z,Brescia,AlbinoLeffe,1:1,2:1,2,1,3,H,24,"24,42,76"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-10-25,15:30,2025-10-25T15:30:00Z,Arzignano,Lumezzane,2:1,3:3,3,3,6,D,19,"19,41,46,55,64,81"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-10-25,15:30,2025-10-25T15:30:00Z,Renate,Lecco,0:1,0:1,0,1,1,A,19,19
+italy3a,Serie C - Group A,Italy,2025-2026,2025-10-26,16:30,2025-10-26T16:30:00Z,Giana Erminio,Alcione Milano,1:1,1:1,1,1,2,D,27,"27,49"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-10-26,16:30,2025-10-26T16:30:00Z,Pro Patria,Ospitaletto,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2025-2026,2025-10-26,13:30,2025-10-26T13:30:00Z,Pro Vercelli,Pergolettese,1:0,2:0,2,0,2,H,23,"23,72"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-10-26,13:30,2025-10-26T13:30:00Z,Trento,L.R. Vicenza,1:1,1:1,1,1,2,D,22,"22,39"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-10-27,19:30,2025-10-27T19:30:00Z,Inter U23,Cittadella,0:0,0:1,0,1,1,A,72,72
+italy3a,Serie C - Group A,Italy,2025-2026,2025-10-27,19:30,2025-10-27T19:30:00Z,Dolomiti Bellunesi,Triestina,0:0,1:0,1,0,1,H,79,79
+italy3a,Serie C - Group A,Italy,2025-2026,2025-11-01,13:30,2025-11-01T13:30:00Z,Pergolettese,Novara,0:1,2:2,2,2,4,D,23,"23,77,86,91"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-11-01,16:30,2025-11-01T16:30:00Z,Virtus Verona,Trento,0:2,0:3,0,3,3,A,6,"6,43,62"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-11-02,19:30,2025-11-02T19:30:00Z,Lumezzane,Renate,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2025-2026,2025-11-02,13:30,2025-11-02T13:30:00Z,Cittadella,Pro Vercelli,1:1,2:1,2,1,3,H,12,"12,45,46"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-11-02,19:30,2025-11-02T19:30:00Z,Lecco,Arzignano,4:1,5:1,5,1,6,H,14,"14,20,26,30,40,68"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-11-02,13:30,2025-11-02T13:30:00Z,L.R. Vicenza,Giana Erminio,0:0,2:1,2,1,3,H,47,"47,75,92"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-11-02,11:30,2025-11-02T11:30:00Z,Triestina,Brescia,0:0,0:1,0,1,1,A,61,61
+italy3a,Serie C - Group A,Italy,2025-2026,2025-11-03,19:30,2025-11-03T19:30:00Z,AlbinoLeffe,Inter U23,0:1,1:3,1,3,4,A,20,"20,53,84,92"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-11-03,19:30,2025-11-03T19:30:00Z,Ospitaletto,Dolomiti Bellunesi,0:0,3:1,3,1,4,H,57,"57,62,72,74"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-11-03,19:30,2025-11-03T19:30:00Z,Alcione Milano,Pro Patria,1:0,2:0,2,0,2,H,26,"26,69"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-11-08,16:30,2025-11-08T16:30:00Z,Pro Patria,Lumezzane,0:0,1:1,1,1,2,D,67,"67,77"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-11-08,13:30,2025-11-08T13:30:00Z,Dolomiti Bellunesi,Cittadella,0:1,0:1,0,1,1,A,44,44
+italy3a,Serie C - Group A,Italy,2025-2026,2025-11-08,13:30,2025-11-08T13:30:00Z,Renate,Virtus Verona,1:0,1:0,1,0,1,H,30,30
+italy3a,Serie C - Group A,Italy,2025-2026,2025-11-08,13:30,2025-11-08T13:30:00Z,Arzignano,Pergolettese,1:0,1:0,1,0,1,H,1,1
+italy3a,Serie C - Group A,Italy,2025-2026,2025-11-09,16:30,2025-11-09T16:30:00Z,Giana Erminio,AlbinoLeffe,0:0,1:1,1,1,2,D,73,"73,91"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-11-09,13:30,2025-11-09T13:30:00Z,Brescia,Alcione Milano,0:0,0:1,0,1,1,A,71,71
+italy3a,Serie C - Group A,Italy,2025-2026,2025-11-09,16:30,2025-11-09T16:30:00Z,Novara,Lecco,0:0,1:0,1,0,1,H,71,71
+italy3a,Serie C - Group A,Italy,2025-2026,2025-11-09,13:30,2025-11-09T13:30:00Z,Pro Vercelli,Triestina,1:1,3:1,3,1,4,H,37,"37,44,73,80"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-11-09,11:30,2025-11-09T11:30:00Z,Inter U23,L.R. Vicenza,0:1,1:2,1,2,3,A,31,"31,50,87"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-11-09,13:30,2025-11-09T13:30:00Z,Trento,Ospitaletto,2:0,3:1,3,1,4,H,2,"2,10,73,79"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-11-15,16:30,2025-11-15T16:30:00Z,Lumezzane,Pro Vercelli,1:1,3:1,3,1,4,H,33,"33,44,73,92"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-11-15,16:30,2025-11-15T16:30:00Z,Cittadella,Arzignano,1:0,1:0,1,0,1,H,16,16
+italy3a,Serie C - Group A,Italy,2025-2026,2025-11-15,19:30,2025-11-15T19:30:00Z,Triestina,Trento,1:0,1:1,1,1,2,D,12,"12,92"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-11-16,13:30,2025-11-16T13:30:00Z,Alcione Milano,Novara,0:0,0:1,0,1,1,A,71,71
+italy3a,Serie C - Group A,Italy,2025-2026,2025-11-16,16:30,2025-11-16T16:30:00Z,Lecco,Pro Patria,1:0,1:0,1,0,1,H,13,13
+italy3a,Serie C - Group A,Italy,2025-2026,2025-11-16,13:30,2025-11-16T13:30:00Z,AlbinoLeffe,Virtus Verona,2:0,3:1,3,1,4,H,29,"29,34,70,78"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-11-16,16:30,2025-11-16T16:30:00Z,L.R. Vicenza,Renate,1:0,1:0,1,0,1,H,10,10
+italy3a,Serie C - Group A,Italy,2025-2026,2025-11-16,11:30,2025-11-16T11:30:00Z,Ospitaletto,Brescia,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2025-2026,2025-11-17,19:30,2025-11-17T19:30:00Z,Pergolettese,Giana Erminio,0:1,0:3,0,3,3,A,47,"47,49,61"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-11-21,19:30,2025-11-21T19:30:00Z,Pro Patria,Pergolettese,1:0,3:1,3,1,4,H,14,"14,59,68,82"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-11-22,13:30,2025-11-22T13:30:00Z,Pro Vercelli,Alcione Milano,0:0,1:0,1,0,1,H,81,81
+italy3a,Serie C - Group A,Italy,2025-2026,2025-11-22,13:30,2025-11-22T13:30:00Z,AlbinoLeffe,Lumezzane,0:1,0:1,0,1,1,A,16,16
+italy3a,Serie C - Group A,Italy,2025-2026,2025-11-22,16:30,2025-11-22T16:30:00Z,Virtus Verona,Triestina,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2025-2026,2025-11-22,16:30,2025-11-22T16:30:00Z,Arzignano,Dolomiti Bellunesi,1:1,2:2,2,2,4,D,12,"12,45,80,90"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-11-23,13:30,2025-11-23T13:30:00Z,Brescia,L.R. Vicenza,0:1,1:1,1,1,2,D,46,"46,68"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-11-23,13:30,2025-11-23T13:30:00Z,Novara,Renate,0:0,0:1,0,1,1,A,78,78
+italy3a,Serie C - Group A,Italy,2025-2026,2025-11-23,11:30,2025-11-23T11:30:00Z,Trento,Inter U23,0:0,0:1,0,1,1,A,77,77
+italy3a,Serie C - Group A,Italy,2025-2026,2025-11-23,16:30,2025-11-23T16:30:00Z,Giana Erminio,Ospitaletto,0:0,1:0,1,0,1,H,62,62
+italy3a,Serie C - Group A,Italy,2025-2026,2025-11-23,19:30,2025-11-23T19:30:00Z,Lecco,Cittadella,0:0,0:1,0,1,1,A,86,86
+italy3a,Serie C - Group A,Italy,2025-2026,2025-11-28,19:30,2025-11-28T19:30:00Z,Triestina,Pro Patria,0:0,2:1,2,1,3,H,47,"47,61,87"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-11-29,16:30,2025-11-29T16:30:00Z,Pergolettese,AlbinoLeffe,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2025-2026,2025-11-29,13:30,2025-11-29T13:30:00Z,Renate,Arzignano,0:1,1:2,1,2,3,A,2,"2,52,70"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-11-29,16:30,2025-11-29T16:30:00Z,Ospitaletto,Virtus Verona,0:0,1:1,1,1,2,D,62,"62,87"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-11-29,13:30,2025-11-29T13:30:00Z,Lumezzane,Novara,0:1,1:1,1,1,2,D,37,"37,70"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-11-30,13:30,2025-11-30T13:30:00Z,Inter U23,Pro Vercelli,0:1,1:1,1,1,2,D,5,"5,64"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-11-30,16:30,2025-11-30T16:30:00Z,Dolomiti Bellunesi,Giana Erminio,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2025-2026,2025-11-30,13:30,2025-11-30T13:30:00Z,Alcione Milano,Trento,0:0,2:0,2,0,2,H,62,"62,69"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-11-30,13:30,2025-11-30T13:30:00Z,L.R. Vicenza,Lecco,1:0,1:0,1,0,1,H,24,24
+italy3a,Serie C - Group A,Italy,2025-2026,2025-12-01,19:30,2025-12-01T19:30:00Z,Cittadella,Brescia,0:0,1:1,1,1,2,D,80,"80,92"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-12-03,17:30,2025-12-03T17:30:00Z,Dolomiti Bellunesi,Inter U23,1:0,1:0,1,0,1,H,15,15
+italy3a,Serie C - Group A,Italy,2025-2026,2025-12-05,19:30,2025-12-05T19:30:00Z,Trento,Cittadella,0:0,1:0,1,0,1,H,91,91
+italy3a,Serie C - Group A,Italy,2025-2026,2025-12-06,13:30,2025-12-06T13:30:00Z,Pro Vercelli,Renate,0:1,1:1,1,1,2,D,18,"18,54"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-12-07,11:30,2025-12-07T11:30:00Z,Arzignano,Inter U23,0:1,1:1,1,1,2,D,30,"30,47"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-12-07,13:30,2025-12-07T13:30:00Z,Novara,L.R. Vicenza,1:2,2:2,2,2,4,D,23,"23,33,44,91"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-12-07,16:30,2025-12-07T16:30:00Z,Pro Patria,Dolomiti Bellunesi,0:1,0:2,0,2,2,A,24,"24,77"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-12-07,13:30,2025-12-07T13:30:00Z,Brescia,Lumezzane,0:1,0:1,0,1,1,A,28,28
+italy3a,Serie C - Group A,Italy,2025-2026,2025-12-08,13:30,2025-12-08T13:30:00Z,AlbinoLeffe,Ospitaletto,0:0,1:1,1,1,2,D,49,"49,69"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-12-08,13:30,2025-12-08T13:30:00Z,Lecco,Alcione Milano,1:0,1:0,1,0,1,H,40,40
+italy3a,Serie C - Group A,Italy,2025-2026,2025-12-08,14:00,2025-12-08T14:00:00Z,Giana Erminio,Triestina,1:0,2:1,2,1,3,H,8,"8,50,82"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-12-08,13:30,2025-12-08T13:30:00Z,Virtus Verona,Pergolettese,1:1,1:1,1,1,2,D,10,"10,28"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-12-13,13:30,2025-12-13T13:30:00Z,Lumezzane,Lecco,1:1,1:1,1,1,2,D,13,"13,44"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-12-13,16:30,2025-12-13T16:30:00Z,Renate,Trento,1:1,1:1,1,1,2,D,10,"10,17"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-12-13,16:30,2025-12-13T16:30:00Z,Alcione Milano,Virtus Verona,0:0,0:1,0,1,1,A,71,71
+italy3a,Serie C - Group A,Italy,2025-2026,2025-12-14,16:30,2025-12-14T16:30:00Z,Ospitaletto,Pro Vercelli,1:0,2:0,2,0,2,H,11,"11,83"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-12-14,16:30,2025-12-14T16:30:00Z,Triestina,AlbinoLeffe,2:1,5:2,5,2,7,H,14,"14,19,29,54,75,82,84"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-12-14,11:30,2025-12-14T11:30:00Z,Inter U23,Giana Erminio,0:1,0:1,0,1,1,A,46,46
+italy3a,Serie C - Group A,Italy,2025-2026,2025-12-14,13:30,2025-12-14T13:30:00Z,Cittadella,Novara,0:2,2:2,2,2,4,D,9,"9,33,57,59"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-12-14,13:30,2025-12-14T13:30:00Z,Dolomiti Bellunesi,Brescia,0:0,0:1,0,1,1,A,92,92
+italy3a,Serie C - Group A,Italy,2025-2026,2025-12-14,19:30,2025-12-14T19:30:00Z,Arzignano,Pro Patria,1:0,2:1,2,1,3,H,27,"27,52,86"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-12-14,13:30,2025-12-14T13:30:00Z,Pergolettese,L.R. Vicenza,0:0,0:1,0,1,1,A,76,76
+italy3a,Serie C - Group A,Italy,2025-2026,2025-12-20,13:30,2025-12-20T13:30:00Z,AlbinoLeffe,Alcione Milano,2:0,2:0,2,0,2,H,5,"5,14"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-12-20,13:30,2025-12-20T13:30:00Z,Trento,Dolomiti Bellunesi,0:0,2:0,2,0,2,H,65,"65,89"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-12-20,16:30,2025-12-20T16:30:00Z,Virtus Verona,Lumezzane,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2025-2026,2025-12-20,16:30,2025-12-20T16:30:00Z,Pro Patria,Renate,0:2,0:3,0,3,3,A,2,"2,24,93"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-12-21,13:30,2025-12-21T13:30:00Z,L.R. Vicenza,Triestina,0:0,1:0,1,0,1,H,73,73
+italy3a,Serie C - Group A,Italy,2025-2026,2025-12-21,13:30,2025-12-21T13:30:00Z,Pro Vercelli,Arzignano,0:2,0:5,0,5,5,A,1,"1,28,49,69,88"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-12-21,16:30,2025-12-21T16:30:00Z,Giana Erminio,Cittadella,0:0,0:2,0,2,2,A,71,"71,81"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-12-21,16:30,2025-12-21T16:30:00Z,Lecco,Pergolettese,0:0,1:0,1,0,1,H,52,52
+italy3a,Serie C - Group A,Italy,2025-2026,2025-12-21,16:30,2025-12-21T16:30:00Z,Novara,Ospitaletto,0:0,0:3,0,3,3,A,55,"55,67,81"
+italy3a,Serie C - Group A,Italy,2025-2026,2025-12-22,19:30,2025-12-22T19:30:00Z,Brescia,Inter U23,0:0,2:0,2,0,2,H,93,"93,97"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-01-03,13:30,2026-01-03T13:30:00Z,Cittadella,Virtus Verona,2:0,4:1,4,1,5,H,21,"21,49,50,82,88"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-01-03,16:30,2026-01-03T16:30:00Z,Ospitaletto,Lecco,1:1,1:1,1,1,2,D,17,"17,33"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-01-03,13:30,2026-01-03T13:30:00Z,Trento,Giana Erminio,1:0,3:1,3,1,4,H,29,"29,47,82,87"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-01-03,16:30,2026-01-03T16:30:00Z,Renate,Pergolettese,1:0,2:1,2,1,3,H,25,"25,68,80"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-01-03,16:30,2026-01-03T16:30:00Z,Pro Vercelli,Pro Patria,0:0,1:0,1,0,1,H,57,57
+italy3a,Serie C - Group A,Italy,2025-2026,2026-01-04,13:30,2026-01-04T13:30:00Z,Arzignano,Brescia,0:0,1:2,1,2,3,A,47,"47,63,86"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-01-04,13:30,2026-01-04T13:30:00Z,Inter U23,Novara,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2025-2026,2026-01-04,13:30,2026-01-04T13:30:00Z,Lumezzane,L.R. Vicenza,0:0,1:1,1,1,2,D,52,"52,74"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-01-04,16:30,2026-01-04T16:30:00Z,Dolomiti Bellunesi,AlbinoLeffe,1:0,2:0,2,0,2,H,16,"16,86"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-01-05,19:30,2026-01-05T19:30:00Z,Triestina,Alcione Milano,0:0,1:2,1,2,3,A,47,"47,62,74"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-01-10,13:30,2026-01-10T13:30:00Z,L.R. Vicenza,Ospitaletto,1:0,1:0,1,0,1,H,5,5
+italy3a,Serie C - Group A,Italy,2025-2026,2026-01-10,16:30,2026-01-10T16:30:00Z,Pergolettese,Lumezzane,0:1,0:2,0,2,2,A,35,"35,64"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-01-10,13:30,2026-01-10T13:30:00Z,Giana Erminio,Renate,0:1,0:1,0,1,1,A,34,34
+italy3a,Serie C - Group A,Italy,2025-2026,2026-01-10,16:30,2026-01-10T16:30:00Z,Pro Patria,Inter U23,0:2,1:2,1,2,3,A,4,"4,27,91"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-01-10,13:30,2026-01-10T13:30:00Z,AlbinoLeffe,Pro Vercelli,0:1,2:1,2,1,3,H,32,"32,69,92"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-01-10,13:30,2026-01-10T13:30:00Z,Brescia,Trento,1:1,2:1,2,1,3,H,19,"19,45,50"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-01-11,13:30,2026-01-11T13:30:00Z,Virtus Verona,Arzignano,0:1,0:1,0,1,1,A,50,50
+italy3a,Serie C - Group A,Italy,2025-2026,2026-01-11,13:30,2026-01-11T13:30:00Z,Alcione Milano,Cittadella,0:0,2:0,2,0,2,H,78,"78,90"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-01-11,13:30,2026-01-11T13:30:00Z,Novara,Dolomiti Bellunesi,0:0,1:1,1,1,2,D,83,"83,95"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-01-11,16:30,2026-01-11T16:30:00Z,Lecco,Triestina,1:0,1:0,1,0,1,H,43,43
+italy3a,Serie C - Group A,Italy,2025-2026,2026-01-17,16:30,2026-01-17T16:30:00Z,Ospitaletto,Triestina,1:0,1:0,1,0,1,H,28,28
+italy3a,Serie C - Group A,Italy,2025-2026,2026-01-17,13:30,2026-01-17T13:30:00Z,Dolomiti Bellunesi,Lecco,0:3,1:4,1,4,5,A,13,"13,17,32,51,72"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-01-17,16:30,2026-01-17T16:30:00Z,Lumezzane,Alcione Milano,1:0,1:0,1,0,1,H,23,23
+italy3a,Serie C - Group A,Italy,2025-2026,2026-01-17,16:30,2026-01-17T16:30:00Z,Pro Patria,Giana Erminio,0:1,0:4,0,4,4,A,22,"22,75,85,93"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-01-17,13:30,2026-01-17T13:30:00Z,Trento,Novara,1:0,1:1,1,1,2,D,39,"39,72"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-01-17,13:30,2026-01-17T13:30:00Z,Cittadella,Pergolettese,0:1,3:3,3,3,6,D,44,"44,54,64,83,86,95"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-01-18,13:30,2026-01-18T13:30:00Z,Arzignano,L.R. Vicenza,0:0,1:2,1,2,3,A,73,"73,78,98"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-01-18,16:30,2026-01-18T16:30:00Z,Inter U23,Virtus Verona,1:0,1:0,1,0,1,H,55,55
+italy3a,Serie C - Group A,Italy,2025-2026,2026-01-18,16:30,2026-01-18T16:30:00Z,Renate,AlbinoLeffe,1:0,1:1,1,1,2,D,44,"44,58"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-01-18,13:30,2026-01-18T13:30:00Z,Pro Vercelli,Brescia,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2025-2026,2026-01-23,19:30,2026-01-23T19:30:00Z,Triestina,Lumezzane,0:0,2:1,2,1,3,H,72,"72,74,93"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-01-24,16:30,2026-01-24T16:30:00Z,Virtus Verona,Pro Vercelli,1:0,2:2,2,2,4,D,3,"3,48,77,84"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-01-24,13:30,2026-01-24T13:30:00Z,Brescia,Renate,0:1,1:2,1,2,3,A,24,"24,60,91"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-01-24,13:30,2026-01-24T13:30:00Z,AlbinoLeffe,Trento,0:0,1:2,1,2,3,A,48,"48,64,79"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-01-25,16:30,2026-01-25T16:30:00Z,Alcione Milano,Dolomiti Bellunesi,1:0,5:0,5,0,5,H,32,"32,52,55,64,76"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-01-25,13:30,2026-01-25T13:30:00Z,Giana Erminio,Arzignano,0:1,2:1,2,1,3,H,6,"6,61,95"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-01-25,13:30,2026-01-25T13:30:00Z,Novara,Pro Patria,2:0,3:1,3,1,4,H,30,"30,46,53,60"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-01-25,16:30,2026-01-25T16:30:00Z,Pergolettese,Ospitaletto,1:0,1:0,1,0,1,H,36,36
+italy3a,Serie C - Group A,Italy,2025-2026,2026-01-26,19:30,2026-01-26T19:30:00Z,L.R. Vicenza,Cittadella,1:0,4:1,4,1,5,H,48,"48,51,55,77,82"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-01-26,19:30,2026-01-26T19:30:00Z,Lecco,Inter U23,0:0,0:2,0,2,2,A,52,"52,73"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-01-31,16:30,2026-01-31T16:30:00Z,Ospitaletto,Lumezzane,0:0,1:2,1,2,3,A,60,"60,77,82"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-01-31,13:30,2026-01-31T13:30:00Z,Arzignano,Triestina,2:0,4:1,4,1,5,H,30,"30,45,52,67,71"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-01-31,13:30,2026-01-31T13:30:00Z,Trento,Lecco,0:0,1:1,1,1,2,D,85,"85,95"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-01-31,13:30,2026-01-31T13:30:00Z,Dolomiti Bellunesi,Virtus Verona,0:0,1:0,1,0,1,H,54,54
+italy3a,Serie C - Group A,Italy,2025-2026,2026-01-31,16:30,2026-01-31T16:30:00Z,Inter U23,Pergolettese,0:1,1:1,1,1,2,D,35,"35,51"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-02-01,11:30,2026-02-01T11:30:00Z,Cittadella,AlbinoLeffe,0:0,0:1,0,1,1,A,78,78
+italy3a,Serie C - Group A,Italy,2025-2026,2026-02-01,13:30,2026-02-01T13:30:00Z,Pro Vercelli,Novara,1:0,1:0,1,0,1,H,18,18
+italy3a,Serie C - Group A,Italy,2025-2026,2026-02-01,11:30,2026-02-01T11:30:00Z,Pro Patria,L.R. Vicenza,0:2,0:4,0,4,4,A,24,"24,29,55,62"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-02-02,19:30,2026-02-02T19:30:00Z,Giana Erminio,Brescia,0:1,0:2,0,2,2,A,9,"9,79"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-02-02,19:30,2026-02-02T19:30:00Z,Renate,Alcione Milano,0:0,1:0,1,0,1,H,57,57
+italy3a,Serie C - Group A,Italy,2025-2026,2026-02-07,16:30,2026-02-07T16:30:00Z,Alcione Milano,Arzignano,0:0,1:0,1,0,1,H,54,54
+italy3a,Serie C - Group A,Italy,2025-2026,2026-02-07,13:30,2026-02-07T13:30:00Z,Lumezzane,Cittadella,0:0,1:2,1,2,3,A,62,"62,89,94"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-02-07,16:30,2026-02-07T16:30:00Z,Pergolettese,Trento,0:1,1:2,1,2,3,A,35,"35,65,82"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-02-07,13:30,2026-02-07T13:30:00Z,Novara,Brescia,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2025-2026,2026-02-07,16:30,2026-02-07T16:30:00Z,Virtus Verona,Giana Erminio,0:1,0:1,0,1,1,A,11,11
+italy3a,Serie C - Group A,Italy,2025-2026,2026-02-08,13:30,2026-02-08T13:30:00Z,Ospitaletto,Renate,1:0,1:1,1,1,2,D,44,"44,59"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-02-08,13:30,2026-02-08T13:30:00Z,Triestina,Inter U23,2:1,4:1,4,1,5,H,17,"17,25,49,69,95"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-02-08,13:30,2026-02-08T13:30:00Z,AlbinoLeffe,Pro Patria,2:1,2:2,2,2,4,D,18,"18,37,44,87"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-02-08,16:30,2026-02-08T16:30:00Z,L.R. Vicenza,Dolomiti Bellunesi,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2025-2026,2026-02-08,13:30,2026-02-08T13:30:00Z,Lecco,Pro Vercelli,0:2,0:2,0,2,2,A,30,"30,49"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-02-11,19:30,2026-02-11T19:30:00Z,Pro Vercelli,L.R. Vicenza,0:0,1:2,1,2,3,A,74,"74,76,86"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-02-11,19:30,2026-02-11T19:30:00Z,Arzignano,Trento,0:0,0:2,0,2,2,A,87,"87,94"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-02-11,19:30,2026-02-11T19:30:00Z,Inter U23,Lumezzane,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2025-2026,2026-02-11,17:00,2026-02-11T17:00:00Z,Renate,Triestina,1:0,4:0,4,0,4,H,9,"9,48,58,82"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-02-11,19:30,2026-02-11T19:30:00Z,Brescia,Virtus Verona,3:0,3:1,3,1,4,H,11,"11,20,32,76"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-02-11,19:30,2026-02-11T19:30:00Z,Pro Patria,Cittadella,0:0,1:0,1,0,1,H,49,49
+italy3a,Serie C - Group A,Italy,2025-2026,2026-02-11,17:00,2026-02-11T17:00:00Z,Novara,AlbinoLeffe,0:1,2:2,2,2,4,D,10,"10,56,73,82"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-02-11,17:00,2026-02-11T17:00:00Z,Alcione Milano,Ospitaletto,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2025-2026,2026-02-11,19:30,2026-02-11T19:30:00Z,Giana Erminio,Lecco,0:1,0:1,0,1,1,A,42,42
+italy3a,Serie C - Group A,Italy,2025-2026,2026-02-11,17:00,2026-02-11T17:00:00Z,Dolomiti Bellunesi,Pergolettese,0:1,1:2,1,2,3,A,24,"24,49,59"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-02-15,19:30,2026-02-15T19:30:00Z,Lecco,Virtus Verona,1:0,2:2,2,2,4,D,21,"21,51,64,92"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-02-15,13:30,2026-02-15T13:30:00Z,Dolomiti Bellunesi,Pro Vercelli,1:0,1:2,1,2,3,A,40,"40,58,85"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-02-15,11:30,2026-02-15T11:30:00Z,Triestina,Novara,0:0,0:1,0,1,1,A,70,70
+italy3a,Serie C - Group A,Italy,2025-2026,2026-02-15,16:30,2026-02-15T16:30:00Z,Trento,Pro Patria,0:0,2:0,2,0,2,H,76,"76,79"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-02-15,16:30,2026-02-15T16:30:00Z,Lumezzane,Giana Erminio,1:0,1:0,1,0,1,H,7,7
+italy3a,Serie C - Group A,Italy,2025-2026,2026-02-15,16:30,2026-02-15T16:30:00Z,AlbinoLeffe,Arzignano,1:0,2:0,2,0,2,H,48,"48,58"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-02-15,11:30,2026-02-15T11:30:00Z,L.R. Vicenza,Alcione Milano,0:0,0:1,0,1,1,A,92,92
+italy3a,Serie C - Group A,Italy,2025-2026,2026-02-16,19:30,2026-02-16T19:30:00Z,Ospitaletto,Inter U23,1:1,2:2,2,2,4,D,13,"13,29,54,84"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-02-16,19:30,2026-02-16T19:30:00Z,Pergolettese,Brescia,2:1,2:1,2,1,3,H,14,"14,18,47"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-02-16,19:30,2026-02-16T19:30:00Z,Cittadella,Renate,1:1,2:1,2,1,3,H,43,"43,48,62"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-02-21,16:30,2026-02-21T16:30:00Z,Renate,Inter U23,1:0,2:1,2,1,3,H,14,"14,55,76"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-02-21,16:30,2026-02-21T16:30:00Z,Alcione Milano,Pergolettese,1:0,1:0,1,0,1,H,32,32
+italy3a,Serie C - Group A,Italy,2025-2026,2026-02-21,16:30,2026-02-21T16:30:00Z,Triestina,Cittadella,0:1,2:3,2,3,5,A,13,"13,61,69,91,96"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-02-21,13:30,2026-02-21T13:30:00Z,Novara,Giana Erminio,1:1,3:1,3,1,4,H,28,"28,33,73,82"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-02-22,13:30,2026-02-22T13:30:00Z,Lumezzane,Dolomiti Bellunesi,2:0,3:0,3,0,3,H,22,"22,47,74"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-02-22,16:30,2026-02-22T16:30:00Z,Arzignano,Ospitaletto,1:0,1:2,1,2,3,A,35,"35,70,75"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-02-22,19:30,2026-02-22T19:30:00Z,Lecco,AlbinoLeffe,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2025-2026,2026-02-22,16:30,2026-02-22T16:30:00Z,Brescia,Pro Patria,2:2,3:2,3,2,5,H,4,"4,32,41,47,60"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-02-22,13:30,2026-02-22T13:30:00Z,Pro Vercelli,Trento,0:0,1:3,1,3,4,A,53,"53,66,70,94"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-02-23,19:30,2026-02-23T19:30:00Z,Virtus Verona,L.R. Vicenza,0:1,0:1,0,1,1,A,3,3
+italy3a,Serie C - Group A,Italy,2025-2026,2026-02-27,19:30,2026-02-27T19:30:00Z,Cittadella,Ospitaletto,1:1,2:2,2,2,4,D,7,"7,9,54,68"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-02-27,19:30,2026-02-27T19:30:00Z,Arzignano,Novara,1:0,1:1,1,1,2,D,46,"46,92"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-02-27,19:30,2026-02-27T19:30:00Z,Giana Erminio,Pro Vercelli,0:0,1:0,1,0,1,H,66,66
+italy3a,Serie C - Group A,Italy,2025-2026,2026-02-27,19:30,2026-02-27T19:30:00Z,Pergolettese,Triestina,1:0,2:0,2,0,2,H,19,"19,49"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-02-28,19:30,2026-02-28T19:30:00Z,Inter U23,Alcione Milano,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2025-2026,2026-02-28,13:30,2026-02-28T13:30:00Z,Dolomiti Bellunesi,Renate,0:2,0:3,0,3,3,A,19,"19,38,80"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-02-28,16:30,2026-02-28T16:30:00Z,Pro Patria,Virtus Verona,1:0,2:2,2,2,4,D,7,"7,58,70,75"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-02-28,16:30,2026-02-28T16:30:00Z,Trento,Lumezzane,0:1,1:1,1,1,2,D,20,"20,61"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-02-28,13:30,2026-02-28T13:30:00Z,AlbinoLeffe,L.R. Vicenza,0:0,0:1,0,1,1,A,54,54
+italy3a,Serie C - Group A,Italy,2025-2026,2026-02-28,13:30,2026-02-28T13:30:00Z,Brescia,Lecco,1:0,3:1,3,1,4,H,43,"43,54,61,92"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-03-03,17:00,2026-03-03T17:00:00Z,Pergolettese,Pro Vercelli,0:0,2:1,2,1,3,H,60,"60,89,96"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-03-03,17:00,2026-03-03T17:00:00Z,Lumezzane,Arzignano,0:1,0:1,0,1,1,A,7,7
+italy3a,Serie C - Group A,Italy,2025-2026,2026-03-03,17:00,2026-03-03T17:00:00Z,Ospitaletto,Pro Patria,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2025-2026,2026-03-03,19:30,2026-03-03T19:30:00Z,L.R. Vicenza,Trento,0:2,2:3,2,3,5,A,32,"32,34,46,54,66"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-03-03,19:30,2026-03-03T19:30:00Z,Virtus Verona,Novara,0:1,0:2,0,2,2,A,12,"12,64"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-03-03,19:30,2026-03-03T19:30:00Z,Triestina,Dolomiti Bellunesi,0:1,2:3,2,3,5,A,45,"45,55,64,74,83"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-03-03,19:30,2026-03-03T19:30:00Z,AlbinoLeffe,Brescia,0:0,1:0,1,0,1,H,73,73
+italy3a,Serie C - Group A,Italy,2025-2026,2026-03-03,19:30,2026-03-03T19:30:00Z,Lecco,Renate,0:1,0:3,0,3,3,A,17,"17,52,73"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-03-03,17:00,2026-03-03T17:00:00Z,Alcione Milano,Giana Erminio,0:0,1:1,1,1,2,D,74,"74,97"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-03-03,19:30,2026-03-03T19:30:00Z,Cittadella,Inter U23,0:1,1:1,1,1,2,D,10,"10,82"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-03-07,13:30,2026-03-07T13:30:00Z,Arzignano,Lecco,0:0,0:1,0,1,1,A,58,58
+italy3a,Serie C - Group A,Italy,2025-2026,2026-03-07,13:30,2026-03-07T13:30:00Z,Giana Erminio,L.R. Vicenza,0:1,1:3,1,3,4,A,14,"14,52,65,74"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-03-07,16:30,2026-03-07T16:30:00Z,Pro Patria,Alcione Milano,0:0,1:1,1,1,2,D,59,"59,98"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-03-07,16:30,2026-03-07T16:30:00Z,Pro Vercelli,Cittadella,0:0,0:2,0,2,2,A,67,"67,77"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-03-07,13:30,2026-03-07T13:30:00Z,Inter U23,AlbinoLeffe,0:0,0:1,0,1,1,A,71,71
+italy3a,Serie C - Group A,Italy,2025-2026,2026-03-07,13:30,2026-03-07T13:30:00Z,Novara,Pergolettese,1:1,1:1,1,1,2,D,20,"20,31"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-03-07,16:30,2026-03-07T16:30:00Z,Renate,Lumezzane,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2025-2026,2026-03-07,13:30,2026-03-07T13:30:00Z,Trento,Virtus Verona,1:0,1:0,1,0,1,H,40,40
+italy3a,Serie C - Group A,Italy,2025-2026,2026-03-07,16:30,2026-03-07T16:30:00Z,Brescia,Triestina,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2025-2026,2026-03-07,13:30,2026-03-07T13:30:00Z,Dolomiti Bellunesi,Ospitaletto,1:1,4:1,4,1,5,H,26,"26,47,48,62,85"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-03-13,19:30,2026-03-13T19:30:00Z,Alcione Milano,Brescia,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2025-2026,2026-03-14,19:30,2026-03-14T19:30:00Z,AlbinoLeffe,Giana Erminio,0:1,0:1,0,1,1,A,27,27
+italy3a,Serie C - Group A,Italy,2025-2026,2026-03-14,16:30,2026-03-14T16:30:00Z,Ospitaletto,Trento,3:0,3:2,3,2,5,H,16,"16,25,29,46,59"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-03-14,16:30,2026-03-14T16:30:00Z,Pergolettese,Arzignano,0:1,0:1,0,1,1,A,36,36
+italy3a,Serie C - Group A,Italy,2025-2026,2026-03-15,16:30,2026-03-15T16:30:00Z,Virtus Verona,Renate,1:0,2:2,2,2,4,D,11,"11,46,53,57"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-03-15,13:30,2026-03-15T13:30:00Z,Triestina,Pro Vercelli,0:2,2:3,2,3,5,A,21,"21,32,65,76,92"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-03-15,16:30,2026-03-15T16:30:00Z,Cittadella,Dolomiti Bellunesi,0:1,2:1,2,1,3,H,31,"31,62,94"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-03-15,19:30,2026-03-15T19:30:00Z,Lecco,Novara,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2025-2026,2026-03-15,16:30,2026-03-15T16:30:00Z,Lumezzane,Pro Patria,1:0,1:0,1,0,1,H,8,8
+italy3a,Serie C - Group A,Italy,2025-2026,2026-03-16,19:30,2026-03-16T19:30:00Z,L.R. Vicenza,Inter U23,1:0,2:1,2,1,3,H,31,"31,54,66"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-03-20,19:30,2026-03-20T19:30:00Z,Virtus Verona,AlbinoLeffe,1:2,1:3,1,3,4,A,7,"7,10,34,68"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-03-20,19:30,2026-03-20T19:30:00Z,Trento,Triestina,0:1,2:2,2,2,4,D,41,"41,54,78,92"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-03-21,16:30,2026-03-21T16:30:00Z,Pro Vercelli,Lumezzane,0:0,1:1,1,1,2,D,69,"69,95"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-03-21,13:30,2026-03-21T13:30:00Z,Giana Erminio,Pergolettese,1:0,2:0,2,0,2,H,11,"11,94"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-03-21,13:30,2026-03-21T13:30:00Z,Brescia,Ospitaletto,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2025-2026,2026-03-21,16:30,2026-03-21T16:30:00Z,Renate,L.R. Vicenza,1:0,1:3,1,3,4,A,14,"14,50,68,90"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-03-22,13:30,2026-03-22T13:30:00Z,Novara,Alcione Milano,1:0,3:0,3,0,3,H,27,"27,53,91"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-03-22,16:30,2026-03-22T16:30:00Z,Arzignano,Cittadella,1:0,1:0,1,0,1,H,21,21
+italy3a,Serie C - Group A,Italy,2025-2026,2026-03-22,16:30,2026-03-22T16:30:00Z,Inter U23,Dolomiti Bellunesi,0:1,1:2,1,2,3,A,17,"17,70,93"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-03-22,11:30,2026-03-22T11:30:00Z,Pro Patria,Lecco,0:3,1:4,1,4,5,A,17,"17,30,41,69,91"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-03-28,16:30,2026-03-28T16:30:00Z,Dolomiti Bellunesi,Arzignano,1:0,1:2,1,2,3,A,45,"45,65,91"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-03-28,16:30,2026-03-28T16:30:00Z,Triestina,Virtus Verona,2:0,5:0,5,0,5,H,32,"32,52,56,79,91"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-03-28,13:30,2026-03-28T13:30:00Z,Ospitaletto,Giana Erminio,1:1,3:2,3,2,5,H,1,"1,9,62,64,79"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-03-28,16:30,2026-03-28T16:30:00Z,Renate,Novara,1:1,3:1,3,1,4,H,15,"15,25,54,69"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-03-28,16:30,2026-03-28T16:30:00Z,Pergolettese,Pro Patria,1:0,2:1,2,1,3,H,27,"27,89,92"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-03-28,16:30,2026-03-28T16:30:00Z,Alcione Milano,Pro Vercelli,1:0,1:1,1,1,2,D,38,"38,95"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-03-28,13:30,2026-03-28T13:30:00Z,Lumezzane,AlbinoLeffe,0:0,1:1,1,1,2,D,79,"79,93"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-03-29,12:30,2026-03-29T12:30:00Z,L.R. Vicenza,Brescia,1:1,1:1,1,1,2,D,45,"45,48"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-03-29,15:30,2026-03-29T15:30:00Z,Cittadella,Lecco,0:1,2:1,2,1,3,H,11,"11,52,83"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-04-03,18:30,2026-04-03T18:30:00Z,Arzignano,Renate,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2025-2026,2026-04-03,18:30,2026-04-03T18:30:00Z,Novara,Lumezzane,0:1,1:3,1,3,4,A,30,"30,49,59,71"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-04-03,18:30,2026-04-03T18:30:00Z,Brescia,Cittadella,2:0,2:1,2,1,3,H,11,"11,41,93"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-04-03,18:30,2026-04-03T18:30:00Z,Lecco,L.R. Vicenza,1:0,2:0,2,0,2,H,8,"8,48"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-04-04,12:30,2026-04-04T12:30:00Z,Pro Vercelli,Inter U23,0:2,0:2,0,2,2,A,14,"14,42"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-04-04,15:30,2026-04-04T15:30:00Z,Trento,Alcione Milano,0:0,1:0,1,0,1,H,88,88
+italy3a,Serie C - Group A,Italy,2025-2026,2026-04-06,15:30,2026-04-06T15:30:00Z,AlbinoLeffe,Pergolettese,1:0,3:0,3,0,3,H,37,"37,92,100"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-04-06,12:30,2026-04-06T12:30:00Z,Giana Erminio,Dolomiti Bellunesi,1:1,1:1,1,1,2,D,8,"8,21"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-04-06,12:30,2026-04-06T12:30:00Z,Pro Patria,Triestina,0:0,1:1,1,1,2,D,53,"53,86"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-04-06,15:30,2026-04-06T15:30:00Z,Virtus Verona,Ospitaletto,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2025-2026,2026-04-08,13:00,2026-04-08T13:00:00Z,Inter U23,Trento,1:0,2:1,2,1,3,H,15,"15,71,75"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-04-10,18:30,2026-04-10T18:30:00Z,Alcione Milano,Lecco,0:1,0:2,0,2,2,A,6,"6,73"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-04-11,12:30,2026-04-11T12:30:00Z,Triestina,Giana Erminio,1:0,2:0,2,0,2,H,38,"38,68"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-04-11,12:30,2026-04-11T12:30:00Z,Pergolettese,Virtus Verona,0:2,2:2,2,2,4,D,19,"19,21,93,97"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-04-11,15:30,2026-04-11T15:30:00Z,L.R. Vicenza,Novara,2:1,3:1,3,1,4,H,9,"9,45,46,51"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-04-11,12:30,2026-04-11T12:30:00Z,Lumezzane,Brescia,0:0,1:0,1,0,1,H,68,68
+italy3a,Serie C - Group A,Italy,2025-2026,2026-04-12,15:30,2026-04-12T15:30:00Z,Cittadella,Trento,0:1,1:3,1,3,4,A,20,"20,60,76,92"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-04-12,15:30,2026-04-12T15:30:00Z,Ospitaletto,AlbinoLeffe,0:0,3:0,3,0,3,H,55,"55,59,81"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-04-12,18:30,2026-04-12T18:30:00Z,Inter U23,Arzignano,0:0,0:1,0,1,1,A,62,62
+italy3a,Serie C - Group A,Italy,2025-2026,2026-04-13,18:30,2026-04-13T18:30:00Z,Renate,Pro Vercelli,1:0,2:1,2,1,3,H,15,"15,64,79"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-04-13,18:30,2026-04-13T18:30:00Z,Dolomiti Bellunesi,Pro Patria,1:1,2:4,2,4,6,A,18,"18,49,63,71,74,85"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-04-19,12:30,2026-04-19T12:30:00Z,Novara,Cittadella,0:1,0:1,0,1,1,A,34,34
+italy3a,Serie C - Group A,Italy,2025-2026,2026-04-19,12:30,2026-04-19T12:30:00Z,AlbinoLeffe,Triestina,0:0,3:0,3,0,3,H,61,"61,72,89"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-04-19,12:30,2026-04-19T12:30:00Z,Lecco,Lumezzane,2:1,2:2,2,2,4,D,26,"26,34,47,49"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-04-19,12:30,2026-04-19T12:30:00Z,Giana Erminio,Inter U23,1:0,2:0,2,0,2,H,33,"33,94"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-04-19,12:30,2026-04-19T12:30:00Z,Pro Vercelli,Ospitaletto,0:0,1:0,1,0,1,H,58,58
+italy3a,Serie C - Group A,Italy,2025-2026,2026-04-19,12:30,2026-04-19T12:30:00Z,Pro Patria,Arzignano,0:1,2:3,2,3,5,A,28,"28,64,69,92,96"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-04-19,12:30,2026-04-19T12:30:00Z,Trento,Renate,1:0,3:3,3,3,6,D,12,"12,57,65,73,75,80"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-04-19,12:30,2026-04-19T12:30:00Z,Brescia,Dolomiti Bellunesi,1:0,2:0,2,0,2,H,37,"37,76"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-04-19,12:30,2026-04-19T12:30:00Z,L.R. Vicenza,Pergolettese,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2025-2026,2026-04-19,12:30,2026-04-19T12:30:00Z,Virtus Verona,Alcione Milano,1:0,1:1,1,1,2,D,1,"1,47"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-04-25,18:30,2026-04-25T18:30:00Z,Cittadella,Giana Erminio,0:0,0:2,0,2,2,A,49,"49,66"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-04-25,18:30,2026-04-25T18:30:00Z,Lumezzane,Virtus Verona,4:0,4:1,4,1,5,H,22,"22,29,44,47,89"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-04-25,18:30,2026-04-25T18:30:00Z,Ospitaletto,Novara,0:2,0:2,0,2,2,A,6,"6,30"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-04-25,18:30,2026-04-25T18:30:00Z,Pergolettese,Lecco,2:0,3:0,3,0,3,H,11,"11,46,65"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-04-25,18:30,2026-04-25T18:30:00Z,Inter U23,Brescia,0:0,0:1,0,1,1,A,77,77
+italy3a,Serie C - Group A,Italy,2025-2026,2026-04-25,18:30,2026-04-25T18:30:00Z,Renate,Pro Patria,1:1,2:1,2,1,3,H,31,"31,32,87"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-04-25,18:30,2026-04-25T18:30:00Z,Triestina,L.R. Vicenza,0:3,1:6,1,6,7,A,17,"17,32,35,49,52,58,73"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-04-25,18:30,2026-04-25T18:30:00Z,Dolomiti Bellunesi,Trento,0:0,0:0,0,0,0,D,,
+italy3a,Serie C - Group A,Italy,2025-2026,2026-04-25,18:30,2026-04-25T18:30:00Z,Arzignano,Pro Vercelli,0:0,3:0,3,0,3,H,51,"51,58,73"
+italy3a,Serie C - Group A,Italy,2025-2026,2026-04-25,18:30,2026-04-25T18:30:00Z,Alcione Milano,AlbinoLeffe,1:0,2:1,2,1,3,H,20,"20,56,67"

@@ -1,0 +1,996 @@
+league,league_name,country,season,match_date,time,kickoff_utc,home_team,away_team,ht_result,ft_result,home_goals,away_goals,total_goals,result,first_goal_time,all_goal_times
+france2,Ligue 2,France,2023-2024,2023-08-05,17:00,2023-08-05T17:00:00Z,Laval,Angers,0:0,1:0,1,0,1,H,66,66
+france2,Ligue 2,France,2023-2024,2023-08-05,13:00,2023-08-05T13:00:00Z,St Etienne,Grenoble,0:0,0:1,0,1,1,A,91,91
+france2,Ligue 2,France,2023-2024,2023-08-05,17:00,2023-08-05T17:00:00Z,Valenciennes,Auxerre,1:1,1:4,1,4,5,A,18,"18,22,61,70,79"
+france2,Ligue 2,France,2023-2024,2023-08-05,17:00,2023-08-05T17:00:00Z,AC Ajaccio,Rodez,1:1,1:1,1,1,2,D,6,"6,50"
+france2,Ligue 2,France,2023-2024,2023-08-05,17:00,2023-08-05T17:00:00Z,Amiens,Quevilly Rouen,0:0,1:0,1,0,1,H,94,94
+france2,Ligue 2,France,2023-2024,2023-08-05,17:00,2023-08-05T17:00:00Z,Annecy,Guingamp,1:0,1:4,1,4,5,A,48,"48,54,72,74,91"
+france2,Ligue 2,France,2023-2024,2023-08-05,17:00,2023-08-05T17:00:00Z,Concarneau,Bastia,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2023-2024,2023-08-05,17:00,2023-08-05T17:00:00Z,Dunkerque,Troyes,1:2,2:2,2,2,4,D,13,"13,17,23,73"
+france2,Ligue 2,France,2023-2024,2023-08-05,17:00,2023-08-05T17:00:00Z,Paris FC,Caen,0:1,0:2,0,2,2,A,48,"48,62"
+france2,Ligue 2,France,2023-2024,2023-08-07,18:45,2023-08-07T18:45:00Z,Pau FC,Bordeaux,2:0,3:0,3,0,3,H,17,"17,19,73"
+france2,Ligue 2,France,2023-2024,2023-08-12,17:00,2023-08-12T17:00:00Z,Troyes,Laval,2:0,3:1,3,1,4,H,15,"15,20,79,94"
+france2,Ligue 2,France,2023-2024,2023-08-12,13:00,2023-08-12T13:00:00Z,Rodez,St Etienne,1:0,2:1,2,1,3,H,41,"41,58,95"
+france2,Ligue 2,France,2023-2024,2023-08-12,17:00,2023-08-12T17:00:00Z,Grenoble,Paris FC,0:0,2:0,2,0,2,H,63,"63,89"
+france2,Ligue 2,France,2023-2024,2023-08-12,17:00,2023-08-12T17:00:00Z,Guingamp,Dunkerque,0:0,0:1,0,1,1,A,82,82
+france2,Ligue 2,France,2023-2024,2023-08-12,17:00,2023-08-12T17:00:00Z,Angers,Annecy,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2023-2024,2023-08-12,17:00,2023-08-12T17:00:00Z,Auxerre,Amiens,0:0,0:1,0,1,1,A,47,47
+france2,Ligue 2,France,2023-2024,2023-08-12,17:00,2023-08-12T17:00:00Z,Bastia,Valenciennes,1:0,3:0,3,0,3,H,40,"40,77,95"
+france2,Ligue 2,France,2023-2024,2023-08-12,17:00,2023-08-12T17:00:00Z,Caen,Pau FC,2:0,2:0,2,0,2,H,38,"38,48"
+france2,Ligue 2,France,2023-2024,2023-08-12,17:00,2023-08-12T17:00:00Z,Quevilly Rouen,AC Ajaccio,0:1,0:1,0,1,1,A,33,33
+france2,Ligue 2,France,2023-2024,2023-08-14,18:45,2023-08-14T18:45:00Z,Bordeaux,Concarneau,0:0,1:0,1,0,1,H,98,98
+france2,Ligue 2,France,2023-2024,2023-08-19,17:00,2023-08-19T17:00:00Z,St Etienne,Quevilly Rouen,2:0,2:1,2,1,3,H,29,"29,46,54"
+france2,Ligue 2,France,2023-2024,2023-08-19,17:00,2023-08-19T17:00:00Z,Pau FC,Paris FC,1:0,2:0,2,0,2,H,37,"37,63"
+france2,Ligue 2,France,2023-2024,2023-08-19,17:00,2023-08-19T17:00:00Z,Laval,Rodez,0:0,1:0,1,0,1,H,81,81
+france2,Ligue 2,France,2023-2024,2023-08-19,17:00,2023-08-19T17:00:00Z,Grenoble,Troyes,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2023-2024,2023-08-19,17:00,2023-08-19T17:00:00Z,Valenciennes,Guingamp,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2023-2024,2023-08-19,17:00,2023-08-19T17:00:00Z,Concarneau,Caen,0:0,0:2,0,2,2,A,54,"54,92"
+france2,Ligue 2,France,2023-2024,2023-08-19,17:00,2023-08-19T17:00:00Z,Annecy,Dunkerque,0:0,3:0,3,0,3,H,55,"55,59,92"
+france2,Ligue 2,France,2023-2024,2023-08-19,17:00,2023-08-19T17:00:00Z,Amiens,Bastia,1:1,2:1,2,1,3,H,36,"36,44,48"
+france2,Ligue 2,France,2023-2024,2023-08-19,13:00,2023-08-19T13:00:00Z,Angers,Auxerre,1:1,2:2,2,2,4,D,17,"17,46,62,75"
+france2,Ligue 2,France,2023-2024,2023-08-21,18:45,2023-08-21T18:45:00Z,AC Ajaccio,Bordeaux,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2023-2024,2023-08-26,17:00,2023-08-26T17:00:00Z,Dunkerque,Angers,0:0,0:1,0,1,1,A,95,95
+france2,Ligue 2,France,2023-2024,2023-08-26,17:00,2023-08-26T17:00:00Z,Paris FC,Concarneau,1:0,3:0,3,0,3,H,42,"42,75,84"
+france2,Ligue 2,France,2023-2024,2023-08-26,17:00,2023-08-26T17:00:00Z,Rodez,Valenciennes,0:1,0:1,0,1,1,A,6,6
+france2,Ligue 2,France,2023-2024,2023-08-26,17:00,2023-08-26T17:00:00Z,Quevilly Rouen,Laval,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2023-2024,2023-08-26,17:00,2023-08-26T17:00:00Z,Guingamp,Pau FC,2:0,4:0,4,0,4,H,17,"17,38,50,89"
+france2,Ligue 2,France,2023-2024,2023-08-26,17:00,2023-08-26T17:00:00Z,Caen,AC Ajaccio,2:0,3:0,3,0,3,H,36,"36,45,63"
+france2,Ligue 2,France,2023-2024,2023-08-26,13:00,2023-08-26T13:00:00Z,Bordeaux,Amiens,0:0,2:0,2,0,2,H,47,"47,56"
+france2,Ligue 2,France,2023-2024,2023-08-26,17:00,2023-08-26T17:00:00Z,Bastia,Troyes,0:2,3:2,3,2,5,H,9,"9,29,47,70,80"
+france2,Ligue 2,France,2023-2024,2023-08-26,17:00,2023-08-26T17:00:00Z,Auxerre,Grenoble,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2023-2024,2023-08-28,18:45,2023-08-28T18:45:00Z,Annecy,St Etienne,1:0,1:1,1,1,2,D,26,"26,48"
+france2,Ligue 2,France,2023-2024,2023-09-02,17:00,2023-09-02T17:00:00Z,Amiens,Guingamp,1:1,4:1,4,1,5,H,40,"40,42,77,81,91"
+france2,Ligue 2,France,2023-2024,2023-09-02,17:00,2023-09-02T17:00:00Z,Angers,Paris FC,1:0,2:0,2,0,2,H,33,"33,94"
+france2,Ligue 2,France,2023-2024,2023-09-02,17:00,2023-09-02T17:00:00Z,Concarneau,Annecy,0:1,1:1,1,1,2,D,28,"28,66"
+france2,Ligue 2,France,2023-2024,2023-09-02,17:00,2023-09-02T17:00:00Z,Grenoble,Bastia,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2023-2024,2023-09-02,17:00,2023-09-02T17:00:00Z,AC Ajaccio,Dunkerque,0:1,2:2,2,2,4,D,19,"19,50,52,65"
+france2,Ligue 2,France,2023-2024,2023-09-02,13:00,2023-09-02T13:00:00Z,Bordeaux,Auxerre,1:2,2:4,2,4,6,A,26,"26,33,36,56,59,83"
+france2,Ligue 2,France,2023-2024,2023-09-02,17:00,2023-09-02T17:00:00Z,Laval,Caen,0:0,2:1,2,1,3,H,77,"77,92,95"
+france2,Ligue 2,France,2023-2024,2023-09-02,17:00,2023-09-02T17:00:00Z,Pau FC,Rodez,2:0,2:2,2,2,4,D,29,"29,50,63,97"
+france2,Ligue 2,France,2023-2024,2023-09-02,17:00,2023-09-02T17:00:00Z,St Etienne,Valenciennes,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2023-2024,2023-09-02,17:00,2023-09-02T17:00:00Z,Troyes,Quevilly Rouen,0:2,2:2,2,2,4,D,4,"4,29,57,77"
+france2,Ligue 2,France,2023-2024,2023-09-16,13:00,2023-09-16T13:00:00Z,Caen,St Etienne,0:1,1:2,1,2,3,A,30,"30,88,93"
+france2,Ligue 2,France,2023-2024,2023-09-16,17:00,2023-09-16T17:00:00Z,Annecy,Troyes,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2023-2024,2023-09-16,17:00,2023-09-16T17:00:00Z,Auxerre,Pau FC,1:1,2:2,2,2,4,D,13,"13,22,58,84"
+france2,Ligue 2,France,2023-2024,2023-09-16,17:00,2023-09-16T17:00:00Z,Valenciennes,Bordeaux,0:1,1:2,1,2,3,A,37,"37,63,88"
+france2,Ligue 2,France,2023-2024,2023-09-16,17:00,2023-09-16T17:00:00Z,Rodez,Angers,0:1,4:1,4,1,5,H,2,"2,46,49,86,88"
+france2,Ligue 2,France,2023-2024,2023-09-16,17:00,2023-09-16T17:00:00Z,Quevilly Rouen,Concarneau,0:3,2:3,2,3,5,A,28,"28,35,47,83,92"
+france2,Ligue 2,France,2023-2024,2023-09-16,17:00,2023-09-16T17:00:00Z,Paris FC,Amiens,2:0,3:0,3,0,3,H,14,"14,43,62"
+france2,Ligue 2,France,2023-2024,2023-09-16,17:00,2023-09-16T17:00:00Z,Dunkerque,Grenoble,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2023-2024,2023-09-16,17:00,2023-09-16T17:00:00Z,Bastia,Laval,0:1,0:3,0,3,3,A,27,"27,52,55"
+france2,Ligue 2,France,2023-2024,2023-09-18,18:45,2023-09-18T18:45:00Z,Guingamp,AC Ajaccio,2:0,3:0,3,0,3,H,4,"4,32,78"
+france2,Ligue 2,France,2023-2024,2023-09-23,17:00,2023-09-23T17:00:00Z,Angers,Bastia,1:0,2:0,2,0,2,H,29,"29,97"
+france2,Ligue 2,France,2023-2024,2023-09-23,17:00,2023-09-23T17:00:00Z,Amiens,Valenciennes,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2023-2024,2023-09-23,17:00,2023-09-23T17:00:00Z,AC Ajaccio,Paris FC,0:0,2:1,2,1,3,H,56,"56,58,67"
+france2,Ligue 2,France,2023-2024,2023-09-23,13:00,2023-09-23T13:00:00Z,Troyes,Auxerre,0:1,1:2,1,2,3,A,21,"21,75,91"
+france2,Ligue 2,France,2023-2024,2023-09-23,17:00,2023-09-23T17:00:00Z,Pau FC,Annecy,0:2,0:3,0,3,3,A,44,"44,49,59"
+france2,Ligue 2,France,2023-2024,2023-09-23,17:00,2023-09-23T17:00:00Z,Laval,Guingamp,0:0,2:1,2,1,3,H,50,"50,62,89"
+france2,Ligue 2,France,2023-2024,2023-09-23,17:00,2023-09-23T17:00:00Z,Grenoble,Quevilly Rouen,1:1,2:1,2,1,3,H,14,"14,45,54"
+france2,Ligue 2,France,2023-2024,2023-09-23,17:00,2023-09-23T17:00:00Z,Concarneau,St Etienne,0:0,0:1,0,1,1,A,73,73
+france2,Ligue 2,France,2023-2024,2023-09-23,17:00,2023-09-23T17:00:00Z,Dunkerque,Rodez,0:1,1:2,1,2,3,A,16,"16,55,67"
+france2,Ligue 2,France,2023-2024,2023-09-26,18:45,2023-09-26T18:45:00Z,Paris FC,Laval,0:0,0:1,0,1,1,A,56,56
+france2,Ligue 2,France,2023-2024,2023-09-26,18:45,2023-09-26T18:45:00Z,Valenciennes,Concarneau,0:1,0:1,0,1,1,A,31,31
+france2,Ligue 2,France,2023-2024,2023-09-26,18:45,2023-09-26T18:45:00Z,Rodez,Troyes,0:0,2:1,2,1,3,H,52,"52,78,94"
+france2,Ligue 2,France,2023-2024,2023-09-26,18:45,2023-09-26T18:45:00Z,Quevilly Rouen,Angers,0:1,0:1,0,1,1,A,38,38
+france2,Ligue 2,France,2023-2024,2023-09-26,18:45,2023-09-26T18:45:00Z,Guingamp,Bordeaux,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2023-2024,2023-09-26,18:45,2023-09-26T18:45:00Z,Caen,Grenoble,1:0,1:2,1,2,3,A,19,"19,46,49"
+france2,Ligue 2,France,2023-2024,2023-09-26,18:45,2023-09-26T18:45:00Z,Bastia,Pau FC,0:1,1:4,1,4,5,A,26,"26,54,62,79,82"
+france2,Ligue 2,France,2023-2024,2023-09-26,18:45,2023-09-26T18:45:00Z,Auxerre,Annecy,2:0,4:0,4,0,4,H,21,"21,29,85,87"
+france2,Ligue 2,France,2023-2024,2023-09-26,18:45,2023-09-26T18:45:00Z,Amiens,AC Ajaccio,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2023-2024,2023-09-30,17:00,2023-09-30T17:00:00Z,Grenoble,Bordeaux,1:0,2:0,2,0,2,H,15,"15,91"
+france2,Ligue 2,France,2023-2024,2023-09-30,17:00,2023-09-30T17:00:00Z,Caen,Guingamp,0:0,0:1,0,1,1,A,77,77
+france2,Ligue 2,France,2023-2024,2023-09-30,13:00,2023-09-30T13:00:00Z,Troyes,St Etienne,0:0,0:1,0,1,1,A,93,93
+france2,Ligue 2,France,2023-2024,2023-09-30,17:00,2023-09-30T17:00:00Z,Pau FC,Amiens,1:0,1:0,1,0,1,H,21,21
+france2,Ligue 2,France,2023-2024,2023-09-30,17:00,2023-09-30T17:00:00Z,Laval,Valenciennes,0:0,1:0,1,0,1,H,79,79
+france2,Ligue 2,France,2023-2024,2023-09-30,17:00,2023-09-30T17:00:00Z,Dunkerque,Quevilly Rouen,0:0,0:1,0,1,1,A,50,50
+france2,Ligue 2,France,2023-2024,2023-09-30,17:00,2023-09-30T17:00:00Z,Auxerre,Rodez,1:0,3:1,3,1,4,H,33,"33,72,95,95"
+france2,Ligue 2,France,2023-2024,2023-09-30,17:00,2023-09-30T17:00:00Z,Angers,Concarneau,0:0,2:0,2,0,2,H,77,"77,96"
+france2,Ligue 2,France,2023-2024,2023-09-30,17:00,2023-09-30T17:00:00Z,Annecy,Paris FC,1:0,2:2,2,2,4,D,18,"18,46,51,62"
+france2,Ligue 2,France,2023-2024,2023-10-02,18:45,2023-10-02T18:45:00Z,AC Ajaccio,Bastia,0:0,2:0,2,0,2,H,59,"59,89"
+france2,Ligue 2,France,2023-2024,2023-10-03,16:45,2023-10-03T16:45:00Z,Bordeaux,Caen,1:1,1:1,1,1,2,D,15,"15,34"
+france2,Ligue 2,France,2023-2024,2023-10-04,16:45,2023-10-04T16:45:00Z,St Etienne,Dunkerque,0:0,2:0,2,0,2,H,83,"83,86"
+france2,Ligue 2,France,2023-2024,2023-10-07,17:00,2023-10-07T17:00:00Z,Guingamp,Grenoble,2:1,2:2,2,2,4,D,2,"2,23,47,72"
+france2,Ligue 2,France,2023-2024,2023-10-07,17:00,2023-10-07T17:00:00Z,Valenciennes,Troyes,0:1,1:1,1,1,2,D,12,"12,92"
+france2,Ligue 2,France,2023-2024,2023-10-07,17:00,2023-10-07T17:00:00Z,St Etienne,AC Ajaccio,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2023-2024,2023-10-07,17:00,2023-10-07T17:00:00Z,Rodez,Caen,2:3,5:3,5,3,8,H,4,"4,13,42,46,49,71,76,92"
+france2,Ligue 2,France,2023-2024,2023-10-07,17:00,2023-10-07T17:00:00Z,Quevilly Rouen,Pau FC,1:1,2:2,2,2,4,D,9,"9,38,67,85"
+france2,Ligue 2,France,2023-2024,2023-10-07,17:00,2023-10-07T17:00:00Z,Concarneau,Dunkerque,1:2,4:3,4,3,7,H,8,"8,23,41,63,66,78,94"
+france2,Ligue 2,France,2023-2024,2023-10-07,13:00,2023-10-07T13:00:00Z,Bordeaux,Laval,0:1,0:1,0,1,1,A,33,33
+france2,Ligue 2,France,2023-2024,2023-10-07,17:00,2023-10-07T17:00:00Z,Bastia,Annecy,0:0,2:1,2,1,3,H,59,"59,70,89"
+france2,Ligue 2,France,2023-2024,2023-10-07,17:00,2023-10-07T17:00:00Z,Amiens,Angers,1:2,1:4,1,4,5,A,14,"14,22,50,71,97"
+france2,Ligue 2,France,2023-2024,2023-10-07,17:00,2023-10-07T17:00:00Z,Paris FC,Auxerre,0:1,0:2,0,2,2,A,22,"22,70"
+france2,Ligue 2,France,2023-2024,2023-10-21,13:00,2023-10-21T13:00:00Z,Caen,Auxerre,0:1,1:1,1,1,2,D,6,"6,52"
+france2,Ligue 2,France,2023-2024,2023-10-21,17:00,2023-10-21T17:00:00Z,Angers,Bordeaux,1:0,2:0,2,0,2,H,33,"33,60"
+france2,Ligue 2,France,2023-2024,2023-10-21,17:00,2023-10-21T17:00:00Z,AC Ajaccio,Pau FC,0:0,2:0,2,0,2,H,52,"52,63"
+france2,Ligue 2,France,2023-2024,2023-10-21,17:00,2023-10-21T17:00:00Z,Annecy,Amiens,1:1,1:1,1,1,2,D,7,"7,39"
+france2,Ligue 2,France,2023-2024,2023-10-21,17:00,2023-10-21T17:00:00Z,Troyes,Concarneau,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2023-2024,2023-10-21,17:00,2023-10-21T17:00:00Z,Rodez,Bastia,0:1,1:1,1,1,2,D,3,"3,67"
+france2,Ligue 2,France,2023-2024,2023-10-21,17:00,2023-10-21T17:00:00Z,Guingamp,Quevilly Rouen,1:1,2:2,2,2,4,D,14,"14,16,80,94"
+france2,Ligue 2,France,2023-2024,2023-10-21,17:00,2023-10-21T17:00:00Z,Grenoble,Valenciennes,2:1,3:3,3,3,6,D,13,"13,24,33,58,78,91"
+france2,Ligue 2,France,2023-2024,2023-10-21,17:00,2023-10-21T17:00:00Z,Dunkerque,Paris FC,0:1,1:3,1,3,4,A,10,"10,64,72,77"
+france2,Ligue 2,France,2023-2024,2023-10-23,18:45,2023-10-23T18:45:00Z,Laval,St Etienne,0:1,0:1,0,1,1,A,13,13
+france2,Ligue 2,France,2023-2024,2023-10-28,13:00,2023-10-28T13:00:00Z,Bordeaux,Rodez,2:1,2:2,2,2,4,D,13,"13,18,33,79"
+france2,Ligue 2,France,2023-2024,2023-10-28,17:00,2023-10-28T17:00:00Z,Amiens,Laval,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2023-2024,2023-10-28,17:00,2023-10-28T17:00:00Z,Auxerre,Dunkerque,0:0,0:1,0,1,1,A,96,96
+france2,Ligue 2,France,2023-2024,2023-10-28,17:00,2023-10-28T17:00:00Z,Bastia,Guingamp,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2023-2024,2023-10-28,17:00,2023-10-28T17:00:00Z,Valenciennes,Caen,2:0,2:2,2,2,4,D,8,"8,29,87,91"
+france2,Ligue 2,France,2023-2024,2023-10-28,17:00,2023-10-28T17:00:00Z,Quevilly Rouen,Annecy,1:1,1:2,1,2,3,A,17,"17,23,49"
+france2,Ligue 2,France,2023-2024,2023-10-28,17:00,2023-10-28T17:00:00Z,Pau FC,Grenoble,1:1,3:2,3,2,5,H,9,"9,23,59,82,91"
+france2,Ligue 2,France,2023-2024,2023-10-28,17:00,2023-10-28T17:00:00Z,Paris FC,Troyes,0:0,2:2,2,2,4,D,56,"56,60,72,86"
+france2,Ligue 2,France,2023-2024,2023-10-28,17:00,2023-10-28T17:00:00Z,Concarneau,AC Ajaccio,0:0,2:1,2,1,3,H,68,"68,76,84"
+france2,Ligue 2,France,2023-2024,2023-10-30,19:45,2023-10-30T19:45:00Z,St Etienne,Angers,0:0,2:0,2,0,2,H,51,"51,59"
+france2,Ligue 2,France,2023-2024,2023-11-04,18:00,2023-11-04T18:00:00Z,Angers,Valenciennes,2:0,2:0,2,0,2,H,14,"14,29"
+france2,Ligue 2,France,2023-2024,2023-11-04,18:00,2023-11-04T18:00:00Z,Troyes,Caen,1:0,2:1,2,1,3,H,17,"17,61,64"
+france2,Ligue 2,France,2023-2024,2023-11-04,14:00,2023-11-04T14:00:00Z,St Etienne,Paris FC,0:0,0:1,0,1,1,A,72,72
+france2,Ligue 2,France,2023-2024,2023-11-04,18:00,2023-11-04T18:00:00Z,Quevilly Rouen,Rodez,2:1,3:1,3,1,4,H,22,"22,27,40,71"
+france2,Ligue 2,France,2023-2024,2023-11-04,18:00,2023-11-04T18:00:00Z,Grenoble,AC Ajaccio,0:2,0:3,0,3,3,A,3,"3,26,52"
+france2,Ligue 2,France,2023-2024,2023-11-04,18:00,2023-11-04T18:00:00Z,Dunkerque,Amiens,0:1,0:1,0,1,1,A,7,7
+france2,Ligue 2,France,2023-2024,2023-11-04,18:00,2023-11-04T18:00:00Z,Annecy,Laval,1:1,1:3,1,3,4,A,8,"8,27,56,77"
+france2,Ligue 2,France,2023-2024,2023-11-04,18:00,2023-11-04T18:00:00Z,Bastia,Bordeaux,2:0,3:1,3,1,4,H,9,"9,18,68,78"
+france2,Ligue 2,France,2023-2024,2023-11-06,19:45,2023-11-06T19:45:00Z,Guingamp,Auxerre,0:0,2:1,2,1,3,H,51,"51,72,80"
+france2,Ligue 2,France,2023-2024,2023-11-11,18:00,2023-11-11T18:00:00Z,AC Ajaccio,Troyes,1:0,1:0,1,0,1,H,22,22
+france2,Ligue 2,France,2023-2024,2023-11-11,18:00,2023-11-11T18:00:00Z,Valenciennes,Dunkerque,0:0,0:1,0,1,1,A,88,88
+france2,Ligue 2,France,2023-2024,2023-11-11,18:00,2023-11-11T18:00:00Z,Rodez,Guingamp,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2023-2024,2023-11-11,18:00,2023-11-11T18:00:00Z,Pau FC,Angers,2:1,4:4,4,4,8,D,2,"2,20,30,47,58,62,88,95"
+france2,Ligue 2,France,2023-2024,2023-11-11,18:00,2023-11-11T18:00:00Z,Paris FC,Bastia,1:0,1:0,1,0,1,H,48,48
+france2,Ligue 2,France,2023-2024,2023-11-11,18:00,2023-11-11T18:00:00Z,Laval,Concarneau,0:1,0:3,0,3,3,A,21,"21,53,93"
+france2,Ligue 2,France,2023-2024,2023-11-11,18:00,2023-11-11T18:00:00Z,Amiens,Grenoble,1:1,1:2,1,2,3,A,26,"26,36,88"
+france2,Ligue 2,France,2023-2024,2023-11-11,18:00,2023-11-11T18:00:00Z,Caen,Quevilly Rouen,2:2,3:3,3,3,6,D,12,"12,20,22,43,58,96"
+france2,Ligue 2,France,2023-2024,2023-11-11,18:00,2023-11-11T18:00:00Z,Auxerre,St Etienne,3:1,5:2,5,2,7,H,3,"3,21,31,36,66,80,82"
+france2,Ligue 2,France,2023-2024,2023-11-11,14:00,2023-11-11T14:00:00Z,Bordeaux,Annecy,2:1,3:1,3,1,4,H,15,"15,30,46,58"
+france2,Ligue 2,France,2023-2024,2023-11-25,18:00,2023-11-25T18:00:00Z,Annecy,AC Ajaccio,1:0,2:0,2,0,2,H,48,"48,92"
+france2,Ligue 2,France,2023-2024,2023-11-25,18:00,2023-11-25T18:00:00Z,Bastia,Auxerre,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2023-2024,2023-11-25,18:00,2023-11-25T18:00:00Z,Amiens,Concarneau,1:1,1:1,1,1,2,D,9,"9,37"
+france2,Ligue 2,France,2023-2024,2023-11-25,18:00,2023-11-25T18:00:00Z,Troyes,Guingamp,0:1,0:1,0,1,1,A,45,45
+france2,Ligue 2,France,2023-2024,2023-11-25,14:00,2023-11-25T14:00:00Z,St Etienne,Pau FC,1:0,1:2,1,2,3,A,9,"9,75,78"
+france2,Ligue 2,France,2023-2024,2023-11-25,18:00,2023-11-25T18:00:00Z,Quevilly Rouen,Valenciennes,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2023-2024,2023-11-25,18:00,2023-11-25T18:00:00Z,Paris FC,Bordeaux,1:1,1:2,1,2,3,A,7,"7,12,93"
+france2,Ligue 2,France,2023-2024,2023-11-25,18:00,2023-11-25T18:00:00Z,Grenoble,Rodez,1:1,2:1,2,1,3,H,43,"43,47,84"
+france2,Ligue 2,France,2023-2024,2023-11-25,18:00,2023-11-25T18:00:00Z,Dunkerque,Laval,0:2,0:2,0,2,2,A,15,"15,33"
+france2,Ligue 2,France,2023-2024,2023-11-27,19:45,2023-11-27T19:45:00Z,Angers,Caen,1:0,3:0,3,0,3,H,29,"29,87,94"
+france2,Ligue 2,France,2023-2024,2023-11-28,18:00,2023-11-28T18:00:00Z,Concarneau,Pau FC,0:1,1:2,1,2,3,A,30,"30,46,62"
+france2,Ligue 2,France,2023-2024,2023-12-02,18:00,2023-12-02T18:00:00Z,Valenciennes,Annecy,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2023-2024,2023-12-02,18:00,2023-12-02T18:00:00Z,Amiens,St Etienne,1:0,1:0,1,0,1,H,45,45
+france2,Ligue 2,France,2023-2024,2023-12-02,18:00,2023-12-02T18:00:00Z,Auxerre,Quevilly Rouen,1:2,3:2,3,2,5,H,35,"35,40,46,55,65"
+france2,Ligue 2,France,2023-2024,2023-12-02,18:00,2023-12-02T18:00:00Z,AC Ajaccio,Angers,1:1,1:1,1,1,2,D,28,"28,42"
+france2,Ligue 2,France,2023-2024,2023-12-02,18:00,2023-12-02T18:00:00Z,Laval,Grenoble,0:0,1:1,1,1,2,D,59,"59,80"
+france2,Ligue 2,France,2023-2024,2023-12-02,18:00,2023-12-02T18:00:00Z,Guingamp,Paris FC,0:0,0:1,0,1,1,A,70,70
+france2,Ligue 2,France,2023-2024,2023-12-02,18:00,2023-12-02T18:00:00Z,Rodez,Concarneau,1:0,2:0,2,0,2,H,15,"15,62"
+france2,Ligue 2,France,2023-2024,2023-12-02,14:00,2023-12-02T14:00:00Z,Bordeaux,Troyes,0:1,0:1,0,1,1,A,34,34
+france2,Ligue 2,France,2023-2024,2023-12-02,18:00,2023-12-02T18:00:00Z,Caen,Bastia,0:0,1:0,1,0,1,H,88,88
+france2,Ligue 2,France,2023-2024,2023-12-02,18:00,2023-12-02T18:00:00Z,Pau FC,Dunkerque,1:0,1:1,1,1,2,D,5,"5,50"
+france2,Ligue 2,France,2023-2024,2023-12-05,19:45,2023-12-05T19:45:00Z,Concarneau,Auxerre,0:2,1:2,1,2,3,A,16,"16,38,89"
+france2,Ligue 2,France,2023-2024,2023-12-05,19:45,2023-12-05T19:45:00Z,AC Ajaccio,Laval,0:0,2:0,2,0,2,H,60,"60,95"
+france2,Ligue 2,France,2023-2024,2023-12-05,19:45,2023-12-05T19:45:00Z,Angers,Grenoble,1:0,1:0,1,0,1,H,34,34
+france2,Ligue 2,France,2023-2024,2023-12-05,19:45,2023-12-05T19:45:00Z,Dunkerque,Bastia,0:2,0:5,0,5,5,A,2,"2,13,68,89,92"
+france2,Ligue 2,France,2023-2024,2023-12-05,19:45,2023-12-05T19:45:00Z,Paris FC,Rodez,2:0,2:0,2,0,2,H,1,"1,23"
+france2,Ligue 2,France,2023-2024,2023-12-05,19:45,2023-12-05T19:45:00Z,Pau FC,Valenciennes,1:0,3:1,3,1,4,H,48,"48,48,72,90"
+france2,Ligue 2,France,2023-2024,2023-12-05,19:45,2023-12-05T19:45:00Z,Quevilly Rouen,Bordeaux,2:0,3:2,3,2,5,H,15,"15,19,55,78,88"
+france2,Ligue 2,France,2023-2024,2023-12-05,19:45,2023-12-05T19:45:00Z,St Etienne,Guingamp,1:1,1:3,1,3,4,A,21,"21,42,55,87"
+france2,Ligue 2,France,2023-2024,2023-12-05,19:45,2023-12-05T19:45:00Z,Troyes,Amiens,2:0,2:0,2,0,2,H,21,"21,40"
+france2,Ligue 2,France,2023-2024,2023-12-06,18:00,2023-12-06T18:00:00Z,Annecy,Caen,1:0,1:2,1,2,3,A,20,"20,77,80"
+france2,Ligue 2,France,2023-2024,2023-12-16,14:00,2023-12-16T14:00:00Z,Bordeaux,St Etienne,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2023-2024,2023-12-16,18:00,2023-12-16T18:00:00Z,Troyes,Angers,1:3,1:4,1,4,5,A,8,"8,31,33,34,55"
+france2,Ligue 2,France,2023-2024,2023-12-16,18:00,2023-12-16T18:00:00Z,Caen,Dunkerque,1:0,1:0,1,0,1,H,8,8
+france2,Ligue 2,France,2023-2024,2023-12-16,18:00,2023-12-16T18:00:00Z,Bastia,Quevilly Rouen,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2023-2024,2023-12-16,14:00,2023-12-16T14:00:00Z,Auxerre,AC Ajaccio,2:0,2:0,2,0,2,H,18,"18,29"
+france2,Ligue 2,France,2023-2024,2023-12-16,18:00,2023-12-16T18:00:00Z,Grenoble,Annecy,0:0,1:0,1,0,1,H,80,80
+france2,Ligue 2,France,2023-2024,2023-12-16,18:00,2023-12-16T18:00:00Z,Rodez,Amiens,0:1,2:2,2,2,4,D,26,"26,48,57,73"
+france2,Ligue 2,France,2023-2024,2023-12-16,18:00,2023-12-16T18:00:00Z,Guingamp,Concarneau,0:0,0:1,0,1,1,A,70,70
+france2,Ligue 2,France,2023-2024,2023-12-16,18:00,2023-12-16T18:00:00Z,Laval,Pau FC,0:0,1:1,1,1,2,D,51,"51,64"
+france2,Ligue 2,France,2023-2024,2023-12-16,18:00,2023-12-16T18:00:00Z,Valenciennes,Paris FC,0:1,0:1,0,1,1,A,38,38
+france2,Ligue 2,France,2023-2024,2023-12-19,19:45,2023-12-19T19:45:00Z,Pau FC,Troyes,0:0,1:1,1,1,2,D,56,"56,88"
+france2,Ligue 2,France,2023-2024,2023-12-19,19:45,2023-12-19T19:45:00Z,Paris FC,Quevilly Rouen,1:1,2:2,2,2,4,D,19,"19,24,47,67"
+france2,Ligue 2,France,2023-2024,2023-12-19,19:45,2023-12-19T19:45:00Z,Laval,Auxerre,1:1,1:3,1,3,4,A,28,"28,32,59,69"
+france2,Ligue 2,France,2023-2024,2023-12-19,19:45,2023-12-19T19:45:00Z,Concarneau,Grenoble,0:1,0:3,0,3,3,A,37,"37,46,85"
+france2,Ligue 2,France,2023-2024,2023-12-19,19:45,2023-12-19T19:45:00Z,Angers,Guingamp,1:0,1:0,1,0,1,H,24,24
+france2,Ligue 2,France,2023-2024,2023-12-19,19:45,2023-12-19T19:45:00Z,Amiens,Caen,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2023-2024,2023-12-19,19:45,2023-12-19T19:45:00Z,AC Ajaccio,Valenciennes,2:1,2:1,2,1,3,H,8,"8,31,42"
+france2,Ligue 2,France,2023-2024,2023-12-19,19:45,2023-12-19T19:45:00Z,Annecy,Rodez,0:1,1:2,1,2,3,A,8,"8,55,66"
+france2,Ligue 2,France,2023-2024,2023-12-19,19:45,2023-12-19T19:45:00Z,Dunkerque,Bordeaux,0:1,0:2,0,2,2,A,4,"4,70"
+france2,Ligue 2,France,2023-2024,2023-12-19,19:45,2023-12-19T19:45:00Z,St Etienne,Bastia,2:0,3:2,3,2,5,H,5,"5,9,63,71,76"
+france2,Ligue 2,France,2023-2024,2024-01-13,18:00,2024-01-13T18:00:00Z,Rodez,Pau FC,0:0,2:1,2,1,3,H,53,"53,88,95"
+france2,Ligue 2,France,2023-2024,2024-01-13,18:00,2024-01-13T18:00:00Z,Quevilly Rouen,Guingamp,0:0,0:1,0,1,1,A,89,89
+france2,Ligue 2,France,2023-2024,2024-01-13,18:00,2024-01-13T18:00:00Z,Paris FC,Annecy,0:0,2:1,2,1,3,H,51,"51,76,80"
+france2,Ligue 2,France,2023-2024,2024-01-13,18:00,2024-01-13T18:00:00Z,Grenoble,Dunkerque,1:0,2:2,2,2,4,D,28,"28,64,77,81"
+france2,Ligue 2,France,2023-2024,2024-01-13,18:00,2024-01-13T18:00:00Z,Caen,Concarneau,0:0,1:0,1,0,1,H,72,72
+france2,Ligue 2,France,2023-2024,2024-01-13,18:00,2024-01-13T18:00:00Z,Bastia,Angers,1:0,2:0,2,0,2,H,29,"29,60"
+france2,Ligue 2,France,2023-2024,2024-01-13,18:00,2024-01-13T18:00:00Z,Valenciennes,Amiens,0:1,0:1,0,1,1,A,10,10
+france2,Ligue 2,France,2023-2024,2024-01-13,18:00,2024-01-13T18:00:00Z,Troyes,AC Ajaccio,1:1,3:1,3,1,4,H,33,"33,41,47,71"
+france2,Ligue 2,France,2023-2024,2024-01-13,14:00,2024-01-13T14:00:00Z,St Etienne,Laval,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2023-2024,2024-01-15,19:45,2024-01-15T19:45:00Z,Auxerre,Bordeaux,1:1,3:1,3,1,4,H,25,"25,45,47,88"
+france2,Ligue 2,France,2023-2024,2024-01-23,19:45,2024-01-23T19:45:00Z,Concarneau,Troyes,0:0,1:0,1,0,1,H,60,60
+france2,Ligue 2,France,2023-2024,2024-01-23,19:45,2024-01-23T19:45:00Z,Bordeaux,Valenciennes,0:0,3:1,3,1,4,H,57,"57,66,80,86"
+france2,Ligue 2,France,2023-2024,2024-01-23,19:45,2024-01-23T19:45:00Z,Amiens,Annecy,0:0,1:0,1,0,1,H,71,71
+france2,Ligue 2,France,2023-2024,2024-01-23,19:45,2024-01-23T19:45:00Z,Bastia,Caen,1:0,1:2,1,2,3,A,33,"33,60,83"
+france2,Ligue 2,France,2023-2024,2024-01-23,19:45,2024-01-23T19:45:00Z,Angers,Quevilly Rouen,2:1,3:2,3,2,5,H,19,"19,25,41,67,93"
+france2,Ligue 2,France,2023-2024,2024-01-23,19:45,2024-01-23T19:45:00Z,Grenoble,Auxerre,1:1,1:1,1,1,2,D,3,"3,7"
+france2,Ligue 2,France,2023-2024,2024-01-23,19:45,2024-01-23T19:45:00Z,Pau FC,St Etienne,0:1,0:1,0,1,1,A,38,38
+france2,Ligue 2,France,2023-2024,2024-01-23,19:45,2024-01-23T19:45:00Z,Laval,Paris FC,1:0,1:1,1,1,2,D,6,"6,46"
+france2,Ligue 2,France,2023-2024,2024-01-23,19:45,2024-01-23T19:45:00Z,Dunkerque,AC Ajaccio,1:0,2:0,2,0,2,H,45,"45,52"
+france2,Ligue 2,France,2023-2024,2024-01-23,19:45,2024-01-23T19:45:00Z,Guingamp,Rodez,3:3,3:3,3,3,6,D,1,"1,3,8,26,31,47"
+france2,Ligue 2,France,2023-2024,2024-01-27,18:00,2024-01-27T18:00:00Z,Valenciennes,Bastia,1:1,3:1,3,1,4,H,8,"8,27,53,61"
+france2,Ligue 2,France,2023-2024,2024-01-27,14:00,2024-01-27T14:00:00Z,St Etienne,Amiens,0:1,0:1,0,1,1,A,41,41
+france2,Ligue 2,France,2023-2024,2024-01-27,18:00,2024-01-27T18:00:00Z,Rodez,Laval,0:0,1:2,1,2,3,A,59,"59,66,96"
+france2,Ligue 2,France,2023-2024,2024-01-27,18:00,2024-01-27T18:00:00Z,Quevilly Rouen,Grenoble,0:0,1:1,1,1,2,D,61,"61,69"
+france2,Ligue 2,France,2023-2024,2024-01-27,18:00,2024-01-27T18:00:00Z,Paris FC,Dunkerque,0:1,1:2,1,2,3,A,41,"41,56,67"
+france2,Ligue 2,France,2023-2024,2024-01-27,18:00,2024-01-27T18:00:00Z,Caen,Troyes,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2023-2024,2024-01-27,18:00,2024-01-27T18:00:00Z,Auxerre,Guingamp,1:1,1:1,1,1,2,D,11,"11,36"
+france2,Ligue 2,France,2023-2024,2024-01-27,18:00,2024-01-27T18:00:00Z,Annecy,Pau FC,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2023-2024,2024-01-27,18:00,2024-01-27T18:00:00Z,AC Ajaccio,Concarneau,1:0,1:0,1,0,1,H,42,42
+france2,Ligue 2,France,2023-2024,2024-01-29,19:45,2024-01-29T19:45:00Z,Bordeaux,Angers,0:0,1:0,1,0,1,H,70,70
+france2,Ligue 2,France,2023-2024,2024-02-03,18:00,2024-02-03T18:00:00Z,Amiens,Paris FC,0:0,1:1,1,1,2,D,55,"55,96"
+france2,Ligue 2,France,2023-2024,2024-02-03,18:00,2024-02-03T18:00:00Z,Angers,Rodez,1:1,2:1,2,1,3,H,4,"4,47,52"
+france2,Ligue 2,France,2023-2024,2024-02-03,18:00,2024-02-03T18:00:00Z,Troyes,Bordeaux,0:0,2:1,2,1,3,H,65,"65,90,93"
+france2,Ligue 2,France,2023-2024,2024-02-03,14:00,2024-02-03T14:00:00Z,Dunkerque,St Etienne,0:0,1:0,1,0,1,H,81,81
+france2,Ligue 2,France,2023-2024,2024-02-03,18:00,2024-02-03T18:00:00Z,Grenoble,Caen,2:0,5:1,5,1,6,H,36,"36,47,55,66,89,95"
+france2,Ligue 2,France,2023-2024,2024-02-03,18:00,2024-02-03T18:00:00Z,Guingamp,Annecy,1:2,1:4,1,4,5,A,18,"18,31,42,74,87"
+france2,Ligue 2,France,2023-2024,2024-02-03,18:00,2024-02-03T18:00:00Z,Laval,Quevilly Rouen,0:2,2:4,2,4,6,A,4,"4,20,59,66,86,95"
+france2,Ligue 2,France,2023-2024,2024-02-03,18:00,2024-02-03T18:00:00Z,Pau FC,Auxerre,1:1,2:2,2,2,4,D,2,"2,40,49,64"
+france2,Ligue 2,France,2023-2024,2024-02-03,18:00,2024-02-03T18:00:00Z,Concarneau,Valenciennes,0:0,1:0,1,0,1,H,63,63
+france2,Ligue 2,France,2023-2024,2024-02-05,19:45,2024-02-05T19:45:00Z,Bastia,AC Ajaccio,0:0,1:0,1,0,1,H,54,54
+france2,Ligue 2,France,2023-2024,2024-02-10,18:00,2024-02-10T18:00:00Z,Annecy,Concarneau,0:0,0:3,0,3,3,A,76,"76,86,87"
+france2,Ligue 2,France,2023-2024,2024-02-10,18:00,2024-02-10T18:00:00Z,Caen,Amiens,0:0,2:0,2,0,2,H,81,"81,84"
+france2,Ligue 2,France,2023-2024,2024-02-10,18:00,2024-02-10T18:00:00Z,Valenciennes,Laval,0:0,1:1,1,1,2,D,47,"47,70"
+france2,Ligue 2,France,2023-2024,2024-02-10,18:00,2024-02-10T18:00:00Z,Rodez,Dunkerque,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2023-2024,2024-02-10,18:00,2024-02-10T18:00:00Z,Quevilly Rouen,Bastia,0:1,0:1,0,1,1,A,23,23
+france2,Ligue 2,France,2023-2024,2024-02-10,18:00,2024-02-10T18:00:00Z,Paris FC,Pau FC,0:0,1:1,1,1,2,D,53,"53,95"
+france2,Ligue 2,France,2023-2024,2024-02-10,18:00,2024-02-10T18:00:00Z,Bordeaux,Grenoble,1:0,1:0,1,0,1,H,4,4
+france2,Ligue 2,France,2023-2024,2024-02-10,14:00,2024-02-10T14:00:00Z,Auxerre,Angers,0:0,1:0,1,0,1,H,91,91
+france2,Ligue 2,France,2023-2024,2024-02-10,18:00,2024-02-10T18:00:00Z,AC Ajaccio,Guingamp,1:0,3:0,3,0,3,H,27,"27,65,76"
+france2,Ligue 2,France,2023-2024,2024-02-12,19:45,2024-02-12T19:45:00Z,St Etienne,Troyes,2:0,5:0,5,0,5,H,16,"16,38,51,63,78"
+france2,Ligue 2,France,2023-2024,2024-02-17,18:00,2024-02-17T18:00:00Z,Bastia,Rodez,0:1,0:2,0,2,2,A,35,"35,55"
+france2,Ligue 2,France,2023-2024,2024-02-17,18:00,2024-02-17T18:00:00Z,Troyes,Grenoble,1:0,3:1,3,1,4,H,31,"31,57,72,76"
+france2,Ligue 2,France,2023-2024,2024-02-17,18:00,2024-02-17T18:00:00Z,Pau FC,Quevilly Rouen,0:2,0:2,0,2,2,A,5,"5,24"
+france2,Ligue 2,France,2023-2024,2024-02-17,18:00,2024-02-17T18:00:00Z,Laval,AC Ajaccio,1:0,1:1,1,1,2,D,32,"32,61"
+france2,Ligue 2,France,2023-2024,2024-02-17,18:00,2024-02-17T18:00:00Z,Concarneau,Paris FC,1:0,2:2,2,2,4,D,24,"24,49,59,80"
+france2,Ligue 2,France,2023-2024,2024-02-17,18:00,2024-02-17T18:00:00Z,Annecy,Auxerre,0:1,0:2,0,2,2,A,12,"12,82"
+france2,Ligue 2,France,2023-2024,2024-02-17,14:00,2024-02-17T14:00:00Z,Angers,St Etienne,0:2,0:3,0,3,3,A,42,"42,44,64"
+france2,Ligue 2,France,2023-2024,2024-02-17,18:00,2024-02-17T18:00:00Z,Guingamp,Caen,1:0,1:0,1,0,1,H,4,4
+france2,Ligue 2,France,2023-2024,2024-02-17,18:00,2024-02-17T18:00:00Z,Dunkerque,Valenciennes,1:1,2:1,2,1,3,H,10,"10,30,94"
+france2,Ligue 2,France,2023-2024,2024-02-19,19:45,2024-02-19T19:45:00Z,Amiens,Bordeaux,1:0,1:1,1,1,2,D,31,"31,93"
+france2,Ligue 2,France,2023-2024,2024-02-24,18:00,2024-02-24T18:00:00Z,Quevilly Rouen,Paris FC,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2023-2024,2024-02-24,18:00,2024-02-24T18:00:00Z,Concarneau,Laval,0:1,1:3,1,3,4,A,2,"2,56,82,85"
+france2,Ligue 2,France,2023-2024,2024-02-24,18:00,2024-02-24T18:00:00Z,Bordeaux,Guingamp,1:0,1:0,1,0,1,H,40,40
+france2,Ligue 2,France,2023-2024,2024-02-24,18:00,2024-02-24T18:00:00Z,Auxerre,Bastia,1:0,1:1,1,1,2,D,38,"38,89"
+france2,Ligue 2,France,2023-2024,2024-02-24,18:00,2024-02-24T18:00:00Z,AC Ajaccio,Amiens,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2023-2024,2024-02-24,18:00,2024-02-24T18:00:00Z,Troyes,Dunkerque,1:1,1:2,1,2,3,A,18,"18,34,81"
+france2,Ligue 2,France,2023-2024,2024-02-24,18:00,2024-02-24T18:00:00Z,Grenoble,Pau FC,0:1,0:1,0,1,1,A,5,5
+france2,Ligue 2,France,2023-2024,2024-02-24,14:00,2024-02-24T14:00:00Z,St Etienne,Annecy,2:0,2:1,2,1,3,H,10,"10,41,87"
+france2,Ligue 2,France,2023-2024,2024-02-24,18:00,2024-02-24T18:00:00Z,Valenciennes,Rodez,0:1,0:2,0,2,2,A,43,"43,84"
+france2,Ligue 2,France,2023-2024,2024-02-26,19:45,2024-02-26T19:45:00Z,Caen,Angers,1:0,2:0,2,0,2,H,13,"13,58"
+france2,Ligue 2,France,2023-2024,2024-03-02,18:00,2024-03-02T18:00:00Z,Guingamp,Troyes,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2023-2024,2024-03-02,18:00,2024-03-02T18:00:00Z,Laval,Amiens,1:0,1:1,1,1,2,D,38,"38,86"
+france2,Ligue 2,France,2023-2024,2024-03-02,18:00,2024-03-02T18:00:00Z,Dunkerque,Concarneau,1:1,2:2,2,2,4,D,18,"18,35,62,97"
+france2,Ligue 2,France,2023-2024,2024-03-02,18:00,2024-03-02T18:00:00Z,Pau FC,Caen,0:1,2:3,2,3,5,A,31,"31,69,77,85,91"
+france2,Ligue 2,France,2023-2024,2024-03-02,18:00,2024-03-02T18:00:00Z,Rodez,Bordeaux,2:1,2:2,2,2,4,D,18,"18,26,47,94"
+france2,Ligue 2,France,2023-2024,2024-03-02,18:00,2024-03-02T18:00:00Z,Annecy,Quevilly Rouen,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2023-2024,2024-03-02,18:00,2024-03-02T18:00:00Z,Bastia,Grenoble,1:0,1:0,1,0,1,H,36,36
+france2,Ligue 2,France,2023-2024,2024-03-02,14:00,2024-03-02T14:00:00Z,Paris FC,St Etienne,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2023-2024,2024-03-02,18:00,2024-03-02T18:00:00Z,Auxerre,Valenciennes,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2023-2024,2024-03-04,19:45,2024-03-04T19:45:00Z,Angers,AC Ajaccio,1:1,3:1,3,1,4,H,28,"28,38,87,94"
+france2,Ligue 2,France,2023-2024,2024-03-09,18:00,2024-03-09T18:00:00Z,Dunkerque,Pau FC,0:0,1:0,1,0,1,H,79,79
+france2,Ligue 2,France,2023-2024,2024-03-09,18:00,2024-03-09T18:00:00Z,Valenciennes,Angers,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2023-2024,2024-03-09,14:00,2024-03-09T14:00:00Z,St Etienne,Auxerre,0:0,1:0,1,0,1,H,55,55
+france2,Ligue 2,France,2023-2024,2024-03-09,18:00,2024-03-09T18:00:00Z,Concarneau,Guingamp,0:1,2:3,2,3,5,A,1,"1,58,66,86,91"
+france2,Ligue 2,France,2023-2024,2024-03-09,18:00,2024-03-09T18:00:00Z,Caen,Paris FC,0:0,0:1,0,1,1,A,85,85
+france2,Ligue 2,France,2023-2024,2024-03-09,18:00,2024-03-09T18:00:00Z,Bordeaux,Quevilly Rouen,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2023-2024,2024-03-09,18:00,2024-03-09T18:00:00Z,Amiens,Rodez,1:1,1:1,1,1,2,D,35,"35,43"
+france2,Ligue 2,France,2023-2024,2024-03-09,18:00,2024-03-09T18:00:00Z,AC Ajaccio,Annecy,1:1,1:3,1,3,4,A,47,"47,51,54,62"
+france2,Ligue 2,France,2023-2024,2024-03-09,18:00,2024-03-09T18:00:00Z,Troyes,Bastia,1:0,2:0,2,0,2,H,10,"10,89"
+france2,Ligue 2,France,2023-2024,2024-03-11,19:45,2024-03-11T19:45:00Z,Grenoble,Laval,0:1,0:2,0,2,2,A,31,"31,73"
+france2,Ligue 2,France,2023-2024,2024-03-16,18:00,2024-03-16T18:00:00Z,Guingamp,Valenciennes,2:0,3:0,3,0,3,H,7,"7,22,64"
+france2,Ligue 2,France,2023-2024,2024-03-16,18:00,2024-03-16T18:00:00Z,Laval,Dunkerque,0:2,1:2,1,2,3,A,9,"9,44,87"
+france2,Ligue 2,France,2023-2024,2024-03-16,14:00,2024-03-16T14:00:00Z,Auxerre,Caen,0:1,2:1,2,1,3,H,10,"10,76,82"
+france2,Ligue 2,France,2023-2024,2024-03-16,18:00,2024-03-16T18:00:00Z,Paris FC,AC Ajaccio,0:0,2:0,2,0,2,H,53,"53,64"
+france2,Ligue 2,France,2023-2024,2024-03-16,18:00,2024-03-16T18:00:00Z,Pau FC,Concarneau,0:0,2:0,2,0,2,H,53,"53,74"
+france2,Ligue 2,France,2023-2024,2024-03-16,18:00,2024-03-16T18:00:00Z,Quevilly Rouen,Troyes,0:1,1:1,1,1,2,D,41,"41,74"
+france2,Ligue 2,France,2023-2024,2024-03-16,18:00,2024-03-16T18:00:00Z,Rodez,Grenoble,1:1,3:1,3,1,4,H,16,"16,21,54,61"
+france2,Ligue 2,France,2023-2024,2024-03-16,18:00,2024-03-16T18:00:00Z,Angers,Amiens,1:0,1:3,1,3,4,A,34,"34,59,68,96"
+france2,Ligue 2,France,2023-2024,2024-03-16,18:00,2024-03-16T18:00:00Z,Bastia,St Etienne,0:2,0:4,0,4,4,A,16,"16,48,67,78"
+france2,Ligue 2,France,2023-2024,2024-03-16,18:00,2024-03-16T18:00:00Z,Annecy,Bordeaux,2:1,3:1,3,1,4,H,8,"8,40,48,65"
+france2,Ligue 2,France,2023-2024,2024-03-30,18:00,2024-03-30T18:00:00Z,Amiens,Pau FC,1:0,2:3,2,3,5,A,18,"18,53,56,60,75"
+france2,Ligue 2,France,2023-2024,2024-03-30,18:00,2024-03-30T18:00:00Z,Bordeaux,Paris FC,1:2,3:3,3,3,6,D,34,"34,38,42,48,52,90"
+france2,Ligue 2,France,2023-2024,2024-03-30,18:00,2024-03-30T18:00:00Z,Concarneau,Angers,2:0,2:4,2,4,6,A,9,"9,41,50,59,78,90"
+france2,Ligue 2,France,2023-2024,2024-03-30,18:00,2024-03-30T18:00:00Z,Dunkerque,Annecy,0:0,0:2,0,2,2,A,80,"80,83"
+france2,Ligue 2,France,2023-2024,2024-03-30,18:00,2024-03-30T18:00:00Z,Grenoble,Guingamp,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2023-2024,2024-03-30,18:00,2024-03-30T18:00:00Z,Laval,Bastia,0:0,1:2,1,2,3,A,52,"52,57,85"
+france2,Ligue 2,France,2023-2024,2024-03-30,18:00,2024-03-30T18:00:00Z,Quevilly Rouen,Caen,0:2,1:2,1,2,3,A,10,"10,43,66"
+france2,Ligue 2,France,2023-2024,2024-03-30,18:00,2024-03-30T18:00:00Z,Troyes,Rodez,0:1,2:3,2,3,5,A,45,"45,46,57,72,81"
+france2,Ligue 2,France,2023-2024,2024-03-30,14:00,2024-03-30T14:00:00Z,Valenciennes,St Etienne,0:2,0:2,0,2,2,A,23,"23,30"
+france2,Ligue 2,France,2023-2024,2024-04-01,18:45,2024-04-01T18:45:00Z,AC Ajaccio,Auxerre,0:1,0:1,0,1,1,A,27,27
+france2,Ligue 2,France,2023-2024,2024-04-06,17:00,2024-04-06T17:00:00Z,Annecy,Valenciennes,0:1,2:1,2,1,3,H,23,"23,48,49"
+france2,Ligue 2,France,2023-2024,2024-04-06,17:00,2024-04-06T17:00:00Z,Pau FC,AC Ajaccio,1:1,1:1,1,1,2,D,6,"6,23"
+france2,Ligue 2,France,2023-2024,2024-04-06,17:00,2024-04-06T17:00:00Z,Guingamp,Amiens,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2023-2024,2024-04-06,17:00,2024-04-06T17:00:00Z,Caen,Bordeaux,0:1,0:1,0,1,1,A,20,20
+france2,Ligue 2,France,2023-2024,2024-04-06,17:00,2024-04-06T17:00:00Z,Bastia,Dunkerque,1:0,1:1,1,1,2,D,9,"9,80"
+france2,Ligue 2,France,2023-2024,2024-04-06,17:00,2024-04-06T17:00:00Z,Angers,Laval,0:1,1:1,1,1,2,D,4,"4,87"
+france2,Ligue 2,France,2023-2024,2024-04-06,17:00,2024-04-06T17:00:00Z,Paris FC,Grenoble,0:1,2:1,2,1,3,H,25,"25,61,76"
+france2,Ligue 2,France,2023-2024,2024-04-06,17:00,2024-04-06T17:00:00Z,Rodez,Quevilly Rouen,2:1,3:3,3,3,6,D,7,"7,20,48,49,68,93"
+france2,Ligue 2,France,2023-2024,2024-04-06,13:00,2024-04-06T13:00:00Z,St Etienne,Concarneau,1:0,1:0,1,0,1,H,23,23
+france2,Ligue 2,France,2023-2024,2024-04-08,18:45,2024-04-08T18:45:00Z,Auxerre,Troyes,0:0,2:0,2,0,2,H,50,"50,70"
+france2,Ligue 2,France,2023-2024,2024-04-13,13:00,2024-04-13T13:00:00Z,AC Ajaccio,St Etienne,2:0,2:0,2,0,2,H,17,"17,48"
+france2,Ligue 2,France,2023-2024,2024-04-13,17:00,2024-04-13T17:00:00Z,Bordeaux,Bastia,1:3,2:3,2,3,5,A,1,"1,25,32,44,46"
+france2,Ligue 2,France,2023-2024,2024-04-13,17:00,2024-04-13T17:00:00Z,Caen,Rodez,1:0,1:0,1,0,1,H,45,45
+france2,Ligue 2,France,2023-2024,2024-04-13,17:00,2024-04-13T17:00:00Z,Concarneau,Amiens,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2023-2024,2024-04-13,17:00,2024-04-13T17:00:00Z,Dunkerque,Guingamp,0:0,0:1,0,1,1,A,58,58
+france2,Ligue 2,France,2023-2024,2024-04-13,17:00,2024-04-13T17:00:00Z,Laval,Annecy,0:3,0:3,0,3,3,A,13,"13,16,35"
+france2,Ligue 2,France,2023-2024,2024-04-13,17:00,2024-04-13T17:00:00Z,Quevilly Rouen,Auxerre,1:1,4:3,4,3,7,H,8,"8,31,58,66,92,95,100"
+france2,Ligue 2,France,2023-2024,2024-04-13,17:00,2024-04-13T17:00:00Z,Troyes,Paris FC,0:1,1:2,1,2,3,A,45,"45,59,64"
+france2,Ligue 2,France,2023-2024,2024-04-13,17:00,2024-04-13T17:00:00Z,Valenciennes,Pau FC,0:2,1:4,1,4,5,A,7,"7,47,64,80,82"
+france2,Ligue 2,France,2023-2024,2024-04-15,18:45,2024-04-15T18:45:00Z,Grenoble,Angers,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2023-2024,2024-04-20,17:00,2024-04-20T17:00:00Z,Paris FC,Valenciennes,2:1,2:1,2,1,3,H,9,"9,20,25"
+france2,Ligue 2,France,2023-2024,2024-04-20,17:00,2024-04-20T17:00:00Z,AC Ajaccio,Caen,2:0,2:1,2,1,3,H,20,"20,45,95"
+france2,Ligue 2,France,2023-2024,2024-04-20,13:00,2024-04-20T13:00:00Z,Rodez,Auxerre,0:0,2:0,2,0,2,H,56,"56,80"
+france2,Ligue 2,France,2023-2024,2024-04-20,17:00,2024-04-20T17:00:00Z,St Etienne,Bordeaux,0:1,2:1,2,1,3,H,42,"42,91,94"
+france2,Ligue 2,France,2023-2024,2024-04-20,17:00,2024-04-20T17:00:00Z,Amiens,Dunkerque,0:0,0:1,0,1,1,A,71,71
+france2,Ligue 2,France,2023-2024,2024-04-20,17:00,2024-04-20T17:00:00Z,Angers,Troyes,0:1,2:1,2,1,3,H,29,"29,60,68"
+france2,Ligue 2,France,2023-2024,2024-04-20,17:00,2024-04-20T17:00:00Z,Annecy,Grenoble,0:0,0:1,0,1,1,A,66,66
+france2,Ligue 2,France,2023-2024,2024-04-20,17:00,2024-04-20T17:00:00Z,Concarneau,Quevilly Rouen,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2023-2024,2024-04-20,17:00,2024-04-20T17:00:00Z,Guingamp,Bastia,0:1,0:1,0,1,1,A,26,26
+france2,Ligue 2,France,2023-2024,2024-04-20,17:00,2024-04-20T17:00:00Z,Pau FC,Laval,2:0,3:0,3,0,3,H,3,"3,32,65"
+france2,Ligue 2,France,2023-2024,2024-04-23,18:45,2024-04-23T18:45:00Z,Bastia,Concarneau,0:0,2:0,2,0,2,H,52,"52,94"
+france2,Ligue 2,France,2023-2024,2024-04-23,18:45,2024-04-23T18:45:00Z,Rodez,Paris FC,1:0,1:0,1,0,1,H,36,36
+france2,Ligue 2,France,2023-2024,2024-04-23,18:45,2024-04-23T18:45:00Z,Troyes,Pau FC,0:1,2:2,2,2,4,D,18,"18,72,78,90"
+france2,Ligue 2,France,2023-2024,2024-04-23,18:45,2024-04-23T18:45:00Z,Valenciennes,AC Ajaccio,0:0,1:0,1,0,1,H,48,48
+france2,Ligue 2,France,2023-2024,2024-04-23,18:45,2024-04-23T18:45:00Z,Grenoble,St Etienne,0:0,0:2,0,2,2,A,80,"80,87"
+france2,Ligue 2,France,2023-2024,2024-04-23,18:45,2024-04-23T18:45:00Z,Guingamp,Angers,1:1,1:2,1,2,3,A,37,"37,46,83"
+france2,Ligue 2,France,2023-2024,2024-04-23,18:45,2024-04-23T18:45:00Z,Quevilly Rouen,Amiens,1:3,3:3,3,3,6,D,20,"20,33,47,48,58,81"
+france2,Ligue 2,France,2023-2024,2024-04-23,18:45,2024-04-23T18:45:00Z,Auxerre,Laval,3:0,4:0,4,0,4,H,4,"4,13,33,90"
+france2,Ligue 2,France,2023-2024,2024-04-23,18:45,2024-04-23T18:45:00Z,Bordeaux,Dunkerque,1:0,2:0,2,0,2,H,38,"38,46"
+france2,Ligue 2,France,2023-2024,2024-04-23,18:45,2024-04-23T18:45:00Z,Caen,Annecy,1:0,2:1,2,1,3,H,19,"19,72,78"
+france2,Ligue 2,France,2023-2024,2024-04-27,17:00,2024-04-27T17:00:00Z,AC Ajaccio,Quevilly Rouen,0:1,1:1,1,1,2,D,24,"24,53"
+france2,Ligue 2,France,2023-2024,2024-04-27,17:00,2024-04-27T17:00:00Z,Annecy,Bastia,3:0,3:2,3,2,5,H,2,"2,3,6,60,64"
+france2,Ligue 2,France,2023-2024,2024-04-27,17:00,2024-04-27T17:00:00Z,Amiens,Troyes,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2023-2024,2024-04-27,17:00,2024-04-27T17:00:00Z,Paris FC,Angers,1:1,3:1,3,1,4,H,18,"18,41,79,83"
+france2,Ligue 2,France,2023-2024,2024-04-27,17:00,2024-04-27T17:00:00Z,Concarneau,Rodez,0:0,1:2,1,2,3,A,60,"60,69,94"
+france2,Ligue 2,France,2023-2024,2024-04-27,17:00,2024-04-27T17:00:00Z,Laval,Bordeaux,0:0,1:0,1,0,1,H,61,61
+france2,Ligue 2,France,2023-2024,2024-04-27,17:00,2024-04-27T17:00:00Z,Pau FC,Guingamp,0:1,1:2,1,2,3,A,15,"15,92,93"
+france2,Ligue 2,France,2023-2024,2024-04-27,13:00,2024-04-27T13:00:00Z,St Etienne,Caen,1:0,1:0,1,0,1,H,5,5
+france2,Ligue 2,France,2023-2024,2024-04-27,17:00,2024-04-27T17:00:00Z,Valenciennes,Grenoble,1:0,2:0,2,0,2,H,29,"29,56"
+france2,Ligue 2,France,2023-2024,2024-04-29,18:45,2024-04-29T18:45:00Z,Dunkerque,Auxerre,1:0,1:3,1,3,4,A,20,"20,57,61,71"
+france2,Ligue 2,France,2023-2024,2024-05-03,18:00,2024-05-03T18:00:00Z,Caen,Laval,0:0,1:0,1,0,1,H,86,86
+france2,Ligue 2,France,2023-2024,2024-05-03,18:00,2024-05-03T18:00:00Z,Troyes,Valenciennes,,0:1,0,1,1,A,,
+france2,Ligue 2,France,2023-2024,2024-05-03,18:00,2024-05-03T18:00:00Z,Rodez,Annecy,0:1,1:3,1,3,4,A,20,"20,57,63,67"
+france2,Ligue 2,France,2023-2024,2024-05-03,18:00,2024-05-03T18:00:00Z,Quevilly Rouen,Dunkerque,1:0,1:2,1,2,3,A,24,"24,52,69"
+france2,Ligue 2,France,2023-2024,2024-05-03,18:00,2024-05-03T18:00:00Z,Bastia,Amiens,0:2,1:2,1,2,3,A,35,"35,38,70"
+france2,Ligue 2,France,2023-2024,2024-05-03,18:00,2024-05-03T18:00:00Z,Angers,Pau FC,1:0,2:1,2,1,3,H,12,"12,52,56"
+france2,Ligue 2,France,2023-2024,2024-05-03,18:00,2024-05-03T18:00:00Z,Bordeaux,AC Ajaccio,2:0,4:0,4,0,4,H,6,"6,28,87,91"
+france2,Ligue 2,France,2023-2024,2024-05-03,18:00,2024-05-03T18:00:00Z,Grenoble,Concarneau,2:1,2:1,2,1,3,H,18,"18,41,43"
+france2,Ligue 2,France,2023-2024,2024-05-04,17:00,2024-05-04T17:00:00Z,Guingamp,St Etienne,0:2,2:2,2,2,4,D,22,"22,47,67,84"
+france2,Ligue 2,France,2023-2024,2024-05-04,13:00,2024-05-04T13:00:00Z,Auxerre,Paris FC,1:0,2:0,2,0,2,H,22,"22,57"
+france2,Ligue 2,France,2023-2024,2024-05-10,18:45,2024-05-10T18:45:00Z,Amiens,Auxerre,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2023-2024,2024-05-10,18:45,2024-05-10T18:45:00Z,AC Ajaccio,Grenoble,0:1,1:2,1,2,3,A,18,"18,63,94"
+france2,Ligue 2,France,2023-2024,2024-05-10,18:45,2024-05-10T18:45:00Z,Valenciennes,Quevilly Rouen,2:0,2:1,2,1,3,H,13,"13,30,46"
+france2,Ligue 2,France,2023-2024,2024-05-10,18:45,2024-05-10T18:45:00Z,St Etienne,Rodez,1:0,1:1,1,1,2,D,38,"38,79"
+france2,Ligue 2,France,2023-2024,2024-05-10,18:45,2024-05-10T18:45:00Z,Pau FC,Bastia,1:0,1:2,1,2,3,A,8,"8,70,83"
+france2,Ligue 2,France,2023-2024,2024-05-10,18:45,2024-05-10T18:45:00Z,Paris FC,Guingamp,1:0,2:1,2,1,3,H,27,"27,78,94"
+france2,Ligue 2,France,2023-2024,2024-05-10,18:45,2024-05-10T18:45:00Z,Laval,Troyes,1:0,1:2,1,2,3,A,34,"34,46,69"
+france2,Ligue 2,France,2023-2024,2024-05-10,18:45,2024-05-10T18:45:00Z,Concarneau,Bordeaux,1:1,4:2,4,2,6,H,9,"9,37,50,59,63,72"
+france2,Ligue 2,France,2023-2024,2024-05-10,18:45,2024-05-10T18:45:00Z,Dunkerque,Caen,0:1,2:2,2,2,4,D,2,"2,50,68,77"
+france2,Ligue 2,France,2023-2024,2024-05-10,18:45,2024-05-10T18:45:00Z,Annecy,Angers,1:1,1:2,1,2,3,A,20,"20,41,90"
+france2,Ligue 2,France,2023-2024,2024-05-17,18:45,2024-05-17T18:45:00Z,Troyes,Annecy,1:1,1:1,1,1,2,D,16,"16,31"
+france2,Ligue 2,France,2023-2024,2024-05-17,18:45,2024-05-17T18:45:00Z,Quevilly Rouen,St Etienne,0:0,2:1,2,1,3,H,63,"63,81,89"
+france2,Ligue 2,France,2023-2024,2024-05-17,18:45,2024-05-17T18:45:00Z,Guingamp,Laval,0:1,0:1,0,1,1,A,48,48
+france2,Ligue 2,France,2023-2024,2024-05-17,18:45,2024-05-17T18:45:00Z,Grenoble,Amiens,1:0,1:3,1,3,4,A,48,"48,63,71,88"
+france2,Ligue 2,France,2023-2024,2024-05-17,18:45,2024-05-17T18:45:00Z,Rodez,AC Ajaccio,2:0,2:0,2,0,2,H,2,"2,6"
+france2,Ligue 2,France,2023-2024,2024-05-17,18:45,2024-05-17T18:45:00Z,Caen,Valenciennes,1:0,3:0,3,0,3,H,23,"23,63,85"
+france2,Ligue 2,France,2023-2024,2024-05-17,18:45,2024-05-17T18:45:00Z,Bordeaux,Pau FC,2:0,3:2,3,2,5,H,7,"7,16,46,51,93"
+france2,Ligue 2,France,2023-2024,2024-05-17,18:45,2024-05-17T18:45:00Z,Bastia,Paris FC,1:1,1:1,1,1,2,D,29,"29,47"
+france2,Ligue 2,France,2023-2024,2024-05-17,18:45,2024-05-17T18:45:00Z,Auxerre,Concarneau,1:1,4:1,4,1,5,H,21,"21,40,63,80,85"
+france2,Ligue 2,France,2023-2024,2024-05-17,18:45,2024-05-17T18:45:00Z,Angers,Dunkerque,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2024-2025,2024-08-16,18:00,2024-08-16T18:00:00Z,Grenoble,Laval,0:0,2:1,2,1,3,H,60,"60,65,92"
+france2,Ligue 2,France,2024-2025,2024-08-16,18:00,2024-08-16T18:00:00Z,Dunkerque,Annecy,0:0,0:2,0,2,2,A,52,"52,84"
+france2,Ligue 2,France,2024-2025,2024-08-16,18:00,2024-08-16T18:00:00Z,Guingamp,Troyes,2:0,4:0,4,0,4,H,19,"19,33,80,83"
+france2,Ligue 2,France,2024-2025,2024-08-16,18:00,2024-08-16T18:00:00Z,AC Ajaccio,Rodez,0:0,1:0,1,0,1,H,79,79
+france2,Ligue 2,France,2024-2025,2024-08-16,18:00,2024-08-16T18:00:00Z,Amiens,Red Star,1:0,3:0,3,0,3,H,43,"43,46,57"
+france2,Ligue 2,France,2024-2025,2024-08-16,18:00,2024-08-16T18:00:00Z,Clermont,Pau FC,1:2,2:2,2,2,4,D,7,"7,16,47,60"
+france2,Ligue 2,France,2024-2025,2024-08-17,12:30,2024-08-17T12:30:00Z,Caen,Paris FC,0:0,0:2,0,2,2,A,76,"76,86"
+france2,Ligue 2,France,2024-2025,2024-08-19,18:45,2024-08-19T18:45:00Z,Martigues,Lorient,0:0,0:1,0,1,1,A,61,61
+france2,Ligue 2,France,2024-2025,2024-08-19,18:45,2024-08-19T18:45:00Z,Metz,Bastia,0:1,1:1,1,1,2,D,38,"38,98"
+france2,Ligue 2,France,2024-2025,2024-08-23,18:00,2024-08-23T18:00:00Z,Paris FC,Dunkerque,0:1,3:2,3,2,5,H,40,"40,65,79,88,90"
+france2,Ligue 2,France,2024-2025,2024-08-23,18:00,2024-08-23T18:00:00Z,Bastia,Amiens,0:0,1:0,1,0,1,H,53,53
+france2,Ligue 2,France,2024-2025,2024-08-23,18:00,2024-08-23T18:00:00Z,Pau FC,Caen,1:0,1:0,1,0,1,H,8,8
+france2,Ligue 2,France,2024-2025,2024-08-23,18:00,2024-08-23T18:00:00Z,Annecy,Martigues,1:2,2:4,2,4,6,A,11,"11,26,45,77,84,87"
+france2,Ligue 2,France,2024-2025,2024-08-23,18:00,2024-08-23T18:00:00Z,Laval,Guingamp,0:1,0:1,0,1,1,A,22,22
+france2,Ligue 2,France,2024-2025,2024-08-23,18:00,2024-08-23T18:00:00Z,Rodez,Metz,0:3,1:3,1,3,4,A,1,"1,30,44,59"
+france2,Ligue 2,France,2024-2025,2024-08-23,18:00,2024-08-23T18:00:00Z,Troyes,Clermont,0:1,0:1,0,1,1,A,23,23
+france2,Ligue 2,France,2024-2025,2024-08-24,12:30,2024-08-24T12:30:00Z,Lorient,Grenoble,0:0,2:0,2,0,2,H,46,"46,68"
+france2,Ligue 2,France,2024-2025,2024-08-26,18:45,2024-08-26T18:45:00Z,Red Star,AC Ajaccio,1:0,1:0,1,0,1,H,3,3
+france2,Ligue 2,France,2024-2025,2024-08-30,18:00,2024-08-30T18:00:00Z,Guingamp,Red Star,2:2,3:4,3,4,7,A,3,"3,23,40,46,52,60,78"
+france2,Ligue 2,France,2024-2025,2024-08-30,18:00,2024-08-30T18:00:00Z,Grenoble,Pau FC,0:0,1:1,1,1,2,D,55,"55,68"
+france2,Ligue 2,France,2024-2025,2024-08-30,18:00,2024-08-30T18:00:00Z,Martigues,Bastia,0:0,0:1,0,1,1,A,50,50
+france2,Ligue 2,France,2024-2025,2024-08-30,18:00,2024-08-30T18:00:00Z,Dunkerque,Rodez,1:0,1:0,1,0,1,H,23,23
+france2,Ligue 2,France,2024-2025,2024-08-30,18:00,2024-08-30T18:00:00Z,Clermont,Paris FC,0:1,0:1,0,1,1,A,12,12
+france2,Ligue 2,France,2024-2025,2024-08-30,18:00,2024-08-30T18:00:00Z,Caen,Annecy,0:0,1:1,1,1,2,D,52,"52,62"
+france2,Ligue 2,France,2024-2025,2024-08-30,18:00,2024-08-30T18:00:00Z,AC Ajaccio,Troyes,0:1,2:1,2,1,3,H,12,"12,52,89"
+france2,Ligue 2,France,2024-2025,2024-08-31,12:30,2024-08-31T12:30:00Z,Amiens,Lorient,1:0,1:0,1,0,1,H,37,37
+france2,Ligue 2,France,2024-2025,2024-08-31,12:30,2024-08-31T12:30:00Z,Metz,Laval,0:1,1:1,1,1,2,D,5,"5,94"
+france2,Ligue 2,France,2024-2025,2024-09-13,18:00,2024-09-13T18:00:00Z,Rodez,Guingamp,0:1,1:2,1,2,3,A,38,"38,61,71"
+france2,Ligue 2,France,2024-2025,2024-09-13,18:00,2024-09-13T18:00:00Z,Laval,AC Ajaccio,1:1,1:1,1,1,2,D,9,"9,43"
+france2,Ligue 2,France,2024-2025,2024-09-13,18:00,2024-09-13T18:00:00Z,Bastia,Troyes,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2024-2025,2024-09-13,18:00,2024-09-13T18:00:00Z,Annecy,Amiens,1:0,3:0,3,0,3,H,19,"19,61,79"
+france2,Ligue 2,France,2024-2025,2024-09-13,18:00,2024-09-13T18:00:00Z,Pau FC,Martigues,1:0,3:0,3,0,3,H,33,"33,68,70"
+france2,Ligue 2,France,2024-2025,2024-09-13,18:00,2024-09-13T18:00:00Z,Lorient,Red Star,1:0,2:1,2,1,3,H,12,"12,47,77"
+france2,Ligue 2,France,2024-2025,2024-09-13,18:00,2024-09-13T18:00:00Z,Clermont,Dunkerque,0:0,0:1,0,1,1,A,84,84
+france2,Ligue 2,France,2024-2025,2024-09-14,12:30,2024-09-14T12:30:00Z,Paris FC,Metz,1:2,1:2,1,2,3,A,13,"13,25,31"
+france2,Ligue 2,France,2024-2025,2024-09-16,18:45,2024-09-16T18:45:00Z,Grenoble,Caen,2:1,3:1,3,1,4,H,4,"4,42,45,59"
+france2,Ligue 2,France,2024-2025,2024-09-20,18:00,2024-09-20T18:00:00Z,Dunkerque,Pau FC,2:1,3:2,3,2,5,H,21,"21,39,42,52,75"
+france2,Ligue 2,France,2024-2025,2024-09-20,18:00,2024-09-20T18:00:00Z,Amiens,Clermont,1:0,1:0,1,0,1,H,6,6
+france2,Ligue 2,France,2024-2025,2024-09-20,18:00,2024-09-20T18:00:00Z,Bastia,Paris FC,2:1,2:1,2,1,3,H,10,"10,21,35"
+france2,Ligue 2,France,2024-2025,2024-09-20,18:00,2024-09-20T18:00:00Z,Guingamp,Annecy,1:1,2:2,2,2,4,D,4,"4,22,65,80"
+france2,Ligue 2,France,2024-2025,2024-09-20,18:00,2024-09-20T18:00:00Z,Caen,AC Ajaccio,0:0,1:0,1,0,1,H,80,80
+france2,Ligue 2,France,2024-2025,2024-09-20,18:00,2024-09-20T18:00:00Z,Troyes,Rodez,0:1,0:3,0,3,3,A,18,"18,68,85"
+france2,Ligue 2,France,2024-2025,2024-09-20,18:00,2024-09-20T18:00:00Z,Red Star,Laval,0:2,0:3,0,3,3,A,15,"15,37,69"
+france2,Ligue 2,France,2024-2025,2024-09-20,18:00,2024-09-20T18:00:00Z,Martigues,Grenoble,0:0,0:4,0,4,4,A,55,"55,60,66,70"
+france2,Ligue 2,France,2024-2025,2024-09-21,12:30,2024-09-21T12:30:00Z,Metz,Lorient,1:0,1:1,1,1,2,D,27,"27,85"
+france2,Ligue 2,France,2024-2025,2024-09-24,18:30,2024-09-24T18:30:00Z,Dunkerque,Bastia,0:1,2:1,2,1,3,H,36,"36,65,83"
+france2,Ligue 2,France,2024-2025,2024-09-24,18:30,2024-09-24T18:30:00Z,Rodez,Laval,1:0,1:3,1,3,4,A,15,"15,76,83,85"
+france2,Ligue 2,France,2024-2025,2024-09-24,18:30,2024-09-24T18:30:00Z,Paris FC,Guingamp,1:0,2:0,2,0,2,H,10,"10,75"
+france2,Ligue 2,France,2024-2025,2024-09-24,18:30,2024-09-24T18:30:00Z,Metz,Martigues,3:0,6:0,6,0,6,H,35,"35,37,48,48,70,81"
+france2,Ligue 2,France,2024-2025,2024-09-24,18:30,2024-09-24T18:30:00Z,Clermont,Red Star,1:0,1:1,1,1,2,D,10,"10,65"
+france2,Ligue 2,France,2024-2025,2024-09-24,18:30,2024-09-24T18:30:00Z,Annecy,Troyes,1:0,1:0,1,0,1,H,11,11
+france2,Ligue 2,France,2024-2025,2024-09-24,18:30,2024-09-24T18:30:00Z,AC Ajaccio,Grenoble,0:0,2:0,2,0,2,H,58,"58,71"
+france2,Ligue 2,France,2024-2025,2024-09-24,18:30,2024-09-24T18:30:00Z,Caen,Amiens,1:1,2:1,2,1,3,H,13,"13,26,81"
+france2,Ligue 2,France,2024-2025,2024-09-24,18:30,2024-09-24T18:30:00Z,Pau FC,Lorient,1:0,1:0,1,0,1,H,34,34
+france2,Ligue 2,France,2024-2025,2024-09-27,18:00,2024-09-27T18:00:00Z,Grenoble,Clermont,1:0,3:0,3,0,3,H,46,"46,62,84"
+france2,Ligue 2,France,2024-2025,2024-09-27,18:00,2024-09-27T18:00:00Z,Bastia,Annecy,1:1,2:2,2,2,4,D,10,"10,39,51,82"
+france2,Ligue 2,France,2024-2025,2024-09-27,18:00,2024-09-27T18:00:00Z,Amiens,Rodez,0:1,2:1,2,1,3,H,30,"30,71,83"
+france2,Ligue 2,France,2024-2025,2024-09-27,18:00,2024-09-27T18:00:00Z,Martigues,Dunkerque,1:0,1:1,1,1,2,D,9,"9,70"
+france2,Ligue 2,France,2024-2025,2024-09-27,18:00,2024-09-27T18:00:00Z,Lorient,AC Ajaccio,0:0,3:0,3,0,3,H,69,"69,78,92"
+france2,Ligue 2,France,2024-2025,2024-09-27,18:00,2024-09-27T18:00:00Z,Laval,Pau FC,2:0,3:1,3,1,4,H,29,"29,41,76,80"
+france2,Ligue 2,France,2024-2025,2024-09-28,18:00,2024-09-28T18:00:00Z,Troyes,Metz,1:0,2:1,2,1,3,H,42,"42,78,80"
+france2,Ligue 2,France,2024-2025,2024-09-28,12:00,2024-09-28T12:00:00Z,Red Star,Paris FC,1:2,1:3,1,3,4,A,20,"20,32,46,57"
+france2,Ligue 2,France,2024-2025,2024-09-30,18:45,2024-09-30T18:45:00Z,Guingamp,Caen,1:0,3:1,3,1,4,H,6,"6,51,67,78"
+france2,Ligue 2,France,2024-2025,2024-10-04,18:00,2024-10-04T18:00:00Z,Paris FC,Laval,0:0,1:0,1,0,1,H,83,83
+france2,Ligue 2,France,2024-2025,2024-10-04,18:00,2024-10-04T18:00:00Z,Annecy,Red Star,0:0,1:0,1,0,1,H,84,84
+france2,Ligue 2,France,2024-2025,2024-10-04,18:00,2024-10-04T18:00:00Z,Rodez,Grenoble,0:1,2:1,2,1,3,H,44,"44,54,81"
+france2,Ligue 2,France,2024-2025,2024-10-04,18:00,2024-10-04T18:00:00Z,Dunkerque,Troyes,0:1,2:1,2,1,3,H,43,"43,53,64"
+france2,Ligue 2,France,2024-2025,2024-10-05,12:00,2024-10-05T12:00:00Z,Caen,Lorient,1:1,1:2,1,2,3,A,17,"17,35,87"
+france2,Ligue 2,France,2024-2025,2024-10-05,18:00,2024-10-05T18:00:00Z,Metz,Amiens,3:1,3:2,3,2,5,H,15,"15,21,43,47,76"
+france2,Ligue 2,France,2024-2025,2024-10-05,12:00,2024-10-05T12:00:00Z,Clermont,Guingamp,2:0,4:1,4,1,5,H,9,"9,15,53,56,88"
+france2,Ligue 2,France,2024-2025,2024-10-05,12:00,2024-10-05T12:00:00Z,AC Ajaccio,Martigues,1:1,1:1,1,1,2,D,22,"22,46"
+france2,Ligue 2,France,2024-2025,2024-10-18,18:00,2024-10-18T18:00:00Z,Bastia,Clermont,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2024-2025,2024-10-18,18:00,2024-10-18T18:00:00Z,Red Star,Caen,0:1,2:2,2,2,4,D,11,"11,63,65,81"
+france2,Ligue 2,France,2024-2025,2024-10-18,18:00,2024-10-18T18:00:00Z,Grenoble,Metz,1:0,2:0,2,0,2,H,31,"31,92"
+france2,Ligue 2,France,2024-2025,2024-10-18,18:00,2024-10-18T18:00:00Z,Guingamp,Pau FC,0:0,0:1,0,1,1,A,58,58
+france2,Ligue 2,France,2024-2025,2024-10-18,18:00,2024-10-18T18:00:00Z,Laval,Dunkerque,3:0,3:2,3,2,5,H,15,"15,26,34,56,68"
+france2,Ligue 2,France,2024-2025,2024-10-18,18:00,2024-10-18T18:00:00Z,Martigues,Rodez,0:2,0:2,0,2,2,A,9,"9,12"
+france2,Ligue 2,France,2024-2025,2024-10-19,12:00,2024-10-19T12:00:00Z,Amiens,AC Ajaccio,2:1,3:1,3,1,4,H,2,"2,38,42,93"
+france2,Ligue 2,France,2024-2025,2024-10-19,18:00,2024-10-19T18:00:00Z,Lorient,Annecy,0:1,4:2,4,2,6,H,7,"7,55,70,74,88,92"
+france2,Ligue 2,France,2024-2025,2024-10-21,18:45,2024-10-21T18:45:00Z,Troyes,Paris FC,0:2,0:3,0,3,3,A,19,"19,40,73"
+france2,Ligue 2,France,2024-2025,2024-10-22,17:30,2024-10-22T17:30:00Z,Pau FC,Bastia,1:0,1:1,1,1,2,D,24,"24,53"
+france2,Ligue 2,France,2024-2025,2024-10-25,18:00,2024-10-25T18:00:00Z,Metz,Guingamp,0:0,1:0,1,0,1,H,71,71
+france2,Ligue 2,France,2024-2025,2024-10-25,18:00,2024-10-25T18:00:00Z,Annecy,Laval,1:0,2:0,2,0,2,H,28,"28,70"
+france2,Ligue 2,France,2024-2025,2024-10-25,18:00,2024-10-25T18:00:00Z,Clermont,Martigues,0:1,0:1,0,1,1,A,22,22
+france2,Ligue 2,France,2024-2025,2024-10-25,18:00,2024-10-25T18:00:00Z,Dunkerque,Red Star,1:0,2:0,2,0,2,H,31,"31,63"
+france2,Ligue 2,France,2024-2025,2024-10-25,18:00,2024-10-25T18:00:00Z,Pau FC,Amiens,0:2,0:2,0,2,2,A,10,"10,30"
+france2,Ligue 2,France,2024-2025,2024-10-25,18:00,2024-10-25T18:00:00Z,Rodez,Lorient,0:1,3:3,3,3,6,D,32,"32,56,78,85,89,97"
+france2,Ligue 2,France,2024-2025,2024-10-26,12:00,2024-10-26T12:00:00Z,Paris FC,Grenoble,2:0,2:1,2,1,3,H,37,"37,45,82"
+france2,Ligue 2,France,2024-2025,2024-10-26,12:00,2024-10-26T12:00:00Z,Caen,Troyes,0:1,0:1,0,1,1,A,49,49
+france2,Ligue 2,France,2024-2025,2024-10-29,19:30,2024-10-29T19:30:00Z,Grenoble,Annecy,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2024-2025,2024-10-29,19:30,2024-10-29T19:30:00Z,Amiens,Paris FC,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2024-2025,2024-10-29,19:30,2024-10-29T19:30:00Z,Bastia,Rodez,1:2,2:2,2,2,4,D,16,"16,29,37,51"
+france2,Ligue 2,France,2024-2025,2024-10-29,19:30,2024-10-29T19:30:00Z,Troyes,Pau FC,0:0,3:0,3,0,3,H,54,"54,67,87"
+france2,Ligue 2,France,2024-2025,2024-10-29,19:30,2024-10-29T19:30:00Z,Red Star,Metz,0:0,1:0,1,0,1,H,47,47
+france2,Ligue 2,France,2024-2025,2024-10-29,19:30,2024-10-29T19:30:00Z,Martigues,Caen,0:0,0:3,0,3,3,A,69,"69,91,95"
+france2,Ligue 2,France,2024-2025,2024-10-29,19:30,2024-10-29T19:30:00Z,Lorient,Dunkerque,1:2,4:2,4,2,6,H,7,"7,28,44,55,83,85"
+france2,Ligue 2,France,2024-2025,2024-10-29,19:30,2024-10-29T19:30:00Z,Laval,Clermont,1:0,1:2,1,2,3,A,29,"29,68,87"
+france2,Ligue 2,France,2024-2025,2024-10-29,19:30,2024-10-29T19:30:00Z,Guingamp,AC Ajaccio,0:0,1:0,1,0,1,H,92,92
+france2,Ligue 2,France,2024-2025,2024-11-01,19:00,2024-11-01T19:00:00Z,Clermont,Lorient,1:0,2:1,2,1,3,H,45,"45,76,81"
+france2,Ligue 2,France,2024-2025,2024-11-01,19:00,2024-11-01T19:00:00Z,Troyes,Laval,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2024-2025,2024-11-01,19:00,2024-11-01T19:00:00Z,Martigues,Red Star,0:0,0:1,0,1,1,A,98,98
+france2,Ligue 2,France,2024-2025,2024-11-01,19:00,2024-11-01T19:00:00Z,Annecy,Pau FC,1:0,2:0,2,0,2,H,5,"5,89"
+france2,Ligue 2,France,2024-2025,2024-11-01,19:00,2024-11-01T19:00:00Z,Dunkerque,Amiens,2:0,3:1,3,1,4,H,20,"20,47,59,85"
+france2,Ligue 2,France,2024-2025,2024-11-01,19:00,2024-11-01T19:00:00Z,Paris FC,Rodez,1:2,3:3,3,3,6,D,10,"10,34,37,48,53,67"
+france2,Ligue 2,France,2024-2025,2024-11-02,13:00,2024-11-02T13:00:00Z,Caen,Bastia,1:0,2:0,2,0,2,H,31,"31,57"
+france2,Ligue 2,France,2024-2025,2024-11-02,19:00,2024-11-02T19:00:00Z,Guingamp,Grenoble,1:0,3:0,3,0,3,H,1,"1,57,67"
+france2,Ligue 2,France,2024-2025,2024-11-04,19:45,2024-11-04T19:45:00Z,AC Ajaccio,Metz,0:1,0:1,0,1,1,A,30,30
+france2,Ligue 2,France,2024-2025,2024-11-08,19:00,2024-11-08T19:00:00Z,Amiens,Martigues,0:1,1:1,1,1,2,D,34,"34,67"
+france2,Ligue 2,France,2024-2025,2024-11-08,19:00,2024-11-08T19:00:00Z,AC Ajaccio,Clermont,0:0,2:0,2,0,2,H,48,"48,64"
+france2,Ligue 2,France,2024-2025,2024-11-08,19:00,2024-11-08T19:00:00Z,Red Star,Troyes,0:1,0:3,0,3,3,A,46,"46,89,93"
+france2,Ligue 2,France,2024-2025,2024-11-08,19:00,2024-11-08T19:00:00Z,Grenoble,Dunkerque,0:0,0:1,0,1,1,A,67,67
+france2,Ligue 2,France,2024-2025,2024-11-08,19:00,2024-11-08T19:00:00Z,Laval,Bastia,1:1,2:2,2,2,4,D,14,"14,30,65,94"
+france2,Ligue 2,France,2024-2025,2024-11-08,19:00,2024-11-08T19:00:00Z,Rodez,Annecy,2:1,5:1,5,1,6,H,3,"3,23,35,68,70,76"
+france2,Ligue 2,France,2024-2025,2024-11-09,13:00,2024-11-09T13:00:00Z,Lorient,Guingamp,2:0,3:1,3,1,4,H,8,"8,42,57,68"
+france2,Ligue 2,France,2024-2025,2024-11-09,19:00,2024-11-09T19:00:00Z,Metz,Caen,1:0,1:0,1,0,1,H,26,26
+france2,Ligue 2,France,2024-2025,2024-11-09,13:00,2024-11-09T13:00:00Z,Pau FC,Paris FC,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2024-2025,2024-11-22,19:00,2024-11-22T19:00:00Z,Pau FC,Red Star,1:1,4:1,4,1,5,H,11,"11,14,77,79,96"
+france2,Ligue 2,France,2024-2025,2024-11-22,19:00,2024-11-22T19:00:00Z,Clermont,Metz,1:1,1:1,1,1,2,D,14,"14,27"
+france2,Ligue 2,France,2024-2025,2024-11-22,19:00,2024-11-22T19:00:00Z,Guingamp,Amiens,2:0,3:0,3,0,3,H,13,"13,37,64"
+france2,Ligue 2,France,2024-2025,2024-11-22,19:00,2024-11-22T19:00:00Z,Troyes,Grenoble,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2024-2025,2024-11-22,19:00,2024-11-22T19:00:00Z,Caen,Rodez,1:2,3:3,3,3,6,D,13,"13,46,51,52,54,96"
+france2,Ligue 2,France,2024-2025,2024-11-22,19:00,2024-11-22T19:00:00Z,Martigues,Laval,0:1,0:3,0,3,3,A,10,"10,49,85"
+france2,Ligue 2,France,2024-2025,2024-11-23,13:00,2024-11-23T13:00:00Z,Paris FC,Annecy,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2024-2025,2024-11-23,19:00,2024-11-23T19:00:00Z,Bastia,Lorient,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2024-2025,2024-11-25,19:45,2024-11-25T19:45:00Z,Dunkerque,AC Ajaccio,1:0,1:0,1,0,1,H,34,34
+france2,Ligue 2,France,2024-2025,2024-12-03,18:30,2024-12-03T18:30:00Z,AC Ajaccio,Bastia,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2024-2025,2024-12-06,19:00,2024-12-06T19:00:00Z,Red Star,Bastia,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2024-2025,2024-12-06,19:00,2024-12-06T19:00:00Z,Martigues,Guingamp,0:0,0:1,0,1,1,A,88,88
+france2,Ligue 2,France,2024-2025,2024-12-06,19:00,2024-12-06T19:00:00Z,Lorient,Troyes,1:0,2:0,2,0,2,H,29,"29,71"
+france2,Ligue 2,France,2024-2025,2024-12-06,19:00,2024-12-06T19:00:00Z,Annecy,Clermont,1:0,2:0,2,0,2,H,10,"10,97"
+france2,Ligue 2,France,2024-2025,2024-12-06,19:00,2024-12-06T19:00:00Z,Laval,Caen,1:0,1:0,1,0,1,H,12,12
+france2,Ligue 2,France,2024-2025,2024-12-06,19:00,2024-12-06T19:00:00Z,Rodez,Pau FC,0:0,1:0,1,0,1,H,88,88
+france2,Ligue 2,France,2024-2025,2024-12-07,13:00,2024-12-07T13:00:00Z,Grenoble,Amiens,0:0,0:2,0,2,2,A,55,"55,71"
+france2,Ligue 2,France,2024-2025,2024-12-07,19:00,2024-12-07T19:00:00Z,AC Ajaccio,Paris FC,0:0,0:2,0,2,2,A,55,"55,94"
+france2,Ligue 2,France,2024-2025,2024-12-09,19:45,2024-12-09T19:45:00Z,Metz,Dunkerque,0:0,2:0,2,0,2,H,90,"90,93"
+france2,Ligue 2,France,2024-2025,2024-12-13,19:00,2024-12-13T19:00:00Z,Clermont,Rodez,0:1,1:1,1,1,2,D,48,"48,89"
+france2,Ligue 2,France,2024-2025,2024-12-13,19:00,2024-12-13T19:00:00Z,Bastia,Guingamp,0:1,3:1,3,1,4,H,32,"32,50,72,86"
+france2,Ligue 2,France,2024-2025,2024-12-13,19:00,2024-12-13T19:00:00Z,Amiens,Laval,0:1,1:3,1,3,4,A,6,"6,72,85,89"
+france2,Ligue 2,France,2024-2025,2024-12-13,19:00,2024-12-13T19:00:00Z,Pau FC,AC Ajaccio,1:0,1:0,1,0,1,H,3,3
+france2,Ligue 2,France,2024-2025,2024-12-13,19:00,2024-12-13T19:00:00Z,Troyes,Martigues,1:0,4:0,4,0,4,H,20,"20,47,72,76"
+france2,Ligue 2,France,2024-2025,2024-12-14,13:00,2024-12-14T13:00:00Z,Red Star,Grenoble,3:0,3:1,3,1,4,H,10,"10,16,35,53"
+france2,Ligue 2,France,2024-2025,2024-12-14,19:00,2024-12-14T19:00:00Z,Annecy,Metz,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2024-2025,2024-12-14,13:00,2024-12-14T13:00:00Z,Lorient,Paris FC,1:0,2:0,2,0,2,H,13,"13,97"
+france2,Ligue 2,France,2024-2025,2024-12-16,19:45,2024-12-16T19:45:00Z,Dunkerque,Caen,0:0,3:1,3,1,4,H,53,"53,65,73,83"
+france2,Ligue 2,France,2024-2025,2025-01-03,19:00,2025-01-03T19:00:00Z,AC Ajaccio,Annecy,1:1,1:2,1,2,3,A,2,"2,10,89"
+france2,Ligue 2,France,2024-2025,2025-01-03,19:00,2025-01-03T19:00:00Z,Caen,Clermont,0:0,0:1,0,1,1,A,89,89
+france2,Ligue 2,France,2024-2025,2025-01-03,19:00,2025-01-03T19:00:00Z,Rodez,Red Star,0:1,0:2,0,2,2,A,37,"37,47"
+france2,Ligue 2,France,2024-2025,2025-01-03,19:00,2025-01-03T19:00:00Z,Paris FC,Martigues,1:0,1:2,1,2,3,A,13,"13,47,85"
+france2,Ligue 2,France,2024-2025,2025-01-03,19:00,2025-01-03T19:00:00Z,Grenoble,Bastia,1:1,3:2,3,2,5,H,8,"8,36,72,82,94"
+france2,Ligue 2,France,2024-2025,2025-01-03,19:00,2025-01-03T19:00:00Z,Amiens,Troyes,0:2,0:3,0,3,3,A,7,"7,47,50"
+france2,Ligue 2,France,2024-2025,2025-01-04,13:00,2025-01-04T13:00:00Z,Guingamp,Dunkerque,0:0,1:1,1,1,2,D,56,"56,59"
+france2,Ligue 2,France,2024-2025,2025-01-04,13:00,2025-01-04T13:00:00Z,Metz,Pau FC,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2024-2025,2025-01-04,19:00,2025-01-04T19:00:00Z,Laval,Lorient,0:0,2:0,2,0,2,H,67,"67,86"
+france2,Ligue 2,France,2024-2025,2025-01-10,19:00,2025-01-10T19:00:00Z,Rodez,Troyes,1:0,2:1,2,1,3,H,17,"17,49,93"
+france2,Ligue 2,France,2024-2025,2025-01-10,19:00,2025-01-10T19:00:00Z,Laval,Red Star,1:1,1:1,1,1,2,D,8,"8,28"
+france2,Ligue 2,France,2024-2025,2025-01-10,19:00,2025-01-10T19:00:00Z,Martigues,Clermont,0:0,0:1,0,1,1,A,51,51
+france2,Ligue 2,France,2024-2025,2025-01-10,19:00,2025-01-10T19:00:00Z,Pau FC,Dunkerque,0:1,1:1,1,1,2,D,6,"6,85"
+france2,Ligue 2,France,2024-2025,2025-01-10,19:00,2025-01-10T19:00:00Z,Annecy,Guingamp,0:1,1:4,1,4,5,A,8,"8,47,60,83,91"
+france2,Ligue 2,France,2024-2025,2025-01-11,13:00,2025-01-11T13:00:00Z,Bastia,AC Ajaccio,3:0,4:0,4,0,4,H,19,"19,23,40,68"
+france2,Ligue 2,France,2024-2025,2025-01-11,13:00,2025-01-11T13:00:00Z,Caen,Grenoble,0:1,0:1,0,1,1,A,46,46
+france2,Ligue 2,France,2024-2025,2025-01-11,13:00,2025-01-11T13:00:00Z,Paris FC,Amiens,0:0,1:0,1,0,1,H,50,50
+france2,Ligue 2,France,2024-2025,2025-01-11,19:00,2025-01-11T19:00:00Z,Lorient,Metz,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2024-2025,2025-01-17,19:00,2025-01-17T19:00:00Z,Amiens,Bastia,0:0,1:0,1,0,1,H,82,82
+france2,Ligue 2,France,2024-2025,2025-01-17,19:00,2025-01-17T19:00:00Z,Red Star,Pau FC,1:1,1:3,1,3,4,A,20,"20,43,61,70"
+france2,Ligue 2,France,2024-2025,2025-01-17,19:00,2025-01-17T19:00:00Z,Grenoble,Martigues,0:0,1:0,1,0,1,H,95,95
+france2,Ligue 2,France,2024-2025,2025-01-17,19:00,2025-01-17T19:00:00Z,Guingamp,Rodez,1:0,3:0,3,0,3,H,5,"5,71,95"
+france2,Ligue 2,France,2024-2025,2025-01-17,19:00,2025-01-17T19:00:00Z,AC Ajaccio,Caen,0:0,2:1,2,1,3,H,62,"62,70,83"
+france2,Ligue 2,France,2024-2025,2025-01-18,13:00,2025-01-18T13:00:00Z,Clermont,Laval,0:0,1:1,1,1,2,D,51,"51,57"
+france2,Ligue 2,France,2024-2025,2025-01-18,19:00,2025-01-18T19:00:00Z,Dunkerque,Lorient,0:1,0:1,0,1,1,A,14,14
+france2,Ligue 2,France,2024-2025,2025-01-18,13:00,2025-01-18T13:00:00Z,Metz,Paris FC,1:1,3:1,3,1,4,H,16,"16,28,55,71"
+france2,Ligue 2,France,2024-2025,2025-01-20,19:45,2025-01-20T19:45:00Z,Troyes,Annecy,0:1,0:1,0,1,1,A,4,4
+france2,Ligue 2,France,2024-2025,2025-01-24,19:00,2025-01-24T19:00:00Z,Metz,Grenoble,1:0,3:0,3,0,3,H,42,"42,56,93"
+france2,Ligue 2,France,2024-2025,2025-01-24,19:00,2025-01-24T19:00:00Z,Martigues,Amiens,3:0,3:0,3,0,3,H,9,"9,24,42"
+france2,Ligue 2,France,2024-2025,2025-01-24,19:00,2025-01-24T19:00:00Z,Caen,Guingamp,0:1,0:1,0,1,1,A,44,44
+france2,Ligue 2,France,2024-2025,2025-01-24,19:00,2025-01-24T19:00:00Z,Bastia,Pau FC,0:0,1:1,1,1,2,D,51,"51,103"
+france2,Ligue 2,France,2024-2025,2025-01-24,19:00,2025-01-24T19:00:00Z,Rodez,AC Ajaccio,0:2,1:2,1,2,3,A,26,"26,40,63"
+france2,Ligue 2,France,2024-2025,2025-01-24,19:00,2025-01-24T19:00:00Z,Laval,Troyes,0:0,1:0,1,0,1,H,62,62
+france2,Ligue 2,France,2024-2025,2025-01-25,13:00,2025-01-25T13:00:00Z,Paris FC,Red Star,1:0,4:1,4,1,5,H,8,"8,48,78,85,92"
+france2,Ligue 2,France,2024-2025,2025-01-25,19:00,2025-01-25T19:00:00Z,Lorient,Clermont,2:1,3:2,3,2,5,H,12,"12,24,30,59,94"
+france2,Ligue 2,France,2024-2025,2025-01-27,19:45,2025-01-27T19:45:00Z,Annecy,Dunkerque,0:1,0:2,0,2,2,A,27,"27,64"
+france2,Ligue 2,France,2024-2025,2025-01-31,19:00,2025-01-31T19:00:00Z,Bastia,Metz,1:0,1:1,1,1,2,D,11,"11,95"
+france2,Ligue 2,France,2024-2025,2025-01-31,19:00,2025-01-31T19:00:00Z,Amiens,Annecy,1:0,1:0,1,0,1,H,26,26
+france2,Ligue 2,France,2024-2025,2025-01-31,19:00,2025-01-31T19:00:00Z,Clermont,AC Ajaccio,0:0,0:1,0,1,1,A,77,77
+france2,Ligue 2,France,2024-2025,2025-01-31,19:00,2025-01-31T19:00:00Z,Grenoble,Rodez,1:1,2:1,2,1,3,H,12,"12,17,71"
+france2,Ligue 2,France,2024-2025,2025-01-31,19:00,2025-01-31T19:00:00Z,Pau FC,Laval,0:0,1:1,1,1,2,D,46,"46,91"
+france2,Ligue 2,France,2024-2025,2025-01-31,19:00,2025-01-31T19:00:00Z,Dunkerque,Martigues,0:0,0:1,0,1,1,A,88,88
+france2,Ligue 2,France,2024-2025,2025-02-01,19:00,2025-02-01T19:00:00Z,Guingamp,Paris FC,0:1,0:1,0,1,1,A,36,36
+france2,Ligue 2,France,2024-2025,2025-02-01,13:00,2025-02-01T13:00:00Z,Troyes,Caen,0:0,3:0,3,0,3,H,48,"48,51,70"
+france2,Ligue 2,France,2024-2025,2025-02-01,13:00,2025-02-01T13:00:00Z,Red Star,Lorient,0:1,1:2,1,2,3,A,24,"24,57,66"
+france2,Ligue 2,France,2024-2025,2025-02-07,19:00,2025-02-07T19:00:00Z,Martigues,Troyes,0:2,1:2,1,2,3,A,12,"12,27,91"
+france2,Ligue 2,France,2024-2025,2025-02-07,19:00,2025-02-07T19:00:00Z,Paris FC,Pau FC,1:1,3:1,3,1,4,H,9,"9,28,49,75"
+france2,Ligue 2,France,2024-2025,2025-02-07,19:00,2025-02-07T19:00:00Z,Rodez,Bastia,0:1,0:2,0,2,2,A,15,"15,88"
+france2,Ligue 2,France,2024-2025,2025-02-07,19:00,2025-02-07T19:00:00Z,Grenoble,Red Star,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2024-2025,2025-02-07,19:00,2025-02-07T19:00:00Z,Laval,Annecy,0:0,0:1,0,1,1,A,86,86
+france2,Ligue 2,France,2024-2025,2025-02-08,13:00,2025-02-08T13:00:00Z,Lorient,Amiens,1:1,3:1,3,1,4,H,7,"7,9,83,86"
+france2,Ligue 2,France,2024-2025,2025-02-08,13:00,2025-02-08T13:00:00Z,AC Ajaccio,Guingamp,0:2,0:3,0,3,3,A,14,"14,42,56"
+france2,Ligue 2,France,2024-2025,2025-02-08,19:00,2025-02-08T19:00:00Z,Metz,Clermont,2:0,3:1,3,1,4,H,4,"4,18,53,69"
+france2,Ligue 2,France,2024-2025,2025-02-10,19:45,2025-02-10T19:45:00Z,Caen,Dunkerque,0:1,0:2,0,2,2,A,45,"45,56"
+france2,Ligue 2,France,2024-2025,2025-02-14,19:00,2025-02-14T19:00:00Z,AC Ajaccio,Laval,2:0,3:0,3,0,3,H,5,"5,38,87"
+france2,Ligue 2,France,2024-2025,2025-02-14,19:00,2025-02-14T19:00:00Z,Troyes,Lorient,0:0,0:1,0,1,1,A,72,72
+france2,Ligue 2,France,2024-2025,2025-02-14,19:00,2025-02-14T19:00:00Z,Clermont,Bastia,0:1,1:1,1,1,2,D,22,"22,70"
+france2,Ligue 2,France,2024-2025,2025-02-14,19:00,2025-02-14T19:00:00Z,Pau FC,Rodez,0:2,0:5,0,5,5,A,10,"10,48,66,69,79"
+france2,Ligue 2,France,2024-2025,2025-02-14,19:00,2025-02-14T19:00:00Z,Red Star,Martigues,0:0,1:0,1,0,1,H,46,46
+france2,Ligue 2,France,2024-2025,2025-02-14,19:00,2025-02-14T19:00:00Z,Amiens,Grenoble,1:3,1:4,1,4,5,A,9,"9,18,29,31,65"
+france2,Ligue 2,France,2024-2025,2025-02-15,13:00,2025-02-15T13:00:00Z,Dunkerque,Paris FC,0:0,1:0,1,0,1,H,83,83
+france2,Ligue 2,France,2024-2025,2025-02-15,19:00,2025-02-15T19:00:00Z,Guingamp,Metz,0:1,0:3,0,3,3,A,28,"28,87,93"
+france2,Ligue 2,France,2024-2025,2025-02-17,19:45,2025-02-17T19:45:00Z,Annecy,Caen,1:0,1:0,1,0,1,H,13,13
+france2,Ligue 2,France,2024-2025,2025-02-21,19:00,2025-02-21T19:00:00Z,Paris FC,Troyes,0:0,1:0,1,0,1,H,81,81
+france2,Ligue 2,France,2024-2025,2025-02-21,19:00,2025-02-21T19:00:00Z,Bastia,Red Star,0:0,1:0,1,0,1,H,68,68
+france2,Ligue 2,France,2024-2025,2025-02-21,19:00,2025-02-21T19:00:00Z,Dunkerque,Clermont,2:0,3:0,3,0,3,H,29,"29,31,51"
+france2,Ligue 2,France,2024-2025,2025-02-21,19:00,2025-02-21T19:00:00Z,Grenoble,Guingamp,1:0,1:1,1,1,2,D,33,"33,48"
+france2,Ligue 2,France,2024-2025,2025-02-21,19:00,2025-02-21T19:00:00Z,Martigues,Annecy,1:0,2:0,2,0,2,H,17,"17,97"
+france2,Ligue 2,France,2024-2025,2025-02-21,19:00,2025-02-21T19:00:00Z,Rodez,Amiens,1:0,1:1,1,1,2,D,23,"23,63"
+france2,Ligue 2,France,2024-2025,2025-02-22,13:00,2025-02-22T13:00:00Z,Caen,Pau FC,1:1,2:2,2,2,4,D,7,"7,10,59,71"
+france2,Ligue 2,France,2024-2025,2025-02-22,19:00,2025-02-22T19:00:00Z,Metz,AC Ajaccio,0:0,0:1,0,1,1,A,91,91
+france2,Ligue 2,France,2024-2025,2025-02-22,13:00,2025-02-22T13:00:00Z,Lorient,Laval,0:0,0:1,0,1,1,A,87,87
+france2,Ligue 2,France,2024-2025,2025-02-28,19:00,2025-02-28T19:00:00Z,Pau FC,Grenoble,0:0,1:0,1,0,1,H,50,50
+france2,Ligue 2,France,2024-2025,2025-02-28,19:00,2025-02-28T19:00:00Z,Troyes,Bastia,1:0,2:0,2,0,2,H,12,"12,53"
+france2,Ligue 2,France,2024-2025,2025-02-28,19:00,2025-02-28T19:00:00Z,Annecy,Paris FC,1:1,2:3,2,3,5,A,10,"10,19,57,61,62"
+france2,Ligue 2,France,2024-2025,2025-02-28,19:00,2025-02-28T19:00:00Z,Clermont,Caen,0:0,0:1,0,1,1,A,86,86
+france2,Ligue 2,France,2024-2025,2025-02-28,19:00,2025-02-28T19:00:00Z,Laval,Martigues,0:0,0:1,0,1,1,A,94,94
+france2,Ligue 2,France,2024-2025,2025-03-01,13:00,2025-03-01T13:00:00Z,Amiens,Metz,1:0,1:2,1,2,3,A,45,"45,70,89"
+france2,Ligue 2,France,2024-2025,2025-03-01,19:00,2025-03-01T19:00:00Z,Lorient,Rodez,1:1,3:1,3,1,4,H,27,"27,47,73,88"
+france2,Ligue 2,France,2024-2025,2025-03-01,13:00,2025-03-01T13:00:00Z,Red Star,Guingamp,1:1,3:1,3,1,4,H,16,"16,42,88,93"
+france2,Ligue 2,France,2024-2025,2025-03-03,19:45,2025-03-03T19:45:00Z,AC Ajaccio,Dunkerque,0:1,1:2,1,2,3,A,16,"16,46,62"
+france2,Ligue 2,France,2024-2025,2025-03-07,19:00,2025-03-07T19:00:00Z,Grenoble,AC Ajaccio,1:1,2:2,2,2,4,D,5,"5,16,82,96"
+france2,Ligue 2,France,2024-2025,2025-03-07,19:00,2025-03-07T19:00:00Z,Pau FC,Troyes,0:0,0:2,0,2,2,A,65,"65,69"
+france2,Ligue 2,France,2024-2025,2025-03-07,19:00,2025-03-07T19:00:00Z,Red Star,Amiens,1:0,2:0,2,0,2,H,22,"22,51"
+france2,Ligue 2,France,2024-2025,2025-03-07,19:00,2025-03-07T19:00:00Z,Bastia,Martigues,1:0,1:0,1,0,1,H,48,48
+france2,Ligue 2,France,2024-2025,2025-03-07,19:00,2025-03-07T19:00:00Z,Caen,Laval,0:1,0:1,0,1,1,A,6,6
+france2,Ligue 2,France,2024-2025,2025-03-07,19:00,2025-03-07T19:00:00Z,Guingamp,Clermont,0:1,3:1,3,1,4,H,17,"17,65,88,92"
+france2,Ligue 2,France,2024-2025,2025-03-08,13:00,2025-03-08T13:00:00Z,Paris FC,Lorient,3:1,3:2,3,2,5,H,12,"12,25,35,38,71"
+france2,Ligue 2,France,2024-2025,2025-03-08,19:00,2025-03-08T19:00:00Z,Metz,Annecy,2:0,5:1,5,1,6,H,12,"12,29,64,69,86,94"
+france2,Ligue 2,France,2024-2025,2025-03-10,19:45,2025-03-10T19:45:00Z,Rodez,Dunkerque,0:1,5:1,5,1,6,H,10,"10,52,54,57,80,90"
+france2,Ligue 2,France,2024-2025,2025-03-14,19:00,2025-03-14T19:00:00Z,Troyes,Guingamp,0:0,0:1,0,1,1,A,53,53
+france2,Ligue 2,France,2024-2025,2025-03-14,19:00,2025-03-14T19:00:00Z,Clermont,Grenoble,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2024-2025,2025-03-14,19:00,2025-03-14T19:00:00Z,AC Ajaccio,Red Star,0:1,2:1,2,1,3,H,21,"21,57,81"
+france2,Ligue 2,France,2024-2025,2025-03-14,19:00,2025-03-14T19:00:00Z,Annecy,Rodez,0:0,1:1,1,1,2,D,54,"54,91"
+france2,Ligue 2,France,2024-2025,2025-03-14,19:00,2025-03-14T19:00:00Z,Amiens,Caen,0:0,2:1,2,1,3,H,58,"58,73,92"
+france2,Ligue 2,France,2024-2025,2025-03-14,19:00,2025-03-14T19:00:00Z,Martigues,Pau FC,1:0,2:2,2,2,4,D,8,"8,50,54,85"
+france2,Ligue 2,France,2024-2025,2025-03-15,13:00,2025-03-15T13:00:00Z,Dunkerque,Metz,0:1,2:3,2,3,5,A,30,"30,54,72,94,101"
+france2,Ligue 2,France,2024-2025,2025-03-15,19:00,2025-03-15T19:00:00Z,Lorient,Bastia,2:0,4:0,4,0,4,H,8,"8,42,70,88"
+france2,Ligue 2,France,2024-2025,2025-03-15,13:00,2025-03-15T13:00:00Z,Laval,Paris FC,1:0,3:0,3,0,3,H,18,"18,53,55"
+france2,Ligue 2,France,2024-2025,2025-03-28,19:00,2025-03-28T19:00:00Z,Metz,Troyes,1:0,2:1,2,1,3,H,42,"42,82,92"
+france2,Ligue 2,France,2024-2025,2025-03-28,19:00,2025-03-28T19:00:00Z,Bastia,Dunkerque,1:0,2:0,2,0,2,H,2,"2,70"
+france2,Ligue 2,France,2024-2025,2025-03-28,19:00,2025-03-28T19:00:00Z,Clermont,Amiens,1:0,1:1,1,1,2,D,26,"26,60"
+france2,Ligue 2,France,2024-2025,2025-03-28,19:00,2025-03-28T19:00:00Z,Martigues,AC Ajaccio,2:0,2:0,2,0,2,H,22,"22,38"
+france2,Ligue 2,France,2024-2025,2025-03-28,19:00,2025-03-28T19:00:00Z,Pau FC,Annecy,0:0,1:0,1,0,1,H,89,89
+france2,Ligue 2,France,2024-2025,2025-03-28,19:00,2025-03-28T19:00:00Z,Red Star,Rodez,1:1,1:1,1,1,2,D,31,"31,46"
+france2,Ligue 2,France,2024-2025,2025-03-29,19:00,2025-03-29T19:00:00Z,Guingamp,Laval,2:0,2:0,2,0,2,H,13,"13,30"
+france2,Ligue 2,France,2024-2025,2025-03-29,13:00,2025-03-29T13:00:00Z,Grenoble,Lorient,1:2,1:2,1,2,3,A,8,"8,17,36"
+france2,Ligue 2,France,2024-2025,2025-03-31,18:45,2025-03-31T18:45:00Z,Paris FC,Caen,3:0,4:2,4,2,6,H,13,"13,32,44,60,82,91"
+france2,Ligue 2,France,2024-2025,2025-04-04,18:00,2025-04-04T18:00:00Z,Rodez,Martigues,0:0,1:0,1,0,1,H,63,63
+france2,Ligue 2,France,2024-2025,2025-04-04,18:00,2025-04-04T18:00:00Z,Paris FC,Clermont,1:0,2:0,2,0,2,H,8,"8,51"
+france2,Ligue 2,France,2024-2025,2025-04-04,18:00,2025-04-04T18:00:00Z,Laval,Grenoble,1:2,1:2,1,2,3,A,9,"9,40,46"
+france2,Ligue 2,France,2024-2025,2025-04-04,18:00,2025-04-04T18:00:00Z,Annecy,Bastia,1:0,1:1,1,1,2,D,12,"12,58"
+france2,Ligue 2,France,2024-2025,2025-04-04,18:00,2025-04-04T18:00:00Z,AC Ajaccio,Amiens,1:1,2:1,2,1,3,H,23,"23,31,78"
+france2,Ligue 2,France,2024-2025,2025-04-05,18:00,2025-04-05T18:00:00Z,Troyes,Red Star,2:2,2:2,2,2,4,D,12,"12,28,34,40"
+france2,Ligue 2,France,2024-2025,2025-04-05,18:00,2025-04-05T18:00:00Z,Lorient,Pau FC,1:0,5:0,5,0,5,H,11,"11,55,75,80,95"
+france2,Ligue 2,France,2024-2025,2025-04-05,12:00,2025-04-05T12:00:00Z,Caen,Metz,0:1,2:2,2,2,4,D,42,"42,47,61,68"
+france2,Ligue 2,France,2024-2025,2025-04-07,18:45,2025-04-07T18:45:00Z,Dunkerque,Guingamp,0:0,3:1,3,1,4,H,69,"69,82,96,97"
+france2,Ligue 2,France,2024-2025,2025-04-11,18:00,2025-04-11T18:00:00Z,Rodez,Caen,0:0,2:2,2,2,4,D,47,"47,60,82,90"
+france2,Ligue 2,France,2024-2025,2025-04-11,18:00,2025-04-11T18:00:00Z,Amiens,Dunkerque,0:0,1:0,1,0,1,H,60,60
+france2,Ligue 2,France,2024-2025,2025-04-11,18:00,2025-04-11T18:00:00Z,Martigues,Metz,1:3,1:4,1,4,5,A,2,"2,13,16,35,81"
+france2,Ligue 2,France,2024-2025,2025-04-11,18:00,2025-04-11T18:00:00Z,Pau FC,Clermont,1:1,2:2,2,2,4,D,11,"11,43,46,93"
+france2,Ligue 2,France,2024-2025,2025-04-11,18:00,2025-04-11T18:00:00Z,Red Star,Annecy,0:1,0:1,0,1,1,A,10,10
+france2,Ligue 2,France,2024-2025,2025-04-11,18:00,2025-04-11T18:00:00Z,Troyes,AC Ajaccio,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2024-2025,2025-04-12,18:00,2025-04-12T18:00:00Z,Grenoble,Paris FC,0:1,1:2,1,2,3,A,13,"13,67,77"
+france2,Ligue 2,France,2024-2025,2025-04-12,12:00,2025-04-12T12:00:00Z,Guingamp,Lorient,0:0,1:2,1,2,3,A,54,"54,60,62"
+france2,Ligue 2,France,2024-2025,2025-04-14,18:45,2025-04-14T18:45:00Z,Bastia,Laval,2:1,5:2,5,2,7,H,13,"13,16,45,60,69,81,83"
+france2,Ligue 2,France,2024-2025,2025-04-18,18:00,2025-04-18T18:00:00Z,Caen,Martigues,0:2,0:3,0,3,3,A,5,"5,17,50"
+france2,Ligue 2,France,2024-2025,2025-04-18,18:00,2025-04-18T18:00:00Z,Dunkerque,Grenoble,0:0,2:0,2,0,2,H,50,"50,89"
+france2,Ligue 2,France,2024-2025,2025-04-18,18:00,2025-04-18T18:00:00Z,Laval,Rodez,1:0,2:1,2,1,3,H,4,"4,56,85"
+france2,Ligue 2,France,2024-2025,2025-04-18,18:00,2025-04-18T18:00:00Z,AC Ajaccio,Pau FC,0:1,1:1,1,1,2,D,35,"35,54"
+france2,Ligue 2,France,2024-2025,2025-04-18,18:00,2025-04-18T18:00:00Z,Amiens,Guingamp,2:1,3:2,3,2,5,H,8,"8,21,36,52,74"
+france2,Ligue 2,France,2024-2025,2025-04-18,18:00,2025-04-18T18:00:00Z,Clermont,Troyes,0:1,0:2,0,2,2,A,41,"41,59"
+france2,Ligue 2,France,2024-2025,2025-04-19,18:00,2025-04-19T18:00:00Z,Metz,Red Star,1:1,2:2,2,2,4,D,8,"8,32,54,74"
+france2,Ligue 2,France,2024-2025,2025-04-19,12:00,2025-04-19T12:00:00Z,Paris FC,Bastia,1:0,1:0,1,0,1,H,20,20
+france2,Ligue 2,France,2024-2025,2025-04-21,18:45,2025-04-21T18:45:00Z,Annecy,Lorient,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2024-2025,2025-04-25,18:00,2025-04-25T18:00:00Z,Bastia,Grenoble,1:1,2:3,2,3,5,A,33,"33,34,77,88,91"
+france2,Ligue 2,France,2024-2025,2025-04-25,18:00,2025-04-25T18:00:00Z,Guingamp,Martigues,1:0,2:1,2,1,3,H,38,"38,47,56"
+france2,Ligue 2,France,2024-2025,2025-04-25,18:00,2025-04-25T18:00:00Z,Annecy,AC Ajaccio,0:0,2:0,2,0,2,H,62,"62,74"
+france2,Ligue 2,France,2024-2025,2025-04-25,18:00,2025-04-25T18:00:00Z,Troyes,Dunkerque,1:0,1:0,1,0,1,H,39,39
+france2,Ligue 2,France,2024-2025,2025-04-25,18:00,2025-04-25T18:00:00Z,Laval,Amiens,0:0,1:0,1,0,1,H,89,89
+france2,Ligue 2,France,2024-2025,2025-04-25,18:00,2025-04-25T18:00:00Z,Red Star,Clermont,1:0,1:1,1,1,2,D,11,"11,58"
+france2,Ligue 2,France,2024-2025,2025-04-26,18:00,2025-04-26T18:00:00Z,Pau FC,Metz,0:0,2:1,2,1,3,H,73,"73,79,83"
+france2,Ligue 2,France,2024-2025,2025-04-26,12:00,2025-04-26T12:00:00Z,Rodez,Paris FC,0:1,1:1,1,1,2,D,36,"36,78"
+france2,Ligue 2,France,2024-2025,2025-04-26,18:00,2025-04-26T18:00:00Z,Lorient,Caen,2:0,4:0,4,0,4,H,16,"16,23,78,93"
+france2,Ligue 2,France,2024-2025,2025-05-02,18:00,2025-05-02T18:00:00Z,Amiens,Pau FC,3:1,4:2,4,2,6,H,7,"7,17,24,33,67,86"
+france2,Ligue 2,France,2024-2025,2025-05-02,18:00,2025-05-02T18:00:00Z,Clermont,Annecy,2:0,3:2,3,2,5,H,1,"1,26,54,64,75"
+france2,Ligue 2,France,2024-2025,2025-05-02,18:00,2025-05-02T18:00:00Z,AC Ajaccio,Lorient,1:0,2:1,2,1,3,H,24,"24,68,84"
+france2,Ligue 2,France,2024-2025,2025-05-02,18:00,2025-05-02T18:00:00Z,Caen,Red Star,0:1,1:1,1,1,2,D,31,"31,72"
+france2,Ligue 2,France,2024-2025,2025-05-02,18:00,2025-05-02T18:00:00Z,Dunkerque,Laval,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2024-2025,2025-05-02,18:00,2025-05-02T18:00:00Z,Grenoble,Troyes,2:0,3:1,3,1,4,H,28,"28,35,51,55"
+france2,Ligue 2,France,2024-2025,2025-05-02,18:00,2025-05-02T18:00:00Z,Guingamp,Bastia,1:1,2:2,2,2,4,D,27,"27,40,53,83"
+france2,Ligue 2,France,2024-2025,2025-05-02,18:00,2025-05-02T18:00:00Z,Martigues,Paris FC,0:0,1:1,1,1,2,D,49,"49,59"
+france2,Ligue 2,France,2024-2025,2025-05-02,18:00,2025-05-02T18:00:00Z,Metz,Rodez,0:0,3:3,3,3,6,D,65,"65,69,73,80,83,87"
+france2,Ligue 2,France,2024-2025,2025-05-10,15:00,2025-05-10T15:00:00Z,Red Star,Dunkerque,1:1,1:1,1,1,2,D,3,"3,13"
+france2,Ligue 2,France,2024-2025,2025-05-10,15:00,2025-05-10T15:00:00Z,Pau FC,Guingamp,1:1,1:3,1,3,4,A,40,"40,43,56,81"
+france2,Ligue 2,France,2024-2025,2025-05-10,15:00,2025-05-10T15:00:00Z,Paris FC,AC Ajaccio,0:0,2:0,2,0,2,H,47,"47,66"
+france2,Ligue 2,France,2024-2025,2025-05-10,15:00,2025-05-10T15:00:00Z,Lorient,Martigues,1:0,5:1,5,1,6,H,46,"46,58,63,65,87,93"
+france2,Ligue 2,France,2024-2025,2025-05-10,15:00,2025-05-10T15:00:00Z,Laval,Metz,0:1,2:3,2,3,5,A,16,"16,69,70,86,89"
+france2,Ligue 2,France,2024-2025,2025-05-10,15:00,2025-05-10T15:00:00Z,Bastia,Caen,1:1,2:1,2,1,3,H,24,"24,28,72"
+france2,Ligue 2,France,2024-2025,2025-05-10,15:00,2025-05-10T15:00:00Z,Annecy,Grenoble,1:1,3:1,3,1,4,H,28,"28,34,46,51"
+france2,Ligue 2,France,2024-2025,2025-05-10,15:00,2025-05-10T15:00:00Z,Rodez,Clermont,1:1,1:1,1,1,2,D,9,"9,29"
+france2,Ligue 2,France,2024-2025,2025-05-10,15:00,2025-05-10T15:00:00Z,Troyes,Amiens,0:0,1:0,1,0,1,H,82,82
+france2,Ligue 2,France,2025-2026,2025-08-09,18:00,2025-08-09T18:00:00Z,Rodez,Nancy,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2025-2026,2025-08-09,12:00,2025-08-09T12:00:00Z,Guingamp,Le Mans,0:2,3:3,3,3,6,D,18,"18,40,72,87,99,101"
+france2,Ligue 2,France,2025-2026,2025-08-09,18:00,2025-08-09T18:00:00Z,Laval,St Etienne,2:2,3:3,3,3,6,D,16,"16,27,35,41,51,87"
+france2,Ligue 2,France,2025-2026,2025-08-09,18:00,2025-08-09T18:00:00Z,Troyes,Grenoble,1:1,2:1,2,1,3,H,8,"8,34,75"
+france2,Ligue 2,France,2025-2026,2025-08-09,18:00,2025-08-09T18:00:00Z,Montpellier,Red Star,1:1,1:1,1,1,2,D,11,"11,38"
+france2,Ligue 2,France,2025-2026,2025-08-09,18:00,2025-08-09T18:00:00Z,Dunkerque,Clermont,1:2,2:2,2,2,4,D,7,"7,16,29,64"
+france2,Ligue 2,France,2025-2026,2025-08-09,18:00,2025-08-09T18:00:00Z,Pau FC,Annecy,1:0,2:0,2,0,2,H,8,"8,79"
+france2,Ligue 2,France,2025-2026,2025-08-11,18:45,2025-08-11T18:45:00Z,Amiens,Reims,1:1,2:2,2,2,4,D,14,"14,32,80,93"
+france2,Ligue 2,France,2025-2026,2025-08-15,18:00,2025-08-15T18:00:00Z,Red Star,Amiens,0:1,1:3,1,3,4,A,21,"21,50,55,97"
+france2,Ligue 2,France,2025-2026,2025-08-15,18:00,2025-08-15T18:00:00Z,Clermont,Troyes,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2025-2026,2025-08-15,18:00,2025-08-15T18:00:00Z,Bastia,Pau FC,1:0,1:1,1,1,2,D,27,"27,60"
+france2,Ligue 2,France,2025-2026,2025-08-15,18:00,2025-08-15T18:00:00Z,Nancy,Boulogne,1:0,1:0,1,0,1,H,18,18
+france2,Ligue 2,France,2025-2026,2025-08-15,18:00,2025-08-15T18:00:00Z,Grenoble,Laval,0:0,1:1,1,1,2,D,52,"52,78"
+france2,Ligue 2,France,2025-2026,2025-08-16,12:00,2025-08-16T12:00:00Z,Annecy,Dunkerque,2:1,2:2,2,2,4,D,16,"16,30,48,52"
+france2,Ligue 2,France,2025-2026,2025-08-16,18:00,2025-08-16T18:00:00Z,St Etienne,Rodez,1:0,4:0,4,0,4,H,27,"27,47,56,79"
+france2,Ligue 2,France,2025-2026,2025-08-16,12:00,2025-08-16T12:00:00Z,Reims,Guingamp,1:0,1:0,1,0,1,H,10,10
+france2,Ligue 2,France,2025-2026,2025-08-18,18:45,2025-08-18T18:45:00Z,Le Mans,Montpellier,0:0,1:2,1,2,3,A,54,"54,96,99"
+france2,Ligue 2,France,2025-2026,2025-08-22,18:00,2025-08-22T18:00:00Z,Rodez,Laval,1:0,1:1,1,1,2,D,27,"27,55"
+france2,Ligue 2,France,2025-2026,2025-08-22,18:00,2025-08-22T18:00:00Z,Le Mans,Bastia,0:0,1:0,1,0,1,H,93,93
+france2,Ligue 2,France,2025-2026,2025-08-22,18:00,2025-08-22T18:00:00Z,Dunkerque,Nancy,1:2,1:3,1,3,4,A,6,"6,10,45,54"
+france2,Ligue 2,France,2025-2026,2025-08-22,18:00,2025-08-22T18:00:00Z,Amiens,Annecy,0:1,0:1,0,1,1,A,15,15
+france2,Ligue 2,France,2025-2026,2025-08-22,18:00,2025-08-22T18:00:00Z,Clermont,Grenoble,0:0,2:1,2,1,3,H,60,"60,64,67"
+france2,Ligue 2,France,2025-2026,2025-08-23,12:00,2025-08-23T12:00:00Z,Guingamp,Red Star,0:1,0:4,0,4,4,A,23,"23,48,56,72"
+france2,Ligue 2,France,2025-2026,2025-08-23,12:00,2025-08-23T12:00:00Z,Troyes,Montpellier,1:0,1:0,1,0,1,H,31,31
+france2,Ligue 2,France,2025-2026,2025-08-23,18:00,2025-08-23T18:00:00Z,Boulogne,St Etienne,0:0,0:1,0,1,1,A,74,74
+france2,Ligue 2,France,2025-2026,2025-08-25,18:45,2025-08-25T18:45:00Z,Pau FC,Reims,2:0,2:0,2,0,2,H,18,"18,26"
+france2,Ligue 2,France,2025-2026,2025-08-29,18:00,2025-08-29T18:00:00Z,Montpellier,Amiens,0:1,1:1,1,1,2,D,11,"11,79"
+france2,Ligue 2,France,2025-2026,2025-08-29,18:00,2025-08-29T18:00:00Z,Rodez,Boulogne,1:0,1:0,1,0,1,H,9,9
+france2,Ligue 2,France,2025-2026,2025-08-29,18:00,2025-08-29T18:00:00Z,Nancy,Pau FC,2:1,2:2,2,2,4,D,21,"21,37,47,92"
+france2,Ligue 2,France,2025-2026,2025-08-29,18:00,2025-08-29T18:00:00Z,Dunkerque,Troyes,0:0,2:0,2,0,2,H,55,"55,63"
+france2,Ligue 2,France,2025-2026,2025-08-29,18:00,2025-08-29T18:00:00Z,Red Star,Annecy,1:0,1:0,1,0,1,H,21,21
+france2,Ligue 2,France,2025-2026,2025-08-29,18:00,2025-08-29T18:00:00Z,Laval,Clermont,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2025-2026,2025-08-30,12:00,2025-08-30T12:00:00Z,Bastia,Guingamp,0:2,1:3,1,3,4,A,5,"5,11,55,63"
+france2,Ligue 2,France,2025-2026,2025-08-30,12:00,2025-08-30T12:00:00Z,Reims,Le Mans,0:0,1:0,1,0,1,H,62,62
+france2,Ligue 2,France,2025-2026,2025-08-30,18:00,2025-08-30T18:00:00Z,St Etienne,Grenoble,1:0,1:1,1,1,2,D,36,"36,77"
+france2,Ligue 2,France,2025-2026,2025-09-12,18:00,2025-09-12T18:00:00Z,Amiens,Bastia,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2025-2026,2025-09-12,18:00,2025-09-12T18:00:00Z,Pau FC,Red Star,0:2,0:3,0,3,3,A,1,"1,47,81"
+france2,Ligue 2,France,2025-2026,2025-09-12,18:00,2025-09-12T18:00:00Z,Le Mans,Rodez,0:0,0:1,0,1,1,A,59,59
+france2,Ligue 2,France,2025-2026,2025-09-12,18:00,2025-09-12T18:00:00Z,Boulogne,Laval,0:2,1:2,1,2,3,A,13,"13,45,91"
+france2,Ligue 2,France,2025-2026,2025-09-12,18:00,2025-09-12T18:00:00Z,Troyes,Nancy,1:0,3:0,3,0,3,H,20,"20,50,74"
+france2,Ligue 2,France,2025-2026,2025-09-13,12:00,2025-09-13T12:00:00Z,Annecy,Reims,1:0,1:1,1,1,2,D,45,"45,96"
+france2,Ligue 2,France,2025-2026,2025-09-13,12:00,2025-09-13T12:00:00Z,Grenoble,Dunkerque,1:0,1:0,1,0,1,H,3,3
+france2,Ligue 2,France,2025-2026,2025-09-13,18:00,2025-09-13T18:00:00Z,Clermont,St Etienne,1:0,1:2,1,2,3,A,43,"43,52,62"
+france2,Ligue 2,France,2025-2026,2025-09-15,18:45,2025-09-15T18:45:00Z,Guingamp,Montpellier,1:0,1:0,1,0,1,H,28,28
+france2,Ligue 2,France,2025-2026,2025-09-16,17:00,2025-09-16T17:00:00Z,Boulogne,Bastia,0:0,1:0,1,0,1,H,82,82
+france2,Ligue 2,France,2025-2026,2025-09-19,18:00,2025-09-19T18:00:00Z,Laval,Amiens,0:1,0:3,0,3,3,A,35,"35,59,84"
+france2,Ligue 2,France,2025-2026,2025-09-19,18:00,2025-09-19T18:00:00Z,Dunkerque,Le Mans,1:1,2:2,2,2,4,D,17,"17,36,56,78"
+france2,Ligue 2,France,2025-2026,2025-09-19,18:00,2025-09-19T18:00:00Z,Boulogne,Pau FC,0:3,0:3,0,3,3,A,2,"2,36,43"
+france2,Ligue 2,France,2025-2026,2025-09-19,18:00,2025-09-19T18:00:00Z,Nancy,Red Star,0:0,0:1,0,1,1,A,80,80
+france2,Ligue 2,France,2025-2026,2025-09-19,18:00,2025-09-19T18:00:00Z,Grenoble,Annecy,0:0,1:3,1,3,4,A,52,"52,60,83,96"
+france2,Ligue 2,France,2025-2026,2025-09-19,18:00,2025-09-19T18:00:00Z,Rodez,Clermont,0:0,0:1,0,1,1,A,59,59
+france2,Ligue 2,France,2025-2026,2025-09-20,12:00,2025-09-20T12:00:00Z,Troyes,Guingamp,3:1,5:2,5,2,7,H,4,"4,24,27,38,53,80,84"
+france2,Ligue 2,France,2025-2026,2025-09-20,18:00,2025-09-20T18:00:00Z,St Etienne,Reims,2:1,3:2,3,2,5,H,27,"27,43,45,49,69"
+france2,Ligue 2,France,2025-2026,2025-09-20,12:00,2025-09-20T12:00:00Z,Montpellier,Bastia,2:0,2:0,2,0,2,H,10,"10,18"
+france2,Ligue 2,France,2025-2026,2025-09-23,18:30,2025-09-23T18:30:00Z,Le Mans,Grenoble,1:0,1:0,1,0,1,H,48,48
+france2,Ligue 2,France,2025-2026,2025-09-23,18:30,2025-09-23T18:30:00Z,Bastia,Rodez,1:0,2:3,2,3,5,A,37,"37,58,76,86,91"
+france2,Ligue 2,France,2025-2026,2025-09-23,18:30,2025-09-23T18:30:00Z,Annecy,Nancy,1:1,1:2,1,2,3,A,9,"9,14,78"
+france2,Ligue 2,France,2025-2026,2025-09-23,18:30,2025-09-23T18:30:00Z,Montpellier,Boulogne,0:1,1:3,1,3,4,A,45,"45,69,80,91"
+france2,Ligue 2,France,2025-2026,2025-09-23,18:30,2025-09-23T18:30:00Z,Pau FC,Laval,0:0,1:0,1,0,1,H,53,53
+france2,Ligue 2,France,2025-2026,2025-09-23,18:30,2025-09-23T18:30:00Z,Red Star,Troyes,1:2,1:3,1,3,4,A,15,"15,25,26,68"
+france2,Ligue 2,France,2025-2026,2025-09-23,18:30,2025-09-23T18:30:00Z,Amiens,St Etienne,0:0,0:1,0,1,1,A,78,78
+france2,Ligue 2,France,2025-2026,2025-09-23,18:30,2025-09-23T18:30:00Z,Guingamp,Dunkerque,2:1,2:1,2,1,3,H,4,"4,16,44"
+france2,Ligue 2,France,2025-2026,2025-09-23,18:30,2025-09-23T18:30:00Z,Reims,Clermont,2:0,4:1,4,1,5,H,14,"14,45,49,57,83"
+france2,Ligue 2,France,2025-2026,2025-09-26,18:00,2025-09-26T18:00:00Z,Clermont,Le Mans,1:0,1:1,1,1,2,D,21,"21,82"
+france2,Ligue 2,France,2025-2026,2025-09-26,18:00,2025-09-26T18:00:00Z,Nancy,Reims,0:0,0:1,0,1,1,A,48,48
+france2,Ligue 2,France,2025-2026,2025-09-26,18:00,2025-09-26T18:00:00Z,Rodez,Pau FC,1:1,1:2,1,2,3,A,21,"21,24,84"
+france2,Ligue 2,France,2025-2026,2025-09-26,18:00,2025-09-26T18:00:00Z,Grenoble,Bastia,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2025-2026,2025-09-26,18:00,2025-09-26T18:00:00Z,Troyes,Annecy,1:0,3:1,3,1,4,H,3,"3,70,87,93"
+france2,Ligue 2,France,2025-2026,2025-09-27,12:00,2025-09-27T12:00:00Z,Dunkerque,Amiens,4:0,6:2,6,2,8,H,3,"3,21,34,44,46,51,78,95"
+france2,Ligue 2,France,2025-2026,2025-09-27,12:00,2025-09-27T12:00:00Z,Laval,Montpellier,0:1,0:1,0,1,1,A,26,26
+france2,Ligue 2,France,2025-2026,2025-09-27,18:00,2025-09-27T18:00:00Z,St Etienne,Guingamp,1:1,2:3,2,3,5,A,29,"29,44,67,81,92"
+france2,Ligue 2,France,2025-2026,2025-09-29,18:45,2025-09-29T18:45:00Z,Boulogne,Red Star,1:1,1:2,1,2,3,A,9,"9,11,64"
+france2,Ligue 2,France,2025-2026,2025-10-03,18:00,2025-10-03T18:00:00Z,Bastia,Dunkerque,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2025-2026,2025-10-03,18:00,2025-10-03T18:00:00Z,Annecy,Laval,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2025-2026,2025-10-03,18:00,2025-10-03T18:00:00Z,Pau FC,Clermont,3:0,3:1,3,1,4,H,12,"12,22,33,81"
+france2,Ligue 2,France,2025-2026,2025-10-03,18:00,2025-10-03T18:00:00Z,Amiens,Boulogne,0:0,0:1,0,1,1,A,49,49
+france2,Ligue 2,France,2025-2026,2025-10-03,18:00,2025-10-03T18:00:00Z,Le Mans,Troyes,0:0,2:2,2,2,4,D,61,"61,73,75,92"
+france2,Ligue 2,France,2025-2026,2025-10-03,18:00,2025-10-03T18:00:00Z,Guingamp,Nancy,0:0,2:2,2,2,4,D,53,"53,60,78,85"
+france2,Ligue 2,France,2025-2026,2025-10-04,18:00,2025-10-04T18:00:00Z,Montpellier,St Etienne,0:2,0:2,0,2,2,A,2,"2,22"
+france2,Ligue 2,France,2025-2026,2025-10-04,12:00,2025-10-04T12:00:00Z,Reims,Grenoble,1:2,2:4,2,4,6,A,6,"6,28,35,72,80,87"
+france2,Ligue 2,France,2025-2026,2025-10-04,12:00,2025-10-04T12:00:00Z,Red Star,Rodez,0:0,1:1,1,1,2,D,49,"49,73"
+france2,Ligue 2,France,2025-2026,2025-10-17,18:00,2025-10-17T18:00:00Z,Rodez,Reims,1:1,2:2,2,2,4,D,20,"20,46,54,86"
+france2,Ligue 2,France,2025-2026,2025-10-17,18:00,2025-10-17T18:00:00Z,Troyes,Bastia,1:0,1:0,1,0,1,H,40,40
+france2,Ligue 2,France,2025-2026,2025-10-17,18:00,2025-10-17T18:00:00Z,Clermont,Annecy,0:1,0:1,0,1,1,A,4,4
+france2,Ligue 2,France,2025-2026,2025-10-17,18:00,2025-10-17T18:00:00Z,Grenoble,Pau FC,0:0,1:1,1,1,2,D,48,"48,91"
+france2,Ligue 2,France,2025-2026,2025-10-17,18:00,2025-10-17T18:00:00Z,Boulogne,Guingamp,0:1,2:2,2,2,4,D,11,"11,66,69,80"
+france2,Ligue 2,France,2025-2026,2025-10-18,12:00,2025-10-18T12:00:00Z,Dunkerque,Montpellier,0:0,0:1,0,1,1,A,82,82
+france2,Ligue 2,France,2025-2026,2025-10-18,12:00,2025-10-18T12:00:00Z,Laval,Red Star,0:0,0:1,0,1,1,A,94,94
+france2,Ligue 2,France,2025-2026,2025-10-18,18:00,2025-10-18T18:00:00Z,St Etienne,Le Mans,1:1,2:3,2,3,5,A,21,"21,28,55,68,80"
+france2,Ligue 2,France,2025-2026,2025-10-20,18:45,2025-10-20T18:45:00Z,Nancy,Amiens,0:1,0:1,0,1,1,A,24,24
+france2,Ligue 2,France,2025-2026,2025-10-24,18:00,2025-10-24T18:00:00Z,Le Mans,Boulogne,0:0,1:0,1,0,1,H,92,92
+france2,Ligue 2,France,2025-2026,2025-10-24,18:00,2025-10-24T18:00:00Z,Pau FC,Dunkerque,0:2,0:3,0,3,3,A,5,"5,23,67"
+france2,Ligue 2,France,2025-2026,2025-10-24,18:00,2025-10-24T18:00:00Z,Reims,Troyes,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2025-2026,2025-10-24,18:00,2025-10-24T18:00:00Z,Guingamp,Clermont,0:0,0:1,0,1,1,A,47,47
+france2,Ligue 2,France,2025-2026,2025-10-24,18:00,2025-10-24T18:00:00Z,Red Star,Grenoble,0:0,1:0,1,0,1,H,72,72
+france2,Ligue 2,France,2025-2026,2025-10-25,18:00,2025-10-25T18:00:00Z,Annecy,St Etienne,1:0,4:0,4,0,4,H,6,"6,67,71,91"
+france2,Ligue 2,France,2025-2026,2025-10-25,12:00,2025-10-25T12:00:00Z,Amiens,Rodez,0:1,2:1,2,1,3,H,4,"4,60,72"
+france2,Ligue 2,France,2025-2026,2025-10-25,12:00,2025-10-25T12:00:00Z,Montpellier,Nancy,1:1,4:1,4,1,5,H,17,"17,44,48,63,80"
+france2,Ligue 2,France,2025-2026,2025-10-28,19:30,2025-10-28T19:30:00Z,Dunkerque,Red Star,1:0,3:0,3,0,3,H,9,"9,61,66"
+france2,Ligue 2,France,2025-2026,2025-10-28,19:30,2025-10-28T19:30:00Z,Boulogne,Reims,2:4,2:6,2,6,8,A,10,"10,18,27,32,34,43,47,92"
+france2,Ligue 2,France,2025-2026,2025-10-28,19:30,2025-10-28T19:30:00Z,Troyes,Amiens,0:1,3:1,3,1,4,H,30,"30,48,53,89"
+france2,Ligue 2,France,2025-2026,2025-10-28,19:30,2025-10-28T19:30:00Z,Grenoble,Guingamp,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2025-2026,2025-10-28,19:30,2025-10-28T19:30:00Z,Laval,Le Mans,0:1,1:1,1,1,2,D,26,"26,86"
+france2,Ligue 2,France,2025-2026,2025-10-28,19:30,2025-10-28T19:30:00Z,Nancy,Bastia,1:0,2:0,2,0,2,H,16,"16,94"
+france2,Ligue 2,France,2025-2026,2025-10-28,19:30,2025-10-28T19:30:00Z,Rodez,Annecy,0:0,2:1,2,1,3,H,65,"65,77,92"
+france2,Ligue 2,France,2025-2026,2025-10-28,19:30,2025-10-28T19:30:00Z,Clermont,Montpellier,1:1,1:1,1,1,2,D,27,"27,45"
+france2,Ligue 2,France,2025-2026,2025-10-28,19:30,2025-10-28T19:30:00Z,St Etienne,Pau FC,4:0,6:0,6,0,6,H,2,"2,11,41,44,48,79"
+france2,Ligue 2,France,2025-2026,2025-10-31,19:00,2025-10-31T19:00:00Z,Guingamp,Laval,2:0,2:0,2,0,2,H,32,"32,38"
+france2,Ligue 2,France,2025-2026,2025-10-31,19:00,2025-10-31T19:00:00Z,Le Mans,Nancy,0:0,1:0,1,0,1,H,65,65
+france2,Ligue 2,France,2025-2026,2025-10-31,19:00,2025-10-31T19:00:00Z,Montpellier,Rodez,0:0,2:0,2,0,2,H,58,"58,60"
+france2,Ligue 2,France,2025-2026,2025-10-31,19:00,2025-10-31T19:00:00Z,Annecy,Boulogne,1:0,1:1,1,1,2,D,5,"5,67"
+france2,Ligue 2,France,2025-2026,2025-10-31,19:00,2025-10-31T19:00:00Z,Bastia,Clermont,0:0,1:0,1,0,1,H,84,84
+france2,Ligue 2,France,2025-2026,2025-11-01,19:00,2025-11-01T19:00:00Z,Red Star,St Etienne,2:0,2:1,2,1,3,H,1,"1,31,72"
+france2,Ligue 2,France,2025-2026,2025-11-01,13:00,2025-11-01T13:00:00Z,Reims,Dunkerque,1:1,1:2,1,2,3,A,25,"25,39,48"
+france2,Ligue 2,France,2025-2026,2025-11-01,13:00,2025-11-01T13:00:00Z,Amiens,Grenoble,0:2,2:3,2,3,5,A,17,"17,33,59,62,79"
+france2,Ligue 2,France,2025-2026,2025-11-03,19:45,2025-11-03T19:45:00Z,Pau FC,Troyes,1:0,1:1,1,1,2,D,33,"33,62"
+france2,Ligue 2,France,2025-2026,2025-11-07,19:00,2025-11-07T19:00:00Z,Bastia,Reims,1:2,1:3,1,3,4,A,20,"20,25,28,95"
+france2,Ligue 2,France,2025-2026,2025-11-07,19:00,2025-11-07T19:00:00Z,Clermont,Amiens,0:0,2:1,2,1,3,H,48,"48,93,99"
+france2,Ligue 2,France,2025-2026,2025-11-07,19:00,2025-11-07T19:00:00Z,Nancy,Laval,0:2,0:2,0,2,2,A,16,"16,24"
+france2,Ligue 2,France,2025-2026,2025-11-07,19:00,2025-11-07T19:00:00Z,Montpellier,Annecy,0:0,1:0,1,0,1,H,54,54
+france2,Ligue 2,France,2025-2026,2025-11-07,19:00,2025-11-07T19:00:00Z,Dunkerque,Boulogne,0:0,1:1,1,1,2,D,59,"59,95"
+france2,Ligue 2,France,2025-2026,2025-11-07,19:00,2025-11-07T19:00:00Z,Grenoble,Rodez,2:0,2:1,2,1,3,H,13,"13,27,61"
+france2,Ligue 2,France,2025-2026,2025-11-08,13:00,2025-11-08T13:00:00Z,Le Mans,Red Star,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2025-2026,2025-11-08,13:00,2025-11-08T13:00:00Z,Guingamp,Pau FC,2:1,2:2,2,2,4,D,14,"14,26,38,94"
+france2,Ligue 2,France,2025-2026,2025-11-08,19:00,2025-11-08T19:00:00Z,Troyes,St Etienne,0:3,2:3,2,3,5,A,11,"11,32,48,61,86"
+france2,Ligue 2,France,2025-2026,2025-11-21,19:00,2025-11-21T19:00:00Z,Rodez,Dunkerque,0:1,1:1,1,1,2,D,30,"30,64"
+france2,Ligue 2,France,2025-2026,2025-11-21,19:00,2025-11-21T19:00:00Z,Annecy,Bastia,1:0,1:0,1,0,1,H,34,34
+france2,Ligue 2,France,2025-2026,2025-11-21,19:00,2025-11-21T19:00:00Z,Boulogne,Grenoble,0:1,3:1,3,1,4,H,35,"35,69,80,81"
+france2,Ligue 2,France,2025-2026,2025-11-21,19:00,2025-11-21T19:00:00Z,Laval,Troyes,0:0,0:1,0,1,1,A,48,48
+france2,Ligue 2,France,2025-2026,2025-11-21,19:00,2025-11-21T19:00:00Z,Pau FC,Le Mans,1:2,1:2,1,2,3,A,5,"5,27,39"
+france2,Ligue 2,France,2025-2026,2025-11-22,13:00,2025-11-22T13:00:00Z,Amiens,Guingamp,1:2,1:2,1,2,3,A,19,"19,28,33"
+france2,Ligue 2,France,2025-2026,2025-11-22,13:00,2025-11-22T13:00:00Z,Red Star,Clermont,1:2,2:2,2,2,4,D,1,"1,12,24,86"
+france2,Ligue 2,France,2025-2026,2025-11-22,19:00,2025-11-22T19:00:00Z,St Etienne,Nancy,1:0,2:1,2,1,3,H,27,"27,51,57"
+france2,Ligue 2,France,2025-2026,2025-11-24,19:45,2025-11-24T19:45:00Z,Reims,Montpellier,1:0,2:0,2,0,2,H,9,"9,96"
+france2,Ligue 2,France,2025-2026,2025-11-25,19:00,2025-11-25T19:00:00Z,Bastia,Laval,0:1,0:2,0,2,2,A,39,"39,58"
+france2,Ligue 2,France,2025-2026,2025-12-05,19:00,2025-12-05T19:00:00Z,Grenoble,Nancy,0:0,1:0,1,0,1,H,49,49
+france2,Ligue 2,France,2025-2026,2025-12-05,19:00,2025-12-05T19:00:00Z,Clermont,Boulogne,0:0,1:1,1,1,2,D,61,"61,63"
+france2,Ligue 2,France,2025-2026,2025-12-05,19:00,2025-12-05T19:00:00Z,Guingamp,Annecy,0:1,0:3,0,3,3,A,4,"4,61,64"
+france2,Ligue 2,France,2025-2026,2025-12-05,19:00,2025-12-05T19:00:00Z,Le Mans,Amiens,1:0,1:0,1,0,1,H,40,40
+france2,Ligue 2,France,2025-2026,2025-12-05,19:00,2025-12-05T19:00:00Z,Bastia,Red Star,,0:0,0,0,0,D,,
+france2,Ligue 2,France,2025-2026,2025-12-06,19:00,2025-12-06T19:00:00Z,Dunkerque,St Etienne,0:0,1:0,1,0,1,H,74,74
+france2,Ligue 2,France,2025-2026,2025-12-06,13:00,2025-12-06T13:00:00Z,Troyes,Rodez,0:0,1:1,1,1,2,D,51,"51,62"
+france2,Ligue 2,France,2025-2026,2025-12-06,13:00,2025-12-06T13:00:00Z,Montpellier,Pau FC,0:1,0:1,0,1,1,A,17,17
+france2,Ligue 2,France,2025-2026,2025-12-08,19:45,2025-12-08T19:45:00Z,Reims,Laval,3:0,4:0,4,0,4,H,17,"17,30,42,71"
+france2,Ligue 2,France,2025-2026,2025-12-12,19:00,2025-12-12T19:00:00Z,Nancy,Clermont,1:0,1:0,1,0,1,H,36,36
+france2,Ligue 2,France,2025-2026,2025-12-12,19:00,2025-12-12T19:00:00Z,Laval,Dunkerque,1:1,1:2,1,2,3,A,18,"18,35,58"
+france2,Ligue 2,France,2025-2026,2025-12-12,19:00,2025-12-12T19:00:00Z,Annecy,Le Mans,0:1,1:2,1,2,3,A,20,"20,52,61"
+france2,Ligue 2,France,2025-2026,2025-12-12,19:00,2025-12-12T19:00:00Z,Rodez,Guingamp,1:0,2:1,2,1,3,H,39,"39,74,87"
+france2,Ligue 2,France,2025-2026,2025-12-12,19:00,2025-12-12T19:00:00Z,Pau FC,Amiens,0:1,1:2,1,2,3,A,20,"20,57,95"
+france2,Ligue 2,France,2025-2026,2025-12-13,13:00,2025-12-13T13:00:00Z,Red Star,Reims,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2025-2026,2025-12-13,19:00,2025-12-13T19:00:00Z,St Etienne,Bastia,1:2,2:2,2,2,4,D,19,"19,24,34,81"
+france2,Ligue 2,France,2025-2026,2025-12-13,13:00,2025-12-13T13:00:00Z,Grenoble,Montpellier,0:0,1:1,1,1,2,D,62,"62,81"
+france2,Ligue 2,France,2025-2026,2025-12-15,19:45,2025-12-15T19:45:00Z,Boulogne,Troyes,1:1,1:2,1,2,3,A,9,"9,22,94"
+france2,Ligue 2,France,2025-2026,2026-01-03,19:00,2026-01-03T19:00:00Z,Pau FC,Rodez,2:2,3:3,3,3,6,D,4,"4,5,21,23,59,86"
+france2,Ligue 2,France,2025-2026,2026-01-03,19:00,2026-01-03T19:00:00Z,Amiens,Nancy,0:2,1:2,1,2,3,A,11,"11,29,73"
+france2,Ligue 2,France,2025-2026,2026-01-03,19:00,2026-01-03T19:00:00Z,Bastia,Grenoble,1:0,1:0,1,0,1,H,44,44
+france2,Ligue 2,France,2025-2026,2026-01-03,19:00,2026-01-03T19:00:00Z,Le Mans,St Etienne,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2025-2026,2026-01-03,19:00,2026-01-03T19:00:00Z,Reims,Annecy,2:1,2:1,2,1,3,H,9,"9,12,25"
+france2,Ligue 2,France,2025-2026,2026-01-03,19:00,2026-01-03T19:00:00Z,Guingamp,Boulogne,2:0,3:0,3,0,3,H,20,"20,25,58"
+france2,Ligue 2,France,2025-2026,2026-01-03,13:00,2026-01-03T13:00:00Z,Troyes,Red Star,1:0,1:0,1,0,1,H,43,43
+france2,Ligue 2,France,2025-2026,2026-01-03,19:00,2026-01-03T19:00:00Z,Clermont,Laval,1:0,4:1,4,1,5,H,17,"17,49,69,79,92"
+france2,Ligue 2,France,2025-2026,2026-01-05,19:45,2026-01-05T19:45:00Z,Montpellier,Dunkerque,0:1,1:3,1,3,4,A,6,"6,58,68,83"
+france2,Ligue 2,France,2025-2026,2026-01-16,19:00,2026-01-16T19:00:00Z,Annecy,Amiens,0:0,2:0,2,0,2,H,51,"51,88"
+france2,Ligue 2,France,2025-2026,2026-01-16,19:00,2026-01-16T19:00:00Z,Rodez,Le Mans,0:0,1:1,1,1,2,D,84,"84,88"
+france2,Ligue 2,France,2025-2026,2026-01-16,19:00,2026-01-16T19:00:00Z,Boulogne,Montpellier,0:0,1:0,1,0,1,H,59,59
+france2,Ligue 2,France,2025-2026,2026-01-16,19:00,2026-01-16T19:00:00Z,Laval,Bastia,0:0,0:2,0,2,2,A,62,"62,76"
+france2,Ligue 2,France,2025-2026,2026-01-16,19:00,2026-01-16T19:00:00Z,Dunkerque,Pau FC,2:0,3:1,3,1,4,H,9,"9,24,58,60"
+france2,Ligue 2,France,2025-2026,2026-01-17,13:00,2026-01-17T13:00:00Z,Troyes,Reims,2:0,2:1,2,1,3,H,14,"14,48,94"
+france2,Ligue 2,France,2025-2026,2026-01-17,13:00,2026-01-17T13:00:00Z,Grenoble,Red Star,0:1,0:3,0,3,3,A,28,"28,73,88"
+france2,Ligue 2,France,2025-2026,2026-01-17,19:55,2026-01-17T19:55:00Z,St Etienne,Clermont,0:0,1:0,1,0,1,H,55,55
+france2,Ligue 2,France,2025-2026,2026-01-19,19:45,2026-01-19T19:45:00Z,Nancy,Guingamp,0:0,0:3,0,3,3,A,64,"64,79,84"
+france2,Ligue 2,France,2025-2026,2026-01-23,19:00,2026-01-23T19:00:00Z,Amiens,Laval,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2025-2026,2026-01-23,19:00,2026-01-23T19:00:00Z,Bastia,Montpellier,0:1,0:2,0,2,2,A,2,"2,63"
+france2,Ligue 2,France,2025-2026,2026-01-23,19:00,2026-01-23T19:00:00Z,Nancy,Rodez,0:1,1:3,1,3,4,A,8,"8,57,85,97"
+france2,Ligue 2,France,2025-2026,2026-01-23,19:00,2026-01-23T19:00:00Z,Annecy,Clermont,1:0,2:1,2,1,3,H,33,"33,72,92"
+france2,Ligue 2,France,2025-2026,2026-01-23,19:00,2026-01-23T19:00:00Z,Pau FC,Grenoble,1:0,2:2,2,2,4,D,44,"44,63,78,94"
+france2,Ligue 2,France,2025-2026,2026-01-24,13:00,2026-01-24T13:00:00Z,Guingamp,Troyes,0:0,1:0,1,0,1,H,68,68
+france2,Ligue 2,France,2025-2026,2026-01-24,13:00,2026-01-24T13:00:00Z,Red Star,Boulogne,1:0,2:2,2,2,4,D,32,"32,69,73,85"
+france2,Ligue 2,France,2025-2026,2026-01-24,19:00,2026-01-24T19:00:00Z,Reims,St Etienne,0:0,1:0,1,0,1,H,70,70
+france2,Ligue 2,France,2025-2026,2026-01-26,19:45,2026-01-26T19:45:00Z,Le Mans,Dunkerque,0:0,1:0,1,0,1,H,49,49
+france2,Ligue 2,France,2025-2026,2026-01-30,19:00,2026-01-30T19:00:00Z,Montpellier,Guingamp,2:1,3:1,3,1,4,H,18,"18,42,52,79"
+france2,Ligue 2,France,2025-2026,2026-01-30,19:00,2026-01-30T19:00:00Z,Clermont,Reims,0:0,0:1,0,1,1,A,84,84
+france2,Ligue 2,France,2025-2026,2026-01-30,19:00,2026-01-30T19:00:00Z,Bastia,Nancy,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2025-2026,2026-01-30,19:00,2026-01-30T19:00:00Z,Rodez,Red Star,1:1,1:1,1,1,2,D,28,"28,33"
+france2,Ligue 2,France,2025-2026,2026-01-30,19:00,2026-01-30T19:00:00Z,Grenoble,Amiens,1:0,2:1,2,1,3,H,21,"21,69,79"
+france2,Ligue 2,France,2025-2026,2026-01-30,19:00,2026-01-30T19:00:00Z,Laval,Pau FC,0:1,0:1,0,1,1,A,32,32
+france2,Ligue 2,France,2025-2026,2026-01-31,13:00,2026-01-31T13:00:00Z,Troyes,Le Mans,0:2,0:2,0,2,2,A,34,"34,47"
+france2,Ligue 2,France,2025-2026,2026-01-31,13:00,2026-01-31T13:00:00Z,Dunkerque,Annecy,0:1,0:1,0,1,1,A,26,26
+france2,Ligue 2,France,2025-2026,2026-01-31,19:00,2026-01-31T19:00:00Z,St Etienne,Boulogne,0:1,0:1,0,1,1,A,8,8
+france2,Ligue 2,France,2025-2026,2026-02-06,19:00,2026-02-06T19:00:00Z,Boulogne,Rodez,0:1,1:2,1,2,3,A,16,"16,51,61"
+france2,Ligue 2,France,2025-2026,2026-02-06,19:00,2026-02-06T19:00:00Z,Reims,Bastia,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2025-2026,2026-02-06,19:00,2026-02-06T19:00:00Z,Red Star,Pau FC,0:0,0:3,0,3,3,A,52,"52,68,86"
+france2,Ligue 2,France,2025-2026,2026-02-06,19:00,2026-02-06T19:00:00Z,Annecy,Grenoble,1:0,1:1,1,1,2,D,43,"43,79"
+france2,Ligue 2,France,2025-2026,2026-02-06,19:00,2026-02-06T19:00:00Z,Dunkerque,Guingamp,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2025-2026,2026-02-07,13:00,2026-02-07T13:00:00Z,Le Mans,Laval,0:0,1:1,1,1,2,D,58,"58,61"
+france2,Ligue 2,France,2025-2026,2026-02-07,13:00,2026-02-07T13:00:00Z,Nancy,Troyes,1:1,2:1,2,1,3,H,8,"8,31,69"
+france2,Ligue 2,France,2025-2026,2026-02-07,19:00,2026-02-07T19:00:00Z,St Etienne,Montpellier,0:0,1:0,1,0,1,H,77,77
+france2,Ligue 2,France,2025-2026,2026-02-09,19:45,2026-02-09T19:45:00Z,Amiens,Clermont,3:2,4:3,4,3,7,H,8,"8,13,32,39,50,71,90"
+france2,Ligue 2,France,2025-2026,2026-02-13,19:00,2026-02-13T19:00:00Z,Clermont,Rodez,1:1,1:2,1,2,3,A,6,"6,46,93"
+france2,Ligue 2,France,2025-2026,2026-02-13,19:00,2026-02-13T19:00:00Z,Laval,Annecy,1:0,2:2,2,2,4,D,23,"23,61,68,72"
+france2,Ligue 2,France,2025-2026,2026-02-13,19:00,2026-02-13T19:00:00Z,Amiens,Dunkerque,0:1,1:4,1,4,5,A,35,"35,58,63,78,89"
+france2,Ligue 2,France,2025-2026,2026-02-13,19:00,2026-02-13T19:00:00Z,Pau FC,Boulogne,0:0,1:2,1,2,3,A,67,"67,85,92"
+france2,Ligue 2,France,2025-2026,2026-02-13,19:00,2026-02-13T19:00:00Z,Red Star,Nancy,1:0,2:1,2,1,3,H,26,"26,53,84"
+france2,Ligue 2,France,2025-2026,2026-02-14,13:00,2026-02-14T13:00:00Z,Grenoble,Reims,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2025-2026,2026-02-14,19:00,2026-02-14T19:00:00Z,Guingamp,St Etienne,0:2,1:2,1,2,3,A,10,"10,14,60"
+france2,Ligue 2,France,2025-2026,2026-02-14,13:00,2026-02-14T13:00:00Z,Montpellier,Le Mans,1:1,4:2,4,2,6,H,10,"10,45,49,60,84,87"
+france2,Ligue 2,France,2025-2026,2026-02-16,19:45,2026-02-16T19:45:00Z,Bastia,Troyes,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2025-2026,2026-02-20,19:00,2026-02-20T19:00:00Z,Rodez,Montpellier,0:0,1:0,1,0,1,H,72,72
+france2,Ligue 2,France,2025-2026,2026-02-20,19:00,2026-02-20T19:00:00Z,Nancy,Grenoble,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2025-2026,2026-02-20,19:00,2026-02-20T19:00:00Z,Dunkerque,Bastia,1:1,1:1,1,1,2,D,29,"29,40"
+france2,Ligue 2,France,2025-2026,2026-02-20,19:00,2026-02-20T19:00:00Z,Boulogne,Clermont,0:0,0:2,0,2,2,A,53,"53,86"
+france2,Ligue 2,France,2025-2026,2026-02-20,19:00,2026-02-20T19:00:00Z,Annecy,Red Star,0:0,2:1,2,1,3,H,49,"49,74,82"
+france2,Ligue 2,France,2025-2026,2026-02-21,13:00,2026-02-21T13:00:00Z,Troyes,Pau FC,2:2,4:3,4,3,7,H,16,"16,21,43,44,61,77,90"
+france2,Ligue 2,France,2025-2026,2026-02-21,19:00,2026-02-21T19:00:00Z,St Etienne,Laval,2:1,2:1,2,1,3,H,3,"3,36,38"
+france2,Ligue 2,France,2025-2026,2026-02-21,13:00,2026-02-21T13:00:00Z,Reims,Amiens,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2025-2026,2026-02-23,19:45,2026-02-23T19:45:00Z,Le Mans,Guingamp,1:0,1:1,1,1,2,D,29,"29,52"
+france2,Ligue 2,France,2025-2026,2026-02-27,19:00,2026-02-27T19:00:00Z,Grenoble,Boulogne,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2025-2026,2026-02-27,19:00,2026-02-27T19:00:00Z,Clermont,Dunkerque,0:1,2:1,2,1,3,H,26,"26,55,94"
+france2,Ligue 2,France,2025-2026,2026-02-27,19:00,2026-02-27T19:00:00Z,Montpellier,Reims,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2025-2026,2026-02-27,19:00,2026-02-27T19:00:00Z,Laval,Nancy,1:0,1:1,1,1,2,D,39,"39,80"
+france2,Ligue 2,France,2025-2026,2026-02-27,19:00,2026-02-27T19:00:00Z,Bastia,Annecy,0:2,0:2,0,2,2,A,2,"2,39"
+france2,Ligue 2,France,2025-2026,2026-02-28,13:00,2026-02-28T13:00:00Z,Red Star,Le Mans,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2025-2026,2026-02-28,13:00,2026-02-28T13:00:00Z,Guingamp,Rodez,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2025-2026,2026-02-28,19:00,2026-02-28T19:00:00Z,Pau FC,St Etienne,0:1,0:3,0,3,3,A,3,"3,64,94"
+france2,Ligue 2,France,2025-2026,2026-03-02,19:45,2026-03-02T19:45:00Z,Amiens,Troyes,0:0,0:2,0,2,2,A,52,"52,60"
+france2,Ligue 2,France,2025-2026,2026-03-06,19:00,2026-03-06T19:00:00Z,Laval,Guingamp,1:0,2:2,2,2,4,D,36,"36,53,69,83"
+france2,Ligue 2,France,2025-2026,2026-03-06,19:00,2026-03-06T19:00:00Z,Pau FC,Bastia,2:1,2:2,2,2,4,D,4,"4,13,31,93"
+france2,Ligue 2,France,2025-2026,2026-03-06,19:00,2026-03-06T19:00:00Z,Rodez,Grenoble,0:0,1:0,1,0,1,H,79,79
+france2,Ligue 2,France,2025-2026,2026-03-06,19:00,2026-03-06T19:00:00Z,Nancy,Montpellier,0:1,0:3,0,3,3,A,9,"9,76,81"
+france2,Ligue 2,France,2025-2026,2026-03-06,19:00,2026-03-06T19:00:00Z,Boulogne,Amiens,1:1,4:2,4,2,6,H,10,"10,42,58,73,77,96"
+france2,Ligue 2,France,2025-2026,2026-03-07,13:00,2026-03-07T13:00:00Z,Troyes,Clermont,0:0,2:1,2,1,3,H,51,"51,78,81"
+france2,Ligue 2,France,2025-2026,2026-03-07,19:00,2026-03-07T19:00:00Z,St Etienne,Red Star,0:0,2:0,2,0,2,H,65,"65,80"
+france2,Ligue 2,France,2025-2026,2026-03-07,13:00,2026-03-07T13:00:00Z,Le Mans,Annecy,2:0,3:0,3,0,3,H,16,"16,18,65"
+france2,Ligue 2,France,2025-2026,2026-03-09,19:45,2026-03-09T19:45:00Z,Dunkerque,Reims,1:0,1:1,1,1,2,D,40,"40,95"
+france2,Ligue 2,France,2025-2026,2026-03-13,19:00,2026-03-13T19:00:00Z,Guingamp,Amiens,1:0,1:0,1,0,1,H,25,25
+france2,Ligue 2,France,2025-2026,2026-03-13,19:00,2026-03-13T19:00:00Z,Bastia,Boulogne,0:1,0:1,0,1,1,A,23,23
+france2,Ligue 2,France,2025-2026,2026-03-13,19:00,2026-03-13T19:00:00Z,Montpellier,Laval,0:0,2:0,2,0,2,H,88,"88,90"
+france2,Ligue 2,France,2025-2026,2026-03-13,19:00,2026-03-13T19:00:00Z,Clermont,Pau FC,0:1,0:1,0,1,1,A,47,47
+france2,Ligue 2,France,2025-2026,2026-03-13,19:00,2026-03-13T19:00:00Z,Nancy,Le Mans,1:1,2:4,2,4,6,A,11,"11,39,48,59,79,94"
+france2,Ligue 2,France,2025-2026,2026-03-14,19:00,2026-03-14T19:00:00Z,Grenoble,St Etienne,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2025-2026,2026-03-14,13:00,2026-03-14T13:00:00Z,Red Star,Dunkerque,1:0,1:0,1,0,1,H,40,40
+france2,Ligue 2,France,2025-2026,2026-03-14,13:00,2026-03-14T13:00:00Z,Reims,Rodez,1:0,1:2,1,2,3,A,43,"43,87,96"
+france2,Ligue 2,France,2025-2026,2026-03-16,19:45,2026-03-16T19:45:00Z,Annecy,Troyes,1:0,1:2,1,2,3,A,41,"41,54,85"
+france2,Ligue 2,France,2025-2026,2026-03-20,19:00,2026-03-20T19:00:00Z,Pau FC,Montpellier,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2025-2026,2026-03-20,19:00,2026-03-20T19:00:00Z,Rodez,Bastia,1:1,1:1,1,1,2,D,24,"24,40"
+france2,Ligue 2,France,2025-2026,2026-03-20,19:00,2026-03-20T19:00:00Z,Amiens,Le Mans,2:3,3:4,3,4,7,A,2,"2,13,27,31,45,54,97"
+france2,Ligue 2,France,2025-2026,2026-03-20,19:00,2026-03-20T19:00:00Z,Boulogne,Nancy,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2025-2026,2026-03-20,19:00,2026-03-20T19:00:00Z,Clermont,Red Star,0:0,0:1,0,1,1,A,64,64
+france2,Ligue 2,France,2025-2026,2026-03-20,19:00,2026-03-20T19:00:00Z,Laval,Grenoble,0:1,3:2,3,2,5,H,13,"13,51,82,89,93"
+france2,Ligue 2,France,2025-2026,2026-03-21,13:00,2026-03-21T13:00:00Z,Guingamp,Reims,0:1,0:2,0,2,2,A,14,"14,70"
+france2,Ligue 2,France,2025-2026,2026-03-21,13:00,2026-03-21T13:00:00Z,Troyes,Dunkerque,2:1,5:1,5,1,6,H,1,"1,21,45,75,87,94"
+france2,Ligue 2,France,2025-2026,2026-03-21,19:00,2026-03-21T19:00:00Z,St Etienne,Annecy,3:0,4:0,4,0,4,H,18,"18,23,33,63"
+france2,Ligue 2,France,2025-2026,2026-04-03,18:00,2026-04-03T18:00:00Z,Annecy,Guingamp,0:0,1:0,1,0,1,H,63,63
+france2,Ligue 2,France,2025-2026,2026-04-03,18:00,2026-04-03T18:00:00Z,Bastia,Amiens,1:1,1:1,1,1,2,D,11,"11,23"
+france2,Ligue 2,France,2025-2026,2026-04-03,18:00,2026-04-03T18:00:00Z,Dunkerque,Rodez,0:1,1:1,1,1,2,D,25,"25,73"
+france2,Ligue 2,France,2025-2026,2026-04-03,18:00,2026-04-03T18:00:00Z,Red Star,Laval,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2025-2026,2026-04-03,18:00,2026-04-03T18:00:00Z,Grenoble,Clermont,2:1,2:2,2,2,4,D,9,"9,26,39,67"
+france2,Ligue 2,France,2025-2026,2026-04-04,12:00,2026-04-04T12:00:00Z,Reims,Boulogne,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2025-2026,2026-04-04,18:00,2026-04-04T18:00:00Z,Nancy,St Etienne,1:0,1:1,1,1,2,D,6,"6,97"
+france2,Ligue 2,France,2025-2026,2026-04-04,12:00,2026-04-04T12:00:00Z,Montpellier,Troyes,2:1,2:2,2,2,4,D,3,"3,4,47,61"
+france2,Ligue 2,France,2025-2026,2026-04-06,18:45,2026-04-06T18:45:00Z,Le Mans,Pau FC,2:0,4:0,4,0,4,H,26,"26,40,78,83"
+france2,Ligue 2,France,2025-2026,2026-04-10,18:00,2026-04-10T18:00:00Z,Annecy,Montpellier,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2025-2026,2026-04-10,18:00,2026-04-10T18:00:00Z,Laval,Reims,1:0,2:2,2,2,4,D,18,"18,57,63,68"
+france2,Ligue 2,France,2025-2026,2026-04-10,18:00,2026-04-10T18:00:00Z,Guingamp,Grenoble,0:1,1:1,1,1,2,D,16,"16,65"
+france2,Ligue 2,France,2025-2026,2026-04-10,18:00,2026-04-10T18:00:00Z,Amiens,Pau FC,0:1,0:1,0,1,1,A,12,12
+france2,Ligue 2,France,2025-2026,2026-04-10,18:00,2026-04-10T18:00:00Z,Clermont,Nancy,0:1,2:2,2,2,4,D,21,"21,50,54,61"
+france2,Ligue 2,France,2025-2026,2026-04-11,12:00,2026-04-11T12:00:00Z,Boulogne,Le Mans,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2025-2026,2026-04-11,18:00,2026-04-11T18:00:00Z,St Etienne,Dunkerque,1:1,2:1,2,1,3,H,22,"22,26,66"
+france2,Ligue 2,France,2025-2026,2026-04-11,12:00,2026-04-11T12:00:00Z,Red Star,Bastia,1:3,4:3,4,3,7,H,7,"7,15,34,37,48,58,86"
+france2,Ligue 2,France,2025-2026,2026-04-13,18:45,2026-04-13T18:45:00Z,Rodez,Troyes,0:1,2:1,2,1,3,H,3,"3,54,72"
+france2,Ligue 2,France,2025-2026,2026-04-17,18:00,2026-04-17T18:00:00Z,Rodez,Amiens,1:2,3:2,3,2,5,H,5,"5,16,29,49,66"
+france2,Ligue 2,France,2025-2026,2026-04-17,18:00,2026-04-17T18:00:00Z,Le Mans,Clermont,0:0,1:0,1,0,1,H,57,57
+france2,Ligue 2,France,2025-2026,2026-04-17,18:00,2026-04-17T18:00:00Z,Nancy,Annecy,0:2,1:5,1,5,6,A,21,"21,27,53,59,76,88"
+france2,Ligue 2,France,2025-2026,2026-04-17,18:00,2026-04-17T18:00:00Z,Montpellier,Grenoble,1:0,2:1,2,1,3,H,25,"25,71,90"
+france2,Ligue 2,France,2025-2026,2026-04-17,18:00,2026-04-17T18:00:00Z,Pau FC,Guingamp,0:1,2:1,2,1,3,H,35,"35,54,95"
+france2,Ligue 2,France,2025-2026,2026-04-18,18:00,2026-04-18T18:00:00Z,Bastia,St Etienne,1:0,2:0,2,0,2,H,1,"1,71"
+france2,Ligue 2,France,2025-2026,2026-04-18,12:00,2026-04-18T12:00:00Z,Reims,Red Star,2:0,3:2,3,2,5,H,6,"6,24,65,93,95"
+france2,Ligue 2,France,2025-2026,2026-04-18,12:00,2026-04-18T12:00:00Z,Troyes,Boulogne,0:0,1:0,1,0,1,H,47,47
+france2,Ligue 2,France,2025-2026,2026-04-20,18:45,2026-04-20T18:45:00Z,Dunkerque,Laval,0:1,0:2,0,2,2,A,7,"7,85"
+france2,Ligue 2,France,2025-2026,2026-04-24,18:00,2026-04-24T18:00:00Z,Amiens,Montpellier,0:1,0:2,0,2,2,A,18,"18,88"
+france2,Ligue 2,France,2025-2026,2026-04-24,18:00,2026-04-24T18:00:00Z,Annecy,Pau FC,3:0,5:1,5,1,6,H,15,"15,23,36,49,64,88"
+france2,Ligue 2,France,2025-2026,2026-04-24,18:00,2026-04-24T18:00:00Z,Red Star,Guingamp,3:1,3:2,3,2,5,H,6,"6,34,35,43,71"
+france2,Ligue 2,France,2025-2026,2026-04-24,18:00,2026-04-24T18:00:00Z,Laval,Rodez,0:0,0:0,0,0,0,D,,
+france2,Ligue 2,France,2025-2026,2026-04-24,18:00,2026-04-24T18:00:00Z,Clermont,Bastia,1:0,1:1,1,1,2,D,28,"28,91"
+france2,Ligue 2,France,2025-2026,2026-04-25,12:00,2026-04-25T12:00:00Z,Grenoble,Le Mans,1:1,1:1,1,1,2,D,35,"35,39"
+france2,Ligue 2,France,2025-2026,2026-04-25,18:00,2026-04-25T18:00:00Z,St Etienne,Troyes,0:0,0:3,0,3,3,A,53,"53,89,96"
+france2,Ligue 2,France,2025-2026,2026-04-25,12:00,2026-04-25T12:00:00Z,Reims,Nancy,1:0,1:1,1,1,2,D,8,"8,85"
+france2,Ligue 2,France,2025-2026,2026-04-27,18:45,2026-04-27T18:45:00Z,Boulogne,Dunkerque,1:2,2:6,2,6,8,A,8,"8,13,37,64,72,81,92,93"
+france2,Ligue 2,France,2025-2026,2026-05-02,18:00,2026-05-02T18:00:00Z,Amiens,Red Star,0:1,1:3,1,3,4,A,11,"11,50,82,93"
+france2,Ligue 2,France,2025-2026,2026-05-02,18:00,2026-05-02T18:00:00Z,Guingamp,Bastia,0:0,0:1,0,1,1,A,51,51
+france2,Ligue 2,France,2025-2026,2026-05-02,18:00,2026-05-02T18:00:00Z,Le Mans,Reims,1:1,1:1,1,1,2,D,20,"20,36"
+france2,Ligue 2,France,2025-2026,2026-05-02,18:00,2026-05-02T18:00:00Z,Montpellier,Clermont,1:2,1:2,1,2,3,A,22,"22,25,47"
+france2,Ligue 2,France,2025-2026,2026-05-02,18:00,2026-05-02T18:00:00Z,Pau FC,Nancy,1:0,1:3,1,3,4,A,26,"26,50,63,90"
+france2,Ligue 2,France,2025-2026,2026-05-02,18:00,2026-05-02T18:00:00Z,Rodez,St Etienne,1:0,2:1,2,1,3,H,17,"17,54,89"
+france2,Ligue 2,France,2025-2026,2026-05-02,18:00,2026-05-02T18:00:00Z,Troyes,Laval,2:0,4:0,4,0,4,H,4,"4,22,49,59"
+france2,Ligue 2,France,2025-2026,2026-05-02,18:00,2026-05-02T18:00:00Z,Dunkerque,Grenoble,0:0,0:1,0,1,1,A,89,89
+france2,Ligue 2,France,2025-2026,2026-05-02,18:00,2026-05-02T18:00:00Z,Boulogne,Annecy,0:1,1:2,1,2,3,A,46,"46,53,71"
+france2,Ligue 2,France,2025-2026,2026-05-09,18:00,2026-05-09T18:00:00Z,Laval,Boulogne,2:0,2:1,2,1,3,H,41,"41,44,91"
+france2,Ligue 2,France,2025-2026,2026-05-09,18:00,2026-05-09T18:00:00Z,Clermont,Guingamp,0:0,1:0,1,0,1,H,72,72
+france2,Ligue 2,France,2025-2026,2026-05-09,18:00,2026-05-09T18:00:00Z,Annecy,Rodez,0:2,1:2,1,2,3,A,13,"13,34,77"
+france2,Ligue 2,France,2025-2026,2026-05-09,18:00,2026-05-09T18:00:00Z,Grenoble,Troyes,0:0,1:0,1,0,1,H,86,86
+france2,Ligue 2,France,2025-2026,2026-05-09,18:00,2026-05-09T18:00:00Z,Nancy,Dunkerque,2:0,3:2,3,2,5,H,20,"20,34,79,84,91"
+france2,Ligue 2,France,2025-2026,2026-05-09,18:00,2026-05-09T18:00:00Z,Red Star,Montpellier,1:0,1:1,1,1,2,D,43,"43,88"
+france2,Ligue 2,France,2025-2026,2026-05-09,18:00,2026-05-09T18:00:00Z,Reims,Pau FC,2:2,5:3,5,3,8,H,14,"14,21,25,39,49,61,76,93"
+france2,Ligue 2,France,2025-2026,2026-05-09,18:00,2026-05-09T18:00:00Z,St Etienne,Amiens,2:0,5:0,5,0,5,H,7,"7,40,69,82,85"
+france2,Ligue 2,France,2025-2026,2026-05-09,18:00,2026-05-09T18:00:00Z,Bastia,Le Mans,0:1,0:2,0,2,2,A,16,"16,91"
+france2,Ligue 2,France,2025-2026,2026-05-12,18:30,2026-05-12T18:30:00Z,Red Star,Rodez,1:1,2:3,2,3,5,A,14,"14,29,61,67,69"
+france2,Ligue 2,France,2025-2026,2026-05-19,18:30,2026-05-19T18:30:00Z,Rouen,Laval,0:1,1:1,1,1,2,D,18,"18,48"
+france2,Ligue 2,France,2025-2026,2026-05-24,15:00,2026-05-24T15:00:00Z,Laval,Rouen,1:0,1:0,1,0,1,H,25,25

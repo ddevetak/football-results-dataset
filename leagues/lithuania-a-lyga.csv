@@ -1,0 +1,541 @@
+league,league_name,country,season,match_date,time,kickoff_utc,home_team,away_team,ht_result,ft_result,home_goals,away_goals,total_goals,result,first_goal_time,all_goal_times
+lithuania,A Lyga,Lithuania,2023,2023-03-03,17:30,2023-03-03T17:30:00Z,Riteriai,FA Siauliai,0:0,0:1,0,1,1,A,47,47
+lithuania,A Lyga,Lithuania,2023,2023-03-04,18:00,2023-03-04T18:00:00Z,Hegelmann,Dainava Alytus,1:0,3:0,3,0,3,H,40,"40,54,87"
+lithuania,A Lyga,Lithuania,2023,2023-03-04,15:00,2023-03-04T15:00:00Z,Suduva,Kauno Zalgiris,1:1,2:4,2,4,6,A,24,"24,35,50,61,86,92"
+lithuania,A Lyga,Lithuania,2023,2023-03-05,15:55,2023-03-05T15:55:00Z,Zalgiris,Dziugas Telsiai,2:2,2:3,2,3,5,A,11,"11,26,31,37,65"
+lithuania,A Lyga,Lithuania,2023,2023-03-05,13:00,2023-03-05T13:00:00Z,Banga,FK Panevezys,0:2,0:4,0,4,4,A,14,"14,43,71,73"
+lithuania,A Lyga,Lithuania,2023,2023-03-10,17:30,2023-03-10T17:30:00Z,Kauno Zalgiris,FA Siauliai,0:0,0:0,0,0,0,D,,
+lithuania,A Lyga,Lithuania,2023,2023-03-11,11:00,2023-03-11T11:00:00Z,Suduva,Hegelmann,1:0,2:0,2,0,2,H,35,"35,48"
+lithuania,A Lyga,Lithuania,2023,2023-03-11,15:30,2023-03-11T15:30:00Z,Zalgiris,Banga,0:0,1:0,1,0,1,H,84,84
+lithuania,A Lyga,Lithuania,2023,2023-03-12,13:00,2023-03-12T13:00:00Z,Dziugas Telsiai,Dainava Alytus,0:0,0:1,0,1,1,A,79,79
+lithuania,A Lyga,Lithuania,2023,2023-03-12,15:55,2023-03-12T15:55:00Z,Riteriai,FK Panevezys,0:2,0:4,0,4,4,A,15,"15,36,57,83"
+lithuania,A Lyga,Lithuania,2023,2023-03-14,16:00,2023-03-14T16:00:00Z,FA Siauliai,Hegelmann,1:0,3:1,3,1,4,H,36,"36,49,52,54"
+lithuania,A Lyga,Lithuania,2023,2023-03-14,18:00,2023-03-14T18:00:00Z,Kauno Zalgiris,Zalgiris,0:1,1:1,1,1,2,D,22,"22,70"
+lithuania,A Lyga,Lithuania,2023,2023-03-15,17:30,2023-03-15T17:30:00Z,Riteriai,Dainava Alytus,0:0,0:0,0,0,0,D,,
+lithuania,A Lyga,Lithuania,2023,2023-03-15,17:00,2023-03-15T17:00:00Z,Suduva,FK Panevezys,0:1,0:2,0,2,2,A,44,"44,82"
+lithuania,A Lyga,Lithuania,2023,2023-03-15,16:00,2023-03-15T16:00:00Z,Banga,Dziugas Telsiai,1:0,2:0,2,0,2,H,12,"12,68"
+lithuania,A Lyga,Lithuania,2023,2023-03-18,13:00,2023-03-18T13:00:00Z,Hegelmann,Dziugas Telsiai,1:0,2:0,2,0,2,H,16,"16,86"
+lithuania,A Lyga,Lithuania,2023,2023-03-18,15:00,2023-03-18T15:00:00Z,Dainava Alytus,Banga,0:1,2:1,2,1,3,H,21,"21,69,83"
+lithuania,A Lyga,Lithuania,2023,2023-03-19,13:00,2023-03-19T13:00:00Z,FA Siauliai,Suduva,3:0,3:0,3,0,3,H,23,"23,36,43"
+lithuania,A Lyga,Lithuania,2023,2023-03-19,11:00,2023-03-19T11:00:00Z,FK Panevezys,Kauno Zalgiris,0:1,2:1,2,1,3,H,45,"45,57,87"
+lithuania,A Lyga,Lithuania,2023,2023-03-19,15:55,2023-03-19T15:55:00Z,Zalgiris,Riteriai,0:0,1:0,1,0,1,H,88,88
+lithuania,A Lyga,Lithuania,2023,2023-03-31,15:00,2023-03-31T15:00:00Z,Banga,Hegelmann,0:3,0:5,0,5,5,A,3,"3,18,38,66,75"
+lithuania,A Lyga,Lithuania,2023,2023-04-01,12:00,2023-04-01T12:00:00Z,Dziugas Telsiai,Riteriai,1:1,1:1,1,1,2,D,26,"26,28"
+lithuania,A Lyga,Lithuania,2023,2023-04-01,10:00,2023-04-01T10:00:00Z,FK Panevezys,FA Siauliai,0:0,3:1,3,1,4,H,78,"78,82,85,95"
+lithuania,A Lyga,Lithuania,2023,2023-04-01,16:00,2023-04-01T16:00:00Z,Zalgiris,Suduva,1:0,4:0,4,0,4,H,39,"39,56,59,73"
+lithuania,A Lyga,Lithuania,2023,2023-04-02,14:55,2023-04-02T14:55:00Z,Dainava Alytus,Kauno Zalgiris,0:0,0:0,0,0,0,D,,
+lithuania,A Lyga,Lithuania,2023,2023-04-04,15:00,2023-04-04T15:00:00Z,FA Siauliai,Zalgiris,1:0,1:0,1,0,1,H,46,46
+lithuania,A Lyga,Lithuania,2023,2023-04-04,15:00,2023-04-04T15:00:00Z,Hegelmann,FK Panevezys,2:1,2:4,2,4,6,A,25,"25,31,32,61,68,89"
+lithuania,A Lyga,Lithuania,2023,2023-04-05,16:00,2023-04-05T16:00:00Z,Riteriai,Banga,0:0,0:0,0,0,0,D,,
+lithuania,A Lyga,Lithuania,2023,2023-04-05,15:00,2023-04-05T15:00:00Z,Kauno Zalgiris,Dziugas Telsiai,0:1,3:1,3,1,4,H,17,"17,56,60,85"
+lithuania,A Lyga,Lithuania,2023,2023-04-05,17:00,2023-04-05T17:00:00Z,Suduva,Dainava Alytus,1:0,2:0,2,0,2,H,20,"20,72"
+lithuania,A Lyga,Lithuania,2023,2023-04-08,14:00,2023-04-08T14:00:00Z,Dainava Alytus,FA Siauliai,0:0,0:0,0,0,0,D,,
+lithuania,A Lyga,Lithuania,2023,2023-04-08,12:00,2023-04-08T12:00:00Z,FK Panevezys,Zalgiris,0:0,0:0,0,0,0,D,,
+lithuania,A Lyga,Lithuania,2023,2023-04-09,12:00,2023-04-09T12:00:00Z,Dziugas Telsiai,Suduva,0:2,0:2,0,2,2,A,6,"6,8"
+lithuania,A Lyga,Lithuania,2023,2023-04-09,10:00,2023-04-09T10:00:00Z,Hegelmann,Riteriai,0:0,0:1,0,1,1,A,64,64
+lithuania,A Lyga,Lithuania,2023,2023-04-09,14:55,2023-04-09T14:55:00Z,Banga,Kauno Zalgiris,0:2,0:2,0,2,2,A,11,"11,28"
+lithuania,A Lyga,Lithuania,2023,2023-04-14,15:00,2023-04-14T15:00:00Z,Suduva,Banga,0:1,0:2,0,2,2,A,8,"8,92"
+lithuania,A Lyga,Lithuania,2023,2023-04-15,12:00,2023-04-15T12:00:00Z,FA Siauliai,Dziugas Telsiai,1:0,2:0,2,0,2,H,27,"27,78"
+lithuania,A Lyga,Lithuania,2023,2023-04-15,10:00,2023-04-15T10:00:00Z,FK Panevezys,Dainava Alytus,0:0,0:0,0,0,0,D,,
+lithuania,A Lyga,Lithuania,2023,2023-04-15,14:00,2023-04-15T14:00:00Z,Kauno Zalgiris,Riteriai,2:0,3:1,3,1,4,H,40,"40,44,52,73"
+lithuania,A Lyga,Lithuania,2023,2023-04-16,14:55,2023-04-16T14:55:00Z,Zalgiris,Hegelmann,0:0,1:0,1,0,1,H,65,65
+lithuania,A Lyga,Lithuania,2023,2023-04-18,17:00,2023-04-18T17:00:00Z,Riteriai,Suduva,1:0,1:0,1,0,1,H,23,23
+lithuania,A Lyga,Lithuania,2023,2023-04-18,15:00,2023-04-18T15:00:00Z,Banga,FA Siauliai,0:1,0:1,0,1,1,A,45,45
+lithuania,A Lyga,Lithuania,2023,2023-04-19,15:00,2023-04-19T15:00:00Z,Dziugas Telsiai,FK Panevezys,0:1,0:3,0,3,3,A,31,"31,75,85"
+lithuania,A Lyga,Lithuania,2023,2023-04-19,17:00,2023-04-19T17:00:00Z,Dainava Alytus,Zalgiris,0:1,0:2,0,2,2,A,49,"49,77"
+lithuania,A Lyga,Lithuania,2023,2023-04-19,16:00,2023-04-19T16:00:00Z,Hegelmann,Kauno Zalgiris,0:1,3:2,3,2,5,H,40,"40,65,74,78,84"
+lithuania,A Lyga,Lithuania,2023,2023-04-22,14:00,2023-04-22T14:00:00Z,FA Siauliai,Riteriai,0:0,1:1,1,1,2,D,50,"50,78"
+lithuania,A Lyga,Lithuania,2023,2023-04-23,10:00,2023-04-23T10:00:00Z,Dziugas Telsiai,Zalgiris,0:0,0:2,0,2,2,A,50,"50,93"
+lithuania,A Lyga,Lithuania,2023,2023-04-23,12:00,2023-04-23T12:00:00Z,Dainava Alytus,Hegelmann,0:0,1:0,1,0,1,H,86,86
+lithuania,A Lyga,Lithuania,2023,2023-04-23,14:55,2023-04-23T14:55:00Z,Kauno Zalgiris,Suduva,0:0,3:0,3,0,3,H,50,"50,79,92"
+lithuania,A Lyga,Lithuania,2023,2023-04-24,15:00,2023-04-24T15:00:00Z,FK Panevezys,Banga,1:0,2:0,2,0,2,H,34,"34,72"
+lithuania,A Lyga,Lithuania,2023,2023-04-28,15:00,2023-04-28T15:00:00Z,Hegelmann,Suduva,3:0,6:0,6,0,6,H,25,"25,33,35,60,74,88"
+lithuania,A Lyga,Lithuania,2023,2023-04-29,14:00,2023-04-29T14:00:00Z,Dainava Alytus,Dziugas Telsiai,1:1,2:2,2,2,4,D,28,"28,35,50,95"
+lithuania,A Lyga,Lithuania,2023,2023-04-29,10:00,2023-04-29T10:00:00Z,FK Panevezys,Riteriai,0:1,3:1,3,1,4,H,12,"12,53,55,92"
+lithuania,A Lyga,Lithuania,2023,2023-04-29,15:00,2023-04-29T15:00:00Z,FA Siauliai,Kauno Zalgiris,0:0,1:0,1,0,1,H,53,53
+lithuania,A Lyga,Lithuania,2023,2023-04-30,14:55,2023-04-30T14:55:00Z,Banga,Zalgiris,0:0,0:2,0,2,2,A,73,"73,83"
+lithuania,A Lyga,Lithuania,2023,2023-05-02,15:00,2023-05-02T15:00:00Z,Dziugas Telsiai,Hegelmann,1:0,2:0,2,0,2,H,14,"14,67"
+lithuania,A Lyga,Lithuania,2023,2023-05-02,17:00,2023-05-02T17:00:00Z,Suduva,FA Siauliai,0:2,0:2,0,2,2,A,14,"14,22"
+lithuania,A Lyga,Lithuania,2023,2023-05-03,15:00,2023-05-03T15:00:00Z,Banga,Dainava Alytus,1:1,2:1,2,1,3,H,25,"25,35,48"
+lithuania,A Lyga,Lithuania,2023,2023-05-03,17:00,2023-05-03T17:00:00Z,Riteriai,Zalgiris,0:0,0:2,0,2,2,A,46,"46,77"
+lithuania,A Lyga,Lithuania,2023,2023-05-04,16:00,2023-05-04T16:00:00Z,Kauno Zalgiris,FK Panevezys,0:0,0:1,0,1,1,A,87,87
+lithuania,A Lyga,Lithuania,2023,2023-05-12,15:00,2023-05-12T15:00:00Z,Hegelmann,FA Siauliai,2:2,2:3,2,3,5,A,16,"16,42,43,45,56"
+lithuania,A Lyga,Lithuania,2023,2023-05-13,12:00,2023-05-13T12:00:00Z,Dainava Alytus,Riteriai,1:0,5:0,5,0,5,H,37,"37,54,66,80,87"
+lithuania,A Lyga,Lithuania,2023,2023-05-13,14:00,2023-05-13T14:00:00Z,FK Panevezys,Suduva,0:0,0:0,0,0,0,D,,
+lithuania,A Lyga,Lithuania,2023,2023-05-14,12:00,2023-05-14T12:00:00Z,Dziugas Telsiai,Banga,0:1,1:2,1,2,3,A,24,"24,58,89"
+lithuania,A Lyga,Lithuania,2023,2023-05-14,14:55,2023-05-14T14:55:00Z,Zalgiris,Kauno Zalgiris,1:0,2:1,2,1,3,H,4,"4,74,92"
+lithuania,A Lyga,Lithuania,2023,2023-05-19,15:00,2023-05-19T15:00:00Z,Hegelmann,Banga,3:0,5:0,5,0,5,H,3,"3,39,45,67,85"
+lithuania,A Lyga,Lithuania,2023,2023-05-20,12:00,2023-05-20T12:00:00Z,Suduva,Zalgiris,0:1,2:1,2,1,3,H,31,"31,59,84"
+lithuania,A Lyga,Lithuania,2023,2023-05-20,14:00,2023-05-20T14:00:00Z,Kauno Zalgiris,Dainava Alytus,1:0,1:0,1,0,1,H,30,30
+lithuania,A Lyga,Lithuania,2023,2023-05-21,13:00,2023-05-21T13:00:00Z,Riteriai,Dziugas Telsiai,0:0,1:1,1,1,2,D,84,"84,96"
+lithuania,A Lyga,Lithuania,2023,2023-05-21,14:55,2023-05-21T14:55:00Z,FA Siauliai,FK Panevezys,0:0,0:0,0,0,0,D,,
+lithuania,A Lyga,Lithuania,2023,2023-05-26,15:00,2023-05-26T15:00:00Z,Suduva,Dziugas Telsiai,0:0,1:0,1,0,1,H,75,75
+lithuania,A Lyga,Lithuania,2023,2023-05-27,14:00,2023-05-27T14:00:00Z,FA Siauliai,Dainava Alytus,1:0,2:0,2,0,2,H,1,"1,62"
+lithuania,A Lyga,Lithuania,2023,2023-05-27,16:00,2023-05-27T16:00:00Z,Riteriai,Hegelmann,0:2,0:4,0,4,4,A,29,"29,40,58,71"
+lithuania,A Lyga,Lithuania,2023,2023-05-28,13:00,2023-05-28T13:00:00Z,Kauno Zalgiris,Banga,0:0,0:0,0,0,0,D,,
+lithuania,A Lyga,Lithuania,2023,2023-05-28,14:55,2023-05-28T14:55:00Z,Zalgiris,FK Panevezys,0:0,2:1,2,1,3,H,48,"48,75,97"
+lithuania,A Lyga,Lithuania,2023,2023-06-02,15:00,2023-06-02T15:00:00Z,Dziugas Telsiai,Kauno Zalgiris,0:0,0:0,0,0,0,D,,
+lithuania,A Lyga,Lithuania,2023,2023-06-03,14:00,2023-06-03T14:00:00Z,Banga,Riteriai,0:0,1:1,1,1,2,D,75,"75,84"
+lithuania,A Lyga,Lithuania,2023,2023-06-03,12:00,2023-06-03T12:00:00Z,Dainava Alytus,Suduva,0:1,2:1,2,1,3,H,42,"42,82,86"
+lithuania,A Lyga,Lithuania,2023,2023-06-03,16:00,2023-06-03T16:00:00Z,FK Panevezys,Hegelmann,1:0,1:0,1,0,1,H,32,32
+lithuania,A Lyga,Lithuania,2023,2023-06-04,14:55,2023-06-04T14:55:00Z,Zalgiris,FA Siauliai,1:2,2:2,2,2,4,D,7,"7,26,28,83"
+lithuania,A Lyga,Lithuania,2023,2023-06-06,17:00,2023-06-06T17:00:00Z,Riteriai,Kauno Zalgiris,1:1,1:1,1,1,2,D,23,"23,26"
+lithuania,A Lyga,Lithuania,2023,2023-06-06,15:00,2023-06-06T15:00:00Z,Banga,Suduva,1:0,1:0,1,0,1,H,4,4
+lithuania,A Lyga,Lithuania,2023,2023-06-07,15:00,2023-06-07T15:00:00Z,Dziugas Telsiai,FA Siauliai,0:0,1:1,1,1,2,D,59,"59,78"
+lithuania,A Lyga,Lithuania,2023,2023-06-07,17:00,2023-06-07T17:00:00Z,Hegelmann,Zalgiris,0:0,0:1,0,1,1,A,90,90
+lithuania,A Lyga,Lithuania,2023,2023-06-07,16:00,2023-06-07T16:00:00Z,Dainava Alytus,FK Panevezys,0:1,0:1,0,1,1,A,7,7
+lithuania,A Lyga,Lithuania,2023,2023-06-10,14:00,2023-06-10T14:00:00Z,Suduva,Riteriai,0:0,0:0,0,0,0,D,,
+lithuania,A Lyga,Lithuania,2023,2023-06-10,16:00,2023-06-10T16:00:00Z,FA Siauliai,Banga,0:1,1:1,1,1,2,D,39,"39,66"
+lithuania,A Lyga,Lithuania,2023,2023-06-11,14:55,2023-06-11T14:55:00Z,FK Panevezys,Dziugas Telsiai,2:0,4:0,4,0,4,H,3,"3,46,63,93"
+lithuania,A Lyga,Lithuania,2023,2023-06-11,13:00,2023-06-11T13:00:00Z,Zalgiris,Dainava Alytus,0:0,0:0,0,0,0,D,,
+lithuania,A Lyga,Lithuania,2023,2023-06-22,16:00,2023-06-22T16:00:00Z,Dziugas Telsiai,Zalgiris,0:1,1:2,1,2,3,A,12,"12,66,77"
+lithuania,A Lyga,Lithuania,2023,2023-06-22,17:00,2023-06-22T17:00:00Z,Kauno Zalgiris,Suduva,0:0,1:1,1,1,2,D,93,"93,97"
+lithuania,A Lyga,Lithuania,2023,2023-06-24,10:00,2023-06-24T10:00:00Z,Hegelmann,Dainava Alytus,0:0,0:0,0,0,0,D,,
+lithuania,A Lyga,Lithuania,2023,2023-06-24,16:00,2023-06-24T16:00:00Z,FA Siauliai,Riteriai,1:0,2:0,2,0,2,H,29,"29,64"
+lithuania,A Lyga,Lithuania,2023,2023-06-25,15:00,2023-06-25T15:00:00Z,Banga,FK Panevezys,0:1,0:1,0,1,1,A,43,43
+lithuania,A Lyga,Lithuania,2023,2023-06-27,16:00,2023-06-27T16:00:00Z,Kauno Zalgiris,Zalgiris,0:3,2:5,2,5,7,A,21,"21,31,45,58,65,83,85"
+lithuania,A Lyga,Lithuania,2023,2023-06-28,16:00,2023-06-28T16:00:00Z,FA Siauliai,Hegelmann,1:1,1:3,1,3,4,A,8,"8,48,67,86"
+lithuania,A Lyga,Lithuania,2023,2023-06-30,15:00,2023-06-30T15:00:00Z,FK Panevezys,Riteriai,1:0,1:0,1,0,1,H,36,36
+lithuania,A Lyga,Lithuania,2023,2023-07-01,15:00,2023-07-01T15:00:00Z,Dziugas Telsiai,Dainava Alytus,1:0,2:1,2,1,3,H,7,"7,57,85"
+lithuania,A Lyga,Lithuania,2023,2023-07-02,17:00,2023-07-02T17:00:00Z,Banga,Zalgiris,0:1,1:4,1,4,5,A,40,"40,47,68,84,91"
+lithuania,A Lyga,Lithuania,2023,2023-07-02,14:55,2023-07-02T14:55:00Z,Kauno Zalgiris,FA Siauliai,2:1,3:2,3,2,5,H,23,"23,25,31,71,79"
+lithuania,A Lyga,Lithuania,2023,2023-07-02,17:00,2023-07-02T17:00:00Z,Suduva,Hegelmann,0:0,0:1,0,1,1,A,87,87
+lithuania,A Lyga,Lithuania,2023,2023-07-06,16:00,2023-07-06T16:00:00Z,Zalgiris,Riteriai,1:0,3:0,3,0,3,H,36,"36,49,90"
+lithuania,A Lyga,Lithuania,2023,2023-07-07,16:00,2023-07-07T16:00:00Z,FK Panevezys,Kauno Zalgiris,1:0,3:0,3,0,3,H,7,"7,53,92"
+lithuania,A Lyga,Lithuania,2023,2023-07-08,16:00,2023-07-08T16:00:00Z,FA Siauliai,Suduva,1:1,3:2,3,2,5,H,17,"17,38,87,90,95"
+lithuania,A Lyga,Lithuania,2023,2023-07-08,14:00,2023-07-08T14:00:00Z,Dziugas Telsiai,Hegelmann,0:0,1:2,1,2,3,A,49,"49,83,84"
+lithuania,A Lyga,Lithuania,2023,2023-07-09,14:55,2023-07-09T14:55:00Z,Dainava Alytus,Banga,0:0,0:1,0,1,1,A,93,93
+lithuania,A Lyga,Lithuania,2023,2023-07-14,16:00,2023-07-14T16:00:00Z,Banga,Dziugas Telsiai,0:0,0:1,0,1,1,A,82,82
+lithuania,A Lyga,Lithuania,2023,2023-07-16,14:55,2023-07-16T14:55:00Z,Riteriai,Dainava Alytus,1:3,1:3,1,3,4,A,7,"7,34,35,43"
+lithuania,A Lyga,Lithuania,2023,2023-07-18,17:00,2023-07-18T17:00:00Z,Banga,Kauno Zalgiris,0:1,1:1,1,1,2,D,5,"5,63"
+lithuania,A Lyga,Lithuania,2023,2023-07-21,16:00,2023-07-21T16:00:00Z,Zalgiris,Suduva,0:0,4:0,4,0,4,H,52,"52,62,65,76"
+lithuania,A Lyga,Lithuania,2023,2023-07-22,16:00,2023-07-22T16:00:00Z,Dainava Alytus,Kauno Zalgiris,0:0,1:1,1,1,2,D,83,"83,96"
+lithuania,A Lyga,Lithuania,2023,2023-07-23,14:55,2023-07-23T14:55:00Z,Dziugas Telsiai,Riteriai,1:2,2:2,2,2,4,D,6,"6,41,44,96"
+lithuania,A Lyga,Lithuania,2023,2023-07-24,17:00,2023-07-24T17:00:00Z,FK Panevezys,FA Siauliai,0:0,2:0,2,0,2,H,73,"73,80"
+lithuania,A Lyga,Lithuania,2023,2023-07-25,16:00,2023-07-25T16:00:00Z,Banga,Hegelmann,0:2,0:3,0,3,3,A,14,"14,40,85"
+lithuania,A Lyga,Lithuania,2023,2023-07-28,16:00,2023-07-28T16:00:00Z,Dainava Alytus,FA Siauliai,0:0,1:2,1,2,3,A,66,"66,82,86"
+lithuania,A Lyga,Lithuania,2023,2023-07-29,15:00,2023-07-29T15:00:00Z,Dziugas Telsiai,Suduva,1:1,1:1,1,1,2,D,5,"5,37"
+lithuania,A Lyga,Lithuania,2023,2023-07-30,15:00,2023-07-30T15:00:00Z,Hegelmann,Riteriai,1:0,1:0,1,0,1,H,28,28
+lithuania,A Lyga,Lithuania,2023,2023-07-30,18:00,2023-07-30T18:00:00Z,Zalgiris,FK Panevezys,1:1,1:2,1,2,3,A,1,"1,33,68"
+lithuania,A Lyga,Lithuania,2023,2023-08-04,16:00,2023-08-04T16:00:00Z,Suduva,Dainava Alytus,0:0,2:0,2,0,2,H,68,"68,95"
+lithuania,A Lyga,Lithuania,2023,2023-08-05,15:00,2023-08-05T15:00:00Z,Riteriai,Banga,0:1,0:1,0,1,1,A,18,18
+lithuania,A Lyga,Lithuania,2023,2023-08-06,14:55,2023-08-06T14:55:00Z,FA Siauliai,Zalgiris,0:0,0:0,0,0,0,D,,
+lithuania,A Lyga,Lithuania,2023,2023-08-06,16:00,2023-08-06T16:00:00Z,Kauno Zalgiris,Dziugas Telsiai,0:0,0:0,0,0,0,D,,
+lithuania,A Lyga,Lithuania,2023,2023-08-07,16:00,2023-08-07T16:00:00Z,FK Panevezys,Hegelmann,0:1,2:2,2,2,4,D,1,"1,53,59,89"
+lithuania,A Lyga,Lithuania,2023,2023-08-11,16:00,2023-08-11T16:00:00Z,FA Siauliai,Dziugas Telsiai,,3:0,3,0,3,H,,
+lithuania,A Lyga,Lithuania,2023,2023-08-11,16:00,2023-08-11T16:00:00Z,Suduva,Banga,0:0,1:0,1,0,1,H,59,59
+lithuania,A Lyga,Lithuania,2023,2023-08-13,17:00,2023-08-13T17:00:00Z,Zalgiris,Hegelmann,3:0,4:0,4,0,4,H,9,"9,20,32,69"
+lithuania,A Lyga,Lithuania,2023,2023-08-13,14:55,2023-08-13T14:55:00Z,Kauno Zalgiris,Riteriai,2:2,3:2,3,2,5,H,6,"6,14,26,46,48"
+lithuania,A Lyga,Lithuania,2023,2023-08-13,12:00,2023-08-13T12:00:00Z,FK Panevezys,Dainava Alytus,0:0,2:0,2,0,2,H,66,"66,69"
+lithuania,A Lyga,Lithuania,2023,2023-08-18,16:00,2023-08-18T16:00:00Z,Riteriai,Suduva,0:1,1:2,1,2,3,A,8,"8,84,93"
+lithuania,A Lyga,Lithuania,2023,2023-08-19,13:00,2023-08-19T13:00:00Z,Dziugas Telsiai,FK Panevezys,0:1,0:3,0,3,3,A,46,"46,65,94"
+lithuania,A Lyga,Lithuania,2023,2023-08-19,15:00,2023-08-19T15:00:00Z,Banga,FA Siauliai,0:1,1:1,1,1,2,D,28,"28,76"
+lithuania,A Lyga,Lithuania,2023,2023-08-20,16:00,2023-08-20T16:00:00Z,Hegelmann,Kauno Zalgiris,1:0,1:1,1,1,2,D,28,"28,61"
+lithuania,A Lyga,Lithuania,2023,2023-08-20,14:55,2023-08-20T14:55:00Z,Dainava Alytus,Zalgiris,0:0,0:2,0,2,2,A,67,"67,72"
+lithuania,A Lyga,Lithuania,2023,2023-08-25,16:00,2023-08-25T16:00:00Z,Riteriai,FA Siauliai,0:0,0:1,0,1,1,A,70,70
+lithuania,A Lyga,Lithuania,2023,2023-08-26,14:00,2023-08-26T14:00:00Z,Suduva,Kauno Zalgiris,2:1,2:6,2,6,8,A,8,"8,12,25,56,61,81,84,93"
+lithuania,A Lyga,Lithuania,2023,2023-08-26,16:00,2023-08-26T16:00:00Z,Dainava Alytus,Hegelmann,0:0,1:2,1,2,3,A,48,"48,50,87"
+lithuania,A Lyga,Lithuania,2023,2023-08-27,14:55,2023-08-27T14:55:00Z,Zalgiris,Dziugas Telsiai,2:0,4:1,4,1,5,H,8,"8,34,62,64,88"
+lithuania,A Lyga,Lithuania,2023,2023-08-27,12:00,2023-08-27T12:00:00Z,FK Panevezys,Banga,1:0,2:0,2,0,2,H,29,"29,82"
+lithuania,A Lyga,Lithuania,2023,2023-09-02,14:00,2023-09-02T14:00:00Z,Dainava Alytus,Dziugas Telsiai,0:0,1:0,1,0,1,H,52,52
+lithuania,A Lyga,Lithuania,2023,2023-09-02,10:00,2023-09-02T10:00:00Z,Riteriai,FK Panevezys,0:1,0:2,0,2,2,A,28,"28,82"
+lithuania,A Lyga,Lithuania,2023,2023-09-02,12:00,2023-09-02T12:00:00Z,Hegelmann,Suduva,1:0,2:0,2,0,2,H,34,"34,51"
+lithuania,A Lyga,Lithuania,2023,2023-09-03,14:55,2023-09-03T14:55:00Z,FA Siauliai,Kauno Zalgiris,0:1,1:1,1,1,2,D,3,"3,99"
+lithuania,A Lyga,Lithuania,2023,2023-09-03,15:00,2023-09-03T15:00:00Z,Zalgiris,Banga,1:0,1:0,1,0,1,H,6,6
+lithuania,A Lyga,Lithuania,2023,2023-09-16,15:00,2023-09-16T15:00:00Z,Banga,Dainava Alytus,0:0,1:0,1,0,1,H,94,94
+lithuania,A Lyga,Lithuania,2023,2023-09-16,12:00,2023-09-16T12:00:00Z,Suduva,FK Panevezys,0:0,0:1,0,1,1,A,48,48
+lithuania,A Lyga,Lithuania,2023,2023-09-17,12:00,2023-09-17T12:00:00Z,Hegelmann,Dziugas Telsiai,0:0,1:1,1,1,2,D,55,"55,77"
+lithuania,A Lyga,Lithuania,2023,2023-09-17,14:55,2023-09-17T14:55:00Z,Riteriai,Zalgiris,1:2,2:6,2,6,8,A,9,"9,14,18,49,58,61,64,84"
+lithuania,A Lyga,Lithuania,2023,2023-09-22,15:00,2023-09-22T15:00:00Z,Dainava Alytus,Riteriai,0:1,0:1,0,1,1,A,20,20
+lithuania,A Lyga,Lithuania,2023,2023-09-23,12:00,2023-09-23T12:00:00Z,Dziugas Telsiai,Banga,0:0,0:1,0,1,1,A,87,87
+lithuania,A Lyga,Lithuania,2023,2023-09-23,14:00,2023-09-23T14:00:00Z,FK Panevezys,Suduva,2:1,2:1,2,1,3,H,21,"21,35,38"
+lithuania,A Lyga,Lithuania,2023,2023-09-24,12:00,2023-09-24T12:00:00Z,Hegelmann,FA Siauliai,1:0,3:1,3,1,4,H,29,"29,49,59,91"
+lithuania,A Lyga,Lithuania,2023,2023-09-24,14:55,2023-09-24T14:55:00Z,Zalgiris,Kauno Zalgiris,0:1,0:2,0,2,2,A,31,"31,75"
+lithuania,A Lyga,Lithuania,2023,2023-09-28,16:00,2023-09-28T16:00:00Z,Kauno Zalgiris,Dainava Alytus,1:0,1:1,1,1,2,D,8,"8,66"
+lithuania,A Lyga,Lithuania,2023,2023-09-29,15:00,2023-09-29T15:00:00Z,Hegelmann,Banga,0:0,1:0,1,0,1,H,74,74
+lithuania,A Lyga,Lithuania,2023,2023-09-30,12:00,2023-09-30T12:00:00Z,Suduva,Zalgiris,0:1,0:2,0,2,2,A,42,"42,93"
+lithuania,A Lyga,Lithuania,2023,2023-09-30,14:00,2023-09-30T14:00:00Z,Riteriai,Dziugas Telsiai,0:0,0:0,0,0,0,D,,
+lithuania,A Lyga,Lithuania,2023,2023-10-07,14:00,2023-10-07T14:00:00Z,Suduva,Dziugas Telsiai,0:0,0:0,0,0,0,D,,
+lithuania,A Lyga,Lithuania,2023,2023-10-07,12:00,2023-10-07T12:00:00Z,Kauno Zalgiris,Banga,1:1,3:1,3,1,4,H,15,"15,40,53,61"
+lithuania,A Lyga,Lithuania,2023,2023-10-07,16:00,2023-10-07T16:00:00Z,Riteriai,Hegelmann,0:0,2:3,2,3,5,A,51,"51,72,86,87,95"
+lithuania,A Lyga,Lithuania,2023,2023-10-08,14:55,2023-10-08T14:55:00Z,FK Panevezys,Zalgiris,1:0,2:0,2,0,2,H,12,"12,86"
+lithuania,A Lyga,Lithuania,2023,2023-10-08,13:00,2023-10-08T13:00:00Z,FA Siauliai,Dainava Alytus,0:0,0:0,0,0,0,D,,
+lithuania,A Lyga,Lithuania,2023,2023-10-20,15:00,2023-10-20T15:00:00Z,Dainava Alytus,Suduva,0:1,1:2,1,2,3,A,22,"22,48,51"
+lithuania,A Lyga,Lithuania,2023,2023-10-21,14:00,2023-10-21T14:00:00Z,Banga,Riteriai,1:0,1:2,1,2,3,A,45,"45,56,85"
+lithuania,A Lyga,Lithuania,2023,2023-10-21,12:00,2023-10-21T12:00:00Z,Hegelmann,FK Panevezys,0:0,0:0,0,0,0,D,,
+lithuania,A Lyga,Lithuania,2023,2023-10-21,12:00,2023-10-21T12:00:00Z,Dziugas Telsiai,Kauno Zalgiris,0:1,0:2,0,2,2,A,11,"11,91"
+lithuania,A Lyga,Lithuania,2023,2023-10-22,14:55,2023-10-22T14:55:00Z,Zalgiris,FA Siauliai,1:0,2:2,2,2,4,D,37,"37,63,75,87"
+lithuania,A Lyga,Lithuania,2023,2023-10-25,15:00,2023-10-25T15:00:00Z,Suduva,FA Siauliai,0:0,2:0,2,0,2,H,66,"66,82"
+lithuania,A Lyga,Lithuania,2023,2023-10-25,15:30,2023-10-25T15:30:00Z,Kauno Zalgiris,FK Panevezys,0:0,1:1,1,1,2,D,74,"74,93"
+lithuania,A Lyga,Lithuania,2023,2023-10-29,13:00,2023-10-29T13:00:00Z,Kauno Zalgiris,Hegelmann,1:0,4:0,4,0,4,H,5,"5,48,84,92"
+lithuania,A Lyga,Lithuania,2023,2023-10-30,16:00,2023-10-30T16:00:00Z,FA Siauliai,FK Panevezys,1:0,1:1,1,1,2,D,23,"23,63"
+lithuania,A Lyga,Lithuania,2023,2023-11-03,16:00,2023-11-03T16:00:00Z,Banga,Suduva,0:0,1:0,1,0,1,H,83,83
+lithuania,A Lyga,Lithuania,2023,2023-11-04,13:00,2023-11-04T13:00:00Z,Hegelmann,Zalgiris,1:0,2:0,2,0,2,H,29,"29,82"
+lithuania,A Lyga,Lithuania,2023,2023-11-04,11:00,2023-11-04T11:00:00Z,Dziugas Telsiai,FA Siauliai,1:2,3:3,3,3,6,D,12,"12,23,45,47,65,80"
+lithuania,A Lyga,Lithuania,2023,2023-11-05,15:55,2023-11-05T15:55:00Z,Riteriai,Kauno Zalgiris,0:2,1:3,1,3,4,A,3,"3,47,82,96"
+lithuania,A Lyga,Lithuania,2023,2023-11-05,13:00,2023-11-05T13:00:00Z,Dainava Alytus,FK Panevezys,1:0,1:2,1,2,3,A,26,"26,64,89"
+lithuania,A Lyga,Lithuania,2023,2023-11-12,12:55,2023-11-12T12:55:00Z,FA Siauliai,Banga,2:0,3:0,3,0,3,H,15,"15,40,54"
+lithuania,A Lyga,Lithuania,2023,2023-11-12,12:55,2023-11-12T12:55:00Z,FK Panevezys,Dziugas Telsiai,0:0,0:0,0,0,0,D,,
+lithuania,A Lyga,Lithuania,2023,2023-11-12,12:55,2023-11-12T12:55:00Z,Kauno Zalgiris,Hegelmann,2:0,4:2,4,2,6,H,25,"25,30,55,63,71,95"
+lithuania,A Lyga,Lithuania,2023,2023-11-12,12:55,2023-11-12T12:55:00Z,Suduva,Riteriai,0:1,0:3,0,3,3,A,3,"3,66,83"
+lithuania,A Lyga,Lithuania,2023,2023-11-12,12:55,2023-11-12T12:55:00Z,Zalgiris,Dainava Alytus,1:0,1:0,1,0,1,H,28,28
+lithuania,A Lyga,Lithuania,2024,2024-03-01,17:00,2024-03-01T17:00:00Z,Suduva,FA Siauliai,0:0,0:0,0,0,0,D,,
+lithuania,A Lyga,Lithuania,2024,2024-03-02,11:00,2024-03-02T11:00:00Z,Dziugas Telsiai,FK Panevezys,0:0,0:0,0,0,0,D,,
+lithuania,A Lyga,Lithuania,2024,2024-03-02,13:00,2024-03-02T13:00:00Z,Banga,Kauno Zalgiris,0:0,1:1,1,1,2,D,72,"72,82"
+lithuania,A Lyga,Lithuania,2024,2024-03-03,16:30,2024-03-03T16:30:00Z,Hegelmann,Transinvest,1:1,2:3,2,3,5,A,17,"17,47,58,79,95"
+lithuania,A Lyga,Lithuania,2024,2024-03-03,11:00,2024-03-03T11:00:00Z,Dainava Alytus,Zalgiris,0:1,0:1,0,1,1,A,27,27
+lithuania,A Lyga,Lithuania,2024,2024-03-09,11:00,2024-03-09T11:00:00Z,Kauno Zalgiris,Hegelmann,1:0,1:2,1,2,3,A,35,"35,48,79"
+lithuania,A Lyga,Lithuania,2024,2024-03-09,13:00,2024-03-09T13:00:00Z,Transinvest,Dziugas Telsiai,0:0,0:1,0,1,1,A,88,88
+lithuania,A Lyga,Lithuania,2024,2024-03-10,11:00,2024-03-10T11:00:00Z,FA Siauliai,Banga,0:0,0:0,0,0,0,D,,
+lithuania,A Lyga,Lithuania,2024,2024-03-10,13:00,2024-03-10T13:00:00Z,FK Panevezys,Dainava Alytus,0:0,0:0,0,0,0,D,,
+lithuania,A Lyga,Lithuania,2024,2024-03-10,16:30,2024-03-10T16:30:00Z,Zalgiris,Suduva,2:1,3:3,3,3,6,D,12,"12,24,45,58,76,81"
+lithuania,A Lyga,Lithuania,2024,2024-03-12,16:00,2024-03-12T16:00:00Z,Kauno Zalgiris,Transinvest,0:0,2:1,2,1,3,H,51,"51,73,77"
+lithuania,A Lyga,Lithuania,2024,2024-03-13,18:15,2024-03-13T18:15:00Z,Suduva,FK Panevezys,0:0,1:0,1,0,1,H,98,98
+lithuania,A Lyga,Lithuania,2024,2024-03-13,16:00,2024-03-13T16:00:00Z,Banga,Zalgiris,1:2,1:4,1,4,5,A,23,"23,31,37,59,67"
+lithuania,A Lyga,Lithuania,2024,2024-03-13,15:00,2024-03-13T15:00:00Z,Dainava Alytus,Dziugas Telsiai,0:0,0:0,0,0,0,D,,
+lithuania,A Lyga,Lithuania,2024,2024-03-13,16:00,2024-03-13T16:00:00Z,Hegelmann,FA Siauliai,0:0,2:2,2,2,4,D,52,"52,59,60,77"
+lithuania,A Lyga,Lithuania,2024,2024-03-16,13:30,2024-03-16T13:30:00Z,FK Panevezys,Banga,0:0,0:1,0,1,1,A,93,93
+lithuania,A Lyga,Lithuania,2024,2024-03-16,12:00,2024-03-16T12:00:00Z,Dziugas Telsiai,Suduva,1:0,1:0,1,0,1,H,22,22
+lithuania,A Lyga,Lithuania,2024,2024-03-17,13:00,2024-03-17T13:00:00Z,FA Siauliai,Kauno Zalgiris,0:1,2:1,2,1,3,H,23,"23,86,89"
+lithuania,A Lyga,Lithuania,2024,2024-03-17,16:30,2024-03-17T16:30:00Z,Zalgiris,Hegelmann,1:0,1:3,1,3,4,A,40,"40,66,68,75"
+lithuania,A Lyga,Lithuania,2024,2024-03-17,12:00,2024-03-17T12:00:00Z,Transinvest,Dainava Alytus,0:2,0:2,0,2,2,A,7,"7,15"
+lithuania,A Lyga,Lithuania,2024,2024-03-29,17:00,2024-03-29T17:00:00Z,Banga,Dziugas Telsiai,0:1,0:2,0,2,2,A,26,"26,96"
+lithuania,A Lyga,Lithuania,2024,2024-03-30,13:00,2024-03-30T13:00:00Z,Hegelmann,FK Panevezys,2:1,4:2,4,2,6,H,30,"30,33,36,55,58,60"
+lithuania,A Lyga,Lithuania,2024,2024-03-30,15:00,2024-03-30T15:00:00Z,FA Siauliai,Transinvest,0:0,0:1,0,1,1,A,53,53
+lithuania,A Lyga,Lithuania,2024,2024-03-31,12:00,2024-03-31T12:00:00Z,Suduva,Dainava Alytus,0:1,0:1,0,1,1,A,44,44
+lithuania,A Lyga,Lithuania,2024,2024-03-31,15:25,2024-03-31T15:25:00Z,Kauno Zalgiris,Zalgiris,0:1,0:1,0,1,1,A,29,29
+lithuania,A Lyga,Lithuania,2024,2024-04-06,14:00,2024-04-06T14:00:00Z,Dainava Alytus,Banga,1:0,2:2,2,2,4,D,29,"29,51,65,81"
+lithuania,A Lyga,Lithuania,2024,2024-04-06,12:00,2024-04-06T12:00:00Z,Dziugas Telsiai,Hegelmann,0:0,0:0,0,0,0,D,,
+lithuania,A Lyga,Lithuania,2024,2024-04-07,15:25,2024-04-07T15:25:00Z,Kauno Zalgiris,FK Panevezys,0:1,0:1,0,1,1,A,25,25
+lithuania,A Lyga,Lithuania,2024,2024-04-07,10:00,2024-04-07T10:00:00Z,Transinvest,Suduva,0:0,0:2,0,2,2,A,69,"69,70"
+lithuania,A Lyga,Lithuania,2024,2024-04-07,12:00,2024-04-07T12:00:00Z,Zalgiris,FA Siauliai,1:0,3:0,3,0,3,H,31,"31,67,89"
+lithuania,A Lyga,Lithuania,2024,2024-04-09,15:00,2024-04-09T15:00:00Z,Hegelmann,Dainava Alytus,0:0,0:1,0,1,1,A,87,87
+lithuania,A Lyga,Lithuania,2024,2024-04-10,15:00,2024-04-10T15:00:00Z,FA Siauliai,FK Panevezys,0:1,1:1,1,1,2,D,8,"8,85"
+lithuania,A Lyga,Lithuania,2024,2024-04-10,15:00,2024-04-10T15:00:00Z,Banga,Suduva,0:0,0:0,0,0,0,D,,
+lithuania,A Lyga,Lithuania,2024,2024-04-10,17:00,2024-04-10T17:00:00Z,Zalgiris,Transinvest,1:0,2:0,2,0,2,H,14,"14,84"
+lithuania,A Lyga,Lithuania,2024,2024-04-10,16:00,2024-04-10T16:00:00Z,Kauno Zalgiris,Dziugas Telsiai,0:0,3:0,3,0,3,H,63,"63,77,87"
+lithuania,A Lyga,Lithuania,2024,2024-04-13,14:00,2024-04-13T14:00:00Z,Suduva,Hegelmann,0:1,0:1,0,1,1,A,40,40
+lithuania,A Lyga,Lithuania,2024,2024-04-13,12:00,2024-04-13T12:00:00Z,Transinvest,Banga,0:1,0:1,0,1,1,A,22,22
+lithuania,A Lyga,Lithuania,2024,2024-04-14,10:00,2024-04-14T10:00:00Z,Dziugas Telsiai,FA Siauliai,0:0,2:1,2,1,3,H,58,"58,79,95"
+lithuania,A Lyga,Lithuania,2024,2024-04-14,12:00,2024-04-14T12:00:00Z,FK Panevezys,Zalgiris,0:0,1:2,1,2,3,A,50,"50,59,90"
+lithuania,A Lyga,Lithuania,2024,2024-04-14,15:25,2024-04-14T15:25:00Z,Kauno Zalgiris,Dainava Alytus,0:0,1:0,1,0,1,H,71,71
+lithuania,A Lyga,Lithuania,2024,2024-04-20,12:00,2024-04-20T12:00:00Z,Kauno Zalgiris,Suduva,1:1,2:1,2,1,3,H,6,"6,46,73"
+lithuania,A Lyga,Lithuania,2024,2024-04-20,15:00,2024-04-20T15:00:00Z,FA Siauliai,Dainava Alytus,0:0,1:0,1,0,1,H,92,92
+lithuania,A Lyga,Lithuania,2024,2024-04-21,10:00,2024-04-21T10:00:00Z,FK Panevezys,Transinvest,1:0,1:1,1,1,2,D,47,"47,69"
+lithuania,A Lyga,Lithuania,2024,2024-04-21,15:25,2024-04-21T15:25:00Z,Zalgiris,Dziugas Telsiai,0:1,3:1,3,1,4,H,29,"29,60,63,78"
+lithuania,A Lyga,Lithuania,2024,2024-04-21,12:00,2024-04-21T12:00:00Z,Hegelmann,Banga,1:1,2:2,2,2,4,D,3,"3,18,76,94"
+lithuania,A Lyga,Lithuania,2024,2024-04-23,16:00,2024-04-23T16:00:00Z,FA Siauliai,Suduva,0:0,0:1,0,1,1,A,53,53
+lithuania,A Lyga,Lithuania,2024,2024-04-24,15:00,2024-04-24T15:00:00Z,Transinvest,Hegelmann,0:0,1:2,1,2,3,A,56,"56,70,76"
+lithuania,A Lyga,Lithuania,2024,2024-04-24,16:00,2024-04-24T16:00:00Z,Kauno Zalgiris,Banga,0:2,0:3,0,3,3,A,2,"2,7,63"
+lithuania,A Lyga,Lithuania,2024,2024-04-24,17:00,2024-04-24T17:00:00Z,Zalgiris,Dainava Alytus,2:0,4:0,4,0,4,H,28,"28,36,58,75"
+lithuania,A Lyga,Lithuania,2024,2024-04-27,12:00,2024-04-27T12:00:00Z,Dziugas Telsiai,Transinvest,0:0,2:0,2,0,2,H,82,"82,96"
+lithuania,A Lyga,Lithuania,2024,2024-04-28,12:00,2024-04-28T12:00:00Z,Banga,FA Siauliai,0:1,0:1,0,1,1,A,39,39
+lithuania,A Lyga,Lithuania,2024,2024-04-28,16:00,2024-04-28T16:00:00Z,Dainava Alytus,FK Panevezys,0:0,0:0,0,0,0,D,,
+lithuania,A Lyga,Lithuania,2024,2024-04-28,10:00,2024-04-28T10:00:00Z,Hegelmann,Kauno Zalgiris,0:1,0:1,0,1,1,A,40,40
+lithuania,A Lyga,Lithuania,2024,2024-04-28,14:00,2024-04-28T14:00:00Z,Suduva,Zalgiris,0:0,1:1,1,1,2,D,51,"51,77"
+lithuania,A Lyga,Lithuania,2024,2024-05-01,14:00,2024-05-01T14:00:00Z,Zalgiris,Banga,1:0,2:2,2,2,4,D,8,"8,56,80,95"
+lithuania,A Lyga,Lithuania,2024,2024-05-01,12:00,2024-05-01T12:00:00Z,FA Siauliai,Hegelmann,0:0,1:1,1,1,2,D,49,"49,88"
+lithuania,A Lyga,Lithuania,2024,2024-05-02,15:00,2024-05-02T15:00:00Z,Transinvest,Kauno Zalgiris,0:2,3:2,3,2,5,H,13,"13,43,61,86,95"
+lithuania,A Lyga,Lithuania,2024,2024-05-02,15:00,2024-05-02T15:00:00Z,Dziugas Telsiai,Dainava Alytus,1:0,2:1,2,1,3,H,46,"46,47,52"
+lithuania,A Lyga,Lithuania,2024,2024-05-02,16:00,2024-05-02T16:00:00Z,FK Panevezys,Suduva,0:0,1:0,1,0,1,H,59,59
+lithuania,A Lyga,Lithuania,2024,2024-05-11,12:00,2024-05-11T12:00:00Z,Dainava Alytus,Transinvest,0:0,1:0,1,0,1,H,71,71
+lithuania,A Lyga,Lithuania,2024,2024-05-11,16:00,2024-05-11T16:00:00Z,Banga,FK Panevezys,0:0,2:0,2,0,2,H,53,"53,69"
+lithuania,A Lyga,Lithuania,2024,2024-05-11,14:00,2024-05-11T14:00:00Z,Suduva,Dziugas Telsiai,0:0,0:1,0,1,1,A,54,54
+lithuania,A Lyga,Lithuania,2024,2024-05-12,15:25,2024-05-12T15:25:00Z,Kauno Zalgiris,FA Siauliai,0:1,2:1,2,1,3,H,49,"49,62,90"
+lithuania,A Lyga,Lithuania,2024,2024-05-12,13:00,2024-05-12T13:00:00Z,Hegelmann,Zalgiris,0:0,0:0,0,0,0,D,,
+lithuania,A Lyga,Lithuania,2024,2024-05-17,16:00,2024-05-17T16:00:00Z,Dainava Alytus,Suduva,0:0,0:1,0,1,1,A,58,58
+lithuania,A Lyga,Lithuania,2024,2024-05-18,13:00,2024-05-18T13:00:00Z,Transinvest,FA Siauliai,0:2,1:3,1,3,4,A,34,"34,46,74,83"
+lithuania,A Lyga,Lithuania,2024,2024-05-18,15:00,2024-05-18T15:00:00Z,FK Panevezys,Hegelmann,0:0,0:2,0,2,2,A,60,"60,91"
+lithuania,A Lyga,Lithuania,2024,2024-05-19,15:25,2024-05-19T15:25:00Z,Zalgiris,Kauno Zalgiris,0:0,1:0,1,0,1,H,80,80
+lithuania,A Lyga,Lithuania,2024,2024-05-19,14:00,2024-05-19T14:00:00Z,Dziugas Telsiai,Banga,0:0,1:1,1,1,2,D,62,"62,91"
+lithuania,A Lyga,Lithuania,2024,2024-05-24,16:00,2024-05-24T16:00:00Z,Suduva,Transinvest,0:1,0:1,0,1,1,A,39,39
+lithuania,A Lyga,Lithuania,2024,2024-05-25,16:00,2024-05-25T16:00:00Z,FK Panevezys,Kauno Zalgiris,0:0,0:0,0,0,0,D,,
+lithuania,A Lyga,Lithuania,2024,2024-05-25,13:00,2024-05-25T13:00:00Z,Hegelmann,Dziugas Telsiai,0:0,2:1,2,1,3,H,52,"52,75,92"
+lithuania,A Lyga,Lithuania,2024,2024-05-26,16:15,2024-05-26T16:15:00Z,FA Siauliai,Zalgiris,1:1,1:2,1,2,3,A,17,"17,50,87"
+lithuania,A Lyga,Lithuania,2024,2024-05-26,14:00,2024-05-26T14:00:00Z,Banga,Dainava Alytus,0:0,0:3,0,3,3,A,58,"58,68,95"
+lithuania,A Lyga,Lithuania,2024,2024-05-31,16:00,2024-05-31T16:00:00Z,Dainava Alytus,Hegelmann,0:1,0:2,0,2,2,A,20,"20,85"
+lithuania,A Lyga,Lithuania,2024,2024-06-01,16:00,2024-06-01T16:00:00Z,FK Panevezys,FA Siauliai,1:0,2:0,2,0,2,H,12,"12,74"
+lithuania,A Lyga,Lithuania,2024,2024-06-01,14:00,2024-06-01T14:00:00Z,Suduva,Banga,0:0,1:0,1,0,1,H,90,90
+lithuania,A Lyga,Lithuania,2024,2024-06-02,13:00,2024-06-02T13:00:00Z,Transinvest,Zalgiris,0:1,1:3,1,3,4,A,20,"20,54,71,77"
+lithuania,A Lyga,Lithuania,2024,2024-06-02,15:25,2024-06-02T15:25:00Z,Dziugas Telsiai,Kauno Zalgiris,0:0,0:1,0,1,1,A,62,62
+lithuania,A Lyga,Lithuania,2024,2024-06-15,16:00,2024-06-15T16:00:00Z,Dainava Alytus,Kauno Zalgiris,0:0,0:0,0,0,0,D,,
+lithuania,A Lyga,Lithuania,2024,2024-06-15,13:00,2024-06-15T13:00:00Z,Hegelmann,Suduva,1:2,3:2,3,2,5,H,12,"12,19,32,57,95"
+lithuania,A Lyga,Lithuania,2024,2024-06-15,14:00,2024-06-15T14:00:00Z,FA Siauliai,Dziugas Telsiai,1:3,3:3,3,3,6,D,17,"17,29,42,50,53,86"
+lithuania,A Lyga,Lithuania,2024,2024-06-15,15:00,2024-06-15T15:00:00Z,Banga,Transinvest,1:0,2:0,2,0,2,H,26,"26,61"
+lithuania,A Lyga,Lithuania,2024,2024-06-16,15:25,2024-06-16T15:25:00Z,Zalgiris,FK Panevezys,1:0,2:1,2,1,3,H,19,"19,92,95"
+lithuania,A Lyga,Lithuania,2024,2024-06-18,16:00,2024-06-18T16:00:00Z,Dainava Alytus,FA Siauliai,1:0,2:2,2,2,4,D,39,"39,62,67,81"
+lithuania,A Lyga,Lithuania,2024,2024-06-19,16:30,2024-06-19T16:30:00Z,Dziugas Telsiai,Zalgiris,0:3,0:4,0,4,4,A,11,"11,12,47,70"
+lithuania,A Lyga,Lithuania,2024,2024-06-19,17:00,2024-06-19T17:00:00Z,Suduva,Kauno Zalgiris,1:1,2:2,2,2,4,D,2,"2,32,48,55"
+lithuania,A Lyga,Lithuania,2024,2024-06-19,15:00,2024-06-19T15:00:00Z,Transinvest,FK Panevezys,2:0,3:0,3,0,3,H,12,"12,33,68"
+lithuania,A Lyga,Lithuania,2024,2024-06-22,14:00,2024-06-22T14:00:00Z,Transinvest,Dziugas Telsiai,2:0,3:0,3,0,3,H,11,"11,43,53"
+lithuania,A Lyga,Lithuania,2024,2024-06-22,16:00,2024-06-22T16:00:00Z,FK Panevezys,Dainava Alytus,2:0,2:0,2,0,2,H,9,"9,12"
+lithuania,A Lyga,Lithuania,2024,2024-06-23,11:00,2024-06-23T11:00:00Z,Kauno Zalgiris,Hegelmann,2:1,4:1,4,1,5,H,20,"20,25,44,53,62"
+lithuania,A Lyga,Lithuania,2024,2024-06-23,13:00,2024-06-23T13:00:00Z,FA Siauliai,Banga,0:0,0:0,0,0,0,D,,
+lithuania,A Lyga,Lithuania,2024,2024-06-23,15:00,2024-06-23T15:00:00Z,Zalgiris,Suduva,1:0,4:0,4,0,4,H,11,"11,48,66,80"
+lithuania,A Lyga,Lithuania,2024,2024-06-26,15:00,2024-06-26T15:00:00Z,Hegelmann,FA Siauliai,0:0,0:0,0,0,0,D,,
+lithuania,A Lyga,Lithuania,2024,2024-06-26,16:00,2024-06-26T16:00:00Z,Banga,Zalgiris,0:0,0:2,0,2,2,A,53,"53,66"
+lithuania,A Lyga,Lithuania,2024,2024-06-26,16:00,2024-06-26T16:00:00Z,Dainava Alytus,Dziugas Telsiai,0:1,3:1,3,1,4,H,27,"27,54,59,78"
+lithuania,A Lyga,Lithuania,2024,2024-06-26,16:30,2024-06-26T16:30:00Z,Kauno Zalgiris,Transinvest,1:0,2:0,2,0,2,H,41,"41,75"
+lithuania,A Lyga,Lithuania,2024,2024-06-26,15:00,2024-06-26T15:00:00Z,Suduva,FK Panevezys,0:1,1:3,1,3,4,A,13,"13,58,62,83"
+lithuania,A Lyga,Lithuania,2024,2024-06-29,14:00,2024-06-29T14:00:00Z,FK Panevezys,Banga,0:1,0:1,0,1,1,A,50,50
+lithuania,A Lyga,Lithuania,2024,2024-06-30,15:25,2024-06-30T15:25:00Z,Dziugas Telsiai,Suduva,0:0,1:0,1,0,1,H,76,76
+lithuania,A Lyga,Lithuania,2024,2024-06-30,17:30,2024-06-30T17:30:00Z,Hegelmann,Zalgiris,1:1,3:1,3,1,4,H,22,"22,42,70,72"
+lithuania,A Lyga,Lithuania,2024,2024-06-30,13:00,2024-06-30T13:00:00Z,Transinvest,Dainava Alytus,1:1,2:1,2,1,3,H,7,"7,42,84"
+lithuania,A Lyga,Lithuania,2024,2024-07-01,16:00,2024-07-01T16:00:00Z,FA Siauliai,Kauno Zalgiris,0:0,1:0,1,0,1,H,64,64
+lithuania,A Lyga,Lithuania,2024,2024-07-04,16:00,2024-07-04T16:00:00Z,FK Panevezys,Hegelmann,0:0,0:1,0,1,1,A,81,81
+lithuania,A Lyga,Lithuania,2024,2024-07-05,16:00,2024-07-05T16:00:00Z,FA Siauliai,Transinvest,0:0,1:0,1,0,1,H,48,48
+lithuania,A Lyga,Lithuania,2024,2024-07-05,15:30,2024-07-05T15:30:00Z,Kauno Zalgiris,Zalgiris,0:0,1:0,1,0,1,H,70,70
+lithuania,A Lyga,Lithuania,2024,2024-07-06,16:00,2024-07-06T16:00:00Z,Banga,Dziugas Telsiai,0:0,0:0,0,0,0,D,,
+lithuania,A Lyga,Lithuania,2024,2024-07-07,15:25,2024-07-07T15:25:00Z,Suduva,Dainava Alytus,0:0,0:0,0,0,0,D,,
+lithuania,A Lyga,Lithuania,2024,2024-07-12,16:00,2024-07-12T16:00:00Z,Banga,Hegelmann,0:1,2:4,2,4,6,A,42,"42,50,73,75,80,83"
+lithuania,A Lyga,Lithuania,2024,2024-07-19,17:00,2024-07-19T17:00:00Z,Dziugas Telsiai,Hegelmann,0:0,0:2,0,2,2,A,54,"54,94"
+lithuania,A Lyga,Lithuania,2024,2024-07-20,14:00,2024-07-20T14:00:00Z,Transinvest,Suduva,0:1,2:2,2,2,4,D,38,"38,62,64,90"
+lithuania,A Lyga,Lithuania,2024,2024-07-20,16:00,2024-07-20T16:00:00Z,FK Panevezys,Kauno Zalgiris,1:1,1:2,1,2,3,A,4,"4,29,70"
+lithuania,A Lyga,Lithuania,2024,2024-07-21,15:25,2024-07-21T15:25:00Z,Dainava Alytus,Banga,1:1,3:1,3,1,4,H,11,"11,32,49,72"
+lithuania,A Lyga,Lithuania,2024,2024-07-26,16:00,2024-07-26T16:00:00Z,Banga,Kauno Zalgiris,1:1,1:1,1,1,2,D,27,"27,32"
+lithuania,A Lyga,Lithuania,2024,2024-07-27,15:00,2024-07-27T15:00:00Z,Dziugas Telsiai,FK Panevezys,1:2,3:3,3,3,6,D,6,"6,31,44,57,75,80"
+lithuania,A Lyga,Lithuania,2024,2024-07-28,15:25,2024-07-28T15:25:00Z,Suduva,FA Siauliai,0:0,0:0,0,0,0,D,,
+lithuania,A Lyga,Lithuania,2024,2024-08-02,15:30,2024-08-02T15:30:00Z,Banga,Suduva,0:0,1:0,1,0,1,H,51,51
+lithuania,A Lyga,Lithuania,2024,2024-08-03,14:00,2024-08-03T14:00:00Z,Dainava Alytus,Hegelmann,0:0,0:1,0,1,1,A,49,49
+lithuania,A Lyga,Lithuania,2024,2024-08-04,15:25,2024-08-04T15:25:00Z,Dziugas Telsiai,Kauno Zalgiris,1:1,2:3,2,3,5,A,16,"16,19,50,81,89"
+lithuania,A Lyga,Lithuania,2024,2024-08-09,16:00,2024-08-09T16:00:00Z,Dziugas Telsiai,FA Siauliai,1:1,2:2,2,2,4,D,3,"3,10,50,72"
+lithuania,A Lyga,Lithuania,2024,2024-08-10,15:00,2024-08-10T15:00:00Z,Suduva,Hegelmann,0:1,0:1,0,1,1,A,26,26
+lithuania,A Lyga,Lithuania,2024,2024-08-10,13:00,2024-08-10T13:00:00Z,Transinvest,Banga,0:0,0:1,0,1,1,A,80,80
+lithuania,A Lyga,Lithuania,2024,2024-08-11,13:00,2024-08-11T13:00:00Z,Dainava Alytus,Kauno Zalgiris,0:1,0:1,0,1,1,A,44,44
+lithuania,A Lyga,Lithuania,2024,2024-08-11,15:25,2024-08-11T15:25:00Z,FK Panevezys,Zalgiris,0:0,0:0,0,0,0,D,,
+lithuania,A Lyga,Lithuania,2024,2024-08-14,16:00,2024-08-14T16:00:00Z,Zalgiris,Transinvest,1:0,2:0,2,0,2,H,2,"2,59"
+lithuania,A Lyga,Lithuania,2024,2024-08-16,16:00,2024-08-16T16:00:00Z,Hegelmann,Banga,1:0,3:0,3,0,3,H,11,"11,54,88"
+lithuania,A Lyga,Lithuania,2024,2024-08-17,16:00,2024-08-17T16:00:00Z,Suduva,Kauno Zalgiris,0:0,1:1,1,1,2,D,58,"58,78"
+lithuania,A Lyga,Lithuania,2024,2024-08-18,15:25,2024-08-18T15:25:00Z,FA Siauliai,Dainava Alytus,0:0,0:0,0,0,0,D,,
+lithuania,A Lyga,Lithuania,2024,2024-08-18,13:00,2024-08-18T13:00:00Z,Zalgiris,Dziugas Telsiai,1:1,2:1,2,1,3,H,37,"37,43,82"
+lithuania,A Lyga,Lithuania,2024,2024-08-23,16:00,2024-08-23T16:00:00Z,Dziugas Telsiai,Transinvest,0:2,0:3,0,3,3,A,29,"29,34,60"
+lithuania,A Lyga,Lithuania,2024,2024-08-24,15:00,2024-08-24T15:00:00Z,Hegelmann,Kauno Zalgiris,1:1,1:1,1,1,2,D,38,"38,42"
+lithuania,A Lyga,Lithuania,2024,2024-08-24,13:00,2024-08-24T13:00:00Z,Banga,FA Siauliai,3:1,4:1,4,1,5,H,12,"12,24,34,40,75"
+lithuania,A Lyga,Lithuania,2024,2024-08-25,15:25,2024-08-25T15:25:00Z,Suduva,Zalgiris,1:0,1:1,1,1,2,D,14,"14,56"
+lithuania,A Lyga,Lithuania,2024,2024-08-25,13:00,2024-08-25T13:00:00Z,Dainava Alytus,FK Panevezys,1:1,1:1,1,1,2,D,7,"7,44"
+lithuania,A Lyga,Lithuania,2024,2024-08-31,13:00,2024-08-31T13:00:00Z,Transinvest,Kauno Zalgiris,0:1,0:3,0,3,3,A,9,"9,71,86"
+lithuania,A Lyga,Lithuania,2024,2024-09-01,13:00,2024-09-01T13:00:00Z,Zalgiris,Banga,0:0,2:1,2,1,3,H,60,"60,79,94"
+lithuania,A Lyga,Lithuania,2024,2024-09-01,11:00,2024-09-01T11:00:00Z,FA Siauliai,Hegelmann,3:0,3:1,3,1,4,H,28,"28,30,42,79"
+lithuania,A Lyga,Lithuania,2024,2024-09-01,13:50,2024-09-01T13:50:00Z,Dziugas Telsiai,Dainava Alytus,0:1,0:2,0,2,2,A,3,"3,68"
+lithuania,A Lyga,Lithuania,2024,2024-09-01,15:00,2024-09-01T15:00:00Z,FK Panevezys,Suduva,0:0,0:0,0,0,0,D,,
+lithuania,A Lyga,Lithuania,2024,2024-09-14,12:00,2024-09-14T12:00:00Z,Zalgiris,Hegelmann,0:1,1:1,1,1,2,D,13,"13,67"
+lithuania,A Lyga,Lithuania,2024,2024-09-14,14:00,2024-09-14T14:00:00Z,Dainava Alytus,Transinvest,0:0,0:1,0,1,1,A,74,74
+lithuania,A Lyga,Lithuania,2024,2024-09-14,16:00,2024-09-14T16:00:00Z,Suduva,Dziugas Telsiai,0:0,2:1,2,1,3,H,56,"56,86,90"
+lithuania,A Lyga,Lithuania,2024,2024-09-15,12:30,2024-09-15T12:30:00Z,Banga,FK Panevezys,1:2,2:3,2,3,5,A,10,"10,28,41,61,90"
+lithuania,A Lyga,Lithuania,2024,2024-09-15,13:00,2024-09-15T13:00:00Z,Kauno Zalgiris,FA Siauliai,0:1,2:1,2,1,3,H,3,"3,53,71"
+lithuania,A Lyga,Lithuania,2024,2024-09-20,16:00,2024-09-20T16:00:00Z,Dainava Alytus,Suduva,,0:3,0,3,3,A,,
+lithuania,A Lyga,Lithuania,2024,2024-09-21,12:00,2024-09-21T12:00:00Z,Transinvest,FA Siauliai,1:0,2:0,2,0,2,H,46,"46,59"
+lithuania,A Lyga,Lithuania,2024,2024-09-22,15:25,2024-09-22T15:25:00Z,Zalgiris,Kauno Zalgiris,4:0,5:0,5,0,5,H,10,"10,24,49,52,76"
+lithuania,A Lyga,Lithuania,2024,2024-09-22,14:00,2024-09-22T14:00:00Z,Hegelmann,FK Panevezys,1:0,2:2,2,2,4,D,29,"29,55,74,90"
+lithuania,A Lyga,Lithuania,2024,2024-09-22,13:00,2024-09-22T13:00:00Z,Dziugas Telsiai,Banga,0:2,0:2,0,2,2,A,18,"18,35"
+lithuania,A Lyga,Lithuania,2024,2024-09-26,15:00,2024-09-26T15:00:00Z,FA Siauliai,FK Panevezys,1:0,2:1,2,1,3,H,45,"45,51,91"
+lithuania,A Lyga,Lithuania,2024,2024-09-27,16:00,2024-09-27T16:00:00Z,Zalgiris,Dainava Alytus,2:1,3:1,3,1,4,H,10,"10,27,46,69"
+lithuania,A Lyga,Lithuania,2024,2024-10-01,15:00,2024-10-01T15:00:00Z,FK Panevezys,Transinvest,1:0,2:1,2,1,3,H,25,"25,47,50"
+lithuania,A Lyga,Lithuania,2024,2024-10-04,16:00,2024-10-04T16:00:00Z,FA Siauliai,Zalgiris,0:1,1:3,1,3,4,A,40,"40,49,62,72"
+lithuania,A Lyga,Lithuania,2024,2024-10-05,12:00,2024-10-05T12:00:00Z,Banga,Dainava Alytus,0:2,0:3,0,3,3,A,25,"25,36,63"
+lithuania,A Lyga,Lithuania,2024,2024-10-05,10:00,2024-10-05T10:00:00Z,Kauno Zalgiris,FK Panevezys,0:0,0:0,0,0,0,D,,
+lithuania,A Lyga,Lithuania,2024,2024-10-06,13:00,2024-10-06T13:00:00Z,Hegelmann,Dziugas Telsiai,0:0,1:0,1,0,1,H,78,78
+lithuania,A Lyga,Lithuania,2024,2024-10-06,15:25,2024-10-06T15:25:00Z,Suduva,Transinvest,0:0,0:0,0,0,0,D,,
+lithuania,A Lyga,Lithuania,2024,2024-10-18,16:00,2024-10-18T16:00:00Z,FK Panevezys,Dziugas Telsiai,1:0,1:0,1,0,1,H,37,37
+lithuania,A Lyga,Lithuania,2024,2024-10-19,12:00,2024-10-19T12:00:00Z,Transinvest,Hegelmann,2:0,3:2,3,2,5,H,9,"9,21,50,63,71"
+lithuania,A Lyga,Lithuania,2024,2024-10-19,14:00,2024-10-19T14:00:00Z,Kauno Zalgiris,Banga,1:1,1:1,1,1,2,D,6,"6,32"
+lithuania,A Lyga,Lithuania,2024,2024-10-20,15:25,2024-10-20T15:25:00Z,Dainava Alytus,Zalgiris,0:2,0:5,0,5,5,A,22,"22,29,51,70,74"
+lithuania,A Lyga,Lithuania,2024,2024-10-20,13:00,2024-10-20T13:00:00Z,FA Siauliai,Suduva,2:0,2:1,2,1,3,H,1,"1,11,56"
+lithuania,A Lyga,Lithuania,2024,2024-10-22,15:00,2024-10-22T15:00:00Z,FK Panevezys,Dziugas Telsiai,0:0,0:0,0,0,0,D,,
+lithuania,A Lyga,Lithuania,2024,2024-10-25,16:00,2024-10-25T16:00:00Z,Hegelmann,Dainava Alytus,1:0,1:2,1,2,3,A,36,"36,49,51"
+lithuania,A Lyga,Lithuania,2024,2024-10-26,11:00,2024-10-26T11:00:00Z,Transinvest,Zalgiris,0:0,0:1,0,1,1,A,59,59
+lithuania,A Lyga,Lithuania,2024,2024-10-27,16:25,2024-10-27T16:25:00Z,FK Panevezys,FA Siauliai,0:1,1:3,1,3,4,A,8,"8,71,83,93"
+lithuania,A Lyga,Lithuania,2024,2024-10-27,12:00,2024-10-27T12:00:00Z,Kauno Zalgiris,Dziugas Telsiai,0:0,0:1,0,1,1,A,72,72
+lithuania,A Lyga,Lithuania,2024,2024-10-27,14:00,2024-10-27T14:00:00Z,Suduva,Banga,0:0,2:0,2,0,2,H,50,"50,80"
+lithuania,A Lyga,Lithuania,2024,2024-11-02,13:00,2024-11-02T13:00:00Z,Hegelmann,Suduva,2:1,2:1,2,1,3,H,10,"10,12,38"
+lithuania,A Lyga,Lithuania,2024,2024-11-02,11:00,2024-11-02T11:00:00Z,FA Siauliai,Dziugas Telsiai,0:2,0:3,0,3,3,A,15,"15,26,78"
+lithuania,A Lyga,Lithuania,2024,2024-11-02,15:00,2024-11-02T15:00:00Z,Banga,Transinvest,0:1,1:1,1,1,2,D,15,"15,75"
+lithuania,A Lyga,Lithuania,2024,2024-11-03,16:15,2024-11-03T16:15:00Z,Zalgiris,FK Panevezys,1:2,2:4,2,4,6,A,9,"9,18,22,61,74,77"
+lithuania,A Lyga,Lithuania,2024,2024-11-03,13:00,2024-11-03T13:00:00Z,Kauno Zalgiris,Dainava Alytus,0:0,0:1,0,1,1,A,73,73
+lithuania,A Lyga,Lithuania,2024,2024-11-06,17:00,2024-11-06T17:00:00Z,Zalgiris,FA Siauliai,2:1,3:1,3,1,4,H,19,"19,32,40,60"
+lithuania,A Lyga,Lithuania,2024,2024-11-06,16:00,2024-11-06T16:00:00Z,Hegelmann,Transinvest,2:0,4:1,4,1,5,H,8,"8,25,60,84,93"
+lithuania,A Lyga,Lithuania,2024,2024-11-09,14:25,2024-11-09T14:25:00Z,Dainava Alytus,FA Siauliai,2:2,3:2,3,2,5,H,17,"17,19,42,45,74"
+lithuania,A Lyga,Lithuania,2024,2024-11-09,14:25,2024-11-09T14:25:00Z,Transinvest,FK Panevezys,0:0,0:0,0,0,0,D,,
+lithuania,A Lyga,Lithuania,2024,2024-11-09,14:25,2024-11-09T14:25:00Z,Dziugas Telsiai,Zalgiris,1:0,1:0,1,0,1,H,5,5
+lithuania,A Lyga,Lithuania,2024,2024-11-09,14:25,2024-11-09T14:25:00Z,Banga,Hegelmann,0:0,1:1,1,1,2,D,76,"76,86"
+lithuania,A Lyga,Lithuania,2024,2024-11-09,14:25,2024-11-09T14:25:00Z,Kauno Zalgiris,Suduva,0:1,2:4,2,4,6,A,15,"15,47,50,53,62,78"
+lithuania,A Lyga,Lithuania,2025,2025-02-28,16:30,2025-02-28T16:30:00Z,Dainava Alytus,Kauno Zalgiris,0:1,1:3,1,3,4,A,39,"39,55,72,91"
+lithuania,A Lyga,Lithuania,2025,2025-03-01,14:30,2025-03-01T14:30:00Z,Riteriai,Suduva,2:2,3:4,3,4,7,A,5,"5,7,32,46,47,49,71"
+lithuania,A Lyga,Lithuania,2025,2025-03-01,12:30,2025-03-01T12:30:00Z,Banga,Hegelmann,1:0,2:0,2,0,2,H,11,"11,51"
+lithuania,A Lyga,Lithuania,2025,2025-03-02,15:25,2025-03-02T15:25:00Z,Zalgiris,Dziugas Telsiai,1:1,2:1,2,1,3,H,16,"16,42,71"
+lithuania,A Lyga,Lithuania,2025,2025-03-02,11:00,2025-03-02T11:00:00Z,FK Panevezys,FA Siauliai,1:2,1:3,1,3,4,A,4,"4,11,24,70"
+lithuania,A Lyga,Lithuania,2025,2025-03-07,16:30,2025-03-07T16:30:00Z,Riteriai,Zalgiris,1:3,3:3,3,3,6,D,13,"13,16,36,46,49,54"
+lithuania,A Lyga,Lithuania,2025,2025-03-08,14:00,2025-03-08T14:00:00Z,Kauno Zalgiris,Dziugas Telsiai,1:0,1:2,1,2,3,A,2,"2,75,88"
+lithuania,A Lyga,Lithuania,2025,2025-03-08,12:00,2025-03-08T12:00:00Z,FA Siauliai,Dainava Alytus,1:0,2:2,2,2,4,D,13,"13,47,82,87"
+lithuania,A Lyga,Lithuania,2025,2025-03-09,11:00,2025-03-09T11:00:00Z,Hegelmann,FK Panevezys,1:0,2:1,2,1,3,H,47,"47,52,54"
+lithuania,A Lyga,Lithuania,2025,2025-03-09,15:25,2025-03-09T15:25:00Z,Suduva,Banga,0:0,1:0,1,0,1,H,90,90
+lithuania,A Lyga,Lithuania,2025,2025-03-14,16:00,2025-03-14T16:00:00Z,Dainava Alytus,Dziugas Telsiai,0:1,0:2,0,2,2,A,34,"34,87"
+lithuania,A Lyga,Lithuania,2025,2025-03-15,13:00,2025-03-15T13:00:00Z,Hegelmann,FA Siauliai,0:0,1:0,1,0,1,H,47,47
+lithuania,A Lyga,Lithuania,2025,2025-03-15,14:00,2025-03-15T14:00:00Z,Zalgiris,Banga,0:0,1:1,1,1,2,D,60,"60,84"
+lithuania,A Lyga,Lithuania,2025,2025-03-16,15:25,2025-03-16T15:25:00Z,Riteriai,Kauno Zalgiris,0:0,0:0,0,0,0,D,,
+lithuania,A Lyga,Lithuania,2025,2025-03-16,12:00,2025-03-16T12:00:00Z,FK Panevezys,Suduva,0:0,2:0,2,0,2,H,67,"67,78"
+lithuania,A Lyga,Lithuania,2025,2025-03-28,16:00,2025-03-28T16:00:00Z,Suduva,Dziugas Telsiai,1:0,1:0,1,0,1,H,5,5
+lithuania,A Lyga,Lithuania,2025,2025-03-29,13:00,2025-03-29T13:00:00Z,FA Siauliai,Kauno Zalgiris,2:1,2:3,2,3,5,A,19,"19,35,47,59,77"
+lithuania,A Lyga,Lithuania,2025,2025-03-29,14:00,2025-03-29T14:00:00Z,Hegelmann,Riteriai,2:0,2:1,2,1,3,H,14,"14,43,63"
+lithuania,A Lyga,Lithuania,2025,2025-03-30,10:00,2025-03-30T10:00:00Z,FK Panevezys,Banga,0:1,1:1,1,1,2,D,40,"40,61"
+lithuania,A Lyga,Lithuania,2025,2025-03-30,13:25,2025-03-30T13:25:00Z,Dainava Alytus,Zalgiris,0:0,0:1,0,1,1,A,99,99
+lithuania,A Lyga,Lithuania,2025,2025-04-04,14:30,2025-04-04T14:30:00Z,Suduva,Dainava Alytus,1:0,1:0,1,0,1,H,38,38
+lithuania,A Lyga,Lithuania,2025,2025-04-05,12:00,2025-04-05T12:00:00Z,Banga,FA Siauliai,1:0,1:2,1,2,3,A,25,"25,57,81"
+lithuania,A Lyga,Lithuania,2025,2025-04-05,11:00,2025-04-05T11:00:00Z,Riteriai,FK Panevezys,0:0,3:1,3,1,4,H,55,"55,67,84,90"
+lithuania,A Lyga,Lithuania,2025,2025-04-06,13:25,2025-04-06T13:25:00Z,Zalgiris,Kauno Zalgiris,0:0,0:0,0,0,0,D,,
+lithuania,A Lyga,Lithuania,2025,2025-04-06,11:00,2025-04-06T11:00:00Z,Dziugas Telsiai,Hegelmann,0:0,0:2,0,2,2,A,74,"74,79"
+lithuania,A Lyga,Lithuania,2025,2025-04-12,11:00,2025-04-12T11:00:00Z,FA Siauliai,Zalgiris,1:0,2:0,2,0,2,H,14,"14,77"
+lithuania,A Lyga,Lithuania,2025,2025-04-12,12:00,2025-04-12T12:00:00Z,Banga,Riteriai,0:2,1:3,1,3,4,A,39,"39,50,79,90"
+lithuania,A Lyga,Lithuania,2025,2025-04-12,13:00,2025-04-12T13:00:00Z,Hegelmann,Dainava Alytus,0:2,3:2,3,2,5,H,3,"3,40,51,65,85"
+lithuania,A Lyga,Lithuania,2025,2025-04-12,09:00,2025-04-12T09:00:00Z,FK Panevezys,Dziugas Telsiai,0:1,0:1,0,1,1,A,34,34
+lithuania,A Lyga,Lithuania,2025,2025-04-12,12:00,2025-04-12T12:00:00Z,Kauno Zalgiris,Suduva,0:0,0:0,0,0,0,D,,
+lithuania,A Lyga,Lithuania,2025,2025-04-16,14:30,2025-04-16T14:30:00Z,Dainava Alytus,FK Panevezys,1:2,1:3,1,3,4,A,10,"10,26,27,58"
+lithuania,A Lyga,Lithuania,2025,2025-04-16,14:00,2025-04-16T14:00:00Z,Kauno Zalgiris,Hegelmann,1:0,3:1,3,1,4,H,51,"51,56,71,91"
+lithuania,A Lyga,Lithuania,2025,2025-04-16,14:00,2025-04-16T14:00:00Z,FA Siauliai,Riteriai,1:0,2:2,2,2,4,D,21,"21,51,62,87"
+lithuania,A Lyga,Lithuania,2025,2025-04-16,14:30,2025-04-16T14:30:00Z,Zalgiris,Suduva,1:0,3:0,3,0,3,H,26,"26,71,93"
+lithuania,A Lyga,Lithuania,2025,2025-04-16,13:30,2025-04-16T13:30:00Z,Banga,Dziugas Telsiai,0:0,0:1,0,1,1,A,68,68
+lithuania,A Lyga,Lithuania,2025,2025-04-19,14:30,2025-04-19T14:30:00Z,Riteriai,Dziugas Telsiai,0:0,0:1,0,1,1,A,74,74
+lithuania,A Lyga,Lithuania,2025,2025-04-19,14:00,2025-04-19T14:00:00Z,FK Panevezys,Kauno Zalgiris,0:0,0:2,0,2,2,A,49,"49,94"
+lithuania,A Lyga,Lithuania,2025,2025-04-19,14:00,2025-04-19T14:00:00Z,Suduva,FA Siauliai,1:0,1:1,1,1,2,D,19,"19,69"
+lithuania,A Lyga,Lithuania,2025,2025-04-20,11:00,2025-04-20T11:00:00Z,Banga,Dainava Alytus,1:0,2:1,2,1,3,H,43,"43,85,88"
+lithuania,A Lyga,Lithuania,2025,2025-04-20,13:25,2025-04-20T13:25:00Z,Hegelmann,Zalgiris,2:1,2:1,2,1,3,H,4,"4,26,37"
+lithuania,A Lyga,Lithuania,2025,2025-04-25,15:00,2025-04-25T15:00:00Z,Zalgiris,FK Panevezys,2:1,2:3,2,3,5,A,3,"3,24,45,72,82"
+lithuania,A Lyga,Lithuania,2025,2025-04-26,15:00,2025-04-26T15:00:00Z,Dainava Alytus,Riteriai,1:0,1:1,1,1,2,D,31,"31,66"
+lithuania,A Lyga,Lithuania,2025,2025-04-26,09:00,2025-04-26T09:00:00Z,Dziugas Telsiai,FA Siauliai,0:1,0:1,0,1,1,A,43,43
+lithuania,A Lyga,Lithuania,2025,2025-04-27,13:25,2025-04-27T13:25:00Z,Suduva,Hegelmann,4:0,4:0,4,0,4,H,12,"12,23,36,38"
+lithuania,A Lyga,Lithuania,2025,2025-04-27,11:30,2025-04-27T11:30:00Z,Kauno Zalgiris,Banga,0:0,0:1,0,1,1,A,63,63
+lithuania,A Lyga,Lithuania,2025,2025-05-02,14:00,2025-05-02T14:00:00Z,FA Siauliai,Hegelmann,0:0,0:3,0,3,3,A,51,"51,55,85"
+lithuania,A Lyga,Lithuania,2025,2025-05-03,13:30,2025-05-03T13:30:00Z,Dziugas Telsiai,Dainava Alytus,2:0,2:0,2,0,2,H,26,"26,36"
+lithuania,A Lyga,Lithuania,2025,2025-05-03,12:00,2025-05-03T12:00:00Z,Banga,Zalgiris,1:0,2:0,2,0,2,H,31,"31,87"
+lithuania,A Lyga,Lithuania,2025,2025-05-04,11:00,2025-05-04T11:00:00Z,Suduva,FK Panevezys,0:0,0:0,0,0,0,D,,
+lithuania,A Lyga,Lithuania,2025,2025-05-04,13:25,2025-05-04T13:25:00Z,Kauno Zalgiris,Riteriai,1:0,3:1,3,1,4,H,33,"33,49,73,75"
+lithuania,A Lyga,Lithuania,2025,2025-05-09,15:00,2025-05-09T15:00:00Z,Dziugas Telsiai,Kauno Zalgiris,0:0,0:1,0,1,1,A,61,61
+lithuania,A Lyga,Lithuania,2025,2025-05-09,14:30,2025-05-09T14:30:00Z,Zalgiris,Riteriai,1:0,2:0,2,0,2,H,29,"29,50"
+lithuania,A Lyga,Lithuania,2025,2025-05-10,11:00,2025-05-10T11:00:00Z,FK Panevezys,Hegelmann,0:0,3:0,3,0,3,H,77,"77,97,100"
+lithuania,A Lyga,Lithuania,2025,2025-05-11,12:00,2025-05-11T12:00:00Z,Banga,Suduva,0:1,0:1,0,1,1,A,45,45
+lithuania,A Lyga,Lithuania,2025,2025-05-11,13:25,2025-05-11T13:25:00Z,Dainava Alytus,FA Siauliai,1:1,1:2,1,2,3,A,4,"4,27,87"
+lithuania,A Lyga,Lithuania,2025,2025-05-16,15:00,2025-05-16T15:00:00Z,Dainava Alytus,Suduva,0:1,0:3,0,3,3,A,48,"48,79,93"
+lithuania,A Lyga,Lithuania,2025,2025-05-17,10:00,2025-05-17T10:00:00Z,Hegelmann,Dziugas Telsiai,1:0,1:0,1,0,1,H,38,38
+lithuania,A Lyga,Lithuania,2025,2025-05-17,12:00,2025-05-17T12:00:00Z,FK Panevezys,Riteriai,2:0,3:0,3,0,3,H,39,"39,43,93"
+lithuania,A Lyga,Lithuania,2025,2025-05-17,12:25,2025-05-17T12:25:00Z,Kauno Zalgiris,Zalgiris,2:0,3:0,3,0,3,H,22,"22,26,57"
+lithuania,A Lyga,Lithuania,2025,2025-05-18,11:00,2025-05-18T11:00:00Z,FA Siauliai,Banga,2:0,3:0,3,0,3,H,3,"3,42,64"
+lithuania,A Lyga,Lithuania,2025,2025-05-23,14:30,2025-05-23T14:30:00Z,Banga,FK Panevezys,0:1,1:1,1,1,2,D,17,"17,96"
+lithuania,A Lyga,Lithuania,2025,2025-05-23,14:30,2025-05-23T14:30:00Z,Kauno Zalgiris,FA Siauliai,1:0,3:0,3,0,3,H,37,"37,47,58"
+lithuania,A Lyga,Lithuania,2025,2025-05-24,14:00,2025-05-24T14:00:00Z,Riteriai,Hegelmann,2:2,2:4,2,4,6,A,3,"3,11,26,28,68,74"
+lithuania,A Lyga,Lithuania,2025,2025-05-25,14:00,2025-05-25T14:00:00Z,Dziugas Telsiai,Suduva,0:1,1:1,1,1,2,D,33,"33,74"
+lithuania,A Lyga,Lithuania,2025,2025-05-25,11:30,2025-05-25T11:30:00Z,Zalgiris,Dainava Alytus,0:1,1:1,1,1,2,D,37,"37,65"
+lithuania,A Lyga,Lithuania,2025,2025-05-30,14:00,2025-05-30T14:00:00Z,Kauno Zalgiris,Dainava Alytus,1:0,4:0,4,0,4,H,24,"24,62,78,82"
+lithuania,A Lyga,Lithuania,2025,2025-05-31,13:00,2025-05-31T13:00:00Z,Hegelmann,Banga,0:0,2:0,2,0,2,H,92,"92,101"
+lithuania,A Lyga,Lithuania,2025,2025-05-31,11:00,2025-05-31T11:00:00Z,Dziugas Telsiai,Zalgiris,1:1,1:1,1,1,2,D,8,"8,39"
+lithuania,A Lyga,Lithuania,2025,2025-06-01,11:30,2025-06-01T11:30:00Z,Suduva,Riteriai,3:0,4:1,4,1,5,H,4,"4,26,43,60,87"
+lithuania,A Lyga,Lithuania,2025,2025-06-01,13:25,2025-06-01T13:25:00Z,FA Siauliai,FK Panevezys,0:0,2:1,2,1,3,H,47,"47,69,85"
+lithuania,A Lyga,Lithuania,2025,2025-06-13,15:15,2025-06-13T15:15:00Z,Dziugas Telsiai,FK Panevezys,0:1,1:1,1,1,2,D,20,"20,60"
+lithuania,A Lyga,Lithuania,2025,2025-06-13,14:30,2025-06-13T14:30:00Z,Zalgiris,FA Siauliai,0:0,0:0,0,0,0,D,,
+lithuania,A Lyga,Lithuania,2025,2025-06-13,14:00,2025-06-13T14:00:00Z,Suduva,Kauno Zalgiris,0:0,0:0,0,0,0,D,,
+lithuania,A Lyga,Lithuania,2025,2025-06-14,14:30,2025-06-14T14:30:00Z,Riteriai,Banga,0:0,1:2,1,2,3,A,69,"69,78,84"
+lithuania,A Lyga,Lithuania,2025,2025-06-14,15:00,2025-06-14T15:00:00Z,Dainava Alytus,Hegelmann,1:0,2:2,2,2,4,D,34,"34,48,53,67"
+lithuania,A Lyga,Lithuania,2025,2025-06-19,15:00,2025-06-19T15:00:00Z,Dziugas Telsiai,Banga,0:1,0:1,0,1,1,A,31,31
+lithuania,A Lyga,Lithuania,2025,2025-06-19,14:30,2025-06-19T14:30:00Z,Suduva,Zalgiris,1:1,2:2,2,2,4,D,23,"23,25,57,61"
+lithuania,A Lyga,Lithuania,2025,2025-06-19,14:30,2025-06-19T14:30:00Z,FK Panevezys,Dainava Alytus,0:0,2:0,2,0,2,H,50,"50,92"
+lithuania,A Lyga,Lithuania,2025,2025-06-19,15:00,2025-06-19T15:00:00Z,Hegelmann,Kauno Zalgiris,0:1,1:2,1,2,3,A,42,"42,60,68"
+lithuania,A Lyga,Lithuania,2025,2025-06-19,15:00,2025-06-19T15:00:00Z,Riteriai,FA Siauliai,0:0,1:0,1,0,1,H,48,48
+lithuania,A Lyga,Lithuania,2025,2025-06-24,14:00,2025-06-24T14:00:00Z,Kauno Zalgiris,FK Panevezys,1:0,3:0,3,0,3,H,2,"2,62,68"
+lithuania,A Lyga,Lithuania,2025,2025-06-24,13:30,2025-06-24T13:30:00Z,Dainava Alytus,Banga,0:1,2:1,2,1,3,H,36,"36,77,93"
+lithuania,A Lyga,Lithuania,2025,2025-06-24,13:30,2025-06-24T13:30:00Z,Zalgiris,Hegelmann,0:1,0:1,0,1,1,A,45,45
+lithuania,A Lyga,Lithuania,2025,2025-06-25,14:00,2025-06-25T14:00:00Z,FA Siauliai,Suduva,0:0,2:2,2,2,4,D,48,"48,60,74,82"
+lithuania,A Lyga,Lithuania,2025,2025-06-25,14:00,2025-06-25T14:00:00Z,Dziugas Telsiai,Riteriai,0:1,2:1,2,1,3,H,35,"35,64,72"
+lithuania,A Lyga,Lithuania,2025,2025-06-29,12:00,2025-06-29T12:00:00Z,FA Siauliai,Dziugas Telsiai,2:0,5:0,5,0,5,H,37,"37,45,59,60,65"
+lithuania,A Lyga,Lithuania,2025,2025-06-29,11:00,2025-06-29T11:00:00Z,Riteriai,Dainava Alytus,0:2,0:2,0,2,2,A,22,"22,44"
+lithuania,A Lyga,Lithuania,2025,2025-06-29,13:25,2025-06-29T13:25:00Z,FK Panevezys,Zalgiris,2:2,2:4,2,4,6,A,16,"16,23,30,37,64,85"
+lithuania,A Lyga,Lithuania,2025,2025-06-30,14:00,2025-06-30T14:00:00Z,Banga,Kauno Zalgiris,0:0,0:2,0,2,2,A,73,"73,93"
+lithuania,A Lyga,Lithuania,2025,2025-06-30,14:00,2025-06-30T14:00:00Z,Hegelmann,Suduva,0:1,0:2,0,2,2,A,39,"39,62"
+lithuania,A Lyga,Lithuania,2025,2025-07-04,14:00,2025-07-04T14:00:00Z,Zalgiris,Banga,1:0,1:0,1,0,1,H,48,48
+lithuania,A Lyga,Lithuania,2025,2025-07-05,13:00,2025-07-05T13:00:00Z,Riteriai,Kauno Zalgiris,0:3,1:5,1,5,6,A,22,"22,28,47,56,67,91"
+lithuania,A Lyga,Lithuania,2025,2025-07-05,13:00,2025-07-05T13:00:00Z,Hegelmann,FA Siauliai,1:1,5:2,5,2,7,H,5,"5,31,65,68,81,89,96"
+lithuania,A Lyga,Lithuania,2025,2025-07-06,11:45,2025-07-06T11:45:00Z,Dainava Alytus,Dziugas Telsiai,0:1,0:2,0,2,2,A,44,"44,63"
+lithuania,A Lyga,Lithuania,2025,2025-07-07,14:00,2025-07-07T14:00:00Z,FK Panevezys,Suduva,1:2,1:2,1,2,3,A,15,"15,39,45"
+lithuania,A Lyga,Lithuania,2025,2025-07-11,14:00,2025-07-11T14:00:00Z,Riteriai,FA Siauliai,0:1,0:2,0,2,2,A,20,"20,90"
+lithuania,A Lyga,Lithuania,2025,2025-07-13,13:25,2025-07-13T13:25:00Z,Dziugas Telsiai,Banga,0:0,0:0,0,0,0,D,,
+lithuania,A Lyga,Lithuania,2025,2025-07-14,15:00,2025-07-14T15:00:00Z,Dainava Alytus,FK Panevezys,0:2,0:3,0,3,3,A,11,"11,18,86"
+lithuania,A Lyga,Lithuania,2025,2025-07-19,14:00,2025-07-19T14:00:00Z,Zalgiris,Dziugas Telsiai,0:0,2:0,2,0,2,H,66,"66,78"
+lithuania,A Lyga,Lithuania,2025,2025-07-20,13:25,2025-07-20T13:25:00Z,FK Panevezys,FA Siauliai,1:0,2:0,2,0,2,H,10,"10,64"
+lithuania,A Lyga,Lithuania,2025,2025-07-20,14:30,2025-07-20T14:30:00Z,Suduva,Riteriai,0:0,0:0,0,0,0,D,,
+lithuania,A Lyga,Lithuania,2025,2025-07-21,14:30,2025-07-21T14:30:00Z,Kauno Zalgiris,Dainava Alytus,1:0,3:0,3,0,3,H,44,"44,89,91"
+lithuania,A Lyga,Lithuania,2025,2025-07-27,11:45,2025-07-27T11:45:00Z,Suduva,Dziugas Telsiai,0:2,2:3,2,3,5,A,11,"11,43,49,53,63"
+lithuania,A Lyga,Lithuania,2025,2025-07-28,15:00,2025-07-28T15:00:00Z,Hegelmann,Riteriai,1:0,3:0,3,0,3,H,15,"15,72,76"
+lithuania,A Lyga,Lithuania,2025,2025-07-28,14:00,2025-07-28T14:00:00Z,FA Siauliai,Dainava Alytus,1:1,3:1,3,1,4,H,5,"5,18,47,78"
+lithuania,A Lyga,Lithuania,2025,2025-08-01,14:00,2025-08-01T14:00:00Z,Riteriai,FK Panevezys,0:2,1:3,1,3,4,A,16,"16,40,81,84"
+lithuania,A Lyga,Lithuania,2025,2025-08-03,13:25,2025-08-03T13:25:00Z,Dainava Alytus,Suduva,0:0,2:2,2,2,4,D,58,"58,80,82,89"
+lithuania,A Lyga,Lithuania,2025,2025-08-04,14:00,2025-08-04T14:00:00Z,Banga,FA Siauliai,1:0,1:0,1,0,1,H,20,20
+lithuania,A Lyga,Lithuania,2025,2025-08-04,14:30,2025-08-04T14:30:00Z,Dziugas Telsiai,Hegelmann,0:1,0:1,0,1,1,A,43,43
+lithuania,A Lyga,Lithuania,2025,2025-08-04,15:00,2025-08-04T15:00:00Z,Zalgiris,Kauno Zalgiris,0:1,1:2,1,2,3,A,29,"29,82,95"
+lithuania,A Lyga,Lithuania,2025,2025-08-07,14:00,2025-08-07T14:00:00Z,Zalgiris,Suduva,1:0,1:0,1,0,1,H,13,13
+lithuania,A Lyga,Lithuania,2025,2025-08-08,14:00,2025-08-08T14:00:00Z,FK Panevezys,Dziugas Telsiai,0:1,0:1,0,1,1,A,30,30
+lithuania,A Lyga,Lithuania,2025,2025-08-10,14:00,2025-08-10T14:00:00Z,Banga,Riteriai,1:0,2:0,2,0,2,H,27,"27,55"
+lithuania,A Lyga,Lithuania,2025,2025-08-10,13:25,2025-08-10T13:25:00Z,Hegelmann,Dainava Alytus,0:0,0:1,0,1,1,A,94,94
+lithuania,A Lyga,Lithuania,2025,2025-08-11,14:00,2025-08-11T14:00:00Z,FA Siauliai,Zalgiris,1:1,2:2,2,2,4,D,10,"10,25,51,91"
+lithuania,A Lyga,Lithuania,2025,2025-08-13,14:00,2025-08-13T14:00:00Z,Banga,Hegelmann,0:1,0:1,0,1,1,A,47,47
+lithuania,A Lyga,Lithuania,2025,2025-08-17,14:00,2025-08-17T14:00:00Z,Hegelmann,FK Panevezys,3:1,3:1,3,1,4,H,12,"12,15,21,23"
+lithuania,A Lyga,Lithuania,2025,2025-08-17,15:00,2025-08-17T15:00:00Z,Zalgiris,Riteriai,1:1,2:1,2,1,3,H,14,"14,21,68"
+lithuania,A Lyga,Lithuania,2025,2025-08-17,14:00,2025-08-17T14:00:00Z,Dziugas Telsiai,Kauno Zalgiris,0:1,1:2,1,2,3,A,32,"32,54,58"
+lithuania,A Lyga,Lithuania,2025,2025-08-17,13:25,2025-08-17T13:25:00Z,Suduva,Banga,0:1,2:1,2,1,3,H,20,"20,47,74"
+lithuania,A Lyga,Lithuania,2025,2025-08-20,14:00,2025-08-20T14:00:00Z,Zalgiris,Dainava Alytus,0:0,1:1,1,1,2,D,53,"53,89"
+lithuania,A Lyga,Lithuania,2025,2025-08-20,14:00,2025-08-20T14:00:00Z,FK Panevezys,Banga,0:0,1:0,1,0,1,H,49,49
+lithuania,A Lyga,Lithuania,2025,2025-08-20,14:00,2025-08-20T14:00:00Z,FA Siauliai,Kauno Zalgiris,1:2,2:2,2,2,4,D,28,"28,35,38,83"
+lithuania,A Lyga,Lithuania,2025,2025-08-22,14:00,2025-08-22T14:00:00Z,Riteriai,Dziugas Telsiai,0:1,0:2,0,2,2,A,8,"8,80"
+lithuania,A Lyga,Lithuania,2025,2025-08-24,14:00,2025-08-24T14:00:00Z,Hegelmann,Zalgiris,2:0,2:2,2,2,4,D,8,"8,34,54,78"
+lithuania,A Lyga,Lithuania,2025,2025-08-24,12:00,2025-08-24T12:00:00Z,Dainava Alytus,Banga,0:2,0:5,0,5,5,A,9,"9,33,51,56,66"
+lithuania,A Lyga,Lithuania,2025,2025-08-24,13:25,2025-08-24T13:25:00Z,FK Panevezys,Kauno Zalgiris,0:0,1:0,1,0,1,H,93,93
+lithuania,A Lyga,Lithuania,2025,2025-08-25,14:00,2025-08-25T14:00:00Z,FA Siauliai,Suduva,1:0,2:1,2,1,3,H,8,"8,48,75"
+lithuania,A Lyga,Lithuania,2025,2025-08-27,14:00,2025-08-27T14:00:00Z,Kauno Zalgiris,Hegelmann,0:0,2:1,2,1,3,H,49,"49,51,68"
+lithuania,A Lyga,Lithuania,2025,2025-08-30,12:00,2025-08-30T12:00:00Z,Banga,Kauno Zalgiris,0:0,0:0,0,0,0,D,,
+lithuania,A Lyga,Lithuania,2025,2025-08-30,13:00,2025-08-30T13:00:00Z,Riteriai,Dainava Alytus,2:0,2:1,2,1,3,H,28,"28,34,91"
+lithuania,A Lyga,Lithuania,2025,2025-08-30,14:00,2025-08-30T14:00:00Z,Suduva,Hegelmann,1:1,2:1,2,1,3,H,36,"36,47,82"
+lithuania,A Lyga,Lithuania,2025,2025-08-31,13:25,2025-08-31T13:25:00Z,Zalgiris,FK Panevezys,1:0,2:1,2,1,3,H,42,"42,91,93"
+lithuania,A Lyga,Lithuania,2025,2025-08-31,12:00,2025-08-31T12:00:00Z,Dziugas Telsiai,FA Siauliai,1:2,1:3,1,3,4,A,21,"21,24,28,57"
+lithuania,A Lyga,Lithuania,2025,2025-09-12,15:00,2025-09-12T15:00:00Z,Dziugas Telsiai,Dainava Alytus,0:0,1:1,1,1,2,D,76,"76,78"
+lithuania,A Lyga,Lithuania,2025,2025-09-12,14:00,2025-09-12T14:00:00Z,Suduva,FK Panevezys,0:1,1:1,1,1,2,D,21,"21,89"
+lithuania,A Lyga,Lithuania,2025,2025-09-13,12:00,2025-09-13T12:00:00Z,Banga,Zalgiris,0:1,0:2,0,2,2,A,46,"46,74"
+lithuania,A Lyga,Lithuania,2025,2025-09-14,11:00,2025-09-14T11:00:00Z,Kauno Zalgiris,Riteriai,3:0,6:1,6,1,7,H,14,"14,25,42,49,54,78,84"
+lithuania,A Lyga,Lithuania,2025,2025-09-14,13:25,2025-09-14T13:25:00Z,FA Siauliai,Hegelmann,0:0,0:1,0,1,1,A,81,81
+lithuania,A Lyga,Lithuania,2025,2025-09-19,14:30,2025-09-19T14:30:00Z,Riteriai,Zalgiris,0:1,0:2,0,2,2,A,37,"37,55"
+lithuania,A Lyga,Lithuania,2025,2025-09-19,14:30,2025-09-19T14:30:00Z,Dainava Alytus,FA Siauliai,0:1,0:3,0,3,3,A,41,"41,81,85"
+lithuania,A Lyga,Lithuania,2025,2025-09-21,12:00,2025-09-21T12:00:00Z,FK Panevezys,Hegelmann,0:0,0:1,0,1,1,A,83,83
+lithuania,A Lyga,Lithuania,2025,2025-09-21,13:25,2025-09-21T13:25:00Z,Banga,Suduva,0:1,0:1,0,1,1,A,14,14
+lithuania,A Lyga,Lithuania,2025,2025-09-21,12:00,2025-09-21T12:00:00Z,Kauno Zalgiris,Dziugas Telsiai,2:1,2:1,2,1,3,H,19,"19,39,43"
+lithuania,A Lyga,Lithuania,2025,2025-09-24,14:00,2025-09-24T14:00:00Z,Kauno Zalgiris,Suduva,0:0,1:1,1,1,2,D,51,"51,98"
+lithuania,A Lyga,Lithuania,2025,2025-09-26,13:30,2025-09-26T13:30:00Z,Banga,Dziugas Telsiai,0:0,0:1,0,1,1,A,77,77
+lithuania,A Lyga,Lithuania,2025,2025-09-27,11:00,2025-09-27T11:00:00Z,FA Siauliai,Riteriai,2:0,2:1,2,1,3,H,23,"23,45,84"
+lithuania,A Lyga,Lithuania,2025,2025-09-29,14:00,2025-09-29T14:00:00Z,Suduva,Zalgiris,0:2,1:3,1,3,4,A,18,"18,38,50,87"
+lithuania,A Lyga,Lithuania,2025,2025-10-01,14:00,2025-10-01T14:00:00Z,FK Panevezys,Dainava Alytus,1:0,3:1,3,1,4,H,27,"27,55,80,85"
+lithuania,A Lyga,Lithuania,2025,2025-10-01,14:00,2025-10-01T14:00:00Z,Hegelmann,Kauno Zalgiris,1:0,1:1,1,1,2,D,8,"8,88"
+lithuania,A Lyga,Lithuania,2025,2025-10-04,14:00,2025-10-04T14:00:00Z,Dainava Alytus,Kauno Zalgiris,0:1,0:1,0,1,1,A,25,25
+lithuania,A Lyga,Lithuania,2025,2025-10-04,15:30,2025-10-04T15:30:00Z,Riteriai,Suduva,0:0,0:0,0,0,0,D,,
+lithuania,A Lyga,Lithuania,2025,2025-10-05,13:25,2025-10-05T13:25:00Z,FA Siauliai,FK Panevezys,1:1,3:3,3,3,6,D,10,"10,33,51,69,73,94"
+lithuania,A Lyga,Lithuania,2025,2025-10-05,14:30,2025-10-05T14:30:00Z,Hegelmann,Banga,0:0,0:0,0,0,0,D,,
+lithuania,A Lyga,Lithuania,2025,2025-10-05,11:00,2025-10-05T11:00:00Z,Dziugas Telsiai,Zalgiris,1:1,1:2,1,2,3,A,16,"16,37,50"
+lithuania,A Lyga,Lithuania,2025,2025-10-17,14:00,2025-10-17T14:00:00Z,Kauno Zalgiris,FA Siauliai,1:0,3:1,3,1,4,H,34,"34,56,57,63"
+lithuania,A Lyga,Lithuania,2025,2025-10-18,11:00,2025-10-18T11:00:00Z,Dainava Alytus,Zalgiris,0:0,1:1,1,1,2,D,70,"70,93"
+lithuania,A Lyga,Lithuania,2025,2025-10-18,13:25,2025-10-18T13:25:00Z,Dziugas Telsiai,Suduva,0:0,0:0,0,0,0,D,,
+lithuania,A Lyga,Lithuania,2025,2025-10-18,10:00,2025-10-18T10:00:00Z,Banga,FK Panevezys,1:2,2:2,2,2,4,D,9,"9,23,45,49"
+lithuania,A Lyga,Lithuania,2025,2025-10-18,13:00,2025-10-18T13:00:00Z,Riteriai,Hegelmann,0:0,2:0,2,0,2,H,47,"47,88"
+lithuania,A Lyga,Lithuania,2025,2025-10-22,14:00,2025-10-22T14:00:00Z,Kauno Zalgiris,Zalgiris,0:0,1:2,1,2,3,A,61,"61,65,100"
+lithuania,A Lyga,Lithuania,2025,2025-10-22,14:00,2025-10-22T14:00:00Z,FK Panevezys,Riteriai,0:0,0:1,0,1,1,A,72,72
+lithuania,A Lyga,Lithuania,2025,2025-10-22,13:30,2025-10-22T13:30:00Z,FA Siauliai,Banga,0:0,1:3,1,3,4,A,57,"57,64,93,94"
+lithuania,A Lyga,Lithuania,2025,2025-10-23,13:30,2025-10-23T13:30:00Z,Hegelmann,Dziugas Telsiai,2:0,4:1,4,1,5,H,12,"12,40,55,59,74"
+lithuania,A Lyga,Lithuania,2025,2025-10-23,14:00,2025-10-23T14:00:00Z,Suduva,Dainava Alytus,0:0,2:1,2,1,3,H,64,"64,79,85"
+lithuania,A Lyga,Lithuania,2025,2025-10-26,11:00,2025-10-26T11:00:00Z,Riteriai,Banga,1:2,2:2,2,2,4,D,4,"4,26,39,59"
+lithuania,A Lyga,Lithuania,2025,2025-10-26,13:00,2025-10-26T13:00:00Z,Dziugas Telsiai,FK Panevezys,0:3,1:4,1,4,5,A,20,"20,26,40,54,90"
+lithuania,A Lyga,Lithuania,2025,2025-10-26,15:25,2025-10-26T15:25:00Z,Zalgiris,FA Siauliai,1:0,1:0,1,0,1,H,26,26
+lithuania,A Lyga,Lithuania,2025,2025-10-27,16:00,2025-10-27T16:00:00Z,Suduva,Kauno Zalgiris,0:0,1:0,1,0,1,H,85,85
+lithuania,A Lyga,Lithuania,2025,2025-10-27,16:00,2025-10-27T16:00:00Z,Dainava Alytus,Hegelmann,0:1,0:2,0,2,2,A,19,"19,55"
+lithuania,A Lyga,Lithuania,2025,2025-11-02,15:25,2025-11-02T15:25:00Z,Suduva,FA Siauliai,0:1,2:2,2,2,4,D,16,"16,52,55,89"
+lithuania,A Lyga,Lithuania,2025,2025-11-02,14:00,2025-11-02T14:00:00Z,Banga,Dainava Alytus,2:0,6:0,6,0,6,H,6,"6,29,50,53,68,77"
+lithuania,A Lyga,Lithuania,2025,2025-11-02,12:00,2025-11-02T12:00:00Z,Dziugas Telsiai,Riteriai,1:0,4:1,4,1,5,H,43,"43,49,52,62,94"
+lithuania,A Lyga,Lithuania,2025,2025-11-02,11:00,2025-11-02T11:00:00Z,Kauno Zalgiris,FK Panevezys,1:1,3:2,3,2,5,H,4,"4,39,64,71,88"
+lithuania,A Lyga,Lithuania,2025,2025-11-02,15:25,2025-11-02T15:25:00Z,Zalgiris,Hegelmann,2:1,3:1,3,1,4,H,18,"18,20,45,71"
+lithuania,A Lyga,Lithuania,2025,2025-11-08,12:00,2025-11-08T12:00:00Z,FK Panevezys,Zalgiris,2:1,3:1,3,1,4,H,12,"12,15,38,52"
+lithuania,A Lyga,Lithuania,2025,2025-11-08,12:00,2025-11-08T12:00:00Z,Hegelmann,Suduva,0:0,2:1,2,1,3,H,64,"64,67,72"
+lithuania,A Lyga,Lithuania,2025,2025-11-08,12:00,2025-11-08T12:00:00Z,FA Siauliai,Dziugas Telsiai,1:2,2:2,2,2,4,D,29,"29,31,36,94"
+lithuania,A Lyga,Lithuania,2025,2025-11-08,12:00,2025-11-08T12:00:00Z,Dainava Alytus,Riteriai,0:0,1:1,1,1,2,D,64,"64,70"
+lithuania,A Lyga,Lithuania,2025,2025-11-08,12:00,2025-11-08T12:00:00Z,Kauno Zalgiris,Banga,0:0,0:0,0,0,0,D,,

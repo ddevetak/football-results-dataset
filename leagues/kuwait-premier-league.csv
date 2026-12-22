@@ -1,0 +1,279 @@
+league,league_name,country,season,match_date,time,kickoff_utc,home_team,away_team,ht_result,ft_result,home_goals,away_goals,total_goals,result,first_goal_time,all_goal_times
+kuwait,Premier League,Kuwait,2023-2024,2023-08-24,15:50,2023-08-24T15:50:00Z,Al Kuwait,Al Jahra,2:0,3:1,3,1,4,H,37,"37,41,81,90"
+kuwait,Premier League,Kuwait,2023-2024,2023-08-24,18:10,2023-08-24T18:10:00Z,Al Naser,Kazma SC,2:1,3:3,3,3,6,D,32,"32,43,45,54,60,90"
+kuwait,Premier League,Kuwait,2023-2024,2023-08-25,15:50,2023-08-25T15:50:00Z,Al Qadisiya,Khaitan,0:0,1:1,1,1,2,D,49,"49,59"
+kuwait,Premier League,Kuwait,2023-2024,2023-08-25,18:10,2023-08-25T18:10:00Z,Al Arabi,Al Salmiya,2:1,3:2,3,2,5,H,8,"8,35,37,66,95"
+kuwait,Premier League,Kuwait,2023-2024,2023-08-26,18:00,2023-08-26T18:00:00Z,Al Fahaheel,Al Shabab,0:1,1:1,1,1,2,D,7,"7,74"
+kuwait,Premier League,Kuwait,2023-2024,2023-08-29,17:00,2023-08-29T17:00:00Z,Kazma SC,Al Kuwait,2:4,2:5,2,5,7,A,3,"3,8,12,48,50,51,88"
+kuwait,Premier League,Kuwait,2023-2024,2023-08-30,18:00,2023-08-30T18:00:00Z,Al Jahra,Al Qadisiya,1:0,1:2,1,2,3,A,5,"5,55,72"
+kuwait,Premier League,Kuwait,2023-2024,2023-08-30,15:45,2023-08-30T15:45:00Z,Al Salmiya,Al Naser,0:1,3:2,3,2,5,H,32,"32,56,70,82,90"
+kuwait,Premier League,Kuwait,2023-2024,2023-08-31,18:00,2023-08-31T18:00:00Z,Khaitan,Al Fahaheel,3:0,3:0,3,0,3,H,9,"9,37,41"
+kuwait,Premier League,Kuwait,2023-2024,2023-08-31,15:45,2023-08-31T15:45:00Z,Al Shabab,Al Arabi,0:0,1:1,1,1,2,D,67,"67,84"
+kuwait,Premier League,Kuwait,2023-2024,2023-09-27,18:00,2023-09-27T18:00:00Z,Al Kuwait,Al Salmiya,0:0,2:0,2,0,2,H,99,"99,106"
+kuwait,Premier League,Kuwait,2023-2024,2023-09-27,15:05,2023-09-27T15:05:00Z,Al Arabi,Khaitan,0:0,4:0,4,0,4,H,58,"58,76,84,90"
+kuwait,Premier League,Kuwait,2023-2024,2023-09-29,16:30,2023-09-29T16:30:00Z,Kazma SC,Al Jahra,0:1,2:1,2,1,3,H,6,"6,68,94"
+kuwait,Premier League,Kuwait,2023-2024,2023-09-30,18:00,2023-09-30T18:00:00Z,Al Naser,Al Shabab,1:0,4:0,4,0,4,H,9,"9,46,50,77"
+kuwait,Premier League,Kuwait,2023-2024,2023-09-30,15:05,2023-09-30T15:05:00Z,Al Fahaheel,Al Qadisiya,0:0,0:3,0,3,3,A,71,"71,76,83"
+kuwait,Premier League,Kuwait,2023-2024,2023-10-05,16:30,2023-10-05T16:30:00Z,Al Salmiya,Kazma SC,0:1,1:2,1,2,3,A,47,"47,64,98"
+kuwait,Premier League,Kuwait,2023-2024,2023-10-06,17:45,2023-10-06T17:45:00Z,Khaitan,Al Naser,0:0,0:2,0,2,2,A,92,"92,96"
+kuwait,Premier League,Kuwait,2023-2024,2023-10-06,14:55,2023-10-06T14:55:00Z,Al Jahra,Al Fahaheel,0:0,0:0,0,0,0,D,,
+kuwait,Premier League,Kuwait,2023-2024,2023-10-07,18:00,2023-10-07T18:00:00Z,Al Shabab,Al Kuwait,1:2,1:4,1,4,5,A,21,"21,26,36,60,81"
+kuwait,Premier League,Kuwait,2023-2024,2023-10-07,15:15,2023-10-07T15:15:00Z,Al Qadisiya,Al Arabi,1:1,1:1,1,1,2,D,21,"21,47"
+kuwait,Premier League,Kuwait,2023-2024,2023-10-20,14:40,2023-10-20T14:40:00Z,Al Kuwait,Khaitan,0:1,1:1,1,1,2,D,10,"10,99"
+kuwait,Premier League,Kuwait,2023-2024,2023-10-20,17:30,2023-10-20T17:30:00Z,Al Arabi,Al Fahaheel,0:0,2:1,2,1,3,H,68,"68,86,96"
+kuwait,Premier League,Kuwait,2023-2024,2023-10-21,14:40,2023-10-21T14:40:00Z,Kazma SC,Al Shabab,0:1,1:2,1,2,3,A,43,"43,76,96"
+kuwait,Premier League,Kuwait,2023-2024,2023-10-21,17:30,2023-10-21T17:30:00Z,Al Salmiya,Al Jahra,0:0,2:1,2,1,3,H,74,"74,79,100"
+kuwait,Premier League,Kuwait,2023-2024,2023-10-22,16:15,2023-10-22T16:15:00Z,Al Naser,Al Qadisiya,0:0,0:1,0,1,1,A,48,48
+kuwait,Premier League,Kuwait,2023-2024,2023-10-27,16:00,2023-10-27T16:00:00Z,Al Shabab,Al Salmiya,0:2,1:2,1,2,3,A,11,"11,13,82"
+kuwait,Premier League,Kuwait,2023-2024,2023-10-28,17:20,2023-10-28T17:20:00Z,Al Fahaheel,Al Naser,3:1,4:2,4,2,6,H,12,"12,29,36,45,54,70"
+kuwait,Premier League,Kuwait,2023-2024,2023-10-28,14:30,2023-10-28T14:30:00Z,Al Jahra,Al Arabi,2:2,2:3,2,3,5,A,8,"8,28,45,48,53"
+kuwait,Premier League,Kuwait,2023-2024,2023-10-29,17:20,2023-10-29T17:20:00Z,Al Qadisiya,Al Kuwait,1:1,1:1,1,1,2,D,22,"22,34"
+kuwait,Premier League,Kuwait,2023-2024,2023-10-29,14:30,2023-10-29T14:30:00Z,Khaitan,Kazma SC,0:0,0:3,0,3,3,A,65,"65,78,84"
+kuwait,Premier League,Kuwait,2023-2024,2023-11-02,14:30,2023-11-02T14:30:00Z,Al Naser,Al Arabi,0:0,3:1,3,1,4,H,60,"60,65,93,101"
+kuwait,Premier League,Kuwait,2023-2024,2023-11-02,17:20,2023-11-02T17:20:00Z,Al Kuwait,Al Fahaheel,1:0,4:1,4,1,5,H,35,"35,53,58,73,87"
+kuwait,Premier League,Kuwait,2023-2024,2023-11-03,16:00,2023-11-03T16:00:00Z,Al Shabab,Al Jahra,1:0,2:0,2,0,2,H,2,"2,51"
+kuwait,Premier League,Kuwait,2023-2024,2023-11-04,17:20,2023-11-04T17:20:00Z,Kazma SC,Al Qadisiya,0:2,0:2,0,2,2,A,32,"32,37"
+kuwait,Premier League,Kuwait,2023-2024,2023-11-04,14:30,2023-11-04T14:30:00Z,Al Salmiya,Khaitan,1:1,3:1,3,1,4,H,20,"20,44,52,97"
+kuwait,Premier League,Kuwait,2023-2024,2023-11-25,14:20,2023-11-25T14:20:00Z,Al Jahra,Al Naser,0:0,0:3,0,3,3,A,64,"64,68,80"
+kuwait,Premier League,Kuwait,2023-2024,2023-11-25,17:10,2023-11-25T17:10:00Z,Al Fahaheel,Kazma SC,1:2,3:4,3,4,7,A,5,"5,15,35,55,69,72,80"
+kuwait,Premier League,Kuwait,2023-2024,2023-11-26,17:10,2023-11-26T17:10:00Z,Al Qadisiya,Al Salmiya,1:0,1:1,1,1,2,D,3,"3,92"
+kuwait,Premier League,Kuwait,2023-2024,2023-11-26,14:20,2023-11-26T14:20:00Z,Khaitan,Al Shabab,0:1,1:4,1,4,5,A,15,"15,47,52,60,90"
+kuwait,Premier League,Kuwait,2023-2024,2023-12-03,15:45,2023-12-03T15:45:00Z,Al Arabi,Al Kuwait,2:0,3:0,3,0,3,H,4,"4,38,68"
+kuwait,Premier League,Kuwait,2023-2024,2023-12-05,17:10,2023-12-05T17:10:00Z,Al Shabab,Al Qadisiya,0:2,0:4,0,4,4,A,7,"7,45,84,87"
+kuwait,Premier League,Kuwait,2023-2024,2023-12-05,14:20,2023-12-05T14:20:00Z,Khaitan,Al Jahra,0:0,0:0,0,0,0,D,,
+kuwait,Premier League,Kuwait,2023-2024,2023-12-06,15:45,2023-12-06T15:45:00Z,Al Salmiya,Al Fahaheel,0:0,0:0,0,0,0,D,,
+kuwait,Premier League,Kuwait,2023-2024,2023-12-07,17:10,2023-12-07T17:10:00Z,Al Arabi,Kazma SC,1:0,4:0,4,0,4,H,38,"38,80,88,95"
+kuwait,Premier League,Kuwait,2023-2024,2023-12-07,14:20,2023-12-07T14:20:00Z,Al Kuwait,Al Naser,1:0,2:1,2,1,3,H,44,"44,63,91"
+kuwait,Premier League,Kuwait,2023-2024,2023-12-14,17:00,2023-12-14T17:00:00Z,Al Shabab,Al Fahaheel,0:2,0:2,0,2,2,A,20,"20,33"
+kuwait,Premier League,Kuwait,2023-2024,2023-12-14,14:25,2023-12-14T14:25:00Z,Khaitan,Al Qadisiya,0:1,0:3,0,3,3,A,17,"17,60,64"
+kuwait,Premier League,Kuwait,2023-2024,2023-12-15,13:00,2023-12-15T13:00:00Z,Al Jahra,Al Kuwait,0:3,2:3,2,3,5,A,14,"14,20,38,72,87"
+kuwait,Premier League,Kuwait,2023-2024,2023-12-15,15:45,2023-12-15T15:45:00Z,Kazma SC,Al Naser,0:0,0:2,0,2,2,A,63,"63,69"
+kuwait,Premier League,Kuwait,2023-2024,2023-12-21,14:25,2023-12-21T14:25:00Z,Al Salmiya,Al Arabi,0:1,0:2,0,2,2,A,33,"33,83"
+kuwait,Premier League,Kuwait,2023-2024,2023-12-23,14:30,2023-12-23T14:30:00Z,Al Qadisiya,Al Jahra,1:0,2:1,2,1,3,H,12,"12,65,90"
+kuwait,Premier League,Kuwait,2023-2024,2023-12-24,14:30,2023-12-24T14:30:00Z,Al Fahaheel,Khaitan,0:0,1:0,1,0,1,H,91,91
+kuwait,Premier League,Kuwait,2023-2024,2023-12-24,17:00,2023-12-24T17:00:00Z,Al Kuwait,Kazma SC,3:0,6:0,6,0,6,H,11,"11,25,45,50,65,83"
+kuwait,Premier League,Kuwait,2023-2024,2023-12-25,17:00,2023-12-25T17:00:00Z,Al Naser,Al Salmiya,1:0,1:1,1,1,2,D,23,"23,55"
+kuwait,Premier League,Kuwait,2023-2024,2023-12-25,14:30,2023-12-25T14:30:00Z,Al Arabi,Al Shabab,0:0,1:0,1,0,1,H,94,94
+kuwait,Premier League,Kuwait,2023-2024,2023-12-29,13:10,2023-12-29T13:10:00Z,Al Qadisiya,Al Fahaheel,1:0,2:1,2,1,3,H,23,"23,55,65"
+kuwait,Premier League,Kuwait,2023-2024,2023-12-29,15:50,2023-12-29T15:50:00Z,Khaitan,Al Arabi,0:2,0:4,0,4,4,A,4,"4,38,74,94"
+kuwait,Premier League,Kuwait,2023-2024,2023-12-30,15:50,2023-12-30T15:50:00Z,Al Salmiya,Al Kuwait,0:2,2:2,2,2,4,D,38,"38,48,66,78"
+kuwait,Premier League,Kuwait,2023-2024,2023-12-30,13:10,2023-12-30T13:10:00Z,Al Shabab,Al Naser,0:0,0:1,0,1,1,A,70,70
+kuwait,Premier League,Kuwait,2023-2024,2023-12-31,14:30,2023-12-31T14:30:00Z,Al Jahra,Kazma SC,0:1,0:2,0,2,2,A,3,"3,93"
+kuwait,Premier League,Kuwait,2023-2024,2024-01-02,14:35,2024-01-02T14:35:00Z,Al Arabi,Al Qadisiya,0:0,2:2,2,2,4,D,67,"67,74,92,95"
+kuwait,Premier League,Kuwait,2023-2024,2024-01-03,14:35,2024-01-03T14:35:00Z,Al Naser,Khaitan,0:0,1:1,1,1,2,D,49,"49,94"
+kuwait,Premier League,Kuwait,2023-2024,2024-01-03,17:00,2024-01-03T17:00:00Z,Al Kuwait,Al Shabab,4:0,6:0,6,0,6,H,4,"4,15,16,31,62,68"
+kuwait,Premier League,Kuwait,2023-2024,2024-01-04,17:00,2024-01-04T17:00:00Z,Kazma SC,Al Salmiya,0:0,0:0,0,0,0,D,,
+kuwait,Premier League,Kuwait,2023-2024,2024-01-04,14:35,2024-01-04T14:35:00Z,Al Fahaheel,Al Jahra,0:0,2:0,2,0,2,H,74,"74,92"
+kuwait,Premier League,Kuwait,2023-2024,2024-01-07,17:00,2024-01-07T17:00:00Z,Al Qadisiya,Al Naser,1:0,1:0,1,0,1,H,45,45
+kuwait,Premier League,Kuwait,2023-2024,2024-01-07,14:35,2024-01-07T14:35:00Z,Khaitan,Al Kuwait,0:0,0:1,0,1,1,A,62,62
+kuwait,Premier League,Kuwait,2023-2024,2024-01-08,17:00,2024-01-08T17:00:00Z,Al Fahaheel,Al Arabi,0:1,1:2,1,2,3,A,12,"12,52,88"
+kuwait,Premier League,Kuwait,2023-2024,2024-01-08,14:35,2024-01-08T14:35:00Z,Al Shabab,Kazma SC,1:0,1:0,1,0,1,H,38,38
+kuwait,Premier League,Kuwait,2023-2024,2024-01-09,14:35,2024-01-09T14:35:00Z,Al Jahra,Al Salmiya,1:0,1:2,1,2,3,A,29,"29,76,96"
+kuwait,Premier League,Kuwait,2023-2024,2024-02-11,15:00,2024-02-11T15:00:00Z,Al Naser,Al Fahaheel,0:2,1:2,1,2,3,A,3,"3,10,81"
+kuwait,Premier League,Kuwait,2023-2024,2024-02-12,16:25,2024-02-12T16:25:00Z,Al Arabi,Al Jahra,2:0,6:0,6,0,6,H,21,"21,39,72,84,91,94"
+kuwait,Premier League,Kuwait,2023-2024,2024-02-12,13:45,2024-02-12T13:45:00Z,Al Salmiya,Al Shabab,1:0,1:0,1,0,1,H,26,26
+kuwait,Premier League,Kuwait,2023-2024,2024-02-13,16:25,2024-02-13T16:25:00Z,Al Kuwait,Al Qadisiya,0:0,1:0,1,0,1,H,56,56
+kuwait,Premier League,Kuwait,2023-2024,2024-02-13,13:45,2024-02-13T13:45:00Z,Kazma SC,Khaitan,0:0,0:0,0,0,0,D,,
+kuwait,Premier League,Kuwait,2023-2024,2024-02-16,15:05,2024-02-16T15:05:00Z,Al Jahra,Al Shabab,2:0,5:0,5,0,5,H,40,"40,42,63,78,90"
+kuwait,Premier League,Kuwait,2023-2024,2024-02-17,16:30,2024-02-17T16:30:00Z,Khaitan,Al Salmiya,0:0,0:0,0,0,0,D,,
+kuwait,Premier League,Kuwait,2023-2024,2024-02-17,13:45,2024-02-17T13:45:00Z,Al Arabi,Al Naser,3:1,6:3,6,3,9,H,9,"9,15,17,44,53,79,81,92,93"
+kuwait,Premier League,Kuwait,2023-2024,2024-02-18,16:30,2024-02-18T16:30:00Z,Al Qadisiya,Kazma SC,0:0,0:0,0,0,0,D,,
+kuwait,Premier League,Kuwait,2023-2024,2024-02-18,13:50,2024-02-18T13:50:00Z,Al Fahaheel,Al Kuwait,0:0,1:1,1,1,2,D,69,"69,99"
+kuwait,Premier League,Kuwait,2023-2024,2024-03-01,15:15,2024-03-01T15:15:00Z,Al Shabab,Khaitan,1:0,1:2,1,2,3,A,4,"4,69,91"
+kuwait,Premier League,Kuwait,2023-2024,2024-03-02,16:35,2024-03-02T16:35:00Z,Al Salmiya,Al Qadisiya,0:0,0:1,0,1,1,A,95,95
+kuwait,Premier League,Kuwait,2023-2024,2024-03-02,13:55,2024-03-02T13:55:00Z,Al Naser,Al Jahra,1:0,2:0,2,0,2,H,4,"4,56"
+kuwait,Premier League,Kuwait,2023-2024,2024-03-03,16:35,2024-03-03T16:35:00Z,Al Kuwait,Al Arabi,1:0,2:1,2,1,3,H,4,"4,57,105"
+kuwait,Premier League,Kuwait,2023-2024,2024-03-03,13:55,2024-03-03T13:55:00Z,Kazma SC,Al Fahaheel,1:1,1:1,1,1,2,D,30,"30,34"
+kuwait,Premier League,Kuwait,2023-2024,2024-03-06,15:15,2024-03-06T15:15:00Z,Al Jahra,Khaitan,0:1,2:1,2,1,3,H,22,"22,88,90"
+kuwait,Premier League,Kuwait,2023-2024,2024-03-07,14:00,2024-03-07T14:00:00Z,Al Fahaheel,Al Salmiya,3:1,4:1,4,1,5,H,2,"2,19,24,43,96"
+kuwait,Premier League,Kuwait,2023-2024,2024-03-07,16:40,2024-03-07T16:40:00Z,Al Qadisiya,Al Shabab,3:0,7:0,7,0,7,H,6,"6,18,20,59,61,69,79"
+kuwait,Premier League,Kuwait,2023-2024,2024-03-08,14:00,2024-03-08T14:00:00Z,Al Naser,Al Kuwait,0:1,0:2,0,2,2,A,2,"2,54"
+kuwait,Premier League,Kuwait,2023-2024,2024-03-08,16:40,2024-03-08T16:40:00Z,Kazma SC,Al Arabi,0:1,0:1,0,1,1,A,4,4
+kuwait,Premier League,Kuwait,2024-2025,2024-08-08,17:30,2024-08-08T17:30:00Z,Al Kuwait,Al Qadisiya,1:0,1:0,1,0,1,H,52,52
+kuwait,Premier League,Kuwait,2024-2025,2024-08-09,18:20,2024-08-09T18:20:00Z,Khaitan,Al Fahaheel,1:2,1:4,1,4,5,A,19,"19,23,38,68,93"
+kuwait,Premier League,Kuwait,2024-2025,2024-08-09,16:05,2024-08-09T16:05:00Z,Yarmouk,Al Tadamon,1:1,4:4,4,4,8,D,25,"25,48,49,65,81,85,99,106"
+kuwait,Premier League,Kuwait,2024-2025,2024-08-10,16:05,2024-08-10T16:05:00Z,Al Arabi,Kazma SC,1:0,2:0,2,0,2,H,15,"15,65"
+kuwait,Premier League,Kuwait,2024-2025,2024-08-10,18:20,2024-08-10T18:20:00Z,Al Salmiya,Al Naser,2:1,3:1,3,1,4,H,20,"20,27,51,92"
+kuwait,Premier League,Kuwait,2024-2025,2024-08-16,16:00,2024-08-16T16:00:00Z,Al Qadisiya,Yarmouk,1:0,1:0,1,0,1,H,12,12
+kuwait,Premier League,Kuwait,2024-2025,2024-08-16,18:15,2024-08-16T18:15:00Z,Al Tadamon,Al Arabi,2:2,2:3,2,3,5,A,39,"39,45,50,55,71"
+kuwait,Premier League,Kuwait,2024-2025,2024-08-17,18:15,2024-08-17T18:15:00Z,Kazma SC,Al Salmiya,2:1,4:3,4,3,7,H,39,"39,45,47,48,59,89,90"
+kuwait,Premier League,Kuwait,2024-2025,2024-08-17,16:00,2024-08-17T16:00:00Z,Al Naser,Khaitan,0:1,0:2,0,2,2,A,49,"49,82"
+kuwait,Premier League,Kuwait,2024-2025,2024-08-19,17:20,2024-08-19T17:20:00Z,Al Fahaheel,Al Kuwait,0:3,0:3,0,3,3,A,9,"9,33,44"
+kuwait,Premier League,Kuwait,2024-2025,2024-08-21,17:15,2024-08-21T17:15:00Z,Al Arabi,Al Qadisiya,0:0,2:1,2,1,3,H,67,"67,94,98"
+kuwait,Premier League,Kuwait,2024-2025,2024-08-22,18:05,2024-08-22T18:05:00Z,Kazma SC,Al Naser,0:0,0:1,0,1,1,A,51,51
+kuwait,Premier League,Kuwait,2024-2025,2024-08-22,15:50,2024-08-22T15:50:00Z,Al Salmiya,Al Tadamon,1:0,2:1,2,1,3,H,41,"41,92,93"
+kuwait,Premier League,Kuwait,2024-2025,2024-08-23,18:05,2024-08-23T18:05:00Z,Yarmouk,Al Fahaheel,1:2,2:4,2,4,6,A,5,"5,14,32,52,76,88"
+kuwait,Premier League,Kuwait,2024-2025,2024-08-23,15:50,2024-08-23T15:50:00Z,Al Kuwait,Khaitan,0:0,5:0,5,0,5,H,50,"50,60,66,71,79"
+kuwait,Premier League,Kuwait,2024-2025,2024-09-13,16:45,2024-09-13T16:45:00Z,Khaitan,Yarmouk,1:1,1:1,1,1,2,D,44,"44,48"
+kuwait,Premier League,Kuwait,2024-2025,2024-09-14,15:20,2024-09-14T15:20:00Z,Al Naser,Al Kuwait,0:3,1:5,1,5,6,A,10,"10,23,38,52,66,78"
+kuwait,Premier League,Kuwait,2024-2025,2024-09-14,17:35,2024-09-14T17:35:00Z,Al Tadamon,Kazma SC,1:0,2:1,2,1,3,H,10,"10,61,88"
+kuwait,Premier League,Kuwait,2024-2025,2024-09-15,15:20,2024-09-15T15:20:00Z,Al Arabi,Al Fahaheel,2:0,3:0,3,0,3,H,36,"36,43,59"
+kuwait,Premier League,Kuwait,2024-2025,2024-09-15,17:35,2024-09-15T17:35:00Z,Al Qadisiya,Al Salmiya,0:0,0:1,0,1,1,A,70,70
+kuwait,Premier League,Kuwait,2024-2025,2024-09-20,16:35,2024-09-20T16:35:00Z,Al Tadamon,Al Naser,1:0,1:0,1,0,1,H,42,42
+kuwait,Premier League,Kuwait,2024-2025,2024-09-21,15:10,2024-09-21T15:10:00Z,Al Salmiya,Al Fahaheel,0:0,2:2,2,2,4,D,60,"60,66,84,90"
+kuwait,Premier League,Kuwait,2024-2025,2024-09-21,17:25,2024-09-21T17:25:00Z,Kazma SC,Al Qadisiya,0:0,0:0,0,0,0,D,,
+kuwait,Premier League,Kuwait,2024-2025,2024-09-22,17:25,2024-09-22T17:25:00Z,Yarmouk,Al Kuwait,1:1,1:3,1,3,4,A,17,"17,38,82,97"
+kuwait,Premier League,Kuwait,2024-2025,2024-09-22,15:10,2024-09-22T15:10:00Z,Al Arabi,Khaitan,1:0,2:1,2,1,3,H,2,"2,89,96"
+kuwait,Premier League,Kuwait,2024-2025,2024-09-27,16:25,2024-09-27T16:25:00Z,Al Kuwait,Al Arabi,1:0,2:0,2,0,2,H,14,"14,87"
+kuwait,Premier League,Kuwait,2024-2025,2024-09-28,17:20,2024-09-28T17:20:00Z,Al Fahaheel,Kazma SC,1:0,4:0,4,0,4,H,27,"27,53,61,98"
+kuwait,Premier League,Kuwait,2024-2025,2024-09-28,15:05,2024-09-28T15:05:00Z,Al Qadisiya,Al Tadamon,0:1,3:1,3,1,4,H,44,"44,60,92,99"
+kuwait,Premier League,Kuwait,2024-2025,2024-09-29,15:05,2024-09-29T15:05:00Z,Al Naser,Yarmouk,1:2,2:2,2,2,4,D,22,"22,41,50,88"
+kuwait,Premier League,Kuwait,2024-2025,2024-09-29,17:20,2024-09-29T17:20:00Z,Khaitan,Al Salmiya,0:1,1:1,1,1,2,D,34,"34,55"
+kuwait,Premier League,Kuwait,2024-2025,2024-10-18,14:40,2024-10-18T14:40:00Z,Al Tadamon,Al Fahaheel,2:2,2:2,2,2,4,D,5,"5,17,37,46"
+kuwait,Premier League,Kuwait,2024-2025,2024-10-19,14:40,2024-10-19T14:40:00Z,Al Qadisiya,Al Naser,1:0,2:1,2,1,3,H,10,"10,89,95"
+kuwait,Premier League,Kuwait,2024-2025,2024-10-19,17:00,2024-10-19T17:00:00Z,Al Salmiya,Al Kuwait,2:2,3:4,3,4,7,A,11,"11,16,24,34,62,67,90"
+kuwait,Premier League,Kuwait,2024-2025,2024-10-20,14:40,2024-10-20T14:40:00Z,Al Arabi,Yarmouk,1:0,2:0,2,0,2,H,27,"27,80"
+kuwait,Premier League,Kuwait,2024-2025,2024-10-20,17:00,2024-10-20T17:00:00Z,Kazma SC,Khaitan,1:0,2:0,2,0,2,H,20,"20,87"
+kuwait,Premier League,Kuwait,2024-2025,2024-10-27,14:50,2024-10-27T14:50:00Z,Yarmouk,Al Salmiya,1:0,1:2,1,2,3,A,4,"4,59,61"
+kuwait,Premier League,Kuwait,2024-2025,2024-10-27,16:50,2024-10-27T16:50:00Z,Al Fahaheel,Al Qadisiya,0:1,1:2,1,2,3,A,8,"8,81,92"
+kuwait,Premier League,Kuwait,2024-2025,2024-10-28,14:50,2024-10-28T14:50:00Z,Khaitan,Al Tadamon,0:1,1:4,1,4,5,A,33,"33,59,68,73,88"
+kuwait,Premier League,Kuwait,2024-2025,2024-10-28,16:50,2024-10-28T16:50:00Z,Al Kuwait,Kazma SC,0:0,1:0,1,0,1,H,52,52
+kuwait,Premier League,Kuwait,2024-2025,2024-11-01,14:30,2024-11-01T14:30:00Z,Al Qadisiya,Khaitan,1:0,2:0,2,0,2,H,46,"46,69"
+kuwait,Premier League,Kuwait,2024-2025,2024-11-02,14:30,2024-11-02T14:30:00Z,Al Tadamon,Al Kuwait,0:1,0:3,0,3,3,A,42,"42,59,84"
+kuwait,Premier League,Kuwait,2024-2025,2024-11-02,16:50,2024-11-02T16:50:00Z,Yarmouk,Kazma SC,0:1,0:2,0,2,2,A,11,"11,96"
+kuwait,Premier League,Kuwait,2024-2025,2024-11-03,15:50,2024-11-03T15:50:00Z,Al Fahaheel,Al Naser,0:1,3:1,3,1,4,H,31,"31,56,59,61"
+kuwait,Premier League,Kuwait,2024-2025,2024-11-06,17:30,2024-11-06T17:30:00Z,Al Salmiya,Al Arabi,1:1,1:3,1,3,4,A,12,"12,47,54,69"
+kuwait,Premier League,Kuwait,2024-2025,2025-01-06,14:35,2025-01-06T14:35:00Z,Al Naser,Al Arabi,0:1,0:3,0,3,3,A,20,"20,70,73"
+kuwait,Premier League,Kuwait,2024-2025,2025-01-08,14:35,2025-01-08T14:35:00Z,Al Fahaheel,Khaitan,1:0,1:0,1,0,1,H,24,24
+kuwait,Premier League,Kuwait,2024-2025,2025-01-09,16:50,2025-01-09T16:50:00Z,Al Qadisiya,Al Kuwait,1:0,2:1,2,1,3,H,26,"26,62,81"
+kuwait,Premier League,Kuwait,2024-2025,2025-01-09,14:35,2025-01-09T14:35:00Z,Al Tadamon,Yarmouk,1:0,3:2,3,2,5,H,38,"38,66,90,95,99"
+kuwait,Premier League,Kuwait,2024-2025,2025-01-10,16:50,2025-01-10T16:50:00Z,Kazma SC,Al Arabi,0:1,0:3,0,3,3,A,32,"32,50,85"
+kuwait,Premier League,Kuwait,2024-2025,2025-01-10,14:35,2025-01-10T14:35:00Z,Al Naser,Al Salmiya,0:2,1:2,1,2,3,A,14,"14,33,91"
+kuwait,Premier League,Kuwait,2024-2025,2025-01-13,14:40,2025-01-13T14:40:00Z,Al Kuwait,Al Fahaheel,1:0,3:0,3,0,3,H,22,"22,55,78"
+kuwait,Premier League,Kuwait,2024-2025,2025-01-14,16:55,2025-01-14T16:55:00Z,Yarmouk,Al Qadisiya,1:1,2:2,2,2,4,D,13,"13,46,57,98"
+kuwait,Premier League,Kuwait,2024-2025,2025-01-14,14:40,2025-01-14T14:40:00Z,Al Arabi,Al Tadamon,1:0,1:0,1,0,1,H,15,15
+kuwait,Premier League,Kuwait,2024-2025,2025-01-15,14:40,2025-01-15T14:40:00Z,Khaitan,Al Naser,1:1,1:1,1,1,2,D,24,"24,48"
+kuwait,Premier League,Kuwait,2024-2025,2025-01-15,16:55,2025-01-15T16:55:00Z,Al Salmiya,Kazma SC,1:1,3:1,3,1,4,H,10,"10,30,61,90"
+kuwait,Premier League,Kuwait,2024-2025,2025-01-19,14:45,2025-01-19T14:45:00Z,Al Qadisiya,Al Arabi,2:0,2:4,2,4,6,A,16,"16,47,58,63,78,89"
+kuwait,Premier League,Kuwait,2024-2025,2025-01-20,14:45,2025-01-20T14:45:00Z,Khaitan,Al Kuwait,0:1,1:2,1,2,3,A,34,"34,83,94"
+kuwait,Premier League,Kuwait,2024-2025,2025-01-20,17:00,2025-01-20T17:00:00Z,Al Tadamon,Al Salmiya,0:1,0:2,0,2,2,A,45,"45,97"
+kuwait,Premier League,Kuwait,2024-2025,2025-01-21,17:00,2025-01-21T17:00:00Z,Al Naser,Kazma SC,0:1,1:1,1,1,2,D,25,"25,58"
+kuwait,Premier League,Kuwait,2024-2025,2025-01-21,14:45,2025-01-21T14:45:00Z,Al Fahaheel,Yarmouk,1:1,4:1,4,1,5,H,38,"38,42,56,63,84"
+kuwait,Premier League,Kuwait,2024-2025,2025-01-31,14:55,2025-01-31T14:55:00Z,Yarmouk,Khaitan,0:0,0:0,0,0,0,D,,
+kuwait,Premier League,Kuwait,2024-2025,2025-02-01,14:55,2025-02-01T14:55:00Z,Kazma SC,Al Tadamon,1:0,4:0,4,0,4,H,47,"47,48,76,89"
+kuwait,Premier League,Kuwait,2024-2025,2025-02-01,17:10,2025-02-01T17:10:00Z,Al Salmiya,Al Qadisiya,1:0,1:2,1,2,3,A,3,"3,48,94"
+kuwait,Premier League,Kuwait,2024-2025,2025-02-02,17:10,2025-02-02T17:10:00Z,Al Fahaheel,Al Arabi,0:0,1:3,1,3,4,A,48,"48,51,62,65"
+kuwait,Premier League,Kuwait,2024-2025,2025-02-02,14:55,2025-02-02T14:55:00Z,Al Kuwait,Al Naser,3:0,6:0,6,0,6,H,4,"4,24,37,62,69,75"
+kuwait,Premier League,Kuwait,2024-2025,2025-02-08,15:00,2025-02-08T15:00:00Z,Al Naser,Al Tadamon,0:1,0:2,0,2,2,A,29,"29,56"
+kuwait,Premier League,Kuwait,2024-2025,2025-02-08,17:15,2025-02-08T17:15:00Z,Al Fahaheel,Al Salmiya,2:0,2:2,2,2,4,D,7,"7,34,62,93"
+kuwait,Premier League,Kuwait,2024-2025,2025-02-09,15:00,2025-02-09T15:00:00Z,Khaitan,Al Arabi,0:0,0:0,0,0,0,D,,
+kuwait,Premier League,Kuwait,2024-2025,2025-02-09,17:15,2025-02-09T17:15:00Z,Al Kuwait,Yarmouk,2:0,6:0,6,0,6,H,11,"11,30,48,50,71,73"
+kuwait,Premier League,Kuwait,2024-2025,2025-02-10,15:00,2025-02-10T15:00:00Z,Al Qadisiya,Kazma SC,0:1,3:2,3,2,5,H,12,"12,59,65,80,90"
+kuwait,Premier League,Kuwait,2024-2025,2025-02-13,15:00,2025-02-13T15:00:00Z,Yarmouk,Al Naser,0:1,0:4,0,4,4,A,36,"36,53,55,65"
+kuwait,Premier League,Kuwait,2024-2025,2025-02-14,15:00,2025-02-14T15:00:00Z,Al Tadamon,Al Qadisiya,0:0,0:3,0,3,3,A,85,"85,90,97"
+kuwait,Premier League,Kuwait,2024-2025,2025-02-14,17:15,2025-02-14T17:15:00Z,Kazma SC,Al Fahaheel,0:0,1:1,1,1,2,D,46,"46,92"
+kuwait,Premier League,Kuwait,2024-2025,2025-02-15,15:05,2025-02-15T15:05:00Z,Al Salmiya,Khaitan,1:0,1:0,1,0,1,H,18,18
+kuwait,Premier League,Kuwait,2024-2025,2025-02-15,17:20,2025-02-15T17:20:00Z,Al Arabi,Al Kuwait,0:0,0:0,0,0,0,D,,
+kuwait,Premier League,Kuwait,2024-2025,2025-02-20,13:50,2025-02-20T13:50:00Z,Al Fahaheel,Al Tadamon,1:0,2:0,2,0,2,H,8,"8,94"
+kuwait,Premier League,Kuwait,2024-2025,2025-02-20,16:05,2025-02-20T16:05:00Z,Khaitan,Kazma SC,0:0,1:0,1,0,1,H,80,80
+kuwait,Premier League,Kuwait,2024-2025,2025-02-21,16:05,2025-02-21T16:05:00Z,Al Kuwait,Al Salmiya,2:0,3:1,3,1,4,H,31,"31,50,55,85"
+kuwait,Premier League,Kuwait,2024-2025,2025-02-21,13:50,2025-02-21T13:50:00Z,Yarmouk,Al Arabi,0:0,0:1,0,1,1,A,68,68
+kuwait,Premier League,Kuwait,2024-2025,2025-02-23,13:50,2025-02-23T13:50:00Z,Al Naser,Al Qadisiya,1:0,3:0,3,0,3,H,44,"44,50,75"
+kuwait,Premier League,Kuwait,2024-2025,2025-02-26,13:55,2025-02-26T13:55:00Z,Al Tadamon,Khaitan,0:0,2:1,2,1,3,H,49,"49,72,81"
+kuwait,Premier League,Kuwait,2024-2025,2025-02-27,16:05,2025-02-27T16:05:00Z,Al Arabi,Al Naser,1:1,2:1,2,1,3,H,15,"15,34,77"
+kuwait,Premier League,Kuwait,2024-2025,2025-02-27,13:55,2025-02-27T13:55:00Z,Kazma SC,Al Kuwait,1:1,1:1,1,1,2,D,24,"24,31"
+kuwait,Premier League,Kuwait,2024-2025,2025-02-28,13:55,2025-02-28T13:55:00Z,Yarmouk,Al Salmiya,0:0,1:1,1,1,2,D,56,"56,99"
+kuwait,Premier League,Kuwait,2024-2025,2025-02-28,16:05,2025-02-28T16:05:00Z,Al Qadisiya,Al Fahaheel,1:0,2:0,2,0,2,H,39,"39,66"
+kuwait,Premier League,Kuwait,2024-2025,2025-03-27,18:30,2025-03-27T18:30:00Z,Al Naser,Al Fahaheel,0:2,1:3,1,3,4,A,37,"37,43,94,97"
+kuwait,Premier League,Kuwait,2024-2025,2025-03-28,18:30,2025-03-28T18:30:00Z,Kazma SC,Yarmouk,1:0,2:0,2,0,2,H,47,"47,48"
+kuwait,Premier League,Kuwait,2024-2025,2025-03-28,18:30,2025-03-28T18:30:00Z,Khaitan,Al Qadisiya,0:2,1:2,1,2,3,A,18,"18,26,69"
+kuwait,Premier League,Kuwait,2024-2025,2025-03-29,18:30,2025-03-29T18:30:00Z,Al Arabi,Al Salmiya,1:0,1:1,1,1,2,D,6,"6,73"
+kuwait,Premier League,Kuwait,2024-2025,2025-03-29,18:30,2025-03-29T18:30:00Z,Al Kuwait,Al Tadamon,1:1,3:1,3,1,4,H,21,"21,50,56,89"
+kuwait,Premier League,Kuwait,2025-2026,2025-09-12,17:40,2025-09-12T17:40:00Z,Al Arabi,Al Shabab,1:0,2:0,2,0,2,H,30,"30,84"
+kuwait,Premier League,Kuwait,2025-2026,2025-09-12,15:25,2025-09-12T15:25:00Z,Al Jahra,Al Fahaheel,0:0,1:3,1,3,4,A,55,"55,60,84,92"
+kuwait,Premier League,Kuwait,2025-2026,2025-09-13,15:25,2025-09-13T15:25:00Z,Al Qadisiya,Al Naser,2:0,4:0,4,0,4,H,38,"38,42,57,62"
+kuwait,Premier League,Kuwait,2025-2026,2025-09-13,17:40,2025-09-13T17:40:00Z,Al Tadamon,Al Kuwait,1:2,1:3,1,3,4,A,15,"15,23,44,88"
+kuwait,Premier League,Kuwait,2025-2026,2025-09-14,15:20,2025-09-14T15:20:00Z,Al Salmiya,Kazma SC,0:1,0:1,0,1,1,A,9,9
+kuwait,Premier League,Kuwait,2025-2026,2025-09-17,15:20,2025-09-17T15:20:00Z,Al Kuwait,Al Jahra,2:0,4:1,4,1,5,H,14,"14,44,54,62,64"
+kuwait,Premier League,Kuwait,2025-2026,2025-09-17,17:35,2025-09-17T17:35:00Z,Al Fahaheel,Al Arabi,0:1,0:3,0,3,3,A,43,"43,56,71"
+kuwait,Premier League,Kuwait,2025-2026,2025-09-18,17:30,2025-09-18T17:30:00Z,Al Shabab,Al Qadisiya,1:0,1:1,1,1,2,D,13,"13,80"
+kuwait,Premier League,Kuwait,2025-2026,2025-09-18,15:15,2025-09-18T15:15:00Z,Kazma SC,Al Tadamon,0:0,0:0,0,0,0,D,,
+kuwait,Premier League,Kuwait,2025-2026,2025-09-19,15:15,2025-09-19T15:15:00Z,Al Naser,Al Salmiya,0:0,0:2,0,2,2,A,52,"52,79"
+kuwait,Premier League,Kuwait,2025-2026,2025-09-21,16:30,2025-09-21T16:30:00Z,Al Arabi,Al Kuwait,0:1,1:1,1,1,2,D,5,"5,48"
+kuwait,Premier League,Kuwait,2025-2026,2025-09-22,15:10,2025-09-22T15:10:00Z,Al Jahra,Kazma SC,0:0,2:2,2,2,4,D,52,"52,74,93,102"
+kuwait,Premier League,Kuwait,2025-2026,2025-09-22,17:25,2025-09-22T17:25:00Z,Al Qadisiya,Al Fahaheel,4:0,5:1,5,1,6,H,13,"13,18,19,38,65,83"
+kuwait,Premier League,Kuwait,2025-2026,2025-09-23,17:25,2025-09-23T17:25:00Z,Al Shabab,Al Naser,0:0,1:0,1,0,1,H,90,90
+kuwait,Premier League,Kuwait,2025-2026,2025-09-23,15:10,2025-09-23T15:10:00Z,Al Tadamon,Al Salmiya,0:1,0:1,0,1,1,A,47,47
+kuwait,Premier League,Kuwait,2025-2026,2025-09-26,15:05,2025-09-26T15:05:00Z,Al Kuwait,Al Qadisiya,2:0,2:1,2,1,3,H,29,"29,52,85"
+kuwait,Premier League,Kuwait,2025-2026,2025-09-27,15:05,2025-09-27T15:05:00Z,Al Fahaheel,Al Shabab,0:1,0:1,0,1,1,A,28,28
+kuwait,Premier League,Kuwait,2025-2026,2025-09-27,17:20,2025-09-27T17:20:00Z,Kazma SC,Al Arabi,0:0,0:0,0,0,0,D,,
+kuwait,Premier League,Kuwait,2025-2026,2025-09-28,17:20,2025-09-28T17:20:00Z,Al Salmiya,Al Jahra,2:0,2:0,2,0,2,H,11,"11,47"
+kuwait,Premier League,Kuwait,2025-2026,2025-09-28,15:05,2025-09-28T15:05:00Z,Al Naser,Al Tadamon,0:0,0:1,0,1,1,A,55,55
+kuwait,Premier League,Kuwait,2025-2026,2025-10-17,14:40,2025-10-17T14:40:00Z,Al Jahra,Al Tadamon,1:0,1:0,1,0,1,H,3,3
+kuwait,Premier League,Kuwait,2025-2026,2025-10-18,14:40,2025-10-18T14:40:00Z,Al Fahaheel,Al Naser,1:0,2:1,2,1,3,H,32,"32,84,95"
+kuwait,Premier League,Kuwait,2025-2026,2025-10-18,16:55,2025-10-18T16:55:00Z,Al Qadisiya,Kazma SC,0:0,0:1,0,1,1,A,67,67
+kuwait,Premier League,Kuwait,2025-2026,2025-10-19,14:40,2025-10-19T14:40:00Z,Al Shabab,Al Kuwait,0:2,0:4,0,4,4,A,32,"32,47,48,78"
+kuwait,Premier League,Kuwait,2025-2026,2025-10-19,16:55,2025-10-19T16:55:00Z,Al Arabi,Al Salmiya,1:0,3:1,3,1,4,H,8,"8,48,56,81"
+kuwait,Premier League,Kuwait,2025-2026,2025-10-26,16:50,2025-10-26T16:50:00Z,Kazma SC,Al Shabab,0:0,1:1,1,1,2,D,65,"65,87"
+kuwait,Premier League,Kuwait,2025-2026,2025-10-26,14:35,2025-10-26T14:35:00Z,Al Naser,Al Jahra,0:0,0:1,0,1,1,A,69,69
+kuwait,Premier League,Kuwait,2025-2026,2025-10-27,15:45,2025-10-27T15:45:00Z,Al Salmiya,Al Qadisiya,0:0,0:0,0,0,0,D,,
+kuwait,Premier League,Kuwait,2025-2026,2025-10-31,14:30,2025-10-31T14:30:00Z,Al Qadisiya,Al Tadamon,0:0,3:0,3,0,3,H,79,"79,94,96"
+kuwait,Premier League,Kuwait,2025-2026,2025-11-01,16:45,2025-11-01T16:45:00Z,Al Shabab,Al Salmiya,0:0,0:0,0,0,0,D,,
+kuwait,Premier League,Kuwait,2025-2026,2025-11-01,14:30,2025-11-01T14:30:00Z,Al Fahaheel,Kazma SC,0:1,1:1,1,1,2,D,24,"24,95"
+kuwait,Premier League,Kuwait,2025-2026,2025-11-04,16:40,2025-11-04T16:40:00Z,Al Arabi,Al Jahra,3:0,4:0,4,0,4,H,18,"18,25,47,76"
+kuwait,Premier League,Kuwait,2025-2026,2025-11-04,14:25,2025-11-04T14:25:00Z,Al Kuwait,Al Naser,1:0,1:0,1,0,1,H,47,47
+kuwait,Premier League,Kuwait,2025-2026,2025-11-07,14:25,2025-11-07T14:25:00Z,Al Salmiya,Al Fahaheel,0:1,1:2,1,2,3,A,10,"10,80,99"
+kuwait,Premier League,Kuwait,2025-2026,2025-11-07,16:40,2025-11-07T16:40:00Z,Al Tadamon,Al Shabab,0:1,1:1,1,1,2,D,33,"33,66"
+kuwait,Premier League,Kuwait,2025-2026,2025-11-08,14:25,2025-11-08T14:25:00Z,Al Jahra,Al Qadisiya,0:1,0:2,0,2,2,A,45,"45,59"
+kuwait,Premier League,Kuwait,2025-2026,2025-11-09,17:40,2025-11-09T17:40:00Z,Kazma SC,Al Kuwait,0:1,1:2,1,2,3,A,37,"37,72,97"
+kuwait,Premier League,Kuwait,2025-2026,2025-11-09,14:25,2025-11-09T14:25:00Z,Al Arabi,Al Naser,1:1,1:2,1,2,3,A,1,"1,26,89"
+kuwait,Premier League,Kuwait,2025-2026,2025-12-17,15:40,2025-12-17T15:40:00Z,Al Qadisiya,Al Arabi,0:1,1:2,1,2,3,A,41,"41,55,100"
+kuwait,Premier League,Kuwait,2025-2026,2025-12-17,13:00,2025-12-17T13:00:00Z,Al Kuwait,Al Salmiya,0:1,1:1,1,1,2,D,39,"39,94"
+kuwait,Premier League,Kuwait,2025-2026,2025-12-19,15:40,2025-12-19T15:40:00Z,Al Fahaheel,Al Tadamon,0:0,1:0,1,0,1,H,65,65
+kuwait,Premier League,Kuwait,2025-2026,2025-12-19,13:00,2025-12-19T13:00:00Z,Al Jahra,Al Shabab,0:0,1:2,1,2,3,A,47,"47,80,87"
+kuwait,Premier League,Kuwait,2025-2026,2025-12-20,13:00,2025-12-20T13:00:00Z,Kazma SC,Al Naser,1:0,1:0,1,0,1,H,43,43
+kuwait,Premier League,Kuwait,2025-2026,2025-12-28,15:45,2025-12-28T15:45:00Z,Al Kuwait,Al Fahaheel,4:0,5:0,5,0,5,H,6,"6,13,24,44,71"
+kuwait,Premier League,Kuwait,2025-2026,2025-12-28,13:05,2025-12-28T13:05:00Z,Al Tadamon,Al Arabi,0:1,1:2,1,2,3,A,18,"18,63,91"
+kuwait,Premier League,Kuwait,2025-2026,2025-12-31,13:10,2025-12-31T13:10:00Z,Kazma SC,Al Salmiya,1:0,1:1,1,1,2,D,30,"30,86"
+kuwait,Premier League,Kuwait,2025-2026,2025-12-31,15:40,2025-12-31T15:40:00Z,Al Naser,Al Qadisiya,0:0,0:0,0,0,0,D,,
+kuwait,Premier League,Kuwait,2025-2026,2026-01-01,14:30,2026-01-01T14:30:00Z,Al Fahaheel,Al Jahra,1:0,4:1,4,1,5,H,48,"48,50,53,75,78"
+kuwait,Premier League,Kuwait,2025-2026,2026-01-02,13:10,2026-01-02T13:10:00Z,Al Kuwait,Al Tadamon,4:1,7:1,7,1,8,H,5,"5,13,19,39,48,68,80,86"
+kuwait,Premier League,Kuwait,2025-2026,2026-01-02,15:40,2026-01-02T15:40:00Z,Al Shabab,Al Arabi,0:0,0:5,0,5,5,A,53,"53,60,73,82,84"
+kuwait,Premier League,Kuwait,2025-2026,2026-01-14,13:20,2026-01-14T13:20:00Z,Al Kuwait,Al Jahra,1:0,2:0,2,0,2,H,10,"10,60"
+kuwait,Premier League,Kuwait,2025-2026,2026-01-14,15:45,2026-01-14T15:45:00Z,Al Salmiya,Al Naser,0:1,1:1,1,1,2,D,42,"42,84"
+kuwait,Premier League,Kuwait,2025-2026,2026-01-15,13:20,2026-01-15T13:20:00Z,Al Qadisiya,Al Shabab,1:0,4:1,4,1,5,H,22,"22,64,70,74,83"
+kuwait,Premier League,Kuwait,2025-2026,2026-01-15,15:45,2026-01-15T15:45:00Z,Al Arabi,Al Fahaheel,0:1,1:1,1,1,2,D,28,"28,57"
+kuwait,Premier League,Kuwait,2025-2026,2026-01-23,13:25,2026-01-23T13:25:00Z,Al Salmiya,Al Tadamon,3:0,3:1,3,1,4,H,14,"14,25,29,66"
+kuwait,Premier League,Kuwait,2025-2026,2026-01-23,15:50,2026-01-23T15:50:00Z,Al Fahaheel,Al Qadisiya,0:2,0:2,0,2,2,A,35,"35,43"
+kuwait,Premier League,Kuwait,2025-2026,2026-01-24,14:45,2026-01-24T14:45:00Z,Al Kuwait,Al Arabi,0:0,1:0,1,0,1,H,51,51
+kuwait,Premier League,Kuwait,2025-2026,2026-01-25,13:30,2026-01-25T13:30:00Z,Al Naser,Al Shabab,1:1,1:1,1,1,2,D,13,"13,29"
+kuwait,Premier League,Kuwait,2025-2026,2026-01-25,15:55,2026-01-25T15:55:00Z,Kazma SC,Al Jahra,1:1,2:1,2,1,3,H,16,"16,34,99"
+kuwait,Premier League,Kuwait,2025-2026,2026-02-05,16:05,2026-02-05T16:05:00Z,Al Tadamon,Al Naser,1:2,1:3,1,3,4,A,17,"17,25,47,99"
+kuwait,Premier League,Kuwait,2025-2026,2026-02-05,13:40,2026-02-05T13:40:00Z,Al Shabab,Al Fahaheel,1:0,1:1,1,1,2,D,4,"4,56"
+kuwait,Premier League,Kuwait,2025-2026,2026-02-06,15:00,2026-02-06T15:00:00Z,Al Qadisiya,Al Kuwait,0:0,1:1,1,1,2,D,54,"54,65"
+kuwait,Premier League,Kuwait,2025-2026,2026-02-07,13:40,2026-02-07T13:40:00Z,Al Jahra,Al Salmiya,0:1,0:1,0,1,1,A,8,8
+kuwait,Premier League,Kuwait,2025-2026,2026-02-07,16:05,2026-02-07T16:05:00Z,Al Arabi,Kazma SC,0:1,0:1,0,1,1,A,39,39
+kuwait,Premier League,Kuwait,2025-2026,2026-02-17,13:50,2026-02-17T13:50:00Z,Al Tadamon,Kazma SC,0:0,1:0,1,0,1,H,61,61
+kuwait,Premier League,Kuwait,2025-2026,2026-02-22,18:30,2026-02-22T18:30:00Z,Al Naser,Al Fahaheel,1:0,4:2,4,2,6,H,36,"36,54,63,86,92,96"
+kuwait,Premier League,Kuwait,2025-2026,2026-02-22,18:30,2026-02-22T18:30:00Z,Al Kuwait,Al Shabab,3:1,5:1,5,1,6,H,15,"15,17,29,35,55,87"
+kuwait,Premier League,Kuwait,2025-2026,2026-02-23,18:30,2026-02-23T18:30:00Z,Kazma SC,Al Qadisiya,1:2,4:2,4,2,6,H,2,"2,32,49,55,56,72"
+kuwait,Premier League,Kuwait,2025-2026,2026-02-23,18:30,2026-02-23T18:30:00Z,Al Salmiya,Al Arabi,1:0,1:0,1,0,1,H,8,8
+kuwait,Premier League,Kuwait,2025-2026,2026-02-24,18:30,2026-02-24T18:30:00Z,Al Tadamon,Al Jahra,1:0,4:1,4,1,5,H,39,"39,78,90,91,95"
+kuwait,Premier League,Kuwait,2025-2026,2026-05-14,14:40,2026-05-14T14:40:00Z,Al Jahra,Al Naser,0:1,0:2,0,2,2,A,37,"37,77"
+kuwait,Premier League,Kuwait,2025-2026,2026-05-15,17:15,2026-05-15T17:15:00Z,Al Qadisiya,Al Salmiya,1:1,2:1,2,1,3,H,8,"8,27,85"
+kuwait,Premier League,Kuwait,2025-2026,2026-05-15,14:40,2026-05-15T14:40:00Z,Al Shabab,Kazma SC,0:2,0:2,0,2,2,A,27,"27,40"
+kuwait,Premier League,Kuwait,2025-2026,2026-05-21,16:15,2026-05-21T16:15:00Z,Al Arabi,Al Tadamon,1:0,1:1,1,1,2,D,39,"39,64"
+kuwait,Premier League,Kuwait,2025-2026,2026-05-21,17:20,2026-05-21T17:20:00Z,Al Fahaheel,Al Kuwait,0:2,0:4,0,4,4,A,20,"20,37,54,71"
+kuwait,Premier League,Kuwait,2025-2026,2026-05-23,16:15,2026-05-23T16:15:00Z,Al Salmiya,Al Shabab,1:0,3:0,3,0,3,H,43,"43,51,88"
+kuwait,Premier League,Kuwait,2025-2026,2026-05-24,17:25,2026-05-24T17:25:00Z,Al Naser,Al Kuwait,1:1,1:1,1,1,2,D,22,"22,28"
+kuwait,Premier League,Kuwait,2025-2026,2026-05-24,16:15,2026-05-24T16:15:00Z,Kazma SC,Al Fahaheel,0:1,2:3,2,3,5,A,28,"28,50,81,83,96"
+kuwait,Premier League,Kuwait,2025-2026,2026-05-25,16:15,2026-05-25T16:15:00Z,Al Jahra,Al Arabi,0:0,1:1,1,1,2,D,53,"53,84"
+kuwait,Premier League,Kuwait,2025-2026,2026-05-25,17:25,2026-05-25T17:25:00Z,Al Tadamon,Al Qadisiya,0:0,0:1,0,1,1,A,78,78
+kuwait,Premier League,Kuwait,2025-2026,2026-05-28,16:20,2026-05-28T16:20:00Z,Al Fahaheel,Al Salmiya,0:2,0:2,0,2,2,A,15,"15,20"
+kuwait,Premier League,Kuwait,2025-2026,2026-05-29,16:20,2026-05-29T16:20:00Z,Al Shabab,Al Tadamon,0:1,0:2,0,2,2,A,18,"18,94"
+kuwait,Premier League,Kuwait,2025-2026,2026-05-29,16:20,2026-05-29T16:20:00Z,Al Qadisiya,Al Jahra,1:0,3:0,3,0,3,H,30,"30,66,79"
+kuwait,Premier League,Kuwait,2025-2026,2026-06-16,18:45,2026-06-16T18:45:00Z,Al Qadisiya,Al Salmiya,3:1,3:2,3,2,5,H,7,"7,13,33,47,58"
+kuwait,Premier League,Kuwait,2025-2026,2026-06-16,17:45,2026-06-16T17:45:00Z,Kazma SC,Al Arabi,0:0,0:2,0,2,2,A,48,"48,59"
+kuwait,Premier League,Kuwait,2025-2026,2026-06-16,16:05,2026-06-16T16:05:00Z,Al Kuwait,Al Fahaheel,1:0,4:0,4,0,4,H,15,"15,64,66,85"
+kuwait,Premier League,Kuwait,2025-2026,2026-06-19,18:45,2026-06-19T18:45:00Z,Al Arabi,Al Qadisiya,0:0,2:0,2,0,2,H,54,"54,84"
+kuwait,Premier League,Kuwait,2025-2026,2026-06-19,17:45,2026-06-19T17:45:00Z,Al Salmiya,Al Kuwait,1:1,3:3,3,3,6,D,20,"20,40,54,62,88,95"
+kuwait,Premier League,Kuwait,2025-2026,2026-06-19,16:05,2026-06-19T16:05:00Z,Al Fahaheel,Kazma SC,1:0,1:1,1,1,2,D,38,"38,79"
+kuwait,Premier League,Kuwait,2025-2026,2026-06-22,16:05,2026-06-22T16:05:00Z,Al Salmiya,Al Fahaheel,0:0,2:1,2,1,3,H,54,"54,72,101"
+kuwait,Premier League,Kuwait,2025-2026,2026-06-22,18:45,2026-06-22T18:45:00Z,Al Qadisiya,Kazma SC,0:1,1:2,1,2,3,A,44,"44,78,92"
+kuwait,Premier League,Kuwait,2025-2026,2026-06-22,17:45,2026-06-22T17:45:00Z,Al Kuwait,Al Arabi,1:1,3:2,3,2,5,H,9,"9,17,66,78,94"
+kuwait,Premier League,Kuwait,2025-2026,2026-06-25,16:05,2026-06-25T16:05:00Z,Al Fahaheel,Al Qadisiya,0:0,0:2,0,2,2,A,63,"63,83"
+kuwait,Premier League,Kuwait,2025-2026,2026-06-25,18:45,2026-06-25T18:45:00Z,Al Salmiya,Al Arabi,0:0,1:0,1,0,1,H,96,96
+kuwait,Premier League,Kuwait,2025-2026,2026-06-25,18:45,2026-06-25T18:45:00Z,Al Kuwait,Kazma SC,0:0,0:0,0,0,0,D,,
+kuwait,Premier League,Kuwait,2025-2026,2026-06-29,17:45,2026-06-29T17:45:00Z,Kazma SC,Al Salmiya,1:0,3:0,3,0,3,H,51,"51,58,98"
+kuwait,Premier League,Kuwait,2025-2026,2026-06-29,17:45,2026-06-29T17:45:00Z,Al Arabi,Al Fahaheel,2:0,3:0,3,0,3,H,27,"27,43,72"
+kuwait,Premier League,Kuwait,2025-2026,2026-06-29,17:45,2026-06-29T17:45:00Z,Al Qadisiya,Al Kuwait,0:0,0:0,0,0,0,D,,

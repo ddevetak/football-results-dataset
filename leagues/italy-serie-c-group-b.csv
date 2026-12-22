@@ -1,0 +1,1118 @@
+league,league_name,country,season,match_date,time,kickoff_utc,home_team,away_team,ht_result,ft_result,home_goals,away_goals,total_goals,result,first_goal_time,all_goal_times
+italy3b,Serie C - Group B,Italy,2023-2024,2023-09-01,18:45,2023-09-01T18:45:00Z,Carrarese,Fermana,1:0,3:0,3,0,3,H,40,"40,46,62"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-09-01,18:45,2023-09-01T18:45:00Z,Pontedera,Sestri Levante,1:0,2:0,2,0,2,H,26,"26,67"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-09-01,18:45,2023-09-01T18:45:00Z,Gubbio,Pineto,0:0,1:1,1,1,2,D,56,"56,73"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-09-01,18:45,2023-09-01T18:45:00Z,Lucchese,Perugia,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2023-2024,2023-09-01,18:45,2023-09-01T18:45:00Z,Rimini,Arezzo,0:1,1:2,1,2,3,A,45,"45,52,66"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-09-02,18:45,2023-09-02T18:45:00Z,Entella,Ancona,0:0,1:1,1,1,2,D,60,"60,67"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-09-02,18:45,2023-09-02T18:45:00Z,Recanatese,Torres,0:1,1:2,1,2,3,A,29,"29,49,51"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-09-02,18:45,2023-09-02T18:45:00Z,Spal,Vis Pesaro,0:0,1:0,1,0,1,H,53,53
+italy3b,Serie C - Group B,Italy,2023-2024,2023-09-02,18:45,2023-09-02T18:45:00Z,Pescara,Juventus U23,3:0,3:1,3,1,4,H,11,"11,34,42,53"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-09-03,18:45,2023-09-03T18:45:00Z,Olbia,Cesena,2:0,2:1,2,1,3,H,28,"28,38,73"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-09-08,18:45,2023-09-08T18:45:00Z,Vis Pesaro,Olbia,0:0,0:1,0,1,1,A,79,79
+italy3b,Serie C - Group B,Italy,2023-2024,2023-09-08,18:45,2023-09-08T18:45:00Z,Pineto,Entella,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2023-2024,2023-09-09,16:30,2023-09-09T16:30:00Z,Sestri Levante,Lucchese,0:0,0:1,0,1,1,A,69,69
+italy3b,Serie C - Group B,Italy,2023-2024,2023-09-09,16:30,2023-09-09T16:30:00Z,Ancona,Gubbio,0:0,1:2,1,2,3,A,48,"48,51,59"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-09-09,16:30,2023-09-09T16:30:00Z,Arezzo,Carrarese,1:1,1:3,1,3,4,A,21,"21,36,69,87"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-09-09,16:30,2023-09-09T16:30:00Z,Torres,Rimini,1:1,2:1,2,1,3,H,19,"19,37,76"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-09-09,16:30,2023-09-09T16:30:00Z,Fermana,Pontedera,0:0,1:0,1,0,1,H,64,64
+italy3b,Serie C - Group B,Italy,2023-2024,2023-09-10,18:45,2023-09-10T18:45:00Z,Perugia,Pescara,0:0,1:1,1,1,2,D,62,"62,84"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-09-15,18:45,2023-09-15T18:45:00Z,Pontedera,Cesena,0:1,1:3,1,3,4,A,10,"10,63,80,97"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-09-15,18:45,2023-09-15T18:45:00Z,Spal,Perugia,1:2,1:2,1,2,3,A,7,"7,41,45"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-09-15,18:45,2023-09-15T18:45:00Z,Rimini,Juventus U23,1:2,4:3,4,3,7,H,1,"1,3,29,54,68,70,87"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-09-15,18:45,2023-09-15T18:45:00Z,Ancona,Pineto,1:0,1:0,1,0,1,H,32,32
+italy3b,Serie C - Group B,Italy,2023-2024,2023-09-16,18:45,2023-09-16T18:45:00Z,Gubbio,Fermana,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2023-2024,2023-09-16,16:30,2023-09-16T16:30:00Z,Recanatese,Lucchese,0:1,1:3,1,3,4,A,18,"18,52,60,97"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-09-16,18:45,2023-09-16T18:45:00Z,Pescara,Arezzo,2:1,3:2,3,2,5,H,11,"11,12,45,56,71"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-09-16,18:45,2023-09-16T18:45:00Z,Olbia,Torres,0:1,0:3,0,3,3,A,45,"45,69,81"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-09-16,18:45,2023-09-16T18:45:00Z,Entella,Sestri Levante,0:1,0:1,0,1,1,A,17,17
+italy3b,Serie C - Group B,Italy,2023-2024,2023-09-16,16:30,2023-09-16T16:30:00Z,Carrarese,Vis Pesaro,0:0,1:0,1,0,1,H,59,59
+italy3b,Serie C - Group B,Italy,2023-2024,2023-09-19,18:45,2023-09-19T18:45:00Z,Perugia,Pontedera,0:0,1:1,1,1,2,D,56,"56,80"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-09-19,18:45,2023-09-19T18:45:00Z,Cesena,Ancona,1:0,4:0,4,0,4,H,33,"33,51,55,72"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-09-19,16:30,2023-09-19T16:30:00Z,Fermana,Recanatese,0:0,0:1,0,1,1,A,58,58
+italy3b,Serie C - Group B,Italy,2023-2024,2023-09-19,16:30,2023-09-19T16:30:00Z,Pineto,Rimini,0:0,1:0,1,0,1,H,88,88
+italy3b,Serie C - Group B,Italy,2023-2024,2023-09-19,18:45,2023-09-19T18:45:00Z,Juventus U23,Spal,0:0,0:1,0,1,1,A,91,91
+italy3b,Serie C - Group B,Italy,2023-2024,2023-09-19,16:30,2023-09-19T16:30:00Z,Lucchese,Gubbio,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2023-2024,2023-09-19,16:30,2023-09-19T16:30:00Z,Vis Pesaro,Entella,1:0,2:0,2,0,2,H,23,"23,94"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-09-19,18:45,2023-09-19T18:45:00Z,Sestri Levante,Pescara,1:1,1:2,1,2,3,A,10,"10,45,58"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-09-19,16:30,2023-09-19T16:30:00Z,Arezzo,Olbia,0:0,1:1,1,1,2,D,62,"62,64"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-09-20,16:30,2023-09-20T16:30:00Z,Torres,Carrarese,0:0,2:0,2,0,2,H,59,"59,74"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-09-23,16:30,2023-09-23T16:30:00Z,Entella,Arezzo,0:2,1:2,1,2,3,A,35,"35,38,70"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-09-23,18:45,2023-09-23T18:45:00Z,Fermana,Cesena,0:3,0:4,0,4,4,A,2,"2,34,41,80"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-09-23,18:45,2023-09-23T18:45:00Z,Ancona,Juventus U23,1:1,1:2,1,2,3,A,38,"38,42,66"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-09-23,18:45,2023-09-23T18:45:00Z,Rimini,Perugia,1:2,2:2,2,2,4,D,11,"11,25,43,72"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-09-23,16:30,2023-09-23T16:30:00Z,Pontedera,Recanatese,1:2,2:2,2,2,4,D,30,"30,37,40,53"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-09-23,18:45,2023-09-23T18:45:00Z,Gubbio,Vis Pesaro,1:0,1:0,1,0,1,H,48,48
+italy3b,Serie C - Group B,Italy,2023-2024,2023-09-24,14:15,2023-09-24T14:15:00Z,Olbia,Carrarese,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2023-2024,2023-09-24,16:30,2023-09-24T16:30:00Z,Sestri Levante,Torres,0:0,0:1,0,1,1,A,47,47
+italy3b,Serie C - Group B,Italy,2023-2024,2023-09-27,16:30,2023-09-27T16:30:00Z,Juventus U23,Recanatese,1:0,2:0,2,0,2,H,4,"4,63"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-09-27,18:45,2023-09-27T18:45:00Z,Cesena,Spal,2:0,3:1,3,1,4,H,2,"2,35,78,89"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-09-30,18:45,2023-09-30T18:45:00Z,Arezzo,Pontedera,1:0,1:1,1,1,2,D,12,"12,87"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-09-30,14:15,2023-09-30T14:15:00Z,Lucchese,Pineto,2:0,3:0,3,0,3,H,17,"17,32,72"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-09-30,16:30,2023-09-30T16:30:00Z,Carrarese,Entella,1:0,2:0,2,0,2,H,12,"12,63"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-10-01,16:30,2023-10-01T16:30:00Z,Perugia,Sestri Levante,1:0,1:0,1,0,1,H,8,8
+italy3b,Serie C - Group B,Italy,2023-2024,2023-10-01,12:00,2023-10-01T12:00:00Z,Juventus U23,Torres,0:0,0:1,0,1,1,A,74,74
+italy3b,Serie C - Group B,Italy,2023-2024,2023-10-01,14:15,2023-10-01T14:15:00Z,Cesena,Rimini,2:1,5:2,5,2,7,H,25,"25,29,36,52,54,63,70"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-10-01,12:00,2023-10-01T12:00:00Z,Olbia,Ancona,0:0,0:1,0,1,1,A,80,80
+italy3b,Serie C - Group B,Italy,2023-2024,2023-10-01,18:45,2023-10-01T18:45:00Z,Recanatese,Spal,1:0,1:0,1,0,1,H,19,19
+italy3b,Serie C - Group B,Italy,2023-2024,2023-10-02,18:45,2023-10-02T18:45:00Z,Vis Pesaro,Fermana,1:2,2:2,2,2,4,D,20,"20,35,45,61"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-10-02,18:30,2023-10-02T18:30:00Z,Pescara,Gubbio,1:0,3:2,3,2,5,H,26,"26,59,72,73,89"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-10-08,18:45,2023-10-08T18:45:00Z,Rimini,Recanatese,1:2,2:3,2,3,5,A,1,"1,7,47,91,92"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-10-08,18:45,2023-10-08T18:45:00Z,Ancona,Vis Pesaro,1:2,3:3,3,3,6,D,12,"12,27,31,48,85,92"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-10-08,16:30,2023-10-08T16:30:00Z,Spal,Pescara,1:1,1:2,1,2,3,A,21,"21,43,90"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-10-08,18:45,2023-10-08T18:45:00Z,Sestri Levante,Juventus U23,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2023-2024,2023-10-08,12:00,2023-10-08T12:00:00Z,Torres,Lucchese,1:0,2:0,2,0,2,H,21,"21,76"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-10-08,16:30,2023-10-08T16:30:00Z,Pineto,Pontedera,2:1,4:1,4,1,5,H,2,"2,10,34,88,93"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-10-08,12:00,2023-10-08T12:00:00Z,Entella,Olbia,1:1,3:1,3,1,4,H,13,"13,28,51,59"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-10-09,18:45,2023-10-09T18:45:00Z,Fermana,Perugia,0:1,0:2,0,2,2,A,15,"15,55"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-10-09,18:45,2023-10-09T18:45:00Z,Arezzo,Cesena,0:0,0:2,0,2,2,A,61,"61,82"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-10-09,18:45,2023-10-09T18:45:00Z,Gubbio,Carrarese,1:0,2:0,2,0,2,H,32,"32,86"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-10-11,18:45,2023-10-11T18:45:00Z,Pineto,Pescara,0:0,1:0,1,0,1,H,74,74
+italy3b,Serie C - Group B,Italy,2023-2024,2023-10-11,14:15,2023-10-11T14:15:00Z,Spal,Lucchese,1:1,2:2,2,2,4,D,30,"30,43,54,64"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-10-15,16:30,2023-10-15T16:30:00Z,Spal,Fermana,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2023-2024,2023-10-15,14:15,2023-10-15T14:15:00Z,Carrarese,Ancona,0:0,1:0,1,0,1,H,97,97
+italy3b,Serie C - Group B,Italy,2023-2024,2023-10-15,12:00,2023-10-15T12:00:00Z,Entella,Gubbio,1:1,2:1,2,1,3,H,6,"6,30,65"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-10-15,16:30,2023-10-15T16:30:00Z,Cesena,Sestri Levante,1:1,2:2,2,2,4,D,9,"9,44,64,65"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-10-15,14:15,2023-10-15T14:15:00Z,Recanatese,Arezzo,1:0,2:0,2,0,2,H,20,"20,62"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-10-15,12:00,2023-10-15T12:00:00Z,Perugia,Torres,0:0,1:1,1,1,2,D,60,"60,70"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-10-16,18:45,2023-10-16T18:45:00Z,Pontedera,Rimini,3:0,4:0,4,0,4,H,13,"13,21,30,67"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-10-16,18:45,2023-10-16T18:45:00Z,Pescara,Vis Pesaro,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2023-2024,2023-10-22,12:00,2023-10-22T12:00:00Z,Fermana,Entella,0:2,0:2,0,2,2,A,9,"9,40"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-10-22,16:30,2023-10-22T16:30:00Z,Vis Pesaro,Recanatese,0:0,1:0,1,0,1,H,47,47
+italy3b,Serie C - Group B,Italy,2023-2024,2023-10-22,12:00,2023-10-22T12:00:00Z,Torres,Pontedera,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2023-2024,2023-10-22,16:30,2023-10-22T16:30:00Z,Rimini,Ancona,0:1,1:1,1,1,2,D,42,"42,55"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-10-22,16:30,2023-10-22T16:30:00Z,Pineto,Cesena,0:1,1:1,1,1,2,D,19,"19,47"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-10-22,16:30,2023-10-22T16:30:00Z,Lucchese,Pescara,1:2,1:4,1,4,5,A,15,"15,29,47,53,75"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-10-22,12:00,2023-10-22T12:00:00Z,Juventus U23,Perugia,0:1,0:2,0,2,2,A,47,"47,52"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-10-22,14:15,2023-10-22T14:15:00Z,Gubbio,Olbia,0:0,1:0,1,0,1,H,72,72
+italy3b,Serie C - Group B,Italy,2023-2024,2023-10-23,18:45,2023-10-23T18:45:00Z,Arezzo,Spal,2:0,3:1,3,1,4,H,35,"35,39,64,72"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-10-23,18:30,2023-10-23T18:30:00Z,Sestri Levante,Carrarese,1:0,1:0,1,0,1,H,36,36
+italy3b,Serie C - Group B,Italy,2023-2024,2023-10-25,16:30,2023-10-25T16:30:00Z,Olbia,Fermana,0:1,2:1,2,1,3,H,12,"12,65,86"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-10-25,18:45,2023-10-25T18:45:00Z,Pescara,Torres,0:0,1:2,1,2,3,A,58,"58,63,65"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-10-25,16:30,2023-10-25T16:30:00Z,Gubbio,Juventus U23,0:1,1:1,1,1,2,D,48,"48,61"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-10-26,16:30,2023-10-26T16:30:00Z,Ancona,Arezzo,1:0,3:0,3,0,3,H,27,"27,61,83"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-10-26,16:30,2023-10-26T16:30:00Z,Spal,Sestri Levante,0:0,1:0,1,0,1,H,68,68
+italy3b,Serie C - Group B,Italy,2023-2024,2023-10-26,16:30,2023-10-26T16:30:00Z,Carrarese,Pineto,1:0,1:1,1,1,2,D,38,"38,87"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-10-26,16:30,2023-10-26T16:30:00Z,Pontedera,Vis Pesaro,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2023-2024,2023-10-26,16:30,2023-10-26T16:30:00Z,Rimini,Lucchese,1:0,2:0,2,0,2,H,7,"7,77"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-10-26,18:45,2023-10-26T18:45:00Z,Recanatese,Perugia,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2023-2024,2023-10-29,13:00,2023-10-29T13:00:00Z,Torres,Spal,0:1,1:1,1,1,2,D,4,"4,55"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-10-29,13:00,2023-10-29T13:00:00Z,Juventus U23,Olbia,0:0,3:1,3,1,4,H,59,"59,61,70,94"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-10-29,19:45,2023-10-29T19:45:00Z,Fermana,Ancona,1:1,1:1,1,1,2,D,20,"20,40"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-10-29,17:30,2023-10-29T17:30:00Z,Pescara,Recanatese,1:0,2:3,2,3,5,A,36,"36,61,70,72,90"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-10-29,19:45,2023-10-29T19:45:00Z,Lucchese,Pontedera,1:1,1:2,1,2,3,A,36,"36,47,77"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-10-30,19:45,2023-10-30T19:45:00Z,Vis Pesaro,Pineto,1:1,1:1,1,1,2,D,28,"28,31"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-10-30,19:45,2023-10-30T19:45:00Z,Perugia,Entella,2:1,2:1,2,1,3,H,16,"16,25,36"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-10-30,19:45,2023-10-30T19:45:00Z,Cesena,Carrarese,1:0,2:1,2,1,3,H,14,"14,72,83"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-10-30,19:45,2023-10-30T19:45:00Z,Arezzo,Gubbio,0:0,1:0,1,0,1,H,88,88
+italy3b,Serie C - Group B,Italy,2023-2024,2023-11-02,17:30,2023-11-02T17:30:00Z,Olbia,Pineto,1:0,1:0,1,0,1,H,36,36
+italy3b,Serie C - Group B,Italy,2023-2024,2023-11-05,19:45,2023-11-05T19:45:00Z,Ancona,Perugia,0:0,2:1,2,1,3,H,46,"46,60,88"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-11-05,17:30,2023-11-05T17:30:00Z,Gubbio,Cesena,1:1,1:1,1,1,2,D,16,"16,37"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-11-05,13:00,2023-11-05T13:00:00Z,Entella,Torres,1:0,2:0,2,0,2,H,6,"6,77"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-11-05,13:00,2023-11-05T13:00:00Z,Carrarese,Pescara,1:0,1:0,1,0,1,H,28,28
+italy3b,Serie C - Group B,Italy,2023-2024,2023-11-05,17:30,2023-11-05T17:30:00Z,Vis Pesaro,Arezzo,0:0,1:1,1,1,2,D,60,"60,92"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-11-05,15:15,2023-11-05T15:15:00Z,Pontedera,Juventus U23,1:0,1:0,1,0,1,H,10,10
+italy3b,Serie C - Group B,Italy,2023-2024,2023-11-05,13:00,2023-11-05T13:00:00Z,Olbia,Lucchese,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2023-2024,2023-11-06,19:45,2023-11-06T19:45:00Z,Pineto,Fermana,0:0,2:0,2,0,2,H,59,"59,85"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-11-06,19:45,2023-11-06T19:45:00Z,Recanatese,Sestri Levante,2:1,2:2,2,2,4,D,4,"4,17,37,74"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-11-06,19:30,2023-11-06T19:30:00Z,Rimini,Spal,0:0,1:0,1,0,1,H,63,63
+italy3b,Serie C - Group B,Italy,2023-2024,2023-11-12,15:15,2023-11-12T15:15:00Z,Arezzo,Pineto,0:0,1:2,1,2,3,A,74,"74,77,98"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-11-12,17:30,2023-11-12T17:30:00Z,Sestri Levante,Fermana,1:0,3:0,3,0,3,H,44,"44,69,85"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-11-12,19:45,2023-11-12T19:45:00Z,Juventus U23,Carrarese,0:0,0:1,0,1,1,A,63,63
+italy3b,Serie C - Group B,Italy,2023-2024,2023-11-12,19:45,2023-11-12T19:45:00Z,Cesena,Vis Pesaro,2:0,4:0,4,0,4,H,9,"9,32,53,76"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-11-12,19:45,2023-11-12T19:45:00Z,Spal,Pontedera,0:0,0:1,0,1,1,A,67,67
+italy3b,Serie C - Group B,Italy,2023-2024,2023-11-12,13:00,2023-11-12T13:00:00Z,Torres,Ancona,0:0,1:0,1,0,1,H,77,77
+italy3b,Serie C - Group B,Italy,2023-2024,2023-11-12,13:00,2023-11-12T13:00:00Z,Recanatese,Olbia,0:0,4:1,4,1,5,H,70,"70,74,82,84,91"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-11-12,19:45,2023-11-12T19:45:00Z,Perugia,Gubbio,1:0,1:0,1,0,1,H,8,8
+italy3b,Serie C - Group B,Italy,2023-2024,2023-11-13,19:45,2023-11-13T19:45:00Z,Pescara,Rimini,1:1,1:1,1,1,2,D,3,"3,35"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-11-13,19:45,2023-11-13T19:45:00Z,Lucchese,Entella,0:0,1:0,1,0,1,H,88,88
+italy3b,Serie C - Group B,Italy,2023-2024,2023-11-16,19:45,2023-11-16T19:45:00Z,Entella,Cesena,0:1,0:1,0,1,1,A,18,18
+italy3b,Serie C - Group B,Italy,2023-2024,2023-11-16,17:00,2023-11-16T17:00:00Z,Sestri Levante,Rimini,0:0,0:1,0,1,1,A,90,90
+italy3b,Serie C - Group B,Italy,2023-2024,2023-11-18,15:15,2023-11-18T15:15:00Z,Pineto,Perugia,0:1,1:1,1,1,2,D,34,"34,93"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-11-18,17:30,2023-11-18T17:30:00Z,Ancona,Recanatese,0:0,2:0,2,0,2,H,52,"52,69"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-11-19,13:00,2023-11-19T13:00:00Z,Fermana,Arezzo,0:1,2:3,2,3,5,A,25,"25,58,60,72,74"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-11-19,15:15,2023-11-19T15:15:00Z,Carrarese,Spal,0:0,1:0,1,0,1,H,95,95
+italy3b,Serie C - Group B,Italy,2023-2024,2023-11-19,15:15,2023-11-19T15:15:00Z,Gubbio,Sestri Levante,1:1,5:2,5,2,7,H,18,"18,28,55,57,62,70,72"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-11-19,15:15,2023-11-19T15:15:00Z,Cesena,Lucchese,0:0,3:0,3,0,3,H,62,"62,87,96"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-11-20,17:30,2023-11-20T17:30:00Z,Vis Pesaro,Torres,1:0,1:2,1,2,3,A,33,"33,66,95"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-11-25,19:45,2023-11-25T19:45:00Z,Pontedera,Entella,0:1,0:1,0,1,1,A,20,20
+italy3b,Serie C - Group B,Italy,2023-2024,2023-11-25,17:30,2023-11-25T17:30:00Z,Juventus U23,Arezzo,1:0,1:0,1,0,1,H,18,18
+italy3b,Serie C - Group B,Italy,2023-2024,2023-11-25,17:30,2023-11-25T17:30:00Z,Perugia,Carrarese,1:1,1:1,1,1,2,D,37,"37,47"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-11-25,19:45,2023-11-25T19:45:00Z,Pescara,Cesena,0:1,0:1,0,1,1,A,27,27
+italy3b,Serie C - Group B,Italy,2023-2024,2023-11-25,19:45,2023-11-25T19:45:00Z,Rimini,Fermana,1:0,1:0,1,0,1,H,35,35
+italy3b,Serie C - Group B,Italy,2023-2024,2023-11-25,15:15,2023-11-25T15:15:00Z,Spal,Ancona,1:1,2:2,2,2,4,D,6,"6,13,69,77"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-11-25,15:15,2023-11-25T15:15:00Z,Lucchese,Vis Pesaro,0:2,1:2,1,2,3,A,18,"18,23,54"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-11-26,11:30,2023-11-26T11:30:00Z,Sestri Levante,Olbia,1:0,2:2,2,2,4,D,32,"32,70,77,90"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-11-26,13:00,2023-11-26T13:00:00Z,Torres,Gubbio,2:0,3:1,3,1,4,H,8,"8,19,85,90"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-11-27,19:45,2023-11-27T19:45:00Z,Recanatese,Pineto,1:0,1:1,1,1,2,D,8,"8,91"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-12-02,17:30,2023-12-02T17:30:00Z,Carrarese,Recanatese,1:1,1:1,1,1,2,D,31,"31,45"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-12-02,17:30,2023-12-02T17:30:00Z,Gubbio,Spal,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2023-2024,2023-12-02,17:30,2023-12-02T17:30:00Z,Ancona,Pontedera,0:1,0:1,0,1,1,A,39,39
+italy3b,Serie C - Group B,Italy,2023-2024,2023-12-02,19:45,2023-12-02T19:45:00Z,Arezzo,Lucchese,0:0,1:1,1,1,2,D,73,"73,91"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-12-02,15:15,2023-12-02T15:15:00Z,Entella,Pescara,0:1,1:2,1,2,3,A,22,"22,85,91"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-12-02,15:15,2023-12-02T15:15:00Z,Cesena,Juventus U23,0:0,1:0,1,0,1,H,68,68
+italy3b,Serie C - Group B,Italy,2023-2024,2023-12-03,13:00,2023-12-03T13:00:00Z,Fermana,Torres,1:0,1:1,1,1,2,D,15,"15,56"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-12-03,13:00,2023-12-03T13:00:00Z,Olbia,Perugia,0:1,0:1,0,1,1,A,43,43
+italy3b,Serie C - Group B,Italy,2023-2024,2023-12-03,13:00,2023-12-03T13:00:00Z,Pineto,Sestri Levante,0:0,1:0,1,0,1,H,59,59
+italy3b,Serie C - Group B,Italy,2023-2024,2023-12-03,19:45,2023-12-03T19:45:00Z,Vis Pesaro,Rimini,1:0,1:1,1,1,2,D,1,"1,78"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-12-05,17:30,2023-12-05T17:30:00Z,Pontedera,Pescara,0:3,0:5,0,5,5,A,16,"16,37,44,55,67"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-12-06,17:00,2023-12-06T17:00:00Z,Olbia,Rimini,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2023-2024,2023-12-06,15:15,2023-12-06T15:15:00Z,Lucchese,Juventus U23,0:0,1:0,1,0,1,H,91,91
+italy3b,Serie C - Group B,Italy,2023-2024,2023-12-09,15:15,2023-12-09T15:15:00Z,Pescara,Olbia,3:0,4:0,4,0,4,H,23,"23,27,43,51"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-12-09,15:15,2023-12-09T15:15:00Z,Pontedera,Gubbio,2:1,2:1,2,1,3,H,14,"14,27,38"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-12-09,17:30,2023-12-09T17:30:00Z,Spal,Entella,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2023-2024,2023-12-09,19:45,2023-12-09T19:45:00Z,Recanatese,Cesena,0:2,1:2,1,2,3,A,5,"5,8,77"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-12-09,15:15,2023-12-09T15:15:00Z,Juventus U23,Pineto,0:0,2:2,2,2,4,D,55,"55,77,95,97"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-12-10,13:00,2023-12-10T13:00:00Z,Sestri Levante,Ancona,0:2,3:2,3,2,5,H,12,"12,46,48,68,80"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-12-10,13:00,2023-12-10T13:00:00Z,Rimini,Carrarese,0:0,1:0,1,0,1,H,87,87
+italy3b,Serie C - Group B,Italy,2023-2024,2023-12-10,13:00,2023-12-10T13:00:00Z,Lucchese,Fermana,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2023-2024,2023-12-10,15:15,2023-12-10T15:15:00Z,Perugia,Vis Pesaro,2:1,2:2,2,2,4,D,15,"15,31,39,65"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-12-10,13:00,2023-12-10T13:00:00Z,Torres,Arezzo,2:1,3:2,3,2,5,H,13,"13,17,32,80,82"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-12-16,15:15,2023-12-16T15:15:00Z,Entella,Rimini,1:0,2:0,2,0,2,H,7,"7,82"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-12-16,19:45,2023-12-16T19:45:00Z,Pineto,Spal,0:0,1:1,1,1,2,D,48,"48,63"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-12-16,15:15,2023-12-16T15:15:00Z,Fermana,Juventus U23,0:0,2:1,2,1,3,H,55,"55,82,88"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-12-17,13:00,2023-12-17T13:00:00Z,Cesena,Torres,0:0,1:1,1,1,2,D,48,"48,52"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-12-17,19:45,2023-12-17T19:45:00Z,Ancona,Pescara,1:1,1:1,1,1,2,D,6,"6,18"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-12-17,19:45,2023-12-17T19:45:00Z,Carrarese,Lucchese,1:0,1:0,1,0,1,H,16,16
+italy3b,Serie C - Group B,Italy,2023-2024,2023-12-17,13:00,2023-12-17T13:00:00Z,Olbia,Pontedera,0:1,0:3,0,3,3,A,11,"11,49,68"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-12-17,15:15,2023-12-17T15:15:00Z,Vis Pesaro,Sestri Levante,1:1,2:2,2,2,4,D,30,"30,40,90,92"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-12-18,19:30,2023-12-18T19:30:00Z,Arezzo,Perugia,1:0,2:0,2,0,2,H,34,"34,92"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-12-19,19:30,2023-12-19T19:30:00Z,Entella,Juventus U23,0:1,0:1,0,1,1,A,8,8
+italy3b,Serie C - Group B,Italy,2023-2024,2023-12-22,19:45,2023-12-22T19:45:00Z,Rimini,Gubbio,0:1,1:2,1,2,3,A,11,"11,79,90"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-12-22,17:30,2023-12-22T17:30:00Z,Lucchese,Ancona,0:0,1:0,1,0,1,H,53,53
+italy3b,Serie C - Group B,Italy,2023-2024,2023-12-22,19:45,2023-12-22T19:45:00Z,Pontedera,Carrarese,0:1,1:2,1,2,3,A,31,"31,90,90"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-12-22,17:30,2023-12-22T17:30:00Z,Torres,Pineto,1:0,1:0,1,0,1,H,6,6
+italy3b,Serie C - Group B,Italy,2023-2024,2023-12-23,17:30,2023-12-23T17:30:00Z,Sestri Levante,Arezzo,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2023-2024,2023-12-23,19:45,2023-12-23T19:45:00Z,Pescara,Fermana,0:0,1:1,1,1,2,D,61,"61,93"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-12-23,17:30,2023-12-23T17:30:00Z,Recanatese,Entella,0:1,0:1,0,1,1,A,16,16
+italy3b,Serie C - Group B,Italy,2023-2024,2023-12-23,17:30,2023-12-23T17:30:00Z,Spal,Olbia,1:0,2:0,2,0,2,H,40,"40,85"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-12-23,17:30,2023-12-23T17:30:00Z,Perugia,Cesena,0:2,0:3,0,3,3,A,18,"18,39,70"
+italy3b,Serie C - Group B,Italy,2023-2024,2023-12-23,15:15,2023-12-23T15:15:00Z,Juventus U23,Vis Pesaro,1:0,1:1,1,1,2,D,43,"43,68"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-01-06,15:15,2024-01-06T15:15:00Z,Arezzo,Rimini,0:0,1:0,1,0,1,H,72,72
+italy3b,Serie C - Group B,Italy,2023-2024,2024-01-06,15:15,2024-01-06T15:15:00Z,Vis Pesaro,Spal,1:0,1:1,1,1,2,D,3,"3,94"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-01-06,15:15,2024-01-06T15:15:00Z,Fermana,Carrarese,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2023-2024,2024-01-07,17:30,2024-01-07T17:30:00Z,Sestri Levante,Pontedera,0:0,0:2,0,2,2,A,67,"67,75"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-01-07,15:15,2024-01-07T15:15:00Z,Cesena,Olbia,1:0,1:0,1,0,1,H,20,20
+italy3b,Serie C - Group B,Italy,2023-2024,2024-01-07,13:00,2024-01-07T13:00:00Z,Juventus U23,Pescara,1:1,4:3,4,3,7,H,20,"20,40,56,60,62,79,92"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-01-07,15:15,2024-01-07T15:15:00Z,Perugia,Lucchese,1:0,3:0,3,0,3,H,35,"35,73,92"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-01-07,15:15,2024-01-07T15:15:00Z,Pineto,Gubbio,1:2,1:2,1,2,3,A,1,"1,9,45"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-01-07,13:00,2024-01-07T13:00:00Z,Torres,Recanatese,2:1,3:2,3,2,5,H,10,"10,23,30,61,65"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-01-07,15:15,2024-01-07T15:15:00Z,Ancona,Entella,0:0,0:1,0,1,1,A,46,46
+italy3b,Serie C - Group B,Italy,2023-2024,2024-01-10,17:30,2024-01-10T17:30:00Z,Gubbio,Recanatese,3:0,3:1,3,1,4,H,8,"8,27,49,53"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-01-13,15:15,2024-01-13T15:15:00Z,Pontedera,Fermana,1:0,4:0,4,0,4,H,35,"35,68,72,90"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-01-14,15:15,2024-01-14T15:15:00Z,Rimini,Torres,3:1,3:1,3,1,4,H,14,"14,24,29,35"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-01-14,15:15,2024-01-14T15:15:00Z,Olbia,Vis Pesaro,0:1,0:1,0,1,1,A,28,28
+italy3b,Serie C - Group B,Italy,2023-2024,2024-01-14,19:45,2024-01-14T19:45:00Z,Lucchese,Sestri Levante,1:1,1:3,1,3,4,A,18,"18,31,69,89"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-01-14,17:30,2024-01-14T17:30:00Z,Gubbio,Ancona,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2023-2024,2024-01-14,13:00,2024-01-14T13:00:00Z,Entella,Pineto,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2023-2024,2024-01-14,19:45,2024-01-14T19:45:00Z,Carrarese,Arezzo,0:2,2:3,2,3,5,A,38,"38,48,53,63,67"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-01-14,13:00,2024-01-14T13:00:00Z,Recanatese,Juventus U23,0:0,1:1,1,1,2,D,59,"59,74"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-01-14,19:45,2024-01-14T19:45:00Z,Spal,Cesena,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2023-2024,2024-01-15,19:30,2024-01-15T19:30:00Z,Pescara,Perugia,0:0,0:1,0,1,1,A,93,93
+italy3b,Serie C - Group B,Italy,2023-2024,2024-01-20,15:15,2024-01-20T15:15:00Z,Juventus U23,Rimini,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2023-2024,2024-01-20,19:45,2024-01-20T19:45:00Z,Cesena,Pontedera,4:0,4:0,4,0,4,H,21,"21,25,27,37"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-01-20,17:30,2024-01-20T17:30:00Z,Lucchese,Recanatese,2:0,3:1,3,1,4,H,31,"31,39,60,80"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-01-21,15:15,2024-01-21T15:15:00Z,Perugia,Spal,0:1,3:1,3,1,4,H,5,"5,60,64,72"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-01-21,15:15,2024-01-21T15:15:00Z,Sestri Levante,Entella,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2023-2024,2024-01-21,15:00,2024-01-21T15:00:00Z,Torres,Olbia,1:0,1:0,1,0,1,H,20,20
+italy3b,Serie C - Group B,Italy,2023-2024,2024-01-21,19:45,2024-01-21T19:45:00Z,Pineto,Ancona,0:1,1:2,1,2,3,A,23,"23,60,66"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-01-21,19:45,2024-01-21T19:45:00Z,Fermana,Gubbio,0:0,0:2,0,2,2,A,55,"55,71"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-01-21,17:30,2024-01-21T17:30:00Z,Arezzo,Pescara,1:2,1:2,1,2,3,A,13,"13,29,35"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-01-21,17:30,2024-01-21T17:30:00Z,Vis Pesaro,Carrarese,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2023-2024,2024-01-26,19:45,2024-01-26T19:45:00Z,Recanatese,Fermana,0:3,1:3,1,3,4,A,23,"23,25,35,90"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-01-27,17:30,2024-01-27T17:30:00Z,Entella,Vis Pesaro,1:0,1:1,1,1,2,D,40,"40,88"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-01-27,17:30,2024-01-27T17:30:00Z,Pescara,Sestri Levante,2:0,3:0,3,0,3,H,25,"25,37,68"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-01-27,17:30,2024-01-27T17:30:00Z,Pontedera,Perugia,0:2,2:3,2,3,5,A,22,"22,43,53,77,86"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-01-28,15:15,2024-01-28T15:15:00Z,Carrarese,Torres,2:0,5:1,5,1,6,H,4,"4,43,65,71,76,82"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-01-28,19:45,2024-01-28T19:45:00Z,Rimini,Pineto,1:0,1:1,1,1,2,D,6,"6,78"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-01-28,13:00,2024-01-28T13:00:00Z,Olbia,Arezzo,0:0,1:0,1,0,1,H,49,49
+italy3b,Serie C - Group B,Italy,2023-2024,2024-01-28,17:30,2024-01-28T17:30:00Z,Gubbio,Lucchese,0:0,1:0,1,0,1,H,75,75
+italy3b,Serie C - Group B,Italy,2023-2024,2024-01-28,17:30,2024-01-28T17:30:00Z,Ancona,Cesena,0:0,0:2,0,2,2,A,51,"51,90"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-01-28,17:30,2024-01-28T17:30:00Z,Spal,Juventus U23,1:2,1:3,1,3,4,A,11,"11,21,27,90"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-02-02,19:45,2024-02-02T19:45:00Z,Vis Pesaro,Gubbio,1:2,1:3,1,3,4,A,3,"3,5,8,57"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-02-03,15:15,2024-02-03T15:15:00Z,Juventus U23,Ancona,1:1,3:2,3,2,5,H,23,"23,38,50,56,75"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-02-03,19:45,2024-02-03T19:45:00Z,Pescara,Pineto,0:0,2:0,2,0,2,H,80,"80,89"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-02-03,17:30,2024-02-03T17:30:00Z,Perugia,Rimini,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2023-2024,2024-02-03,19:45,2024-02-03T19:45:00Z,Cesena,Fermana,0:0,1:0,1,0,1,H,83,83
+italy3b,Serie C - Group B,Italy,2023-2024,2024-02-04,17:30,2024-02-04T17:30:00Z,Lucchese,Spal,1:0,2:1,2,1,3,H,44,"44,50,75"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-02-04,17:30,2024-02-04T17:30:00Z,Arezzo,Entella,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2023-2024,2024-02-04,15:15,2024-02-04T15:15:00Z,Carrarese,Olbia,1:0,1:0,1,0,1,H,46,46
+italy3b,Serie C - Group B,Italy,2023-2024,2024-02-04,17:30,2024-02-04T17:30:00Z,Recanatese,Pontedera,2:4,4:5,4,5,9,A,15,"15,21,24,29,32,41,53,55,61"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-02-04,13:00,2024-02-04T13:00:00Z,Torres,Sestri Levante,0:1,0:1,0,1,1,A,43,43
+italy3b,Serie C - Group B,Italy,2023-2024,2024-02-09,19:45,2024-02-09T19:45:00Z,Gubbio,Pescara,1:0,4:0,4,0,4,H,39,"39,52,62,68"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-02-09,19:45,2024-02-09T19:45:00Z,Rimini,Cesena,0:2,0:2,0,2,2,A,13,"13,41"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-02-09,19:45,2024-02-09T19:45:00Z,Sestri Levante,Perugia,0:0,1:0,1,0,1,H,66,66
+italy3b,Serie C - Group B,Italy,2023-2024,2024-02-09,19:45,2024-02-09T19:45:00Z,Spal,Recanatese,0:0,1:0,1,0,1,H,78,78
+italy3b,Serie C - Group B,Italy,2023-2024,2024-02-09,19:45,2024-02-09T19:45:00Z,Pontedera,Arezzo,0:0,1:1,1,1,2,D,53,"53,78"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-02-10,15:15,2024-02-10T15:15:00Z,Pineto,Lucchese,0:0,1:1,1,1,2,D,76,"76,90"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-02-10,19:45,2024-02-10T19:45:00Z,Entella,Carrarese,1:1,1:3,1,3,4,A,6,"6,20,51,71"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-02-10,19:45,2024-02-10T19:45:00Z,Fermana,Vis Pesaro,0:2,0:2,0,2,2,A,15,"15,48"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-02-10,15:15,2024-02-10T15:15:00Z,Torres,Juventus U23,0:1,1:3,1,3,4,A,19,"19,78,81,95"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-02-11,13:00,2024-02-11T13:00:00Z,Ancona,Olbia,1:0,2:0,2,0,2,H,10,"10,60"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-02-13,17:30,2024-02-13T17:30:00Z,Pontedera,Pineto,0:2,2:3,2,3,5,A,20,"20,23,54,62,88"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-02-13,19:45,2024-02-13T19:45:00Z,Cesena,Arezzo,1:0,1:0,1,0,1,H,20,20
+italy3b,Serie C - Group B,Italy,2023-2024,2024-02-13,19:45,2024-02-13T19:45:00Z,Pescara,Spal,1:1,1:2,1,2,3,A,31,"31,33,70"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-02-13,17:30,2024-02-13T17:30:00Z,Recanatese,Rimini,1:2,1:4,1,4,5,A,4,"4,15,43,58,72"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-02-14,17:30,2024-02-14T17:30:00Z,Carrarese,Gubbio,0:0,2:0,2,0,2,H,57,"57,83"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-02-14,17:30,2024-02-14T17:30:00Z,Juventus U23,Sestri Levante,1:0,1:0,1,0,1,H,22,22
+italy3b,Serie C - Group B,Italy,2023-2024,2024-02-14,17:30,2024-02-14T17:30:00Z,Lucchese,Torres,0:2,0:2,0,2,2,A,5,"5,9"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-02-14,19:45,2024-02-14T19:45:00Z,Vis Pesaro,Ancona,0:1,2:2,2,2,4,D,24,"24,52,60,76"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-02-14,17:30,2024-02-14T17:30:00Z,Olbia,Entella,0:0,1:1,1,1,2,D,66,"66,76"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-02-14,19:45,2024-02-14T19:45:00Z,Perugia,Fermana,0:0,1:0,1,0,1,H,85,85
+italy3b,Serie C - Group B,Italy,2023-2024,2024-02-18,13:00,2024-02-18T13:00:00Z,Fermana,Spal,1:0,1:1,1,1,2,D,37,"37,63"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-02-18,15:15,2024-02-18T15:15:00Z,Pineto,Olbia,1:0,1:0,1,0,1,H,7,7
+italy3b,Serie C - Group B,Italy,2023-2024,2024-02-18,19:45,2024-02-18T19:45:00Z,Juventus U23,Lucchese,0:1,1:1,1,1,2,D,16,"16,51"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-02-18,13:00,2024-02-18T13:00:00Z,Torres,Perugia,0:0,1:0,1,0,1,H,78,78
+italy3b,Serie C - Group B,Italy,2023-2024,2024-02-18,19:45,2024-02-18T19:45:00Z,Vis Pesaro,Pescara,2:0,4:0,4,0,4,H,28,"28,39,48,76"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-02-18,15:15,2024-02-18T15:15:00Z,Arezzo,Recanatese,0:0,2:0,2,0,2,H,53,"53,65"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-02-18,13:00,2024-02-18T13:00:00Z,Ancona,Carrarese,1:2,2:2,2,2,4,D,10,"10,14,18,94"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-02-18,17:30,2024-02-18T17:30:00Z,Rimini,Pontedera,0:1,3:1,3,1,4,H,10,"10,49,60,78"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-02-19,19:30,2024-02-19T19:30:00Z,Gubbio,Entella,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2023-2024,2024-02-19,19:45,2024-02-19T19:45:00Z,Sestri Levante,Cesena,1:1,1:3,1,3,4,A,16,"16,44,68,90"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-02-23,19:45,2024-02-23T19:45:00Z,Spal,Arezzo,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2023-2024,2024-02-23,19:45,2024-02-23T19:45:00Z,Pontedera,Torres,0:0,1:2,1,2,3,A,53,"53,61,89"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-02-24,15:15,2024-02-24T15:15:00Z,Ancona,Rimini,1:0,1:3,1,3,4,A,34,"34,49,54,56"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-02-24,15:15,2024-02-24T15:15:00Z,Pescara,Lucchese,1:0,1:0,1,0,1,H,25,25
+italy3b,Serie C - Group B,Italy,2023-2024,2024-02-24,17:30,2024-02-24T17:30:00Z,Recanatese,Vis Pesaro,1:0,1:0,1,0,1,H,28,28
+italy3b,Serie C - Group B,Italy,2023-2024,2024-02-25,13:00,2024-02-25T13:00:00Z,Olbia,Gubbio,0:1,1:2,1,2,3,A,47,"47,84,90"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-02-25,14:00,2024-02-25T14:00:00Z,Cesena,Pineto,0:0,2:0,2,0,2,H,65,"65,81"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-02-25,13:00,2024-02-25T13:00:00Z,Entella,Fermana,0:0,1:1,1,1,2,D,64,"64,93"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-02-25,19:45,2024-02-25T19:45:00Z,Carrarese,Sestri Levante,2:1,5:1,5,1,6,H,5,"5,16,19,60,64,76"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-02-25,15:15,2024-02-25T15:15:00Z,Perugia,Juventus U23,1:0,2:0,2,0,2,H,45,"45,55"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-03-01,19:45,2024-03-01T19:45:00Z,Pineto,Carrarese,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2023-2024,2024-03-01,19:45,2024-03-01T19:45:00Z,Cesena,Entella,3:0,4:0,4,0,4,H,31,"31,35,44,72"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-03-02,13:00,2024-03-02T13:00:00Z,Torres,Pescara,1:1,4:1,4,1,5,H,32,"32,45,49,67,79"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-03-02,17:30,2024-03-02T17:30:00Z,Arezzo,Ancona,2:0,3:0,3,0,3,H,27,"27,32,92"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-03-02,19:45,2024-03-02T19:45:00Z,Perugia,Recanatese,0:0,1:0,1,0,1,H,88,88
+italy3b,Serie C - Group B,Italy,2023-2024,2024-03-02,15:15,2024-03-02T15:15:00Z,Vis Pesaro,Pontedera,0:0,0:1,0,1,1,A,93,93
+italy3b,Serie C - Group B,Italy,2023-2024,2024-03-02,15:15,2024-03-02T15:15:00Z,Juventus U23,Gubbio,0:0,2:2,2,2,4,D,57,"57,63,82,92"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-03-02,15:15,2024-03-02T15:15:00Z,Fermana,Olbia,1:1,2:2,2,2,4,D,13,"13,18,60,95"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-03-03,15:15,2024-03-03T15:15:00Z,Sestri Levante,Spal,1:0,2:3,2,3,5,A,42,"42,66,79,93,95"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-03-03,13:00,2024-03-03T13:00:00Z,Lucchese,Rimini,2:0,2:1,2,1,3,H,18,"18,33,89"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-03-05,17:30,2024-03-05T17:30:00Z,Entella,Perugia,2:0,5:0,5,0,5,H,34,"34,41,55,65,70"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-03-05,19:45,2024-03-05T19:45:00Z,Ancona,Fermana,0:0,2:1,2,1,3,H,47,"47,52,90"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-03-05,19:45,2024-03-05T19:45:00Z,Recanatese,Pescara,1:1,3:2,3,2,5,H,5,"5,24,47,60,68"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-03-05,17:30,2024-03-05T17:30:00Z,Pineto,Vis Pesaro,0:1,1:1,1,1,2,D,40,"40,76"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-03-05,19:45,2024-03-05T19:45:00Z,Gubbio,Arezzo,1:0,2:0,2,0,2,H,43,"43,105"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-03-05,19:45,2024-03-05T19:45:00Z,Carrarese,Cesena,1:1,3:2,3,2,5,H,19,"19,46,55,79,90"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-03-06,17:30,2024-03-06T17:30:00Z,Olbia,Juventus U23,0:3,0:4,0,4,4,A,3,"3,5,42,51"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-03-06,19:45,2024-03-06T19:45:00Z,Rimini,Sestri Levante,0:1,0:1,0,1,1,A,26,26
+italy3b,Serie C - Group B,Italy,2023-2024,2024-03-06,17:30,2024-03-06T17:30:00Z,Spal,Torres,0:0,0:2,0,2,2,A,59,"59,74"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-03-06,19:45,2024-03-06T19:45:00Z,Pontedera,Lucchese,0:1,2:2,2,2,4,D,35,"35,63,65,71"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-03-09,15:15,2024-03-09T15:15:00Z,Perugia,Ancona,2:0,2:0,2,0,2,H,35,"35,40"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-03-10,19:45,2024-03-10T19:45:00Z,Fermana,Pineto,1:1,1:1,1,1,2,D,18,"18,19"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-03-10,13:00,2024-03-10T13:00:00Z,Lucchese,Olbia,1:0,1:0,1,0,1,H,38,38
+italy3b,Serie C - Group B,Italy,2023-2024,2024-03-10,17:30,2024-03-10T17:30:00Z,Pescara,Carrarese,0:1,2:2,2,2,4,D,2,"2,87,90,90"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-03-10,13:00,2024-03-10T13:00:00Z,Spal,Rimini,1:0,3:1,3,1,4,H,36,"36,71,72,88"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-03-10,13:00,2024-03-10T13:00:00Z,Torres,Entella,1:0,2:1,2,1,3,H,38,"38,82,85"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-03-10,17:30,2024-03-10T17:30:00Z,Arezzo,Vis Pesaro,1:0,2:1,2,1,3,H,22,"22,62,79"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-03-10,17:30,2024-03-10T17:30:00Z,Juventus U23,Pontedera,1:1,1:1,1,1,2,D,2,"2,21"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-03-11,19:30,2024-03-11T19:30:00Z,Cesena,Gubbio,0:0,2:0,2,0,2,H,50,"50,74"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-03-11,19:45,2024-03-11T19:45:00Z,Sestri Levante,Recanatese,0:0,2:0,2,0,2,H,61,"61,70"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-03-15,19:45,2024-03-15T19:45:00Z,Entella,Lucchese,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2023-2024,2024-03-15,19:45,2024-03-15T19:45:00Z,Rimini,Pescara,2:1,5:1,5,1,6,H,7,"7,19,30,48,74,85"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-03-16,17:30,2024-03-16T17:30:00Z,Carrarese,Juventus U23,0:0,1:0,1,0,1,H,60,60
+italy3b,Serie C - Group B,Italy,2023-2024,2024-03-16,17:30,2024-03-16T17:30:00Z,Pontedera,Spal,1:1,2:1,2,1,3,H,18,"18,47,90"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-03-17,19:45,2024-03-17T19:45:00Z,Vis Pesaro,Cesena,0:1,0:2,0,2,2,A,17,"17,90"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-03-17,15:15,2024-03-17T15:15:00Z,Gubbio,Perugia,0:1,0:1,0,1,1,A,7,7
+italy3b,Serie C - Group B,Italy,2023-2024,2024-03-17,13:00,2024-03-17T13:00:00Z,Olbia,Recanatese,3:1,4:1,4,1,5,H,17,"17,28,31,43,54"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-03-17,13:00,2024-03-17T13:00:00Z,Ancona,Torres,0:0,1:1,1,1,2,D,52,"52,69"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-03-17,17:30,2024-03-17T17:30:00Z,Fermana,Sestri Levante,0:1,1:1,1,1,2,D,22,"22,51"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-03-17,13:00,2024-03-17T13:00:00Z,Pineto,Arezzo,1:2,1:3,1,3,4,A,16,"16,21,36,66"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-03-22,19:45,2024-03-22T19:45:00Z,Sestri Levante,Gubbio,1:1,3:1,3,1,4,H,18,"18,30,50,74"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-03-23,16:30,2024-03-23T16:30:00Z,Recanatese,Ancona,1:0,2:0,2,0,2,H,36,"36,73"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-03-23,16:30,2024-03-23T16:30:00Z,Torres,Vis Pesaro,0:0,1:0,1,0,1,H,93,93
+italy3b,Serie C - Group B,Italy,2023-2024,2024-03-23,16:30,2024-03-23T16:30:00Z,Spal,Carrarese,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2023-2024,2024-03-23,16:30,2024-03-23T16:30:00Z,Perugia,Pineto,0:0,2:2,2,2,4,D,60,"60,70,80,83"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-03-23,16:30,2024-03-23T16:30:00Z,Pescara,Pontedera,1:0,1:0,1,0,1,H,44,44
+italy3b,Serie C - Group B,Italy,2023-2024,2024-03-24,13:00,2024-03-24T13:00:00Z,Lucchese,Cesena,0:0,0:1,0,1,1,A,66,66
+italy3b,Serie C - Group B,Italy,2023-2024,2024-03-24,13:00,2024-03-24T13:00:00Z,Arezzo,Fermana,1:0,2:0,2,0,2,H,30,"30,71"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-03-28,19:45,2024-03-28T19:45:00Z,Fermana,Rimini,2:2,3:2,3,2,5,H,9,"9,14,27,40,71"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-03-28,19:45,2024-03-28T19:45:00Z,Vis Pesaro,Lucchese,1:1,1:3,1,3,4,A,26,"26,34,46,85"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-03-28,19:30,2024-03-28T19:30:00Z,Carrarese,Perugia,0:0,1:0,1,0,1,H,90,90
+italy3b,Serie C - Group B,Italy,2023-2024,2024-03-28,19:45,2024-03-28T19:45:00Z,Gubbio,Torres,0:0,1:0,1,0,1,H,61,61
+italy3b,Serie C - Group B,Italy,2023-2024,2024-03-30,15:15,2024-03-30T15:15:00Z,Ancona,Spal,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2023-2024,2024-03-30,19:45,2024-03-30T19:45:00Z,Pineto,Recanatese,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2023-2024,2024-03-30,15:15,2024-03-30T15:15:00Z,Entella,Pontedera,1:1,3:1,3,1,4,H,33,"33,35,60,80"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-03-30,15:15,2024-03-30T15:15:00Z,Cesena,Pescara,0:0,1:0,1,0,1,H,87,87
+italy3b,Serie C - Group B,Italy,2023-2024,2024-03-30,13:00,2024-03-30T13:00:00Z,Olbia,Sestri Levante,0:0,1:2,1,2,3,A,54,"54,75,84"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-03-30,13:00,2024-03-30T13:00:00Z,Arezzo,Juventus U23,0:1,0:1,0,1,1,A,28,28
+italy3b,Serie C - Group B,Italy,2023-2024,2024-04-03,18:30,2024-04-03T18:30:00Z,Rimini,Olbia,1:0,5:0,5,0,5,H,15,"15,52,70,80,91"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-04-03,12:30,2024-04-03T12:30:00Z,Juventus U23,Entella,1:0,2:0,2,0,2,H,41,"41,81"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-04-05,18:45,2024-04-05T18:45:00Z,Sestri Levante,Pineto,0:1,0:2,0,2,2,A,39,"39,96"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-04-07,18:45,2024-04-07T18:45:00Z,Rimini,Vis Pesaro,0:0,1:0,1,0,1,H,90,90
+italy3b,Serie C - Group B,Italy,2023-2024,2024-04-07,16:30,2024-04-07T16:30:00Z,Spal,Gubbio,2:0,3:0,3,0,3,H,28,"28,45,90"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-04-07,12:00,2024-04-07T12:00:00Z,Torres,Fermana,1:2,1:2,1,2,3,A,19,"19,31,35"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-04-07,14:15,2024-04-07T14:15:00Z,Juventus U23,Cesena,0:0,1:2,1,2,3,A,79,"79,88,93"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-04-07,12:00,2024-04-07T12:00:00Z,Pontedera,Ancona,1:0,2:0,2,0,2,H,8,"8,96"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-04-07,12:00,2024-04-07T12:00:00Z,Perugia,Olbia,2:0,3:0,3,0,3,H,25,"25,45,66"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-04-07,14:15,2024-04-07T14:15:00Z,Recanatese,Carrarese,4:0,4:1,4,1,5,H,8,"8,11,22,40,80"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-04-08,18:45,2024-04-08T18:45:00Z,Lucchese,Arezzo,0:0,1:1,1,1,2,D,78,"78,88"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-04-08,18:45,2024-04-08T18:45:00Z,Pescara,Entella,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2023-2024,2024-04-14,12:00,2024-04-14T12:00:00Z,Olbia,Pescara,0:2,0:3,0,3,3,A,41,"41,46,89"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-04-14,18:45,2024-04-14T18:45:00Z,Vis Pesaro,Perugia,0:0,1:0,1,0,1,H,49,49
+italy3b,Serie C - Group B,Italy,2023-2024,2024-04-14,12:00,2024-04-14T12:00:00Z,Pineto,Juventus U23,1:1,1:2,1,2,3,A,18,"18,19,72"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-04-14,16:30,2024-04-14T16:30:00Z,Gubbio,Pontedera,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2023-2024,2024-04-14,12:00,2024-04-14T12:00:00Z,Fermana,Lucchese,1:1,2:1,2,1,3,H,16,"16,19,95"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-04-14,14:15,2024-04-14T14:15:00Z,Entella,Spal,1:1,1:2,1,2,3,A,14,"14,43,47"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-04-14,16:30,2024-04-14T16:30:00Z,Carrarese,Rimini,1:0,3:0,3,0,3,H,12,"12,82,85"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-04-14,14:15,2024-04-14T14:15:00Z,Ancona,Sestri Levante,1:1,3:1,3,1,4,H,10,"10,26,65,74"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-04-15,18:45,2024-04-15T18:45:00Z,Arezzo,Torres,1:1,1:1,1,1,2,D,12,"12,16"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-04-15,18:45,2024-04-15T18:45:00Z,Cesena,Recanatese,2:0,3:0,3,0,3,H,10,"10,20,90"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-04-21,14:30,2024-04-21T14:30:00Z,Rimini,Entella,0:0,1:0,1,0,1,H,68,68
+italy3b,Serie C - Group B,Italy,2023-2024,2024-04-21,14:30,2024-04-21T14:30:00Z,Pescara,Ancona,0:1,0:2,0,2,2,A,33,"33,49"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-04-21,14:30,2024-04-21T14:30:00Z,Perugia,Arezzo,0:0,1:1,1,1,2,D,50,"50,62"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-04-21,14:30,2024-04-21T14:30:00Z,Lucchese,Carrarese,0:0,0:1,0,1,1,A,75,75
+italy3b,Serie C - Group B,Italy,2023-2024,2024-04-21,14:30,2024-04-21T14:30:00Z,Spal,Pineto,0:0,2:0,2,0,2,H,79,"79,83"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-04-21,14:30,2024-04-21T14:30:00Z,Pontedera,Olbia,2:1,2:2,2,2,4,D,5,"5,21,43,52"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-04-21,14:30,2024-04-21T14:30:00Z,Juventus U23,Fermana,1:1,2:1,2,1,3,H,15,"15,44,80"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-04-21,14:30,2024-04-21T14:30:00Z,Torres,Cesena,1:0,1:1,1,1,2,D,30,"30,73"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-04-21,14:30,2024-04-21T14:30:00Z,Recanatese,Gubbio,1:1,2:2,2,2,4,D,13,"13,31,81,88"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-04-21,14:30,2024-04-21T14:30:00Z,Sestri Levante,Vis Pesaro,1:2,3:2,3,2,5,H,6,"6,25,38,51,63"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-04-28,18:00,2024-04-28T18:00:00Z,Pineto,Torres,1:2,2:2,2,2,4,D,17,"17,33,48,49"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-04-28,18:00,2024-04-28T18:00:00Z,Gubbio,Rimini,1:0,4:0,4,0,4,H,18,"18,50,61,89"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-04-28,18:00,2024-04-28T18:00:00Z,Vis Pesaro,Juventus U23,2:1,2:1,2,1,3,H,25,"25,36,44"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-04-28,18:00,2024-04-28T18:00:00Z,Ancona,Lucchese,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2023-2024,2024-04-28,18:00,2024-04-28T18:00:00Z,Olbia,Spal,0:2,1:4,1,4,5,A,20,"20,29,54,83,90"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-04-28,18:00,2024-04-28T18:00:00Z,Fermana,Pescara,0:2,1:3,1,3,4,A,28,"28,44,49,86"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-04-28,18:00,2024-04-28T18:00:00Z,Entella,Recanatese,1:0,1:0,1,0,1,H,9,9
+italy3b,Serie C - Group B,Italy,2023-2024,2024-04-28,18:00,2024-04-28T18:00:00Z,Cesena,Perugia,2:0,2:0,2,0,2,H,18,"18,36"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-04-28,18:00,2024-04-28T18:00:00Z,Carrarese,Pontedera,2:0,2:1,2,1,3,H,44,"44,46,68"
+italy3b,Serie C - Group B,Italy,2023-2024,2024-04-28,18:00,2024-04-28T18:00:00Z,Arezzo,Sestri Levante,0:1,2:1,2,1,3,H,19,"19,59,94"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-08-23,18:45,2024-08-23T18:45:00Z,Ternana,Pescara,0:1,1:2,1,2,3,A,41,"41,61,63"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-08-23,18:00,2024-08-23T18:00:00Z,Spal,Ascoli,0:1,2:2,2,2,4,D,36,"36,54,63,69"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-08-23,18:45,2024-08-23T18:45:00Z,Pineto,Lucchese,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2024-2025,2024-08-24,16:00,2024-08-24T16:00:00Z,Legnago Salus,Pontedera,2:1,2:3,2,3,5,A,16,"16,19,46,73,90"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-08-24,16:00,2024-08-24T16:00:00Z,Pianese,Perugia,3:1,3:3,3,3,6,D,4,"4,15,18,29,64,78"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-08-25,18:45,2024-08-25T18:45:00Z,Entella,AC Milan U23,0:0,1:0,1,0,1,H,54,54
+italy3b,Serie C - Group B,Italy,2024-2025,2024-08-25,18:45,2024-08-25T18:45:00Z,Arezzo,Campobasso,0:0,1:0,1,0,1,H,72,72
+italy3b,Serie C - Group B,Italy,2024-2025,2024-08-25,16:00,2024-08-25T16:00:00Z,Gubbio,Sestri Levante,0:0,1:0,1,0,1,H,81,81
+italy3b,Serie C - Group B,Italy,2024-2025,2024-08-26,18:45,2024-08-26T18:45:00Z,Carpi,Rimini,0:1,2:2,2,2,4,D,38,"38,59,82,87"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-08-26,18:45,2024-08-26T18:45:00Z,Torres,Vis Pesaro,1:0,3:0,3,0,3,H,44,"44,55,93"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-08-30,18:45,2024-08-30T18:45:00Z,Perugia,Spal,1:0,3:0,3,0,3,H,12,"12,70,87"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-08-30,18:45,2024-08-30T18:45:00Z,Pontedera,Ternana,0:0,1:2,1,2,3,A,65,"65,89,91"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-08-30,18:45,2024-08-30T18:45:00Z,Lucchese,Gubbio,0:0,0:1,0,1,1,A,71,71
+italy3b,Serie C - Group B,Italy,2024-2025,2024-08-31,16:00,2024-08-31T16:00:00Z,Campobasso,Legnago Salus,0:0,2:0,2,0,2,H,67,"67,95"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-08-31,18:45,2024-08-31T18:45:00Z,Sestri Levante,Pineto,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2024-2025,2024-08-31,18:45,2024-08-31T18:45:00Z,Rimini,Entella,1:1,1:2,1,2,3,A,14,"14,35,50"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-09-01,16:00,2024-09-01T16:00:00Z,AC Milan U23,Carpi,0:1,1:1,1,1,2,D,16,"16,68"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-09-01,18:45,2024-09-01T18:45:00Z,Pescara,Torres,0:1,2:2,2,2,4,D,32,"32,78,89,95"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-09-02,18:45,2024-09-02T18:45:00Z,Vis Pesaro,Arezzo,2:0,3:0,3,0,3,H,29,"29,34,87"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-09-02,18:45,2024-09-02T18:45:00Z,Ascoli,Pianese,1:0,1:0,1,0,1,H,2,2
+italy3b,Serie C - Group B,Italy,2024-2025,2024-09-07,18:45,2024-09-07T18:45:00Z,Pineto,Arezzo,1:0,3:1,3,1,4,H,26,"26,67,79,92"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-09-07,18:45,2024-09-07T18:45:00Z,Gubbio,Ternana,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2024-2025,2024-09-07,18:45,2024-09-07T18:45:00Z,Rimini,Pescara,0:0,0:1,0,1,1,A,85,85
+italy3b,Serie C - Group B,Italy,2024-2025,2024-09-08,14:15,2024-09-08T14:15:00Z,Pianese,Campobasso,2:0,2:0,2,0,2,H,10,"10,11"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-09-08,16:30,2024-09-08T16:30:00Z,Pontedera,Sestri Levante,2:1,4:1,4,1,5,H,15,"15,38,41,70,78"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-09-08,16:30,2024-09-08T16:30:00Z,Spal,Lucchese,1:3,2:3,2,3,5,A,8,"8,18,41,47,65"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-09-08,16:30,2024-09-08T16:30:00Z,Carpi,Perugia,0:0,2:0,2,0,2,H,73,"73,93"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-09-08,16:30,2024-09-08T16:30:00Z,Legnago Salus,Vis Pesaro,0:0,0:1,0,1,1,A,85,85
+italy3b,Serie C - Group B,Italy,2024-2025,2024-09-09,14:30,2024-09-09T14:30:00Z,Entella,Ascoli,0:0,2:1,2,1,3,H,60,"60,62,66"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-09-13,18:45,2024-09-13T18:45:00Z,Entella,Carpi,1:1,1:1,1,1,2,D,12,"12,34"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-09-13,18:45,2024-09-13T18:45:00Z,Arezzo,Legnago Salus,0:0,1:0,1,0,1,H,90,90
+italy3b,Serie C - Group B,Italy,2024-2025,2024-09-14,18:45,2024-09-14T18:45:00Z,Sestri Levante,Spal,1:2,1:3,1,3,4,A,8,"8,16,45,57"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-09-14,16:30,2024-09-14T16:30:00Z,Vis Pesaro,Pontedera,0:0,2:0,2,0,2,H,65,"65,73"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-09-14,16:30,2024-09-14T16:30:00Z,AC Milan U23,Ascoli,0:2,0:2,0,2,2,A,25,"25,35"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-09-14,18:45,2024-09-14T18:45:00Z,Campobasso,Torres,0:0,0:1,0,1,1,A,59,59
+italy3b,Serie C - Group B,Italy,2024-2025,2024-09-15,18:45,2024-09-15T18:45:00Z,Ternana,Pineto,2:0,3:0,3,0,3,H,34,"34,43,58"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-09-15,18:45,2024-09-15T18:45:00Z,Perugia,Gubbio,0:0,1:1,1,1,2,D,52,"52,61"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-09-16,18:45,2024-09-16T18:45:00Z,Pescara,Pianese,0:1,2:1,2,1,3,H,1,"1,49,93"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-09-16,18:45,2024-09-16T18:45:00Z,Lucchese,Rimini,0:1,2:2,2,2,4,D,4,"4,49,51,86"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-09-18,18:45,2024-09-18T18:45:00Z,Torres,AC Milan U23,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2024-2025,2024-09-20,18:45,2024-09-20T18:45:00Z,Gubbio,Campobasso,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2024-2025,2024-09-20,18:45,2024-09-20T18:45:00Z,Vis Pesaro,Ternana,0:1,0:2,0,2,2,A,44,"44,64"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-09-21,18:45,2024-09-21T18:45:00Z,Pontedera,Arezzo,0:0,0:1,0,1,1,A,81,81
+italy3b,Serie C - Group B,Italy,2024-2025,2024-09-21,14:15,2024-09-21T14:15:00Z,Legnago Salus,Sestri Levante,0:1,0:3,0,3,3,A,13,"13,70,89"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-09-21,18:45,2024-09-21T18:45:00Z,Torres,Pineto,0:1,1:1,1,1,2,D,31,"31,58"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-09-22,16:30,2024-09-22T16:30:00Z,Pianese,Entella,1:0,1:1,1,1,2,D,33,"33,49"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-09-22,16:30,2024-09-22T16:30:00Z,Ascoli,Lucchese,0:0,1:2,1,2,3,A,68,"68,72,91"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-09-23,18:45,2024-09-23T18:45:00Z,Rimini,AC Milan U23,0:0,1:0,1,0,1,H,58,58
+italy3b,Serie C - Group B,Italy,2024-2025,2024-09-23,18:45,2024-09-23T18:45:00Z,Spal,Carpi,2:0,2:1,2,1,3,H,37,"37,44,60"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-09-23,18:30,2024-09-23T18:30:00Z,Pescara,Perugia,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2024-2025,2024-09-24,18:45,2024-09-24T18:45:00Z,Sestri Levante,Torres,0:1,1:2,1,2,3,A,30,"30,56,89"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-09-24,18:45,2024-09-24T18:45:00Z,Arezzo,Gubbio,1:0,2:0,2,0,2,H,35,"35,89"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-09-25,16:30,2024-09-25T16:30:00Z,Ternana,Legnago Salus,3:0,8:0,8,0,8,H,8,"8,21,40,56,58,61,64,79"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-09-25,16:30,2024-09-25T16:30:00Z,Lucchese,Pianese,0:1,3:3,3,3,6,D,45,"45,48,52,62,68,90"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-09-26,16:30,2024-09-26T16:30:00Z,AC Milan U23,Spal,0:0,2:1,2,1,3,H,67,"67,82,85"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-09-26,18:45,2024-09-26T18:45:00Z,Campobasso,Vis Pesaro,3:1,3:2,3,2,5,H,22,"22,27,41,45,88"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-09-26,16:30,2024-09-26T16:30:00Z,Carpi,Ascoli,1:1,2:2,2,2,4,D,8,"8,34,50,73"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-09-26,18:45,2024-09-26T18:45:00Z,Entella,Pescara,0:0,0:1,0,1,1,A,57,57
+italy3b,Serie C - Group B,Italy,2024-2025,2024-09-26,16:30,2024-09-26T16:30:00Z,Pineto,Pontedera,0:1,1:1,1,1,2,D,5,"5,67"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-09-26,18:45,2024-09-26T18:45:00Z,Perugia,Rimini,0:2,1:4,1,4,5,A,5,"5,31,64,72,83"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-09-28,18:45,2024-09-28T18:45:00Z,Gubbio,Torres,0:1,1:2,1,2,3,A,10,"10,49,67"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-09-29,12:00,2024-09-29T12:00:00Z,Legnago Salus,Pineto,1:0,2:1,2,1,3,H,29,"29,67,81"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-09-29,16:30,2024-09-29T16:30:00Z,Spal,Entella,0:1,0:2,0,2,2,A,46,"46,74"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-09-29,12:00,2024-09-29T12:00:00Z,Arezzo,Ternana,1:2,1:2,1,2,3,A,1,"1,14,47"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-09-29,14:15,2024-09-29T14:15:00Z,Pianese,Sestri Levante,0:0,0:1,0,1,1,A,58,58
+italy3b,Serie C - Group B,Italy,2024-2025,2024-09-29,16:30,2024-09-29T16:30:00Z,Pontedera,Campobasso,1:1,1:2,1,2,3,A,30,"30,36,85"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-09-29,14:15,2024-09-29T14:15:00Z,Ascoli,Rimini,0:0,0:1,0,1,1,A,73,73
+italy3b,Serie C - Group B,Italy,2024-2025,2024-09-30,18:45,2024-09-30T18:45:00Z,Vis Pesaro,Perugia,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2024-2025,2024-09-30,18:45,2024-09-30T18:45:00Z,Pescara,Carpi,0:0,2:1,2,1,3,H,65,"65,76,80"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-09-30,18:45,2024-09-30T18:45:00Z,Lucchese,AC Milan U23,1:1,1:1,1,1,2,D,15,"15,45"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-10-04,18:30,2024-10-04T18:30:00Z,Rimini,Spal,0:1,0:1,0,1,1,A,42,42
+italy3b,Serie C - Group B,Italy,2024-2025,2024-10-05,13:00,2024-10-05T13:00:00Z,Sestri Levante,Vis Pesaro,0:0,1:1,1,1,2,D,48,"48,65"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-10-05,13:00,2024-10-05T13:00:00Z,Carpi,Pontedera,1:0,2:1,2,1,3,H,4,"4,75,77"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-10-05,13:00,2024-10-05T13:00:00Z,AC Milan U23,Pianese,0:0,0:1,0,1,1,A,66,66
+italy3b,Serie C - Group B,Italy,2024-2025,2024-10-06,17:30,2024-10-06T17:30:00Z,Ascoli,Pescara,0:1,1:2,1,2,3,A,19,"19,55,57"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-10-06,13:00,2024-10-06T13:00:00Z,Torres,Arezzo,0:2,0:2,0,2,2,A,10,"10,45"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-10-06,15:30,2024-10-06T15:30:00Z,Perugia,Lucchese,1:0,4:0,4,0,4,H,26,"26,52,81,84"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-10-06,15:30,2024-10-06T15:30:00Z,Entella,Legnago Salus,1:0,3:1,3,1,4,H,27,"27,51,59,87"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-10-06,13:00,2024-10-06T13:00:00Z,Pineto,Gubbio,1:2,1:2,1,2,3,A,20,"20,41,48"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-10-07,18:30,2024-10-07T18:30:00Z,Ternana,Campobasso,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2024-2025,2024-10-11,18:30,2024-10-11T18:30:00Z,Lucchese,Sestri Levante,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2024-2025,2024-10-12,15:30,2024-10-12T15:30:00Z,Perugia,Entella,0:1,0:1,0,1,1,A,33,33
+italy3b,Serie C - Group B,Italy,2024-2025,2024-10-12,13:00,2024-10-12T13:00:00Z,Pontedera,Torres,1:1,2:3,2,3,5,A,23,"23,48,50,52,73"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-10-13,15:30,2024-10-13T15:30:00Z,Pianese,Carpi,0:0,1:0,1,0,1,H,50,50
+italy3b,Serie C - Group B,Italy,2024-2025,2024-10-13,13:00,2024-10-13T13:00:00Z,Legnago Salus,Gubbio,0:0,0:1,0,1,1,A,75,75
+italy3b,Serie C - Group B,Italy,2024-2025,2024-10-13,15:30,2024-10-13T15:30:00Z,Vis Pesaro,Pineto,1:1,1:1,1,1,2,D,21,"21,33"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-10-13,15:30,2024-10-13T15:30:00Z,Arezzo,Rimini,1:0,1:1,1,1,2,D,25,"25,55"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-10-13,18:45,2024-10-13T18:45:00Z,Ternana,Ascoli,0:0,3:1,3,1,4,H,54,"54,63,90,96"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-10-13,10:30,2024-10-13T10:30:00Z,Campobasso,Spal,1:0,4:0,4,0,4,H,39,"39,71,85,92"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-10-18,18:30,2024-10-18T18:30:00Z,Sestri Levante,Arezzo,0:0,0:1,0,1,1,A,48,48
+italy3b,Serie C - Group B,Italy,2024-2025,2024-10-18,18:30,2024-10-18T18:30:00Z,Spal,Pescara,0:0,0:1,0,1,1,A,75,75
+italy3b,Serie C - Group B,Italy,2024-2025,2024-10-19,13:00,2024-10-19T13:00:00Z,Ascoli,Perugia,0:1,0:1,0,1,1,A,39,39
+italy3b,Serie C - Group B,Italy,2024-2025,2024-10-19,13:00,2024-10-19T13:00:00Z,Rimini,Pianese,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2024-2025,2024-10-20,13:00,2024-10-20T13:00:00Z,Gubbio,Pontedera,0:1,0:1,0,1,1,A,24,24
+italy3b,Serie C - Group B,Italy,2024-2025,2024-10-20,13:00,2024-10-20T13:00:00Z,Torres,Ternana,0:0,1:1,1,1,2,D,75,"75,83"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-10-20,15:30,2024-10-20T15:30:00Z,Entella,Vis Pesaro,1:1,1:1,1,1,2,D,21,"21,35"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-10-20,15:30,2024-10-20T15:30:00Z,Carpi,Lucchese,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2024-2025,2024-10-20,15:30,2024-10-20T15:30:00Z,AC Milan U23,Legnago Salus,1:0,1:3,1,3,4,A,40,"40,82,85,94"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-10-21,18:30,2024-10-21T18:30:00Z,Pineto,Campobasso,0:0,0:1,0,1,1,A,63,63
+italy3b,Serie C - Group B,Italy,2024-2025,2024-10-25,18:30,2024-10-25T18:30:00Z,Pianese,Gubbio,2:0,3:1,3,1,4,H,8,"8,41,76,87"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-10-25,18:30,2024-10-25T18:30:00Z,Ternana,Rimini,0:0,1:1,1,1,2,D,55,"55,78"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-10-25,18:30,2024-10-25T18:30:00Z,Vis Pesaro,Carpi,2:0,4:0,4,0,4,H,19,"19,37,71,84"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-10-26,15:30,2024-10-26T15:30:00Z,Arezzo,Spal,0:1,2:1,2,1,3,H,44,"44,62,72"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-10-26,13:00,2024-10-26T13:00:00Z,Campobasso,Sestri Levante,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2024-2025,2024-10-26,13:00,2024-10-26T13:00:00Z,Legnago Salus,Torres,1:1,2:3,2,3,5,A,5,"5,36,49,69,87"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-10-27,16:30,2024-10-27T16:30:00Z,Pineto,Ascoli,1:0,1:0,1,0,1,H,38,38
+italy3b,Serie C - Group B,Italy,2024-2025,2024-10-27,16:30,2024-10-27T16:30:00Z,Pontedera,Entella,0:1,1:1,1,1,2,D,20,"20,60"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-10-27,11:30,2024-10-27T11:30:00Z,Perugia,AC Milan U23,0:2,0:2,0,2,2,A,18,"18,27"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-10-27,18:30,2024-10-27T18:30:00Z,Lucchese,Pescara,0:3,1:3,1,3,4,A,1,"1,32,38,74"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-10-29,19:45,2024-10-29T19:45:00Z,Gubbio,Vis Pesaro,1:1,1:3,1,3,4,A,2,"2,16,48,94"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-10-29,19:45,2024-10-29T19:45:00Z,Rimini,Legnago Salus,0:0,1:0,1,0,1,H,73,73
+italy3b,Serie C - Group B,Italy,2024-2025,2024-10-29,17:30,2024-10-29T17:30:00Z,Sestri Levante,Ternana,0:0,0:1,0,1,1,A,93,93
+italy3b,Serie C - Group B,Italy,2024-2025,2024-10-29,19:45,2024-10-29T19:45:00Z,Carpi,Arezzo,1:1,2:1,2,1,3,H,11,"11,15,62"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-10-29,17:30,2024-10-29T17:30:00Z,Spal,Pianese,0:0,1:1,1,1,2,D,69,"69,91"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-10-30,19:45,2024-10-30T19:45:00Z,Pescara,Pontedera,1:0,2:1,2,1,3,H,39,"39,68,95"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-10-30,19:45,2024-10-30T19:45:00Z,Ascoli,Campobasso,1:0,1:1,1,1,2,D,17,"17,70"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-10-30,17:30,2024-10-30T17:30:00Z,AC Milan U23,Pineto,0:1,0:2,0,2,2,A,47,"47,73"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-10-30,17:30,2024-10-30T17:30:00Z,Torres,Perugia,1:0,2:1,2,1,3,H,26,"26,67,78"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-10-30,19:45,2024-10-30T19:45:00Z,Entella,Lucchese,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2024-2025,2024-11-02,14:00,2024-11-02T14:00:00Z,Ternana,Spal,0:1,4:1,4,1,5,H,44,"44,72,82,86,92"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-11-02,16:30,2024-11-02T16:30:00Z,Gubbio,Rimini,0:0,1:0,1,0,1,H,94,94
+italy3b,Serie C - Group B,Italy,2024-2025,2024-11-02,14:00,2024-11-02T14:00:00Z,Torres,Pianese,1:0,3:0,3,0,3,H,9,"9,74,94"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-11-03,18:45,2024-11-03T18:45:00Z,Pineto,Carpi,0:2,1:4,1,4,5,A,12,"12,20,49,84,88"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-11-03,18:45,2024-11-03T18:45:00Z,Sestri Levante,Entella,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2024-2025,2024-11-03,16:30,2024-11-03T16:30:00Z,Pontedera,AC Milan U23,1:1,1:1,1,1,2,D,27,"27,34"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-11-03,11:30,2024-11-03T11:30:00Z,Vis Pesaro,Pescara,0:0,1:0,1,0,1,H,61,61
+italy3b,Serie C - Group B,Italy,2024-2025,2024-11-03,14:00,2024-11-03T14:00:00Z,Legnago Salus,Perugia,1:0,2:2,2,2,4,D,46,"46,73,76,90"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-11-03,16:30,2024-11-03T16:30:00Z,Arezzo,Ascoli,0:0,1:1,1,1,2,D,70,"70,85"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-11-03,14:00,2024-11-03T14:00:00Z,Campobasso,Lucchese,2:0,3:0,3,0,3,H,27,"27,42,62"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-11-09,16:30,2024-11-09T16:30:00Z,Pescara,Sestri Levante,0:0,1:0,1,0,1,H,77,77
+italy3b,Serie C - Group B,Italy,2024-2025,2024-11-09,14:00,2024-11-09T14:00:00Z,Lucchese,Legnago Salus,0:0,1:1,1,1,2,D,63,"63,73"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-11-10,14:00,2024-11-10T14:00:00Z,Perugia,Ternana,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2024-2025,2024-11-10,16:30,2024-11-10T16:30:00Z,Pianese,Vis Pesaro,1:0,2:0,2,0,2,H,14,"14,87"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-11-10,11:30,2024-11-10T11:30:00Z,Rimini,Torres,0:1,1:1,1,1,2,D,25,"25,90"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-11-10,16:30,2024-11-10T16:30:00Z,Spal,Pineto,0:1,2:1,2,1,3,H,45,"45,47,57"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-11-10,14:00,2024-11-10T14:00:00Z,AC Milan U23,Arezzo,2:1,2:2,2,2,4,D,8,"8,28,39,88"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-11-10,14:00,2024-11-10T14:00:00Z,Ascoli,Pontedera,0:1,1:1,1,1,2,D,30,"30,62"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-11-10,14:00,2024-11-10T14:00:00Z,Carpi,Campobasso,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2024-2025,2024-11-10,14:00,2024-11-10T14:00:00Z,Entella,Gubbio,1:0,2:1,2,1,3,H,11,"11,51,79"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-11-15,19:30,2024-11-15T19:30:00Z,Vis Pesaro,Ascoli,0:0,1:1,1,1,2,D,64,"64,94"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-11-16,16:30,2024-11-16T16:30:00Z,Pineto,Perugia,3:1,3:1,3,1,4,H,3,"3,6,13,30"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-11-16,16:30,2024-11-16T16:30:00Z,Pontedera,Pianese,1:2,1:2,1,2,3,A,10,"10,17,21"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-11-17,14:00,2024-11-17T14:00:00Z,Sestri Levante,Rimini,0:2,0:3,0,3,3,A,5,"5,16,66"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-11-17,16:30,2024-11-17T16:30:00Z,Gubbio,Carpi,1:0,1:0,1,0,1,H,11,11
+italy3b,Serie C - Group B,Italy,2024-2025,2024-11-17,14:00,2024-11-17T14:00:00Z,Legnago Salus,Spal,0:1,0:3,0,3,3,A,16,"16,57,89"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-11-17,14:00,2024-11-17T14:00:00Z,Arezzo,Pescara,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2024-2025,2024-11-17,14:00,2024-11-17T14:00:00Z,Ternana,Lucchese,2:0,5:0,5,0,5,H,11,"11,40,57,82,89"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-11-17,14:00,2024-11-17T14:00:00Z,Torres,Entella,0:0,0:1,0,1,1,A,89,89
+italy3b,Serie C - Group B,Italy,2024-2025,2024-11-21,19:45,2024-11-21T19:45:00Z,Pescara,AC Milan U23,3:0,4:1,4,1,5,H,8,"8,32,35,53,64"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-11-22,19:30,2024-11-22T19:30:00Z,Rimini,Vis Pesaro,0:1,0:1,0,1,1,A,45,45
+italy3b,Serie C - Group B,Italy,2024-2025,2024-11-22,19:30,2024-11-22T19:30:00Z,Perugia,Arezzo,1:0,2:0,2,0,2,H,12,"12,83"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-11-23,16:30,2024-11-23T16:30:00Z,Spal,Torres,0:0,1:0,1,0,1,H,80,80
+italy3b,Serie C - Group B,Italy,2024-2025,2024-11-24,16:30,2024-11-24T16:30:00Z,AC Milan U23,Sestri Levante,2:1,2:2,2,2,4,D,4,"4,30,38,63"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-11-24,18:30,2024-11-24T18:30:00Z,Ascoli,Gubbio,1:0,1:0,1,0,1,H,15,15
+italy3b,Serie C - Group B,Italy,2024-2025,2024-11-24,14:00,2024-11-24T14:00:00Z,Entella,Campobasso,1:0,3:0,3,0,3,H,34,"34,78,88"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-11-24,14:00,2024-11-24T14:00:00Z,Pianese,Legnago Salus,0:1,1:1,1,1,2,D,42,"42,92"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-11-25,19:30,2024-11-25T19:30:00Z,Pescara,Pineto,0:0,0:1,0,1,1,A,55,55
+italy3b,Serie C - Group B,Italy,2024-2025,2024-11-25,19:30,2024-11-25T19:30:00Z,Carpi,Ternana,1:1,1:2,1,2,3,A,19,"19,34,54"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-11-25,19:30,2024-11-25T19:30:00Z,Lucchese,Pontedera,1:1,2:1,2,1,3,H,7,"7,41,67"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-11-29,19:30,2024-11-29T19:30:00Z,Pineto,Pianese,1:0,1:0,1,0,1,H,12,12
+italy3b,Serie C - Group B,Italy,2024-2025,2024-11-30,14:00,2024-11-30T14:00:00Z,Vis Pesaro,Lucchese,1:1,2:1,2,1,3,H,13,"13,21,53"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-11-30,16:30,2024-11-30T16:30:00Z,Legnago Salus,Carpi,0:1,1:3,1,3,4,A,26,"26,53,58,87"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-11-30,16:30,2024-11-30T16:30:00Z,Gubbio,Pescara,0:0,1:2,1,2,3,A,61,"61,73,90"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-12-01,14:00,2024-12-01T14:00:00Z,Ternana,AC Milan U23,1:0,3:0,3,0,3,H,9,"9,63,69"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-12-01,16:30,2024-12-01T16:30:00Z,Campobasso,Rimini,0:2,1:2,1,2,3,A,9,"9,46,51"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-12-01,14:00,2024-12-01T14:00:00Z,Torres,Ascoli,0:1,1:2,1,2,3,A,24,"24,59,70"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-12-01,14:00,2024-12-01T14:00:00Z,Sestri Levante,Perugia,1:2,2:2,2,2,4,D,1,"1,33,41,65"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-12-02,19:30,2024-12-02T19:30:00Z,Pontedera,Spal,1:0,5:1,5,1,6,H,15,"15,50,63,73,87,88"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-12-02,19:30,2024-12-02T19:30:00Z,Arezzo,Entella,1:0,1:1,1,1,2,D,34,"34,70"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-12-05,19:00,2024-12-05T19:00:00Z,Campobasso,AC Milan U23,1:1,1:1,1,1,2,D,7,"7,31"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-12-06,19:30,2024-12-06T19:30:00Z,Ascoli,Sestri Levante,0:0,4:1,4,1,5,H,48,"48,52,64,70,77"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-12-07,14:00,2024-12-07T14:00:00Z,Rimini,Pontedera,3:0,5:1,5,1,6,H,12,"12,37,40,64,66,76"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-12-07,16:30,2024-12-07T16:30:00Z,Pescara,Legnago Salus,0:0,0:1,0,1,1,A,56,56
+italy3b,Serie C - Group B,Italy,2024-2025,2024-12-07,14:00,2024-12-07T14:00:00Z,Carpi,Torres,1:2,1:2,1,2,3,A,19,"19,21,47"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-12-07,14:00,2024-12-07T14:00:00Z,Pianese,Ternana,0:2,1:3,1,3,4,A,2,"2,29,67,82"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-12-07,16:30,2024-12-07T16:30:00Z,Spal,Vis Pesaro,0:0,0:1,0,1,1,A,72,72
+italy3b,Serie C - Group B,Italy,2024-2025,2024-12-08,11:30,2024-12-08T11:30:00Z,AC Milan U23,Gubbio,1:0,1:0,1,0,1,H,23,23
+italy3b,Serie C - Group B,Italy,2024-2025,2024-12-08,14:00,2024-12-08T14:00:00Z,Entella,Pineto,2:1,4:1,4,1,5,H,10,"10,16,29,71,94"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-12-09,19:30,2024-12-09T19:30:00Z,Lucchese,Arezzo,0:1,0:1,0,1,1,A,23,23
+italy3b,Serie C - Group B,Italy,2024-2025,2024-12-09,19:30,2024-12-09T19:30:00Z,Perugia,Campobasso,0:0,2:1,2,1,3,H,70,"70,83,96"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-12-13,19:30,2024-12-13T19:30:00Z,Pineto,Rimini,1:0,1:1,1,1,2,D,38,"38,77"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-12-14,18:45,2024-12-14T18:45:00Z,Campobasso,Pescara,1:0,2:2,2,2,4,D,5,"5,59,67,95"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-12-14,16:30,2024-12-14T16:30:00Z,Sestri Levante,Carpi,0:2,1:3,1,3,4,A,35,"35,45,48,92"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-12-14,14:00,2024-12-14T14:00:00Z,Legnago Salus,Ascoli,0:1,0:1,0,1,1,A,25,25
+italy3b,Serie C - Group B,Italy,2024-2025,2024-12-15,14:00,2024-12-15T14:00:00Z,Pontedera,Perugia,1:0,2:1,2,1,3,H,17,"17,47,71"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-12-15,14:00,2024-12-15T14:00:00Z,Ternana,Entella,0:1,1:1,1,1,2,D,32,"32,87"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-12-15,14:00,2024-12-15T14:00:00Z,Torres,Lucchese,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2024-2025,2024-12-15,16:30,2024-12-15T16:30:00Z,Gubbio,Spal,0:1,1:1,1,1,2,D,19,"19,95"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-12-15,16:30,2024-12-15T16:30:00Z,Arezzo,Pianese,2:1,4:2,4,2,6,H,11,"11,33,46,47,48,64"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-12-15,14:00,2024-12-15T14:00:00Z,Vis Pesaro,AC Milan U23,0:0,2:1,2,1,3,H,58,"58,77,87"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-12-20,19:30,2024-12-20T19:30:00Z,Ascoli,Spal,1:1,1:1,1,1,2,D,9,"9,17"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-12-20,19:30,2024-12-20T19:30:00Z,Pontedera,Legnago Salus,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2024-2025,2024-12-20,19:30,2024-12-20T19:30:00Z,Lucchese,Pineto,3:1,3:3,3,3,6,D,14,"14,22,24,27,62,83"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-12-21,16:30,2024-12-21T16:30:00Z,Sestri Levante,Gubbio,0:0,2:1,2,1,3,H,49,"49,52,77"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-12-22,16:30,2024-12-22T16:30:00Z,Perugia,Pianese,1:1,1:1,1,1,2,D,32,"32,47"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-12-22,14:00,2024-12-22T14:00:00Z,Campobasso,Arezzo,0:0,0:1,0,1,1,A,56,56
+italy3b,Serie C - Group B,Italy,2024-2025,2024-12-22,14:00,2024-12-22T14:00:00Z,AC Milan U23,Entella,0:0,1:2,1,2,3,A,52,"52,70,75"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-12-22,14:00,2024-12-22T14:00:00Z,Pescara,Ternana,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2024-2025,2024-12-22,16:30,2024-12-22T16:30:00Z,Vis Pesaro,Torres,0:0,1:3,1,3,4,A,67,"67,69,76,78"
+italy3b,Serie C - Group B,Italy,2024-2025,2024-12-22,18:45,2024-12-22T18:45:00Z,Rimini,Carpi,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2024-2025,2025-01-04,14:00,2025-01-04T14:00:00Z,Pineto,Sestri Levante,1:0,1:0,1,0,1,H,2,2
+italy3b,Serie C - Group B,Italy,2024-2025,2025-01-04,14:00,2025-01-04T14:00:00Z,Gubbio,Lucchese,2:1,3:1,3,1,4,H,7,"7,17,46,68"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-01-05,14:00,2025-01-05T14:00:00Z,Legnago Salus,Campobasso,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2024-2025,2025-01-05,16:30,2025-01-05T16:30:00Z,Carpi,AC Milan U23,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2024-2025,2025-01-05,14:00,2025-01-05T14:00:00Z,Torres,Pescara,1:0,1:0,1,0,1,H,40,40
+italy3b,Serie C - Group B,Italy,2024-2025,2025-01-05,11:30,2025-01-05T11:30:00Z,Spal,Perugia,0:0,1:1,1,1,2,D,66,"66,73"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-01-06,16:30,2025-01-06T16:30:00Z,Ternana,Pontedera,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2024-2025,2025-01-06,14:00,2025-01-06T14:00:00Z,Arezzo,Vis Pesaro,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2024-2025,2025-01-06,14:00,2025-01-06T14:00:00Z,Entella,Rimini,1:1,2:1,2,1,3,H,3,"3,27,74"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-01-06,14:00,2025-01-06T14:00:00Z,Pianese,Ascoli,0:1,1:1,1,1,2,D,35,"35,59"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-01-10,19:30,2025-01-10T19:30:00Z,Perugia,Carpi,0:0,1:0,1,0,1,H,47,47
+italy3b,Serie C - Group B,Italy,2024-2025,2025-01-10,19:30,2025-01-10T19:30:00Z,Lucchese,Spal,0:2,2:3,2,3,5,A,15,"15,42,47,69,71"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-01-11,16:30,2025-01-11T16:30:00Z,Pescara,Rimini,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2024-2025,2025-01-11,16:30,2025-01-11T16:30:00Z,Ternana,Gubbio,2:0,2:1,2,1,3,H,32,"32,44,82"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-01-11,16:30,2025-01-11T16:30:00Z,Sestri Levante,Pontedera,0:0,0:1,0,1,1,A,69,69
+italy3b,Serie C - Group B,Italy,2024-2025,2025-01-12,16:30,2025-01-12T16:30:00Z,Arezzo,Pineto,1:0,1:2,1,2,3,A,48,"48,73,85"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-01-12,14:00,2025-01-12T14:00:00Z,Ascoli,Entella,0:1,0:1,0,1,1,A,32,32
+italy3b,Serie C - Group B,Italy,2024-2025,2025-01-12,14:00,2025-01-12T14:00:00Z,Campobasso,Pianese,0:1,0:2,0,2,2,A,22,"22,96"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-01-12,11:30,2025-01-12T11:30:00Z,AC Milan U23,Torres,0:4,1:5,1,5,6,A,7,"7,8,14,32,86,93"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-01-12,16:30,2025-01-12T16:30:00Z,Vis Pesaro,Legnago Salus,1:0,3:0,3,0,3,H,3,"3,47,51"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-01-17,19:30,2025-01-17T19:30:00Z,Pineto,Ternana,0:0,1:0,1,0,1,H,50,50
+italy3b,Serie C - Group B,Italy,2024-2025,2025-01-18,14:00,2025-01-18T14:00:00Z,Spal,Sestri Levante,1:0,1:1,1,1,2,D,25,"25,68"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-01-18,16:30,2025-01-18T16:30:00Z,Rimini,Lucchese,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2024-2025,2025-01-18,14:00,2025-01-18T14:00:00Z,Legnago Salus,Arezzo,0:1,0:3,0,3,3,A,38,"38,49,55"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-01-19,14:00,2025-01-19T14:00:00Z,Pianese,Pescara,2:0,3:2,3,2,5,H,25,"25,38,64,76,88"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-01-19,16:30,2025-01-19T16:30:00Z,Carpi,Entella,0:1,0:3,0,3,3,A,45,"45,49,94"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-01-19,14:00,2025-01-19T14:00:00Z,Torres,Campobasso,0:1,2:1,2,1,3,H,3,"3,60,71"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-01-19,16:30,2025-01-19T16:30:00Z,Pontedera,Vis Pesaro,0:1,0:1,0,1,1,A,7,7
+italy3b,Serie C - Group B,Italy,2024-2025,2025-01-19,11:30,2025-01-19T11:30:00Z,Ascoli,AC Milan U23,0:0,2:2,2,2,4,D,46,"46,60,62,87"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-01-20,19:30,2025-01-20T19:30:00Z,Gubbio,Perugia,0:0,1:0,1,0,1,H,92,92
+italy3b,Serie C - Group B,Italy,2024-2025,2025-01-24,19:30,2025-01-24T19:30:00Z,Sestri Levante,Legnago Salus,0:0,1:1,1,1,2,D,46,"46,49"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-01-24,19:30,2025-01-24T19:30:00Z,Lucchese,Ascoli,1:0,2:1,2,1,3,H,14,"14,53,57"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-01-25,14:00,2025-01-25T14:00:00Z,Carpi,Spal,1:0,1:0,1,0,1,H,21,21
+italy3b,Serie C - Group B,Italy,2024-2025,2025-01-25,16:30,2025-01-25T16:30:00Z,Campobasso,Gubbio,0:1,1:1,1,1,2,D,37,"37,75"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-01-25,16:30,2025-01-25T16:30:00Z,Entella,Pianese,1:0,2:0,2,0,2,H,23,"23,74"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-01-25,14:00,2025-01-25T14:00:00Z,Pineto,Torres,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2024-2025,2025-01-26,14:00,2025-01-26T14:00:00Z,Perugia,Pescara,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2024-2025,2025-01-26,14:00,2025-01-26T14:00:00Z,AC Milan U23,Rimini,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2024-2025,2025-01-26,18:30,2025-01-26T18:30:00Z,Ternana,Vis Pesaro,0:1,2:1,2,1,3,H,17,"17,51,71"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-01-27,19:30,2025-01-27T19:30:00Z,Arezzo,Pontedera,0:1,2:4,2,4,6,A,2,"2,66,73,83,84,89"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-01-31,19:30,2025-01-31T19:30:00Z,Ascoli,Carpi,1:0,2:1,2,1,3,H,19,"19,49,88"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-01-31,19:30,2025-01-31T19:30:00Z,Vis Pesaro,Campobasso,1:0,1:0,1,0,1,H,37,37
+italy3b,Serie C - Group B,Italy,2024-2025,2025-02-01,16:30,2025-02-01T16:30:00Z,Rimini,Perugia,1:1,1:1,1,1,2,D,28,"28,30"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-02-01,14:00,2025-02-01T14:00:00Z,Spal,AC Milan U23,0:1,1:2,1,2,3,A,43,"43,48,61"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-02-02,16:30,2025-02-02T16:30:00Z,Pianese,Lucchese,1:0,2:0,2,0,2,H,24,"24,65"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-02-02,14:00,2025-02-02T14:00:00Z,Legnago Salus,Ternana,0:1,0:1,0,1,1,A,19,19
+italy3b,Serie C - Group B,Italy,2024-2025,2025-02-02,18:30,2025-02-02T18:30:00Z,Pescara,Entella,1:1,1:1,1,1,2,D,6,"6,40"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-02-02,14:00,2025-02-02T14:00:00Z,Torres,Sestri Levante,1:1,2:1,2,1,3,H,29,"29,39,97"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-02-02,16:30,2025-02-02T16:30:00Z,Pontedera,Pineto,2:1,3:2,3,2,5,H,10,"10,35,37,74,76"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-02-02,11:30,2025-02-02T11:30:00Z,Gubbio,Arezzo,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2024-2025,2025-02-07,19:30,2025-02-07T19:30:00Z,Perugia,Vis Pesaro,0:0,0:1,0,1,1,A,95,95
+italy3b,Serie C - Group B,Italy,2024-2025,2025-02-08,14:00,2025-02-08T14:00:00Z,AC Milan U23,Lucchese,0:2,0:2,0,2,2,A,29,"29,35"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-02-08,18:30,2025-02-08T18:30:00Z,Rimini,Ascoli,0:0,2:0,2,0,2,H,58,"58,80"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-02-09,16:30,2025-02-09T16:30:00Z,Sestri Levante,Pianese,1:0,2:3,2,3,5,A,23,"23,53,84,90,95"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-02-09,14:00,2025-02-09T14:00:00Z,Torres,Gubbio,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2024-2025,2025-02-09,16:30,2025-02-09T16:30:00Z,Pineto,Legnago Salus,1:0,1:0,1,0,1,H,11,11
+italy3b,Serie C - Group B,Italy,2024-2025,2025-02-09,14:00,2025-02-09T14:00:00Z,Entella,Spal,2:0,2:1,2,1,3,H,5,"5,8,91"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-02-09,18:30,2025-02-09T18:30:00Z,Carpi,Pescara,1:1,1:2,1,2,3,A,19,"19,34,61"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-02-09,16:30,2025-02-09T16:30:00Z,Campobasso,Pontedera,0:1,0:2,0,2,2,A,30,"30,95"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-02-10,19:30,2025-02-10T19:30:00Z,Ternana,Arezzo,2:1,3:1,3,1,4,H,23,"23,28,31,71"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-02-14,19:30,2025-02-14T19:30:00Z,Gubbio,Pineto,1:1,2:1,2,1,3,H,2,"2,25,70"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-02-15,16:30,2025-02-15T16:30:00Z,Vis Pesaro,Sestri Levante,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2024-2025,2025-02-15,14:00,2025-02-15T14:00:00Z,Pianese,AC Milan U23,1:0,1:0,1,0,1,H,36,36
+italy3b,Serie C - Group B,Italy,2024-2025,2025-02-15,16:30,2025-02-15T16:30:00Z,Pontedera,Carpi,0:1,0:2,0,2,2,A,16,"16,74"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-02-16,18:30,2025-02-16T18:30:00Z,Campobasso,Ternana,0:0,1:0,1,0,1,H,61,61
+italy3b,Serie C - Group B,Italy,2024-2025,2025-02-16,14:00,2025-02-16T14:00:00Z,Legnago Salus,Entella,0:0,1:1,1,1,2,D,80,"80,84"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-02-16,16:30,2025-02-16T16:30:00Z,Spal,Rimini,0:1,0:3,0,3,3,A,22,"22,52,80"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-02-16,14:00,2025-02-16T14:00:00Z,Arezzo,Torres,0:1,0:1,0,1,1,A,47,47
+italy3b,Serie C - Group B,Italy,2024-2025,2025-02-17,19:30,2025-02-17T19:30:00Z,Lucchese,Perugia,0:1,2:1,2,1,3,H,4,"4,51,70"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-02-17,19:30,2025-02-17T19:30:00Z,Pescara,Ascoli,1:0,1:2,1,2,3,A,26,"26,52,91"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-02-21,19:30,2025-02-21T19:30:00Z,Pineto,Vis Pesaro,1:1,1:1,1,1,2,D,43,"43,47"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-02-22,14:00,2025-02-22T14:00:00Z,Gubbio,Legnago Salus,0:0,0:3,0,3,3,A,68,"68,86,88"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-02-22,14:00,2025-02-22T14:00:00Z,Carpi,Pianese,0:0,0:1,0,1,1,A,74,74
+italy3b,Serie C - Group B,Italy,2024-2025,2025-02-22,14:00,2025-02-22T14:00:00Z,Spal,Campobasso,0:2,1:2,1,2,3,A,4,"4,47,91"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-02-23,11:30,2025-02-23T11:30:00Z,AC Milan U23,Pescara,1:1,2:3,2,3,5,A,6,"6,18,56,70,87"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-02-23,16:30,2025-02-23T16:30:00Z,Sestri Levante,Lucchese,1:1,1:1,1,1,2,D,16,"16,35"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-02-23,14:00,2025-02-23T14:00:00Z,Torres,Pontedera,1:0,1:0,1,0,1,H,43,43
+italy3b,Serie C - Group B,Italy,2024-2025,2025-02-23,16:30,2025-02-23T16:30:00Z,Entella,Perugia,0:0,1:0,1,0,1,H,93,93
+italy3b,Serie C - Group B,Italy,2024-2025,2025-02-23,14:00,2025-02-23T14:00:00Z,Ascoli,Ternana,0:3,0:3,0,3,3,A,13,"13,17,49"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-02-24,19:30,2025-02-24T19:30:00Z,Rimini,Arezzo,0:1,0:2,0,2,2,A,37,"37,55"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-03-01,14:00,2025-03-01T14:00:00Z,Lucchese,Carpi,1:1,2:2,2,2,4,D,34,"34,42,58,68"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-03-01,16:30,2025-03-01T16:30:00Z,Arezzo,Sestri Levante,0:0,1:0,1,0,1,H,89,89
+italy3b,Serie C - Group B,Italy,2024-2025,2025-03-01,16:30,2025-03-01T16:30:00Z,Pontedera,Gubbio,2:0,2:1,2,1,3,H,16,"16,20,92"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-03-01,14:00,2025-03-01T14:00:00Z,Vis Pesaro,Entella,0:1,0:1,0,1,1,A,49,49
+italy3b,Serie C - Group B,Italy,2024-2025,2025-03-01,16:30,2025-03-01T16:30:00Z,Pescara,Spal,1:0,1:1,1,1,2,D,29,"29,51"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-03-02,14:00,2025-03-02T14:00:00Z,Pianese,Rimini,0:1,0:1,0,1,1,A,3,3
+italy3b,Serie C - Group B,Italy,2024-2025,2025-03-02,16:30,2025-03-02T16:30:00Z,Campobasso,Pineto,1:2,1:3,1,3,4,A,12,"12,25,32,89"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-03-02,14:00,2025-03-02T14:00:00Z,Ternana,Torres,2:1,3:1,3,1,4,H,2,"2,15,37,56"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-03-02,14:00,2025-03-02T14:00:00Z,Legnago Salus,AC Milan U23,1:1,2:1,2,1,3,H,18,"18,47,91"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-03-03,19:30,2025-03-03T19:30:00Z,Perugia,Ascoli,1:1,2:1,2,1,3,H,8,"8,23,91"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-03-07,19:30,2025-03-07T19:30:00Z,Entella,Pontedera,3:0,3:1,3,1,4,H,8,"8,14,27,86"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-03-07,19:30,2025-03-07T19:30:00Z,Pescara,Lucchese,0:0,4:1,4,1,5,H,57,"57,58,63,71,74"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-03-07,19:30,2025-03-07T19:30:00Z,Carpi,Vis Pesaro,0:0,2:1,2,1,3,H,49,"49,67,83"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-03-07,19:30,2025-03-07T19:30:00Z,Gubbio,Pianese,1:0,1:0,1,0,1,H,22,22
+italy3b,Serie C - Group B,Italy,2024-2025,2025-03-07,19:30,2025-03-07T19:30:00Z,Spal,Arezzo,0:2,0:2,0,2,2,A,19,"19,27"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-03-08,16:30,2025-03-08T16:30:00Z,Sestri Levante,Campobasso,1:0,2:0,2,0,2,H,42,"42,49"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-03-08,14:00,2025-03-08T14:00:00Z,Rimini,Ternana,0:1,0:1,0,1,1,A,10,10
+italy3b,Serie C - Group B,Italy,2024-2025,2025-03-08,16:30,2025-03-08T16:30:00Z,Ascoli,Pineto,0:0,0:1,0,1,1,A,52,52
+italy3b,Serie C - Group B,Italy,2024-2025,2025-03-08,14:00,2025-03-08T14:00:00Z,AC Milan U23,Perugia,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2024-2025,2025-03-08,14:00,2025-03-08T14:00:00Z,Torres,Legnago Salus,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2024-2025,2025-03-11,17:30,2025-03-11T17:30:00Z,Arezzo,Carpi,0:1,0:1,0,1,1,A,45,45
+italy3b,Serie C - Group B,Italy,2024-2025,2025-03-11,17:30,2025-03-11T17:30:00Z,Legnago Salus,Rimini,0:1,1:3,1,3,4,A,28,"28,65,77,91"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-03-11,19:45,2025-03-11T19:45:00Z,Lucchese,Entella,1:0,2:2,2,2,4,D,18,"18,56,79,94"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-03-11,17:30,2025-03-11T17:30:00Z,Perugia,Torres,1:0,1:0,1,0,1,H,28,28
+italy3b,Serie C - Group B,Italy,2024-2025,2025-03-11,17:30,2025-03-11T17:30:00Z,Pianese,Spal,0:0,0:1,0,1,1,A,75,75
+italy3b,Serie C - Group B,Italy,2024-2025,2025-03-11,17:30,2025-03-11T17:30:00Z,Pineto,AC Milan U23,0:1,2:1,2,1,3,H,25,"25,47,73"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-03-11,17:30,2025-03-11T17:30:00Z,Pontedera,Pescara,0:1,0:3,0,3,3,A,31,"31,71,77"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-03-11,19:45,2025-03-11T19:45:00Z,Vis Pesaro,Gubbio,1:1,1:1,1,1,2,D,1,"1,35"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-03-11,19:45,2025-03-11T19:45:00Z,Campobasso,Ascoli,0:0,2:0,2,0,2,H,76,"76,90"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-03-11,19:45,2025-03-11T19:45:00Z,Ternana,Sestri Levante,1:0,1:0,1,0,1,H,27,27
+italy3b,Serie C - Group B,Italy,2024-2025,2025-03-15,14:00,2025-03-15T14:00:00Z,Lucchese,Campobasso,0:0,2:0,2,0,2,H,80,"80,83"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-03-15,16:30,2025-03-15T16:30:00Z,Perugia,Legnago Salus,2:0,2:1,2,1,3,H,25,"25,45,47"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-03-15,14:00,2025-03-15T14:00:00Z,Ascoli,Arezzo,0:0,1:0,1,0,1,H,52,52
+italy3b,Serie C - Group B,Italy,2024-2025,2025-03-15,14:00,2025-03-15T14:00:00Z,Carpi,Pineto,1:1,1:1,1,1,2,D,10,"10,42"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-03-15,14:00,2025-03-15T14:00:00Z,Pescara,Vis Pesaro,1:1,2:2,2,2,4,D,14,"14,24,58,79"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-03-15,14:00,2025-03-15T14:00:00Z,Rimini,Gubbio,0:0,0:1,0,1,1,A,73,73
+italy3b,Serie C - Group B,Italy,2024-2025,2025-03-15,14:00,2025-03-15T14:00:00Z,AC Milan U23,Pontedera,0:0,1:1,1,1,2,D,73,"73,82"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-03-16,14:00,2025-03-16T14:00:00Z,Pianese,Torres,1:1,2:1,2,1,3,H,2,"2,4,69"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-03-17,19:30,2025-03-17T19:30:00Z,Spal,Ternana,0:1,0:3,0,3,3,A,3,"3,58,87"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-03-17,19:30,2025-03-17T19:30:00Z,Entella,Sestri Levante,0:0,4:0,4,0,4,H,48,"48,55,90,92"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-03-22,16:30,2025-03-22T16:30:00Z,Pontedera,Ascoli,0:0,1:1,1,1,2,D,53,"53,83"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-03-22,14:00,2025-03-22T14:00:00Z,Vis Pesaro,Pianese,0:0,2:0,2,0,2,H,90,"90,94"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-03-22,16:30,2025-03-22T16:30:00Z,Legnago Salus,Lucchese,0:1,1:1,1,1,2,D,13,"13,65"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-03-22,14:00,2025-03-22T14:00:00Z,Campobasso,Carpi,0:1,2:1,2,1,3,H,19,"19,79,88"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-03-22,14:00,2025-03-22T14:00:00Z,Torres,Rimini,0:0,2:0,2,0,2,H,50,"50,52"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-03-22,18:30,2025-03-22T18:30:00Z,Arezzo,AC Milan U23,0:0,1:0,1,0,1,H,74,74
+italy3b,Serie C - Group B,Italy,2024-2025,2025-03-23,14:00,2025-03-23T14:00:00Z,Sestri Levante,Pescara,2:1,3:1,3,1,4,H,18,"18,19,44,51"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-03-23,16:30,2025-03-23T16:30:00Z,Pineto,Spal,2:0,3:2,3,2,5,H,6,"6,18,77,78,81"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-03-23,14:00,2025-03-23T14:00:00Z,Ternana,Perugia,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2024-2025,2025-03-23,14:00,2025-03-23T14:00:00Z,Gubbio,Entella,0:2,0:2,0,2,2,A,12,"12,45"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-03-28,19:30,2025-03-28T19:30:00Z,Pianese,Pontedera,0:1,0:3,0,3,3,A,17,"17,61,81"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-03-28,19:30,2025-03-28T19:30:00Z,Perugia,Pineto,0:0,3:0,3,0,3,H,78,"78,81,91"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-03-29,16:30,2025-03-29T16:30:00Z,Carpi,Gubbio,0:0,0:2,0,2,2,A,70,"70,93"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-03-29,14:00,2025-03-29T14:00:00Z,AC Milan U23,Campobasso,2:0,3:2,3,2,5,H,23,"23,45,55,92,95"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-03-30,13:00,2025-03-30T13:00:00Z,Lucchese,Ternana,3:1,4:1,4,1,5,H,2,"2,12,26,37,73"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-03-30,13:00,2025-03-30T13:00:00Z,Rimini,Sestri Levante,2:0,4:2,4,2,6,H,5,"5,7,64,67,77,81"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-03-30,13:00,2025-03-30T13:00:00Z,Ascoli,Vis Pesaro,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2024-2025,2025-03-30,15:30,2025-03-30T15:30:00Z,Spal,Legnago Salus,0:1,1:1,1,1,2,D,37,"37,69"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-03-31,18:30,2025-03-31T18:30:00Z,Entella,Torres,1:1,1:1,1,1,2,D,28,"28,43"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-04-04,18:30,2025-04-04T18:30:00Z,Legnago Salus,Pianese,0:1,0:2,0,2,2,A,36,"36,56"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-04-04,18:30,2025-04-04T18:30:00Z,Pineto,Pescara,0:0,1:0,1,0,1,H,81,81
+italy3b,Serie C - Group B,Italy,2024-2025,2025-04-05,15:30,2025-04-05T15:30:00Z,Pontedera,Lucchese,3:0,4:1,4,1,5,H,6,"6,14,43,54,83"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-04-05,18:30,2025-04-05T18:30:00Z,Arezzo,Perugia,1:0,2:0,2,0,2,H,38,"38,48"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-04-05,15:30,2025-04-05T15:30:00Z,Gubbio,Ascoli,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2024-2025,2025-04-05,13:00,2025-04-05T13:00:00Z,Vis Pesaro,Rimini,1:0,1:2,1,2,3,A,38,"38,50,54"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-04-05,13:30,2025-04-05T13:30:00Z,Sestri Levante,AC Milan U23,1:0,1:2,1,2,3,A,6,"6,68,84"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-04-06,10:30,2025-04-06T10:30:00Z,Torres,Spal,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2024-2025,2025-04-06,13:00,2025-04-06T13:00:00Z,Campobasso,Entella,0:2,0:2,0,2,2,A,18,"18,27"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-04-06,13:00,2025-04-06T13:00:00Z,Ternana,Carpi,0:0,0:1,0,1,1,A,88,88
+italy3b,Serie C - Group B,Italy,2024-2025,2025-04-09,16:00,2025-04-09T16:00:00Z,Pescara,Arezzo,0:0,0:1,0,1,1,A,93,93
+italy3b,Serie C - Group B,Italy,2024-2025,2025-04-12,15:30,2025-04-12T15:30:00Z,Spal,Pontedera,1:1,1:1,1,1,2,D,35,"35,37"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-04-12,15:30,2025-04-12T15:30:00Z,Perugia,Sestri Levante,0:1,2:2,2,2,4,D,31,"31,72,74,81"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-04-12,13:00,2025-04-12T13:00:00Z,Pianese,Pineto,2:0,4:0,4,0,4,H,2,"2,18,64,79"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-04-13,13:00,2025-04-13T13:00:00Z,Entella,Arezzo,1:0,2:1,2,1,3,H,22,"22,61,90"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-04-13,10:30,2025-04-13T10:30:00Z,AC Milan U23,Ternana,1:0,1:0,1,0,1,H,46,46
+italy3b,Serie C - Group B,Italy,2024-2025,2025-04-13,15:30,2025-04-13T15:30:00Z,Rimini,Campobasso,0:0,1:1,1,1,2,D,70,"70,74"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-04-13,13:00,2025-04-13T13:00:00Z,Ascoli,Torres,0:0,1:2,1,2,3,A,52,"52,58,95"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-04-13,13:00,2025-04-13T13:00:00Z,Lucchese,Vis Pesaro,0:0,1:0,1,0,1,H,52,52
+italy3b,Serie C - Group B,Italy,2024-2025,2025-04-13,13:00,2025-04-13T13:00:00Z,Pescara,Gubbio,2:0,2:0,2,0,2,H,38,"38,44"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-04-14,18:30,2025-04-14T18:30:00Z,Carpi,Legnago Salus,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2024-2025,2025-04-23,16:00,2025-04-23T16:00:00Z,Sestri Levante,Ascoli,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2024-2025,2025-04-23,16:00,2025-04-23T16:00:00Z,Pontedera,Rimini,1:0,3:0,3,0,3,H,19,"19,53,78"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-04-23,16:00,2025-04-23T16:00:00Z,Torres,Carpi,0:0,4:2,4,2,6,H,58,"58,61,64,77,83,89"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-04-23,16:00,2025-04-23T16:00:00Z,Pineto,Entella,1:0,2:2,2,2,4,D,46,"46,53,76,82"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-04-23,16:00,2025-04-23T16:00:00Z,Gubbio,AC Milan U23,2:1,3:2,3,2,5,H,8,"8,22,30,50,79"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-04-23,16:00,2025-04-23T16:00:00Z,Campobasso,Perugia,0:0,2:1,2,1,3,H,54,"54,78,86"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-04-23,16:00,2025-04-23T16:00:00Z,Arezzo,Lucchese,1:1,4:1,4,1,5,H,28,"28,40,65,70,76"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-04-23,16:00,2025-04-23T16:00:00Z,Legnago Salus,Pescara,0:1,1:3,1,3,4,A,15,"15,84,86,88"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-04-23,16:00,2025-04-23T16:00:00Z,Vis Pesaro,Spal,1:0,1:1,1,1,2,D,3,"3,92"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-04-23,16:00,2025-04-23T16:00:00Z,Ternana,Pianese,0:0,2:0,2,0,2,H,52,"52,84"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-04-27,14:30,2025-04-27T14:30:00Z,Rimini,Pineto,1:1,1:1,1,1,2,D,8,"8,21"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-04-27,14:30,2025-04-27T14:30:00Z,Entella,Ternana,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2024-2025,2025-04-27,14:30,2025-04-27T14:30:00Z,Lucchese,Torres,2:2,3:2,3,2,5,H,11,"11,25,28,40,58"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-04-27,14:30,2025-04-27T14:30:00Z,Ascoli,Legnago Salus,1:1,1:2,1,2,3,A,8,"8,12,61"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-04-27,14:30,2025-04-27T14:30:00Z,AC Milan U23,Vis Pesaro,0:0,1:1,1,1,2,D,49,"49,89"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-04-27,14:30,2025-04-27T14:30:00Z,Carpi,Sestri Levante,0:0,0:2,0,2,2,A,53,"53,80"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-04-27,14:30,2025-04-27T14:30:00Z,Perugia,Pontedera,1:0,3:0,3,0,3,H,7,"7,77,80"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-04-27,14:30,2025-04-27T14:30:00Z,Spal,Gubbio,1:0,3:0,3,0,3,H,31,"31,47,63"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-04-27,14:30,2025-04-27T14:30:00Z,Pianese,Arezzo,2:2,2:3,2,3,5,A,18,"18,28,34,45,93"
+italy3b,Serie C - Group B,Italy,2024-2025,2025-04-27,14:30,2025-04-27T14:30:00Z,Pescara,Campobasso,3:0,3:0,3,0,3,H,5,"5,18,40"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-08-22,19:15,2025-08-22T19:15:00Z,Livorno,Ternana,0:0,1:0,1,0,1,H,49,49
+italy3b,Serie C - Group B,Italy,2025-2026,2025-08-22,19:15,2025-08-22T19:15:00Z,Perugia,Guidonia,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2025-2026,2025-08-22,19:15,2025-08-22T19:15:00Z,Arezzo,Forli,0:0,1:0,1,0,1,H,50,50
+italy3b,Serie C - Group B,Italy,2025-2026,2025-08-22,19:15,2025-08-22T19:15:00Z,Pineto,Vis Pesaro,1:1,1:1,1,1,2,D,8,"8,17"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-08-22,19:15,2025-08-22T19:15:00Z,Sambenedettese,Bra,1:0,1:0,1,0,1,H,36,36
+italy3b,Serie C - Group B,Italy,2025-2026,2025-08-23,16:00,2025-08-23T16:00:00Z,Ascoli,Pianese,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2025-2026,2025-08-23,19:00,2025-08-23T19:00:00Z,Rimini,Gubbio,0:0,0:1,0,1,1,A,52,52
+italy3b,Serie C - Group B,Italy,2025-2026,2025-08-23,19:00,2025-08-23T19:00:00Z,Ravenna,Campobasso,3:1,3:2,3,2,5,H,2,"2,14,35,47,93"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-08-23,15:30,2025-08-23T15:30:00Z,Torres,Pontedera,1:0,1:0,1,0,1,H,30,30
+italy3b,Serie C - Group B,Italy,2025-2026,2025-08-23,16:00,2025-08-23T16:00:00Z,Carpi,Juventus U23,0:0,1:1,1,1,2,D,77,"77,95"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-08-29,19:00,2025-08-29T19:00:00Z,Vis Pesaro,Rimini,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2025-2026,2025-08-29,19:00,2025-08-29T19:00:00Z,Pontedera,Arezzo,0:2,0:3,0,3,3,A,8,"8,30,88"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-08-30,16:00,2025-08-30T16:00:00Z,Campobasso,Torres,1:0,2:1,2,1,3,H,22,"22,65,81"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-08-30,19:00,2025-08-30T19:00:00Z,Gubbio,Sambenedettese,1:1,1:1,1,1,2,D,19,"19,45"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-08-30,16:00,2025-08-30T16:00:00Z,Bra,Perugia,1:0,2:2,2,2,4,D,46,"46,48,67,102"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-08-30,19:00,2025-08-30T19:00:00Z,Juventus U23,Livorno,0:0,2:1,2,1,3,H,70,"70,89,94"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-08-31,16:00,2025-08-31T16:00:00Z,Pianese,Carpi,0:1,0:1,0,1,1,A,44,44
+italy3b,Serie C - Group B,Italy,2025-2026,2025-08-31,19:00,2025-08-31T19:00:00Z,Ternana,Ascoli,0:2,0:2,0,2,2,A,7,"7,45"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-09-01,18:30,2025-09-01T18:30:00Z,Forli,Ravenna,0:0,1:0,1,0,1,H,49,49
+italy3b,Serie C - Group B,Italy,2025-2026,2025-09-01,19:00,2025-09-01T19:00:00Z,Guidonia,Pineto,0:1,0:2,0,2,2,A,3,"3,51"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-09-06,15:30,2025-09-06T15:30:00Z,Carpi,Campobasso,0:0,2:2,2,2,4,D,46,"46,69,77,80"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-09-06,15:30,2025-09-06T15:30:00Z,Torres,Pianese,0:0,0:2,0,2,2,A,47,"47,83"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-09-06,15:30,2025-09-06T15:30:00Z,Ascoli,Juventus U23,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2025-2026,2025-09-06,13:00,2025-09-06T13:00:00Z,Gubbio,Perugia,1:1,1:1,1,1,2,D,3,"3,34"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-09-06,15:30,2025-09-06T15:30:00Z,Arezzo,Vis Pesaro,0:0,1:0,1,0,1,H,80,80
+italy3b,Serie C - Group B,Italy,2025-2026,2025-09-07,15:30,2025-09-07T15:30:00Z,Ravenna,Bra,0:0,3:1,3,1,4,H,60,"60,82,89,96"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-09-07,18:30,2025-09-07T18:30:00Z,Rimini,Ternana,1:3,1:4,1,4,5,A,5,"5,30,47,50,58"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-09-07,18:30,2025-09-07T18:30:00Z,Sambenedettese,Forli,0:0,1:2,1,2,3,A,55,"55,77,84"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-09-07,18:30,2025-09-07T18:30:00Z,Livorno,Guidonia,0:0,0:1,0,1,1,A,64,64
+italy3b,Serie C - Group B,Italy,2025-2026,2025-09-07,15:30,2025-09-07T15:30:00Z,Pineto,Pontedera,0:0,1:1,1,1,2,D,62,"62,85"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-09-13,13:00,2025-09-13T13:00:00Z,Pianese,Sambenedettese,1:1,1:1,1,1,2,D,36,"36,49"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-09-13,15:30,2025-09-13T15:30:00Z,Campobasso,Pineto,0:1,0:1,0,1,1,A,48,48
+italy3b,Serie C - Group B,Italy,2025-2026,2025-09-13,13:00,2025-09-13T13:00:00Z,Guidonia,Ravenna,1:0,1:2,1,2,3,A,23,"23,66,76"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-09-13,15:30,2025-09-13T15:30:00Z,Forli,Gubbio,0:0,0:1,0,1,1,A,54,54
+italy3b,Serie C - Group B,Italy,2025-2026,2025-09-13,15:30,2025-09-13T15:30:00Z,Pontedera,Rimini,0:0,2:1,2,1,3,H,71,"71,89,94"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-09-14,18:30,2025-09-14T18:30:00Z,Ternana,Carpi,1:0,2:0,2,0,2,H,4,"4,63"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-09-14,10:30,2025-09-14T10:30:00Z,Juventus U23,Arezzo,2:1,2:3,2,3,5,A,2,"2,26,35,65,96"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-09-14,13:00,2025-09-14T13:00:00Z,Perugia,Ascoli,0:0,0:2,0,2,2,A,76,"76,85"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-09-14,13:00,2025-09-14T13:00:00Z,Bra,Torres,1:0,1:1,1,1,2,D,36,"36,74"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-09-14,15:30,2025-09-14T15:30:00Z,Vis Pesaro,Livorno,2:0,3:0,3,0,3,H,2,"2,31,87"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-09-19,18:30,2025-09-19T18:30:00Z,Rimini,Forli,1:0,1:0,1,0,1,H,27,27
+italy3b,Serie C - Group B,Italy,2025-2026,2025-09-19,18:30,2025-09-19T18:30:00Z,Ravenna,Perugia,1:2,3:2,3,2,5,H,6,"6,41,44,61,63"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-09-19,18:30,2025-09-19T18:30:00Z,Arezzo,Guidonia,0:1,0:1,0,1,1,A,22,22
+italy3b,Serie C - Group B,Italy,2025-2026,2025-09-19,18:30,2025-09-19T18:30:00Z,Pontedera,Campobasso,0:3,0:4,0,4,4,A,6,"6,9,30,68"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-09-20,13:00,2025-09-20T13:00:00Z,Pineto,Juventus U23,1:2,2:3,2,3,5,A,10,"10,33,35,58,82"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-09-20,13:00,2025-09-20T13:00:00Z,Torres,Ternana,1:0,1:1,1,1,2,D,43,"43,61"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-09-20,13:00,2025-09-20T13:00:00Z,Gubbio,Bra,0:0,1:0,1,0,1,H,57,57
+italy3b,Serie C - Group B,Italy,2025-2026,2025-09-20,13:00,2025-09-20T13:00:00Z,Sambenedettese,Carpi,0:0,0:1,0,1,1,A,72,72
+italy3b,Serie C - Group B,Italy,2025-2026,2025-09-20,13:00,2025-09-20T13:00:00Z,Livorno,Ascoli,0:3,0:3,0,3,3,A,5,"5,7,38"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-09-20,13:00,2025-09-20T13:00:00Z,Vis Pesaro,Pianese,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2025-2026,2025-09-23,18:45,2025-09-23T18:45:00Z,Carpi,Ravenna,0:1,1:2,1,2,3,A,15,"15,73,87"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-09-23,16:30,2025-09-23T16:30:00Z,Campobasso,Gubbio,1:0,2:0,2,0,2,H,28,"28,100"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-09-23,16:30,2025-09-23T16:30:00Z,Ternana,Pontedera,1:0,2:1,2,1,3,H,39,"39,65,83"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-09-23,16:30,2025-09-23T16:30:00Z,Pianese,Arezzo,2:0,2:4,2,4,6,A,5,"5,11,60,75,90,95"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-09-23,16:30,2025-09-23T16:30:00Z,Juventus U23,Torres,0:0,2:1,2,1,3,H,48,"48,72,91"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-09-23,18:45,2025-09-23T18:45:00Z,Ascoli,Pineto,1:0,3:0,3,0,3,H,33,"33,50,89"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-09-23,18:45,2025-09-23T18:45:00Z,Bra,Livorno,0:1,0:1,0,1,1,A,21,21
+italy3b,Serie C - Group B,Italy,2025-2026,2025-09-23,16:30,2025-09-23T16:30:00Z,Forli,Vis Pesaro,0:0,3:1,3,1,4,H,54,"54,61,93,95"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-09-23,18:45,2025-09-23T18:45:00Z,Perugia,Sambenedettese,0:0,1:2,1,2,3,A,70,"70,77,84"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-09-23,16:30,2025-09-23T16:30:00Z,Guidonia,Rimini,0:0,1:0,1,0,1,H,96,96
+italy3b,Serie C - Group B,Italy,2025-2026,2025-09-27,15:30,2025-09-27T15:30:00Z,Arezzo,Carpi,1:1,3:1,3,1,4,H,11,"11,23,50,95"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-09-27,15:30,2025-09-27T15:30:00Z,Vis Pesaro,Gubbio,1:0,1:1,1,1,2,D,34,"34,57"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-09-27,13:00,2025-09-27T13:00:00Z,Sambenedettese,Juventus U23,2:1,4:2,4,2,6,H,12,"12,16,28,58,73,96"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-09-27,13:00,2025-09-27T13:00:00Z,Ravenna,Ternana,0:0,1:0,1,0,1,H,71,71
+italy3b,Serie C - Group B,Italy,2025-2026,2025-09-27,15:30,2025-09-27T15:30:00Z,Perugia,Pianese,0:0,0:1,0,1,1,A,53,53
+italy3b,Serie C - Group B,Italy,2025-2026,2025-09-27,13:00,2025-09-27T13:00:00Z,Livorno,Campobasso,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2025-2026,2025-09-27,15:30,2025-09-27T15:30:00Z,Pontedera,Forli,0:0,2:1,2,1,3,H,62,"62,87,95"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-09-27,15:30,2025-09-27T15:30:00Z,Pineto,Rimini,0:2,1:2,1,2,3,A,6,"6,13,63"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-09-27,13:00,2025-09-27T13:00:00Z,Bra,Guidonia,0:0,2:1,2,1,3,H,55,"55,92,96"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-09-27,13:00,2025-09-27T13:00:00Z,Torres,Ascoli,0:0,0:1,0,1,1,A,49,49
+italy3b,Serie C - Group B,Italy,2025-2026,2025-10-03,18:30,2025-10-03T18:30:00Z,Rimini,Arezzo,0:0,0:1,0,1,1,A,69,69
+italy3b,Serie C - Group B,Italy,2025-2026,2025-10-03,18:30,2025-10-03T18:30:00Z,Pianese,Livorno,1:1,2:1,2,1,3,H,34,"34,48,48"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-10-04,12:30,2025-10-04T12:30:00Z,Torres,Sambenedettese,0:2,0:2,0,2,2,A,1,"1,42"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-10-04,12:30,2025-10-04T12:30:00Z,Ternana,Pineto,1:1,2:1,2,1,3,H,2,"2,30,67"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-10-04,12:30,2025-10-04T12:30:00Z,Ascoli,Bra,2:0,4:1,4,1,5,H,32,"32,46,53,59,94"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-10-04,15:30,2025-10-04T15:30:00Z,Campobasso,Vis Pesaro,2:1,2:2,2,2,4,D,1,"1,7,23,52"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-10-05,15:30,2025-10-05T15:30:00Z,Forli,Guidonia,0:0,1:0,1,0,1,H,72,72
+italy3b,Serie C - Group B,Italy,2025-2026,2025-10-05,15:30,2025-10-05T15:30:00Z,Carpi,Perugia,2:0,2:0,2,0,2,H,24,"24,35"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-10-05,18:30,2025-10-05T18:30:00Z,Gubbio,Pontedera,0:1,1:1,1,1,2,D,40,"40,72"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-10-05,10:30,2025-10-05T10:30:00Z,Juventus U23,Ravenna,0:1,2:4,2,4,6,A,40,"40,53,62,64,81,101"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-10-10,18:30,2025-10-10T18:30:00Z,Arezzo,Gubbio,1:0,1:0,1,0,1,H,4,4
+italy3b,Serie C - Group B,Italy,2025-2026,2025-10-10,18:30,2025-10-10T18:30:00Z,Bra,Carpi,0:2,1:3,1,3,4,A,6,"6,41,53,71"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-10-11,12:30,2025-10-11T12:30:00Z,Perugia,Rimini,0:1,0:1,0,1,1,A,26,26
+italy3b,Serie C - Group B,Italy,2025-2026,2025-10-11,15:30,2025-10-11T15:30:00Z,Guidonia,Pianese,0:0,1:0,1,0,1,H,82,82
+italy3b,Serie C - Group B,Italy,2025-2026,2025-10-11,15:30,2025-10-11T15:30:00Z,Pineto,Livorno,2:0,3:0,3,0,3,H,5,"5,47,73"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-10-11,15:30,2025-10-11T15:30:00Z,Forli,Ternana,0:0,1:1,1,1,2,D,49,"49,59"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-10-12,15:30,2025-10-12T15:30:00Z,Ascoli,Pontedera,2:0,5:0,5,0,5,H,31,"31,36,53,65,84"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-10-12,18:30,2025-10-12T18:30:00Z,Sambenedettese,Ravenna,0:1,0:1,0,1,1,A,22,22
+italy3b,Serie C - Group B,Italy,2025-2026,2025-10-12,10:30,2025-10-12T10:30:00Z,Vis Pesaro,Torres,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2025-2026,2025-10-17,18:30,2025-10-17T18:30:00Z,Torres,Forli,0:1,0:2,0,2,2,A,32,"32,81"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-10-18,15:30,2025-10-18T15:30:00Z,Pianese,Bra,2:2,2:2,2,2,4,D,4,"4,18,38,45"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-10-18,15:30,2025-10-18T15:30:00Z,Gubbio,Guidonia,0:0,0:2,0,2,2,A,75,"75,81"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-10-18,12:30,2025-10-18T12:30:00Z,Livorno,Sambenedettese,0:0,2:1,2,1,3,H,61,"61,76,88"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-10-19,12:30,2025-10-19T12:30:00Z,Rimini,Juventus U23,0:0,0:2,0,2,2,A,49,"49,94"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-10-19,10:30,2025-10-19T10:30:00Z,Campobasso,Ternana,0:0,0:1,0,1,1,A,77,77
+italy3b,Serie C - Group B,Italy,2025-2026,2025-10-19,15:30,2025-10-19T15:30:00Z,Pineto,Perugia,2:0,3:0,3,0,3,H,3,"3,27,98"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-10-19,12:30,2025-10-19T12:30:00Z,Ravenna,Arezzo,0:0,0:3,0,3,3,A,48,"48,87,95"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-10-20,18:30,2025-10-20T18:30:00Z,Carpi,Ascoli,0:0,1:1,1,1,2,D,80,"80,88"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-10-20,18:30,2025-10-20T18:30:00Z,Pontedera,Vis Pesaro,0:1,0:2,0,2,2,A,11,"11,53"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-10-22,12:30,2025-10-22T12:30:00Z,Juventus U23,Campobasso,0:0,0:1,0,1,1,A,95,95
+italy3b,Serie C - Group B,Italy,2025-2026,2025-10-25,12:30,2025-10-25T12:30:00Z,Guidonia,Torres,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2025-2026,2025-10-25,18:30,2025-10-25T18:30:00Z,Forli,Pineto,0:1,1:1,1,1,2,D,13,"13,91"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-10-25,15:30,2025-10-25T15:30:00Z,Campobasso,Rimini,0:1,1:1,1,1,2,D,32,"32,62"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-10-25,15:30,2025-10-25T15:30:00Z,Carpi,Gubbio,0:2,0:3,0,3,3,A,6,"6,14,67"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-10-25,12:30,2025-10-25T12:30:00Z,Juventus U23,Pontedera,0:1,0:1,0,1,1,A,38,38
+italy3b,Serie C - Group B,Italy,2025-2026,2025-10-25,12:30,2025-10-25T12:30:00Z,Ternana,Arezzo,1:0,1:1,1,1,2,D,37,"37,70"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-10-26,13:30,2025-10-26T13:30:00Z,Ascoli,Sambenedettese,1:0,1:0,1,0,1,H,40,40
+italy3b,Serie C - Group B,Italy,2025-2026,2025-10-26,16:30,2025-10-26T16:30:00Z,Pianese,Ravenna,0:0,0:1,0,1,1,A,97,97
+italy3b,Serie C - Group B,Italy,2025-2026,2025-10-26,13:30,2025-10-26T13:30:00Z,Bra,Vis Pesaro,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2025-2026,2025-10-27,19:30,2025-10-27T19:30:00Z,Perugia,Livorno,0:0,2:0,2,0,2,H,54,"54,70"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-11-01,13:30,2025-11-01T13:30:00Z,Arezzo,Campobasso,1:0,5:1,5,1,6,H,16,"16,53,61,66,76,89"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-11-01,13:30,2025-11-01T13:30:00Z,Pineto,Pianese,1:1,1:1,1,1,2,D,14,"14,26"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-11-01,16:30,2025-11-01T16:30:00Z,Rimini,Bra,0:2,1:2,1,2,3,A,37,"37,43,96"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-11-02,16:30,2025-11-02T16:30:00Z,Ravenna,Ascoli,0:0,1:0,1,0,1,H,88,88
+italy3b,Serie C - Group B,Italy,2025-2026,2025-11-02,13:30,2025-11-02T13:30:00Z,Torres,Carpi,0:0,0:1,0,1,1,A,73,73
+italy3b,Serie C - Group B,Italy,2025-2026,2025-11-02,16:30,2025-11-02T16:30:00Z,Sambenedettese,Guidonia,0:0,0:1,0,1,1,A,89,89
+italy3b,Serie C - Group B,Italy,2025-2026,2025-11-02,11:30,2025-11-02T11:30:00Z,Livorno,Forli,0:2,2:3,2,3,5,A,18,"18,23,56,72,88"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-11-02,16:30,2025-11-02T16:30:00Z,Pontedera,Perugia,1:1,2:2,2,2,4,D,34,"34,42,56,68"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-11-02,13:30,2025-11-02T13:30:00Z,Gubbio,Ternana,2:1,3:3,3,3,6,D,27,"27,34,37,54,90,101"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-11-03,19:30,2025-11-03T19:30:00Z,Vis Pesaro,Juventus U23,1:0,1:0,1,0,1,H,23,23
+italy3b,Serie C - Group B,Italy,2025-2026,2025-11-07,19:30,2025-11-07T19:30:00Z,Ascoli,Gubbio,1:1,1:1,1,1,2,D,4,"4,32"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-11-07,19:30,2025-11-07T19:30:00Z,Campobasso,Sambenedettese,0:0,1:1,1,1,2,D,79,"79,91"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-11-08,16:30,2025-11-08T16:30:00Z,Pianese,Rimini,0:0,1:0,1,0,1,H,66,66
+italy3b,Serie C - Group B,Italy,2025-2026,2025-11-08,16:30,2025-11-08T16:30:00Z,Guidonia,Pontedera,0:0,2:0,2,0,2,H,54,"54,90"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-11-08,16:30,2025-11-08T16:30:00Z,Ravenna,Torres,1:0,3:0,3,0,3,H,13,"13,60,72"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-11-08,13:30,2025-11-08T13:30:00Z,Bra,Pineto,0:0,1:2,1,2,3,A,64,"64,74,82"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-11-09,11:30,2025-11-09T11:30:00Z,Juventus U23,Forli,0:0,1:0,1,0,1,H,69,69
+italy3b,Serie C - Group B,Italy,2025-2026,2025-11-09,16:30,2025-11-09T16:30:00Z,Carpi,Livorno,1:0,2:0,2,0,2,H,39,"39,68"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-11-09,13:30,2025-11-09T13:30:00Z,Perugia,Arezzo,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2025-2026,2025-11-09,19:30,2025-11-09T19:30:00Z,Ternana,Vis Pesaro,0:0,1:1,1,1,2,D,48,"48,50"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-11-14,19:30,2025-11-14T19:30:00Z,Arezzo,Bra,1:0,2:1,2,1,3,H,8,"8,57,65"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-11-14,19:30,2025-11-14T19:30:00Z,Forli,Campobasso,2:0,2:3,2,3,5,A,28,"28,44,51,72,80"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-11-15,13:30,2025-11-15T13:30:00Z,Pineto,Carpi,1:0,1:0,1,0,1,H,17,17
+italy3b,Serie C - Group B,Italy,2025-2026,2025-11-15,16:30,2025-11-15T16:30:00Z,Torres,Perugia,1:0,1:1,1,1,2,D,41,"41,55"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-11-15,16:30,2025-11-15T16:30:00Z,Rimini,Ascoli,0:2,0:2,0,2,2,A,36,"36,38"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-11-15,16:30,2025-11-15T16:30:00Z,Vis Pesaro,Guidonia,0:1,2:1,2,1,3,H,29,"29,52,61"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-11-15,19:30,2025-11-15T19:30:00Z,Sambenedettese,Ternana,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2025-2026,2025-11-16,13:30,2025-11-16T13:30:00Z,Livorno,Ravenna,1:0,1:1,1,1,2,D,24,"24,82"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-11-16,16:30,2025-11-16T16:30:00Z,Pontedera,Pianese,1:0,2:0,2,0,2,H,40,"40,69"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-11-21,19:30,2025-11-21T19:30:00Z,Bra,Pontedera,1:0,2:0,2,0,2,H,9,"9,91"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-11-22,16:30,2025-11-22T16:30:00Z,Pianese,Forli,2:0,3:2,3,2,5,H,32,"32,34,56,75,78"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-11-22,19:30,2025-11-22T19:30:00Z,Carpi,Rimini,2:1,2:1,2,1,3,H,6,"6,28,43"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-11-22,16:30,2025-11-22T16:30:00Z,Ravenna,Gubbio,1:1,1:1,1,1,2,D,1,"1,33"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-11-23,19:30,2025-11-23T19:30:00Z,Sambenedettese,Pineto,0:0,1:1,1,1,2,D,55,"55,69"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-11-23,13:30,2025-11-23T13:30:00Z,Ternana,Juventus U23,0:0,1:0,1,0,1,H,68,68
+italy3b,Serie C - Group B,Italy,2025-2026,2025-11-23,13:30,2025-11-23T13:30:00Z,Ascoli,Arezzo,0:0,0:2,0,2,2,A,73,"73,84"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-11-23,16:30,2025-11-23T16:30:00Z,Guidonia,Campobasso,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2025-2026,2025-11-24,19:30,2025-11-24T19:30:00Z,Livorno,Torres,1:0,3:1,3,1,4,H,42,"42,52,65,88"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-11-24,19:30,2025-11-24T19:30:00Z,Perugia,Vis Pesaro,0:1,2:1,2,1,3,H,29,"29,75,84"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-11-26,14:00,2025-11-26T14:00:00Z,Gubbio,Juventus U23,1:0,1:1,1,1,2,D,49,"49,91"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-11-29,13:30,2025-11-29T13:30:00Z,Gubbio,Livorno,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2025-2026,2025-11-29,16:30,2025-11-29T16:30:00Z,Pineto,Ravenna,0:2,0:3,0,3,3,A,22,"22,39,67"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-11-29,13:30,2025-11-29T13:30:00Z,Forli,Bra,0:0,1:1,1,1,2,D,75,"75,84"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-11-30,16:30,2025-11-30T16:30:00Z,Ternana,Guidonia,1:2,1:2,1,2,3,A,10,"10,21,43"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-11-30,16:30,2025-11-30T16:30:00Z,Campobasso,Pianese,0:1,1:1,1,1,2,D,25,"25,99"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-11-30,11:30,2025-11-30T11:30:00Z,Juventus U23,Perugia,0:0,1:0,1,0,1,H,82,82
+italy3b,Serie C - Group B,Italy,2025-2026,2025-11-30,13:30,2025-11-30T13:30:00Z,Arezzo,Sambenedettese,0:0,1:0,1,0,1,H,61,61
+italy3b,Serie C - Group B,Italy,2025-2026,2025-11-30,16:30,2025-11-30T16:30:00Z,Pontedera,Carpi,0:0,0:1,0,1,1,A,96,96
+italy3b,Serie C - Group B,Italy,2025-2026,2025-12-01,19:30,2025-12-01T19:30:00Z,Vis Pesaro,Ascoli,1:0,1:1,1,1,2,D,35,"35,71"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-12-06,13:30,2025-12-06T13:30:00Z,Livorno,Arezzo,1:0,2:1,2,1,3,H,39,"39,59,104"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-12-06,16:30,2025-12-06T16:30:00Z,Bra,Campobasso,0:0,2:0,2,0,2,H,53,"53,67"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-12-06,13:30,2025-12-06T13:30:00Z,Pianese,Gubbio,0:0,1:0,1,0,1,H,60,60
+italy3b,Serie C - Group B,Italy,2025-2026,2025-12-07,16:30,2025-12-07T16:30:00Z,Ravenna,Pontedera,0:1,2:1,2,1,3,H,1,"1,94,102"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-12-07,13:30,2025-12-07T13:30:00Z,Perugia,Ternana,1:1,1:2,1,2,3,A,6,"6,19,63"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-12-07,13:30,2025-12-07T13:30:00Z,Torres,Pineto,0:1,1:1,1,1,2,D,39,"39,51"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-12-07,11:30,2025-12-07T11:30:00Z,Guidonia,Juventus U23,0:0,1:1,1,1,2,D,51,"51,83"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-12-08,13:30,2025-12-08T13:30:00Z,Ascoli,Forli,2:0,3:0,3,0,3,H,37,"37,45,52"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-12-08,13:30,2025-12-08T13:30:00Z,Carpi,Vis Pesaro,1:0,1:1,1,1,2,D,33,"33,82"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-12-12,19:30,2025-12-12T19:30:00Z,Juventus U23,Pianese,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2025-2026,2025-12-13,13:30,2025-12-13T13:30:00Z,Gubbio,Torres,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2025-2026,2025-12-13,16:30,2025-12-13T16:30:00Z,Forli,Carpi,2:1,4:2,4,2,6,H,12,"12,20,27,64,67,83"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-12-13,13:30,2025-12-13T13:30:00Z,Campobasso,Perugia,1:0,1:0,1,0,1,H,24,24
+italy3b,Serie C - Group B,Italy,2025-2026,2025-12-14,16:30,2025-12-14T16:30:00Z,Guidonia,Ascoli,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2025-2026,2025-12-14,13:30,2025-12-14T13:30:00Z,Pontedera,Sambenedettese,1:0,1:1,1,1,2,D,45,"45,56"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-12-14,13:30,2025-12-14T13:30:00Z,Ternana,Bra,1:0,2:0,2,0,2,H,46,"46,93"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-12-15,19:30,2025-12-15T19:30:00Z,Arezzo,Pineto,3:3,3:3,3,3,6,D,15,"15,19,25,35,47,52"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-12-15,19:30,2025-12-15T19:30:00Z,Vis Pesaro,Ravenna,1:0,1:0,1,0,1,H,39,39
+italy3b,Serie C - Group B,Italy,2025-2026,2025-12-20,16:30,2025-12-20T16:30:00Z,Sambenedettese,Vis Pesaro,0:0,0:2,0,2,2,A,74,"74,89"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-12-20,16:30,2025-12-20T16:30:00Z,Livorno,Pontedera,1:0,2:2,2,2,4,D,25,"25,61,75,79"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-12-20,16:30,2025-12-20T16:30:00Z,Pineto,Gubbio,1:0,1:0,1,0,1,H,39,39
+italy3b,Serie C - Group B,Italy,2025-2026,2025-12-20,13:30,2025-12-20T13:30:00Z,Torres,Arezzo,1:0,1:1,1,1,2,D,8,"8,72"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-12-20,13:30,2025-12-20T13:30:00Z,Carpi,Guidonia,1:1,1:1,1,1,2,D,1,"1,7"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-12-21,13:30,2025-12-21T13:30:00Z,Pianese,Ternana,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2025-2026,2025-12-21,11:30,2025-12-21T11:30:00Z,Ascoli,Campobasso,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2025-2026,2025-12-21,11:30,2025-12-21T11:30:00Z,Bra,Juventus U23,1:0,1:1,1,1,2,D,5,"5,49"
+italy3b,Serie C - Group B,Italy,2025-2026,2025-12-21,16:30,2025-12-21T16:30:00Z,Perugia,Forli,3:0,4:0,4,0,4,H,18,"18,20,44,70"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-01-03,13:30,2026-01-03T13:30:00Z,Pontedera,Torres,1:2,1:3,1,3,4,A,8,"8,10,19,52"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-01-03,13:30,2026-01-03T13:30:00Z,Juventus U23,Carpi,2:0,2:0,2,0,2,H,24,"24,45"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-01-03,19:30,2026-01-03T19:30:00Z,Vis Pesaro,Pineto,0:2,0:2,0,2,2,A,7,"7,18"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-01-03,13:30,2026-01-03T13:30:00Z,Pianese,Ascoli,2:2,4:2,4,2,6,H,30,"30,35,43,48,81,90"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-01-03,16:30,2026-01-03T16:30:00Z,Forli,Arezzo,1:0,1:2,1,2,3,A,16,"16,55,93"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-01-04,16:30,2026-01-04T16:30:00Z,Bra,Sambenedettese,1:2,2:2,2,2,4,D,16,"16,27,37,98"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-01-04,13:30,2026-01-04T13:30:00Z,Campobasso,Ravenna,0:0,2:1,2,1,3,H,51,"51,56,81"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-01-04,19:30,2026-01-04T19:30:00Z,Ternana,Livorno,1:1,2:1,2,1,3,H,6,"6,11,58"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-01-04,16:30,2026-01-04T16:30:00Z,Guidonia,Perugia,0:1,1:2,1,2,3,A,39,"39,51,87"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-01-09,19:30,2026-01-09T19:30:00Z,Ascoli,Ternana,0:0,1:0,1,0,1,H,64,64
+italy3b,Serie C - Group B,Italy,2025-2026,2026-01-10,13:30,2026-01-10T13:30:00Z,Torres,Campobasso,1:1,2:2,2,2,4,D,15,"15,44,93,99"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-01-10,16:30,2026-01-10T16:30:00Z,Ravenna,Forli,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2025-2026,2026-01-11,19:30,2026-01-11T19:30:00Z,Pineto,Guidonia,3:1,3:3,3,3,6,D,8,"8,13,31,43,69,99"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-01-11,11:30,2026-01-11T11:30:00Z,Livorno,Juventus U23,1:1,1:2,1,2,3,A,7,"7,12,84"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-01-11,13:30,2026-01-11T13:30:00Z,Carpi,Pianese,0:0,1:1,1,1,2,D,63,"63,87"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-01-11,16:30,2026-01-11T16:30:00Z,Sambenedettese,Gubbio,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2025-2026,2026-01-11,16:30,2026-01-11T16:30:00Z,Perugia,Bra,0:1,1:1,1,1,2,D,41,"41,92"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-01-11,16:30,2026-01-11T16:30:00Z,Arezzo,Pontedera,1:0,1:0,1,0,1,H,28,28
+italy3b,Serie C - Group B,Italy,2025-2026,2026-01-16,19:30,2026-01-16T19:30:00Z,Vis Pesaro,Arezzo,0:1,0:3,0,3,3,A,10,"10,65,94"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-01-17,16:30,2026-01-17T16:30:00Z,Guidonia,Livorno,0:0,0:2,0,2,2,A,65,"65,75"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-01-17,16:30,2026-01-17T16:30:00Z,Campobasso,Carpi,1:0,2:0,2,0,2,H,21,"21,78"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-01-17,13:30,2026-01-17T13:30:00Z,Pianese,Torres,1:0,1:1,1,1,2,D,14,"14,87"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-01-17,13:30,2026-01-17T13:30:00Z,Juventus U23,Ascoli,0:0,1:0,1,0,1,H,65,65
+italy3b,Serie C - Group B,Italy,2025-2026,2026-01-18,16:30,2026-01-18T16:30:00Z,Bra,Ravenna,1:0,2:1,2,1,3,H,33,"33,52,92"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-01-18,16:30,2026-01-18T16:30:00Z,Pontedera,Pineto,1:0,1:1,1,1,2,D,23,"23,62"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-01-18,11:30,2026-01-18T11:30:00Z,Forli,Sambenedettese,0:2,0:2,0,2,2,A,12,"12,48"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-01-18,13:30,2026-01-18T13:30:00Z,Perugia,Gubbio,0:0,0:1,0,1,1,A,71,71
+italy3b,Serie C - Group B,Italy,2025-2026,2026-01-24,13:30,2026-01-24T13:30:00Z,Torres,Bra,1:1,1:1,1,1,2,D,2,"2,37"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-01-24,16:30,2026-01-24T16:30:00Z,Sambenedettese,Pianese,0:0,0:2,0,2,2,A,74,"74,95"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-01-24,16:30,2026-01-24T16:30:00Z,Ravenna,Guidonia,1:0,2:1,2,1,3,H,47,"47,97,101"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-01-24,13:30,2026-01-24T13:30:00Z,Carpi,Ternana,0:0,0:1,0,1,1,A,79,79
+italy3b,Serie C - Group B,Italy,2025-2026,2026-01-25,11:30,2026-01-25T11:30:00Z,Arezzo,Juventus U23,1:0,1:0,1,0,1,H,20,20
+italy3b,Serie C - Group B,Italy,2025-2026,2026-01-25,16:30,2026-01-25T16:30:00Z,Gubbio,Forli,2:0,2:0,2,0,2,H,4,"4,45"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-01-25,16:30,2026-01-25T16:30:00Z,Pineto,Campobasso,1:0,1:0,1,0,1,H,22,22
+italy3b,Serie C - Group B,Italy,2025-2026,2026-01-25,13:30,2026-01-25T13:30:00Z,Ascoli,Perugia,1:0,2:1,2,1,3,H,33,"33,55,92"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-01-25,16:30,2026-01-25T16:30:00Z,Livorno,Vis Pesaro,1:0,2:1,2,1,3,H,15,"15,79,83"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-01-30,19:30,2026-01-30T19:30:00Z,Perugia,Ravenna,1:1,1:1,1,1,2,D,18,"18,32"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-01-30,19:30,2026-01-30T19:30:00Z,Guidonia,Arezzo,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2025-2026,2026-01-30,19:30,2026-01-30T19:30:00Z,Ascoli,Livorno,3:1,3:1,3,1,4,H,8,"8,13,17,34"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-01-31,16:30,2026-01-31T16:30:00Z,Campobasso,Pontedera,0:1,3:2,3,2,5,H,23,"23,50,59,77,90"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-01-31,13:30,2026-01-31T13:30:00Z,Pianese,Vis Pesaro,1:1,1:2,1,2,3,A,26,"26,36,87"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-01-31,16:30,2026-01-31T16:30:00Z,Bra,Gubbio,1:0,1:0,1,0,1,H,35,35
+italy3b,Serie C - Group B,Italy,2025-2026,2026-01-31,16:30,2026-01-31T16:30:00Z,Carpi,Sambenedettese,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2025-2026,2026-02-01,13:30,2026-02-01T13:30:00Z,Ternana,Torres,0:1,0:2,0,2,2,A,36,"36,85"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-02-01,13:30,2026-02-01T13:30:00Z,Juventus U23,Pineto,1:0,1:0,1,0,1,H,23,23
+italy3b,Serie C - Group B,Italy,2025-2026,2026-02-07,16:30,2026-02-07T16:30:00Z,Ravenna,Carpi,1:0,1:0,1,0,1,H,16,16
+italy3b,Serie C - Group B,Italy,2025-2026,2026-02-08,11:30,2026-02-08T11:30:00Z,Pontedera,Ternana,0:1,2:2,2,2,4,D,6,"6,53,55,58"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-02-08,16:30,2026-02-08T16:30:00Z,Pineto,Ascoli,1:2,1:3,1,3,4,A,12,"12,20,33,94"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-02-08,13:30,2026-02-08T13:30:00Z,Gubbio,Campobasso,0:0,1:0,1,0,1,H,47,47
+italy3b,Serie C - Group B,Italy,2025-2026,2026-02-08,11:30,2026-02-08T11:30:00Z,Torres,Juventus U23,0:1,0:3,0,3,3,A,31,"31,73,83"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-02-08,13:30,2026-02-08T13:30:00Z,Sambenedettese,Perugia,0:1,0:1,0,1,1,A,28,28
+italy3b,Serie C - Group B,Italy,2025-2026,2026-02-08,19:30,2026-02-08T19:30:00Z,Vis Pesaro,Forli,0:0,1:1,1,1,2,D,70,"70,75"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-02-08,16:30,2026-02-08T16:30:00Z,Livorno,Bra,0:0,2:1,2,1,3,H,51,"51,86,92"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-02-08,16:30,2026-02-08T16:30:00Z,Arezzo,Pianese,1:0,2:0,2,0,2,H,28,"28,75"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-02-12,17:00,2026-02-12T17:00:00Z,Guidonia,Bra,1:1,1:1,1,1,2,D,25,"25,33"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-02-12,19:30,2026-02-12T19:30:00Z,Pianese,Perugia,1:0,2:1,2,1,3,H,47,"47,55,73"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-02-12,19:30,2026-02-12T19:30:00Z,Carpi,Arezzo,0:1,0:1,0,1,1,A,2,2
+italy3b,Serie C - Group B,Italy,2025-2026,2026-02-12,17:00,2026-02-12T17:00:00Z,Juventus U23,Sambenedettese,4:1,4:2,4,2,6,H,13,"13,16,31,42,50,66"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-02-12,19:30,2026-02-12T19:30:00Z,Ternana,Ravenna,0:0,2:0,2,0,2,H,80,"80,90"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-02-12,19:30,2026-02-12T19:30:00Z,Ascoli,Torres,1:2,2:2,2,2,4,D,19,"19,32,37,95"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-02-12,19:30,2026-02-12T19:30:00Z,Campobasso,Livorno,1:2,1:2,1,2,3,A,17,"17,34,36"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-02-12,19:30,2026-02-12T19:30:00Z,Gubbio,Vis Pesaro,0:0,1:0,1,0,1,H,93,93
+italy3b,Serie C - Group B,Italy,2025-2026,2026-02-12,17:00,2026-02-12T17:00:00Z,Forli,Pontedera,1:0,2:0,2,0,2,H,43,"43,88"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-02-15,13:30,2026-02-15T13:30:00Z,Bra,Ascoli,1:0,1:3,1,3,4,A,16,"16,52,55,82"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-02-15,13:30,2026-02-15T13:30:00Z,Livorno,Pianese,0:2,1:2,1,2,3,A,6,"6,33,75"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-02-15,13:30,2026-02-15T13:30:00Z,Guidonia,Forli,2:1,2:2,2,2,4,D,7,"7,23,30,49"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-02-15,16:30,2026-02-15T16:30:00Z,Perugia,Carpi,1:0,1:1,1,1,2,D,18,"18,76"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-02-15,13:30,2026-02-15T13:30:00Z,Sambenedettese,Torres,0:1,1:2,1,2,3,A,11,"11,57,67"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-02-15,16:30,2026-02-15T16:30:00Z,Pontedera,Gubbio,0:1,1:1,1,1,2,D,3,"3,48"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-02-15,13:30,2026-02-15T13:30:00Z,Ravenna,Juventus U23,2:0,2:0,2,0,2,H,22,"22,35"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-02-16,19:30,2026-02-16T19:30:00Z,Pineto,Ternana,0:2,0:3,0,3,3,A,23,"23,29,65"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-02-16,19:30,2026-02-16T19:30:00Z,Vis Pesaro,Campobasso,1:0,1:2,1,2,3,A,8,"8,48,89"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-02-20,19:30,2026-02-20T19:30:00Z,Pianese,Guidonia,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2025-2026,2026-02-21,13:30,2026-02-21T13:30:00Z,Gubbio,Arezzo,0:0,0:1,0,1,1,A,55,55
+italy3b,Serie C - Group B,Italy,2025-2026,2026-02-21,16:30,2026-02-21T16:30:00Z,Ravenna,Sambenedettese,1:0,1:0,1,0,1,H,35,35
+italy3b,Serie C - Group B,Italy,2025-2026,2026-02-21,13:30,2026-02-21T13:30:00Z,Torres,Vis Pesaro,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2025-2026,2026-02-21,13:30,2026-02-21T13:30:00Z,Livorno,Pineto,1:0,1:0,1,0,1,H,37,37
+italy3b,Serie C - Group B,Italy,2025-2026,2026-02-22,16:30,2026-02-22T16:30:00Z,Carpi,Bra,0:0,2:1,2,1,3,H,47,"47,57,82"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-02-22,11:30,2026-02-22T11:30:00Z,Campobasso,Juventus U23,0:1,2:1,2,1,3,H,27,"27,66,70"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-02-22,13:30,2026-02-22T13:30:00Z,Pontedera,Ascoli,0:1,1:3,1,3,4,A,4,"4,52,65,72"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-02-23,19:30,2026-02-23T19:30:00Z,Ternana,Forli,2:0,2:1,2,1,3,H,23,"23,38,55"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-02-28,19:30,2026-02-28T19:30:00Z,Sambenedettese,Livorno,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2025-2026,2026-02-28,19:30,2026-02-28T19:30:00Z,Ascoli,Carpi,2:0,3:0,3,0,3,H,3,"3,17,69"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-02-28,16:30,2026-02-28T16:30:00Z,Perugia,Pineto,0:1,0:1,0,1,1,A,16,16
+italy3b,Serie C - Group B,Italy,2025-2026,2026-02-28,13:30,2026-02-28T13:30:00Z,Forli,Torres,2:0,2:0,2,0,2,H,24,"24,45"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-03-01,13:30,2026-03-01T13:30:00Z,Vis Pesaro,Pontedera,0:0,1:1,1,1,2,D,51,"51,64"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-03-01,13:30,2026-03-01T13:30:00Z,Bra,Pianese,0:1,1:1,1,1,2,D,37,"37,95"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-03-01,16:30,2026-03-01T16:30:00Z,Guidonia,Gubbio,0:0,0:1,0,1,1,A,82,82
+italy3b,Serie C - Group B,Italy,2025-2026,2026-03-01,16:30,2026-03-01T16:30:00Z,Arezzo,Ravenna,0:1,1:1,1,1,2,D,39,"39,73"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-03-01,16:30,2026-03-01T16:30:00Z,Ternana,Campobasso,1:1,2:4,2,4,6,A,17,"17,22,48,60,63,91"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-03-04,17:00,2026-03-04T17:00:00Z,Gubbio,Carpi,1:0,2:1,2,1,3,H,20,"20,52,96"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-03-04,19:30,2026-03-04T19:30:00Z,Arezzo,Ternana,1:1,1:2,1,2,3,A,31,"31,45,70"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-03-04,19:30,2026-03-04T19:30:00Z,Pineto,Forli,1:0,3:2,3,2,5,H,30,"30,57,67,82,94"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-03-04,19:30,2026-03-04T19:30:00Z,Torres,Guidonia,1:0,2:1,2,1,3,H,31,"31,67,82"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-03-04,20:00,2026-03-04T20:00:00Z,Sambenedettese,Ascoli,0:0,0:1,0,1,1,A,89,89
+italy3b,Serie C - Group B,Italy,2025-2026,2026-03-04,17:00,2026-03-04T17:00:00Z,Vis Pesaro,Bra,0:0,2:1,2,1,3,H,63,"63,88,94"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-03-04,17:00,2026-03-04T17:00:00Z,Pontedera,Juventus U23,0:1,0:1,0,1,1,A,33,33
+italy3b,Serie C - Group B,Italy,2025-2026,2026-03-04,19:30,2026-03-04T19:30:00Z,Ravenna,Pianese,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2025-2026,2026-03-04,19:30,2026-03-04T19:30:00Z,Livorno,Perugia,0:0,1:2,1,2,3,A,52,"52,81,94"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-03-08,16:30,2026-03-08T16:30:00Z,Guidonia,Sambenedettese,0:0,0:1,0,1,1,A,52,52
+italy3b,Serie C - Group B,Italy,2025-2026,2026-03-08,11:30,2026-03-08T11:30:00Z,Forli,Livorno,1:1,1:1,1,1,2,D,11,"11,42"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-03-08,19:30,2026-03-08T19:30:00Z,Ternana,Gubbio,0:1,0:1,0,1,1,A,40,40
+italy3b,Serie C - Group B,Italy,2025-2026,2026-03-08,11:30,2026-03-08T11:30:00Z,Juventus U23,Vis Pesaro,1:2,1:3,1,3,4,A,6,"6,14,34,80"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-03-08,13:30,2026-03-08T13:30:00Z,Carpi,Torres,0:0,1:1,1,1,2,D,63,"63,73"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-03-08,13:30,2026-03-08T13:30:00Z,Pianese,Pineto,0:0,1:0,1,0,1,H,55,55
+italy3b,Serie C - Group B,Italy,2025-2026,2026-03-09,19:30,2026-03-09T19:30:00Z,Campobasso,Arezzo,0:0,0:1,0,1,1,A,77,77
+italy3b,Serie C - Group B,Italy,2025-2026,2026-03-09,19:30,2026-03-09T19:30:00Z,Perugia,Pontedera,1:0,2:1,2,1,3,H,29,"29,82,94"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-03-09,19:30,2026-03-09T19:30:00Z,Ascoli,Ravenna,0:0,2:0,2,0,2,H,48,"48,92"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-03-14,16:30,2026-03-14T16:30:00Z,Livorno,Carpi,1:1,2:2,2,2,4,D,17,"17,44,71,82"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-03-14,19:30,2026-03-14T19:30:00Z,Sambenedettese,Campobasso,0:1,0:1,0,1,1,A,10,10
+italy3b,Serie C - Group B,Italy,2025-2026,2026-03-14,13:30,2026-03-14T13:30:00Z,Pineto,Bra,0:0,2:1,2,1,3,H,52,"52,60,95"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-03-14,13:30,2026-03-14T13:30:00Z,Torres,Ravenna,0:1,2:2,2,2,4,D,34,"34,58,75,93"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-03-14,16:30,2026-03-14T16:30:00Z,Pontedera,Guidonia,0:0,0:1,0,1,1,A,53,53
+italy3b,Serie C - Group B,Italy,2025-2026,2026-03-14,16:30,2026-03-14T16:30:00Z,Vis Pesaro,Ternana,1:0,1:0,1,0,1,H,4,4
+italy3b,Serie C - Group B,Italy,2025-2026,2026-03-15,11:30,2026-03-15T11:30:00Z,Forli,Juventus U23,1:0,2:2,2,2,4,D,26,"26,62,72,78"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-03-15,13:30,2026-03-15T13:30:00Z,Gubbio,Ascoli,0:1,1:3,1,3,4,A,43,"43,55,61,64"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-03-15,13:30,2026-03-15T13:30:00Z,Arezzo,Perugia,0:1,1:1,1,1,2,D,15,"15,60"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-03-20,19:30,2026-03-20T19:30:00Z,Ternana,Sambenedettese,0:0,1:1,1,1,2,D,60,"60,88"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-03-20,19:30,2026-03-20T19:30:00Z,Perugia,Torres,1:0,1:1,1,1,2,D,37,"37,65"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-03-20,19:30,2026-03-20T19:30:00Z,Bra,Arezzo,0:1,0:4,0,4,4,A,40,"40,62,71,90"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-03-21,13:30,2026-03-21T13:30:00Z,Juventus U23,Gubbio,0:1,2:2,2,2,4,D,26,"26,49,61,94"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-03-21,16:30,2026-03-21T16:30:00Z,Ravenna,Livorno,0:0,2:0,2,0,2,H,49,"49,56"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-03-21,13:30,2026-03-21T13:30:00Z,Pianese,Pontedera,0:0,2:2,2,2,4,D,53,"53,76,81,94"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-03-21,13:30,2026-03-21T13:30:00Z,Guidonia,Vis Pesaro,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2025-2026,2026-03-21,16:30,2026-03-21T16:30:00Z,Campobasso,Forli,0:0,2:0,2,0,2,H,92,"92,97"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-03-21,16:30,2026-03-21T16:30:00Z,Carpi,Pineto,1:1,1:2,1,2,3,A,25,"25,36,63"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-03-28,13:30,2026-03-28T13:30:00Z,Torres,Livorno,3:0,3:1,3,1,4,H,7,"7,14,16,64"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-03-29,15:30,2026-03-29T15:30:00Z,Campobasso,Guidonia,2:0,2:2,2,2,4,D,34,"34,46,55,87"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-03-29,12:30,2026-03-29T12:30:00Z,Pontedera,Bra,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2025-2026,2026-03-29,15:30,2026-03-29T15:30:00Z,Vis Pesaro,Perugia,0:0,0:1,0,1,1,A,82,82
+italy3b,Serie C - Group B,Italy,2025-2026,2026-03-29,18:30,2026-03-29T18:30:00Z,Gubbio,Ravenna,0:1,0:2,0,2,2,A,30,"30,76"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-03-29,18:30,2026-03-29T18:30:00Z,Pineto,Sambenedettese,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2025-2026,2026-03-29,15:30,2026-03-29T15:30:00Z,Forli,Pianese,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2025-2026,2026-03-30,18:30,2026-03-30T18:30:00Z,Arezzo,Ascoli,1:1,1:2,1,2,3,A,35,"35,38,101"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-04-03,18:30,2026-04-03T18:30:00Z,Carpi,Pontedera,2:0,2:0,2,0,2,H,10,"10,28"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-04-03,18:30,2026-04-03T18:30:00Z,Livorno,Gubbio,2:0,3:0,3,0,3,H,48,"48,53,88"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-04-04,15:30,2026-04-04T15:30:00Z,Ravenna,Pineto,1:0,1:0,1,0,1,H,29,29
+italy3b,Serie C - Group B,Italy,2025-2026,2026-04-04,12:30,2026-04-04T12:30:00Z,Sambenedettese,Arezzo,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2025-2026,2026-04-04,18:30,2026-04-04T18:30:00Z,Ascoli,Vis Pesaro,0:1,2:1,2,1,3,H,15,"15,94,97"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-04-04,15:30,2026-04-04T15:30:00Z,Bra,Forli,1:1,2:1,2,1,3,H,3,"3,21,68"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-04-04,15:30,2026-04-04T15:30:00Z,Perugia,Juventus U23,1:2,2:2,2,2,4,D,7,"7,34,44,65"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-04-04,12:30,2026-04-04T12:30:00Z,Pianese,Campobasso,0:1,0:2,0,2,2,A,40,"40,95"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-04-04,15:30,2026-04-04T15:30:00Z,Guidonia,Ternana,0:0,1:1,1,1,2,D,74,"74,83"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-04-08,12:30,2026-04-08T12:30:00Z,Juventus U23,Ternana,1:0,2:1,2,1,3,H,10,"10,61,80"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-04-11,12:30,2026-04-11T12:30:00Z,Campobasso,Bra,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2025-2026,2026-04-11,12:30,2026-04-11T12:30:00Z,Pineto,Torres,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2025-2026,2026-04-11,12:30,2026-04-11T12:30:00Z,Gubbio,Pianese,0:1,1:1,1,1,2,D,18,"18,66"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-04-11,15:30,2026-04-11T15:30:00Z,Forli,Ascoli,0:1,0:3,0,3,3,A,37,"37,48,83"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-04-12,15:30,2026-04-12T15:30:00Z,Arezzo,Livorno,1:0,2:0,2,0,2,H,5,"5,84"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-04-12,10:30,2026-04-12T10:30:00Z,Ternana,Perugia,1:0,2:2,2,2,4,D,41,"41,67,69,85"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-04-12,10:30,2026-04-12T10:30:00Z,Juventus U23,Guidonia,0:0,1:0,1,0,1,H,61,61
+italy3b,Serie C - Group B,Italy,2025-2026,2026-04-12,15:30,2026-04-12T15:30:00Z,Pontedera,Ravenna,0:0,0:1,0,1,1,A,67,67
+italy3b,Serie C - Group B,Italy,2025-2026,2026-04-12,15:30,2026-04-12T15:30:00Z,Vis Pesaro,Carpi,1:0,3:0,3,0,3,H,30,"30,71,79"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-04-18,18:30,2026-04-18T18:30:00Z,Perugia,Campobasso,0:1,0:1,0,1,1,A,34,34
+italy3b,Serie C - Group B,Italy,2025-2026,2026-04-18,18:30,2026-04-18T18:30:00Z,Torres,Gubbio,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2025-2026,2026-04-18,18:30,2026-04-18T18:30:00Z,Sambenedettese,Pontedera,2:0,2:1,2,1,3,H,19,"19,53,86"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-04-18,18:30,2026-04-18T18:30:00Z,Ravenna,Vis Pesaro,0:0,1:0,1,0,1,H,95,95
+italy3b,Serie C - Group B,Italy,2025-2026,2026-04-18,18:30,2026-04-18T18:30:00Z,Pineto,Arezzo,0:1,1:4,1,4,5,A,31,"31,63,82,93,97"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-04-18,18:30,2026-04-18T18:30:00Z,Pianese,Juventus U23,0:0,0:0,0,0,0,D,,
+italy3b,Serie C - Group B,Italy,2025-2026,2026-04-18,18:30,2026-04-18T18:30:00Z,Carpi,Forli,0:1,0:1,0,1,1,A,19,19
+italy3b,Serie C - Group B,Italy,2025-2026,2026-04-18,18:30,2026-04-18T18:30:00Z,Bra,Ternana,1:1,1:2,1,2,3,A,40,"40,47,91"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-04-18,18:30,2026-04-18T18:30:00Z,Ascoli,Guidonia,0:0,1:0,1,0,1,H,59,59
+italy3b,Serie C - Group B,Italy,2025-2026,2026-04-26,12:30,2026-04-26T12:30:00Z,Forli,Perugia,0:0,1:1,1,1,2,D,47,"47,63"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-04-26,12:30,2026-04-26T12:30:00Z,Arezzo,Torres,1:0,3:1,3,1,4,H,39,"39,48,55,95"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-04-26,12:30,2026-04-26T12:30:00Z,Campobasso,Ascoli,0:0,1:0,1,0,1,H,64,64
+italy3b,Serie C - Group B,Italy,2025-2026,2026-04-26,12:30,2026-04-26T12:30:00Z,Gubbio,Pineto,1:0,2:0,2,0,2,H,24,"24,77"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-04-26,12:30,2026-04-26T12:30:00Z,Vis Pesaro,Sambenedettese,0:1,2:3,2,3,5,A,20,"20,53,96,98,99"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-04-26,12:30,2026-04-26T12:30:00Z,Guidonia,Carpi,1:2,2:3,2,3,5,A,28,"28,32,48,48,61"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-04-26,12:30,2026-04-26T12:30:00Z,Ternana,Pianese,1:0,1:3,1,3,4,A,8,"8,59,79,93"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-04-26,12:30,2026-04-26T12:30:00Z,Juventus U23,Bra,2:1,2:2,2,2,4,D,8,"8,24,27,86"
+italy3b,Serie C - Group B,Italy,2025-2026,2026-04-26,12:30,2026-04-26T12:30:00Z,Pontedera,Livorno,0:1,0:2,0,2,2,A,19,"19,71"
