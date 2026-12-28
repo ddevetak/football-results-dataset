@@ -75,7 +75,7 @@ It is a starting point, not a finished model: in Germany's 3. Liga the same scri
 - **The goal list does not say which team scored.**
 - **Gaps.** 58 matches with goals have no minutes, 43 list a different number of minutes than goals, 77 have no half-time score and 5 have no kick-off time.
 - **Play-offs.** Many 2025-2026 files include the league's play-offs, so a club from another division can appear with a few matches. Matches decided after extra time or penalties are left out.
-- **Not in here:** betting odds, xG, shots, line-ups, scorers, and the season being played now.
+- **Not in here:** betting odds, xG, shots, line-ups, scorers, and the season being played now. The API has xG, shots and the current season: see [below](#xg-data-for-football-matches).
 
 ## Leagues
 
@@ -183,6 +183,62 @@ It is a starting point, not a finished model: in Germany's 3. Liga the same scri
 ## The current season
 
 This dataset holds finished seasons. For matches being played now, Football Charts, who publish this dataset, also run a [free football API](https://www.football-charts.com/developers?ref=github) with 100 leagues: 25 requests a day without a key, 200 a day with a free key (current and previous season).
+
+## xG data for football matches
+
+This dataset has no xG. The Football Charts API returns xG for both teams of a match, from the 2022-23 season on, in 77 leagues, second and third divisions included. The values come from data providers; we do not calculate them. Coverage differs by league, so check [the match counts per league and season](https://www.football-charts.com/xg-data?ref=github) first.
+
+xG per match needs a paid key (Personal plan, €19 a month). League tables with expected points are free.
+
+```python
+import requests
+
+KEY = "YOUR_KEY"
+r = requests.get(
+    "https://api.football-charts.com/api/v1/leagues/premier/results/",
+    params={"season": "2025-2026"},
+    headers={"Authorization": f"Bearer {KEY}"},
+    timeout=30,
+)
+for m in r.json()["matches"][:5]:
+    stats = m.get("stats") or {}
+    print(m["date"], m["homeTeam"], m["score"], m["awayTeam"],
+          "xG", stats.get("home", {}).get("xg"), stats.get("away", {}).get("xg"))
+```
+
+## Match statistics: shots, corners, cards and possession
+
+The same call returns 17 numbers per team and match: xG, shots (total, on target, off target, blocked, inside and outside the box), possession, passes (total, accurate, accuracy), corners, offsides, fouls, yellow cards, red cards and saves. 155,924 matches in 83 leagues have statistics; [the counts per league are here](https://www.football-charts.com/match-statistics?ref=github). A single field can be empty for a single match.
+
+As CSV, one row per match with columns such as `home_shots`, `away_corners` and `home_xg`:
+
+```bash
+curl -H "Authorization: Bearer YOUR_KEY" \
+  "https://api.football-charts.com/api/v1/leagues/premier/results/?season=2025-2026&format=csv"
+```
+
+A free key returns the same matches without the statistics columns.
+
+## Football data in Google Sheets and Excel
+
+One formula loads a league's results into Google Sheets:
+
+```text
+=IMPORTDATA("https://api.football-charts.com/api/v1/leagues/premier/results/?format=csv&key=YOUR_KEY")
+```
+
+A [free key](https://www.football-charts.com/developers?ref=github#key) (an e-mail address, no card) covers the current and the previous season. In Excel use Data → From Web with the same address. A key inside a formula is visible to everyone who can open the sheet, so keep that sheet private. A ready-made workbook is on the [Google Sheets and Excel page](https://www.football-charts.com/google-sheets?ref=github).
+
+## What the API costs
+
+| Plan | Price | What it gives |
+|---|---|---|
+| No key | free | 25 requests a day, current and previous season |
+| Free key | free, no card | 200 requests a day, current and previous season, 100 leagues |
+| Personal | €19 a month | 5,000 requests a day, every season we hold back to 2015, match statistics, xG and closing odds |
+| Commercial | €39 a month | 25,000 requests a day, for an app, site, bot or channel that other people use |
+
+[All plans side by side](https://www.football-charts.com/football-api-pricing?ref=github).
 
 ## Citation
 
