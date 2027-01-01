@@ -182,7 +182,9 @@ It is a starting point, not a finished model: in Germany's 3. Liga the same scri
 
 ## The current season
 
-This dataset holds finished seasons. For matches being played now, Football Charts, who publish this dataset, also run a [free football API](https://www.football-charts.com/developers?ref=github) with 100 leagues: 25 requests a day without a key, 200 a day with a free key (current and previous season).
+This dataset holds finished seasons. For matches being played now, Football Charts, who publish this dataset, also run a [free football API](https://www.football-charts.com/developers?ref=github) for the current and previous seasons. You get 25 requests a day without a key and 200 with a confirmed free key.
+
+**Checking a season before training a model?** The [Football Charts MCP server](https://github.com/ddevetak/footballcharts-mcp) lets you compare standings with results in ChatGPT or Claude. Try asking why Germany’s 2. Bundesliga had 306 regular-season games but 310 results in 2025/26. The four extra matches were playoffs. This example queries the API, so you can leave the CSV on your computer.
 
 ## xG data for football matches
 
